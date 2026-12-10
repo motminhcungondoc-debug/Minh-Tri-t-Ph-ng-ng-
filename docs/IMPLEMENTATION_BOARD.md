@@ -137,3 +137,8 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 ### Bổ sung nguồn dịch và thích nghi thang đo
 - Đã bổ sung International Test Commission (ITC) Guidelines for Translating and Adapting Tests (Second Edition) vào source register.
 - Quy trình dịch thang đo tiếng Việt được nâng thành quy trình thích nghi văn hóa-ngôn ngữ có nhiều chuyên gia, thử nghiệm nhận thức, pilot, xác nhận và tài liệu hóa; không coi dịch sát chữ là đủ.
+
+
+### Cập nhật phạm vi bảo vệ người dùng
+- Giao diện intake hiển thị rõ đây không phải công cụ chẩn đoán tâm lý và các phương pháp huyền học được trình bày như hệ thống truyền thống/chiêm nghiệm.
+- Source register hiện có 23 nguồn; nguồn IPIP được chuẩn hóa URL chính thức riêng, điều khoản public domain được ghi trong rights_note.
