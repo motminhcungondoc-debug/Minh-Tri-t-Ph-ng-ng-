@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "status": "initial_research_index_not_full_text",
+  "collections": [
+    {"id":"RIT-THUY-LUC-001","title":"Thủy Lục Chư Khoa","han_title":"水陸諸科","aliases":["Thủy lục toàn tập"],"tradition":"Phật giáo nghi lễ; cần ghi rõ truyền bản và hệ phái","source_status":"VERIFIED_CATALOGUE","evidence":["National Library of Vietnam Hán-Nôm catalogue lists 水陸諸科 and 水陸全集 in multiple volumes","Vietnamese Hán-Nôm research article describes a six-volume, 36-khoa witness; this description must be checked against each catalogue witness"],"notes":"Không mặc định mọi bản mang tên này có cùng 6 quyển/36 khoa. Đối chiếu từng bản, số quyển, ký hiệu lưu trữ, niên đại và trang."},
+    {"id":"RIT-TAP-TIEU-001","title":"Tạp Tiếu Chư Khoa","han_title":"雜醮諸科","tradition":"Nghi lễ Đạo giáo/dân gian; cần xác minh từng truyền bản","source_status":"VERIFIED_CATALOGUE","evidence":["National Library of Vietnam Hán-Nôm catalogue lists volumes 01–05 and additional witnesses"],"notes":"Không đồng nhất Tạp Tiếu với khoa nghi Phật giáo Thủy Lục; cần phân loại theo văn bản và nội dung từng bản."},
+    {"id":"RIT-TAP-TIEU-002","title":"Tạp Tiếu Công Văn Yếu Tập","han_title":"雜醮公文要集","tradition":"Nghi lễ; phân loại sau khi xem bản scan","source_status":"VERIFIED_CATALOGUE","notes":"Có mục lục thư viện; chưa xác nhận quan hệ văn bản với Tạp Tiếu Chư Khoa."},
+    {"id":"RIT-THIEN-MON-001","title":"Thiền Môn Nhật Tụng","tradition":"Phật giáo Việt Nam","source_status":"UNVERIFIED_LEAD","notes":"Tên bộ cần xác minh theo ấn bản, chùa/hệ phái, năm in và nội dung; không gộp các bản tụng khác nhau."},
+    {"id":"RIT-SAT-THO-001","title":"Sát Thổ Tổng Hợp Chư Khoa","tradition":"Nghi lễ dân gian/Đạo giáo tùy truyền bản","source_status":"UNVERIFIED_LEAD","notes":"Giữ như đầu mối nghiên cứu từ blueprint trước; chưa xác minh được bản thư mục cụ thể."},
+    {"id":"RIT-TU-PHU-001","title":"Tứ Phủ – hệ thống văn bản nghi lễ","tradition":"Tín ngưỡng thờ Mẫu","source_status":"SECONDARY_REFERENCE","notes":"Không gộp các bản văn chầu, bản hội, vùng miền hoặc nghi thức thực hành khác nhau."},
+    {"id":"RIT-TRAN-TRIEU-001","title":"Trần Triều – văn bản nghi lễ","tradition":"Tín ngưỡng thờ Đức Thánh Trần","source_status":"VERIFIED_CATALOGUE","evidence":["National Library of Vietnam catalogue lists Trần triều hiển thánh chính kinh sơ biên, tập yếu and tán văn"],"notes":"Các văn bản thư mục là đầu mối riêng, chưa đồng nghĩa có một bộ nghi thức thống nhất."},
+    {"id":"RIT-SO-001","title":"Chư Gia Sớ Văn Toàn Tập","tradition":"Sớ văn và nghi lễ","source_status":"UNVERIFIED_LEAD","notes":"Cần kiểm kê tên dị bản, người biên tập, số quyển và quyền sử dụng."},
+    {"id":"RIT-GIA-LE-001","title":"Thọ Mai Gia Lễ","tradition":"Gia lễ Việt Nam","source_status":"UNVERIFIED_LEAD","notes":"Cần đối chiếu ấn bản, tác giả/biên soạn và dị bản; phân biệt mô tả lịch sử với tư vấn pháp lý/y tế hiện đại."},
+    {"id":"RIT-NGOC-HAP-001","title":"Ngọc Hạp Thông Thư","tradition":"Lịch pháp và thuật số truyền thống","source_status":"UNVERIFIED_LEAD","notes":"Cần xác minh bản cụ thể, bảng ngày giờ và quy tắc dị bản."},
+    {"id":"RIT-HIEP-KY-001","title":"Hiệp Kỷ Biện Phương Thư","tradition":"Lịch pháp phương vị truyền thống","source_status":"UNVERIFIED_LEAD","notes":"Cần xác minh văn bản, bản dịch, bảng dữ liệu và quy tắc tính."},
+    {"id":"RIT-MONG-SON-001","title":"Mông Sơn","tradition":"Nghi lễ Phật giáo; nhiều truyền thống và biến thể","source_status":"SECONDARY_REFERENCE","notes":"Nhóm chuyên sâu/đại đàn, báo giá riêng; chỉ biên soạn theo nguồn được kiểm chứng."},
+    {"id":"RIT-DU-GIA-001","title":"Du Già","tradition":"Nghi lễ Phật giáo Mật giáo/ứng phó tùy văn bản","source_status":"UNVERIFIED_LEAD","notes":"Cần xác định chính xác tên khoa, truyền thống, văn bản và phạm vi thực hành."},
+    {"id":"RIT-GIAI-OAN-001","title":"Dẫn đàn giải oan kết","tradition":"Nghi lễ; cần xác minh theo truyền bản","source_status":"UNVERIFIED_LEAD","notes":"Nhóm chuyên sâu/đại đàn, báo giá riêng; chưa tự tạo văn bản hoặc trình tự khi chưa có nguồn."}
+  ]
+}
