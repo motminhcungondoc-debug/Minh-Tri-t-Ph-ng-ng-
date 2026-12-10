@@ -36,6 +36,6 @@ Tạo kho tư liệu có thể kiểm tra nguồn gốc, phiên bản và quyề
 - Kho dữ liệu Văn hóa số Quốc gia — Truyện Kiều: https://dt.gov.vn/data/truyen-kieu
 - Nôm Foundation — Tale of Kieu: https://www.nomfoundation.org/nom-project/Tale-of-Kieu?uiLang=vn
 - CBETA FAQ: https://cbeta.org/en/faq
-- CBETA Copyright: https://cbeta.org/en/copyright
+- CBETA Copyright: https://cbeta.org/copyright
 - Chinese Text Project FAQ: https://ctext.org/faq
 - Nghiên cứu Bói Kiều như một nét văn hóa (tài liệu tham khảo): https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/2/929/UserFiles/52934427-5447-4375-80a2-0241fac5bf6f-39c5634b-85a4-41a7-b8fc-cf25aa6eccfd.pdf
