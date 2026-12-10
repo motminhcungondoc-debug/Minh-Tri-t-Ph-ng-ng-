@@ -237,8 +237,8 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Thanh toán, tài khoản và API không được bật trong preview.
 
 ### Kiểm thử đã có bằng chứng
-- Playwright Chromium: PASS tại 360px, 390px và 412px; đủ 11 màn hình, không tràn ngang; tra cứu Hán/Nôm, thư viện, thư pháp, biên khảo, số hóa, xuất JSON và đọc dữ liệu offline đã được kiểm tra.
-- `scripts/validate-preview.mjs` và `scripts/validate-content.mjs`: PASS trên commit `510aae1e6f17c6bf1310d9dfdf54f7bad69630f9`; tiếp tục chạy lại khi thay đổi CSS/font/workflow.
+- Playwright Chromium: PASS tại 360px, 390px và 412px trên commit `dca367b90a8318e28b4bc1b4de66e1d37b182b4b`; đủ 11 màn hình, không tràn ngang; tra cứu Hán/Nôm, thư viện, thư pháp, biên khảo, số hóa, xuất JSON và đọc dữ liệu offline đã được kiểm tra. Commit tiếp theo chỉ sửa đường dẫn import của test Node, không thay đổi giao diện.
+- `scripts/validate-preview.mjs`, `scripts/validate-content.mjs` và `node --test tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs`: PASS trên commit `2294432dc05a8380dd0357b898c6051c9482e5c3`; 21/21 unit tests PASS.
 - Kiểm thử Chromium là giả lập kích thước, không thay thế nghiệm thu trên điện thoại Android thật.
 - Font HanaMin A/B subset hiện chứa 17 ký tự từ corpus mẫu, gồm 5 ký tự Extension B. Các dải Unicode mở rộng khác có fallback; glyph chưa được font hỗ trợ phải hiển thị mã Unicode thay vì ô vuông. Chưa có corpus Extension C–F để chứng minh độ phủ glyph ở các dải đó.
 
@@ -252,7 +252,7 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - PR #2 vẫn là Draft và đang nhắm tới nhánh `work/human-understanding-core`, không phải `main`. Không merge hoặc đổi base trong đợt này.
 
 ### Thứ tự ưu tiên tiếp theo
-1. Chốt nghiệm thu preview-site: validator, Node unit tests, Playwright và kiểm tra trên Android thật.
+1. Hoàn tất kiểm tra trên điện thoại Android thật; validator, 21 Node unit tests và Playwright 360/390/412 đã PASS.
 2. Chốt một engine có phạm vi hẹp (lịch/Can Chi) với nguồn, test vectors và đối chiếu độc lập trước khi mở rộng engine khác.
 3. Hoàn thiện data provenance, quyền sử dụng và corpus theo từng bản ghi; không nhập toàn văn khi chưa rõ quyền.
 4. Hoàn thiện Human Understanding theo chuẩn đo lường/đạo đức; không trình bày bản mô phỏng như đánh giá tâm lý.
