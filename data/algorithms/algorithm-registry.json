@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "status": "registry_only_no_calculation_engine_yet",
+  "status": "mixed_registry_with_partial_engines",
   "algorithms": [
     {
       "id": "ALG-CAN-CHI-001",
@@ -280,5 +280,6 @@
       ],
       "warning": "Ý nghĩa lá phụ thuộc trường phái; không trộn hệ diễn giải hoặc cam kết dự đoán chắc chắn."
     }
-  ]
+  ],
+  "governance_note": "A registry record is not proof of a working engine. Use per-algorithm status and acceptance gates; only verified implementations may emit claims."
 }
