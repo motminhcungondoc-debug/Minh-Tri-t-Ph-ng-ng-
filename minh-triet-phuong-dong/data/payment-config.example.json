@@ -1,0 +1,11 @@
+{
+  "provider": "vietqr",
+  "bank_bin": "",
+  "account_number": "",
+  "account_name": "",
+  "amount_vnd": 1990000,
+  "transfer_memo_template": "MINHTRIET {ORDER_CODE}",
+  "zalo_phone_public": "09885599920",
+  "payment_status": "not_configured",
+  "note": "Chỉ điền thông tin tài khoản do chủ sở hữu cung cấp. Không đưa số tài khoản thật vào repository công khai nếu chưa quyết định công khai. QR production cần xác minh ngân hàng/đối soát giao dịch phía máy chủ."
+}
