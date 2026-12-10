@@ -27,3 +27,12 @@ test("summary does not create a personality conclusion", () => {
   assert.equal(summary.stage, "intake_summary_only");
   assert.equal(summary.answered_count, 1);
 });
+
+test("skipped questions are not repeated", () => {
+  assert.equal(engine.getNextQuestion(intake, {}, {skippedIds:["PUR-01"]}).id, "PER-01");
+});
+
+test("empty selections and whitespace are not treated as answers", () => {
+  const next = engine.getNextQuestion(intake, {"PUR-01":[],"PER-01":"   "}, {});
+  assert.equal(next.id, "PUR-01");
+});
