@@ -57,6 +57,23 @@ try {
         }));
         assert.ok(han.glyphFont.includes('Noto Serif CJK SC'), 'Hán-Nôm font fallback is not applied.');
         assert.ok(han.hanEntries.includes('mục chữ Hán mẫu'));
+        const nomGlyphCheck = await page.evaluate(() => {
+          const family = getComputedStyle(document.querySelector('.glyph')).fontFamily;
+          const render = value => {
+            const canvas = document.createElement('canvas');
+            canvas.width = 100; canvas.height = 100;
+            const ctx = canvas.getContext('2d');
+            ctx.font = '48px ' + family;
+            ctx.fillStyle = '#000';
+            ctx.fillText(value, 8, 72);
+            return ctx.getImageData(0, 0, 100, 100).data;
+          };
+          const actual = render('𡗶'), replacement = render('\uFFFD');
+          let difference = 0;
+          for (let i = 0; i < actual.length; i++) if (actual[i] !== replacement[i]) difference++;
+          return { difference, family };
+        });
+        assert.ok(nomGlyphCheck.difference > 100, `Nôm glyph U+215F6 is missing from the available font fallback: ${JSON.stringify(nomGlyphCheck)}`);
 
         for (const id of screens) {
           const navButton = page.locator(`.bottom button[data-screen="${id}"]`);
