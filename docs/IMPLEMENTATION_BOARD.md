@@ -16,8 +16,8 @@ Nguyên tắc: làm theo ngày và theo đầu ra có thể kiểm tra; không c
 | Duyên Khởi Số Học | Chưa hoàn thành | Chưa chốt mô hình điều kiện và quy tắc tính |
 | Phong thủy | Chưa hoàn thành | Chưa có engine Bát Trạch/Huyền Không được kiểm thử |
 | Tử Vi | Chưa hoàn thành | Chưa có engine an cung/an sao và bộ lá số đối chiếu |
-| Bói Kiều | Mới đưa vào danh mục giao diện | Chưa chọn bản văn, kiểm kê dị bản, quyền sử dụng và quy tắc chọn câu |
-| Bói bài Tây | Mới đưa vào danh mục giao diện | Chưa có bộ quy tắc 52 lá, trải bài, trường phái và kiểm thử |
+| Bói Kiều | Đã có bản ghi danh mục và đăng ký thuật toán; chưa có engine | Chưa chọn bản văn, kiểm kê dị bản, quyền sử dụng và quy tắc chọn câu |
+| Bói bài Tây | Đã có bản ghi danh mục và đăng ký thuật toán; chưa có engine | Chưa có bộ quy tắc 52 lá, trải bài, trường phái và kiểm thử |
 | Thành viên, quản trị, đồng bộ | Chưa hoàn thành | Chưa có đăng nhập, phân quyền và lưu dữ liệu người dùng hoạt động |
 | Thanh toán tự động | Chưa hoàn thành | Mã nền tảng chưa triển khai; chưa cấu hình tài khoản nhận tiền/webhook và chưa kiểm thử thật |
 | Sao lưu/khôi phục | Chưa nghiệm thu | Cần diễn tập xuất và khôi phục dữ liệu độc lập |
@@ -27,10 +27,10 @@ Nguyên tắc: làm theo ngày và theo đầu ra có thể kiểm tra; không c
 ### 10/12/2026 — Thư viện lật trang
 - Đã thêm danh mục 20 chủ đề vào bản xem trước.
 - Đã thêm cửa sổ đọc dạng sách, chuyển trang bằng nút, phím mũi tên và thao tác vuốt.
-- Đã bổ sung Phật Số Học, Duyên Khởi Số Học, Bói Kiều và Bói bài Tây vào luồng giao diện.
+- Đã bổ sung Phật Số Học, Duyên Khởi Số Học, Bói Kiều và Bói bài Tây vào luồng giao diện.\n- Đã thêm Bói Kiều và Bói bài Tây thành hai lĩnh vực riêng trong data/catalog/knowledge-domains.json.\n- Đã thêm hai mục tương ứng trong data/algorithms/algorithm-registry.json ở trạng thái cần thiết kế.
 - Giới hạn: đây là giao diện đọc khung giới thiệu, không phải nội dung học thuật hoàn chỉnh hoặc công cụ luận giải.
 - Tệp đã cập nhật: preview/index.html, preview/styles.css, preview/app.js.
-- Việc cần kiểm tra tiếp: chạy trên điện thoại Android màn hình nhỏ, khả năng truy cập bàn phím, và liên kết dữ liệu danh mục chuẩn.
+- Việc cần kiểm tra tiếp: chạy trên điện thoại Android màn hình nhỏ, khả năng truy cập bàn phím, liên kết giao diện với danh mục dữ liệu chuẩn và xác thực JSON.
 
 ## Trình tự triển khai tiếp theo
 
