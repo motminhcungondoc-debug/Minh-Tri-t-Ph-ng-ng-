@@ -7,6 +7,8 @@ const han = JSON.parse(await readFile('preview-site/data/han-dictionary.json', '
 const nom = JSON.parse(await readFile('preview-site/data/nom-dictionary.json', 'utf8'));
 const sw = await readFile('preview-site/sw.js', 'utf8');
 const icon = await readFile('preview-site/icons/icon.svg', 'utf8');
+const icon192 = await readFile('preview-site/icons/icon-192.png');
+const icon512 = await readFile('preview-site/icons/icon-512.png');
 
 assert.match(html, /id="lookup"/, 'lookup screen missing');
 assert.match(html, /data-dict="han"/, 'Han dictionary tab missing');
