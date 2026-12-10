@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14251f"><meta name="robots" content="noindex,nofollow,noarchive"><title>Minh Triết Phương Đông — Bản giao diện duyệt</title>
+<style>
+:root{--bg:#f5f4ee;--paper:#fffefa;--ink:#192820;--muted:#738078;--green:#244b39;--green2:#e8efe8;--gold:#b28a4e;--line:#e6e5dc;--soft:#f0eee5;--shadow:0 12px 35px #18291d12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;min-height:100vh}.top{height:70px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#f9f8f2;position:sticky;top:0;z-index:5}.brand{display:flex;align-items:center;gap:11px}.seal{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#f5e8c9;font:22px Georgia}.brand b{display:block;font-size:13px;letter-spacing:.14em}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.2em}.topnote{font-size:11px;color:var(--muted)}.layout{display:grid;grid-template-columns:220px 1fr;min-height:calc(100vh - 70px)}aside{padding:28px 16px;border-right:1px solid var(--line);background:#f9f8f2}.navlabel{font-size:9px;letter-spacing:.18em;color:#9a9e91;padding:0 12px;margin:16px 0 8px}.navbtn{width:100%;border:0;background:transparent;color:#5c6b61;text-align:left;padding:11px 12px;border-radius:9px;margin:2px 0;font-size:13px}.navbtn.active,.navbtn:hover{background:var(--green2);color:var(--green);font-weight:700}.asidefoot{margin:32px 10px 0;padding-top:16px;border-top:1px solid var(--line);font-size:10px;color:#8b948b}.main{padding:30px clamp(18px,4vw,48px) 90px;max-width:1000px;width:100%;margin:auto}.screen{display:none}.screen.active{display:block}.eyebrow{font-size:10px;letter-spacing:.19em;font-weight:800;color:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:clamp(34px,5vw,55px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:12px 0}.lead{max-width:640px;color:var(--muted);font-size:14px}.hero{padding:35px 0 28px}.hero h1 em{color:var(--green);font-weight:400}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:11px 16px;font-weight:700;font-size:12px;color:var(--green)}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn:active{transform:translateY(1px)}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 14px}.sectionhead h2{font:27px Georgia;margin:4px 0}.muted{color:var(--muted)}.tiny{font-size:11px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow)}.card h3{font:19px Georgia;margin:9px 0 5px}.card p{font-size:12px;color:var(--muted);margin:0}.symbol{width:37px;height:37px;border-radius:10px;background:var(--green2);display:grid;place-items:center;color:var(--green);font:20px Georgia}.tag{display:inline-block;border-radius:30px;padding:4px 8px;background:#f1eee3;color:#76613d;font-size:9px;font-weight:800;letter-spacing:.08em}.tag.ready{background:#e6efe7;color:#315b40}.tag.dev{background:#f4eddf;color:#876832}.welcome{border:1px solid #dfe5d9;border-radius:15px;padding:24px;background:linear-gradient(120deg,#eaf0e8,#f8f5e9);display:flex;justify-content:space-between;gap:18px;align-items:center}.welcome p{color:#607066;font-size:13px;max-width:510px;margin:0}.welcome-mark{font:70px Georgia;color:#345844;opacity:.65}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:13px}.stat{padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}.stat b{display:block;font:24px Georgia;color:var(--green)}.stat span{font-size:10px;color:var(--muted)}.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:var(--paper);outline-color:var(--green);margin:8px 0 14px}.module{display:flex;gap:12px;align-items:flex-start}.module .symbol{flex:none}.module h3{margin:0 0 4px}.module .tag{margin-top:10px}.question{padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:13px;margin-top:14px}.question h3{font:23px Georgia;margin:12px 0}.choices{display:grid;gap:8px}.choices button{text-align:left;padding:12px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.choices button.selected{border-color:var(--green);background:var(--green2)}.progress{height:5px;border-radius:10px;background:#e8e7df;margin:12px 0 18px;overflow:hidden}.progress span{display:block;height:100%;width:25%;background:var(--green)}.result{background:#edf2eb;border-radius:10px;padding:16px;margin-top:14px}.bottom{display:none}.notice{border-left:3px solid var(--gold);padding:10px 13px;background:#f7f3e9;color:#746342;font-size:11px;margin-top:18px}.listrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.listrow b{font-size:13px}.listrow span{font-size:10px;color:var(--muted)}.footer{margin-top:45px;padding-top:18px;border-top:1px solid var(--line);font-size:10px;color:#8a938a}
+@media(max-width:760px){.top{height:60px;padding:0 17px}.topnote{display:none}.layout{display:block;min-height:calc(100vh - 60px)}aside{display:none}.main{padding:22px 16px 90px}.grid{grid-template-columns:1fr 1fr}.welcome{padding:18px}.welcome-mark{font-size:45px}.bottom{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;background:#fffefa;border-top:1px solid var(--line);padding:7px 5px max(7px,env(safe-area-inset-bottom));z-index:8}.bottom button{border:0;background:none;color:#718075;font-size:9px;padding:5px 2px}.bottom button b{display:block;font-size:18px;font-weight:400}.bottom button.active{color:var(--green);font-weight:800}.statrow{gap:7px}.stat{padding:10px}.stat b{font-size:20px}.sectionhead{align-items:flex-start;flex-direction:column}.hero{padding-top:18px}.footer{margin-top:30px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.welcome-mark{display:none}.hero h1{font-size:38px}}
+</style>
+</head>
+<body><div class="shell">
+<header class="top"><div class="brand"><div class="seal">明</div><div><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></div></div><div class="topnote">BẢN GIAO DIỆN DUYỆT · V0.2</div></header>
+<div class="layout"><aside>
+<div class="navlabel">KHÔNG GIAN CỦA BẠN</div>
+<button class="navbtn active" data-screen="home">⌂　Tổng quan</button>
+<button class="navbtn" data-screen="understand">◉　Thấu hiểu bản thân</button>
+<button class="navbtn" data-screen="library">▤　Thư viện tri thức</button>
+<button class="navbtn" data-screen="tools">⌘　Công cụ tính</button>
+<div class="navlabel">TRI THỨC PHƯƠNG ĐÔNG</div>
+<button class="navbtn" data-screen="modules">✧　Các mô-đun</button>
+<button class="navbtn" data-screen="profile">⚙　Hồ sơ & cài đặt</button>
+<div class="asidefoot">Bản thử nghiệm thiết kế.<br>Chưa phải sản phẩm phát hành.</div>
+</aside>
+<main class="main">
+<section id="home" class="screen active">
+<div class="hero"><div class="eyebrow">HIỂU MÌNH · HIỂU NGƯỜI · HIỂU ĐỜI</div><h1>Minh Triết<br><em>Phương Đông</em></h1><p class="lead">Một không gian kết nối tri thức phương Đông với tâm lý học, khoa học nhân cách, hành vi và triết học — để mỗi người hiểu rõ hơn về bản thân và những lựa chọn của mình.</p><div class="hero-actions"><button class="btn primary" data-go="understand">Bắt đầu tìm hiểu bản thân</button><button class="btn" data-go="library">Khám phá thư viện</button></div></div>
+<div class="welcome"><div><div class="eyebrow">HÀNH TRÌNH CỦA BẠN</div><h2 style="font:25px Georgia;margin:7px 0">Tri thức mở ra góc nhìn</h2><p>Không phán xét, không định mệnh hóa. Bắt đầu từ câu chuyện, hoàn cảnh và điều bạn thực sự muốn hiểu.</p></div><div class="welcome-mark">道</div></div>
+<div class="sectionhead"><div><div class="eyebrow">LỐI VÀO CHÍNH</div><h2>Bạn muốn tìm hiểu điều gì?</h2></div></div>
+<div class="grid">
+<article class="card module"><div class="symbol">知</div><div><h3>Hiểu mình</h3><p>Nhận diện giá trị, thói quen, cách phản ứng và mục tiêu.</p></div></article>
+<article class="card module"><div class="symbol">人</div><div><h3>Hiểu người</h3><p>Khám phá khác biệt cá nhân và cách giao tiếp.</p></div></article>
+<article class="card module"><div class="symbol">家</div><div><h3>Hiểu quan hệ</h3><p>Nhìn lại gia đình, kết nối và bối cảnh sống.</p></div></article>
+</div>
+<div class="sectionhead"><div><div class="eyebrow">ĐANG XÂY DỰNG</div><h2>Các hệ tri thức</h2></div><button class="btn" data-go="modules">Xem tất cả</button></div>
+<div class="grid">
+<article class="card"><div class="symbol">☯</div><h3>Tâm lý & nhân cách</h3><p>Khoa học về nhận thức, cảm xúc, hành vi và khác biệt cá nhân.</p><span class="tag ready">NỀN TẢNG NGHIÊN CỨU</span></article>
+<article class="card"><div class="symbol">易</div><h3>Dịch học & triết học</h3><p>Truyền thống tư tưởng, biểu tượng và cách diễn giải.</p><span class="tag dev">ĐANG CHUẨN HÓA</span></article>
+<article class="card"><div class="symbol">曆</div><h3>Lịch pháp & Can Chi</h3><p>Các phép tính có quy tắc, nguồn và ca kiểm thử.</p><span class="tag dev">ENGINE MỘT PHẦN</span></article>
+</div>
+<div class="notice">Minh Triết phân biệt rõ dữ kiện, phép tính, nghiên cứu thực nghiệm và diễn giải truyền thống. Không dùng một hệ thống đơn lẻ để kết luận bản chất hay số phận của bạn.</div>
+</section>
+<section id="understand" class="screen">
+<div class="eyebrow">HUMAN UNDERSTANDING CORE</div><h1>Thấu hiểu bản thân</h1><p class="lead">Một cuộc đối thoại từng bước. Bạn có thể bỏ qua câu hỏi và chỉ chia sẻ những gì mình thấy thoải mái.</p>
+<div class="card"><div class="eyebrow">TRƯỚC KHI BẮT ĐẦU</div><h3 style="font:22px Georgia;margin:8px 0">Điều gì đưa bạn đến đây?</h3><p class="muted" style="font-size:12px">Chọn một chủ đề để bắt đầu. Bản xem trước này chỉ mô phỏng trải nghiệm, không lưu câu trả lời.</p><div class="choices" id="goals"><button data-goal="Tôi muốn hiểu rõ tính cách và cách mình phản ứng.">Hiểu tính cách và phản ứng của mình</button><button data-goal="Tôi muốn nhìn lại công việc và định hướng.">Công việc và định hướng cuộc sống</button><button data-goal="Tôi muốn hiểu các mối quan hệ gia đình.">Gia đình và các mối quan hệ</button><button data-goal="Tôi muốn kết hợp tri thức truyền thống với tâm lý học.">Kết hợp tri thức phương Đông và tâm lý học</button></div></div>
+<div id="interviewDemo" class="question" hidden><div class="eyebrow">CÂU HỎI MỞ ĐẦU · 1/3</div><div class="progress"><span></span></div><h3>Bạn thường mong muốn điều gì nhất khi tìm cách thay đổi một vấn đề trong cuộc sống?</h3><div class="choices" id="answers"><button>Hiểu rõ nguyên nhân trước khi hành động</button><button>Tìm một hướng đi cụ thể và thực tế</button><button>Trao đổi với người mình tin tưởng</button><button>Tôi chưa xác định được</button></div><p class="tiny muted" id="answerNote">Chọn một câu trả lời để xem bước tiếp theo.</p><button class="btn primary" id="nextQuestion" disabled>Tiếp tục</button></div>
+<div class="notice">Bản này minh họa giao diện. Bộ phỏng vấn thật hiện có trong nhánh phát triển là một luồng riêng; chưa kết nối vào màn hình mẫu này.</div>
+</section>
+<section id="library" class="screen">
+<div class="eyebrow">KHO TRI THỨC CÓ NGUỒN</div><h1>Thư viện tri thức</h1><p class="lead">Mỗi lĩnh vực cần ghi rõ nguồn, trường phái, thời kỳ, trạng thái kiểm chứng và quyền sử dụng.</p>
+<input class="search" id="searchModules" placeholder="Tìm lĩnh vực tri thức..." aria-label="Tìm lĩnh vực">
+<div class="grid" id="libraryGrid">
+<article class="card"><div class="symbol">🧠</div><h3>Tâm lý học</h3><p>Nhận thức, cảm xúc, động lực và hành vi.</p><span class="tag ready">NỀN TẢNG</span></article>
+<article class="card"><div class="symbol">☯</div><h3>Khoa học nhân cách</h3><p>Mô hình nhân cách, phương pháp đo lường và giới hạn.</p><span class="tag ready">NGHIÊN CỨU</span></article>
+<article class="card"><div class="symbol">易</div><h3>Kinh Dịch</h3><p>Kinh văn, chú giải, các truyền thống diễn giải.</p><span class="tag dev">CẦN THẨM ĐỊNH</span></article>
+<article class="card"><div class="symbol">曆</div><h3>Lịch pháp</h3><p>Lịch âm dương, tiết khí và Can Chi.</p><span class="tag dev">ĐANG PHÁT TRIỂN</span></article>
+<article class="card"><div class="symbol">斗</div><h3>Tử Vi & Bát Tự</h3><p>Quy tắc lập bàn, trường phái và kiểm chứng.</p><span class="tag dev">ĐẶC TẢ</span></article>
+<article class="card"><div class="symbol">文</div><h3>Hán Nôm & văn bản cổ</h3><p>Nguyên bản, phiên âm, dịch nghĩa, dị bản.</p><span class="tag dev">ĐANG SƯU TẦM</span></article>
+<article class="card"><div class="symbol">數</div><h3>Thần số học</h3><p>Phân biệt hệ thống và quy tắc tính.</p><span class="tag dev">CHƯA NGHIỆM THU</span></article>
+<article class="card"><div class="symbol">佛</div><h3>Phật Số Học</h3><p>Phương pháp do dự án xây dựng, công khai công thức.</p><span class="tag dev">NGHIÊN CỨU</span></article>
+<article class="card"><div class="symbol">詩</div><h3>Bói Kiều</h3><p>Văn bản, ấn bản, số câu và quyền sử dụng.</p><span class="tag dev">CHỜ CORPUS</span></article>
+</div><div class="notice">Các thẻ là danh mục định hướng. Không có nghĩa toàn bộ nội dung hoặc bộ máy luận giải đã được hoàn thành.</div>
+</section>
+<section id="tools" class="screen">
+<div class="eyebrow">CÔNG CỤ TÍNH TOÁN</div><h1>Công cụ tri thức</h1><p class="lead">Công cụ phải công khai phương pháp, quy ước, nguồn và giới hạn của kết quả.</p>
+<div class="card"><div class="listrow"><div><b>Can Chi ngày và giờ</b><br><span>Engine một phần · Có mã trong nhánh phát triển</span></div><span class="tag dev">THỬ NGHIỆM</span></div>
+<div class="listrow"><div><b>Lịch âm Việt Nam</b><br><span>Đã có đặc tả · Chưa có engine</span></div><span class="tag dev">ĐANG XÂY</span></div>
+<div class="listrow"><div><b>24 tiết khí</b><br><span>Chưa có engine nghiệm thu</span></div><span class="tag">KẾ HOẠCH</span></div>
+<div class="listrow"><div><b>Bát Tự & Tử Vi</b><br><span>Chưa có bộ máy lập bàn hoàn chỉnh</span></div><span class="tag">KẾ HOẠCH</span></div></div>
+<div class="notice">Không hiển thị kết quả giả lập như kết quả tính toán thật. Các công cụ sẽ được mở khi vượt qua kiểm thử.</div>
+</section>
+<section id="modules" class="screen">
+<div class="eyebrow">BẢN ĐỒ MÔ-ĐUN</div><h1>Các mô-đun tri thức</h1><p class="lead">Xây theo từng mô-đun độc lập, nhưng kết nối qua cùng một chuẩn nguồn và luận giải.</p>
+<div class="grid">
+<article class="card"><div class="symbol">☯</div><h3>Tâm lý & nhân cách</h3><p>Nghiên cứu nền tảng và đối chiếu thực nghiệm.</p><span class="tag ready">ƯU TIÊN NỀN</span></article>
+<article class="card"><div class="symbol">曆</div><h3>Lịch pháp</h3><p>Lịch âm, tiết khí, Can Chi.</p><span class="tag dev">ĐANG TRIỂN KHAI</span></article>
+<article class="card"><div class="symbol">斗</div><h3>Bát Tự & Tử Vi</h3><p>Quy tắc, trường phái và đối chiếu.</p><span class="tag">CHƯA XÂY</span></article>
+<article class="card"><div class="symbol">風</div><h3>Phong thủy</h3><p>Loan đầu, Bát Trạch, Huyền Không.</p><span class="tag">CHƯA XÂY</span></article>
+<article class="card"><div class="symbol">數</div><h3>Các hệ số học</h3><p>Thần số học và phương pháp dự án.</p><span class="tag">NGHIÊN CỨU</span></article>
+<article class="card"><div class="symbol">詩</div><h3>Bói Kiều & bài Tây</h3><p>Corpus, quy tắc rút và diễn giải.</p><span class="tag">CHỜ KIỂM CHỨNG</span></article>
+</div>
+</section>
+<section id="profile" class="screen">
+<div class="eyebrow">QUYỀN RIÊNG TƯ</div><h1>Hồ sơ & cài đặt</h1><p class="lead">Bạn kiểm soát dữ liệu của mình. Không bắt buộc đăng nhập để dùng các công cụ cơ bản.</p>
+<div class="card"><div class="listrow"><div><b>Hồ sơ cá nhân</b><br><span>Lưu cục bộ khi bạn chủ động đồng ý</span></div><span class="tag dev">CHƯA HOÀN THIỆN</span></div><div class="listrow"><div><b>Xuất / nhập dữ liệu</b><br><span>Sao lưu dữ liệu dạng JSON</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Xóa dữ liệu</b><br><span>Quyền xem, sửa và xóa hồ sơ</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Chế độ ngoại tuyến</b><br><span>Đang hoàn thiện cache và đóng gói</span></div><span class="tag dev">THỬ NGHIỆM</span></div></div>
+<div class="notice">Đây là bản xem trước giao diện. Không nhập thông tin cá nhân thật vào bản này.</div>
+</section>
+<div class="footer">MINH TRIẾT PHƯƠNG ĐÔNG · BẢN GIAO DIỆN DUYỆT V0.2<br>Chưa phải bản phát hành · Không thu thập dữ liệu · Không thanh toán</div>
+</main></div>
+<nav class="bottom"><button class="active" data-screen="home"><b>⌂</b>Tổng quan</button><button data-screen="understand"><b>◉</b>Thấu hiểu</button><button data-screen="library"><b>▤</b>Tri thức</button><button data-screen="profile"><b>⚙</b>Cá nhân</button></nav>
+</div>
+<script>
+const screens=[...document.querySelectorAll('.screen')],nav=[...document.querySelectorAll('[data-screen]')];
+function go(id){screens.forEach(s=>s.classList.toggle('active',s.id===id));nav.forEach(b=>b.classList.toggle('active',b.dataset.screen===id));window.scrollTo({top:0,behavior:'smooth'})}
+nav.forEach(b=>b.addEventListener('click',()=>go(b.dataset.screen)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+document.querySelectorAll('[data-goal]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-goal]').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');document.querySelector('#interviewDemo').hidden=false;document.querySelector('#interviewDemo').scrollIntoView({behavior:'smooth',block:'start'})}));
+let chosen='';document.querySelectorAll('#answers button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#answers button').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');chosen=b.textContent;document.querySelector('#nextQuestion').disabled=false}));
+document.querySelector('#nextQuestion').addEventListener('click',()=>{document.querySelector('#interviewDemo').innerHTML='<div class="eyebrow">BẢN XEM TRƯỚC</div><h3 style="font:24px Georgia">Cảm ơn bạn đã chia sẻ.</h3><p class="muted">Trong ứng dụng hoàn chỉnh, bước tiếp theo sẽ hỏi sâu hơn về hoàn cảnh và mục tiêu của bạn, sau đó mới đối chiếu các mô-đun có nguồn. Bản xem trước chưa tạo kết luận cá nhân.</p><div class="result">Câu trả lời mẫu: '+chosen+'</div><button class="btn" onclick="go(\'home\')">Về tổng quan</button>'});
+document.querySelector('#searchModules').addEventListener('input',e=>{const q=e.target.value.toLocaleLowerCase('vi');document.querySelectorAll('#libraryGrid .card').forEach(c=>c.hidden=!c.innerText.toLocaleLowerCase('vi').includes(q))});
+</script></body></html>
