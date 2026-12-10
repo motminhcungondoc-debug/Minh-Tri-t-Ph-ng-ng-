@@ -86,6 +86,7 @@ try {
         await page.locator('#lookupQuery').fill('𡗶');
         assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
         assert.ok(!(await page.locator('#lookupResults .entry .meta').innerText()).includes('/'));
+        await page.screenshot({ path: 'test-artifacts/mobile-390-lookup-nom.png', fullPage: true });
 
         // The library, calligraphy, timeline and reading modules are data-backed.
         await page.locator('.bottom button[data-screen="library"]').click();
@@ -139,6 +140,7 @@ try {
         await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
         await mainPage.waitForFunction(() => document.querySelector('#domainCount')?.textContent.includes('lĩnh vực'));
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
+        if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
         await mainPage.locator('#menuBtn').click();
         assert.ok((await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
@@ -150,6 +152,7 @@ try {
         await mainPage.locator('#canChiForm button[type="submit"]').click();
         assert.ok((await mainPage.locator('#canChiResult').innerText()).includes('Can Chi ngày'));
         await noHorizontalOverflow(mainPage, width, 'primary-app-calendar');
+        if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
           await mainPage.locator('#menuBtn').click();
           await mainPage.locator('#nav a[href="#thau-hieu"]').click();
@@ -157,6 +160,7 @@ try {
           await mainPage.locator('#startInterview').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
           assert.ok((await mainPage.locator('#interviewProgress').innerText()).includes('Câu hỏi'));
+          await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-interview.png', fullPage: true });
           await mainPage.locator('#skipQuestion').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
         }
