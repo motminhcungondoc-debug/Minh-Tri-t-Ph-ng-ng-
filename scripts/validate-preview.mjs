@@ -18,6 +18,12 @@ const icon192 = await readFile('preview-site/icons/icon-192.png');
 const icon512 = await readFile('preview-site/icons/icon-512.png');
 
 assert.match(html, /id="lookup"/, 'lookup screen missing');
+assert.match(html, /id="digitize"/, 'classical text digitization screen missing');
+assert.match(html, /id="classicalRecordForm"/, 'digitization form missing');
+assert.match(html, /localStorage\.getItem\(digitizeStorageKey/, 'local-first record storage missing');
+assert.match(html, /script==='nom'&&pinyin/, 'Nôm Pinyin guard missing');
+assert.match(html, /digitizeExport/, 'JSON export control missing');
+assert.match(html, /digitizeImportFile/, 'JSON import control missing');
 assert.ok(html.includes('id="calligraphy"') && html.includes('id="research"') && html.includes('id="reading"'), 'research screens missing');
 assert.ok(html.includes('id="soundToggle"'), 'sound control missing');
 assert.match(html, /data-dict="han"/, 'Han dictionary tab missing');
