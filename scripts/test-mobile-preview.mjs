@@ -45,6 +45,10 @@ try {
       page.on('pageerror', error => pageErrors.push(error.message));
       await page.goto(baseUrl, { waitUntil: 'networkidle' });
       await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'));
+      await page.waitForFunction(() => [...document.querySelectorAll('[data-status-for]')].length === 11 && [...document.querySelectorAll('[data-status-for]')].every(node => node.dataset.state === 'ready'));
+      assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
+      assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
+      assert.equal(await page.locator('[data-status-for]').count(), 11);
       assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
@@ -55,7 +59,7 @@ try {
           synthesis: getComputedStyle(document.querySelector('.glyph')).fontSynthesis,
           hanEntries: document.querySelector('#lookupStatus').textContent
         }));
-        assert.ok(han.glyphFont.includes('Noto Serif CJK SC'), 'Hán-Nôm font fallback is not applied.');
+        assert.ok(han.glyphFont.includes('Noto Serif CJK SC') && han.glyphFont.includes('Nom Na Tong') && han.glyphFont.includes('Han-Nom A') && han.glyphFont.includes('Han-Nom B'), 'Hán-Nôm font fallback chain is incomplete.');
         assert.ok(han.hanEntries.includes('mục chữ Hán mẫu'));
 
         for (const id of screens) {
