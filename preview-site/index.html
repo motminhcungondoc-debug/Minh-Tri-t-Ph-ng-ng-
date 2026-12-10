@@ -147,9 +147,9 @@ function renderLookup(){
  resultsEl.innerHTML=rows.map(e=>{
   const reading=dictMode==='han'?(e.han_viet||[]).join(' · ')+' / '+(e.pinyin||[]).join(' · '):(e.readings||[]).join(' · ');
   const meanings=(e.meanings||[]).join('; ');
-  const source=dictMode==='han'?'https://www.unicode.org/reports/tr38/':e.source_url;
+  const source=dictMode==='han'?'https://www.unicode.org/reports/tr38/':safeHref(e.source_url);
   const note=e.note||'';
-  return '<article class="entry"><div class="glyph">'+e.char+'</div><div><h3>'+e.char+'</h3><div class="meta">'+e.unicode+' · '+reading+'</div><p><b>Nghĩa:</b> '+meanings+'</p>'+(e.attestation?'<p><b>Dẫn chứng:</b> '+e.attestation+'</p>':'')+(e.han_origin?'<p><b>Liên hệ chữ Hán:</b> '+e.han_origin+'</p>':'')+(note?'<p>'+note+'</p>':'')+'<a href="'+source+'" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo ↗</a></div></article>';
+  return '<article class="entry"><div class="glyph">'+safeText(e.char)+'</div><div><h3>'+safeText(e.char)+'</h3><div class="meta">'+safeText(e.unicode)+' · '+safeText(reading)+'</div><p><b>Nghĩa:</b> '+safeText(meanings)+'</p>'+(e.attestation?'<p><b>Dẫn chứng:</b> '+safeText(e.attestation)+'</p>':'')+(e.han_origin?'<p><b>Liên hệ chữ Hán:</b> '+safeText(e.han_origin)+'</p>':'')+(note?'<p>'+safeText(note)+'</p>':'')+'<a href="'+safeText(source)+'" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo ↗</a></div></article>';
  }).join('');
 }
 document.querySelectorAll('[data-dict]').forEach(b=>b.addEventListener('click',()=>{dictMode=b.dataset.dict;renderLookup()}));
@@ -158,6 +158,10 @@ Promise.all([fetch('./data/han-dictionary.json').then(r=>{if(!r.ok)throw Error('
 
 let calligraphyData=null,traditionData=null,readingData=null;
 function safeText(v){return String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function safeHref(v){
+ try{const u=new URL(String(v??''),window.location.href);return ['http:','https:'].includes(u.protocol)?u.href:'https://www.unicode.org/reports/tr38/'}
+ catch{return 'https://www.unicode.org/reports/tr38/'}
+}
 Promise.all([
  fetch('./data/calligraphy-collection.json').then(r=>r.json()),
  fetch('./data/traditions-timeline.json').then(r=>r.json()),
