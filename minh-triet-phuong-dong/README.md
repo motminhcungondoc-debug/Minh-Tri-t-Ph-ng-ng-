@@ -86,3 +86,8 @@ node --test tests/human-understanding/adaptive-interview.test.cjs
 - Nguồn và phương pháp: `../docs/algorithms/CAN_CHI_DAY_HOUR_V0.1.md`.
 - Chỉ là engine ngày/giờ có giới hạn; không phải lá số Bát Tự hoàn chỉnh.
 - Service worker cache engine ngày/giờ để hỗ trợ mở lại khi offline sau lần tải đầu thành công.
+
+
+## Lộ trình engine
+
+Xem `../docs/ALGORITHM_ENGINEERING_ROADMAP.md` để biết tiêu chí nghiệm thu và thứ tự phát triển. Mỗi mô-đun chỉ được coi là hoàn tất khi có phương pháp, nguồn, code chạy được, test chuẩn độc lập và giới hạn rõ ràng.
