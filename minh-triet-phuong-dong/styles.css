@@ -21,3 +21,24 @@
 .source-item small{display:block;color:#7b673f;font-size:10px;margin-bottom:8px}
 .source-item a{font-size:11px;color:var(--green);font-weight:700}
 @media(max-width:760px){.library-controls,.domain-grid,.source-list{grid-template-columns:1fr}}
+
+/* Human Understanding Core — low-dependency interview UI */
+.interview-start,.interview-panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:14px}
+.consent-line{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink);margin:0 0 13px}
+.consent-line input{margin-top:4px;accent-color:var(--green)}
+.interview-start .btn{margin-top:8px}
+.interview-progress{font-size:11px;color:var(--muted);letter-spacing:.08em;margin-bottom:14px}
+.interview-question{background:#fbfaf6;border:1px solid var(--line);border-radius:10px;padding:18px}
+.interview-question h3{font:23px/1.3 Georgia,serif;margin:12px 0 16px}
+.interview-select,.interview-question textarea{width:100%;border:1px solid #cbd2c9;border-radius:8px;background:white;padding:12px;font:inherit;font-size:14px;color:var(--ink)}
+.interview-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.interview-options label{display:flex;gap:8px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:8px;background:white;font-size:13px}
+.interview-options input,.interview-scale input{accent-color:var(--green)}
+.interview-scale{display:flex;gap:10px;margin:14px 0}
+.interview-scale label{display:grid;place-items:center;gap:5px;min-width:38px}
+.interview-actions{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.interview-summary{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:14px}
+.interview-summary h3{font:24px Georgia,serif}
+.summary-answer{padding:12px 0;border-top:1px solid var(--line)}
+.summary-answer b{font-size:13px}.summary-answer p{font-size:13px;color:var(--muted);margin:5px 0 0}
+@media(max-width:760px){.interview-options{grid-template-columns:1fr}.interview-actions .btn{flex:1}}
