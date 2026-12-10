@@ -90,6 +90,9 @@ try {
         assert.ok((nomGlyph.available === 'true' && nomGlyph.text === '𡗶') || (nomGlyph.available === 'false' && nomGlyph.text === 'U+215F6'), `Unsupported Nôm glyph must show Unicode fallback, not tofu: ${JSON.stringify(nomGlyph)}`);
         if (nomGlyph.available === 'false') assert.ok(await page.locator('#lookupResults .font-fallback-note').isVisible());
         assert.ok(!(await page.locator('#lookupResults .entry .meta').innerText()).includes('/'));
+        await page.locator('#lookupQuery').fill('U+215F6');
+        assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
+        assert.ok((await page.locator('#lookupQueryCodepoints').innerText()).includes('U+215F6'));
         await page.screenshot({ path: 'test-artifacts/mobile-390-lookup-nom.png', fullPage: true });
 
         // The library, calligraphy, timeline and reading modules are data-backed.
