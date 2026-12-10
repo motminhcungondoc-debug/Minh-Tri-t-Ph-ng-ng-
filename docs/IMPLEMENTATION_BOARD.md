@@ -182,3 +182,16 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Chốt định hướng thiết bị: ưu tiên chạy cục bộ, không gửi dữ liệu cá nhân lên máy chủ mặc định; không cần App Store/Google Play.
 - PWA chưa đủ điều kiện cài đặt phát hành: chưa có HTTPS hosting, manifest còn thiếu icon chuẩn và chưa test trên Android thật.
 - APK cài trực tiếp là mục tiêu phân phối cá nhân; chưa tạo workflow build/phát hành cho tới khi các engine và test đạt.
+
+
+## 10/12/2026 — Chuẩn hóa tri thức và đặc tả sản phẩm v1.0.0
+Đã tạo trên nhánh `work/human-understanding-core`:
+- `docs/FOUNDATION_CHARTER_V1.0.md`: tuyên ngôn sản phẩm, người dùng mục tiêu, phạm vi, nguyên tắc và định nghĩa hoàn thành.
+- `docs/KNOWLEDGE_EVIDENCE_VALIDATION_STANDARD_V1.0.md`: chuẩn phân tầng tri thức, hồ sơ nguồn, quyền sử dụng, kiểm chứng thuật toán, tâm lý học và diễn giải truyền thống.
+- `docs/MODULE_SPECIFICATION_STANDARD_V1.0.md`: hồ sơ mô-đun thống nhất, adapter contract và cổng nghiệm thu.
+- `docs/PRODUCT_FUNCTIONAL_SPEC_V1.0.md`: chức năng sản phẩm, Android offline-first, quyền riêng tư và điều kiện APK cá nhân.
+- `docs/MODULE_ROLLOUT_PLAN_V1.0.md`: lộ trình theo phụ thuộc kỹ thuật, không đánh đồng danh mục với engine.
+- Mở rộng `data/catalog/knowledge-domains.json` từ 20 lên 27 lĩnh vực; giữ nguyên 20 mục cũ, thêm khoa học nhân cách, khoa học hành vi, tâm lý học nhận thức, triết học Đông-Tây, nhân học/xã hội học, thiên văn/lịch pháp và phương pháp nghiên cứu.
+- Các lĩnh vực mới ở trạng thái danh mục nghiên cứu, không phải engine đã nghiệm thu.
+- Cập nhật tài liệu HUMAN UNDERSTANDING CORE để viện dẫn các chuẩn v1.0.0.
+- Chưa merge main, chưa phát hành, chưa bật thanh toán, chưa dùng dịch vụ trả phí, chưa công khai repository.
