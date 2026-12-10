@@ -42,3 +42,7 @@
 .summary-answer{padding:12px 0;border-top:1px solid var(--line)}
 .summary-answer b{font-size:13px}.summary-answer p{font-size:13px;color:var(--muted);margin:5px 0 0}
 @media(max-width:760px){.interview-options{grid-template-columns:1fr}.interview-actions .btn{flex:1}}
+
+.preliminary-wait{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:14px}
+.preliminary-wait h3{font:23px Georgia,serif;margin:12px 0 8px}
+.preliminary-wait p{font-size:13px;color:var(--muted);margin-bottom:8px}
