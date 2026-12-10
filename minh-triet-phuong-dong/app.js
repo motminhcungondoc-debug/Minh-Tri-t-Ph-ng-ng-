@@ -70,3 +70,55 @@ async function loadKnowledgeLibrary(){
 loadKnowledgeLibrary();
 
 if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+
+function setupHumanUnderstandingInterview(){
+ const start=$('#startInterview'),panel=$('#interviewPanel'),mount=$('#questionMount'),progress=$('#interviewProgress'),summary=$('#interviewSummary');
+ if(!start||!window.HumanUnderstandingInterview)return;
+ let questionnaire=null,answers={},current=null,questionIndex=0;
+ const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ async function loadQuestionnaire(){
+  const response=await fetch('../data/questionnaires/intake-v1.json',{cache:'no-cache'});
+  if(!response.ok)throw new Error('Không tải được bộ câu hỏi.');
+  return response.json();
+ }
+ function answerControl(q){
+  if(q.type==='single_select')return '<select id="interviewAnswer" class="interview-select"><option value="">Chọn câu trả lời (có thể bỏ qua)</option>'+(q.options||[]).map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('')+'</select>';
+  if(q.type==='multi_select')return '<div class="interview-options">'+(q.options||[]).map((v,i)=>'<label><input type="checkbox" name="interviewMulti" value="'+esc(v)+'"><span>'+esc(v)+'</span></label>').join('')+'</div>';
+  if(q.type==='scale')return '<div class="interview-scale">'+Array.from({length:q.max-q.min+1},(_,i)=>q.min+i).map(v=>'<label><input type="radio" name="interviewScale" value="'+v+'"><span>'+v+'</span></label>').join('')+'</div><small class="muted">'+esc(q.labels?.[String(q.min)]||'')+' — '+esc(q.labels?.[String(q.max)]||'')+'</small>';
+  return '<textarea id="interviewAnswer" rows="3" maxlength="1200" placeholder="Chia sẻ trong phạm vi bạn thấy thoải mái..."></textarea>';
+ }
+ function render(q){
+  current=q;questionIndex++;
+  progress.textContent='Câu hỏi '+questionIndex+' · '+(questionnaire.stages.find(s=>s.id===q.stage)?.title||'Tìm hiểu');
+  mount.innerHTML='<article class="interview-question"><span class="pill green">'+esc(q.stage)+'</span><h3>'+esc(q.prompt)+'</h3>'+answerControl(q)+'</article>';
+  summary.innerHTML='';
+ }
+ function next(){
+  current=window.HumanUnderstandingInterview.getNextQuestion(questionnaire,answers,{sensitiveOptIn:$('#sensitiveOptIn').checked});
+  if(current)render(current);else showSummary();
+ }
+ function readAnswer(){
+  if(current.type==='multi_select')return Array.from(mount.querySelectorAll('input[name="interviewMulti"]:checked')).map(el=>el.value);
+  if(current.type==='scale')return mount.querySelector('input[name="interviewScale"]:checked')?.value ? Number(mount.querySelector('input[name="interviewScale"]:checked').value) : undefined;
+  const el=$('#interviewAnswer');return el?el.value.trim():undefined;
+ }
+ function showSummary(){
+  panel.hidden=false;mount.innerHTML='';progress.textContent='Đã hoàn thành phần tìm hiểu ban đầu';
+  const result=window.HumanUnderstandingInterview.buildIntakeSummary(questionnaire,answers);
+  summary.innerHTML='<article class="interview-summary"><h3>Tóm tắt câu trả lời của bạn</h3><p>'+result.answered_count+' câu đã trả lời. Chưa tạo kết luận về tính cách hoặc dự đoán.</p>'+(result.answers.length?result.answers.map(a=>'<div class="summary-answer"><b>'+esc(a.prompt)+'</b><p>'+esc(Array.isArray(a.answer)?a.answer.join(', '):a.answer)+'</p></div>').join(''):'<p class="muted">Bạn chưa cung cấp câu trả lời nào.</p>')+'<p class="tiny muted">'+esc(result.notice)+'</p><button id="restartInterview" class="btn outline" type="button">Bắt đầu lại</button></article>';
+  $('#restartInterview').onclick=()=>{answers={};questionIndex=0;summary.innerHTML='';next()};
+  $('#submitAnswer').hidden=true;$('#skipQuestion').hidden=true;
+ }
+ start.addEventListener('click',async()=>{
+  if(!$('#interviewConsent').checked){toast('Hãy xác nhận đồng ý xử lý câu trả lời trong phiên trước khi bắt đầu.');return}
+  start.disabled=true;start.textContent='Đang chuẩn bị...';
+  try{questionnaire=await loadQuestionnaire();answers={};questionIndex=0;panel.hidden=false;$('#submitAnswer').hidden=false;$('#skipQuestion').hidden=false;next();}
+  catch(error){toast('Chưa tải được bộ câu hỏi. Hãy chạy ứng dụng qua static server.');}
+  finally{start.disabled=false;start.textContent='Bắt đầu lại cuộc đối thoại'}
+ });
+ $('#submitAnswer').addEventListener('click',()=>{if(!current)return;const value=readAnswer();if(value!==undefined&&value!==''&&(!Array.isArray(value)||value.length))answers[current.id]=value;next()});
+ $('#skipQuestion').addEventListener('click',()=>{if(current)next()});
+}
+setupHumanUnderstandingInterview();
+
