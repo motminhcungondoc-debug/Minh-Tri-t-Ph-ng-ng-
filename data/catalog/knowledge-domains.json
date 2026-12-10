@@ -302,6 +302,106 @@
         "tổ hợp lá và giới hạn diễn giải"
       ],
       "status": "design_required"
+    },
+    {
+      "id": "HM-MT-021",
+      "slug": "khoa-hoc-nhan-cach",
+      "name": "Khoa học nhân cách",
+      "subdomains": [
+        "mô hình nhân cách và cấu trúc tính cách",
+        "khác biệt cá nhân",
+        "tính ổn định và thay đổi theo thời gian",
+        "đo lường và giới hạn suy luận",
+        "khác biệt văn hóa"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-022",
+      "slug": "khoa-hoc-hanh-vi",
+      "name": "Khoa học hành vi và ra quyết định",
+      "subdomains": [
+        "ra quyết định",
+        "thói quen và học tập",
+        "động lực",
+        "thiên kiến nhận thức",
+        "hành vi trong bối cảnh xã hội"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-023",
+      "slug": "tam-ly-nhan-thuc",
+      "name": "Tâm lý học nhận thức",
+      "subdomains": [
+        "chú ý",
+        "trí nhớ",
+        "ngôn ngữ",
+        "tư duy và giải quyết vấn đề",
+        "nhận thức xã hội",
+        "giới hạn đo lường"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-024",
+      "slug": "triet-hoc-dong-tay",
+      "name": "Triết học Đông – Tây",
+      "subdomains": [
+        "triết học cổ đại và hiện đại",
+        "triết học con người",
+        "triết học hiện sinh",
+        "đạo đức học",
+        "nhận thức luận",
+        "triết học thực hành"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-025",
+      "slug": "nhan-hoc-xa-hoi-hoc",
+      "name": "Nhân học và xã hội học",
+      "subdomains": [
+        "gia đình và quan hệ xã hội",
+        "văn hóa và cộng đồng",
+        "vai trò xã hội",
+        "bối cảnh kinh tế-xã hội",
+        "nghiên cứu định tính và định lượng"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-026",
+      "slug": "thien-van-lich-phap",
+      "name": "Thiên văn học và lịch pháp",
+      "subdomains": [
+        "cơ học thiên thể cơ bản",
+        "điểm sóc và pha Mặt Trăng",
+        "kinh độ biểu kiến Mặt Trời",
+        "24 tiết khí",
+        "múi giờ và thời gian",
+        "lịch Gregory và âm dương lịch"
+      ],
+      "status": "research_and_calculation_foundation"
+    },
+    {
+      "id": "HM-MT-027",
+      "slug": "phuong-phap-nghien-cuu",
+      "name": "Phương pháp nghiên cứu và thống kê",
+      "subdomains": [
+        "thiết kế nghiên cứu",
+        "định lượng và định tính",
+        "thống kê mô tả và suy luận",
+        "độ tin cậy và độ giá trị",
+        "tái lập và sai lệch",
+        "đạo đức nghiên cứu"
+      ],
+      "status": "research_catalogue_only"
     }
-  ]
+  ],
+  "catalogue_policy": {
+    "note": "Danh mục là bản đồ lĩnh vực, không phải danh sách mô-đun đã nghiệm thu. Trạng thái research_catalogue_only không được phát claim cá nhân hóa.",
+    "added_in": "Knowledge normalization v1.0.0",
+    "date": "2026-12-10"
+  }
 }
