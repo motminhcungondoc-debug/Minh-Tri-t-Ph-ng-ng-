@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhtriet.local/schemas/human-context-profile.schema.json",
+  "title": "Human Context Profile",
+  "description": "Minimal, user-controlled self-reported context. Do not place real user records in the repository.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "created_at",
+    "consent",
+    "purpose"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Random local identifier; never use a national ID or account number."
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "consent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "conversation",
+        "profile_storage"
+      ],
+      "properties": {
+        "conversation": {
+          "type": "boolean"
+        },
+        "profile_storage": {
+          "type": "boolean"
+        },
+        "sensitive_topics": {
+          "type": "boolean",
+          "default": false
+        },
+        "external_processing": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "purpose": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "self_reflection",
+          "work",
+          "relationships",
+          "family",
+          "traditional_study",
+          "personal_growth"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "preferred_domains": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "self_reported_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "personality_reflection": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "decision_style": {
+              "type": "string"
+            },
+            "communication_preference": {
+              "type": "string"
+            },
+            "stress_response": {
+              "type": "string"
+            },
+            "self_identified_strengths": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "self_identified_challenges": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "work": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "current_status": {
+              "type": "string",
+              "enum": [
+                "employed",
+                "self_employed",
+                "studying",
+                "between_work",
+                "retired",
+                "prefer_not_to_say",
+                "other"
+              ]
+            },
+            "role_summary": {
+              "type": "string"
+            },
+            "satisfaction_self_rating": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "current_pressure": {
+              "type": "string"
+            },
+            "goal": {
+              "type": "string"
+            }
+          }
+        },
+        "stability": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "stability_self_rating": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "main_uncertainty": {
+              "type": "string"
+            },
+            "support_resources": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "family_relationships": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "responsibilities": {
+              "type": "string"
+            },
+            "support_experience": {
+              "type": "string"
+            },
+            "relationship_goal": {
+              "type": "string"
+            },
+            "preferred_boundaries": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "answer_provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "source",
+          "recorded_at"
+        ],
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "source": {
+            "const": "user_self_report"
+          },
+          "recorded_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "user_confirmed": {
+            "type": "boolean",
+            "default": true
+          }
+        }
+      }
+    },
+    "retention": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "user_requested_deletion": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    }
+  }
+}
