@@ -31,7 +31,8 @@
       "note": "Chữ Hán; không phải chữ Nôm.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "地",
@@ -51,7 +52,8 @@
       "note": "Chữ Hán; nghĩa tùy văn cảnh.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "玄",
@@ -71,7 +73,8 @@
       "note": "Trong cụm 天地玄黃 thuộc Thiên Tự Văn.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "黃",
@@ -91,7 +94,8 @@
       "note": "Dạng phồn thể; giản thể là 黄.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "人",
@@ -111,7 +115,8 @@
       "note": "Chữ Hán.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "山",
@@ -131,7 +136,8 @@
       "note": "Chữ Hán.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "水",
@@ -151,7 +157,8 @@
       "note": "Chữ Hán.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "道",
@@ -172,7 +179,8 @@
       "note": "Không đồng nhất mọi nghĩa của 道 với riêng Đạo giáo.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "明",
@@ -192,7 +200,8 @@
       "note": "Chữ Hán.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "心",
@@ -212,7 +221,8 @@
       "note": "Trong văn cổ có thể chỉ tim, lòng hoặc tâm trí.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "佛",
@@ -231,7 +241,8 @@
       "note": "Nghĩa tôn giáo; cần đọc theo văn cảnh và truyền thống.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     },
     {
       "char": "經",
@@ -252,7 +263,8 @@
       "note": "Dạng phồn thể; giản thể là 经.",
       "source_ids": [
         "unihan"
-      ]
+      ],
+      "script": "han"
     }
   ]
 }
