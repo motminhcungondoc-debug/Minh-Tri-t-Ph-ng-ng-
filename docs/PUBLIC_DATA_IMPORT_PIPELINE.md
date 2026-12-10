@@ -39,3 +39,7 @@ Tạo kho tư liệu có thể kiểm tra nguồn gốc, phiên bản và quyề
 - CBETA Copyright: https://cbeta.org/copyright
 - Chinese Text Project FAQ: https://ctext.org/faq
 - Nghiên cứu Bói Kiều như một nét văn hóa (tài liệu tham khảo): https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/2/929/UserFiles/52934427-5447-4375-80a2-0241fac5bf6f-39c5634b-85a4-41a7-b8fc-cf25aa6eccfd.pdf
+
+
+## Bổ sung: corpus Truyện Kiều có đánh số câu
+Trang Wikisource “Truyện Kiều” mô tả văn bản là bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú; phần văn bản đánh số đến câu 3.254. Trang đánh dấu tác phẩm thuộc phạm vi công cộng và ghi nội dung Wikisource theo CC BY-SA. Hồ sơ đã lưu riêng tại `data/texts/truyen-kieu-chiem-van-thi/metadata.json`. Đây là ứng viên corpus cho Bói Kiều, chưa phải dữ liệu toàn văn đã nhập. Phải giữ riêng với ấn bản Trương Vĩnh Ký 1911.
