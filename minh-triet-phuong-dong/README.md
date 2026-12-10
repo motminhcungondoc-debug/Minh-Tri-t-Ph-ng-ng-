@@ -62,6 +62,8 @@ Mọi danh mục và giá cần chuyển sang cấu hình/dữ liệu quản tr�
 - Dữ liệu câu trả lời chỉ nằm trong bộ nhớ trang hiện tại; chưa lưu vào tài khoản, chưa gửi máy chủ và sẽ mất khi tải lại trang.
 - Bộ câu hỏi: `../data/questionnaires/intake-v1.json`.
 - Bộ điều phối câu hỏi: `../src/human-understanding/adaptive-interview.js`.
+- Bộ điều phối nhận định sơ bộ và câu hỏi xác minh: `../src/human-understanding/preliminary-report.js`.
+- Nếu chưa có kết quả mô-đun có nguồn và phiên bản, ứng dụng hiển thị trạng thái chờ thay vì tự tạo nhận định.
 
 Để chạy thử từ thư mục gốc repository:
 
