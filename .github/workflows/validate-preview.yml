@@ -1,0 +1,23 @@
+name: Validate preview PWA
+on:
+  push:
+    branches:
+      - feature/han-nom-research-library-v0.1
+    paths:
+      - 'preview-site/**'
+      - 'scripts/validate-preview.mjs'
+      - '.github/workflows/validate-preview.yml'
+  pull_request:
+    paths:
+      - 'preview-site/**'
+      - 'scripts/validate-preview.mjs'
+      - '.github/workflows/validate-preview.yml'
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validate-preview.mjs
