@@ -90,9 +90,13 @@ try {
         await page.locator('#lookupQuery').fill('𡗶');
         assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
         assert.ok((await page.locator('#lookupQueryCodepoints').innerText()).includes('U+215F6'));
+        const nomFonts = await page.evaluate(() => ({
+          hanaMinB: document.fonts.check('48px "HanaMin B Subset"', '𡗶'),
+          hanaMinA: document.fonts.check('48px "HanaMin A Subset"', '天')
+        }));
+        assert.deepEqual(nomFonts, { hanaMinB: true, hanaMinA: true }, `Local Hanazono font subsets did not load: ${JSON.stringify(nomFonts)}`);
         const nomGlyph = await page.locator('#lookupResults .glyph').evaluate(el => ({ text: el.textContent.trim(), available: el.dataset.glyphAvailable }));
-        assert.ok((nomGlyph.available === 'true' && nomGlyph.text === '𡗶') || (nomGlyph.available === 'false' && nomGlyph.text === 'U+215F6'), `Unsupported Nôm glyph must show Unicode fallback, not tofu: ${JSON.stringify(nomGlyph)}`);
-        if (nomGlyph.available === 'false') assert.ok(await page.locator('#lookupResults .font-fallback-note').isVisible());
+        assert.deepEqual(nomGlyph, { text: '𡗶', available: 'true' }, `HanaMin subset must render Nôm U+215F6 directly: ${JSON.stringify(nomGlyph)}`);
         assert.ok(!(await page.locator('#lookupResults .entry .meta').innerText()).includes('/'));
         await page.locator('#lookupQuery').fill('U+215F6');
         assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
