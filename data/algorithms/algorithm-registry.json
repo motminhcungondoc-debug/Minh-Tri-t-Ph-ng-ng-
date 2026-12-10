@@ -56,12 +56,28 @@
         "leap_month",
         "solar_term"
       ],
-      "status": "planned",
+      "status": "specified",
       "tests_required": [
         "leap month",
         "Tet boundary",
         "timezone offset"
-      ]
+      ],
+      "method_version": "0.1.0-spec",
+      "scope": [
+        "Vietnamese modern lunisolar calendar UTC+7",
+        "new moon local civil day",
+        "principal solar terms",
+        "month 11 winter solstice anchor",
+        "leap month detection"
+      ],
+      "excluded": [
+        "historical official calendar before timezone policy review",
+        "Chinese UTC+8 calendar",
+        "true solar time",
+        "astrological interpretation"
+      ],
+      "specification_ref": "docs/algorithms/VIETNAMESE_LUNAR_CALENDAR_V0.1_SPEC.md",
+      "validation_status": "specification_written_engine_not_implemented"
     },
     {
       "id": "ALG-BAT-TRACH-001",
