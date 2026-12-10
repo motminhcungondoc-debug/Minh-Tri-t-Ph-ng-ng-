@@ -175,3 +175,10 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Tệp test Node.js có 8 nhóm kiểm thử; chưa chạy `node --test` trong môi trường Node của repository. Không ghi nhận là Node CI đã đạt.
 - Source register hiện có 26 nguồn.
 - Engine vẫn chỉ là phần ngày/giờ; chưa được dùng để lập lá số Bát Tự hoàn chỉnh.
+
+
+## 10/12/2026 — Đợt 10: lộ trình nghiệm thu toàn bộ engine
+- Đã lập `docs/ALGORITHM_ENGINEERING_ROADMAP.md`: tiêu chí nghiệm thu, thứ tự phụ thuộc lịch pháp, từng nhóm engine và chuẩn kết nối Human Understanding Core.
+- Chốt định hướng thiết bị: ưu tiên chạy cục bộ, không gửi dữ liệu cá nhân lên máy chủ mặc định; không cần App Store/Google Play.
+- PWA chưa đủ điều kiện cài đặt phát hành: chưa có HTTPS hosting, manifest còn thiếu icon chuẩn và chưa test trên Android thật.
+- APK cài trực tiếp là mục tiêu phân phối cá nhân; chưa tạo workflow build/phát hành cho tới khi các engine và test đạt.
