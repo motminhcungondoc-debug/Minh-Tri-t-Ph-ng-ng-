@@ -45,7 +45,7 @@ try {
       page.on('pageerror', error => pageErrors.push(error.message));
       await page.goto(baseUrl, { waitUntil: 'networkidle' });
       await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'));
-      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.3');
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
 
@@ -121,6 +121,16 @@ try {
         await page.locator('.bottom button[data-screen="profile"]').click();
         assert.ok((await page.locator('#connectionStatus').innerText()).includes('kết nối mạng'));
         assert.equal(await page.locator('#installApp').isVisible(), false);
+
+        // Verify the PWA can reopen its cached shell and dictionary data offline.
+        await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+        await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller), { timeout: 15000 });
+        await context.setOffline(true);
+        await page.reload({ waitUntil: 'domcontentloaded' });
+        await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'), { timeout: 10000 });
+        await page.locator('.bottom button[data-screen="lookup"]').click();
+        assert.ok((await page.locator('#lookupResults').innerText()).includes('天'));
+        await context.setOffline(false);
         assert.deepEqual(pageErrors, [], `Browser JavaScript errors: ${pageErrors.join('; ')}`);
       } else {
         await page.screenshot({ path: `test-artifacts/mobile-${width}-home.png`, fullPage: true });
