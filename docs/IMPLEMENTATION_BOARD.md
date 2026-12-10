@@ -195,3 +195,12 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Các lĩnh vực mới ở trạng thái danh mục nghiên cứu, không phải engine đã nghiệm thu.
 - Cập nhật tài liệu HUMAN UNDERSTANDING CORE để viện dẫn các chuẩn v1.0.0.
 - Chưa merge main, chưa phát hành, chưa bật thanh toán, chưa dùng dịch vụ trả phí, chưa công khai repository.
+
+
+## 10/12/2026 — M01: đặc tả lịch âm dương Việt Nam
+- Đã tạo `docs/algorithms/VIETNAMESE_LUNAR_CALENDAR_V0.1_SPEC.md`.
+- Chốt phạm vi đầu tiên: lịch âm dương Việt Nam hiện đại, UTC+7, giai đoạn mục tiêu 1900–2100; lịch lịch sử cần profile riêng do thay đổi múi giờ.
+- Ghi quy tắc sóc, trung khí, tháng 11 chứa Đông chí và xác định tháng nhuận; tách khỏi diễn giải Bát Tự/Tử Vi.
+- Bổ sung Hồ Ngọc Đức, USNO Explanatory Supplement và NASA GSFC ΔT vào source register; quyền sử dụng code/dữ liệu vẫn phải rà soát riêng.
+- Registry ALG-LUNAR-001 chuyển từ planned sang specified; engine CHƯA được viết hoặc nghiệm thu.
+- Cổng tiếp theo: triển khai clean-room, tạo golden test vectors, kiểm tra toàn bộ ngày và đối chiếu độc lập.
