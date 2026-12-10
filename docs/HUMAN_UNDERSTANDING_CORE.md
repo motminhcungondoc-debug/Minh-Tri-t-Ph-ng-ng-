@@ -114,16 +114,19 @@ Không gán nghiệp, tiền kiếp hoặc phẩm chất đạo đức như sự
 ## 10. Trạng thái triển khai
 
 Đã tạo trong nhánh công việc:
+- giao diện intake PWA hỏi từng câu, cho phép bỏ qua và opt-in câu hỏi nhạy cảm;
+- bộ điều phối thích ứng với câu hỏi phụ theo câu trả lời;
+- kế hoạch kiểm thử và 9 kiểm tra hành vi trực tiếp đã đạt;
+- tiêu chuẩn tích hợp tâm lý học/nhân cách học/triết học và danh mục thang đo ứng viên;
 - tài liệu kiến trúc này;
 - JSON Schema cho hồ sơ bối cảnh;
 - bộ câu hỏi intake phiên bản đầu;
 - schema cho sổ nhận định và bằng chứng.
 
 Chưa triển khai:
-- giao diện phỏng vấn thích ứng;
 - lưu hồ sơ người dùng;
 - các domain adapter chạy thật;
-- báo cáo luận giải tự động;
+- báo cáo luận giải tự động có đối chiếu bằng chứng và xác minh với người dùng;
 - xác thực bảo mật, xóa/xuất dữ liệu và kiểm thử trên Android.
 
 Không được đánh dấu hoàn thành sản phẩm trước khi các mục trên có mã chạy được và kiểm thử.
