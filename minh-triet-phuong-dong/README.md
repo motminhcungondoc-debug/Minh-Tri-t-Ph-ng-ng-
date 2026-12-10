@@ -78,3 +78,11 @@ Chưa nghiệm thu trên Android thật. Bộ test tự động được đặt 
 ```bash
 node --test tests/human-understanding/adaptive-interview.test.cjs
 ```
+
+
+## Engine Can Chi ngày/giờ v0.1.0
+- Có công cụ thử tính Can Chi ngày và giờ tại mục **Công cụ Can Chi**.
+- Engine chạy cục bộ trong trình duyệt, không gửi ngày sinh lên máy chủ.
+- Nguồn và phương pháp: `../docs/algorithms/CAN_CHI_DAY_HOUR_V0.1.md`.
+- Chỉ là engine ngày/giờ có giới hạn; không phải lá số Bát Tự hoàn chỉnh.
+- Service worker cache engine ngày/giờ để hỗ trợ mở lại khi offline sau lần tải đầu thành công.
