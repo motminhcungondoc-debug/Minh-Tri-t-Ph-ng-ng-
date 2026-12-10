@@ -1,0 +1,258 @@
+{
+  "schema_version": "0.1.0",
+  "collection_id": "HAN-LOOKUP",
+  "title": "Bộ tra chữ Hán – dữ liệu mẫu biên tập",
+  "status": "sample_dataset_not_exhaustive",
+  "source_policy": "Âm Quan thoại và thuộc tính chữ cần đối chiếu Unihan; nghĩa tiếng Việt là bản diễn giải biên tập, không thay từ điển học thuật.",
+  "sources": [
+    {
+      "id": "unihan",
+      "name": "Unicode Unihan Database / UAX #38",
+      "url": "https://www.unicode.org/reports/tr38/",
+      "use": "Thuộc tính chữ CJK, âm đọc và dữ liệu chuẩn hóa; cần ghi phiên bản UCD."
+    }
+  ],
+  "entries": [
+    {
+      "char": "天",
+      "unicode": "U+5929",
+      "pinyin": [
+        "tiān"
+      ],
+      "han_viet": [
+        "thiên"
+      ],
+      "meanings": [
+        "trời",
+        "thiên nhiên; phần thuộc trời"
+      ],
+      "radical": "大",
+      "strokes": 4,
+      "note": "Chữ Hán; không phải chữ Nôm.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "地",
+      "unicode": "U+5730",
+      "pinyin": [
+        "dì"
+      ],
+      "han_viet": [
+        "địa"
+      ],
+      "meanings": [
+        "đất",
+        "mặt đất; địa vực"
+      ],
+      "radical": "土",
+      "strokes": 6,
+      "note": "Chữ Hán; nghĩa tùy văn cảnh.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "玄",
+      "unicode": "U+7384",
+      "pinyin": [
+        "xuán"
+      ],
+      "han_viet": [
+        "huyền"
+      ],
+      "meanings": [
+        "đen sẫm",
+        "sâu xa; huyền diệu"
+      ],
+      "radical": "玄",
+      "strokes": 5,
+      "note": "Trong cụm 天地玄黃 thuộc Thiên Tự Văn.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "黃",
+      "unicode": "U+9EC4",
+      "pinyin": [
+        "huáng"
+      ],
+      "han_viet": [
+        "hoàng"
+      ],
+      "meanings": [
+        "màu vàng",
+        "màu vàng đất"
+      ],
+      "radical": "黃",
+      "strokes": 12,
+      "note": "Dạng phồn thể; giản thể là 黄.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "人",
+      "unicode": "U+4EBA",
+      "pinyin": [
+        "rén"
+      ],
+      "han_viet": [
+        "nhân"
+      ],
+      "meanings": [
+        "người",
+        "con người; nhân loại"
+      ],
+      "radical": "人",
+      "strokes": 2,
+      "note": "Chữ Hán.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "山",
+      "unicode": "U+5C71",
+      "pinyin": [
+        "shān"
+      ],
+      "han_viet": [
+        "sơn"
+      ],
+      "meanings": [
+        "núi",
+        "núi non"
+      ],
+      "radical": "山",
+      "strokes": 3,
+      "note": "Chữ Hán.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "水",
+      "unicode": "U+6C34",
+      "pinyin": [
+        "shuǐ"
+      ],
+      "han_viet": [
+        "thủy"
+      ],
+      "meanings": [
+        "nước",
+        "sông nước; chất lỏng"
+      ],
+      "radical": "水",
+      "strokes": 4,
+      "note": "Chữ Hán.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "道",
+      "unicode": "U+9053",
+      "pinyin": [
+        "dào"
+      ],
+      "han_viet": [
+        "đạo"
+      ],
+      "meanings": [
+        "đường đi",
+        "đạo; con đường/phương pháp",
+        "học thuyết hoặc nguyên lý tùy văn cảnh"
+      ],
+      "radical": "辵",
+      "strokes": 12,
+      "note": "Không đồng nhất mọi nghĩa của 道 với riêng Đạo giáo.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "明",
+      "unicode": "U+660E",
+      "pinyin": [
+        "míng"
+      ],
+      "han_viet": [
+        "minh"
+      ],
+      "meanings": [
+        "sáng",
+        "rõ ràng; hiểu biết"
+      ],
+      "radical": "日",
+      "strokes": 8,
+      "note": "Chữ Hán.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "心",
+      "unicode": "U+5FC3",
+      "pinyin": [
+        "xīn"
+      ],
+      "han_viet": [
+        "tâm"
+      ],
+      "meanings": [
+        "tim",
+        "lòng; tâm trí"
+      ],
+      "radical": "心",
+      "strokes": 4,
+      "note": "Trong văn cổ có thể chỉ tim, lòng hoặc tâm trí.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "佛",
+      "unicode": "U+4F5B",
+      "pinyin": [
+        "fó"
+      ],
+      "han_viet": [
+        "phật"
+      ],
+      "meanings": [
+        "Phật; bậc giác ngộ trong Phật giáo"
+      ],
+      "radical": "人",
+      "strokes": 7,
+      "note": "Nghĩa tôn giáo; cần đọc theo văn cảnh và truyền thống.",
+      "source_ids": [
+        "unihan"
+      ]
+    },
+    {
+      "char": "經",
+      "unicode": "U+7D93",
+      "pinyin": [
+        "jīng"
+      ],
+      "han_viet": [
+        "kinh"
+      ],
+      "meanings": [
+        "sợi dọc",
+        "kinh điển; sách kinh",
+        "trải qua; kinh qua tùy cấu trúc"
+      ],
+      "radical": "糸",
+      "strokes": 13,
+      "note": "Dạng phồn thể; giản thể là 经.",
+      "source_ids": [
+        "unihan"
+      ]
+    }
+  ]
+}
