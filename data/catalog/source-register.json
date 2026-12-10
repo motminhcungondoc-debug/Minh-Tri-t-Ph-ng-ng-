@@ -1,14 +1,149 @@
 {
-  "schema_version":"1.0.0",
-  "sources":[
-    {"id":"SRC-NLV-HN-001","name":"Thư viện Quốc gia Việt Nam — Kho tàng thư tịch cổ Hán Nôm","url":"https://hannom.nlv.gov.vn/","type":"national_library_catalogue","use":"Tra cứu tên sách, Hán tự, số quyển, ký hiệu và bản số hóa; kiểm tra quyền tái sử dụng riêng.","access_status":"public_catalogue"},
-    {"id":"SRC-NLV-LIST-001","name":"Danh mục Hán Nôm NLV — mục Thủy Lục và Tạp Tiếu","url":"https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=cl&cl=CL1&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----","type":"catalogue_search_result","use":"Có các mục Thủy lục chư khoa, Thủy lục toàn tập, Tạp tiếu chư khoa và Tạp tiếu công văn yếu tập.","access_status":"public_catalogue"},
-    {"id":"SRC-VASS-HANNOM-001","name":"Tạp chí Hán Nôm — nghiên cứu Thủy Lục Chư Khoa","url":"https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm","type":"scholarly_secondary_source","use":"Đầu mối nghiên cứu về bản sáu quyển/36 khoa và bối cảnh lịch sử; phải đối chiếu từng bản gốc.","access_status":"public_article"},
-    {"id":"SRC-DVN-HN-001","name":"Digitizing Việt Nam — Hán-Nôm Collection","url":"https://www.digitizingvietnam.com/vi/our-collections/han-nom-collection","type":"digital_collection","use":"Tìm bản scan, bản thảo, metadata và nguồn Hán Nôm; kiểm tra điều khoản quyền trước khi sao chép.","access_status":"public_catalogue"},
-    {"id":"SRC-DVN-HUB-001","name":"Digitizing Việt Nam — Hán-Nôm Research Hub","url":"https://www.digitizingvietnam.com/en/research/han-nom","type":"research_tools","use":"Công cụ tra cứu Hán Nôm, OCR, từ điển, chuyển đổi niên đại; OCR phải được người đọc kiểm tra.","access_status":"public_tools"},
-    {"id":"SRC-CBETA-001","name":"CBETA Electronic Buddhist Text Archive","url":"https://cbeta.org/en","type":"buddhist_text_corpus","use":"Nguồn tra cứu kinh điển Phật giáo Hán văn; quyền sử dụng dữ liệu số phải tuân theo licence của CBETA và chủ sở hữu văn bản.","access_status":"public_with_terms"},
-    {"id":"SRC-CBETA-RIGHTS-001","name":"CBETA Copyright and Terms","url":"https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php","type":"rights_policy","use":"Kiểm tra điều kiện dùng dữ liệu CBETA; không mặc định được phép tái phân phối thương mại.","access_status":"terms_apply"},
-    {"id":"SRC-SEPAY-001","name":"SePay Developer — Bank Webhooks and QR","url":"https://developer.sepay.vn/vi","type":"payment_provider_docs","use":"Tích hợp webhook xác minh giao dịch ngân hàng sau khi chủ dự án tự tạo tài khoản và cấp thông tin cấu hình.","access_status":"account_and_plan_required"},
-    {"id":"SRC-CF-WORKERS-001","name":"Cloudflare Workers Limits","url":"https://developers.cloudflare.com/workers/platform/limits/","type":"hosting_documentation","use":"Đánh giá hạn mức gói miễn phí trước triển khai; không hứa miễn phí vô hạn.","access_status":"public_docs"}
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "id": "SRC-NLV-HN-001",
+      "name": "Thư viện Quốc gia Việt Nam — Kho tàng thư tịch cổ Hán Nôm",
+      "url": "https://hannom.nlv.gov.vn/",
+      "type": "national_library_catalogue",
+      "use": "Tra cứu tên sách, Hán tự, số quyển, ký hiệu và bản số hóa; kiểm tra quyền tái sử dụng riêng.",
+      "access_status": "public_catalogue"
+    },
+    {
+      "id": "SRC-NLV-LIST-001",
+      "name": "Danh mục Hán Nôm NLV — mục Thủy Lục và Tạp Tiếu",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=cl&cl=CL1&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "type": "catalogue_search_result",
+      "use": "Có các mục Thủy lục chư khoa, Thủy lục toàn tập, Tạp tiếu chư khoa và Tạp tiếu công văn yếu tập.",
+      "access_status": "public_catalogue"
+    },
+    {
+      "id": "SRC-VASS-HANNOM-001",
+      "name": "Tạp chí Hán Nôm — nghiên cứu Thủy Lục Chư Khoa",
+      "url": "https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm",
+      "type": "scholarly_secondary_source",
+      "use": "Đầu mối nghiên cứu về bản sáu quyển/36 khoa và bối cảnh lịch sử; phải đối chiếu từng bản gốc.",
+      "access_status": "public_article"
+    },
+    {
+      "id": "SRC-DVN-HN-001",
+      "name": "Digitizing Việt Nam — Hán-Nôm Collection",
+      "url": "https://www.digitizingvietnam.com/vi/our-collections/han-nom-collection",
+      "type": "digital_collection",
+      "use": "Tìm bản scan, bản thảo, metadata và nguồn Hán Nôm; kiểm tra điều khoản quyền trước khi sao chép.",
+      "access_status": "public_catalogue"
+    },
+    {
+      "id": "SRC-DVN-HUB-001",
+      "name": "Digitizing Việt Nam — Hán-Nôm Research Hub",
+      "url": "https://www.digitizingvietnam.com/en/research/han-nom",
+      "type": "research_tools",
+      "use": "Công cụ tra cứu Hán Nôm, OCR, từ điển, chuyển đổi niên đại; OCR phải được người đọc kiểm tra.",
+      "access_status": "public_tools"
+    },
+    {
+      "id": "SRC-CBETA-001",
+      "name": "CBETA Electronic Buddhist Text Archive",
+      "url": "https://cbeta.org/en",
+      "type": "buddhist_text_corpus",
+      "use": "Nguồn tra cứu kinh điển Phật giáo Hán văn; quyền sử dụng dữ liệu số phải tuân theo licence của CBETA và chủ sở hữu văn bản.",
+      "access_status": "public_with_terms"
+    },
+    {
+      "id": "SRC-CBETA-RIGHTS-001",
+      "name": "CBETA Copyright and Terms",
+      "url": "https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php",
+      "type": "rights_policy",
+      "use": "Kiểm tra điều kiện dùng dữ liệu CBETA; không mặc định được phép tái phân phối thương mại.",
+      "access_status": "terms_apply"
+    },
+    {
+      "id": "SRC-SEPAY-001",
+      "name": "SePay Developer — Bank Webhooks and QR",
+      "url": "https://developer.sepay.vn/vi",
+      "type": "payment_provider_docs",
+      "use": "Tích hợp webhook xác minh giao dịch ngân hàng sau khi chủ dự án tự tạo tài khoản và cấp thông tin cấu hình.",
+      "access_status": "account_and_plan_required"
+    },
+    {
+      "id": "SRC-CF-WORKERS-001",
+      "name": "Cloudflare Workers Limits",
+      "url": "https://developers.cloudflare.com/workers/platform/limits/",
+      "type": "hosting_documentation",
+      "use": "Đánh giá hạn mức gói miễn phí trước triển khai; không hứa miễn phí vô hạn.",
+      "access_status": "public_docs"
+    },
+    {
+      "id": "SRC-WIKISOURCE-KIEU-1911",
+      "name": "Wikisource tiếng Việt — Truyện Kiều, bản Trương Vĩnh Ký 1911",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_(b%E1%BA%A3n_Tr%C6%B0%C6%A1ng_V%C4%A9nh_K%C3%BD_1911)",
+      "type": "primary_text_transcription",
+      "use": "Nguồn văn bản quốc ngữ và chú giải của ấn bản 1911; giữ nguyên phân biệt phần tác phẩm gốc, phần phiên âm/biên tập và đóng góp của Wikisource.",
+      "access_status": "public_domain_work_cc_by_sa_transcription",
+      "rights_note": "Trang ghi tác phẩm gốc và bản dịch/phiên âm thuộc phạm vi công cộng; nội dung trang Wikisource có giấy phép CC BY-SA. Khi tái sử dụng bản chép cần ghi công, giữ điều kiện chia sẻ tương tự; kiểm tra riêng quyền ảnh quét."
+    },
+    {
+      "id": "SRC-WIKISOURCE-KIEU-NOM",
+      "name": "Wikisource tiếng Việt — Truyện Kiều bản chữ Nôm",
+      "url": "https://vi.wikisource.org/wiki/金雲翹傳_(阮攸)",
+      "type": "primary_text_transcription",
+      "use": "Đầu mối văn bản chữ Nôm; phải đối chiếu ấn bản và lịch sử biên tập trước khi nhập làm bản chuẩn.",
+      "access_status": "public_domain_claim_rights_review",
+      "rights_note": "Tác phẩm Nguyễn Du thuộc phạm vi công cộng; bản chép, ảnh và dữ liệu biên tập phải được đánh giá riêng."
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-KIEU",
+      "name": "Vietnamese Nôm Preservation Foundation — Tale of Kieu",
+      "url": "https://www.nomfoundation.org/nom-project/Tale-of-Kieu?uiLang=vn",
+      "type": "digital_primary_source_project",
+      "use": "Nguồn nghiên cứu bản chữ Nôm và thông tin văn bản; dùng làm đầu mối đối chiếu, không sao chép hàng loạt trước khi xác minh quyền dữ liệu số.",
+      "access_status": "public_access_rights_unknown",
+      "rights_note": "Trang giới thiệu bộ sưu tập số nhưng chưa xác định giấy phép tái phân phối dữ liệu/ảnh."
+    },
+    {
+      "id": "SRC-NATIONAL-DIGITAL-CULTURE-KIEU",
+      "name": "Kho dữ liệu Văn hóa số Quốc gia — Truyện Kiều",
+      "url": "https://dt.gov.vn/data/truyen-kieu",
+      "type": "government_cultural_metadata",
+      "use": "Metadata về Truyện Kiều, bản Trương Vĩnh Ký tái bản 1911, tài liệu scan và thông tin quyền CC BY-SA.",
+      "access_status": "open_metadata_cc_by_sa_source_files_linked",
+      "rights_note": "Metadata ghi CC BY-SA; hồ sơ cho biết tài liệu hiện có là ảnh quét, chưa có toàn văn. Không suy ra quyền của mọi tệp đính kèm nếu chưa kiểm tra từng tệp."
+    },
+    {
+      "id": "SRC-CBETA-TERMS-2026",
+      "name": "CBETA Foundation — FAQ và Copyright",
+      "url": "https://cbeta.org/en/faq",
+      "type": "buddhist_corpus_rights_policy",
+      "use": "Tra cứu kinh điển Hán văn và điều kiện sử dụng từng tài liệu; lưu ý bản quyền tuyển tập, quyền của nhà xuất bản gốc và giới hạn in ấn.",
+      "access_status": "public_with_item_level_terms",
+      "rights_note": "FAQ nói quyền cấp cho một số tuyển tập chỉ bao phủ phân phối số; copyright page quy định điều kiện phi thương mại và CC BY-NC-SA 4.0 cho phần không có ngoại lệ. Không dùng cho phần thương mại nếu chưa có chấp thuận riêng."
+    },
+    {
+      "id": "SRC-CTEXT-FAQ",
+      "name": "Chinese Text Project — FAQ and Copyright",
+      "url": "https://ctext.org/faq",
+      "type": "classical_chinese_text_corpus",
+      "use": "Tra cứu văn bản cổ và nguồn tham khảo; không dùng để tải tự động hàng loạt hoặc tái xuất bản nội dung website.",
+      "access_status": "link_only_bulk_download_prohibited",
+      "rights_note": "Website và nội dung được bảo hộ; cấm automated bulk download, tái xuất bản cần xin phép; tình trạng public domain phải xác minh theo từng tác phẩm."
+    },
+    {
+      "id": "SRC-BOI-KIEU-RESEARCH",
+      "name": "Nghiên cứu Bói Kiều như một nét văn hóa",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/2/929/UserFiles/52934427-5447-4375-80a2-0241fac5bf6f-39c5634b-85a4-41a7-b8fc-cf25aa6eccfd-39c5634b-85a4-41a7-b8fc-cf25aa6eccfd.pdf",
+      "type": "secondary_research_reference",
+      "use": "Dẫn mối nghiên cứu về hiện tượng bói Kiều và tư liệu lịch sử; không sao chép chương sách vào ứng dụng.",
+      "access_status": "bibliographic_reference_only",
+      "rights_note": "Tài liệu nghiên cứu xuất bản hiện đại; chỉ lưu trích dẫn thư mục và liên kết, không tái bản toàn văn."
+    },
+    {
+      "id": "SRC-BOI-BAY-TAY-OPEN",
+      "name": "Nguồn mở về bói bài Tây — chưa xác minh",
+      "url": "",
+      "type": "research_gap",
+      "use": "Chưa xác định được một nguồn học thuật mở, có quyền tái sử dụng và mô tả quy tắc thống nhất. Cần lập hồ sơ riêng theo trường phái.",
+      "access_status": "not_verified_do_not_import",
+      "rights_note": "Không lấy nghĩa lá bài từ website thương mại rồi gắn nhãn truyền thống cổ; mọi bộ quy tắc phải có xuất xứ và phiên bản."
+    }
   ]
 }
