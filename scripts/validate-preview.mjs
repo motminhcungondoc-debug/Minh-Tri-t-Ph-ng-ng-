@@ -11,6 +11,8 @@ const ritual = JSON.parse(await readFile('preview-site/data/ritual-research.json
 const timeline = JSON.parse(await readFile('preview-site/data/traditions-timeline.json', 'utf8'));
 const reading = JSON.parse(await readFile('preview-site/data/reading-library.json', 'utf8'));
 const preferences = JSON.parse(await readFile('preview-site/data/app-preferences.json', 'utf8'));
+const dictionarySchema = JSON.parse(await readFile('preview-site/data/schemas/dictionary-entry.schema.json', 'utf8'));
+const textRecordSchema = JSON.parse(await readFile('preview-site/data/schemas/classical-text-record.schema.json', 'utf8'));
 const icon = await readFile('preview-site/icons/icon.svg', 'utf8');
 const icon192 = await readFile('preview-site/icons/icon-192.png');
 const icon512 = await readFile('preview-site/icons/icon-512.png');
@@ -28,6 +30,10 @@ assert.match(html, /\['http:','https:'\]\.includes\(u\.protocol\)/, 'dictionary 
 assert.match(html, /serviceWorker\.register\('\.\/sw\.js'\)/, 'service worker registration missing');
 assert.equal(han.collection_id, 'HAN-LOOKUP');
 assert.equal(nom.collection_id, 'HAN-NOM-LOOKUP');
+assert.equal(dictionarySchema.oneOf.length, 2, 'Hán and Nôm entry schemas must remain distinct');
+assert.ok(textRecordSchema.properties.witnesses && textRecordSchema.properties.transcription && textRecordSchema.properties.translation, 'classical text schema must preserve witness, transcription and translation layers');
+assert.ok(han.entries.every(e => e.script === 'han' && Array.isArray(e.source_ids) && e.source_ids.length), 'Hán entries need script label and provenance');
+assert.ok(nom.entries.every(e => e.script === 'nom' && !Object.hasOwn(e, 'pinyin') && Array.isArray(e.source_ids) && e.source_ids.length), 'Nôm entries must not carry invented Pinyin and need provenance');
 assert.ok(calligraphy.styles.some(s => s.id === 'kuangcao'));
 assert.ok(calligraphy.styles.some(s => s.id === 'xingshu'));
 assert.ok(ritual.editorial_stages.length >= 8);
