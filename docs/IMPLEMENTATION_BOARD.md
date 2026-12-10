@@ -76,3 +76,10 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Phát hiện quan trọng: CBETA có điều kiện phi thương mại/giấy phép theo từng văn bản; Chinese Text Project cấm tự động tải hàng loạt và tái xuất bản nếu chưa được phép. Không được đưa hai nguồn này vào kho nội dung thương mại bằng cách scrape.
 - Phân vai công việc trong phiên: nghiên cứu nguồn và quyền; quản trị dữ liệu/metadata; kỹ thuật nhập liệu; kiểm thử và nghiệm thu. Đây là các luồng kỹ năng do phiên này điều phối, chưa phải các Custom Agent Notion độc lập.
 - Chưa hoàn thành: tải và đối chiếu toàn văn Truyện Kiều với scan; kiểm kê dị bản; xin phép nguồn Hán Nôm/CBETA nếu cần dùng thương mại; xây corpus kinh điển đã kiểm quyền; xây engine Bói Kiều/Bói bài Tây.
+
+
+## 10/12/2026 — Đợt 2: xác định corpus Truyện Kiều cho Bói Kiều
+- Đã xác định thêm trang Wikisource “Truyện Kiều”, trang mô tả bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú; trang đánh số văn bản đến 3.254 câu và ghi tác phẩm gốc thuộc phạm vi công cộng, phần đóng góp trang theo CC BY-SA.
+- Đã bổ sung mã nguồn `SRC-WIKISOURCE-KIEU-CHIEM-VAN-THI`, hồ sơ tác phẩm `WORK-KIEU-CHIEM-VAN-THI` và tệp metadata riêng trong `data/texts/truyen-kieu-chiem-van-thi/metadata.json`.
+- Đã giữ tách biệt bản Chiêm Vân Thị với bản Trương Vĩnh Ký 1911; không gộp văn bản hoặc dị bản.
+- Chưa nhập toàn văn vào repository; cần lấy bản xuất chính thức/được phép, lưu revision, đối chiếu văn bản và kiểm thử đủ 3.254 câu trước khi dùng làm corpus Bói Kiều.
