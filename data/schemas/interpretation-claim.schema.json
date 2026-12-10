@@ -80,7 +80,8 @@
         "low",
         "moderate",
         "high_for_calculation_only"
-      ]
+      ],
+      "description": "Deprecated compatibility field. Do not use as a unified confidence score; prefer uncertainty_profile."
     },
     "user_feedback": {
       "enum": [
@@ -107,6 +108,53 @@
       "items": {
         "type": "string"
       }
+    },
+    "uncertainty_profile": {
+      "type": "object",
+      "description": "Keep distinct dimensions; never infer interpretive certainty from computational correctness.",
+      "properties": {
+        "computational_reproducibility": {
+          "enum": [
+            "not_applicable",
+            "not_tested",
+            "partial",
+            "verified"
+          ]
+        },
+        "source_quality": {
+          "enum": [
+            "unknown",
+            "low",
+            "moderate",
+            "high"
+          ]
+        },
+        "empirical_support": {
+          "enum": [
+            "not_applicable",
+            "none_established",
+            "limited",
+            "moderate",
+            "strong"
+          ]
+        },
+        "interpretation_scope": {
+          "enum": [
+            "none",
+            "descriptive_only",
+            "traditional_reflection",
+            "limited_personal_reflection"
+          ]
+        },
+        "context_completeness": {
+          "enum": [
+            "not_assessed",
+            "incomplete",
+            "adequate_for_scope"
+          ]
+        }
+      },
+      "additionalProperties": false
     }
   }
 }
