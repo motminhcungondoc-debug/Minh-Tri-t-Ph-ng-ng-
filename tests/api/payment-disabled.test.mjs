@@ -7,7 +7,7 @@ const orderId = "00000000-0000-4000-8000-000000000000";
 test("payment and order routes are disabled by default", async () => {
   const requests = [
     new Request("https://minh-triet.invalid/api/v1/orders", { method: "POST", body: "{}" }),
-    new Request(\`https://minh-triet.invalid/api/v1/orders/\${orderId}\`, { method: "GET" }),
+    new Request("https://minh-triet.invalid/api/v1/orders/" + orderId, { method: "GET" }),
     new Request("https://minh-triet.invalid/api/v1/payments/webhooks/sepay", { method: "POST", body: "{}" })
   ];
   for (const request of requests) {

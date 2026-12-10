@@ -25,4 +25,4 @@ jobs:
       - run: node scripts/validate-preview.mjs
       - run: node scripts/validate-content.mjs
       - name: Run core unit tests
-        run: node --test tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs
+        run: node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs
