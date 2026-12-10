@@ -25,7 +25,11 @@
       "han_origin": "天 (thiên) – thành tố ghi nghĩa theo từ điển",
       "attestation": "Ngọc âm, tờ 5b; Ức Trai, tờ 68b (dẫn chứng được liệt kê trong mục từ).",
       "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%B6&uiLang=vn",
-      "note": "Âm Nôm: trời. Không có Pinyin Quan thoại được gán."
+      "note": "Âm Nôm: trời. Không có Pinyin Quan thoại được gán.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
     },
     {
       "char": "𠊛",
@@ -39,7 +43,11 @@
       "han_origin": "Mục từ giải thích có liên hệ chữ 㝵 và bộ 人; xem nguyên mục nguồn để biết các phân tích.",
       "attestation": "Truyện Kiều, câu mở đầu, tờ 1a: “Trăm năm trong cõi người ta” (dẫn chứng trong mục từ).",
       "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%8A%9B&uiLang=en",
-      "note": "Có thể có biến thể và dị đọc theo nguồn; mẫu này chỉ ghi âm đọc được dẫn."
+      "note": "Có thể có biến thể và dị đọc theo nguồn; mẫu này chỉ ghi âm đọc được dẫn.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
     },
     {
       "char": "𡗋",
@@ -53,7 +61,11 @@
       "han_origin": "Mục từ ghi thành tố liên hệ 稟; xem nguồn để đối chiếu dị thể và nghĩa chuyển dụng.",
       "attestation": "Truyền kỳ và Truyện Kiều có dẫn chứng trong mục từ.",
       "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%8B&uiLang=vn",
-      "note": "Mục từ nguồn còn ghi một nghĩa chuyển dụng khác; cần đọc toàn bộ mục từ khi nghiên cứu."
+      "note": "Mục từ nguồn còn ghi một nghĩa chuyển dụng khác; cần đọc toàn bộ mục từ khi nghiên cứu.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
     },
     {
       "char": "𠓨",
@@ -67,7 +79,11 @@
       "han_origin": "Mục từ liên hệ chữ 入 (nhập); cần giữ nguyên ghi chú chuyển dụng của nguồn.",
       "attestation": "Có dẫn chứng trong Cổ Châu, Hồng Đức và Truyện Kiều ở mục từ.",
       "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%93%A8&uiLang=vn",
-      "note": "Không đồng nhất chữ Nôm này với mọi cách viết chữ vào trong các văn bản."
+      "note": "Không đồng nhất chữ Nôm này với mọi cách viết chữ vào trong các văn bản.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
     },
     {
       "char": "𥪝",
@@ -81,7 +97,11 @@
       "han_origin": "Mục từ ghi quan hệ với 龍/竜 và các cách phân tích khác; cần đối chiếu bản gốc.",
       "attestation": "Truyện Kiều, tờ 4a: “Tình trong như đã, mặt ngoài còn e” (dẫn chứng trong mục từ).",
       "source_url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A5%AA%9D&uiLang=en",
-      "note": "Có các dạng/biến thể được liệt kê ở cuối mục từ nguồn."
+      "note": "Có các dạng/biến thể được liệt kê ở cuối mục từ nguồn.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
     }
   ]
 }
