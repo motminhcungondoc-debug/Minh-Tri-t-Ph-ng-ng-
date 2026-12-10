@@ -153,6 +153,42 @@
       "use": "Ứng viên corpus văn bản Quốc ngữ 3.254 câu; trang nêu bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú. Phải giữ đúng định danh ấn bản và đối chiếu dị bản.",
       "access_status": "public_domain_work_cc_by_sa_transcription",
       "rights_note": "Trang ghi tác phẩm thuộc phạm vi công cộng và nội dung Wikisource phát hành theo CC BY-SA. Khi dùng bản chép cần ghi công Wikisource contributors, giữ điều kiện chia sẻ tương tự và kiểm tra riêng quyền ảnh."
+    },
+    {
+      "id": "SRC-IPIP-ORI-001",
+      "name": "International Personality Item Pool — official website and permission",
+      "url": "https://ipip.ori.org/; https://ipip.ori.org/newPermission.htm",
+      "type": "public_domain_personality_item_pool",
+      "use": "Candidate source for evaluating Big Five personality measures; inspect exact scale, scoring keys, source papers and suitability before use.",
+      "access_status": "public_domain_official_site",
+      "rights_note": "Official IPIP site states items, scales and inventories are public domain and may be used for commercial or non-commercial purposes. Public-domain status does not establish validity of a third-party implementation or a Vietnamese translation."
+    },
+    {
+      "id": "SRC-AERA-APA-NCME-TEST-STANDARDS-2014",
+      "name": "Standards for Educational and Psychological Testing — AERA, APA, NCME",
+      "url": "https://www.testingstandards.net/",
+      "type": "psychological_testing_standards",
+      "use": "Reference for validity, reliability, fairness, intended use, test selection, administration and interpretation.",
+      "access_status": "open_access_reference",
+      "rights_note": "Use as a standards reference; do not reproduce substantial text in the application."
+    },
+    {
+      "id": "SRC-APA-ETHICS-2017",
+      "name": "American Psychological Association — Ethical Principles and Code of Conduct",
+      "url": "https://www.apa.org/ethics/code",
+      "type": "professional_ethics_standard",
+      "use": "Reference for appropriate use of assessments, population suitability, limitations and informed consent.",
+      "access_status": "public_reference",
+      "rights_note": "Reference and summarize; do not present the project as an APA-accredited psychological service."
+    },
+    {
+      "id": "SRC-FINGERPRINT-META-2026",
+      "name": "Fingerprint Dermatoglyphics and Objectively Measured Physical Ability — systematic review and meta-analysis (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083354/",
+      "type": "systematic_review_meta_analysis",
+      "use": "Evidence boundary for claims that fingerprint patterns predict physical ability; not direct evidence about all personality claims.",
+      "access_status": "public_abstract_and_article",
+      "rights_note": "Cite the paper; do not overgeneralize its scope beyond objectively measured physical ability."
     }
   ]
 }
