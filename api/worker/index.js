@@ -205,6 +205,19 @@ async function sepayWebhook(request, env) {
   }
 
   const txId = String(payload.id);
+  const priorEvent = await env.DB.prepare(
+    "SELECT order_id FROM payment_events WHERE provider = 'sepay' AND provider_transaction_id = ? LIMIT 1"
+  ).bind(txId).first();
+  if (priorEvent) {
+    if (priorEvent.order_id === order.id) return json({ success: true });
+    await recordException(env, payload, "TRANSACTION_ID_ALREADY_USED_FOR_ANOTHER_ORDER", orderCode);
+    return json({ success: true });
+  }
+  if (order.status === "paid") {
+    await recordException(env, payload, "ORDER_ALREADY_PAID_ADDITIONAL_PAYMENT", orderCode);
+    return json({ success: true });
+  }
+
   const now = new Date().toISOString();
   await env.DB.batch([
     env.DB.prepare(
