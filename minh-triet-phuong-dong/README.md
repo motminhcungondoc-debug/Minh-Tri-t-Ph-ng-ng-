@@ -4,8 +4,10 @@ Bản khung giao diện thử nghiệm, ưu tiên nhẹ và responsive.
 
 ## Chạy thử
 
-- Mở `index.html` trực tiếp để xem giao diện cơ bản.
-- Để thử PWA/service worker, chạy static server trong thư mục này, ví dụ `python -m http.server 8000`, rồi mở `http://localhost:8000`.
+- Mở terminal tại thư mục gốc repository.
+- Chạy `python -m http.server 8000`.
+- Mở `http://localhost:8000/minh-triet-phuong-dong/` để xem ứng dụng.
+- Cách chạy từ thư mục gốc giúp ứng dụng đọc đúng dữ liệu chuẩn tại `data/catalog/` mà không phải tạo bản sao dữ liệu.
 - Không cần cài thư viện hoặc build tool.
 
 ## Đã có trong bản khung
@@ -41,3 +43,11 @@ Mẫu cấu hình nằm ở `data/payment-config.example.json`. Không commit th
 - `backups/`: hướng dẫn xuất/nhập và sao lưu.
 
 Mọi danh mục và giá cần chuyển sang cấu hình/dữ liệu quản trị, không hard-code khi đi vào giai đoạn sản phẩm thật.
+
+
+## Kho dữ liệu có nguồn
+
+- Thư viện tri thức nạp trực tiếp `../data/catalog/knowledge-domains.json`.
+- Danh mục nguồn nạp từ `../data/catalog/source-register.json`.
+- Ô tìm kiếm và bộ lọc hoạt động trên dữ liệu JSON chuẩn; không hard-code lại danh mục 20 lĩnh vực.
+- Nguồn có điều kiện quyền được hiển thị trạng thái để người dùng không hiểu nhầm là toàn văn được tự do sao chép.
