@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhtriet.local/schemas/knowledge-module.schema.json",
+  "title": "Knowledge Module Specification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "module_id",
+    "name",
+    "knowledge_type",
+    "scope",
+    "status",
+    "sources",
+    "limitations",
+    "acceptance_gates"
+  ],
+  "properties": {
+    "module_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "knowledge_type": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "empirical_research",
+          "professional_standard",
+          "primary_text",
+          "scholarly_secondary",
+          "historical_cultural",
+          "deterministic_method",
+          "traditional_school",
+          "project_defined",
+          "reflective"
+        ]
+      }
+    },
+    "domain_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "school_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "module_version": {
+      "type": "string"
+    },
+    "method_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "data_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "scope": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "out_of_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "type"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "sensitive": {
+            "type": "boolean"
+          },
+          "purpose": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "method": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rights_status": {
+      "enum": [
+        "not_reviewed",
+        "review_in_progress",
+        "cleared_for_local_use",
+        "cleared_for_redistribution",
+        "permission_required",
+        "restricted",
+        "unknown"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "uncertainty_profile": {
+      "type": "object",
+      "properties": {
+        "computational_reproducibility": {
+          "enum": [
+            "not_applicable",
+            "not_tested",
+            "partial",
+            "verified"
+          ]
+        },
+        "source_quality": {
+          "enum": [
+            "unknown",
+            "low",
+            "moderate",
+            "high"
+          ]
+        },
+        "empirical_support": {
+          "enum": [
+            "not_applicable",
+            "none_established",
+            "limited",
+            "moderate",
+            "strong"
+          ]
+        },
+        "interpretation_scope": {
+          "enum": [
+            "none",
+            "descriptive_only",
+            "traditional_reflection",
+            "limited_personal_reflection"
+          ]
+        },
+        "context_completeness": {
+          "enum": [
+            "not_assessed",
+            "incomplete",
+            "adequate_for_scope"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptance_gates": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "GATE_0_CATALOGUE",
+          "GATE_1_SOURCES",
+          "GATE_2_SPEC_AND_RIGHTS",
+          "GATE_3_IMPLEMENTED",
+          "GATE_4_TESTED",
+          "GATE_5_INDEPENDENT_REVIEW",
+          "GATE_6_LIMITED_REPORTING"
+        ]
+      }
+    },
+    "status": {
+      "enum": [
+        "discovery",
+        "source_review",
+        "specified",
+        "implemented_unverified",
+        "tested",
+        "independently_reviewed",
+        "accepted_for_limited_use",
+        "released",
+        "deprecated",
+        "blocked"
+      ]
+    },
+    "reviewers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_reviewed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    }
+  }
+}
