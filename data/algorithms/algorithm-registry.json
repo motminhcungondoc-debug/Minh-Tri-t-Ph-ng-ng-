@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "status": "registry_only_no_calculation_engine_yet",
+  "algorithms": [
+    {
+      "id": "ALG-CAN-CHI-001",
+      "name": "Can Chi and 60 Hoa Giáp",
+      "domain": "calendar",
+      "inputs": [
+        "date",
+        "timezone",
+        "calendar_boundary_policy"
+      ],
+      "outputs": [
+        "year_pillar",
+        "month_pillar",
+        "day_pillar",
+        "hour_pillar"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "known historical dates",
+        "solar-term boundary",
+        "timezone boundary"
+      ]
+    },
+    {
+      "id": "ALG-LUNAR-001",
+      "name": "Solar/lunar date conversion",
+      "domain": "calendar",
+      "inputs": [
+        "gregorian_date",
+        "timezone",
+        "location_policy"
+      ],
+      "outputs": [
+        "lunar_date",
+        "leap_month",
+        "solar_term"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "leap month",
+        "Tet boundary",
+        "timezone offset"
+      ]
+    },
+    {
+      "id": "ALG-BAT-TRACH-001",
+      "name": "Bát Trạch cung phi",
+      "domain": "feng_shui",
+      "inputs": [
+        "birth_year",
+        "school",
+        "year_boundary",
+        "gender_convention"
+      ],
+      "outputs": [
+        "gua_number",
+        "east_west_group",
+        "eight_directions"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "boundary years",
+        "each gua",
+        "documented school examples"
+      ]
+    },
+    {
+      "id": "ALG-HKFX-001",
+      "name": "Huyền Không Phi Tinh",
+      "domain": "feng_shui",
+      "inputs": [
+        "period",
+        "facing",
+        "sitting",
+        "year",
+        "month",
+        "school"
+      ],
+      "outputs": [
+        "base_chart",
+        "mountain_star",
+        "water_star",
+        "annual_chart"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "period transition",
+        "facing sectors",
+        "annual cycle"
+      ]
+    },
+    {
+      "id": "ALG-TUVI-001",
+      "name": "Tử Vi Đẩu Số chart",
+      "domain": "tu_vi",
+      "inputs": [
+        "birth_date",
+        "birth_time",
+        "timezone",
+        "calendar_type",
+        "school"
+      ],
+      "outputs": [
+        "12_palaces",
+        "principal_stars",
+        "secondary_stars",
+        "cycles"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "known sample charts",
+        "hour boundary",
+        "lunar leap month",
+        "school comparison"
+      ]
+    },
+    {
+      "id": "ALG-BAT-TU-001",
+      "name": "Bát Tự/Tứ Trụ",
+      "domain": "bat_tu",
+      "inputs": [
+        "birth_datetime",
+        "timezone",
+        "longitude_policy",
+        "solar_term_policy",
+        "school"
+      ],
+      "outputs": [
+        "four_pillars",
+        "hidden_stems",
+        "ten_gods",
+        "luck_pillars"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "solar-term boundary",
+        "day rollover",
+        "timezone"
+      ]
+    },
+    {
+      "id": "ALG-NUM-PYTH-001",
+      "name": "Pythagorean numerology",
+      "domain": "numerology",
+      "inputs": [
+        "birth_date",
+        "full_name",
+        "diacritic_policy"
+      ],
+      "outputs": [
+        "life_path",
+        "birthday",
+        "expression",
+        "soul_urge",
+        "personality",
+        "pinnacles",
+        "challenges"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "name normalization",
+        "master-number policy",
+        "published example cases"
+      ]
+    },
+    {
+      "id": "ALG-NUM-CHAL-001",
+      "name": "Chaldean numerology",
+      "domain": "numerology",
+      "inputs": [
+        "birth_date",
+        "full_name",
+        "transliteration_policy"
+      ],
+      "outputs": [
+        "number_profile"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "letter mapping",
+        "name variants"
+      ]
+    },
+    {
+      "id": "ALG-PHAT-SO-001",
+      "name": "Phật Số Học — project method",
+      "domain": "phat_so_hoc",
+      "inputs": [
+        "user_selected_inputs",
+        "method_version"
+      ],
+      "outputs": [
+        "symbolic_reflection_profile",
+        "practice_suggestions"
+      ],
+      "status": "design_required",
+      "warning": "Không phải phương pháp kinh điển được xác lập; không gán nghiệp quá khứ hoặc dự đoán tương lai như sự thật."
+    },
+    {
+      "id": "ALG-DUYEN-KHOI-SO-001",
+      "name": "Duyên Khởi Số Học — project method",
+      "domain": "duyen_khoi_so_hoc",
+      "inputs": [
+        "user_selected_inputs",
+        "method_version"
+      ],
+      "outputs": [
+        "conditions_map",
+        "reflection_prompts"
+      ],
+      "status": "design_required",
+      "warning": "Phương pháp do dự án thiết kế; cần công bố quy tắc, ví dụ, giới hạn và kiểm thử."
+    }
+  ]
+}
