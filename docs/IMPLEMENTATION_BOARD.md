@@ -124,3 +124,11 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Đã kiểm tra cú pháp JavaScript của bộ điều phối và tệp PWA bằng V8: đạt.
 - Đã chạy 9 kiểm tra hành vi trực tiếp trên mã bộ điều phối và bộ câu hỏi hiện tại: 9/9 đạt (câu đầu tiên, opt-in nhạy cảm, điều kiện câu hỏi phụ, bỏ qua, câu trả lời rỗng, hỏi sâu công việc, hỏi sâu ổn định, tóm tắt không kết luận).
 - Tệp kiểm thử tự động Node.js đã được bổ sung 8 ca; chưa chạy lệnh `node --test` trong môi trường máy phát triển của dự án.
+
+
+## 10/12/2026 — Đợt 6: chuẩn tích hợp tâm lý học và nhân cách học
+- Đã nghiên cứu nguồn chính thức IPIP: kho mục hỏi và thang đo được tuyên bố thuộc phạm vi công cộng; ghi nhận hai ứng viên Big Five 50 mục và Mini-IPIP 20 mục, chưa chọn và chưa đưa mục hỏi vào ứng dụng.
+- Đã đưa AERA/APA/NCME Standards for Educational and Psychological Testing và APA Ethics Code vào danh mục nguồn để làm chuẩn đánh giá công cụ, độ giá trị, độ tin cậy, công bằng, mục đích sử dụng và đồng thuận.
+- Đã thêm nghiên cứu tổng quan/meta-analysis năm 2026 về dấu vân tay và năng lực thể chất vào nguồn; kết quả không ủng hộ việc dùng dấu vân tay để định hướng/chọn vận động viên. Không diễn giải nghiên cứu này thành bằng chứng trực tiếp cho mọi tuyên bố về tính cách.
+- Đã tạo `docs/PSYCHOLOGY_INTEGRATION_STANDARDS.md` và `data/psychology/assessment-catalog.json`.
+- Chưa dịch, chuẩn hóa hoặc tích hợp thang đo Big Five; cần đánh giá phiên bản gốc, dịch/đối chiếu, phỏng vấn nhận thức, pilot và kiểm định trên nhóm người dùng Việt Nam trước khi công bố điểm.
