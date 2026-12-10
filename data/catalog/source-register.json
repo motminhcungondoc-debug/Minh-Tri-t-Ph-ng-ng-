@@ -144,6 +144,15 @@
       "use": "Chưa xác định được một nguồn học thuật mở, có quyền tái sử dụng và mô tả quy tắc thống nhất. Cần lập hồ sơ riêng theo trường phái.",
       "access_status": "not_verified_do_not_import",
       "rights_note": "Không lấy nghĩa lá bài từ website thương mại rồi gắn nhãn truyền thống cổ; mọi bộ quy tắc phải có xuất xứ và phiên bản."
+    },
+    {
+      "id": "SRC-WIKISOURCE-KIEU-CHIEM-VAN-THI",
+      "name": "Wikisource tiếng Việt — Truyện Kiều, bản Chiêm Vân Thị / Thúy Kiều Truyện tường chú",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u",
+      "type": "primary_text_transcription",
+      "use": "Ứng viên corpus văn bản Quốc ngữ 3.254 câu; trang nêu bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú. Phải giữ đúng định danh ấn bản và đối chiếu dị bản.",
+      "access_status": "public_domain_work_cc_by_sa_transcription",
+      "rights_note": "Trang ghi tác phẩm thuộc phạm vi công cộng và nội dung Wikisource phát hành theo CC BY-SA. Khi dùng bản chép cần ghi công Wikisource contributors, giữ điều kiện chia sẻ tương tự và kiểm tra riêng quyền ảnh."
     }
   ]
 }
