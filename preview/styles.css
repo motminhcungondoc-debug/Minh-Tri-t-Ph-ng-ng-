@@ -34,3 +34,13 @@
 @media(max-width:760px){.book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.library-launch{align-items:flex-start;flex-direction:column}.reader{padding:8px}.reader-shell{padding:12px}.reader-page{min-height:360px;padding:32px 22px}.reader-controls button{font-size:10px;padding:10px}}
 @media(max-width:390px){.book-grid{grid-template-columns:1fr 1fr}.book-card{padding:14px;min-height:200px}}
 @media(prefers-reduced-motion:reduce){.reader-page.turning{animation:none}.card{transition:none}}
+
+.library-tools{margin:20px 0 12px}
+.library-search{display:flex;align-items:center;gap:10px;max-width:520px;background:#fffdf6;border:1px solid #d8d4c6;padding:0 14px;height:44px}
+.library-search span{font:26px Georgia,serif;color:#a9844e}
+.library-search input{width:100%;border:0;outline:0;background:transparent;font:13px inherit;color:#273c33}
+.library-filters{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.filter-chip{border:1px solid #d4cebd;background:transparent;color:#6f6b5e;padding:8px 11px;font-size:10px;cursor:pointer}
+.filter-chip.active{background:#203b32;border-color:#203b32;color:#f7f1e3}
+.library-result{font-size:10px;color:#8b826e;margin:12px 0}
+.library-empty{grid-column:1/-1;padding:30px;background:#f4f0e6;color:#786f5d;font-size:13px}
