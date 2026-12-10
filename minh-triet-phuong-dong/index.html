@@ -7,7 +7,7 @@
   <title>Minh Triết Phương Đông</title>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></a><button id="menuBtn" class="icon-btn" aria-label="Mở danh mục">☰</button><nav id="nav"><a href="#home">Trang chủ</a><a href="#thu-vien-tri-thuc">Thư viện tri thức</a><a href="#thau-hieu">Thấu hiểu bản thân</a><a href="#khoa-cung">Khoa cúng</a><a href="#so-sach">Sớ sách</a><a href="#dich-vu">Dịch vụ</a><a href="#thanh-vien">Thành viên</a></nav></header>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></a><button id="menuBtn" class="icon-btn" aria-label="Mở danh mục">☰</button><nav id="nav"><a href="#home">Trang chủ</a><a href="#thu-vien-tri-thuc">Thư viện tri thức</a><a href="#cong-cu-can-chi">Công cụ Can Chi</a><a href="#thau-hieu">Thấu hiểu bản thân</a><a href="#khoa-cung">Khoa cúng</a><a href="#so-sach">Sớ sách</a><a href="#dich-vu">Dịch vụ</a><a href="#thanh-vien">Thành viên</a></nav></header>
 <main id="app">
 <section id="home" class="hero"><div class="eyebrow">TRI THỨC · NGHI LỄ · VĂN HÓA</div><h1>Minh Triết<br><em>Phương Đông</em></h1><p>Không gian tra cứu tri thức phương Đông, khoa nghi, sớ sách Hán Nôm và dịch vụ tư vấn.</p><div class="hero-actions"><a class="btn primary" href="#thu-vien-tri-thuc">Khám phá thư viện</a><a class="btn ghost" href="#dich-vu">Xem dịch vụ</a></div><div class="hero-note">Bản thử nghiệm mở rộng · Nội dung đang được bổ sung và kiểm chứng</div></section>
 <section class="section"><div class="section-head"><div><div class="eyebrow">KHÔNG GIAN TRI THỨC</div><h2>Khám phá các phân hệ</h2></div><span class="muted">Có thể mở rộng không giới hạn</span></div><div id="modules" class="module-grid"></div></section>
@@ -16,6 +16,17 @@
 <div class="library-controls"><input id="domainSearch" type="search" placeholder="Tìm tên lĩnh vực, mã, chủ đề con..." aria-label="Tìm trong thư viện tri thức"><select id="domainFilter" aria-label="Lọc trạng thái"><option value="all">Tất cả lĩnh vực</option><option value="catalogue_seed">Đã có khung danh mục</option><option value="design_required">Cần thiết kế nội dung/thuật toán</option><option value="education_only_no_raw_biometrics">Chỉ cung cấp kiến thức giáo dục</option></select></div>
 <p id="domainCount" class="muted" aria-live="polite">Đang nạp danh mục...</p><div id="domainCatalog" class="domain-grid"></div>
 <div class="source-panel"><div class="section-head compact"><div><div class="eyebrow">XUẤT XỨ VÀ QUYỀN SỬ DỤNG</div><h3>Nguồn công khai đã rà soát</h3></div></div><p class="muted">Nguồn công khai không mặc nhiên cho phép sao chép toàn văn. Mỗi tài liệu có trạng thái quyền riêng.</p><div id="sourceList" class="source-list"><p class="muted">Đang nạp danh mục nguồn...</p></div></div>
+</section>
+<section id="cong-cu-can-chi" class="section">
+<div class="section-head"><div><div class="eyebrow">ENGINE LỊCH PHÁP · V0.1.0</div><h2>Tra Can Chi ngày và giờ</h2><p class="muted">Phép tính lịch có quy tắc và mốc đối chiếu. Đây chưa phải công cụ lập đủ lá số Bát Tự.</p></div></div>
+<form id="canChiForm" class="calendar-tool">
+<label>Ngày dương lịch<input id="canChiDate" type="date" min="1582-10-15" required></label>
+<label>Giờ địa phương<input id="canChiTime" type="time" required></label>
+<label>Quy ước đổi ngày<select id="canChiBoundary"><option value="civil_midnight">Đổi ngày lúc 00:00</option><option value="zi_hour_start">Giờ Tý 23:00 tính sang ngày kế tiếp</option></select></label>
+<button class="btn primary" type="submit">Tính Can Chi</button>
+</form>
+<div id="canChiResult" class="calendar-result" aria-live="polite"><p class="muted">Nhập ngày và giờ để xem kết quả. Dữ liệu được tính ngay trên thiết bị, không gửi lên máy chủ.</p></div>
+<p class="tiny muted">Giới hạn bản 0.1.0: chưa tự chuyển múi giờ, chưa đổi âm lịch, chưa tính năm theo Lập Xuân/Tết âm lịch, chưa tính tháng theo tiết khí. Quy ước giờ Tý có thể khác giữa các trường phái.</p>
 </section>
 <section id="thau-hieu" class="section tinted">
 <div class="section-head"><div><div class="eyebrow">HUMAN UNDERSTANDING CORE</div><h2>Bắt đầu từ việc hiểu mình</h2><p class="muted">Một cuộc đối thoại từng câu hỏi để tìm hiểu tính cách, công việc, sự ổn định và gia đình. Bạn có thể bỏ qua câu hỏi; chưa có kết luận cuối cùng ở bước này. Đây không phải công cụ chẩn đoán tâm lý; các phương pháp huyền học được trình bày như hệ thống truyền thống/chiêm nghiệm, không phải kết luận khoa học.</p></div></div>
@@ -32,5 +43,5 @@
 <footer><div class="brand"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></div><p>Tri thức có nguồn · Nghi lễ có truyền thống · Dịch vụ minh bạch</p><small>© <span id="year"></span> Minh Triết Phương Đông · Bản thử nghiệm</small></footer>
 <div id="modal" class="modal" hidden><div class="modal-panel"><button id="closeModal" class="close" aria-label="Đóng">×</button><span class="pill amber">NỘI DUNG CÓ PHÍ</span><h2 id="modalTitle">Mở khóa nội dung</h2><p id="modalText">Bạn đang xem phần giới thiệu miễn phí. Để đọc toàn bộ tài liệu, vui lòng xem quyền truy cập.</p><div class="modal-actions"><a href="#thanh-vien" class="btn primary" id="modalPay">Xem cách thanh toán</a><button id="modalClose2" class="btn outline">Để sau</button></div></div></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="../src/human-understanding/adaptive-interview.js" defer></script><script src="../src/human-understanding/preliminary-report.js" defer></script><script src="app.js" defer></script>
+<script src="../src/calendar/sexagenary-day-hour.js" defer></script><script src="../src/human-understanding/adaptive-interview.js" defer></script><script src="../src/human-understanding/preliminary-report.js" defer></script><script src="app.js" defer></script>
 </body></html>
