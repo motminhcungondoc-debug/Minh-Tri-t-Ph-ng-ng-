@@ -7,8 +7,12 @@
   }
 
   function hasAnswer(answers, id) {
-    return Object.prototype.hasOwnProperty.call(answers || {}, id) &&
-      answers[id] !== null && answers[id] !== undefined && answers[id] !== "";
+    if (!Object.prototype.hasOwnProperty.call(answers || {}, id)) return false;
+    const value = answers[id];
+    if (value === null || value === undefined) return false;
+    if (typeof value === "string") return value.trim().length > 0;
+    if (Array.isArray(value)) return value.length > 0;
+    return true;
   }
 
   function shouldAsk(question, allQuestions, answers, options) {
