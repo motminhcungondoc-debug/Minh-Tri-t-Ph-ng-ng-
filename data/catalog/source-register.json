@@ -1,0 +1,14 @@
+{
+  "schema_version":"1.0.0",
+  "sources":[
+    {"id":"SRC-NLV-HN-001","name":"Thư viện Quốc gia Việt Nam — Kho tàng thư tịch cổ Hán Nôm","url":"https://hannom.nlv.gov.vn/","type":"national_library_catalogue","use":"Tra cứu tên sách, Hán tự, số quyển, ký hiệu và bản số hóa; kiểm tra quyền tái sử dụng riêng.","access_status":"public_catalogue"},
+    {"id":"SRC-NLV-LIST-001","name":"Danh mục Hán Nôm NLV — mục Thủy Lục và Tạp Tiếu","url":"https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=cl&cl=CL1&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----","type":"catalogue_search_result","use":"Có các mục Thủy lục chư khoa, Thủy lục toàn tập, Tạp tiếu chư khoa và Tạp tiếu công văn yếu tập.","access_status":"public_catalogue"},
+    {"id":"SRC-VASS-HANNOM-001","name":"Tạp chí Hán Nôm — nghiên cứu Thủy Lục Chư Khoa","url":"https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm","type":"scholarly_secondary_source","use":"Đầu mối nghiên cứu về bản sáu quyển/36 khoa và bối cảnh lịch sử; phải đối chiếu từng bản gốc.","access_status":"public_article"},
+    {"id":"SRC-DVN-HN-001","name":"Digitizing Việt Nam — Hán-Nôm Collection","url":"https://www.digitizingvietnam.com/vi/our-collections/han-nom-collection","type":"digital_collection","use":"Tìm bản scan, bản thảo, metadata và nguồn Hán Nôm; kiểm tra điều khoản quyền trước khi sao chép.","access_status":"public_catalogue"},
+    {"id":"SRC-DVN-HUB-001","name":"Digitizing Việt Nam — Hán-Nôm Research Hub","url":"https://www.digitizingvietnam.com/en/research/han-nom","type":"research_tools","use":"Công cụ tra cứu Hán Nôm, OCR, từ điển, chuyển đổi niên đại; OCR phải được người đọc kiểm tra.","access_status":"public_tools"},
+    {"id":"SRC-CBETA-001","name":"CBETA Electronic Buddhist Text Archive","url":"https://cbeta.org/en","type":"buddhist_text_corpus","use":"Nguồn tra cứu kinh điển Phật giáo Hán văn; quyền sử dụng dữ liệu số phải tuân theo licence của CBETA và chủ sở hữu văn bản.","access_status":"public_with_terms"},
+    {"id":"SRC-CBETA-RIGHTS-001","name":"CBETA Copyright and Terms","url":"https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php","type":"rights_policy","use":"Kiểm tra điều kiện dùng dữ liệu CBETA; không mặc định được phép tái phân phối thương mại.","access_status":"terms_apply"},
+    {"id":"SRC-SEPAY-001","name":"SePay Developer — Bank Webhooks and QR","url":"https://developer.sepay.vn/vi","type":"payment_provider_docs","use":"Tích hợp webhook xác minh giao dịch ngân hàng sau khi chủ dự án tự tạo tài khoản và cấp thông tin cấu hình.","access_status":"account_and_plan_required"},
+    {"id":"SRC-CF-WORKERS-001","name":"Cloudflare Workers Limits","url":"https://developers.cloudflare.com/workers/platform/limits/","type":"hosting_documentation","use":"Đánh giá hạn mức gói miễn phí trước triển khai; không hứa miễn phí vô hạn.","access_status":"public_docs"}
+  ]
+}
