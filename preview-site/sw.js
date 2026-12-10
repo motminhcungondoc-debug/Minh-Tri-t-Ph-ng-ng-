@@ -1,4 +1,4 @@
-const CACHE_NAME='minh-triet-pwa-v0.4.1';
+const CACHE_NAME='minh-triet-pwa-v0.4.2';
 const CORE_ASSETS=[
  './',
  './index.html',
