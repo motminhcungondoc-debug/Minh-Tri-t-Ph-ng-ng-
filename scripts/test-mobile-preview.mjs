@@ -109,7 +109,9 @@ try {
         await page.locator('#searchModules').fill('Kinh Dịch');
         assert.equal(await page.locator('#libraryGrid .card:visible').count(), 1);
         await page.locator('.bottom button[data-screen="calligraphy"]').click();
-        assert.ok(await page.locator('#calligraphyStyles button').count() >= 5);
+        assert.equal(await page.locator('#calligraphyStyles button').count(), 4, 'The four primary calligraphy styles must be visible.');
+        assert.equal(await page.locator('#calligraphyAdvancedStyles button').count(), 2, 'Running and wild cursive must remain available as advanced styles.');
+        assert.deepEqual(await page.locator('#calligraphyStyles button').evaluateAll(nodes => nodes.map(node => node.dataset.style)), ['kaishu','caoshu','lishu','zhuanshu']);
         await page.locator('#calligraphyStyles button[data-style="lishu"]').click();
         assert.ok((await page.locator('#calligraphyStyleName').innerText()).includes('Lệ thư'));
         await page.locator('.bottom button[data-screen="research"]').click();
