@@ -86,7 +86,7 @@ assert.equal(snapshot.snapshots.length,5);
 for(const item of snapshot.snapshots)assert.ok(item.source_path&&item.source_blob_sha&&item.preview_path);
 for(const source of registry.screens.flatMap(item=>item.data_sources))assert.ok(sw.includes(source),'service worker missing cache path '+source);
 assert.ok(sw.includes('key.startsWith(CACHE_PREFIX)'));
-assert.ok(sw.includes('minh-triet-preview-v0.4.5'));
+assert.ok(sw.includes('minh-triet-preview-v0.4.6'));
 assert.ok(manifest.name&&manifest.start_url==='./'&&manifest.scope==='./'&&manifest.display==='standalone');
 assert.match(icon,/<svg[\s>]/);
 assert.equal(icon192.readUInt32BE(0),0x89504e47);
