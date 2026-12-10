@@ -7,8 +7,8 @@ Nguyên tắc: làm theo ngày và theo đầu ra có thể kiểm tra; không c
 
 | Hạng mục | Trạng thái | Bằng chứng / điều kiện hoàn thành |
 |---|---|---|
-| Danh mục 18 lĩnh vực tri thức | Có khung dữ liệu | data/catalog/knowledge-domains.json; chưa đủ nội dung và nguồn cho từng bản ghi |
-| Registry 10 thuật toán | Có khung dữ liệu | data/algorithms/algorithm-registry.json; chưa phải 10 máy tính hoạt động |
+| Danh mục 20 lĩnh vực tri thức | Có khung dữ liệu | data/catalog/knowledge-domains.json; chưa đủ nội dung và nguồn cho từng bản ghi |
+| Registry 12 thuật toán | Có khung dữ liệu | data/algorithms/algorithm-registry.json; chưa phải 10 máy tính hoạt động |
 | Danh mục khoa nghi và nguồn | Có dữ liệu khởi tạo | Cần bổ sung từng truyền bản, nguồn, quyền sử dụng và toàn văn |
 | Giao diện giới thiệu | Có bản xem trước | preview/index.html |
 | Thư viện lật trang | Đã triển khai giao diện tương tác đầu tiên | 20 chủ đề; có mở sách, lật trang bằng nút, phím mũi tên và vuốt; chưa kết nối tài khoản |
@@ -93,3 +93,16 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Kiểm tra tĩnh: JavaScript parse thành công; 20 lĩnh vực và 18 nguồn được đọc từ JSON hợp lệ; các thành phần tìm kiếm/lọc/nguồn có trong giao diện.
 - Chưa kiểm tra: hiển thị trực tiếp trên Android của chủ dự án, khả năng truy cập mạng Wikisource từ thiết bị, PWA installability sau hosting và hiệu năng trên máy cấu hình thấp.
 - Chưa có URL hosting; chưa bật public deployment; chưa merge vào `main`.
+
+
+## 10/12/2026 — Đợt 4: Human Understanding Core v0.1.0
+- Đã tạo nhánh công việc riêng `work/human-understanding-core` từ nhánh tính năng hiện có; không sửa `main`.
+- Đã tạo `docs/HUMAN_UNDERSTANDING_CORE.md`: mục tiêu, nguyên tắc, kiến trúc, quy trình năm giai đoạn, hợp đồng đầu ra mô-đun, phân loại nhận định và ranh giới an toàn.
+- Đã tạo `data/schemas/human-context-profile.schema.json`: hồ sơ bối cảnh tự khai báo, có consent, mục đích, nguồn gốc và chính sách lưu giữ.
+- Đã tạo `data/questionnaires/intake-v1.json`: bộ câu hỏi đầu vào về mục tiêu, tính cách, công việc, ổn định và gia đình; có câu hỏi thích ứng, câu hỏi nhạy cảm cần opt-in.
+- Đã tạo `data/schemas/interpretation-claim.schema.json`: sổ nhận định phân biệt dữ kiện người dùng, kết quả tính, nghiên cứu, diễn giải truyền thống, giả thuyết dự án và câu hỏi chiêm nghiệm.
+- Đã tạo `src/human-understanding/adaptive-interview.js`: bộ chọn câu hỏi tiếp theo, một câu mỗi lượt; bỏ câu hỏi nhạy cảm nếu chưa opt-in; tóm tắt câu trả lời mà không tạo kết luận tính cách.
+- Đã tạo `tests/human-understanding/adaptive-interview.test.cjs`: các ca kiểm thử cho chọn câu hỏi, opt-in, điều kiện câu hỏi phụ và tóm tắt không kết luận.
+- Đã tạo `docs/HUMAN_UNDERSTANDING_TEST_PLAN.md` cho kiểm thử hội thoại, chứng cứ, quyền riêng tư và từng mô-đun.
+- Cập nhật số lượng hiện có theo dữ liệu JSON: 20 lĩnh vực và 12 bản ghi thuật toán; registry không đồng nghĩa 12 engine đã hoạt động.
+- Chưa có giao diện tích hợp, lưu hồ sơ người dùng, adapter chạy thật cho các hệ thống luận giải, kiểm thử trên điện thoại hoặc nghiệm thu bảo mật. Chưa chạy được bộ test Node trong môi trường GitHub connector; cần chạy `node --test tests/human-understanding/adaptive-interview.test.cjs` tại máy phát triển.
