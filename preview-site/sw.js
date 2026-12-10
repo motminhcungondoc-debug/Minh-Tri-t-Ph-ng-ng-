@@ -4,6 +4,8 @@ const CORE_ASSETS=[
  './index.html',
  './manifest.json',
  './icons/icon.svg',
+ './icons/icon-192.png',
+ './icons/icon-512.png',
  './data/han-dictionary.json',
  './data/nom-dictionary.json'
 ];
