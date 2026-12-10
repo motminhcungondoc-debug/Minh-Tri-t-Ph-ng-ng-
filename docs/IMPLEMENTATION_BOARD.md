@@ -83,3 +83,13 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Đã bổ sung mã nguồn `SRC-WIKISOURCE-KIEU-CHIEM-VAN-THI`, hồ sơ tác phẩm `WORK-KIEU-CHIEM-VAN-THI` và tệp metadata riêng trong `data/texts/truyen-kieu-chiem-van-thi/metadata.json`.
 - Đã giữ tách biệt bản Chiêm Vân Thị với bản Trương Vĩnh Ký 1911; không gộp văn bản hoặc dị bản.
 - Chưa nhập toàn văn vào repository; cần lấy bản xuất chính thức/được phép, lưu revision, đối chiếu văn bản và kiểm thử đủ 3.254 câu trước khi dùng làm corpus Bói Kiều.
+
+
+## 10/12/2026 — Đợt 3: nối PWA với kho dữ liệu chuẩn
+- Đã thêm mục “Thư viện tri thức” vào ứng dụng PWA `minh-triet-phuong-dong/`, có tìm kiếm theo mã/tên/chủ đề con và lọc theo trạng thái dữ liệu.
+- Ứng dụng nạp trực tiếp `data/catalog/knowledge-domains.json` và `data/catalog/source-register.json`; không tạo bản sao danh mục hard-code trong giao diện.
+- Đã thêm bảng hiển thị nguồn và cảnh báo quyền sử dụng để phân biệt nguồn công khai, nguồn có điều kiện và nguồn chưa xác minh.
+- Đã cập nhật hướng dẫn chạy thử: chạy static server từ thư mục gốc repository để ứng dụng đọc được dữ liệu chuẩn.
+- Kiểm tra tĩnh: JavaScript parse thành công; 20 lĩnh vực và 18 nguồn được đọc từ JSON hợp lệ; các thành phần tìm kiếm/lọc/nguồn có trong giao diện.
+- Chưa kiểm tra: hiển thị trực tiếp trên Android của chủ dự án, khả năng truy cập mạng Wikisource từ thiết bị, PWA installability sau hosting và hiệu năng trên máy cấu hình thấp.
+- Chưa có URL hosting; chưa bật public deployment; chưa merge vào `main`.
