@@ -204,3 +204,13 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Bổ sung Hồ Ngọc Đức, USNO Explanatory Supplement và NASA GSFC ΔT vào source register; quyền sử dụng code/dữ liệu vẫn phải rà soát riêng.
 - Registry ALG-LUNAR-001 chuyển từ planned sang specified; engine CHƯA được viết hoặc nghiệm thu.
 - Cổng tiếp theo: triển khai clean-room, tạo golden test vectors, kiểm tra toàn bộ ngày và đối chiếu độc lập.
+
+
+### Bổ sung schema và quản trị dữ liệu — 10/12/2026
+- Tạo `data/schemas/knowledge-module.schema.json` cho hồ sơ mô-đun.
+- Tạo `data/schemas/knowledge-source.schema.json` cho provenance, quyền sử dụng và xác minh nguồn.
+- Mở rộng `data/schemas/interpretation-claim.schema.json` với `uncertainty_profile` tách riêng khả năng tái lập phép tính, chất lượng nguồn, hỗ trợ thực nghiệm, phạm vi diễn giải và độ đầy đủ bối cảnh. Trường confidence cũ chỉ giữ tương thích, không còn là điểm chung.
+- Cập nhật trạng thái tổng thể algorithm registry thành mixed registry with partial engines; tránh thông điệp sai rằng toàn bộ registry chưa có engine.
+- Source register hiện có 30 bản ghi; bốn nguồn liên quan lịch âm/ΔT mới được thêm cùng ghi chú quyền và giới hạn. Metadata các nguồn cũ chưa được migrate toàn bộ theo schema mới.
+- Đã fetch lại 13 tài liệu/schema/danh mục quan trọng trên nhánh; tất cả tệp JSON kiểm tra parse thành công. Đây là kiểm tra cấu trúc JSON, chưa phải JSON Schema validation toàn bộ dữ liệu.
+- So sánh nhánh cho thấy main không đi trước nhánh công việc; chưa merge, không phát hành và không công khai repository.
