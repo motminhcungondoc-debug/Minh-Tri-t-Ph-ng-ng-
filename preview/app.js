@@ -1,0 +1,2 @@
+// Minh Triet preview: static presentation only. No authentication or payment is active.
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{const target=document.querySelector(link.getAttribute('href'));if(target){target.setAttribute('tabindex','-1');}}));
