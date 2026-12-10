@@ -66,3 +66,13 @@ Mỗi ngày chỉ chốt một đầu ra chính. Nếu chưa đạt tiêu chí t
 ## Cách làm việc
 
 Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuyện. Tôi không thể tự chạy nền hoặc tự mở phiên làm việc mỗi ngày khi không có cuộc trò chuyện; bảng này giữ trạng thái để khi quay lại có thể tiếp tục đúng việc đang dang dở. Không tạo tài khoản, triển khai dịch vụ có thể phát sinh chi phí, công khai ứng dụng, thay đổi quyền hoặc nhận thanh toán nếu chưa được chủ dự án đồng ý.
+
+
+## 10/12/2026 — Đợt 1: tiếp nhận nguồn dữ liệu công khai
+- Đã rà soát lại kho nguồn hiện có và bổ sung các nguồn Truyện Kiều, Hán Nôm, CBETA, Chinese Text Project và tài liệu nghiên cứu Bói Kiều vào `data/catalog/source-register.json`.
+- Đã tạo `data/catalog/public-source-intake.json`: phân biệt nguồn công khai, tình trạng quyền, dữ liệu metadata và toàn văn; ghi rõ các nguồn chỉ được liên kết, chưa được sao chép.
+- Đã tạo hồ sơ metadata `data/texts/truyen-kieu-1911/metadata.json` cho ấn bản Trương Vĩnh Ký 1911; chưa nhập toàn văn và chưa bật engine Bói Kiều.
+- Đã tạo `docs/PUBLIC_DATA_IMPORT_PIPELINE.md` mô tả quy trình tìm nguồn, xác định ấn bản, kiểm quyền, nhập, bảo tồn, kiểm chứng và phát hành.
+- Phát hiện quan trọng: CBETA có điều kiện phi thương mại/giấy phép theo từng văn bản; Chinese Text Project cấm tự động tải hàng loạt và tái xuất bản nếu chưa được phép. Không được đưa hai nguồn này vào kho nội dung thương mại bằng cách scrape.
+- Phân vai công việc trong phiên: nghiên cứu nguồn và quyền; quản trị dữ liệu/metadata; kỹ thuật nhập liệu; kiểm thử và nghiệm thu. Đây là các luồng kỹ năng do phiên này điều phối, chưa phải các Custom Agent Notion độc lập.
+- Chưa hoàn thành: tải và đối chiếu toàn văn Truyện Kiều với scan; kiểm kê dị bản; xin phép nguồn Hán Nôm/CBETA nếu cần dùng thương mại; xây corpus kinh điển đã kiểm quyền; xây engine Bói Kiều/Bói bài Tây.
