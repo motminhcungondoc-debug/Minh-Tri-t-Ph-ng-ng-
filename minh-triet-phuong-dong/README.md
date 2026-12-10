@@ -51,3 +51,28 @@ Mọi danh mục và giá cần chuyển sang cấu hình/dữ liệu quản tr�
 - Danh mục nguồn nạp từ `../data/catalog/source-register.json`.
 - Ô tìm kiếm và bộ lọc hoạt động trên dữ liệu JSON chuẩn; không hard-code lại danh mục 20 lĩnh vực.
 - Nguồn có điều kiện quyền được hiển thị trạng thái để người dùng không hiểu nhầm là toàn văn được tự do sao chép.
+
+
+## Human Understanding Core — bản thử nghiệm
+
+- Mở mục **Thấu hiểu bản thân** để chạy cuộc đối thoại đầu vào.
+- Ứng dụng hỏi từng câu một về mục tiêu, cách ra quyết định, phản ứng trước áp lực, công việc, mức độ ổn định và gia đình.
+- Người dùng có thể bỏ qua câu hỏi; nhóm câu hỏi nhạy cảm chỉ xuất hiện khi chủ động opt-in.
+- Kết quả hiện tại chỉ là bản tóm tắt câu trả lời do người dùng cung cấp, chưa phải nhận định tâm lý hay luận giải huyền học.
+- Dữ liệu câu trả lời chỉ nằm trong bộ nhớ trang hiện tại; chưa lưu vào tài khoản, chưa gửi máy chủ và sẽ mất khi tải lại trang.
+- Bộ câu hỏi: `../data/questionnaires/intake-v1.json`.
+- Bộ điều phối câu hỏi: `../src/human-understanding/adaptive-interview.js`.
+
+Để chạy thử từ thư mục gốc repository:
+
+```bash
+python -m http.server 8000
+```
+
+Mở `http://localhost:8000/minh-triet-phuong-dong/`.
+
+Chưa nghiệm thu trên Android thật. Bộ test tự động được đặt tại `tests/human-understanding/adaptive-interview.test.cjs`; cần môi trường Node.js để chạy:
+
+```bash
+node --test tests/human-understanding/adaptive-interview.test.cjs
+```
