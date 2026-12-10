@@ -189,7 +189,9 @@ function hasGlyph(character){
 function updateLookupQueryCodepoints(){
  const target=document.querySelector('#lookupQueryCodepoints');
  const points=[...queryEl.value].filter(ch=>ch.codePointAt(0)>0xFFFF).map(ch=>'U+'+ch.codePointAt(0).toString(16).toUpperCase());
- target.textContent=points.length?'Mã Unicode trong truy vấn: '+points.join(' · '):'';
+ const explicit=[...queryEl.value.matchAll(/U\\+([0-9A-F]{4,6})/gi)].map(m=>'U+'+m[1].toUpperCase());
+ const all=[...new Set([...points,...explicit])];
+ target.textContent=all.length?'Mã Unicode trong truy vấn: '+all.join(' · '):'';
 }
 function renderLookup(){
  const data=dictMode==='han'?hanData:nomData;
