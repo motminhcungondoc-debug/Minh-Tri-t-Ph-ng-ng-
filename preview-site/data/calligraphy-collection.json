@@ -1,0 +1,111 @@
+{
+  "schema_version": "0.2.0",
+  "status": "curation_workspace_no_verified_artwork_images_yet",
+  "sample_text": {
+    "text": "天地玄黃",
+    "han_viet": "Thiên Địa Huyền Hoàng",
+    "source": "Thiên Tự Văn (千字文), văn bản cổ thuộc phạm vi public-domain; bản dịch/ghi chú do dự án biên tập.",
+    "gloss": [
+      {
+        "char": "天",
+        "han_viet": "thiên",
+        "pinyin": "tiān",
+        "gloss": "trời"
+      },
+      {
+        "char": "地",
+        "han_viet": "địa",
+        "pinyin": "dì",
+        "gloss": "đất"
+      },
+      {
+        "char": "玄",
+        "han_viet": "huyền",
+        "pinyin": "xuán",
+        "gloss": "đen sẫm; sâu xa"
+      },
+      {
+        "char": "黃",
+        "han_viet": "hoàng",
+        "pinyin": "huáng",
+        "gloss": "vàng"
+      }
+    ],
+    "translation_literal": "Trời – đất – huyền – vàng (bốn chữ mở đầu Thiên Tự Văn).",
+    "translation_smooth": "Trời đất mang sắc huyền và vàng.",
+    "editorial_note": "Bản dịch nghĩa văn chương cần đặt trong toàn câu và đối chiếu chú giải; không coi bản dịch ngắn này là bản dịch phê bình."
+  },
+  "styles": [
+    {
+      "id": "kaishu",
+      "vi": "Chân thư / Khải thư",
+      "zh": "楷書",
+      "pinyin": "kǎishū",
+      "traits": "Nét rõ, kết cấu cân đối, trang nhã.",
+      "masters": [
+        "歐陽詢 – Âu Dương Tuân",
+        "顏真卿 – Nhan Chân Khanh",
+        "柳公權 – Liễu Công Quyền"
+      ]
+    },
+    {
+      "id": "lishu",
+      "vi": "Lệ thư",
+      "zh": "隸書",
+      "pinyin": "lìshū",
+      "traits": "Ngang rộng, nhịp bút rõ, trang nghiêm.",
+      "masters": [
+        "Hán bi – bia khắc thời Hán",
+        "鄧石如 – Đặng Thạch Như"
+      ]
+    },
+    {
+      "id": "zhuanshu",
+      "vi": "Triện thư",
+      "zh": "篆書",
+      "pinyin": "zhuànshū",
+      "traits": "Cổ kính, đường nét đều; phân biệt Đại Triện và Tiểu Triện.",
+      "masters": [
+        "Tiểu Triện Tần",
+        "吳讓之 – Ngô Nhượng Chi"
+      ]
+    },
+    {
+      "id": "caoshu",
+      "vi": "Thảo thư",
+      "zh": "草書",
+      "pinyin": "cǎoshū",
+      "traits": "Liên bút, nhịp điệu và cấu trúc biến hóa.",
+      "masters": [
+        "王羲之 – Vương Hi Chi",
+        "孫過庭 – Tôn Quá Đình",
+        "懷素 – Hoài Tố"
+      ]
+    },
+    {
+      "id": "kuangcao",
+      "vi": "Cuồng thảo",
+      "zh": "狂草",
+      "pinyin": "kuángcǎo",
+      "traits": "Phóng khoáng, mạnh và có tiết tấu; phải đọc/đối chiếu được, không chọn mẫu rối.",
+      "masters": [
+        "張旭 – Trương Húc",
+        "懷素 – Hoài Tố"
+      ]
+    },
+    {
+      "id": "xingshu",
+      "vi": "Hành thư",
+      "zh": "行書",
+      "pinyin": "xíngshū",
+      "traits": "Mềm mại, lưu động, cầu nối giữa Khải và Thảo.",
+      "masters": [
+        "王羲之 – Vương Hi Chi",
+        "蘇軾 – Tô Thức",
+        "米芾 – Mễ Phất"
+      ]
+    }
+  ],
+  "works": [],
+  "collection_rule": "Không hiển thị ảnh giả lập như tác phẩm thư pháp. Mỗi tác phẩm chỉ được thêm khi có nghệ nhân, tên tác phẩm, niên đại, bộ sưu tập, URL catalogue, nguồn ảnh, giấy phép và ghi công."
+}
