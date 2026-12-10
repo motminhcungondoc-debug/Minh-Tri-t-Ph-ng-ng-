@@ -168,3 +168,10 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Registry chỉ đánh dấu partial engine ngày/giờ; chưa phải Can Chi trọn bộ, chưa phải Bát Tự.
 - Thêm nguồn HKO về chu kỳ 60, quy tắc giờ; thêm tài liệu kỹ thuật JDN/Can Chi với mốc 2019.
 - Cần chạy Node.js test suite tại checkout dự án; chưa kiểm thử trực tiếp trên Android.
+
+
+### Kiểm tra sau triển khai engine Can Chi ngày/giờ
+- Đã chạy mã engine trực tiếp trong V8: 17/17 kiểm tra hành vi đạt (mốc JDN/Can Chi, ngày trước/sau, chu kỳ 60, giờ Tý/Sửu/Hợi, can giờ, hai chính sách đổi ngày và đầu vào không hợp lệ).
+- Tệp test Node.js có 8 nhóm kiểm thử; chưa chạy `node --test` trong môi trường Node của repository. Không ghi nhận là Node CI đã đạt.
+- Source register hiện có 26 nguồn.
+- Engine vẫn chỉ là phần ngày/giờ; chưa được dùng để lập lá số Bát Tự hoàn chỉnh.
