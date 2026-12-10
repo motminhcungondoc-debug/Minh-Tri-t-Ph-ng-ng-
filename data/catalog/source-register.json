@@ -198,6 +198,33 @@
       "use": "Chuẩn hóa quy trình dịch và thích nghi thang đo: quyền, tương đương khái niệm, khác biệt văn hóa-ngôn ngữ, thử nghiệm pilot, xác nhận, chấm điểm và tài liệu hóa.",
       "access_status": "public_guideline_copyrighted",
       "rights_note": "Guideline có bản PDF tải công khai nhưng nội dung thuộc bản quyền ITC; dùng làm chuẩn tham chiếu, không sao chép toàn văn. PDF chính thức: https://www.intestcom.org/files/guideline_test_adaptation_2ed.pdf"
+    },
+    {
+      "id": "SRC-HKO-GANZHI-001",
+      "name": "Hong Kong Observatory — Heavenly Stems and Earthly Branches",
+      "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+      "type": "official_calendar_reference",
+      "use": "Reference for the 10 stems, 12 branches, 60-cycle order, double-hour mapping and hour-stem relationships.",
+      "access_status": "public_reference",
+      "rights_note": "Use factual rules and cite the source; do not reproduce protected page content."
+    },
+    {
+      "id": "SRC-HKO-CALENDAR-CHANGEOVER-001",
+      "name": "Hong Kong Observatory — What year is it today?",
+      "url": "https://www.weather.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+      "type": "official_calendar_explanation",
+      "use": "Documents distinction between Lunar New Year and Li Chun as Gan-Zhi year boundary conventions; official HKO practice uses first day of first lunar month.",
+      "access_status": "public_reference",
+      "rights_note": "Reference only; do not assume BaZi schools use the same year boundary."
+    },
+    {
+      "id": "SRC-JD-GANZHI-2019-001",
+      "name": "Y. T. Liu — Chinese Calendar: Sexagenary Cycle",
+      "url": "https://ytliu0.github.io/ChineseCalendar/sexagenary",
+      "type": "technical_reference",
+      "use": "Provides reproducible relation between Julian Day Number and sexagenary day; gives 2019-01-27 as Jia-Zi with JDN 2458511.",
+      "access_status": "public_reference",
+      "rights_note": "Independent technical reference; retain its stated assumptions and cross-check with published almanacs."
     }
   ]
 }
