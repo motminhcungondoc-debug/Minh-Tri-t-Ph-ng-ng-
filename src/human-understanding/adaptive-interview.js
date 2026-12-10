@@ -38,6 +38,7 @@
     const questions = flattenQuestions(questionnaire);
     for (const question of questions) {
       if (!hasAnswer(safeAnswers, question.id) &&
+          !(opts.skippedIds || []).includes(question.id) &&
           shouldAsk(question, questions, safeAnswers, opts)) {
         return {
           id: question.id,
