@@ -225,6 +225,62 @@
       "use": "Provides reproducible relation between Julian Day Number and sexagenary day; gives 2019-01-27 as Jia-Zi with JDN 2458511.",
       "access_status": "public_reference",
       "rights_note": "Independent technical reference; retain its stated assumptions and cross-check with published almanacs."
+    },
+    {
+      "id": "SRC-HND-LUNAR-RULES-001",
+      "name": "Hồ Ngọc Đức — Computing the Vietnamese lunar calendar",
+      "url": "https://honguyenviet.com/amlich/calrules_en.html",
+      "type": "technical_reference",
+      "use": "Nguồn mô tả quy tắc lịch âm Việt Nam: ngày đầu tháng theo ngày chứa sóc, tháng 11 chứa Đông chí, trung khí và tháng nhuận; dùng để đặc tả thuật toán clean-room.",
+      "access_status": "public_reference",
+      "rights_note": "Tham khảo quy tắc và công thức; không sao chép mã nguồn nếu chưa xác minh quyền. Phân biệt thuật toán hiện đại UTC+7 với lịch lịch sử theo múi giờ từng thời kỳ.",
+      "rights_status": "unknown",
+      "verification_status": "content_checked",
+      "last_checked": "2026-12-10",
+      "author_or_organization": "Hồ Ngọc Đức",
+      "citation_locator": "Vietnamese calendar rules; Applying the rules; Sample calculation"
+    },
+    {
+      "id": "SRC-USNO-EXPLANATORY-SUPPLEMENT-CALENDAR-001",
+      "name": "U.S. Naval Observatory — Explanatory Supplement to the Astronomical Almanac, Chapter 15: Calendars",
+      "url": "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf",
+      "type": "professional_standard",
+      "use": "Đối chiếu quy tắc lịch âm dương: tháng bắt đầu vào ngày có conjunction/new moon, Đông chí thuộc tháng 11, tháng nhuận là tháng đầu tiên không chứa major solar term trong sui có 13 tháng.",
+      "access_status": "public_pdf",
+      "rights_note": "Dùng làm tài liệu tham khảo và trích dẫn; không sao chép chương sách vào ứng dụng nếu chưa xác minh điều kiện bản quyền.",
+      "rights_status": "unknown",
+      "verification_status": "content_checked",
+      "last_checked": "2026-12-10",
+      "author_or_organization": "U.S. Naval Observatory / Explanatory Supplement editorial team",
+      "citation_locator": "Chapter 15, Calendars"
+    },
+    {
+      "id": "SRC-NASA-DELTAT-001",
+      "name": "NASA GSFC — Polynomial Expressions for Delta T",
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/deltatpoly.html",
+      "type": "technical_reference",
+      "use": "Nguồn công khai các đa thức ΔT và phạm vi ước lượng; cần chọn mô hình và ghi độ bất định theo thời kỳ khi đổi TT sang UT.",
+      "access_status": "public_reference",
+      "rights_note": "Ghi công NASA GSFC/Fred Espenak khi tái sử dụng dữ liệu theo điều kiện website; ΔT là ước lượng, không phải hằng số chính xác cho mọi thời kỳ.",
+      "rights_status": "unknown",
+      "verification_status": "content_checked",
+      "last_checked": "2026-12-10",
+      "author_or_organization": "Fred Espenak, NASA GSFC",
+      "citation_locator": "Polynomial Expressions for Delta T; interval-specific polynomials"
+    },
+    {
+      "id": "SRC-HND-HISTORICAL-CALENDAR-001",
+      "name": "Hồ Ngọc Đức — Vietnamese calendar, historical versus astronomical calendar",
+      "url": "https://honguyenviet.com/amlich/vncal_en.html",
+      "type": "technical_reference",
+      "use": "Nguồn giải thích khác biệt giữa lịch lịch sử đã ban hành và lịch thiên văn tính ngược; ghi nhận thay đổi múi giờ lịch sử ở Việt Nam, không dùng một UTC+7 cố định cho mọi thế kỷ.",
+      "access_status": "public_reference",
+      "rights_note": "Dùng để xác định giới hạn lịch sử; không sao chép mã hoặc dữ liệu nếu chưa xác minh quyền.",
+      "rights_status": "unknown",
+      "verification_status": "content_checked",
+      "last_checked": "2026-12-10",
+      "author_or_organization": "Hồ Ngọc Đức",
+      "citation_locator": "Vietnamese lunar calendar; official historical calendar versus astronomical calendar"
     }
   ]
 }
