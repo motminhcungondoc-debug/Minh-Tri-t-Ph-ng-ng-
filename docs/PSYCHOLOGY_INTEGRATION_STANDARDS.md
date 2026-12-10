@@ -27,7 +27,7 @@ Triết học Đông/Tây giúp đặt câu hỏi về ý nghĩa, trách nhiệm
 1. Xác định mục đích cụ thể trước khi chọn công cụ.
 2. Chọn đúng phiên bản thang đo, đúng đối tượng và ngôn ngữ.
 3. Kiểm tra quyền sử dụng, cách chấm điểm và tài liệu hướng dẫn.
-4. Nếu dịch sang tiếng Việt: dịch độc lập, đối chiếu ngược, chuyên gia ngôn ngữ/chuyên môn rà soát, phỏng vấn nhận thức với người dùng mục tiêu và thử nghiệm pilot.
+4. Nếu dịch sang tiếng Việt: tuân thủ ITC Guidelines for Translating and Adapting Tests; kiểm tra quyền và tính tương đương khái niệm, có nhiều người dịch độc lập, hội đồng chuyên môn-ngôn ngữ, đối chiếu, phỏng vấn nhận thức, pilot, kiểm định và tài liệu hóa.
 5. Kiểm tra độ tin cậy, cấu trúc nhân tố, tính tương đương văn hóa/ngôn ngữ và độ phù hợp cho mục đích dự kiến.
 6. Chỉ công bố chuẩn so sánh (norms) nếu có mẫu phù hợp và phương pháp xây dựng chuẩn được công bố.
 7. Báo cáo điểm số như một nguồn thông tin có giới hạn; đối chiếu với lời kể và bối cảnh thực tế.
@@ -75,7 +75,6 @@ Không xây chức năng suy luận trí thông minh, tính cách, thiên hướ
 1. International Personality Item Pool — trang chính thức và tuyên bố phạm vi công cộng: https://ipip.ori.org/ và https://ipip.ori.org/newPermission.htm
 2. AERA, APA, NCME — Standards for Educational and Psychological Testing (2014), đặc biệt các chương về độ giá trị, độ tin cậy, công bằng, lựa chọn và diễn giải kết quả: https://www.testingstandards.net/
 3. American Psychological Association — Ethical Principles of Psychologists and Code of Conduct, Standards 9.02–9.03 về sử dụng đánh giá và đồng thuận: https://www.apa.org/ethics/code
-4. Ramos-Jiménez et al. (2026), Fingerprint Dermatoglyphics and Objectively Measured Physical Ability: No Evidence of a Practically Useful Association in a Systematic Review and Meta-Analysis, Sports 14(11), 486, DOI: 10.3390/sports14110486, PMID: 43083354.
 
 ## 8. Quyết định chưa chốt
 
