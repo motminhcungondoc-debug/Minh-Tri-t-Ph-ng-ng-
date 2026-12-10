@@ -159,3 +159,12 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Đã thêm đường dẫn quay lại thư viện tri thức; chưa có thao tác chọn/chạy engine trong giao diện.
 - Đã cập nhật README và giao diện chờ giai đoạn 2.
 - Giới hạn: hiện chưa có domain adapter thực tế; phần luận giải vẫn chưa hoạt động. Đây là trạng thái chờ có chủ đích, không phải lỗi ẩn.
+
+
+## 10/12/2026 — Đợt 9: engine Can Chi ngày/giờ v0.1.0
+- Tạo `src/calendar/sexagenary-day-hour.js`: JDN, Can Chi ngày, địa chi giờ, thiên can giờ.
+- Có lựa chọn ranh giới ngày 00:00 hoặc quy ước giờ Tý 23:00; kết quả ghi rõ chính sách.
+- Tạo bộ test Node.js 8 nhóm và tài liệu phương pháp.
+- Registry chỉ đánh dấu partial engine ngày/giờ; chưa phải Can Chi trọn bộ, chưa phải Bát Tự.
+- Thêm nguồn HKO về chu kỳ 60, quy tắc giờ; thêm tài liệu kỹ thuật JDN/Can Chi với mốc 2019.
+- Cần chạy Node.js test suite tại checkout dự án; chưa kiểm thử trực tiếp trên Android.
