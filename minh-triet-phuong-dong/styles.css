@@ -46,3 +46,16 @@
 .preliminary-wait{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:14px}
 .preliminary-wait h3{font:23px Georgia,serif;margin:12px 0 8px}
 .preliminary-wait p{font-size:13px;color:var(--muted);margin-bottom:8px}
+
+.calendar-tool{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.calendar-tool label{display:grid;gap:6px;font-size:12px;font-weight:700;color:var(--muted)}
+.calendar-tool input,.calendar-tool select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:7px;background:#fff;padding:9px;font:inherit;color:var(--ink)}
+.calendar-tool button{min-height:44px}
+.calendar-result{margin-top:16px}
+.calendar-result-card{background:#f1f2eb;border:1px solid var(--line);border-radius:12px;padding:18px}
+.calendar-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.calendar-result-grid>div{display:grid;gap:4px}
+.calendar-result-grid small,.calendar-result-grid span{color:var(--muted);font-size:12px}
+.calendar-result-grid strong{font:30px Georgia,serif;color:var(--green)}
+.error-text{color:#a33}
+@media(max-width:700px){.calendar-tool{grid-template-columns:1fr}.calendar-result-grid strong{font-size:25px}}
