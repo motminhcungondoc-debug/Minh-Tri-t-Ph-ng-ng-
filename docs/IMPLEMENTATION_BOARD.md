@@ -151,3 +151,11 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Đã thêm hàng đợi câu hỏi xác minh, lấy một câu mỗi lượt và không lặp câu đã hỏi.
 - Đã tạo `tests/human-understanding/preliminary-report.test.cjs` và `docs/HUMAN_UNDERSTANDING_REPORT_FLOW.md`.
 - Chưa tích hợp bước 2/3 vào giao diện PWA; chưa có engine chuyên môn hoàn chỉnh để tạo claim thực tế.
+
+
+## 10/12/2026 — Đợt 8: nối trạng thái nhận định sơ bộ vào PWA
+- Đã nạp bộ điều phối báo cáo sơ bộ vào PWA.
+- Sau intake, PWA gọi bộ điều phối với danh sách claim rỗng; giao diện hiển thị rõ “chưa thể đưa ra nhận định sơ bộ” cho đến khi có kết quả mô-đun hợp lệ.
+- Đã thêm đường dẫn quay lại thư viện tri thức; chưa có thao tác chọn/chạy engine trong giao diện.
+- Đã cập nhật README và giao diện chờ giai đoạn 2.
+- Giới hạn: hiện chưa có domain adapter thực tế; phần luận giải vẫn chưa hoạt động. Đây là trạng thái chờ có chủ đích, không phải lỗi ẩn.
