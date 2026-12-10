@@ -1,0 +1,144 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { mkdir } from 'node:fs/promises';
+import { chromium } from 'playwright';
+
+const port = Number(process.env.PORT || 4173);
+const baseUrl = `http://127.0.0.1:${port}/preview-site/`;
+const server = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { stdio: 'ignore' });
+const screens = ['home','understand','library','lookup','tools','modules','calligraphy','research','reading','digitize','profile'];
+const failures = [];
+const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+async function waitForServer() {
+  for (let i = 0; i < 40; i++) {
+    try { const response = await fetch(baseUrl); if (response.ok) return; } catch {}
+    await wait(250);
+  }
+  throw new Error('Static preview server did not start.');
+}
+async function noHorizontalOverflow(page, width, screen) {
+  const metrics = await page.evaluate(() => ({
+    viewport: document.documentElement.clientWidth,
+    document: document.documentElement.scrollWidth,
+    body: document.body.scrollWidth,
+    main: document.querySelector('.main')?.scrollWidth
+  }));
+  assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
+  assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
+}
+
+try {
+  await waitForServer();
+  await mkdir('test-artifacts', { recursive: true });
+  const browser = await chromium.launch({ headless: true });
+  try {
+    for (const width of [360, 390, 412]) {
+      const context = await browser.newContext({
+        viewport: { width, height: width === 360 ? 800 : width === 390 ? 844 : 915 },
+        isMobile: true,
+        hasTouch: true,
+        deviceScaleFactor: 2
+      });
+      const page = await context.newPage();
+      const pageErrors = [];
+      page.on('pageerror', error => pageErrors.push(error.message));
+      await page.goto(baseUrl, { waitUntil: 'networkidle' });
+      await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'));
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.3');
+      assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
+      await noHorizontalOverflow(page, width, 'home');
+
+      if (width === 390) {
+        const han = await page.evaluate(() => ({
+          glyphFont: getComputedStyle(document.querySelector('.glyph')).fontFamily,
+          synthesis: getComputedStyle(document.querySelector('.glyph')).fontSynthesis,
+          hanEntries: document.querySelector('#lookupStatus').textContent
+        }));
+        assert.ok(han.glyphFont.includes('Noto Serif CJK SC'), 'Hán-Nôm font fallback is not applied.');
+        assert.ok(han.hanEntries.includes('mục chữ Hán mẫu'));
+
+        for (const id of screens) {
+          const navButton = page.locator(`.bottom button[data-screen="${id}"]`);
+          await navButton.click();
+          await page.waitForFunction(id => document.querySelector('.screen.active')?.id === id, id);
+          assert.equal(await page.locator(`#${id}`).isVisible(), true, `Screen ${id} did not become visible.`);
+          await noHorizontalOverflow(page, width, id);
+          const box = await navButton.boundingBox();
+          assert.ok(box && box.height >= 52, `Navigation touch target too short: ${id}`);
+          await page.screenshot({ path: `test-artifacts/mobile-390-${id}.png`, fullPage: true });
+        }
+
+        // Home and cross-screen journeys.
+        await page.locator('.bottom button[data-screen="home"]').click();
+        await page.locator('[data-go="understand"]').first().click();
+        assert.equal(await page.locator('#understand').isVisible(), true);
+        await page.locator('[data-goal]').first().click();
+        await page.locator('#answers button').first().click();
+        await page.locator('#nextQuestion').click();
+        assert.ok((await page.locator('#interviewDemo').innerText()).includes('Cảm ơn bạn đã chia sẻ'));
+
+        // Search and separate Han / Han-Nom dictionaries.
+        await page.locator('.bottom button[data-screen="lookup"]').click();
+        await page.locator('#lookupQuery').fill('天');
+        assert.ok((await page.locator('#lookupResults').innerText()).includes('thiên'));
+        await page.locator('[data-dict="nom"]').click();
+        await page.locator('#lookupQuery').fill('𡗶');
+        assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
+        assert.ok(!(await page.locator('#lookupResults').innerText()).includes('Pinyin'));
+
+        // The library, calligraphy, timeline and reading modules are data-backed.
+        await page.locator('.bottom button[data-screen="library"]').click();
+        await page.locator('#searchModules').fill('Kinh Dịch');
+        assert.equal(await page.locator('#libraryGrid .card:visible').count(), 1);
+        await page.locator('.bottom button[data-screen="calligraphy"]').click();
+        assert.ok(await page.locator('#calligraphyStyles button').count() >= 5);
+        await page.locator('#calligraphyStyles button[data-style="lishu"]').click();
+        assert.ok((await page.locator('#calligraphyStyleName').innerText()).includes('Lệ thư'));
+        await page.locator('.bottom button[data-screen="research"]').click();
+        assert.ok(await page.locator('#ritualStages li').count() >= 8);
+        assert.ok(await page.locator('#buddhismTimeline .timeline-item').count() >= 5);
+        assert.ok(await page.locator('#christianityTimeline .timeline-item').count() >= 4);
+        await page.locator('.bottom button[data-screen="reading"]').click();
+        await page.locator('#readingSearch').fill('triết');
+        assert.ok(await page.locator('#readingCategories .card').count() >= 1);
+
+        // Digitization: local save, Nôm/Pinyin guard and JSON export.
+        await page.locator('.bottom button[data-screen="digitize"]').click();
+        await page.locator('#digitizeTitle').fill('Bản ghi kiểm thử Hán Nôm');
+        await page.locator('#digitizeScript').selectOption('nom');
+        assert.equal(await page.locator('#digitizePinyin').isDisabled(), true);
+        await page.locator('#digitizeOriginal').fill('𡗶');
+        await page.locator('#digitizeSource').fill('Bản ghi kiểm thử tự tạo');
+        await page.locator('#classicalRecordForm button[type="submit"]').click();
+        assert.ok((await page.locator('#digitizeStatus').innerText()).includes('Đã lưu hồ sơ'));
+        assert.ok((await page.locator('#digitizeRecords').innerText()).includes('Bản ghi kiểm thử Hán Nôm'));
+        const downloadPromise = page.waitForEvent('download');
+        await page.locator('#digitizeExport').click();
+        const download = await downloadPromise;
+        assert.equal(download.suggestedFilename(), 'minh-triet-classical-records.json');
+
+        await page.locator('.bottom button[data-screen="profile"]').click();
+        assert.ok((await page.locator('#connectionStatus').innerText()).includes('kết nối mạng'));
+        assert.equal(await page.locator('#installApp').isVisible(), false);
+        assert.deepEqual(pageErrors, [], `Browser JavaScript errors: ${pageErrors.join('; ')}`);
+      } else {
+        await page.screenshot({ path: `test-artifacts/mobile-${width}-home.png`, fullPage: true });
+        // Verify all 11 navigation targets at the narrower and wider device widths.
+        for (const id of screens) {
+          await page.locator(`.bottom button[data-screen="${id}"]`).click();
+          await page.waitForFunction(id => document.querySelector('.screen.active')?.id === id, id);
+          await noHorizontalOverflow(page, width, id);
+        }
+      }
+      assert.deepEqual(pageErrors, [], `Browser JavaScript errors at ${width}px: ${pageErrors.join('; ')}`);
+      await context.close();
+      console.log(`PASS mobile viewport ${width}px — 11 screens, no horizontal overflow.`);
+    }
+    console.log('PASS: mobile UI interactions, Hán/Nôm lookup, reading, calligraphy, ritual research, local digitization and JSON export.');
+  } finally {
+    await browser.close();
+  }
+} finally {
+  server.kill('SIGTERM');
+}
