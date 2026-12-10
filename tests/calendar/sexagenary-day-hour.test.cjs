@@ -1,0 +1,11 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const cal = require("../../src/calendar/sexagenary-day-hour.js");
+test("published anchor: 2019-01-27 is Jia-Zi",()=>{assert.equal(cal.gregorianToJdn("2019-01-27"),2458511);assert.equal(cal.dayPillar("2019-01-27").name,"Giáp Tý");});
+test("the cycle advances one step per day",()=>{assert.equal(cal.dayPillar("2019-01-28").name,"Ất Sửu");assert.equal(cal.dayPillar("2019-01-26").name,"Quý Hợi");});
+test("the 60-day cycle wraps to Jia-Zi",()=>{assert.equal(cal.dayPillar("2019-03-28").name,"Giáp Tý");});
+test("cycle index maps the 10 stems and 12 branches",()=>{assert.equal(cal.sexagenaryFromIndex(59).name,"Quý Hợi");assert.equal(cal.sexagenaryFromIndex(60).name,"Giáp Tý");assert.equal(cal.sexagenaryFromIndex(24).name,"Mậu Tý");});
+test("double-hour branches cover Zi at 23:00 and 00:00",()=>{assert.equal(cal.hourBranch(23).name,"Tý");assert.equal(cal.hourBranch(0).name,"Tý");assert.equal(cal.hourBranch(1).name,"Sửu");assert.equal(cal.hourBranch(22).name,"Hợi");});
+test("hour stem follows the day-stem group and branch index",()=>{assert.equal(cal.hourPillar("2019-01-27",0).name,"Giáp Tý");assert.equal(cal.hourPillar("2019-01-27",1).name,"Ất Sửu");});
+test("Zi-hour day-boundary policy is explicit",()=>{assert.equal(cal.hourPillar("2019-01-27",23,"zi_hour_start").effective_day_for_hour_stem,"2019-01-28");assert.equal(cal.hourPillar("2019-01-27",23,"civil_midnight").effective_day_for_hour_stem,"2019-01-27");});
+test("rejects invalid dates, unsupported dates and hours",()=>{assert.throws(()=>cal.dayPillar("2025-02-29"),RangeError);assert.throws(()=>cal.dayPillar("1582-10-10"),RangeError);assert.throws(()=>cal.hourBranch(24),RangeError);assert.throws(()=>cal.dayPillar("2025-01-01","unknown"),RangeError);});
