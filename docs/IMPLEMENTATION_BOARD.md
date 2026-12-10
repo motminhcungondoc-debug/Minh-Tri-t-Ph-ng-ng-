@@ -26,11 +26,11 @@ Nguyên tắc: làm theo ngày và theo đầu ra có thể kiểm tra; không c
 
 ### 10/12/2026 — Thư viện lật trang
 - Đã thêm danh mục 20 chủ đề vào bản xem trước.
-- Đã thêm cửa sổ đọc dạng sách, chuyển trang bằng nút, phím mũi tên và thao tác vuốt.
+- Đã thêm cửa sổ đọc dạng sách, chuyển trang bằng nút, phím mũi tên và thao tác vuốt.\n- Đã bổ sung ô tìm kiếm theo tên/mô tả/mã lĩnh vực và bộ lọc theo nhóm tri thức.
 - Đã bổ sung Phật Số Học, Duyên Khởi Số Học, Bói Kiều và Bói bài Tây vào luồng giao diện.\n- Đã thêm Bói Kiều và Bói bài Tây thành hai lĩnh vực riêng trong data/catalog/knowledge-domains.json.\n- Đã thêm hai mục tương ứng trong data/algorithms/algorithm-registry.json ở trạng thái cần thiết kế.
 - Giới hạn: đây là giao diện đọc khung giới thiệu, không phải nội dung học thuật hoàn chỉnh hoặc công cụ luận giải.
 - Tệp đã cập nhật: preview/index.html, preview/styles.css, preview/app.js.
-- Việc cần kiểm tra tiếp: chạy trên điện thoại Android màn hình nhỏ, khả năng truy cập bàn phím, liên kết giao diện với danh mục dữ liệu chuẩn và xác thực JSON.
+- Kiểm tra mã nguồn: JavaScript phân tích cú pháp thành công; đã xác nhận các thành phần tìm kiếm, lọc và lật trang có mặt trong tệp.\nViệc chưa kiểm tra: hiển thị thực tế trên Android, tương thích trình duyệt và kết nối danh mục chuẩn. Chưa có URL hosting trực tiếp.
 
 ## Trình tự triển khai tiếp theo
 
