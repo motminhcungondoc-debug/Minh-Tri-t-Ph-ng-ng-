@@ -85,7 +85,7 @@ try {
         await page.locator('[data-dict="nom"]').click();
         await page.locator('#lookupQuery').fill('𡗶');
         assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
-        assert.ok(!(await page.locator('#lookupResults').innerText()).includes('Pinyin'));
+        assert.ok(!(await page.locator('#lookupResults .entry .meta').innerText()).includes('/'));
 
         // The library, calligraphy, timeline and reading modules are data-backed.
         await page.locator('.bottom button[data-screen="library"]').click();
