@@ -11,5 +11,7 @@ database_id = "REPLACE_WITH_OWNER_CREATED_D1_ID"
 migrations_dir = "../migrations"
 
 [vars]
+# Payment endpoints remain disabled unless the owner explicitly approves activation.
+PAYMENTS_ENABLED = "false"
 # Never put real bank details or webhook secrets here.
 # Set secrets with the platform secret manager after owner approval.

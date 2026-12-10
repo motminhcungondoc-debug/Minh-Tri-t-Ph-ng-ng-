@@ -247,7 +247,7 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - 27 lĩnh vực và 12 thuật toán là registry/danh mục, không có nghĩa 27 lĩnh vực hay 12 engine đã hoạt động.
 - Can Chi ngày/giờ mới là engine một phần. Lịch âm Việt Nam, tiết khí, Bát Tự, Tử Vi, Phong thủy, Phật Số Học, Duyên Khởi Số Học, Bói Kiều và Bói bài Tây còn cần đặc tả/engine/test/đối chiếu chuyên môn theo từng cổng.
 - Còn thiếu corpus kinh điển/khoa nghi có nguồn, truyền bản, bản quyền, kiểm kê dị bản và biên tập; thiếu kiểm định thang đo tâm lý tiếng Việt; thiếu tài khoản, phân quyền, đồng bộ, sao lưu/khôi phục và kiểm thử bảo mật production.
-- API Worker là một lát cắt mã nguồn, chưa có D1/đăng nhập/endpoint production được cấu hình và nghiệm thu.
+- API Worker là mã nguồn chưa triển khai; hiện có route tạo đơn và SePay webhook nhưng đã được khóa mặc định bằng `PAYMENTS_ENABLED=false`. Không có D1 ID thật, bank account, webhook secret hoặc Worker production. Chỉ được mở cờ khi chủ dự án duyệt rõ.
 - APK Android chưa được build/phát hành. Không tạo tài khoản dịch vụ, deploy, bật thanh toán hoặc phát sinh phí nếu chưa có duyệt riêng.
 - PR #2 vẫn là Draft và đang nhắm tới nhánh `work/human-understanding-core`, không phải `main`. Không merge hoặc đổi base trong đợt này.
 

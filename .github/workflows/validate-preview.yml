@@ -12,6 +12,7 @@ on:
     paths:
       - 'preview-site/**'
       - 'scripts/validate-preview.mjs'
+      - 'tests/**'
       - '.github/workflows/validate-preview.yml'
 jobs:
   validate:
