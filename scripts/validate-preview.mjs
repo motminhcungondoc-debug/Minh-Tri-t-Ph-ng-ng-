@@ -20,6 +20,11 @@ assert.ok(html.includes('id="calligraphy"') && html.includes('id="research"') &&
 assert.ok(html.includes('id="soundToggle"'), 'sound control missing');
 assert.match(html, /data-dict="han"/, 'Han dictionary tab missing');
 assert.match(html, /data-dict="nom"/, 'Han-Nom dictionary tab missing');
+assert.match(html, /function safeText\(v\)/, 'dictionary text escaping helper missing');
+assert.match(html, /function safeHref\(v\)/, 'dictionary source URL validator missing');
+assert.match(html, /safeText\(e\.attestation\)/, 'dictionary attestations must be escaped before rendering');
+assert.match(html, /safeText\(meanings\)/, 'dictionary meanings must be escaped before rendering');
+assert.match(html, /\['http:','https:'\]\.includes\(u\.protocol\)/, 'dictionary source links must reject unsafe URL schemes');
 assert.match(html, /serviceWorker\.register\('\.\/sw\.js'\)/, 'service worker registration missing');
 assert.equal(han.collection_id, 'HAN-LOOKUP');
 assert.equal(nom.collection_id, 'HAN-NOM-LOOKUP');
