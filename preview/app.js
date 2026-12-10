@@ -22,9 +22,22 @@ const library = [
  {id:"HM-MT-020",name:"Bói bài Tây",symbol:"♠",group:"Bói & chiêm nghiệm",desc:"Bộ 52 lá, cách xào/rút, trải bài và diễn giải theo từng trường phái.",pages:["Phạm vi thư viện","Cần xác định bộ bài 52 lá, quy tắc xào và rút, vị trí trải bài, chiều xuôi/ngược nếu trường phái sử dụng, cùng cách xử lý lá trùng.","Mỗi ý nghĩa lá và tổ hợp phải gắn với trường phái/tài liệu nguồn. Không trộn nhiều hệ diễn giải mà không ghi xuất xứ.","Kết quả trình bày như công cụ tự suy ngẫm, không cam kết dự đoán chắc chắn."],note:"Mới bổ sung vào phạm vi triển khai; chưa có bộ quy tắc rút bài và diễn giải được duyệt."}
 ];
 const bookGrid=document.getElementById('thu-vien-so');
-if(bookGrid){
- bookGrid.innerHTML=library.map(item=>`<article class="book-card"><div><span class="book-id">${item.id} · ${item.group.toUpperCase()}</span><div class="book-symbol">${item.symbol}</div><h3>${item.name}</h3><p>${item.desc}</p></div><button type="button" data-open-book="${item.id}">Mở sách và lật trang ↗</button></article>`).join('');
+let activeFilter='Tất cả';
+function renderLibrary(){
+ if(!bookGrid)return;
+ const q=(document.getElementById('librarySearch')?.value||'').trim().toLocaleLowerCase('vi');
+ const shown=library.filter(item=>(activeFilter==='Tất cả'||item.group===activeFilter)&&[item.name,item.group,item.desc,item.id].join(' ').toLocaleLowerCase('vi').includes(q));
+ bookGrid.innerHTML=shown.map(item=>`<article class="book-card"><div><span class="book-id">${item.id} · ${item.group.toUpperCase()}</span><div class="book-symbol">${item.symbol}</div><h3>${item.name}</h3><p>${item.desc}</p></div><button type="button" data-open-book="${item.id}">Mở sách và lật trang ↗</button></article>`).join('')||'<p class="library-empty">Chưa tìm thấy chủ đề phù hợp. Hãy thử từ khóa khác.</p>';
+ const result=document.getElementById('libraryResult');if(result)result.textContent=`Hiển thị ${shown.length} / ${library.length} chủ đề`;
 }
+renderLibrary();
+document.getElementById('librarySearch')?.addEventListener('input',renderLibrary);
+document.getElementById('libraryFilters')?.addEventListener('click',event=>{
+ const button=event.target.closest('[data-filter]');if(!button)return;
+ activeFilter=button.dataset.filter;
+ document.querySelectorAll('.filter-chip').forEach(chip=>chip.classList.toggle('active',chip===button));
+ renderLibrary();
+});
 const reader=document.getElementById('reader');let activeBook=null;let pageIndex=0;let touchStartX=0;
 const byId=id=>library.find(item=>item.id===id);
 function renderPage(){
