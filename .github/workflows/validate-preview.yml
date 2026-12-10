@@ -6,6 +6,7 @@ on:
     paths:
       - 'preview-site/**'
       - 'scripts/validate-preview.mjs'
+      - 'tests/**'
       - '.github/workflows/validate-preview.yml'
   pull_request:
     paths:
@@ -22,3 +23,5 @@ jobs:
           node-version: 22
       - run: node scripts/validate-preview.mjs
       - run: node scripts/validate-content.mjs
+      - name: Run core unit tests
+        run: node --test tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs
