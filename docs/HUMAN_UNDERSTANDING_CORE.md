@@ -131,3 +131,20 @@ Chưa triển khai:
 - xác thực bảo mật, xóa/xuất dữ liệu và kiểm thử trên Android.
 
 Không được đánh dấu hoàn thành sản phẩm trước khi các mục trên có mã chạy được và kiểm thử.
+
+
+## 11. Chuẩn quản trị tri thức và nghiệm thu
+Các tài liệu chuẩn bắt buộc được áp dụng cùng tài liệu này:
+- `docs/FOUNDATION_CHARTER_V1.0.md`: sản phẩm là gì, phục vụ ai, mục tiêu, giới hạn và nguyên tắc.
+- `docs/KNOWLEDGE_EVIDENCE_VALIDATION_STANDARD_V1.0.md`: phân tầng tri thức, hồ sơ nguồn, quyền, kiểm chứng và mức độ chắc chắn.
+- `docs/MODULE_SPECIFICATION_STANDARD_V1.0.md`: mẫu đặc tả, adapter contract và cổng cho phép tham gia báo cáo.
+- `docs/PRODUCT_FUNCTIONAL_SPEC_V1.0.md`: chức năng ứng dụng, kiến trúc offline-first, quyền riêng tư và điều kiện APK cá nhân.
+- `docs/MODULE_ROLLOUT_PLAN_V1.0.md`: thứ tự triển khai theo phụ thuộc kỹ thuật và các cổng nghiệm thu.
+
+Quy tắc bổ sung:
+- Tách độ tái lập của phép tính, chất lượng nguồn, bằng chứng thực nghiệm, phạm vi diễn giải và độ đầy đủ bối cảnh; không dùng một confidence score chung.
+- Mọi nguồn phải có thông tin ấn bản/vị trí trích dẫn/quyền sử dụng/ngày rà soát.
+- Mọi văn bản cổ phải giữ nguyên bản bất biến và tách ảnh scan, transcription, phiên âm, dịch, chú giải và dị bản.
+- Danh mục lĩnh vực không đồng nghĩa mô-đun đã hoạt động. Chỉ module vượt cổng nghiệm thu mới được tham gia báo cáo.
+- Không ghi nhận thang đo tự soạn là công cụ tâm lý chuẩn hóa; không dùng kết quả huyền học để chẩn đoán hoặc quyết định thay người dùng.
+- Triển khai sản phẩm cá nhân trên Android, không yêu cầu đăng App Store/Google Play; ưu tiên chạy cục bộ và không phát sinh chi phí.
