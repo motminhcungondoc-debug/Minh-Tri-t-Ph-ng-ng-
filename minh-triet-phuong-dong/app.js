@@ -75,7 +75,7 @@ if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator
 function setupHumanUnderstandingInterview(){
  const start=$('#startInterview'),panel=$('#interviewPanel'),mount=$('#questionMount'),progress=$('#interviewProgress'),summary=$('#interviewSummary');
  if(!start||!window.HumanUnderstandingInterview)return;
- let questionnaire=null,answers={},current=null,questionIndex=0;
+ let questionnaire=null,answers={},skippedIds=[],current=null,questionIndex=0;
  const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  async function loadQuestionnaire(){
   const response=await fetch('../data/questionnaires/intake-v1.json',{cache:'no-cache'});
@@ -95,7 +95,7 @@ function setupHumanUnderstandingInterview(){
   summary.innerHTML='';
  }
  function next(){
-  current=window.HumanUnderstandingInterview.getNextQuestion(questionnaire,answers,{sensitiveOptIn:$('#sensitiveOptIn').checked});
+  current=window.HumanUnderstandingInterview.getNextQuestion(questionnaire,answers,{sensitiveOptIn:$('#sensitiveOptIn').checked,skippedIds:skippedIds});
   if(current)render(current);else showSummary();
  }
  function readAnswer(){
@@ -107,18 +107,18 @@ function setupHumanUnderstandingInterview(){
   panel.hidden=false;mount.innerHTML='';progress.textContent='Đã hoàn thành phần tìm hiểu ban đầu';
   const result=window.HumanUnderstandingInterview.buildIntakeSummary(questionnaire,answers);
   summary.innerHTML='<article class="interview-summary"><h3>Tóm tắt câu trả lời của bạn</h3><p>'+result.answered_count+' câu đã trả lời. Chưa tạo kết luận về tính cách hoặc dự đoán.</p>'+(result.answers.length?result.answers.map(a=>'<div class="summary-answer"><b>'+esc(a.prompt)+'</b><p>'+esc(Array.isArray(a.answer)?a.answer.join(', '):a.answer)+'</p></div>').join(''):'<p class="muted">Bạn chưa cung cấp câu trả lời nào.</p>')+'<p class="tiny muted">'+esc(result.notice)+'</p><button id="restartInterview" class="btn outline" type="button">Bắt đầu lại</button></article>';
-  $('#restartInterview').onclick=()=>{answers={};questionIndex=0;summary.innerHTML='';next()};
+  $('#restartInterview').onclick=()=>{answers={};skippedIds=[];questionIndex=0;summary.innerHTML='';next()};
   $('#submitAnswer').hidden=true;$('#skipQuestion').hidden=true;
  }
  start.addEventListener('click',async()=>{
   if(!$('#interviewConsent').checked){toast('Hãy xác nhận đồng ý xử lý câu trả lời trong phiên trước khi bắt đầu.');return}
   start.disabled=true;start.textContent='Đang chuẩn bị...';
-  try{questionnaire=await loadQuestionnaire();answers={};questionIndex=0;panel.hidden=false;$('#submitAnswer').hidden=false;$('#skipQuestion').hidden=false;next();}
+  try{questionnaire=await loadQuestionnaire();answers={};skippedIds=[];questionIndex=0;panel.hidden=false;$('#submitAnswer').hidden=false;$('#skipQuestion').hidden=false;next();}
   catch(error){toast('Chưa tải được bộ câu hỏi. Hãy chạy ứng dụng qua static server.');}
   finally{start.disabled=false;start.textContent='Bắt đầu lại cuộc đối thoại'}
  });
  $('#submitAnswer').addEventListener('click',()=>{if(!current)return;const value=readAnswer();if(value!==undefined&&value!==''&&(!Array.isArray(value)||value.length))answers[current.id]=value;next()});
- $('#skipQuestion').addEventListener('click',()=>{if(current)next()});
+ $('#skipQuestion').addEventListener('click',()=>{if(current){skippedIds.push(current.id);next()}});
 }
 setupHumanUnderstandingInterview();
 
