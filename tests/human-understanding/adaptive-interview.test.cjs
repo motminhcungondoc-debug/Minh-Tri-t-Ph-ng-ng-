@@ -38,7 +38,7 @@ test("empty selections and whitespace are not treated as answers", () => {
 });
 
 test("asks a work follow-up when the user is between jobs", () => {
-  const answers = {"PUR-01":["Công việc và định hướng"],"PER-01":"Tùy hoàn cảnh","PER-02":"Tập trung xử lý ngay","WRK-01":"Đang tìm việc/chuyển việc"};
+  const answers = {"PUR-01":["Công việc và định hướng"],"PER-01":"Tùy hoàn cảnh","PER-02":"Tập trung xử lý ngay","WRK-01":"Đang tìm việc/chuyển việc","WRK-02":"Đang tìm cơ hội phù hợp","WRK-03":"Ổn định thu nhập"};
   assert.equal(engine.getNextQuestion(intake, answers, {}).id, "WRK-04");
 });
 
