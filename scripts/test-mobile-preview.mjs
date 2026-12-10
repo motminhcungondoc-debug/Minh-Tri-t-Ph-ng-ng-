@@ -146,6 +146,7 @@ try {
         await page.reload({ waitUntil: 'domcontentloaded' });
         await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'), { timeout: 10000 });
         await page.locator('.bottom button[data-screen="lookup"]').click();
+        await page.locator('[data-dict="nom"]').click();
         await page.locator('#lookupQuery').fill('U+215F6');
         assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
         const offlineNomGlyph = await page.locator('#lookupResults .glyph').evaluate(el => ({ text: el.textContent.trim(), available: el.dataset.glyphAvailable }));
