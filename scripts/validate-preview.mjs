@@ -17,6 +17,13 @@ const icon = await readFile('preview-site/icons/icon.svg', 'utf8');
 const icon192 = await readFile('preview-site/icons/icon-192.png');
 const icon512 = await readFile('preview-site/icons/icon-512.png');
 
+assert.match(html, /--han-font:/, 'CJK/Hán-Nôm font fallback stack missing');
+assert.match(html, /font-family:var\(--han-font\)/, 'Hán-Nôm character font rule missing');
+assert.match(html, /aria-label="Điều hướng chính trên điện thoại"/, 'mobile navigation label missing');
+for (const screen of ['home','understand','library','lookup','digitize','calligraphy','research','reading','tools','modules','profile']) {
+  assert.match(html, new RegExp('data-screen="' + screen + '"'), 'navigation entry missing: ' + screen);
+}
+assert.match(html, /overflow-x:auto/, 'mobile navigation must remain horizontally reachable');
 assert.match(html, /id="lookup"/, 'lookup screen missing');
 assert.match(html, /id="digitize"/, 'classical text digitization screen missing');
 assert.match(html, /id="classicalRecordForm"/, 'digitization form missing');
