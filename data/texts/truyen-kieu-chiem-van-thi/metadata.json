@@ -1,0 +1,26 @@
+{
+  "id": "WORK-KIEU-CHIEM-VAN-THI",
+  "title": "Truyện Kiều — bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú",
+  "creator": "Nguyễn Du",
+  "edition_identity": "Wikisource page titled Truyện Kiều; page description identifies this as bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú",
+  "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u",
+  "source_revision": {
+    "oldid": "205132",
+    "last_updated": "2026-05-06"
+  },
+  "expected_verse_count": 3254,
+  "rights": {
+    "underlying_work": "public domain as marked on source page",
+    "transcription": "CC BY-SA per Wikisource page footer",
+    "commercial_reuse": "permitted subject to attribution and share-alike; verify images separately"
+  },
+  "status": "metadata_verified_full_text_not_imported",
+  "access_date": "2026-12-10",
+  "validation": [
+    "verify exact edition identity against scan and bibliography",
+    "preserve verse numbering and punctuation",
+    "compare variants with other editions",
+    "store Wikisource contributor attribution and CC BY-SA notice",
+    "do not combine with Trương Vĩnh Ký 1911 edition"
+  ]
+}
