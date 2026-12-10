@@ -189,6 +189,15 @@
       "use": "Evidence boundary for claims that fingerprint patterns predict physical ability; not direct evidence about all personality claims.",
       "access_status": "public_abstract_and_article",
       "rights_note": "Cite the paper; do not overgeneralize its scope beyond objectively measured physical ability."
+    },
+    {
+      "id": "SRC-ITC-TEST-ADAPTATION-2017",
+      "name": "International Test Commission — Guidelines for Translating and Adapting Tests, Second Edition",
+      "url": "https://www.intestcom.org/page/14",
+      "type": "test_translation_adaptation_guideline",
+      "use": "Chuẩn hóa quy trình dịch và thích nghi thang đo: quyền, tương đương khái niệm, khác biệt văn hóa-ngôn ngữ, thử nghiệm pilot, xác nhận, chấm điểm và tài liệu hóa.",
+      "access_status": "public_guideline_copyrighted",
+      "rights_note": "Guideline có bản PDF tải công khai nhưng nội dung thuộc bản quyền ITC; dùng làm chuẩn tham chiếu, không sao chép toàn văn. PDF chính thức: https://www.intestcom.org/files/guideline_test_adaptation_2ed.pdf"
     }
   ]
 }
