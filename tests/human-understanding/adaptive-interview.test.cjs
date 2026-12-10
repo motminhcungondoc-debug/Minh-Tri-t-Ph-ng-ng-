@@ -36,3 +36,13 @@ test("empty selections and whitespace are not treated as answers", () => {
   const next = engine.getNextQuestion(intake, {"PUR-01":[],"PER-01":"   "}, {});
   assert.equal(next.id, "PUR-01");
 });
+
+test("asks a work follow-up when the user is between jobs", () => {
+  const answers = {"PUR-01":["Công việc và định hướng"],"PER-01":"Tùy hoàn cảnh","PER-02":"Tập trung xử lý ngay","WRK-01":"Đang tìm việc/chuyển việc"};
+  assert.equal(engine.getNextQuestion(intake, answers, {}).id, "WRK-04");
+});
+
+test("asks a stability follow-up after a low self-rating", () => {
+  const answers = {"PUR-01":["Sự ổn định trong cuộc sống"],"PER-01":"Tùy hoàn cảnh","PER-02":"Tập trung xử lý ngay","WRK-01":"Khác","WRK-02":"x","WRK-03":"x","STB-01":2};
+  assert.equal(engine.getNextQuestion(intake, answers, {}).id, "STB-03");
+});
