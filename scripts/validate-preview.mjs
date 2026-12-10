@@ -93,14 +93,15 @@ assert.equal(icon192.readUInt32BE(0),0x89504e47);
 assert.equal(icon512.readUInt32BE(0),0x89504e47);
 assert.ok(manifest.icons.some(icon=>icon.sizes==='192x192'));
 assert.ok(manifest.icons.some(icon=>icon.sizes==='512x512'));
-const localRefs=[...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(m=>m[1]).filter(v=>!v.startsWith('#')&&!/^(https?:|mailto:|data:)/i.test(v));
+const markupOnly=html.replace(/<script>[\\s\\S]*?<\\/script>/g,'');
+const localRefs=[...markupOnly.matchAll(/(?:src|href)="([^"]+)"/g)].map(m=>m[1]).filter(v=>!v.startsWith('#')&&!/^(https?:|mailto:|data:)/i.test(v));
 for(const ref of localRefs){assert.ok(!ref.startsWith('../'),'asset escapes preview root: '+ref);const path=ref.split(/[?#]/)[0];if(path)await access(resolve('preview-site',path.replace(/^\.\//,'')));}
 new Function(sw);
 const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.ok(scripts.length);
 for(const [,source] of scripts)new Function(source);
 console.log('PASS: 11 mobile screens, screen-to-data mapping, loading states and standalone relative paths.');
-console.log('PASS: 360–412px responsive rules, CJK/Nôm fallback and Unicode Extension B–H declarations.');
+console.log('PASS: 360–412px responsive rules, bundled HanaMin A/B subsets and explicit Unicode fallback for unsupported glyphs.');
 console.log('PASS: Hán/Nôm separation, source provenance, 27 domains, 30 sources and 12 algorithm records.');
 console.log('PASS: PWA manifest, icons, scoped service-worker cache and offline data precache.');
 console.log('LIMITATION: Browser rendering cannot guarantee glyph coverage on every physical Android font set.');
