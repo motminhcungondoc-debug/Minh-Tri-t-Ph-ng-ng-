@@ -146,7 +146,12 @@ try {
         await page.reload({ waitUntil: 'domcontentloaded' });
         await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'), { timeout: 10000 });
         await page.locator('.bottom button[data-screen="lookup"]').click();
-        assert.ok((await page.locator('#lookupResults').innerText()).includes('天'));
+        await page.locator('#lookupQuery').fill('U+215F6');
+        assert.ok((await page.locator('#lookupResults').innerText()).includes('trời'));
+        const offlineNomGlyph = await page.locator('#lookupResults .glyph').evaluate(el => ({ text: el.textContent.trim(), available: el.dataset.glyphAvailable }));
+        assert.deepEqual(offlineNomGlyph, { text: '𡗶', available: 'true' }, 'Bundled Nôm font must remain available offline');
+        await page.locator('.bottom button[data-screen="profile"]').click();
+        assert.ok((await page.locator('#connectionStatus').innerText()).includes('ngoại tuyến'));
         await context.setOffline(false);
 
         // Also test the primary PWA shell that contains the live interview and Can Chi engine.
