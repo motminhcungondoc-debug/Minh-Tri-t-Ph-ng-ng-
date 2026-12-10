@@ -93,7 +93,7 @@ assert.equal(icon192.readUInt32BE(0),0x89504e47);
 assert.equal(icon512.readUInt32BE(0),0x89504e47);
 assert.ok(manifest.icons.some(icon=>icon.sizes==='192x192'));
 assert.ok(manifest.icons.some(icon=>icon.sizes==='512x512'));
-const markupOnly=html.replace(/<script>[\\s\\S]*?<\\/script>/g,'');
+const markupOnly=html.replace(/<script>[\s\S]*?<\/script>/g,'');
 const localRefs=[...markupOnly.matchAll(/(?:src|href)="([^"]+)"/g)].map(m=>m[1]).filter(v=>!v.startsWith('#')&&!/^(https?:|mailto:|data:)/i.test(v));
 for(const ref of localRefs){assert.ok(!ref.startsWith('../'),'asset escapes preview root: '+ref);const path=ref.split(/[?#]/)[0];if(path)await access(resolve('preview-site',path.replace(/^\.\//,'')));}
 new Function(sw);
