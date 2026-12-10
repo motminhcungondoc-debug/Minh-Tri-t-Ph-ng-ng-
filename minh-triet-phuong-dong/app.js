@@ -124,3 +124,25 @@ function setupHumanUnderstandingInterview(){
 }
 setupHumanUnderstandingInterview();
 
+
+
+function setupCanChiCalculator(){
+ const form=document.querySelector('#canChiForm');
+ const result=document.querySelector('#canChiResult');
+ if(!form||!window.MinTrietSexagenary)return;
+ const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const date=document.querySelector('#canChiDate').value;
+  const time=document.querySelector('#canChiTime').value;
+  const policy=document.querySelector('#canChiBoundary').value;
+  if(!date||!time){result.innerHTML='<p class="muted">Cần nhập đủ ngày và giờ.</p>';return;}
+  try{
+   const hour=Number(time.split(':')[0]);
+   const day=window.MinTrietSexagenary.dayPillar(date,policy);
+   const hourPillar=window.MinTrietSexagenary.hourPillar(date,hour,policy);
+   result.innerHTML='<article class="calendar-result-card"><div class="eyebrow">KẾT QUẢ TÍNH TOÁN · '+esc(window.MinTrietSexagenary.version)+'</div><div class="calendar-result-grid"><div><small>Can Chi ngày</small><strong>'+esc(day.name)+'</strong><span>JDN '+esc(day.jdn)+'</span></div><div><small>Can Chi giờ</small><strong>'+esc(hourPillar.name)+'</strong><span>Địa chi giờ '+esc(hourPillar.branch)+'</span></div></div><p class="tiny muted">Quy ước: '+(policy==='zi_hour_start'?'Giờ Tý 23:00 tính sang ngày kế tiếp':'Ngày đổi lúc 00:00')+'. Ngày dùng để tính can giờ: '+esc(hourPillar.effective_day_for_hour_stem)+'.</p></article>';
+  }catch(error){result.innerHTML='<p class="error-text">'+esc(error.message||'Không thể tính dữ liệu này.')+'</p>';}
+ });
+}
+setupCanChiCalculator();
