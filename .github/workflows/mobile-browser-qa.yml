@@ -32,6 +32,8 @@ jobs:
         run: npm install --no-save --package-lock=false playwright
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
+      - name: Install CJK fallback fonts for glyph rendering checks
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - name: Run mobile browser regression suite
         run: node scripts/test-mobile-preview.mjs
       - name: Upload mobile screenshots
