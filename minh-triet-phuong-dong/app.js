@@ -29,4 +29,44 @@ $('#closeModal').onclick=hideModal;$('#modalClose2').onclick=hideModal;$('#modal
 function toast(s){const el=$('#toast');el.textContent=s;el.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 $('#payBtn').onclick=()=>toast('QR chưa thể tạo: cần cấu hình ngân hàng và số tài khoản nhận tiền.');
 $('#copyMemo').onclick=()=>{navigator.clipboard?.writeText('MINHTRIET KNG-1990').then(()=>toast('Đã sao chép nội dung chuyển khoản mẫu.')).catch(()=>toast('Nội dung mẫu: MINHTRIET KNG-1990'))};
+
+async function loadKnowledgeLibrary(){
+ const catalogUrl='../data/catalog/knowledge-domains.json';
+ const sourceUrl='../data/catalog/source-register.json';
+ const search=$('#domainSearch'),filter=$('#domainFilter'),grid=$('#domainCatalog'),count=$('#domainCount'),sourceList=$('#sourceList');
+ const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ const statusLabel={catalogue_seed:'Khung danh mục — chưa đồng nghĩa đã có toàn văn',design_required:'Cần thiết kế và kiểm thử',education_only_no_raw_biometrics:'Chỉ nội dung giáo dục; không thu thập vân tay'};
+ const rightsLabel={
+  public_domain_work_cc_by_sa_transcription:'Tác phẩm công cộng; bản chép cần ghi công/chia sẻ tương tự',
+  public_domain_claim_rights_review:'Tác phẩm cổ; bản chép/ảnh cần rà soát riêng',
+  public_access_rights_unknown:'Có thể tra cứu; quyền tái phân phối chưa rõ',
+  open_metadata_cc_by_sa_source_files_linked:'Metadata CC BY-SA; kiểm tra quyền từng tệp',
+  public_with_item_level_terms:'Có điều kiện theo từng văn bản',
+  link_only_bulk_download_prohibited:'Chỉ liên kết; không tải tự động hàng loạt',
+  bibliographic_reference_only:'Chỉ dùng thông tin thư mục/trích dẫn',
+  not_verified_do_not_import:'Chưa xác minh; chưa nhập dữ liệu'
+ };
+ try{
+  const [catalogResponse,sourceResponse]=await Promise.all([fetch(catalogUrl,{cache:'no-cache'}),fetch(sourceUrl,{cache:'no-cache'})]);
+  if(!catalogResponse.ok||!sourceResponse.ok)throw new Error('Không tải được dữ liệu catalog.');
+  const catalog=await catalogResponse.json(),sourceData=await sourceResponse.json();
+  const domains=Array.isArray(catalog.domains)?catalog.domains:[];
+  const sources=Array.isArray(sourceData.sources)?sourceData.sources:[];
+  function renderDomains(){
+   const q=(search.value||'').trim().toLocaleLowerCase('vi'),status=filter.value;
+   const rows=domains.filter(d=>(status==='all'||d.status===status)&&[d.id,d.slug,d.name,...(d.subdomains||[])].join(' ').toLocaleLowerCase('vi').includes(q));
+   count.textContent='Hiển thị '+rows.length+' / '+domains.length+' lĩnh vực';
+   grid.innerHTML=rows.map(d=>'<article class="domain-card"><div class="domain-meta"><span>'+esc(d.id)+'</span><span class="domain-status">'+esc(statusLabel[d.status]||d.status)+'</span></div><h3>'+esc(d.name)+'</h3><p class="domain-slug">'+esc(d.slug)+'</p><div class="domain-tags">'+(d.subdomains||[]).map(s=>'<span>'+esc(s)+'</span>').join('')+'</div></article>').join('')||'<p class="muted">Không tìm thấy lĩnh vực phù hợp.</p>';
+  }
+  search.addEventListener('input',renderDomains);filter.addEventListener('change',renderDomains);renderDomains();
+  const selected=sources.filter(s=>/WIKISOURCE-KIEU-1911|NOMFOUNDATION-KIEU|NATIONAL-DIGITAL-CULTURE-KIEU|CBETA-TERMS-2026|CTEXT-FAQ|BOI-KIEU-RESEARCH|BOI-BAY-TAY-OPEN/.test(s.id));
+  sourceList.innerHTML=selected.map(s=>'<article class="source-item"><h4>'+esc(s.name)+'</h4><p>'+esc(s.use||'')+'</p><small>'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo</a>':'<small>Chưa có nguồn được xác minh</small>')+'</article>').join('');
+ }catch(error){
+  count.textContent='Chưa nạp được kho dữ liệu. Hãy mở ứng dụng qua máy chủ tĩnh từ thư mục gốc repository.';
+  grid.innerHTML='<p class="muted">Danh mục không bị mất; tệp chuẩn nằm trong data/catalog/.</p>';
+  sourceList.innerHTML='<p class="muted">Chưa tải được danh mục nguồn.</p>';
+ }
+}
+loadKnowledgeLibrary();
+
 if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
