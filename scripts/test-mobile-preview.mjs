@@ -131,6 +131,37 @@ try {
         await page.locator('.bottom button[data-screen="lookup"]').click();
         assert.ok((await page.locator('#lookupResults').innerText()).includes('天'));
         await context.setOffline(false);
+
+        // Also test the primary PWA shell that contains the live interview and Can Chi engine.
+        const mainPage = await context.newPage();
+        const mainErrors = [];
+        mainPage.on('pageerror', error => mainErrors.push(error.message));
+        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
+        await mainPage.waitForFunction(() => document.querySelector('#domainCount')?.textContent.includes('lĩnh vực'));
+        await noHorizontalOverflow(mainPage, width, 'primary-app-home');
+        assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
+        await mainPage.locator('#menuBtn').click();
+        assert.ok((await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
+        await mainPage.locator('#nav a[href="#cong-cu-can-chi"]').click();
+        await mainPage.waitForFunction(() => location.hash === '#cong-cu-can-chi');
+        assert.ok(!(await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
+        await mainPage.locator('#canChiDate').fill('1990-01-01');
+        await mainPage.locator('#canChiTime').fill('12:00');
+        await mainPage.locator('#canChiForm button[type="submit"]').click();
+        assert.ok((await mainPage.locator('#canChiResult').innerText()).includes('Can Chi ngày'));
+        await noHorizontalOverflow(mainPage, width, 'primary-app-calendar');
+        if (width === 390) {
+          await mainPage.locator('#menuBtn').click();
+          await mainPage.locator('#nav a[href="#thau-hieu"]').click();
+          await mainPage.locator('#interviewConsent').check();
+          await mainPage.locator('#startInterview').click();
+          await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
+          assert.ok((await mainPage.locator('#interviewProgress').innerText()).includes('Câu hỏi'));
+          await mainPage.locator('#skipQuestion').click();
+          await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
+        }
+        assert.deepEqual(mainErrors, [], `Primary app JavaScript errors: ${mainErrors.join('; ')}`);
+        await mainPage.close();
         assert.deepEqual(pageErrors, [], `Browser JavaScript errors: ${pageErrors.join('; ')}`);
       } else {
         await page.screenshot({ path: `test-artifacts/mobile-${width}-home.png`, fullPage: true });
