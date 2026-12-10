@@ -45,6 +45,7 @@ try {
       page.on('pageerror', error => pageErrors.push(error.message));
       await page.goto(baseUrl, { waitUntil: 'networkidle' });
       await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'));
+      await page.waitForFunction(() => { const statuses=[...document.querySelectorAll('.screen-status')]; return statuses.length===11 && statuses.every(el=>el.dataset.state==='ready'); }, { timeout: 20000 });
       await page.waitForFunction(() => [...document.querySelectorAll('[data-status-for]')].length === 11 && [...document.querySelectorAll('[data-status-for]')].every(node => node.dataset.state === 'ready'));
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
       assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
