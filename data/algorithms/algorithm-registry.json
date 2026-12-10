@@ -17,12 +17,29 @@
         "day_pillar",
         "hour_pillar"
       ],
-      "status": "planned",
+      "status": "partial_engine_day_hour_only",
       "tests_required": [
         "known historical dates",
         "solar-term boundary",
         "timezone boundary"
-      ]
+      ],
+      "implementation_ref": "src/calendar/sexagenary-day-hour.js",
+      "method_version": "0.1.0",
+      "scope": [
+        "Gregorian date to sexagenary day index",
+        "local civil hour to earthly branch",
+        "hour stem using day-stem rule",
+        "explicit day-boundary policy"
+      ],
+      "excluded": [
+        "lunar date conversion",
+        "year pillar boundary",
+        "month pillar by solar terms",
+        "true-solar-time correction",
+        "full BaZi chart"
+      ],
+      "validation_status": "anchor_and_cycle_tests_pending",
+      "notes": "Deliberately limited, reproducible day/hour arithmetic engine; not a complete Can-Chi or BaZi engine."
     },
     {
       "id": "ALG-LUNAR-001",
