@@ -1,4 +1,4 @@
-const CACHE_NAME='minh-triet-pwa-v0.3.0';
+const CACHE_NAME='minh-triet-pwa-v0.4.0';
 const CORE_ASSETS=[
  './',
  './index.html',
@@ -7,7 +7,12 @@ const CORE_ASSETS=[
  './icons/icon-192.png',
  './icons/icon-512.png',
  './data/han-dictionary.json',
- './data/nom-dictionary.json'
+ './data/nom-dictionary.json',
+ './data/calligraphy-collection.json',
+ './data/ritual-research.json',
+ './data/traditions-timeline.json',
+ './data/reading-library.json',
+ './data/app-preferences.json'
 ];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE_ASSETS)).then(()=>self.skipWaiting()));
