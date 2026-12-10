@@ -126,7 +126,8 @@ Không gán nghiệp, tiền kiếp hoặc phẩm chất đạo đức như sự
 Chưa triển khai:
 - lưu hồ sơ người dùng;
 - các domain adapter chạy thật;
-- báo cáo luận giải tự động có đối chiếu bằng chứng và xác minh với người dùng;
+- bộ tạo báo cáo sơ bộ từ claim có nguồn và bộ chọn câu hỏi xác minh; chưa có adapter chuyên môn để tạo claim thật;
+- báo cáo luận giải tổng hợp cuối cùng;
 - xác thực bảo mật, xóa/xuất dữ liệu và kiểm thử trên Android.
 
 Không được đánh dấu hoàn thành sản phẩm trước khi các mục trên có mã chạy được và kiểm thử.
