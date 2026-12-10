@@ -117,3 +117,10 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Sau khi hoàn tất, giao diện chỉ hiển thị tóm tắt câu trả lời, không tự gán tính cách hoặc tạo kết luận cuối cùng.
 - Đã cập nhật hướng dẫn chạy thử tại `minh-triet-phuong-dong/README.md`.
 - Chưa kiểm thử trực tiếp bằng trình duyệt/Node trong môi trường hiện tại; chưa xác nhận hiển thị Android, bàn phím di động, khả năng truy cập offline hoặc hiệu năng trên thiết bị yếu.
+
+
+### Bổ sung kiểm tra logic — 10/12/2026
+- Đã bổ sung câu hỏi phụ theo điều kiện: người đang tìm việc/tạm nghỉ và người tự đánh giá mức ổn định ở mức thấp.
+- Đã kiểm tra cú pháp JavaScript của bộ điều phối và tệp PWA bằng V8: đạt.
+- Đã chạy 9 kiểm tra hành vi trực tiếp trên mã bộ điều phối và bộ câu hỏi hiện tại: 9/9 đạt (câu đầu tiên, opt-in nhạy cảm, điều kiện câu hỏi phụ, bỏ qua, câu trả lời rỗng, hỏi sâu công việc, hỏi sâu ổn định, tóm tắt không kết luận).
+- Tệp kiểm thử tự động Node.js đã được bổ sung 8 ca; chưa chạy lệnh `node --test` trong môi trường máy phát triển của dự án.
