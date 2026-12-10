@@ -38,8 +38,9 @@
         "true-solar-time correction",
         "full BaZi chart"
       ],
-      "validation_status": "anchor_and_cycle_tests_pending",
-      "notes": "Deliberately limited, reproducible day/hour arithmetic engine; not a complete Can-Chi or BaZi engine."
+      "validation_status": "17_direct_runtime_checks_passed_node_test_suite_not_yet_run",
+      "notes": "Deliberately limited, reproducible day/hour arithmetic engine; not a complete Can-Chi or BaZi engine.",
+      "tests_file": "tests/calendar/sexagenary-day-hour.test.cjs"
     },
     {
       "id": "ALG-LUNAR-001",
