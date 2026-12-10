@@ -132,3 +132,8 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Đã thêm nghiên cứu tổng quan/meta-analysis năm 2026 về dấu vân tay và năng lực thể chất vào nguồn; kết quả không ủng hộ việc dùng dấu vân tay để định hướng/chọn vận động viên. Không diễn giải nghiên cứu này thành bằng chứng trực tiếp cho mọi tuyên bố về tính cách.
 - Đã tạo `docs/PSYCHOLOGY_INTEGRATION_STANDARDS.md` và `data/psychology/assessment-catalog.json`.
 - Chưa dịch, chuẩn hóa hoặc tích hợp thang đo Big Five; cần đánh giá phiên bản gốc, dịch/đối chiếu, phỏng vấn nhận thức, pilot và kiểm định trên nhóm người dùng Việt Nam trước khi công bố điểm.
+
+
+### Bổ sung nguồn dịch và thích nghi thang đo
+- Đã bổ sung International Test Commission (ITC) Guidelines for Translating and Adapting Tests (Second Edition) vào source register.
+- Quy trình dịch thang đo tiếng Việt được nâng thành quy trình thích nghi văn hóa-ngôn ngữ có nhiều chuyên gia, thử nghiệm nhận thức, pilot, xác nhận và tài liệu hóa; không coi dịch sát chữ là đủ.
