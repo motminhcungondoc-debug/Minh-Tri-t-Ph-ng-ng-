@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const intake = require("../data/questionnaires/intake-v1.json");
-const engine = require("../src/human-understanding/adaptive-interview.js");
+const intake = require("../../data/questionnaires/intake-v1.json");
+const engine = require("../../src/human-understanding/adaptive-interview.js");
 
 test("returns one question at a time", () => {
   const next = engine.getNextQuestion(intake, {}, {});
