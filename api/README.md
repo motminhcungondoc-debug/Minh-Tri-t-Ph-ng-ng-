@@ -1,0 +1,40 @@
+# Backend API
+
+Status: design/specification only. No production endpoint is deployed.
+
+## Required modules
+- auth: register, login, logout, refresh/revoke session, password reset, verification.
+- members: profile, consent, device/session list, export/delete requests.
+- content: public catalogue, preview, private full content with entitlement check.
+- orders: create order, inspect status, cancel/expire.
+- payments: provider webhook, transaction ledger, reconciliation, refunds.
+- entitlements: grant/revoke product-specific access.
+- admin: role and permission checks, content review/publish, price management, audit log.
+
+## Payment flow
+1. API creates an order with immutable product/price snapshot and unique order code.
+2. API creates QR payload for exact amount and order code.
+3. Provider sends webhook to server.
+4. Server authenticates webhook, validates receiving account, direction=in, amount, order code and provider transaction ID.
+5. Database transaction records webhook idempotently, marks order paid once, and grants only the purchased entitlement.
+6. Browser polls order status; it cannot mark itself paid.
+
+Never accept a client-side "payment success" flag or screenshot as authoritative. Do not store provider secrets in source control. Production webhook activation requires an owner-controlled provider account, bank linking, secrets, HTTPS endpoint and test transactions.
+
+## Minimum endpoints (target)
+- POST /api/v1/auth/register
+- POST /api/v1/auth/login
+- POST /api/v1/auth/logout
+- GET  /api/v1/members/me
+- GET  /api/v1/catalog
+- GET  /api/v1/content/:id/preview
+- GET  /api/v1/content/:id/full
+- POST /api/v1/orders
+- GET  /api/v1/orders/:id
+- POST /api/v1/payments/webhooks/:provider
+- GET  /api/v1/admin/content
+- POST /api/v1/admin/content
+- PATCH /api/v1/admin/content/:id
+- POST /api/v1/admin/content/:id/publish
+
+All endpoints require input validation, authorization, rate limiting and audit logging appropriate to their risk.
