@@ -19,6 +19,10 @@ const icon512 = await readFile('preview-site/icons/icon-512.png');
 
 assert.match(html, /--han-font:/, 'CJK/Hán-Nôm font fallback stack missing');
 assert.match(html, /font-family:var\(--han-font\)/, 'Hán-Nôm character font rule missing');
+assert.match(html, /function hasGlyph/, 'Runtime glyph coverage check missing');
+assert.match(html, /data-glyph-available/, 'Missing glyphs must use an explicit fallback state');
+assert.match(html, /id="lookupQueryCodepoints"/, 'Unicode input helper missing');
+assert.match(html, /missing-glyph/, 'Missing glyph fallback style missing');
 assert.match(html, /aria-label="Điều hướng chính trên điện thoại"/, 'mobile navigation label missing');
 for (const screen of ['home','understand','library','lookup','digitize','calligraphy','research','reading','tools','modules','profile']) {
   assert.match(html, new RegExp('data-screen="' + screen + '"'), 'navigation entry missing: ' + screen);
