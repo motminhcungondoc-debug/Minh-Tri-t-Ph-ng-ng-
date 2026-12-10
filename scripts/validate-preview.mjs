@@ -24,6 +24,17 @@ for (const screen of ['home','understand','library','lookup','digitize','calligr
   assert.match(html, new RegExp('data-screen="' + screen + '"'), 'navigation entry missing: ' + screen);
 }
 assert.match(html, /overflow-x:auto/, 'mobile navigation must remain horizontally reachable');
+const expectedScreens = ['home','understand','library','lookup','tools','modules','calligraphy','research','reading','digitize','profile'];
+const screenIds = [...html.matchAll(/<section id="([^"]+)" class="screen(?: active)?"/g)].map(match => match[1]);
+assert.deepEqual(screenIds, expectedScreens, 'All 11 preview screens must exist exactly once and in the expected order');
+const mobileNav = html.match(/<nav class="bottom"[\\s\\S]*?<\\/nav>/)?.[0] || '';
+const mobileNavIds = [...mobileNav.matchAll(/data-screen="([^"]+)"/g)].map(match => match[1]);
+assert.deepEqual(mobileNavIds, expectedScreens, 'Mobile navigation must expose all 11 screens in order');
+assert.equal((await readFile('preview-site/manifest.json','utf8')).match(/"description"\\s*:/g)?.length, 1, 'PWA manifest must contain one description field');
+assert.match(html, /ritual\\.editorial_stages/, 'Ritual research workflow must load from its data file');
+assert.match(html, /id="ritualStages"/, 'Ritual research workflow container missing');
+assert.match(html, /id="connectionStatus"/, 'Offline/online status indicator missing');
+assert.match(html, /beforeinstallprompt/, 'PWA install prompt handler missing');
 assert.match(html, /id="lookup"/, 'lookup screen missing');
 assert.match(html, /id="digitize"/, 'classical text digitization screen missing');
 assert.match(html, /id="classicalRecordForm"/, 'digitization form missing');
