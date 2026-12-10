@@ -1,0 +1,68 @@
+# Bảng triển khai Minh Triết Phương Đông
+
+Cập nhật lần đầu: 10/12/2026  
+Nguyên tắc: làm theo ngày và theo đầu ra có thể kiểm tra; không coi bản thiết kế là sản phẩm đã hoàn thành. Không mở hạng mục tiếp theo khi hạng mục hiện tại chưa đạt tiêu chí nghiệm thu, trừ khi có việc phụ thuộc cần xử lý song song.
+
+## Trạng thái hiện tại
+
+| Hạng mục | Trạng thái | Bằng chứng / điều kiện hoàn thành |
+|---|---|---|
+| Danh mục 18 lĩnh vực tri thức | Có khung dữ liệu | data/catalog/knowledge-domains.json; chưa đủ nội dung và nguồn cho từng bản ghi |
+| Registry 10 thuật toán | Có khung dữ liệu | data/algorithms/algorithm-registry.json; chưa phải 10 máy tính hoạt động |
+| Danh mục khoa nghi và nguồn | Có dữ liệu khởi tạo | Cần bổ sung từng truyền bản, nguồn, quyền sử dụng và toàn văn |
+| Giao diện giới thiệu | Có bản xem trước | preview/index.html |
+| Thư viện lật trang | Đã triển khai giao diện tương tác đầu tiên | 20 chủ đề; có mở sách, lật trang bằng nút, phím mũi tên và vuốt; chưa kết nối tài khoản |
+| Phật Số Học | Chưa hoàn thành | Chưa chốt công thức, bộ ví dụ chuẩn, kiểm thử và báo cáo luận giải |
+| Duyên Khởi Số Học | Chưa hoàn thành | Chưa chốt mô hình điều kiện và quy tắc tính |
+| Phong thủy | Chưa hoàn thành | Chưa có engine Bát Trạch/Huyền Không được kiểm thử |
+| Tử Vi | Chưa hoàn thành | Chưa có engine an cung/an sao và bộ lá số đối chiếu |
+| Bói Kiều | Mới đưa vào danh mục giao diện | Chưa chọn bản văn, kiểm kê dị bản, quyền sử dụng và quy tắc chọn câu |
+| Bói bài Tây | Mới đưa vào danh mục giao diện | Chưa có bộ quy tắc 52 lá, trải bài, trường phái và kiểm thử |
+| Thành viên, quản trị, đồng bộ | Chưa hoàn thành | Chưa có đăng nhập, phân quyền và lưu dữ liệu người dùng hoạt động |
+| Thanh toán tự động | Chưa hoàn thành | Mã nền tảng chưa triển khai; chưa cấu hình tài khoản nhận tiền/webhook và chưa kiểm thử thật |
+| Sao lưu/khôi phục | Chưa nghiệm thu | Cần diễn tập xuất và khôi phục dữ liệu độc lập |
+
+## Nhật ký làm việc theo ngày
+
+### 10/12/2026 — Thư viện lật trang
+- Đã thêm danh mục 20 chủ đề vào bản xem trước.
+- Đã thêm cửa sổ đọc dạng sách, chuyển trang bằng nút, phím mũi tên và thao tác vuốt.
+- Đã bổ sung Phật Số Học, Duyên Khởi Số Học, Bói Kiều và Bói bài Tây vào luồng giao diện.
+- Giới hạn: đây là giao diện đọc khung giới thiệu, không phải nội dung học thuật hoàn chỉnh hoặc công cụ luận giải.
+- Tệp đã cập nhật: preview/index.html, preview/styles.css, preview/app.js.
+- Việc cần kiểm tra tiếp: chạy trên điện thoại Android màn hình nhỏ, khả năng truy cập bàn phím, và liên kết dữ liệu danh mục chuẩn.
+
+## Trình tự triển khai tiếp theo
+
+Mỗi ngày chỉ chốt một đầu ra chính. Nếu chưa đạt tiêu chí thì tiếp tục xử lý, không đổi tên thành một phiên bản mới để che trạng thái dang dở.
+
+1. Hoàn thiện thư viện dữ liệu: nối giao diện với danh mục chuẩn; thêm tìm kiếm, lọc lĩnh vực, trạng thái nguồn và trạng thái quyền sử dụng; xác thực JSON.
+2. Phật Số Học: thống nhất định nghĩa, đầu vào, công thức, quy tắc rút gọn, các lớp diễn giải, giới hạn và ví dụ tính tay; chỉ lập trình sau khi quy tắc được chốt.
+3. Phật Số Học: viết bộ tính xác định, test cases, báo cáo mẫu và kiểm thử biên.
+4. Duyên Khởi Số Học: định nghĩa mô hình điều kiện, biến số, cách tính, trường hợp ngoại lệ và ví dụ kiểm chứng.
+5. Bói Kiều: xác định bản văn và quyền sử dụng; tạo hồ sơ văn bản, số câu, dị bản, chú giải và quy tắc chọn câu.
+6. Bói Kiều: triển khai thao tác chọn/rút câu và màn hình luận giải tách biệt nguyên văn với diễn giải.
+7. Bói bài Tây: chốt bộ 52 lá, quy tắc xào/rút, các kiểu trải bài và trường phái; lập dữ liệu lá và tổ hợp.
+8. Bói bài Tây: triển khai thao tác rút/trải, diễn giải và kiểm thử.
+9. Phong thủy: chốt trường phái và nguồn quy tắc cho Bát Trạch trước; xây bộ tính và ca kiểm thử.
+10. Huyền Không: chốt quy tắc xác định hướng, vận, phi tinh và bảng dữ liệu; kiểm thử độc lập.
+11. Tử Vi: chốt lịch pháp, múi giờ, giờ sinh, an cung, an sao và trường phái; xây test chart đối chiếu.
+12. Bát Tự: chốt tiết khí, can chi, tàng can, thập thần và đại vận; kiểm thử.
+13. Khoa nghi/Hán Nôm: hoàn thiện hồ sơ từng truyền bản, ảnh gốc, phiên âm, dịch nghĩa, chú giải, quyền sử dụng và quy trình duyệt.
+14. Thành viên và quản trị: thiết kế và kiểm thử đăng nhập, vai trò, quyền nội dung, hồ sơ thành viên và đồng bộ.
+15. Thanh toán: chỉ cấu hình sau khi chủ dự án duyệt nhà cung cấp, tài khoản nhận tiền và bước triển khai; xác minh giao dịch từ nguồn máy chủ.
+16. Sao lưu và phát hành: diễn tập xuất/khôi phục, kiểm thử trên điện thoại và máy tính, rà soát quyền riêng tư, rồi mới xin duyệt phát hành.
+
+## Tiêu chí hoàn thành một hạng mục
+
+- Có mã nguồn hoặc dữ liệu thực tế trong repository, không chỉ có mô tả.
+- Chạy được theo hướng dẫn trên thiết bị mục tiêu hoặc có lý do cụ thể vì sao chưa thể chạy.
+- Có ca kiểm thử và kết quả kiểm thử; nếu chưa kiểm thử thì không được đánh dấu hoàn thành.
+- Có nguồn và quyền sử dụng đối với tư liệu bên ngoài.
+- Không đưa dữ liệu cá nhân, dữ liệu khách hàng, ảnh vân tay, thông tin ngân hàng hoặc bí mật triển khai vào repository.
+- Có thể sao lưu và xuất dữ liệu; không phụ thuộc vào một nhà cung cấp duy nhất.
+- Các chức năng chưa triển khai phải được ghi rõ, không trình bày như đã hoạt động.
+
+## Cách làm việc
+
+Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuyện. Tôi không thể tự chạy nền hoặc tự mở phiên làm việc mỗi ngày khi không có cuộc trò chuyện; bảng này giữ trạng thái để khi quay lại có thể tiếp tục đúng việc đang dang dở. Không tạo tài khoản, triển khai dịch vụ có thể phát sinh chi phí, công khai ứng dụng, thay đổi quyền hoặc nhận thanh toán nếu chưa được chủ dự án đồng ý.
