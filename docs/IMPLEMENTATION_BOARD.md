@@ -238,7 +238,7 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 
 ### Kiểm thử đã có bằng chứng
 - Playwright Chromium: PASS tại 360px, 390px và 412px trên commit `dca367b90a8318e28b4bc1b4de66e1d37b182b4b`; đủ 11 màn hình, không tràn ngang; tra cứu Hán/Nôm, thư viện, thư pháp, biên khảo, số hóa, xuất JSON và đọc dữ liệu offline đã được kiểm tra. Commit tiếp theo chỉ sửa đường dẫn import của test Node, không thay đổi giao diện.
-- `scripts/validate-preview.mjs`, `scripts/validate-content.mjs` và `node --test tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs`: PASS trên commit `2294432dc05a8380dd0357b898c6051c9482e5c3`; 21/21 unit tests PASS.
+- `scripts/validate-preview.mjs`, `scripts/validate-content.mjs` và `node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs`: PASS trên commit `cc8bfe777c46269194683c3451b88f0470a72e83`; 23/23 unit tests PASS, bao gồm khóa thanh toán mặc định.
 - Kiểm thử Chromium là giả lập kích thước, không thay thế nghiệm thu trên điện thoại Android thật.
 - Font HanaMin A/B subset hiện chứa 17 ký tự từ corpus mẫu, gồm 5 ký tự Extension B. Các dải Unicode mở rộng khác có fallback; glyph chưa được font hỗ trợ phải hiển thị mã Unicode thay vì ô vuông. Chưa có corpus Extension C–F để chứng minh độ phủ glyph ở các dải đó.
 
