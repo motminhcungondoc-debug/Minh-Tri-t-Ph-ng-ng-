@@ -106,3 +106,14 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Đã tạo `docs/HUMAN_UNDERSTANDING_TEST_PLAN.md` cho kiểm thử hội thoại, chứng cứ, quyền riêng tư và từng mô-đun.
 - Cập nhật số lượng hiện có theo dữ liệu JSON: 20 lĩnh vực và 12 bản ghi thuật toán; registry không đồng nghĩa 12 engine đã hoạt động.
 - Chưa có giao diện tích hợp, lưu hồ sơ người dùng, adapter chạy thật cho các hệ thống luận giải, kiểm thử trên điện thoại hoặc nghiệm thu bảo mật. Chưa chạy được bộ test Node trong môi trường GitHub connector; cần chạy `node --test tests/human-understanding/adaptive-interview.test.cjs` tại máy phát triển.
+
+
+## 10/12/2026 — Đợt 5: tích hợp phỏng vấn vào PWA
+- Đã thêm mục điều hướng “Thấu hiểu bản thân” và giao diện cuộc đối thoại đầu vào vào `minh-triet-phuong-dong/index.html`.
+- Đã nạp bộ điều phối và questionnaire JSON từ nguồn dữ liệu chuẩn; không tạo bản sao câu hỏi hard-code trong giao diện.
+- Đã tích hợp nhập câu trả lời dạng chọn một, chọn nhiều, thang tự đánh giá và văn bản ngắn.
+- Đã thêm xác nhận xử lý câu trả lời trong phiên; nhóm câu hỏi nhạy cảm cần opt-in riêng.
+- Đã hỗ trợ bỏ qua câu hỏi và ghi nhận câu hỏi đã bỏ qua để không lặp vô hạn.
+- Sau khi hoàn tất, giao diện chỉ hiển thị tóm tắt câu trả lời, không tự gán tính cách hoặc tạo kết luận cuối cùng.
+- Đã cập nhật hướng dẫn chạy thử tại `minh-triet-phuong-dong/README.md`.
+- Chưa kiểm thử trực tiếp bằng trình duyệt/Node trong môi trường hiện tại; chưa xác nhận hiển thị Android, bàn phím di động, khả năng truy cập offline hoặc hiệu năng trên thiết bị yếu.
