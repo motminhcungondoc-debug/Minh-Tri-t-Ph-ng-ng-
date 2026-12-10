@@ -90,7 +90,12 @@
             "Tạm nghỉ",
             "Khác",
             "Không muốn trả lời"
-          ]
+          ],
+          "follow_up_if": [
+            "Đang tìm việc/chuyển việc",
+            "Tạm nghỉ"
+          ],
+          "follow_up": "WRK-04"
         },
         {
           "id": "WRK-02",
@@ -102,6 +107,12 @@
           "id": "WRK-03",
           "type": "free_text",
           "prompt": "Trong thời gian tới, bạn mong muốn thay đổi điều gì trong công việc?",
+          "required": false
+        },
+        {
+          "id": "WRK-04",
+          "type": "free_text",
+          "prompt": "Điều gì sẽ giúp bạn ổn định hoặc chuyển hướng công việc trong giai đoạn này?",
           "required": false
         }
       ]
@@ -120,7 +131,12 @@
           "labels": {
             "1": "Rất thiếu ổn định",
             "5": "Rất ổn định"
-          }
+          },
+          "follow_up_if": [
+            1,
+            2
+          ],
+          "follow_up": "STB-03"
         },
         {
           "id": "STB-02",
@@ -129,6 +145,12 @@
           "required": false,
           "sensitive": true,
           "requires_opt_in": true
+        },
+        {
+          "id": "STB-03",
+          "type": "free_text",
+          "prompt": "Yếu tố nào đang ảnh hưởng nhiều nhất đến cảm giác ổn định của bạn?",
+          "required": false
         }
       ]
     },
