@@ -142,3 +142,12 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 ### Cập nhật phạm vi bảo vệ người dùng
 - Giao diện intake hiển thị rõ đây không phải công cụ chẩn đoán tâm lý và các phương pháp huyền học được trình bày như hệ thống truyền thống/chiêm nghiệm.
 - Source register hiện có 23 nguồn; nguồn IPIP được chuẩn hóa URL chính thức riêng, điều khoản public domain được ghi trong rights_note.
+
+
+## 10/12/2026 — Đợt 7: bộ điều phối nhận định sơ bộ
+- Đã tạo `src/human-understanding/preliminary-report.js`: chỉ tổ chức claim do mô-đun trả về, giữ nhãn chứng cứ, nguồn, phiên bản phương pháp và giới hạn.
+- Nếu chưa có claim hợp lệ, bộ điều phối trả về `awaiting_domain_results`; không tự sinh nhận định.
+- Đã thêm xử lý phản hồi: đồng ý, đồng ý một phần, không đồng ý, chưa rõ, bỏ qua; phản đối chuyển claim thành `disputed`.
+- Đã thêm hàng đợi câu hỏi xác minh, lấy một câu mỗi lượt và không lặp câu đã hỏi.
+- Đã tạo `tests/human-understanding/preliminary-report.test.cjs` và `docs/HUMAN_UNDERSTANDING_REPORT_FLOW.md`.
+- Chưa tích hợp bước 2/3 vào giao diện PWA; chưa có engine chuyên môn hoàn chỉnh để tạo claim thực tế.
