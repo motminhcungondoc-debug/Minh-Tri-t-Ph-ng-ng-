@@ -8,10 +8,10 @@
 <meta name="description" content="Minh Triết Phương Đông – tri thức, khoa nghi, Hán Nôm và dịch vụ tư vấn.">
   <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="heritage-app.css">
   
-  <title>Minh Triết Phương Đông</title>
+  <title>Minh Triết Phương Đông | Tri thức và văn hóa Á Đông</title>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></a><button id="menuBtn" class="icon-btn" aria-label="Mở danh mục">☰</button><nav id="nav"><a href="#home">Trang chủ</a><a href="#modules-space">Không gian tri thức</a><a href="#thu-vien-tri-thuc">Nguồn tư liệu</a><a href="#cong-cu-can-chi">Công cụ Can Chi</a><a href="#thau-hieu">Thấu hiểu bản thân</a><a href="#phat-so-hoc">Phật Số Học</a><a href="#khoa-cung">Khoa nghi</a><a href="#so-sach">Sớ sách</a><a href="#dich-vu">Dịch vụ</a></nav><a class="top-zalo" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer">Zalo</a></header>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></a><button id="menuBtn" class="icon-btn" aria-label="Mở danh mục">☰</button><nav id="nav"><a href="#home">Trang chủ</a><a href="#modules-space">Không gian tri thức</a><a href="#thu-vien-tri-thuc">Nguồn tư liệu</a><a href="#cong-cu-can-chi">Công cụ Can Chi</a><a href="#thau-hieu">Thấu hiểu bản thân</a><a href="#phat-so-hoc">Phật Số Học</a><a href="../bien-khao/">Biên khảo</a><a href="#khoa-cung">Khoa nghi</a><a href="#so-sach">Sớ sách</a><a href="#dich-vu">Dịch vụ</a></nav><a class="top-zalo" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer">Zalo</a></header>
 <main id="app">
 <section id="home" class="hero"><div class="eyebrow">TRI THỨC · NGHI LỄ · VĂN HÓA</div><h1>Minh Triết<br><em>Phương Đông</em></h1><p>Không gian tra cứu tri thức phương Đông, khoa nghi, sớ sách Hán Nôm và dịch vụ tư vấn.</p><div class="hero-actions"><a class="btn primary" href="#thu-vien-tri-thuc">Khám phá thư viện</a><a class="btn ghost" href="#dich-vu">Xem dịch vụ</a></div><div class="hero-note">Bản thử nghiệm mở rộng · Nội dung đang được bổ sung và kiểm chứng</div></section>
 <section class="section knowledge-space" id="modules-space">
@@ -50,7 +50,13 @@
     <p class="muted">Một hướng nghiên cứu liên ngành do Minh Triết Phương Đông khởi xướng và hệ thống hóa. Phật học là nền tảng tư tưởng để quán chiếu duyên khởi, nhân quả, vô thường, vô ngã và chuyển hóa; các hệ thống số là đối tượng khảo cứu, không phải công cụ định mệnh hóa con người.</p>
   </div>
 </div>
-<div class="psh-layout">
+<section class="psh-birth-tool" id="psh-birth-tool" aria-labelledby="pshBirthTitle">
+  <div class="psh-birth-heading"><div class="eyebrow">BẢN ĐỌC KHỞI ĐIỂM · MIỄN PHÍ</div><h3 id="pshBirthTitle">Khám phá cấu trúc ngày sinh</h3><p>Nhập ngày sinh để nhận bản đọc sơ khởi gồm phép tính minh bạch, bản đồ tần suất chữ số và câu hỏi tự quán. Bản này không khẳng định tính cách hay dự báo số phận.</p></div>
+  <form id="pshBirthForm" class="psh-birth-form"><label for="pshBirthDate">Ngày tháng năm sinh</label><div class="psh-birth-controls"><input id="pshBirthDate" name="birthDate" type="date" required max="2026-12-11"><button class="btn primary" type="submit">Lập bản đọc miễn phí</button></div><p class="tiny muted">Ngày sinh chỉ được xử lý ngay trên thiết bị trong phiên này; ứng dụng không gửi hoặc lưu ngày sinh lên máy chủ.</p></form>
+  <div id="pshBirthResult" class="psh-birth-result" aria-live="polite"></div>
+  <div class="psh-deep-offer"><div><span class="eyebrow">HỒ SƠ LUẬN GIẢI CHUYÊN SÂU</span><h4>Đối chiếu nhiều hệ thống, không luận một chiều</h4><p>Phạm vi nghiên cứu có thể kết hợp Phật Số Học, Duyên Khởi Số Học, Tử Vi, Bát Tự, lịch pháp và các trường phái Phong thủy phù hợp với câu hỏi thực tế.</p><small>Chi phí dự kiến: 500.000–2.500.000đ tùy phạm vi và khối lượng khảo cứu; xác nhận trước khi thực hiện.</small></div><a class="btn primary" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer">Trao đổi hồ sơ</a></div>
+ </section>
+ <div class="psh-layout">
   <aside class="psh-toolbar" aria-label="Mục lục Phật Số Học">
     <div class="psh-toolbar-title"><span class="eyebrow">MỤC LỤC</span><b>PHẬT SỐ HỌC</b><small>佛數學 · 緣起數學</small></div>
     <nav class="psh-toolbar-links">
@@ -76,7 +82,7 @@
       <div class="psh-chapter-kicker">CHƯƠNG 02 · TÁC GIẢ VÀ XUẤT XỨ</div>
       <h3>Người sáng lập, nguồn gốc và quyền tác giả phương pháp</h3>
       <p>Hồ sơ tác giả phải phân biệt người khởi xướng phương pháp, người biên khảo, người biên soạn, người hiệu đính và cộng tác viên. Không gán phương pháp mới cho kinh điển hoặc cho một cá nhân khi chưa có hồ sơ xác nhận.</p>
-      <p>Thông tin bút danh được ghi đúng vai trò trong từng bài: Viễn Phương là bút danh biên khảo; Hàn Viễn là hiệu; Lâm Mộc Lan là bút danh văn chương. Quyền tác giả đối với phần biên soạn, công thức, bản dịch, chú giải và thiết kế được quản lý riêng, không đồng nhất với quyền đối với tư liệu cổ hoặc nguồn bên thứ ba.</p>
+      <p>Trong các bài biên khảo và nghiên cứu, tên tác giả được ghi là Viễn Phương; khi phù hợp với văn phong xuất bản, có thể ghi thêm hiệu Hàn Viễn. Các tác phẩm văn chương sử dụng bút danh Lâm Mộc Lan.</p><p>Người biên soạn có quá trình tu tập và những trải nghiệm trực tiếp trong đời sống tâm lý, tâm linh cùng các hiện tượng được cảm nhận là huyền diệu. Trải nghiệm ấy là chất liệu chiêm nghiệm và sự thấu hiểu từ đời sống; khi trình bày nhận định lịch sử, văn bản hay khoa học, bài viết vẫn phải dựa trên chứng cứ và phương pháp kiểm tra tương ứng.</p>
     </article>
     <article class="psh-chapter" id="psh-03">
       <div class="psh-chapter-kicker">CHƯƠNG 03 · PHẬT HỌC VÀ CẤU TRÚC SỐ</div>
@@ -178,5 +184,5 @@
 <footer><div class="brand"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></div><p>Tri thức có nguồn · Nghi lễ có truyền thống · Dịch vụ minh bạch</p><small>© <span id="year"></span> Minh Triết Phương Đông · Bản thử nghiệm</small></footer>
 <div id="modal" class="modal" hidden><div class="modal-panel"><button id="closeModal" class="close" aria-label="Đóng">×</button><span class="pill amber">TRẠNG THÁI TƯ LIỆU</span><h2 id="modalTitle">Thông tin phân hệ</h2><p id="modalText">Tư liệu đang được biên soạn hoặc cần xác minh nguồn. Hãy xem ghi chú phạm vi trước khi sử dụng.</p><div class="modal-actions"><a href="#thu-vien-tri-thuc" class="btn primary" id="modalPay">Xem nguồn tư liệu</a><button id="modalClose2" class="btn outline">Đóng</button></div></div></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="../src/calendar/sexagenary-day-hour.js" defer></script><script src="../src/human-understanding/adaptive-interview.js" defer></script><script src="../src/human-understanding/preliminary-report.js" defer></script><script src="app.js" defer></script>
+<script src="../src/calendar/sexagenary-day-hour.js" defer></script><script src="../src/human-understanding/adaptive-interview.js" defer></script><script src="../src/human-understanding/preliminary-report.js" defer></script><script src="app.js" defer></script><script src="../src/phat-so-hoc/birth-reading.js" defer></script>
 </body></html>
