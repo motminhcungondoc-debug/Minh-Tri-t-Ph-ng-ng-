@@ -1,14 +1,14 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v5",
+  "release": "public-review-2026-12-11-v6",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
-    "Reorganized the left navigation into six editorial groups while preserving existing destinations and content sections.",
+    "Reorganized the left navigation into grouped editorial sections and added a dedicated progress and roadmap section.",
+    "Added an honest status report separating deployed foundations, prototype-level modules and unfinished production requirements.",
     "Added a family self-preparation guide with simple offering options, safe setup and limits for specialist rites.",
     "Added product definitions for family ritual guides, sourced prayer and sớ templates, personalized sớ preparation and Hán-Nôm editorial work.",
-    "Added provisional service package estimates and ritual planning ranges, clearly labeled as non-binding pending verification of officiants, suppliers and actual costs.",
-    "Removed the legacy pricing section and replaced it with a structured product and ritual-service catalog; no online payment or booking was enabled."
+    "Added provisional service package estimates and ritual planning ranges, clearly labeled as non-binding pending verification of officiants, suppliers and actual costs."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
