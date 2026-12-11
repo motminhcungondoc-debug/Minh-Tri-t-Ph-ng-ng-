@@ -63,11 +63,11 @@ function renderKnowledgeModules(){
 }
 function buildInquiryText(){
  const chosen=moduleState.domains.filter(d=>moduleState.selected.has(d.id));
- return 'MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU TÌM HIỂU\\n\\nTôi muốn tìm hiểu các phân hệ sau:\\n'+chosen.map(d=>'• '+d.name+' ('+d.id+')').join('\\n')+'\\n\\nXin trao đổi về nội dung hiện có, phạm vi biên khảo, tình trạng hoàn thiện và cách tiếp cận phù hợp. Chưa xác nhận dịch vụ hoặc chi phí.';
+ return 'MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU TÌM HIỂU\n\nTôi muốn tìm hiểu các phân hệ sau:\n'+chosen.map(d=>'• '+d.name+' ('+d.id+')').join('\n')+'\n\nXin trao đổi về nội dung hiện có, phạm vi biên khảo, tình trạng hoàn thiện và cách tiếp cận phù hợp. Chưa xác nhận dịch vụ hoặc chi phí.';
 }
 function connectFreeAI(provider){
  const urls={gemini:'https://gemini.google.com/app',chatgpt:'https://chatgpt.com/',copilot:'https://copilot.microsoft.com/'};
- const packet='Bạn là trợ lý nghiên cứu của dự án Minh Triết Phương Đông. Hãy hỗ trợ theo các nguyên tắc: không bịa nguồn; tách dữ kiện, giả thuyết, truyền thống và diễn giải; giữ nguyên văn bản gốc và dị bản; ghi nguồn, phiên bản, giấy phép và mức độ chắc chắn; không biến huyền học thành kết luận khoa học; không đưa dữ liệu cá nhân hoặc bí mật vào câu trả lời. Hãy xử lý nội dung do người dùng chủ động dán vào sau chỉ dẫn này.\\n\\n[NGỮ CẢNH PHÂN HỆ] '+(moduleState.domains.filter(d=>moduleState.selected.has(d.id)).map(d=>d.name).join('; ')||'Không gian tri thức Minh Triết Phương Đông');
+ const packet='Bạn là trợ lý nghiên cứu của dự án Minh Triết Phương Đông. Hãy hỗ trợ theo các nguyên tắc: không bịa nguồn; tách dữ kiện, giả thuyết, truyền thống và diễn giải; giữ nguyên văn bản gốc và dị bản; ghi nguồn, phiên bản, giấy phép và mức độ chắc chắn; không biến huyền học thành kết luận khoa học; không đưa dữ liệu cá nhân hoặc bí mật vào câu trả lời. Hãy xử lý nội dung do người dùng chủ động dán vào sau chỉ dẫn này.\n\n[NGỮ CẢNH PHÂN HỆ] '+(moduleState.domains.filter(d=>moduleState.selected.has(d.id)).map(d=>d.name).join('; ')||'Không gian tri thức Minh Triết Phương Đông');
  try{navigator.clipboard?.writeText(packet).then(()=>toast('Đã sao chép bộ chỉ dẫn dùng chung. Dán vào AI vừa mở để tiếp tục.')).catch(()=>toast('Không thể tự sao chép; hãy dùng nút sao chép chỉ dẫn.'));}catch{}
  window.open(urls[provider]||urls.gemini,'_blank','noopener');
 }
@@ -105,10 +105,10 @@ document.addEventListener('click',async e=>{
  const moduleButton=e.target.closest('[data-select-module]');
  if(moduleButton){const id=moduleButton.dataset.selectModule;moduleState.selected.has(id)?moduleState.selected.delete(id):moduleState.selected.add(id);renderKnowledgeModules();}
  const serviceButton=e.target.closest('[data-select-service]');
- if(serviceButton){const name=serviceButton.dataset.selectService;const text='MINH TRIẾT PHƯƠNG ĐÔNG — TÔI MUỐN TRAO ĐỔI VỀ: '+name+'\\nXin giới thiệu nội dung, phạm vi và trạng thái hoàn thiện hiện tại.';try{await navigator.clipboard.writeText(text);toast('Đã sao chép lựa chọn. Mở Zalo để gửi yêu cầu.');window.open('https://zalo.me/09885599920','_blank','noopener');}catch{toast('Đã chọn '+name+'. Vui lòng mở Zalo để trao đổi.');}}
+ if(serviceButton){const name=serviceButton.dataset.selectService;const text='MINH TRIẾT PHƯƠNG ĐÔNG — TÔI MUỐN TRAO ĐỔI VỀ: '+name+'\nXin giới thiệu nội dung, phạm vi và trạng thái hoàn thiện hiện tại.';window.open('https://zalo.me/09885599920','_blank','noopener');try{await navigator.clipboard.writeText(text);toast('Đã sao chép lựa chọn. Dán nội dung vào cuộc trò chuyện Zalo.');}catch{toast('Đã mở Zalo. Trình duyệt chưa cấp quyền sao chép; cậu có thể tự ghi tên lĩnh vực.');}}
  const provider=e.target.closest('[data-ai-provider]');if(provider)connectFreeAI(provider.dataset.aiProvider);
  const copyAI=e.target.closest('[data-copy-ai-packet]');if(copyAI){const packet='Bạn là trợ lý nghiên cứu của Minh Triết Phương Đông. Không bịa nguồn; phân biệt chứng cứ, giả thuyết, truyền thống và diễn giải; giữ nguyên văn bản gốc và dị bản; nêu rõ nguồn, giấy phép và giới hạn. Không nhập dữ liệu cá nhân hoặc bí mật.';try{await navigator.clipboard.writeText(packet);toast('Đã sao chép bộ chỉ dẫn nghiên cứu dùng chung.');}catch{toast('Trình duyệt chưa cấp quyền sao chép.');}}
- const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu. Zalo sẽ mở để gửi.');window.open('https://zalo.me/09885599920','_blank','noopener');}catch{toast('Không sao chép được; hãy thử lại trên trình duyệt cho phép clipboard.');}}
+ const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}window.open('https://zalo.me/09885599920','_blank','noopener');try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu. Dán nội dung vào cuộc trò chuyện Zalo.');}catch{toast('Đã mở Zalo. Trình duyệt chưa cấp quyền sao chép; cậu có thể tự ghi lĩnh vực đã chọn.');}}
  const clear=e.target.closest('[data-clear-module-selection]');if(clear){moduleState.selected.clear();renderKnowledgeModules();}
 });
 loadKnowledgeLibrary();
