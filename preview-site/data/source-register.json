@@ -326,6 +326,69 @@
       "use": "Đầu mối nghiên cứu mối liên hệ giữa khoa cúng trích từ Thủy Lục chư khoa, Tạp tiếu khoa và chuyển thể chữ Nôm lục bát; dùng làm nguồn thứ cấp, không thay bản gốc.",
       "access_status": "public_article_metadata_and_pdf_link",
       "rights_note": "Bài nghiên cứu hiện đại; chỉ trích dẫn và liên kết, không sao chép toàn văn nếu chưa có quyền."
+    },
+    {
+      "id": "SRC-NLV-GIA-LE-OR-VAN-R61",
+      "name": "National Library of Vietnam / Vietnamese Nôm Preservation Foundation — 家禮或問 Gia lễ hoặc vấn, R.61",
+      "url": "https://lib.nomfoundation.org/collection/1/volume/765/",
+      "type": "digitized_han_nom_manuscript",
+      "use": "Đầu mối bản viết tay 31 trang, chưa rõ niên đại; mô tả 52 câu hỏi đáp về nghi lễ tế tự, ý nghĩa văn khấn, dâng hương và tuần rượu.",
+      "access_status": "public_catalogue_and_image_viewer_rights_to_reuse_unverified",
+      "rights_note": "Dùng metadata và xem bản để nghiên cứu; chưa có quyền tái phân phối ảnh hoặc phiên chép thương mại."
+    },
+    {
+      "id": "SRC-NLV-THO-MAI-R1816-1897",
+      "name": "Thư viện Quốc gia Việt Nam — 壽梅家禮 Thọ Mai gia lễ, R.1816, 1897",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieahdwB1897&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "type": "digitized_han_nom_printed_book",
+      "use": "Hồ sơ bản in Quan Văn Đường tàng bản, Thành Thái 9 (1897), 66 trang; thư mục mô tả tang lễ và nghi thức hương đèn thờ cúng trong thời gian để tang.",
+      "access_status": "public_catalogue_and_image_viewer_rights_to_reuse_unverified",
+      "rights_note": "Bản in cổ có thể thuộc phạm vi công cộng tùy quyền của bản số hóa; phải xác minh điều khoản ảnh và bản chụp trước khi tái sử dụng."
+    },
+    {
+      "id": "SRC-VASS-GIA-LE-RESEARCH-2014",
+      "name": "Viện Nghiên cứu Hán Nôm — Vũ Việt Bằng, Nghiên cứu tư liệu gia lễ Việt Nam: Từ sơ đồ ngũ phục đến phục chế (2014)",
+      "url": "https://hannom.vass.gov.vn/nghien-cuu-van-ban/nghien-cuu-tu-lieu-gia-le-viet-nam-tu-so-do-ngu-phuc-den-phuc-che-tap-chi-han-nom-so-6-121-tr-66-78-506972",
+      "type": "peer_reviewed_or_institutional_scholarly_article",
+      "use": "Nguồn phương pháp luận về sự biến đổi và tính độc lập tương đối của tư liệu gia lễ Việt Nam; dẫn chiếu Gia lễ tiệp kính, Thọ Mai gia lễ, Tam lễ tập yếu và các bản khác.",
+      "access_status": "public_scholarly_article",
+      "rights_note": "Trích dẫn và tóm lược học thuật; không sao chép toàn văn bài viết."
+    },
+    {
+      "id": "SRC-NHATNGUYET-VAN-CUNG-2026",
+      "name": "Nhật Nguyệt — Bộ dữ liệu Văn cúng Việt Nam, phiên bản 1.5.3",
+      "url": "https://nhatnguyet.org/bang/van-cung-viet-nam?lang=en",
+      "type": "contemporary_editorial_corpus_lead",
+      "use": "Chỉ mục phát hiện nguồn: trang công bố 456 bài văn khấn/văn tế/sớ/sám kệ, 348 bài có tên và địa chỉ nguồn, 108 bài chưa rõ nguồn; cập nhật ghi ngày 30/11/2026.",
+      "access_status": "public_dataset_license_and_republication_rights_unverified",
+      "rights_note": "Không tải hoặc tái phân phối toàn bộ corpus khi chưa xác minh giấy phép; dùng làm danh sách đầu mối, kiểm tra từng nguồn gốc."
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-HANNOM-DIGITAL-LIBRARY",
+      "name": "Vietnamese Nôm Preservation Foundation / National Library of Vietnam — Digital Library of Hán-Nôm",
+      "url": "https://www.nomfoundation.org/nom-project/Digital-Library-of-Han-Nom?uiLang=en",
+      "type": "digital_library_project",
+      "use": "Thông tin dự án số hóa hợp tác với Thư viện Quốc gia Việt Nam; đầu mối tìm ảnh bản chứng và metadata thư tịch Hán Nôm.",
+      "access_status": "public_catalogue_image_access_rights_item_level_review",
+      "rights_note": "Khả năng xem ảnh không đồng nghĩa quyền tải, sửa đổi hoặc tái phân phối."
+    },
+    {
+      "id": "SRC-DCV-VAN-KHAN-NOM-2009",
+      "name": "Thư viện ĐCV Thánh Giuse Hà Nội — Văn khấn cổ truyền Việt Nam. Văn khấn Nôm (Hồng Đức, 2009)",
+      "url": "https://thuviendcvhn.org/index.php/thuvien/catalog_product/view/id/9203/",
+      "type": "modern_published_book_catalogue",
+      "use": "Metadata sách 120 trang, 2009; mục lục gồm lễ tiết trong năm, nghi lễ vòng đời, văn khấn thần linh tại gia, tại chùa và đình/đền/miếu/phủ.",
+      "access_status": "catalogue_metadata_only_copyrighted_modern_edition",
+      "rights_note": "Ấn bản hiện đại có bản quyền; chỉ dùng metadata và trích dẫn ngắn phù hợp, không nhập toàn văn."
+    },
+    {
+      "id": "SRC-EMICLIB-VAN-KHAN-NOM-2019",
+      "name": "Thư viện tập trung — Thích Viên Thành & Trần Thu Nguyệt, Văn khấn Nôm truyền thống (Thanh Hóa, 2019)",
+      "url": "https://www.emiclib.com/Item/ItemDetail/1625003",
+      "type": "modern_published_book_catalogue",
+      "use": "Metadata 107 trang, 2019; giới thiệu văn khấn Nôm tại gia, chùa, đình, đền, miếu, phủ; NLV là thư viện nguồn được ghi trong metadata.",
+      "access_status": "catalogue_metadata_only_copyrighted_modern_edition",
+      "rights_note": "Ấn bản hiện đại có bản quyền; chỉ dùng metadata và trích dẫn, không sao chép toàn văn."
     }
   ]
 }
