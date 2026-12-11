@@ -1,0 +1,1530 @@
+{
+  "schema_version": "1.0.0",
+  "status": "research_register_not_full_text",
+  "record_count": 152,
+  "unique_title_count": 152,
+  "description": "Sổ tra cứu bổ sung trích từ danh mục biên tập hiện có. Mục lục nguồn, thư viện số, thuật ngữ tham chiếu, danh mục chủ dự án cung cấp, đầu mục dự án và đầu mối sưu tầm được gắn trạng thái riêng. Không phải 152 bản văn đầy đủ hoặc 152 mẫu sớ đã nghiệm thu; một số mục có thể trùng/gần nghĩa với danh mục ở phần khác.",
+  "source_note": "Giữ nguyên tên và ghi chú như hồ sơ nguồn. Đầu mối thirdparty chưa xác minh không được trình bày như văn bản cổ đã được chứng thực.",
+  "records": [
+    {
+      "id": "SO-REG-001",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Phật nãi",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục Sớ Điệp Công Văn; cần đối chiếu bản gốc."
+    },
+    {
+      "id": "SO-REG-002",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Nhất niệm tâm thành",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục Sớ Điệp Công Văn."
+    },
+    {
+      "id": "SO-REG-003",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Thoại nhiễu liên đài",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục Sớ Điệp Công Văn."
+    },
+    {
+      "id": "SO-REG-004",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Ta bà giáo chủ",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-005",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Vạn đức từ tôn",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-006",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cầu siêu chẩn tế (Tịnh bình)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; giữ nguyên nhan đề nguồn."
+    },
+    {
+      "id": "SO-REG-007",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cúng Ngọ khai kinh (Phong túc diêu đàn)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; giữ nguyên nhan đề nguồn."
+    },
+    {
+      "id": "SO-REG-008",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ chẩn tế (Thắng hội hoằng khai)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-009",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ tụng kinh Thủy sám (Sám viên minh)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-010",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cúng Tiêu Diện (Biến thể diện nhiên)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-011",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ giải oan bạt độ (Chuẩn Đề thùy phạm)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-012",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Vu Lan 1 (Thu lai nguyệt đáo)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-013",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Vu Lan 2 (Phật từ mẫn thế)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; nhóm cầu siêu."
+    },
+    {
+      "id": "SO-REG-014",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng ngoại cảnh ngoại càng (Càn khôn hiển thị)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; cách ghi được giữ nguyên để đối chiếu."
+    },
+    {
+      "id": "SO-REG-015",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng cầu ngư (Thiên địa thủy phủ)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-016",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng vớt đất (Hoàng thiên giáng phước)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-017",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng giao thừa (Diêu hành tam giới)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-018",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng lễ thành (Quyền tri bắc hải)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-019",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ cúng Hội Đồng Thánh Mẫu (Thánh cảnh cao diêu)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-020",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng sao 1 (Đảng đảng châu thiên)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-021",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng sao 2 (Tai tinh thối độ)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-022",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ cúng bà Bổn mạng (Phương phi tiên nữ)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-023",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ cúng Quan Thánh (Trung huyền nhật nguyệt)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-024",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cầu an",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ; cần gắn bản chứng theo truyền thống."
+    },
+    {
+      "id": "SO-REG-025",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cầu siêu",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ; không mặc nhiên đồng nhất các bản."
+    },
+    {
+      "id": "SO-REG-026",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ chẩn tế",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án; phân biệt sớ với khoa chẩn tế."
+    },
+    {
+      "id": "SO-REG-027",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cúng Ngọ khai kinh",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án."
+    },
+    {
+      "id": "SO-REG-028",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ tụng kinh Thủy Sám",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án."
+    },
+    {
+      "id": "SO-REG-029",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cúng Tiêu Diện",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án."
+    },
+    {
+      "id": "SO-REG-030",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ giải oan bạt độ",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án; đối chiếu riêng với bản Chuẩn Đề Thùy Phạm."
+    },
+    {
+      "id": "SO-REG-031",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Vu Lan",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án; có nhiều bản và dị bản."
+    },
+    {
+      "id": "SO-REG-032",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cúng Phật lễ Vu Lan",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án."
+    },
+    {
+      "id": "SO-REG-033",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ cúng Phật kỳ siêu",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục dự án."
+    },
+    {
+      "id": "SO-REG-034",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Lễ Phật",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Tên được người chủ dự án yêu cầu đưa vào phạm vi thu thập."
+    },
+    {
+      "id": "SO-REG-035",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Cầu Siêu Phả Độ Gia Tiên",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Tên được người chủ dự án yêu cầu đưa vào phạm vi thu thập."
+    },
+    {
+      "id": "SO-REG-036",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Vu Lan – Xá Tội Vong Nhân",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Tên được người chủ dự án yêu cầu đưa vào phạm vi thu thập."
+    },
+    {
+      "id": "SO-REG-037",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Độ Vong",
+      "source_status": "archive",
+      "status_label": "Có mô tả trong thư viện số",
+      "status_class": "gold",
+      "note": "VNPF mô tả tư liệu ghi các lá sớ độ vong thân nhân."
+    },
+    {
+      "id": "SO-REG-038",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Cầu bình an sớ",
+      "source_status": "archive",
+      "status_label": "Có mô tả trong thư viện số",
+      "status_class": "gold",
+      "note": "Tên được mô tả trong hồ sơ VNPF; cần mở từng hiện vật để xác định bản."
+    },
+    {
+      "id": "SO-REG-039",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sám hối sớ",
+      "source_status": "archive",
+      "status_label": "Có mô tả trong thư viện số",
+      "status_class": "gold",
+      "note": "Tên được mô tả trong hồ sơ VNPF; phân biệt với sám kệ."
+    },
+    {
+      "id": "SO-REG-040",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Quy Sơn sớ",
+      "source_status": "archive",
+      "status_label": "Có mô tả trong thư viện số",
+      "status_class": "gold",
+      "note": "Tên được mô tả trong hồ sơ VNPF và Chúc thực khoa."
+    },
+    {
+      "id": "SO-REG-041",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Công Đồng Tứ Phủ",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-042",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Tam Tòa Thánh Mẫu",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-043",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Ngũ Vị Tôn Ông",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-044",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Tứ Phủ Chầu Bà",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-045",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Tứ Phủ Thánh Hoàng",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-046",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Tứ Phủ Thánh Cô",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-047",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Tứ Phủ Thánh Cậu",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-048",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Quan Hoàng Bảy (Bảo Hà)",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-049",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Quan Hoàng Mười (Nghệ An)",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-050",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Cô Bơ (Thoải Phủ)",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-051",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Cô Chín (Sòng Sơn)",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-052",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Chầu Lục",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-053",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Bà Chúa Kho",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-054",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Chúa Thác Bờ",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-055",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Đức Thánh Trần",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-056",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Chúa Sơn Trang",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-057",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Tiễn căn",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-058",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Trả nợ Tào Quan",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-059",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Sớ Bán khoán",
+      "source_status": "user",
+      "status_label": "Danh mục chủ dự án cung cấp",
+      "status_class": "gold",
+      "note": "Danh mục do chủ dự án cung cấp."
+    },
+    {
+      "id": "SO-REG-060",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Giao Thừa",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-061",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Tân Niên",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-062",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Dâng Sao Giải Hạn",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-063",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Giải Tam Tai",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-064",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Giải Thái Tuế",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-065",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Phúc Thọ",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-066",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Táo Quân",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-067",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Tất Niên",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-068",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Rằm và Mùng Một",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-069",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Thành Hoàng Bản Thổ",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-070",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Thổ Công – Táo Quân",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-071",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Thần Tài – Thổ Địa",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-072",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Động Thổ",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-073",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Nhập Trạch",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-074",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Tạ Đất – Hoàn Long Mạch",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-075",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Khai Trương",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-076",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Cầu Tài Lộc",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-077",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Công Danh – Thi Cử",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-078",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Cầu Tự",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-079",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Cầu Duyên",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-080",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Tạ Mộ",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-081",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Thanh Minh",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-082",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Cúng Giỗ",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-083",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Cầu Siêu Thai Nhi",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-084",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sớ Tuần Thất 49 ngày / 100 ngày",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-085",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Nguyên Đán Khánh Hạ",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học, thuộc nhóm sớ thường dùng trong Đạo giáo."
+    },
+    {
+      "id": "SO-REG-086",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Ngọc Hoàng Khánh Hạ",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-087",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Thượng Nguyên Thiên Quan",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-088",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Trung Nguyên Địa Quan",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-089",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Hạ Nguyên Thủy Quan",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-090",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Thái Thượng Lão Quân",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-091",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Huyền Thiên Thượng Đế",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-092",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Thiên Thượng Thánh Mẫu",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-093",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Trương Thiên Sư",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-094",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Bắc Đẩu Giải Ách",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-095",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ An Phụng Thần Vị",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-096",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ An Phụng Trị Niên Thái Tuế",
+      "source_status": "reference",
+      "status_label": "Có nguồn thuật ngữ tham chiếu",
+      "status_class": "gold",
+      "note": "Tên được nêu trong mục từ Sớ của Từ điển Phật học."
+    },
+    {
+      "id": "SO-REG-097",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Thái Tuế",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-098",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Nhương Tinh",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-099",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Sớ Kỳ An Bản Cảnh",
+      "source_status": "project",
+      "status_label": "Đầu mục trong Xưởng soạn sớ",
+      "status_class": "red",
+      "note": "Đầu mục trong xưởng soạn sớ."
+    },
+    {
+      "id": "SO-REG-100",
+      "tradition": "dia",
+      "tradition_label": "Địa phương · cần xác minh",
+      "title": "Sớ cầu ngư",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục Sớ Điệp Công Văn."
+    },
+    {
+      "id": "SO-REG-101",
+      "tradition": "dia",
+      "tradition_label": "Địa phương · cần xác minh",
+      "title": "Sớ ngoại cảnh / ngoại càng",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục; giữ nguyên cách ghi nguồn để đối chiếu."
+    },
+    {
+      "id": "SO-REG-102",
+      "tradition": "dia",
+      "tradition_label": "Địa phương · cần xác minh",
+      "title": "Sớ cúng lễ thành",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-103",
+      "tradition": "dia",
+      "tradition_label": "Địa phương · cần xác minh",
+      "title": "Sớ cúng bà Bổn mạng",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-104",
+      "tradition": "dia",
+      "tradition_label": "Địa phương · cần xác minh",
+      "title": "Sớ Quan Thánh",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-105",
+      "tradition": "dia",
+      "tradition_label": "Địa phương · cần xác minh",
+      "title": "Sớ cúng vớt đất",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên trong mục lục."
+    },
+    {
+      "id": "SO-REG-106",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Di cung hoán số sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm 63 dòng; chưa xác minh bản chứng và truyền thống."
+    },
+    {
+      "id": "SO-REG-107",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Bản mệnh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-108",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Nhương tinh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-109",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Tống tam tai sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác minh cách gọi và phạm vi thực hành."
+    },
+    {
+      "id": "SO-REG-110",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Giải mộc ách sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-111",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Giải Bạch Hổ tứ cửu sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-112",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Giải thệ nguyện chú trớ sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần thẩm định thuật ngữ."
+    },
+    {
+      "id": "SO-REG-113",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Giải quái giải mộng sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-114",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Thỉnh Phật Quan Âm sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-115",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Thỉnh Phật trừ ôn sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-116",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Thỉnh Phật phần sài sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần đối chiếu bối cảnh phần sài/trấn trạch."
+    },
+    {
+      "id": "SO-REG-117",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Tiên sư sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác định tổ nghề và vùng miền."
+    },
+    {
+      "id": "SO-REG-118",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Táo quân sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần đối chiếu dị bản."
+    },
+    {
+      "id": "SO-REG-119",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Sám hối Thổ Công sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-120",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Thỉnh Phật cắt đoạn sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; không suy diễn ý nghĩa nghi thức."
+    },
+    {
+      "id": "SO-REG-121",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Đoạn trừ tiền kiếp luân hồi sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần thẩm định nội dung và nguồn."
+    },
+    {
+      "id": "SO-REG-122",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Cắt đoạn tinh tổ thần truyền sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-123",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Cắt đoạn trùng tang hung thần sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; không coi là chỉ dẫn bắt buộc."
+    },
+    {
+      "id": "SO-REG-124",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Cắt đoạn phu thê quyến luyến cập phó mã sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần thẩm định thuật ngữ."
+    },
+    {
+      "id": "SO-REG-125",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Cắt đoạn cửu tỉnh trầm phù sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-126",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Hoàng tuyền thục mệnh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-127",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Giải lôi khí ám bệnh nhân sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; không thay thế tư vấn y tế."
+    },
+    {
+      "id": "SO-REG-128",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Giải lôi công tích lịch sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác minh cách gọi."
+    },
+    {
+      "id": "SO-REG-129",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Lễ thiên thời sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác định truyền thống."
+    },
+    {
+      "id": "SO-REG-130",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Cầu tự bảo thai sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; không phải tư vấn y tế/sinh sản."
+    },
+    {
+      "id": "SO-REG-131",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Bảo đồng bảo thai sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-132",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Lễ Thần Nông sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác định cộng đồng và địa phương."
+    },
+    {
+      "id": "SO-REG-133",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Tống hoàng trùng thử tước sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; có thể gắn với tập tục nông nghiệp."
+    },
+    {
+      "id": "SO-REG-134",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sám tĩnh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-135",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sám viện sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-136",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Thí điền dung nhan sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần đối chiếu chính tả và ngữ cảnh."
+    },
+    {
+      "id": "SO-REG-137",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Tống hỏa bộ sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-138",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Chẩn tế cô hồn sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; phân biệt với khoa chẩn tế."
+    },
+    {
+      "id": "SO-REG-139",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sám hối trung thiên sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-140",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Điền hoàn thổ sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; đối chiếu với tên Điền hoàn thổ trong nguồn khác."
+    },
+    {
+      "id": "SO-REG-141",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Giải oan thường mệnh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần phân biệt với trạng cùng tên."
+    },
+    {
+      "id": "SO-REG-142",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Đối kị tổ tiên sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác định tục kỵ và vùng miền."
+    },
+    {
+      "id": "SO-REG-143",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sám hối súc sinh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-144",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Thỉnh Phổ môn đảo bệnh sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần đối chiếu nguồn kinh và nghi thức."
+    },
+    {
+      "id": "SO-REG-145",
+      "tradition": "dao",
+      "tradition_label": "Đạo giáo · công văn",
+      "title": "Thỉnh thần triều thiên sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; ghi chú nguồn liên hệ ngày 23 tháng Chạp."
+    },
+    {
+      "id": "SO-REG-146",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Đào chung sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; gắn với nghi thức đúc chuông theo mô tả."
+    },
+    {
+      "id": "SO-REG-147",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Hậu Phật sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần phân biệt với điệp/văn bản hậu Phật."
+    },
+    {
+      "id": "SO-REG-148",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Hoàn thành tháp sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-149",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Lễ Hà Bá Thủy Cung sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần xác định vùng và truyền thống."
+    },
+    {
+      "id": "SO-REG-150",
+      "tradition": "tu",
+      "tradition_label": "Tứ Phủ · Thánh Mẫu · Trần Triều",
+      "title": "Lễ Chúa Liễu Hạnh sớ (Phủ Giầy)",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần đối chiếu bản hội và vùng Phủ Giầy."
+    },
+    {
+      "id": "SO-REG-151",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Chúc đài sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; chưa xác minh bản chứng."
+    },
+    {
+      "id": "SO-REG-152",
+      "tradition": "gia",
+      "tradition_label": "Gia tiên · lễ tiết · dân gian",
+      "title": "Tiến gia tiên các tiết thông dụng sớ",
+      "source_status": "thirdparty",
+      "status_label": "Đầu mối sưu tầm · chưa xác minh",
+      "status_class": "red",
+      "note": "Tài liệu sưu tầm; cần tách từng lễ tiết và dị bản."
+    }
+  ]
+}
