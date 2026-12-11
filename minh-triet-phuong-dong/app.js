@@ -111,8 +111,22 @@ async function loadKnowledgeLibrary(){
   moduleState.domains=Array.isArray(catalog.domains)?catalog.domains:[];
   renderKnowledgeModules();
   const sources=Array.isArray(sourceData.sources)?sourceData.sources:[];
+  const rightsUrlByStatus={
+   public_domain_work_cc_by_sa_transcription:'https://creativecommons.org/licenses/by-sa/4.0/',
+   open_metadata_cc_by_sa_source_files_linked:'https://creativecommons.org/licenses/by-sa/4.0/',
+   public_with_terms:'https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php',
+   public_with_item_level_terms:'https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php'
+  };
   const selected=sources;
-  sourceList.innerHTML=selected.map(s=>'<article class="source-item"><h4>'+esc(s.name)+'</h4><p>'+esc(s.use||'')+'</p><small>'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo</a>':'<small>Chưa có nguồn được xác minh</small>')+'</article>').join('');
+  sourceList.innerHTML=selected.map(s=>{
+   const sourceUrls=String(s.url||'').split(/;\\s*/).map(u=>u.trim()).filter(u=>/^https?:\\/\\//i.test(u));
+   const noteUrls=[...(String(s.rights_note||'').matchAll(/https?:\\/\\/[^\\s)]+/g))].map(m=>m[0].replace(/[.,;]+$/,''));
+   const rightsUrls=[...new Set([...noteUrls,rightsUrlByStatus[s.access_status]].filter(Boolean))];
+   const sourceLinks=sourceUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(sourceUrls.length>1?(i===0?'Mở nguồn chính':'Nguồn liên quan'):'Mở nguồn tham khảo')+'</a>').join('');
+   const rightsLinks=rightsUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(u.includes('creativecommons.org')?'Xem giấy phép CC BY-SA':u.includes('cbeta')?'Điều khoản CBETA':'Mở tài liệu quyền')+'</a>').join('');
+   const fallbackRight=rightsLinks|| (sourceUrls.length?'<a href="'+esc(sourceUrls[0])+'" target="_blank" rel="noopener noreferrer">Kiểm tra quyền tại nguồn</a>':'');
+   return '<article class="source-item"><div class="source-item-head"><h4>'+esc(s.name)+'</h4><span class="source-type">'+esc(s.type||'Tư liệu')+'</span></div><p>'+esc(s.use||'')+'</p><small class="source-access">'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.rights_note?'<p class="source-rights"><b>Quyền sử dụng:</b> '+esc(s.rights_note)+'</p>':'')+'<div class="source-links">'+(sourceLinks||'<span>Chưa có liên kết nguồn</span>')+fallbackRight+'</div></article>';
+  }).join('');
  }catch(error){
   count.textContent='Chưa nạp được kho dữ liệu. Danh mục gốc vẫn được giữ nguyên trong data/catalog/.';
   $('#modules').innerHTML='<p class="muted">Không gian tri thức cần kết nối tới máy chủ tĩnh để nạp danh mục chuẩn.</p>';
