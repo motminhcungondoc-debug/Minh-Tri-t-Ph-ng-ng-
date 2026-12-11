@@ -1,4 +1,4 @@
-const CACHE='minh-triet-shell-v19';
+const CACHE='minh-triet-shell-v20';
 const FILES=[
   './',
   './index.html',
@@ -11,6 +11,7 @@ const FILES=[
   './tro-ly.html',
   './an-sinh-tang-ni.html',
   './tien-do.html',
+  './bang-gia.html',
   '../src/calendar/sexagenary-day-hour.js',
   '../src/human-understanding/adaptive-interview.js',
   '../src/human-understanding/preliminary-report.js',
