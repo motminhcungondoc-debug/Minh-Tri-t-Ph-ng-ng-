@@ -118,7 +118,7 @@ assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.g
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
 assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
-assert.ok(landing.includes('Long Cang') && landing.includes('Noto Serif TC'), 'public landing keeps the selected free calligraphy and CJK typography with local/system fallbacks.');
+assert.ok(landing.includes('Long+Cang') && landing.includes('Noto+Serif+TC'), 'public landing keeps the selected free calligraphy and CJK typography with local/system fallbacks.');
 for (const html of [research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/iu, 'public pages must not require remote Google Fonts');
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng|pexels\\.com/i, 'unapproved Pexels photo source must not remain');
