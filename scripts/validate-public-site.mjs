@@ -70,6 +70,7 @@ const pricing = await readFile(resolve(root, 'minh-triet-phuong-dong/bang-gia.ht
 assert.ok(temple.includes('Chưa mở tiếp nhận tiền') && temple.includes('10.000đ'), 'online temple must display the proposed voluntary amount and no-payment safeguard');
 assert.ok(assistant.includes('data-guide="female"') && assistant.includes('data-guide="male"') && assistant.includes('chưa kết nối mô hình AI tạo sinh'), 'welcome assistant must allow male/female guide selection and disclose its current automation limits');
 assert.ok(welfare.includes('Điều 68') && welfare.includes('BHXH tự nguyện') && welfare.includes('ba dòng tiền'), 'monastic welfare proposal must explain legal basis and separate funds');
+assert.ok(welfare.includes('Nghị quyết 17/2026/NQ-HĐND') && welfare.includes('BHYT 100%') && welfare.includes('người sinh sống, làm việc'), 'welfare proposal must preserve the Hanoi-specific health and social insurance support pathway');
 assert.ok(progressReport.includes('17 CODEPOINT') && progressReport.includes('27 HM-MT') && progressReport.includes('37 HM-DOM'), 'public progress report must preserve the unresolved font and HUMAN MAP discrepancies');
 assert.match(pricing, /<meta name="robots" content="index,follow">/);
 assert.equal((pricing.match(/class="card"/g)||[]).length,8,'pricing page must contain eight approved product/service categories');
