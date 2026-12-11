@@ -215,3 +215,9 @@ h1,.section-head h2,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,
 @media(max-width:980px){.module-cluster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-bridge{grid-template-columns:1fr}}
 @media(max-width:680px){.module-controls{grid-template-columns:1fr}.module-cluster-grid,.tier-grid{grid-template-columns:1fr}.module-selection{align-items:stretch;flex-direction:column}.module-selection-actions .btn{width:100%}.ai-bridge{padding:18px}.ai-bridge-actions .btn{flex:1 1 100%}.module-card{padding:16px}}
 @media(prefers-reduced-motion:reduce){.module-select{transition:none}}
+
+
+/* Quiet image atmosphere on short-content spaces; text-heavy research/source areas stay paper-clean. */
+.feature-card,.tier,.service-card,.content-card{position:relative;isolation:isolate;overflow:hidden}
+.feature-card:after,.tier:after,.service-card:after,.content-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.045;filter:grayscale(1);background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 35%/cover no-repeat;pointer-events:none}
+.feature-card>*,.tier>*,.service-card>*,.content-card>*{position:relative;z-index:1}
