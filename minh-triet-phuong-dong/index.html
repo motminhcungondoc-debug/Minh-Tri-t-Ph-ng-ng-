@@ -40,14 +40,111 @@
 <div class="interview-start"><label class="consent-line"><input id="interviewConsent" type="checkbox"> Tôi đồng ý để ứng dụng xử lý câu trả lời trong phiên này nhằm tạo bản tóm tắt tìm hiểu ban đầu.</label><label class="consent-line"><input id="sensitiveOptIn" type="checkbox"> Tôi chủ động đồng ý trả lời câu hỏi nhạy cảm về hoàn cảnh gia đình hoặc điều đang khiến tôi bất an (không bắt buộc).</label><button id="startInterview" class="btn primary" type="button">Bắt đầu cuộc đối thoại</button><p class="tiny muted">Bản thử nghiệm chỉ giữ câu trả lời trong bộ nhớ của trang hiện tại; chưa gửi máy chủ, chưa lưu tài khoản và chưa tự động luận giải.</p></div>
 <div id="interviewPanel" class="interview-panel" hidden><div id="interviewProgress" class="interview-progress" aria-live="polite"></div><div id="questionMount"></div><div class="interview-actions"><button id="skipQuestion" class="btn outline" type="button">Bỏ qua câu hỏi</button><button id="submitAnswer" class="btn primary" type="button">Tiếp tục</button></div><div id="interviewSummary" aria-live="polite"></div></div>
 </section>
-<section id="phat-so-hoc" class="section">
-<div class="section-head"><div><div class="eyebrow">BIÊN KHẢO ĐỘC LẬP · PHƯƠNG PHÁP DO DỰ ÁN XÂY DỰNG</div><h2>Phật Số Học & Duyên Khởi Số Học</h2><p class="muted">Một hướng nghiên cứu liên ngành do dự án Minh Triết Phương Đông khởi xướng và hệ thống hóa. Phần này được trình bày như phương pháp nghiên cứu đang phát triển; không tự nhận là giáo lý Phật giáo đã được xác lập hay một kết luận khoa học đã được kiểm chứng.</p></div></div>
-<div class="grid">
-<article class="feature-card"><div class="feature-icon">緣</div><h3>Cơ sở tư tưởng</h3><p>Nghiên cứu các khái niệm Phật học và Duyên khởi trong đúng bối cảnh văn bản, truyền thống và cách diễn giải; phân biệt nguồn kinh điển với phần tổng hợp mới của dự án.</p></article>
-<article class="feature-card"><div class="feature-icon">數</div><h3>Phương pháp và quy tắc</h3><p>Mỗi phép tính phải có định nghĩa biến số, công thức, ví dụ tính lại được, phiên bản và bộ ca kiểm thử. Không hiển thị kết quả như sự thật nếu engine chưa được nghiệm thu.</p></article>
-<article class="feature-card"><div class="feature-icon">校</div><h3>Đối chiếu và giới hạn</h3><p>Đặt tri thức truyền thống cạnh logic, toán học, khoa học hành vi và phản biện học thuật; công khai điểm chưa thống nhất, giả thuyết và giới hạn ứng dụng.</p></article>
+<section id="phat-so-hoc" class="section phat-so-hoc-section">
+<div class="section-head psh-intro">
+  <div>
+    <div class="eyebrow">BIÊN KHẢO ĐỘC LẬP · PHƯƠNG PHÁP DO DỰ ÁN XÂY DỰNG</div>
+    <h2>Phật Số Học &amp; Duyên Khởi Số Học</h2>
+    <p class="muted">Một hướng nghiên cứu liên ngành do Minh Triết Phương Đông khởi xướng và hệ thống hóa. Phật học là nền tảng tư tưởng để quán chiếu duyên khởi, nhân quả, vô thường, vô ngã và chuyển hóa; các hệ thống số là đối tượng khảo cứu, không phải công cụ định mệnh hóa con người.</p>
+  </div>
 </div>
-<div class="notice">Nguyên tắc biên soạn: ghi rõ người khởi xướng và người biên soạn khi hồ sơ tác giả được xác nhận; không gán phát kiến cho kinh điển, không gọi phương pháp này là học thuyết Phật giáo chính thống, không tuyên bố đã được khoa học chứng minh.</div>
+<div class="psh-layout">
+  <aside class="psh-toolbar" aria-label="Mục lục Phật Số Học">
+    <div class="psh-toolbar-title"><span class="eyebrow">MỤC LỤC</span><b>PHẬT SỐ HỌC</b><small>佛數學 · 緣起數學</small></div>
+    <nav class="psh-toolbar-links">
+      <a href="#psh-01"><span>01</span>Tuyên ngôn và định vị</a>
+      <a href="#psh-02"><span>02</span>Người sáng lập và quyền tác giả</a>
+      <a href="#psh-03"><span>03</span>Cấu trúc số trong Phật học</a>
+      <a href="#psh-04"><span>04</span>Tám lớp tri thức liên ngành</a>
+      <a href="#psh-05"><span>05</span>Quy trình nghiên cứu và luận giải</a>
+      <a href="#psh-06"><span>06</span>Ví dụ tự quán và chiêm nghiệm</a>
+      <a href="#psh-07"><span>07</span>Công thức và kiểm chứng</a>
+      <a href="#psh-08"><span>08</span>Khoa học, tâm linh và đạo đức</a>
+      <a href="#psh-09"><span>09</span>Lộ trình nghiên cứu</a>
+    </nav>
+  </aside>
+  <div class="psh-content">
+    <article class="psh-chapter" id="psh-01">
+      <div class="psh-chapter-kicker">CHƯƠNG 01 · NỀN TẢNG</div>
+      <h3>Tuyên ngôn và định vị Phật Số Học</h3>
+      <p>Phật Số Học là khung nghiên cứu và chiêm nghiệm liên ngành, tổng hợp và đối chiếu các hệ thống tri thức truyền thống với triết học, tâm lý học, nhân học và khoa học hành vi. Mục đích là hỗ trợ con người tự hiểu mình, nhận diện điều kiện sống, mối quan hệ, môi trường và lựa chọn hành động.</p>
+      <div class="psh-principle"><b>Nguyên lý nền tảng</b><p>Không một con số, ngày sinh, lá số hay dấu vân tay nào có thể đại diện toàn bộ một con người. Con người hình thành trong tương tác giữa thân thể, tâm thức, gia đình, văn hóa, môi trường, điều kiện sống và hành động.</p></div>
+    </article>
+    <article class="psh-chapter" id="psh-02">
+      <div class="psh-chapter-kicker">CHƯƠNG 02 · TÁC GIẢ VÀ XUẤT XỨ</div>
+      <h3>Người sáng lập, nguồn gốc và quyền tác giả phương pháp</h3>
+      <p>Hồ sơ tác giả phải phân biệt người khởi xướng phương pháp, người biên khảo, người biên soạn, người hiệu đính và cộng tác viên. Không gán phương pháp mới cho kinh điển hoặc cho một cá nhân khi chưa có hồ sơ xác nhận.</p>
+      <p>Thông tin bút danh được ghi đúng vai trò trong từng bài: Viễn Phương là bút danh biên khảo; Hàn Viễn là hiệu; Lâm Mộc Lan là bút danh văn chương. Quyền tác giả đối với phần biên soạn, công thức, bản dịch, chú giải và thiết kế được quản lý riêng, không đồng nhất với quyền đối với tư liệu cổ hoặc nguồn bên thứ ba.</p>
+    </article>
+    <article class="psh-chapter" id="psh-03">
+      <div class="psh-chapter-kicker">CHƯƠNG 03 · PHẬT HỌC VÀ CẤU TRÚC SỐ</div>
+      <h3>Những cấu trúc số trong Phật học</h3>
+      <p>Khảo cứu cách các cấu trúc số xuất hiện trong văn bản và truyền thống Phật học; đặt chúng trong chức năng giáo lý, phương pháp tu tập và bối cảnh văn bản. Không suy diễn rằng sự hiện diện của con số tự nó chứng minh một hệ thống bói đoán.</p>
+      <div class="psh-mini-grid">
+        <div><b>Tứ diệu đế</b><span>Khảo cứu cấu trúc trình bày và ý nghĩa giáo lý.</span></div>
+        <div><b>Bát chánh đạo</b><span>Đối chiếu các chi phần và mối liên hệ thực hành.</span></div>
+        <div><b>Ngũ uẩn</b><span>Phân tích mô hình nhận diện kinh nghiệm và con người.</span></div>
+        <div><b>Thập nhị nhân duyên</b><span>Khảo sát chuỗi điều kiện và cách diễn giải trong các truyền thống.</span></div>
+      </div>
+    </article>
+    <article class="psh-chapter" id="psh-04">
+      <div class="psh-chapter-kicker">CHƯƠNG 04 · BẢN ĐỒ LIÊN NGÀNH</div>
+      <h3>Tám lớp tri thức liên ngành</h3>
+      <p>Khung liên ngành được tổ chức thành các nhóm nghiên cứu. Danh mục dưới đây giữ đủ 12 lĩnh vực đã xác định; việc xếp nhóm không làm mất tính độc lập hoặc khác biệt phương pháp của từng lĩnh vực.</p>
+      <div class="psh-domain-grid">
+        <div><b>01 · Thần số học</b><span>Các hệ quy đổi, trường phái, lịch sử và giới hạn diễn giải.</span></div>
+        <div><b>02 · Sinh trắc vân tay</b><span>Khảo cứu dữ liệu sinh trắc; không suy đoán trí tuệ hay nghề nghiệp.</span></div>
+        <div><b>03 · Tử Vi</b><span>Hệ thống lá số, quy tắc an sao và dị biệt trường phái.</span></div>
+        <div><b>04 · Phong thủy</b><span>Không gian, môi trường, lịch sử và các hệ phái.</span></div>
+        <div><b>05 · Bát Tự – Tứ Trụ</b><span>Lịch pháp, tiết khí, quy tắc lập trụ và đối chiếu.</span></div>
+        <div><b>06 · Phật học</b><span>Duyên khởi, nhân quả, vô thường, vô ngã và tỉnh thức.</span></div>
+        <div><b>07 · Nho học</b><span>Tu thân, luân lý, quan hệ và trật tự xã hội.</span></div>
+        <div><b>08 · Lão học và Đạo gia</b><span>Đạo, tự nhiên, âm dương và tư tưởng dưỡng sinh.</span></div>
+        <div><b>09 · Triết học Đông – Tây</b><span>Đối chiếu khái niệm, lập luận và phương pháp nhận thức.</span></div>
+        <div><b>10 · Huyền học và biểu tượng học</b><span>Biểu tượng, nghi thức, diễn giải và lịch sử truyền thống.</span></div>
+        <div><b>11 · Tâm lý học</b><span>Khái niệm, lý thuyết và công cụ có căn cứ; không tự chẩn đoán.</span></div>
+        <div><b>12 · Nhân học và văn hóa học</b><span>Con người trong gia đình, cộng đồng, lịch sử và văn hóa.</span></div>
+      </div>
+    </article>
+    <article class="psh-chapter" id="psh-05">
+      <div class="psh-chapter-kicker">CHƯƠNG 05 · PHƯƠNG PHÁP</div>
+      <h3>Quy trình nghiên cứu và luận giải</h3>
+      <div class="psh-steps">
+        <div><b>01</b><strong>Xác định câu hỏi</strong><p>Làm rõ mục tiêu, phạm vi và điều người tìm hiểu muốn khám phá.</p></div>
+        <div><b>02</b><strong>Thu thập dữ liệu tối thiểu</strong><p>Chỉ thu thập thông tin cần thiết, nói rõ mục đích và quyền riêng tư.</p></div>
+        <div><b>03</b><strong>Tính toán minh bạch</strong><p>Công khai quy tắc, biến số, nguồn lịch pháp và phiên bản.</p></div>
+        <div><b>04</b><strong>Đối chiếu đa hệ</strong><p>Phân biệt kết quả tính toán với diễn giải của từng trường phái.</p></div>
+        <div><b>05</b><strong>Phản biện và kiểm chứng</strong><p>Ghi nhận điểm chưa thống nhất, phản ví dụ và giới hạn chứng cứ.</p></div>
+        <div><b>06</b><strong>Đề xuất tự phản tỉnh</strong><p>Đưa ra câu hỏi và hướng suy ngẫm, không áp đặt quyết định.</p></div>
+      </div>
+    </article>
+    <article class="psh-chapter" id="psh-06">
+      <div class="psh-chapter-kicker">CHƯƠNG 06 · MINH HỌA PHƯƠNG PHÁP</div>
+      <h3>Ví dụ tự quán từ Tứ diệu đế, Bát chánh đạo và Ngũ uẩn</h3>
+      <p>Ví dụ minh họa cần trình bày cách đặt câu hỏi, cách nhận diện dữ kiện và cách tự quan sát; không được biến một khái niệm Phật học thành kết luận về tính cách hoặc số phận của người đọc.</p>
+      <div class="psh-principle"><b>Nguyên tắc trình bày ví dụ</b><p>Tách rõ dữ kiện giả định, câu hỏi chiêm nghiệm, cách diễn giải và phần người đọc tự đánh giá. Mọi ví dụ mô phỏng phải ghi rõ là tình huống giả định.</p></div>
+    </article>
+    <article class="psh-chapter" id="psh-07">
+      <div class="psh-chapter-kicker">CHƯƠNG 07 · ĐẶC TẢ KỸ THUẬT</div>
+      <h3>Đặc tả công thức, phép tính và kiểm chứng</h3>
+      <p>Mỗi phép tính chỉ được đưa vào công cụ khi có đặc tả độc lập: định nghĩa biến số, quy tắc quy đổi, công thức, ví dụ có thể tính lại, nguồn tham chiếu, phiên bản và bộ ca kiểm thử.</p>
+      <div class="psh-checklist"><span>Đầu vào và quy tắc chuẩn hóa</span><span>Công thức và thứ tự tính</span><span>Ví dụ tính tay có thể tái lập</span><span>Ca kiểm thử biên và ca đối chiếu</span><span>Phiên bản, nguồn và lịch sử thay đổi</span><span>Trạng thái: đề xuất / thử nghiệm / đã kiểm chứng</span></div>
+    </article>
+    <article class="psh-chapter" id="psh-08">
+      <div class="psh-chapter-kicker">CHƯƠNG 08 · GIỚI HẠN VÀ ĐẠO ĐỨC</div>
+      <h3>Ranh giới khoa học, tâm linh và đạo đức</h3>
+      <p>Phân biệt dữ kiện có thể đo lường, giả thuyết nghiên cứu, tri thức truyền thống, niềm tin tâm linh và trải nghiệm cá nhân. Không tuyên bố phương pháp đã được khoa học chứng minh khi chưa có nghiên cứu phù hợp; không dùng kết quả để chẩn đoán, gây sợ hãi, ép buộc hoặc thay thế chuyên gia.</p>
+      <p>Người sử dụng có quyền biết dữ liệu nào được thu thập, được dùng vào mục đích gì, được lưu ở đâu và cách yêu cầu xóa dữ liệu cá nhân.</p>
+    </article>
+    <article class="psh-chapter" id="psh-09">
+      <div class="psh-chapter-kicker">CHƯƠNG 09 · PHÁT TRIỂN</div>
+      <h3>Lộ trình nghiên cứu, phản biện và phát triển</h3>
+      <p>Phát triển theo từng chuyên khảo và từng bộ công cụ có thể nghiệm thu. Ưu tiên hoàn thiện nền tảng văn bản, thuật ngữ, phương pháp, công thức và bộ kiểm thử trước khi mở rộng luận giải tự động hoặc dịch vụ cá nhân hóa.</p>
+      <div class="psh-status-row"><span><b>Đã có:</b> định vị phương pháp, bản đồ 12 lĩnh vực, quy trình nghiên cứu khung.</span><span><b>Còn phải làm:</b> chuyên khảo từng lĩnh vực, đặc tả công thức, kiểm thử độc lập và thẩm định chuyên môn.</span></div>
+    </article>
+  </div>
+</div>
+<div class="notice psh-final-note">Nguyên tắc biên soạn: ghi rõ người khởi xướng và người biên soạn khi hồ sơ tác giả được xác nhận; không gán phát kiến cho kinh điển, không gọi phương pháp này là học thuyết Phật giáo chính thống, không tuyên bố đã được khoa học chứng minh.</div>
 </section>
 <section id="khoa-cung" class="section tinted"><div class="section-head"><div><div class="eyebrow">THƯ VIỆN NGHI LỄ</div><h2>Khoa cúng</h2><p class="muted">Phân tầng phổ thông, chuyên sâu và đại đàn. Mỗi khoa nghi cần nguồn và truyền thống rõ ràng.</p></div></div><div class="tier-grid"><article class="tier"><span class="pill green">VĂN KHẤN</span><h3>Thư viện văn khấn Việt hóa</h3><p>Tra cứu theo dịp, mục đích, cách xưng hô và trường thông tin cần điền. Mỗi bài có nguồn, phiên bản và ghi chú hiệu đính.</p><a class="btn primary" href="../preview-site/">Đọc bản mẫu</a></article><article class="tier"><span class="pill green">PHỔ THÔNG</span><h3>Thư viện khoa nghi phổ thông</h3><p>Khám phá các nghi thức gia tiên, lễ tiết và khoa nghi đã được phân loại theo nguồn, vùng miền và tình trạng biên soạn.</p><button class="btn outline" type="button" data-select-module="HM-MT-001">Chọn lĩnh vực này</button></article><article class="tier"><span class="pill amber">CHUYÊN SÂU</span><h3>Khoa nghi chuyên sâu</h3><p>Trao đổi về truyền bản, trình tự, điều kiện thực hành, người hiệu đính và phạm vi tư liệu cần nghiên cứu.</p><button class="btn outline" type="button" data-select-module="HM-MT-001">Chọn lĩnh vực này</button></article><article class="tier"><span class="pill amber">ĐẠI ĐÀN</span><h3>Đàn và khoa nghi chuyên biệt</h3><p>Ví dụ: Dẫn đàn giải oan kết, Mông Sơn, Du già và các đàn khác sau khi xác minh nguồn và truyền thống.</p><button class="btn outline" type="button" data-select-module="HM-MT-001">Chọn lĩnh vực này</button></article></div>
 <div class="section-head compact"><h3>Danh mục khoa nghi mẫu</h3><span class="muted">Nội dung minh họa</span></div><div id="rituals" class="ritual-atlas" aria-live="polite"></div>
