@@ -247,7 +247,7 @@ function preview(){current=data();$("soPreviewMount").innerHTML=paper(current);l
 
 function refreshSaved(){var all=read(key,[]);$("soSavedSelect").innerHTML='<option value="">Chọn bản nháp</option>'+all.map(function(d){return '<option value="'+esc(d.id)+'">'+esc(d.name||d.household||"Chưa ghi tên")+' · '+esc(d.type)+'</option>'}).join("")}
 function save(silent){var d=data(),all=read(key,[]),i=all.findIndex(function(x){return x.id===d.id});if(i>=0)all[i]=d;else all.unshift(d);try{localStorage.setItem(key,JSON.stringify(all));current=d;refreshSaved();if(!silent)say("Đã lưu cục bộ trên thiết bị này.")}catch(e){if(!silent)say("Trình duyệt không cho phép lưu cục bộ; hãy xuất JSON để sao lưu.")}}
-function load(d){if(!d)return;current=d;var m={soGroup:"group",soType:"type",soLanguage:"language",soPaperSize:"paper",soRecipient:"recipient",soName:"name",soHousehold:"household",soAddress:"address",soDate:"date",soPlace:"place",soPurpose:"purpose",soRequest:"request",soHanText:"han",soPinyin:"pinyin",soReading:"reading",soTranslation:"translation",soEdition:"edition",soSourceId:"sourceId",soRights:"rights",soEditor:"editor",soLunarDate:"lunar",soCanChi:"canChi",soSource:"source"};Object.keys(m).forEach(function(id){$(id).value=d[m[id]]||""});preview();say("Đã mở bản nháp.")}
+function load(d){if(!d)return;current=d;var m={soGroup:"group",soType:"type",soLanguage:"language",soPaperSize:"paper",soRecipient:"recipient",soName:"name",soHousehold:"household",soAddress:"address",soDate:"date",soPlace:"place",soPurpose:"purpose",soRequest:"request",soHanText:"han",soPinyin:"pinyin",soReading:"reading",soTranslation:"translation",soEdition:"edition",soSourceId:"sourceId",soRights:"rights",soEditor:"editor",soLunarDate:"lunar",soCanChi:"canChi",soSource:"source"};Object.keys(m).forEach(function(id){$(id).value=id==="soRights"?(d[m[id]]||"unknown"):(d[m[id]]||"")});preview();say("Đã mở bản nháp.")}
 function renderQueue(){$("soBatch").innerHTML=queue.length?queue.map(function(d,i){return '<div class="so-batch-item"><span><b>'+(i+1)+'.</b> '+esc(d.name||d.household||"Chưa ghi tên")+' — '+esc(d.type)+'</span><button class="so-btn" data-remove="'+i+'" type="button">Bỏ</button></div>'}).join(""):'<p class="so-status">Chưa có bản nào.</p>';try{localStorage.setItem(batchKey,JSON.stringify(queue))}catch(e){say("Bộ nhớ trình duyệt đang bị chặn; danh sách in chỉ còn trong phiên hiện tại. Hãy xuất JSON để sao lưu.")}}
 function printDocs(ds){$("soPrintStack").innerHTML=ds.map(paper).join("");$("soPrintStack").style.display="block";window.print();setTimeout(function(){$("soPrintStack").style.display="none"},1200)}
 $("soPreview").onclick=preview;$("soSave").onclick=save;
@@ -272,7 +272,7 @@ initSReader();refreshSaved();renderQueue();
 (function(){
  var input=document.getElementById("atlasSearchInput"),clear=document.getElementById("atlasSearchClear"),status=document.getElementById("atlasSearchStatus");
  if(!input||!clear||!status)return;
- var norm=function(s){return String(s||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/đ/g,"d").trim()};
+ var norm=function(s){return String(s||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim()};
  var searchable=Array.from(document.querySelectorAll(".atlas-section:not(.atlas-search-tools) .atlas-card, .atlas-section:not(.atlas-search-tools) .source, .atlas-section:not(.atlas-search-tools) .atlas-table tr"));
  function apply(){
   var q=norm(input.value),matches=0;
