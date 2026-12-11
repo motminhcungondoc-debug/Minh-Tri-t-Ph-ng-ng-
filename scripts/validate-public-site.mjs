@@ -45,6 +45,7 @@ assert.ok(appSW.includes("'./icon.svg'"));
 assert.ok(researchSW.includes("'./data/prayer-library.json'"));
 assert.ok(research.includes('Sao lưu dữ liệu') && research.includes('Khôi phục từ tệp'));
 
+await assert.rejects(access(resolve(root, 'minh-triet-phuong-dong/payment-config.example.json')),'payment example configuration must not be published');
 const forbidden = new Set(['api','admin','backups','.github','docs']);
 for (const name of await readdir(root)) assert.ok(!forbidden.has(name), 'private directory must not be published: '+name);
 async function walk(dir) {
