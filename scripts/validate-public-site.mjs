@@ -61,7 +61,7 @@ assert.ok(design.includes('Phòng xem phương án thiết kế') && design.incl
 assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
 assert.ok(design.includes('zalo.me/09885599920'), 'A/B/C page must provide a verified Zalo contact for group invitations.');
 assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
-assert.ok(researchCenter.includes('../shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('../shared/toolbar.css'), 'research center must use shared navigation and community contact.');
+assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
 
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
