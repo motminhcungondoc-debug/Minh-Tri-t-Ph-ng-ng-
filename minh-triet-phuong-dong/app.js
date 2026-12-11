@@ -91,7 +91,7 @@ async function loadKnowledgeLibrary(){
   moduleState.domains=Array.isArray(catalog.domains)?catalog.domains:[];
   renderKnowledgeModules();
   const sources=Array.isArray(sourceData.sources)?sourceData.sources:[];
-  const selected=sources.filter(s=>/WIKISOURCE-KIEU-1911|NOMFOUNDATION-KIEU|NATIONAL-DIGITAL-CULTURE-KIEU|CBETA-TERMS-2026|CTEXT-FAQ|BOI-KIEU-RESEARCH|BOI-BAY-TAY-OPEN/.test(s.id));
+  const selected=sources;
   sourceList.innerHTML=selected.map(s=>'<article class="source-item"><h4>'+esc(s.name)+'</h4><p>'+esc(s.use||'')+'</p><small>'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Mở nguồn tham khảo</a>':'<small>Chưa có nguồn được xác minh</small>')+'</article>').join('');
  }catch(error){
   count.textContent='Chưa nạp được kho dữ liệu. Danh mục gốc vẫn được giữ nguyên trong data/catalog/.';
