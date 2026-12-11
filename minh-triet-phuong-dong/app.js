@@ -45,7 +45,7 @@ $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[
 $('#year').textContent=new Date().getFullYear();
 const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;modal.hidden=false}function hideModal(){modal.hidden=true}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-locked]');if(b)showModal(b.dataset.locked);const t=e.target.closest('[data-toast]');if(t)toast(t.dataset.toast)});
-$('#closeModal').onclick=hideModal;$('#modalClose2').onclick=hideModal;$('#modalPay').onclick=hideModal;$('#menuBtn').onclick=()=>$('#nav').classList.toggle('open');$('#nav').addEventListener('click',e=>{if(e.target.tagName==='A')$('#nav').classList.remove('open')});
+$('#closeModal').onclick=hideModal;$('#modalClose2').onclick=hideModal;$('#modalPay').onclick=hideModal;$('#menuBtn').onclick=()=>{const open=$('#mtSidebar').classList.toggle('open');$('#menuBtn').setAttribute('aria-expanded',String(open));};$('#nav').addEventListener('click',e=>{if(e.target.closest('a')){$('#mtSidebar').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#mtSidebar').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');}});
 function toast(s){const el=$('#toast');el.textContent=s;el.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 
 
@@ -119,8 +119,8 @@ async function loadKnowledgeLibrary(){
   };
   const selected=sources;
   sourceList.innerHTML=selected.map(s=>{
-   const sourceUrls=String(s.url||'').split(/;\s*/).map(u=>u.trim()).filter(u=>/^https?:\/\//i.test(u));
-   const noteUrls=[...(String(s.rights_note||'').matchAll(/https?:\/\/[^\s)]+/g))].map(m=>m[0].replace(/[.,;]+$/,''));
+   const sourceUrls=String(s.url||'').split(/;\\s*/).map(u=>u.trim()).filter(u=>/^https?:\\/\\//i.test(u));
+   const noteUrls=[...(String(s.rights_note||'').matchAll(/https?:\\/\\/[^\\s)]+/g))].map(m=>m[0].replace(/[.,;]+$/,''));
    const rightsUrls=[...new Set([...noteUrls,rightsUrlByStatus[s.access_status]].filter(Boolean))];
    const sourceLinks=sourceUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(sourceUrls.length>1?(i===0?'Mở nguồn chính':'Nguồn liên quan'):'Mở nguồn tham khảo')+'</a>').join('');
    const rightsLinks=rightsUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(u.includes('creativecommons.org')?'Xem giấy phép CC BY-SA':u.includes('cbeta')?'Điều khoản CBETA':'Mở tài liệu quyền')+'</a>').join('');
