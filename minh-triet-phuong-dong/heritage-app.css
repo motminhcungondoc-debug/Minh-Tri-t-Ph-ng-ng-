@@ -223,3 +223,9 @@ body.single-space #modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:17p
 .mt-sidebar-source-link{display:block;margin-top:10px;color:#e0c88f!important;font-size:10px;text-decoration:none}
 .mt-sidebar-language p{margin:8px 0 0;color:#c5cabe;font-size:9px;line-height:1.5}
 @media(max-width:900px){.mt-sidebar-language{margin-top:10px}}
+
+/* Research products: compact entry points to the full ritual and family manuals. */
+.ritual-resource-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
+.ritual-resource-links .btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border-radius:12px;font-size:12px;text-decoration:none}
+#so-sach .feature-card p a{display:inline-block;margin-top:5px;color:var(--green);font-weight:700}
+@media(max-width:650px){.ritual-resource-links{display:grid;grid-template-columns:1fr}.ritual-resource-links .btn{width:100%}}
