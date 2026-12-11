@@ -250,8 +250,24 @@
         "symbolic_reflection_profile",
         "practice_suggestions"
       ],
-      "status": "design_required",
-      "warning": "Không phải phương pháp kinh điển được xác lập; không gán nghiệp quá khứ hoặc dự đoán tương lai như sự thật."
+      "status": "doctrinal_lookup_prototype",
+      "warning": "Không phải phương pháp kinh điển được xác lập; không gán nghiệp quá khứ hoặc dự đoán tương lai như sự thật.",
+      "method_version": "0.1.0-prototype",
+      "implementation_ref": "minh-triet-phuong-dong/cong-cu-tinh-toan.html",
+      "validation_status": "source-linked doctrinal lookup and self-reflection prompts; content review pending; no predictive engine",
+      "scope": [
+        "Tứ Diệu Đế",
+        "Bát Chính Đạo",
+        "Thập Nhị Nhân Duyên",
+        "Ngũ Uẩn",
+        "Tứ Niệm Xứ"
+      ],
+      "excluded": [
+        "personal fate prediction from date of birth",
+        "medical/financial/legal advice",
+        "claims that numerical patterns are canonical Buddhist doctrine"
+      ],
+      "notes": "Project method must distinguish canonical Buddhist teachings from the project's own interpretive framework. Current tool is a reference lookup, not a validated personal numerology engine."
     },
     {
       "id": "ALG-DUYEN-KHOI-SO-001",
