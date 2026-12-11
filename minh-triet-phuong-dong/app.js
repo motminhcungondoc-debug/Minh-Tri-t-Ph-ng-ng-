@@ -45,7 +45,7 @@ $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[
 $('#year').textContent=new Date().getFullYear();
 const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;modal.hidden=false}function hideModal(){modal.hidden=true}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-locked]');if(b)showModal(b.dataset.locked);const t=e.target.closest('[data-toast]');if(t)toast(t.dataset.toast)});
-$('#closeModal').onclick=hideModal;$('#modalClose2').onclick=hideModal;$('#modalPay').onclick=hideModal;$('#menuBtn').onclick=()=>$('#nav').classList.toggle('open');$('#nav').addEventListener('click',e=>{if(e.target.tagName==='A')$('#nav').classList.remove('open')});
+$('#closeModal').onclick=hideModal;$('#modalClose2').onclick=hideModal;$('#modalPay').onclick=hideModal;$('#menuBtn').onclick=()=>{const open=$('#mtSidebar').classList.toggle('open');$('#menuBtn').setAttribute('aria-expanded',String(open));};$('#nav').addEventListener('click',e=>{if(e.target.closest('a')){$('#mtSidebar').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#mtSidebar').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');}});
 function toast(s){const el=$('#toast');el.textContent=s;el.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 
 
