@@ -281,6 +281,15 @@
       "last_checked": "2026-12-10",
       "author_or_organization": "Hồ Ngọc Đức",
       "citation_locator": "Vietnamese lunar calendar; official historical calendar versus astronomical calendar"
+    },
+    {
+      "id": "SRC-UNICODE-UNIHAN-001",
+      "name": "Unicode Consortium — Unihan Database / UAX #38",
+      "url": "https://www.unicode.org/reports/tr38/",
+      "type": "unicode_character_database",
+      "use": "Tham chiếu thuộc tính mã CJK và âm đọc chuẩn; phải khóa phiên bản UCD/Unihan và lưu trường dữ liệu cụ thể cho từng bản ghi.",
+      "access_status": "public_standard_reference",
+      "rights_note": "Ghi phiên bản dữ liệu và trích dẫn; không coi Unihan là từ điển nghĩa tiếng Việt hay nguồn duy nhất để xác định nghĩa văn cảnh."
     }
   ]
 }
