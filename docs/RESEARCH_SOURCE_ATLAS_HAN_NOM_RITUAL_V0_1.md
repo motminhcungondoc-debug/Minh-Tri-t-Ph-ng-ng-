@@ -164,3 +164,23 @@ These are more useful than an unproven generic ritual sample because two separat
 A large set of useful research sources has now been identified and recorded, including actual Vietnamese ritual-book catalogue records and two separately catalogued Hán-Nôm manuscripts of 慈悲水懺法. The missing part is no longer simply "find a scan"; it is obtaining and documenting the **right to use that scan for the exact distribution purpose**. Until that is done, the responsible product is a research catalogue with links, metadata and locally authored notes—not a republished scan archive.
 
 No existing source data, original dictionary file, main branch, or PR #2 was merged or overwritten during this research pass.
+
+
+## 12. Machine-readable witness and rights register — implementation update
+
+A separate data layer has now been added without changing the existing sample dictionaries or the existing classical-text record schema:
+
+- `preview-site/data/research-witness-register.json` — six research work/collection records and ten individual witness records:
+  - Thủy Lục chư khoa: four NLV volumes.
+  - 慈悲水懺法: two Kyoto Cảnh Phước witnesses.
+  - Dartmouth Sino-Viet Ritual Texts, Codex 003209.
+  - CBETA X74 No.1497.
+  - CBETA J19 No.B044 / 蒙山施食.
+  - British Library EAP219 / 1943 Buddhist scriptures.
+- `preview-site/data/schemas/research-witness-register.schema.json` — a separate JSON Schema for work, witness, digital surrogate and rights metadata.
+- `scripts/validate-research-atlas.mjs` — checks unique work/witness IDs, resolvable source IDs, HTTPS catalogue/evidence links, allowed rights statuses, review dates and the prohibition on importing local scans before rights clearance.
+- `.github/workflows/validate-preview.yml` — includes the new research-atlas validator and the research branch in the workflow path configuration.
+
+Manual runtime-equivalent validation after the last commit: JSON/schema parse PASS; 62 source IDs; six work/collection records; ten witnesses; zero unresolved source IDs or rights-field issues. GitHub Actions did not return a run associated with the new research-branch head at the time of this check, so this is **not reported as a CI PASS**. The existing PWA branch's latest mobile browser QA run #82 did pass separately.
+
+The witness register is not yet wired to a new visible screen and is not yet added to the Service Worker cache. This is intentional: do not ship unused research metadata to the offline bundle before the UI consumes it. The next implementation task is a source/witness browser with explicit rights badges and links, then cache-version and offline tests.
