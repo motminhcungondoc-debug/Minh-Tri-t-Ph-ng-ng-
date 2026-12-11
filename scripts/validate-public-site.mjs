@@ -39,7 +39,7 @@ for (const html of [landing, app, research, design]) {
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
-assert.ok(landing.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
+assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
 assert.doesNotMatch(landing, /200\.000đ|1\.990\.000đ|500\.000|#bang-gia/i, 'public landing must not expose a price table');
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
