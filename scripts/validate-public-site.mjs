@@ -75,7 +75,7 @@ assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') &
 assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="san-pham"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'core product, ritual, library and service sections must remain present');
-assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"') && app.includes('mt-nav-heading'), 'left navigation must expose grouped product navigation');
+assert.ok(app.includes('class="mt-sidebar"') && app.includes('id="nav"') && (app.match(/<nav id="nav"[\\s\\S]*?<\\/nav>/)?.[0].match(/<a href=/g)||[]).length===14 && !app.includes('mt-nav-heading'), 'main toolbar must preserve the approved 14-item vertical navigation without duplicate headings');
 assert.ok(!app.includes('mt-sidebar-language') && app.includes('id="quickTranslate"') && app.includes('id="translateTarget"'), 'main toolbar must remain category-focused; language choice belongs in the compact header translation control');
 const learningPath = await readFile(resolve(root, 'research/lo-trinh-hoc-tap.html'), 'utf8');
 assert.ok(learningPath.includes('Lộ trình học từ sơ đến chuyên') && !learningPath.includes('fonts.googleapis.com'), 'learning pathway must be public and must not require remote fonts');
