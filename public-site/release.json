@@ -1,20 +1,19 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v4",
+  "release": "public-review-2026-12-11-v5",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
-    "Redesigned the public landing page, Minh Triết app, research center, A/B/C design review, Hán-Nôm preview and Thọ Mai dossier with compact rounded cards, balanced grids, restrained colors and subtle CC0 image backgrounds.",
-    "Standardized typography with system font stacks and bundled Hanazono Hán-Nôm subsets; removed mandatory Google Fonts network requests and linked the font licence.",
-    "Made source-register records, related source URLs, rights notes and applicable licence/terms links directly clickable.",
-    "Removed all remaining displayed service/software price amounts and corrected the Sớ sách library link to the actual source-library section.",
-    "Kept all existing research sections, catalogue entries, Thọ Mai dossier, FAQ and service contact content while improving spacing, mobile layout and PWA cache."
+    "Reorganized the left navigation into six editorial groups while preserving existing destinations and content sections.",
+    "Added a family self-preparation guide with simple offering options, safe setup and limits for specialist rites.",
+    "Added product definitions for family ritual guides, sourced prayer and sớ templates, personalized sớ preparation and Hán-Nôm editorial work.",
+    "Added provisional service package estimates and ritual planning ranges, clearly labeled as non-binding pending verification of officiants, suppliers and actual costs.",
+    "Removed the legacy pricing section and replaced it with a structured product and ritual-service catalog; no online payment or booking was enabled."
   ],
   "notes": [
-    "The GitHub repository remains private; the review website is publicly accessible by URL.",
-    "Image background uses the Wikimedia Commons Buddha statue CC0 file; its source page is linked in the site footer.",
-    "Hanazono font subsets are bundled under the included Hanazono Font License / SIL Open Font License notice; the licence file is linked in the app footer.",
-    "The Thọ Mai dossier distinguishes the R.1816 1897 witness from other editions; it does not claim a complete critical edition or expert-approved ritual manual.",
-    "No API keys or paid AI API calls are used."
+    "The GitHub repository remains private; the Render review website is public by URL.",
+    "Proposed prices are planning estimates based on publicly advertised market ranges and are not confirmed quotes or proof of available service capacity.",
+    "No ritual service should be accepted until a suitable officiant, ritual tradition, suppliers, travel costs and final scope are verified with the family.",
+    "No API keys, paid AI APIs, payment gateway or automatic booking flow were added."
   ]
 }
