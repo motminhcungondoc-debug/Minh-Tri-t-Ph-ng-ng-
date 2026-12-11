@@ -1,0 +1,38 @@
+name: Daily Vietnam search trends
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh-trends:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch Google Trends Vietnam RSS
+        run: |
+          python - <<'PY'
+          import datetime, json, urllib.request, xml.etree.ElementTree as ET
+          url = "https://trends.google.com/trending/rss?geo=VN"
+          req = urllib.request.Request(url, headers={"User-Agent":"Mozilla/5.0 MinhTrietTrendBot/1.0"})
+          with urllib.request.urlopen(req, timeout=25) as response:
+              root = ET.fromstring(response.read())
+          items = []
+          for node in root.findall(".//item")[:25]:
+              title = (node.findtext("title") or "").strip()
+              link = (node.findtext("link") or "").strip()
+              if title and link:
+                  items.append({"title":title,"url":link})
+          payload = {"updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source":"Google Trends Việt Nam","items":items}
+          with open("public-site/bien-khao/xu-huong.json","w",encoding="utf-8") as f:
+              json.dump(payload,f,ensure_ascii=False,indent=2)
+              f.write("\n")
+          print(f"Updated {len(items)} trend topics")
+          PY
+      - name: Commit updated trend topics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public-site/bien-khao/xu-huong.json
+          git diff --cached --quiet || (git commit -m "Update daily Vietnam search trends" && git push)
