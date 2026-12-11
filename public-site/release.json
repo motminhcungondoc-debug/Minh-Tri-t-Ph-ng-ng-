@@ -14,5 +14,6 @@
     "Static public site build is allowlisted; internal docs and backups are excluded.",
     "User-created digitization records remain local unless exported and imported on a new device.",
     "No payment processing is active."
-  ]
+  ],
+  "build_validation_note": "Case-insensitive product label assertion fixed; waiting for CI confirmation."
 }
