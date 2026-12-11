@@ -2,7 +2,7 @@
   "schema_version": "0.1.0",
   "record_id": "MT-RITUAL-THUY-LUC-RESEARCH-001",
   "title": "Thủy Lục chư khoa 水陸諸科 — hồ sơ biên khảo đối chiếu thư mục và bản chứng",
-  "status": "bibliographic_monograph_complete_textual_collation_and_critical_edition_pending",
+  "status": "expanded_bibliographic_dossier_primary_witnesses_identified_full_text_collation_pending",
   "scope": "Đã hoàn thành chuyên khảo thư mục và phân tích các đầu mối bản chứng dựa trên mục lục Viện Nghiên cứu Hán Nôm và hồ sơ số hóa NLV. Chưa có phiên chép đối chiếu từng trang; vì vậy chưa phải ấn bản phê bình hoặc bản dịch toàn văn.",
   "tradition": "Thư mục Viện Nghiên cứu Hán Nôm mô tả là các khoa cúng trong chùa và quy thuộc nguyên phái Trúc Lâm (Yên Tử) soạn. Đây là quy thuộc thư mục cần kiểm tra bằng lời tựa, bạt, lạc khoản và nội dung từng bản; không mặc nhiên khẳng định mọi thực hành địa phương đều cùng một dòng.",
   "region": "Có dấu vết thư mục liên quan chùa Vĩnh Phúc, chùa Hồng Phúc và địa danh Bắc Ninh/Từ Sơn/Vũ Giang/Phù Lang; cần kiểm tra từng bản và không gộp địa danh vào một xuất xứ chung.",
@@ -192,5 +192,6 @@
   ],
   "next_step": "Xin quyền đọc/tải scan AC.340, AC.92 và các bản VHt; đối chiếu ảnh R.1371/R.1373; phiên chép ngoại giao từng tờ và lập bảng dị bản. Không công bố ảnh scan khi chưa xác minh quyền.",
   "earliest_catalogued_witness": "AC.340 — thư mục ghi in năm Cảnh Thịnh 5 (1797), 122 trang; đây là bản in có niên đại sớm nhất trong nhóm hiện được ghi nhận ở mục lục, không đồng nghĩa đã xác định được nguyên bản đầu tiên.",
-  "monograph_url": "../research/thuy-luc-chu-khoa.html"
+  "monograph_url": "../research/thuy-luc-chu-khoa.html",
+  "editorial_note": "Bibliographic monograph and seven-item witness register are prepared. Full diplomatic transcription, textual collation and critical apparatus remain pending access to authorized scans."
 }
