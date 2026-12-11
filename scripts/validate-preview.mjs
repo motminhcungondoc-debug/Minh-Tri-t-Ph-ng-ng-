@@ -84,7 +84,8 @@ assert.ok(sources.sources.length>=35,'source register should grow with verified 
 assert.equal(algorithms.algorithms.length,12);
 assert.ok(assessment.measures.length>=1&&intake.stages.length>=1);
 assert.ok(calligraphy.styles.some(s=>s.id==='kuangcao')&&calligraphy.styles.some(s=>s.id==='xingshu'));
-assert.equal(calligraphy.works.length,0);
+assert.ok(calligraphy.works.length>=10,'calligraphy catalogue should preserve the ten editorial text entries.');
+assert.equal(calligraphy.status,'curation_workspace_no_verified_artwork_images_yet','catalogue entries must not be mistaken for verified calligraphy artwork images.');
 assert.ok(ritual.editorial_stages.length>=8);
 assert.equal(translationSample.record_id,'MT-TEXT-THIEN-TU-VAN-001');
 assert.equal(ritualMonograph.record_id,'MT-RITUAL-THUY-LUC-RESEARCH-001');
