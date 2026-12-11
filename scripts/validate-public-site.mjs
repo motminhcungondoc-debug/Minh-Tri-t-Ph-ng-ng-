@@ -37,6 +37,7 @@ const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8'
 const thoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
 const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf8');
 const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8');
+const sharedToolbar = await readFile(resolve(root, 'shared/toolbar.js'), 'utf8');
 const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
 const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
@@ -50,6 +51,11 @@ assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/0988559
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
 assert.ok(landing.includes('/design-review/'));
+assert.ok(landing.includes('Phòng xem phương án thiết kế A · B · C'), 'landing page must use the approved A/B/C design-room name.');
+assert.ok(app.includes('Phòng xem phương án thiết kế A · B · C'), 'app navigation must use the approved A/B/C design-room name.');
+assert.ok(design.includes('Phòng xem phương án thiết kế') && design.includes('ba định hướng trình bày khác nhau'), 'A/B/C page must explain distinct design approaches rather than imply three identical websites.');
+assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('https://zalo.me/09885599920') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must provide Zalo contact and Facebook sharing actions.');
+
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
 assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm tra quyền tại nguồn') && appJs.includes('source-rights') && appJs.includes('Điều khoản & quyền'), 'source cards must expose clickable source and rights links');
