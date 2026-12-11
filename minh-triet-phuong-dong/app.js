@@ -1,11 +1,31 @@
 const $=s=>document.querySelector(s);
 const rituals=[
- {name:'Nghi thức gia tiên phổ thông',level:'MẪU MIỄN PHÍ',desc:'Giới thiệu cấu trúc một nghi thức gia tiên thông dụng.',preview:'Phần xem trước: mục đích, thời điểm và nguyên tắc chuẩn bị. Nội dung mẫu đang chờ biên soạn, đối chiếu nguồn.'},
- {name:'Khoa cầu an',level:'XEM TRƯỚC',desc:'Mô tả khái quát, phân loại và nguồn tư liệu cần kiểm chứng.',preview:'Phần xem trước: giới thiệu ý nghĩa và phạm vi tham khảo. Văn bản đầy đủ chỉ đăng sau khi xác minh nguồn.'},
- {name:'Đàn Mông Sơn',level:'ĐẠI ĐÀN · TRAO ĐỔI PHẠM VI',desc:'Danh mục tham khảo khoa đàn chuyên sâu.',preview:'Chỉ hiển thị thông tin giới thiệu. Nội dung chuyên sâu, điều kiện thực hành và quyền truy cập được quản lý riêng.'},
- {name:'Đàn Du già',level:'ĐẠI ĐÀN · TRAO ĐỔI PHẠM VI',desc:'Danh mục tham khảo khoa đàn chuyên sâu.',preview:'Chỉ hiển thị thông tin giới thiệu. Cần xác minh truyền thống, văn bản và trình tự trước khi công bố.'},
- {name:'Dẫn đàn giải oan kết',level:'CHUYÊN SÂU · TRAO ĐỔI PHẠM VI',desc:'Danh mục tham khảo, không phải hướng dẫn hành lễ.',preview:'Phần xem trước chỉ giới thiệu chủ đề. Tư liệu và nội dung đầy đủ được cung cấp theo phạm vi riêng.'},
- {name:'Khoa nghi khác',level:'ĐANG BỔ SUNG',desc:'Danh mục mở để bổ sung các truyền thống và khoa nghi khác.',preview:'Có thể thêm loại khoa nghi, nguồn, dị bản và cấp độ bất cứ lúc nào.'}
+ {title:'Thủy Lục chư khoa 水陸諸科',level:'PHẬT GIÁO NGHI LỄ · DANH MỤC ĐANG ĐỐI CHIẾU',desc:'Thư mục Viện Nghiên cứu Hán Nôm ghi nhận nhiều bản in và bản viết; danh sách khoa dưới đây là khung nghiên cứu, chưa phải mục lục chuẩn chung cho mọi bản.',groups:[
+  {name:'Khai đàn và thỉnh mời',items:['Nghinh sư duyệt định khoa','Phát tấu nghi','Thỉnh Phật khoa','Thỉnh Mục Liên khoa','Thỉnh Địa Tạng khoa','Thỉnh Thánh khoa','Thụ phướn khoa']},
+  {name:'Độ linh và phá ngục',items:['Tiếp linh khoa','Triệu linh khoa','Phá ngục khoa','Giải uế khoa','Giải kết khoa','Mộc dục khoa']},
+  {name:'Cúng dường và thí thực',items:['Thập cúng khoa','Chúc thực khoa','Mông Sơn thí thực khoa','Du Già thí thực khoa','Thăng bảo đài khoa','Tịnh trù khoa']},
+  {name:'Hoàn mãn',items:['Tạ quá khoa','Mãn tán tạ khóa nghi','Tiễn linh khoa']}
+ ],sources:[['Viện Nghiên cứu Hán Nôm · mục 3638','https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8351'],['Hồ sơ biên khảo và bản chứng R.1371/R.1373','https://hannom.nlv.gov.vn/']]},
+ {title:'Tạp Tiếu chư khoa 雜醮諸科',level:'NGHI LỄ ĐẠO GIÁO/DÂN GIAN · CẦN ĐỐI CHIẾU TRUYỀN BẢN',desc:'Các đầu mục được lưu từ đề cương nghiên cứu; không mặc định là mục lục chính thức của một bản in hoặc một hệ phái.',groups:[
+  {name:'Thiên đình và tinh tú',items:['Thỉnh Phật giản khoa','Lễ Thiên đế giáng sinh khoa','Lễ Thiên thì khoa','Kỳ thiên khoa','Nhương tinh khoa','Nam Tào Bắc Đẩu khoa','Dự cáo nghi khoa']},
+  {name:'Bản cảnh và gia tiên',items:['Đương niên đương cảnh khoa','Nghênh triệu Thành hoàng khoa','Sám tạ Thành hoàng khoa','Lễ sám Tiên sư khoa','Lễ sám Thổ công khoa','Tạ phần mộ khoa','Đền hoàn long mạch khoa']},
+  {name:'Cầu an, giải hạn và bản mệnh',items:['Lễ giải vô thường khoa','Thỉnh Phật Quan Âm cứu bệnh khoa','Di cung hoán số khoa','An bản mệnh khoa','Lễ Tam phủ thục mệnh / đối khám khoa','Trả nợ Tào Quan khoa','Lễ giải oan thưởng mệnh','Lễ bảo đồng bảo thai khoa','Thỉnh Phật trừ ôn nghi']},
+  {name:'Tứ phủ và Trần triều',items:['Cúng Tứ phủ tiến căn trình đồng khoa','Cúng Thánh Mẫu khoa','Cúng Trần Triều khoa','Cúng Sơn Trang khoa','Khao luyện Sơn Trang Ngũ Hổ']}
+ ],sources:[['Thư mục Hán Nôm · cần tra cứu từng bản','https://hannom.vass.gov.vn/']]},
+ {title:'Thiền môn nhật khóa và tang chế 禪門日課',level:'PHẬT GIÁO VIỆT NAM · PHÂN HỆ THEO CHÙA/HỆ PHÁI',desc:'Khung 18 đầu mục đang được rà soát. Thứ tự, bài tụng và cách hành trì thay đổi theo tự viện, tông phái và ấn bản.',groups:[
+  {name:'Nhật khóa',items:['Công phu khuya','Lăng Nghiêm','Thập Chú','Công phu chiều','Di Đà','Mông Sơn','Cúng Ngọ','Quá đường','Sám hối Hồng Danh']},
+  {name:'Tang chế và tưởng niệm',items:['Nhập quan','Thành phục','Triệu linh','Chúc thực','Cúng thất thất (49 ngày)','Bách nhật (100 ngày)','Tiểu tường','Đại tường','Nghi thức liên quan trùng tang']}
+ ],sources:[['諸經日誦集要 · bản tra cứu văn bản','https://www.dazangjing.org/read/zh-hant/JB044_001.html'],['Chương IV · Các nghi thức khóa lễ, Chùa Điều Ngự','https://dieungu.org/p13279a32285/2/chuong-iv-cac-nghi-thuc-khoa-le']]},
+ {title:'Pháp Sự Khoa Nghi 法事科儀',level:'PHẬT GIÁO · TƯ LIỆU ẤN HÀNH VÀ SOẠN DỊCH',desc:'Đối chiếu bộ Pháp Sự Khoa Nghi ba tập do HT Thích Giải Hòa soạn dịch, ấn hành tại Chùa Quang Thiện năm 2002; phân biệt từng tập và đối tượng nghi lễ.',groups:[
+  {name:'Tập I · Lễ tiết và ngày vía',items:['Nghi cúng lễ Giao Thừa','Nghi cúng lễ Niết Bàn','Nghi cúng vía Đức Quan Âm','Nghi cúng lễ Phật Đản','Nghi cúng vía Phật A Di Đà','Nghi cúng lễ Phật Thành Đạo','Bài tụng lễ Khánh Đản','Bài tụng lễ Phật xuất gia','Bài tụng lễ Phật Thành Đạo','Bài tụng lễ Phật Niết Bàn','Kinh Vu Lan Bồn','Bài tụng lễ Thánh Đán Bồ-tát Địa Tạng']},
+  {name:'Tập II · Nghi giáo phẩm',items:['Nghi Thiết linh sàng','Nghi Thành phục','Nghi Rước linh mô yết Phật','Nghi Triều tổ','Nghi Di Kim quan','Nghi Nhập tháp','Nghi Thượng chân dung','Nghi Thiết linh sàng (Ni)','Nghi Thành phục (Ni)']},
+  {name:'Tập III · Phật tử tại gia',items:['Nghi Thiết linh sàng / Nghi Cúng Linh','Nghi Thành phục','Nghi Triều tổ','Nghi Rước linh mô lễ Phật','Nghi Phát dẫn','Nghi Hạ huyệt','Trà tỳ – hỏa táng','Nghi Phản khốc','Các lời thỉnh']},
+  {name:'Văn sớ, thiếp và điệp lễ cầu siêu',items:['Sớ cúng Phật lễ Vu Lan','Thiếp thỉnh linh lễ Vu Lan','Điệp cấp linh lễ Vu Lan','Sớ cúng Phật kỳ siêu','Thiếp thỉnh linh tuần thất','Điệp cất linh tuần thất','Thiếp thỉnh linh trong lễ cải táng','Văn sớ cúng Phật lễ cải táng (3 bản)','Thiếp an linh sau cải táng','Văn sớ cầu an','Thiếp thỉnh Tiên linh','Điệp cấp Tiên linh']}
+ ],sources:[['Quang Đức · Pháp Sự Khoa Nghi','https://quangduc.com/p1245a1746/2/phap-su-khoa-nghi'],['Quang Đức · Tập II','https://quangduc.com/a1804/tap-ii'],['Quang Đức · Tập III','https://quangduc.com/a1854/tap-iii']]},
+ {title:'Nghi thức và văn bản liên quan khác',level:'DANH MỤC MỞ · KHÔNG TỰ GÁN TRUYỀN THỐNG',desc:'Các đầu mối thư mục khác được giữ riêng; chỉ đưa toàn văn vào sau khi định danh bản chứng và quyền sử dụng.',groups:[
+  {name:'Kinh nhật tụng và nghi thức sám lễ',items:['諸經日誦集要 · Chư Kinh Nhật Tụng Tập Yếu','集諸經禮懺儀 · Tập Chư Kinh Lễ Sám Nghi','Nghi lễ tụng niệm tại gia','Nghi thức hồi hướng và phục nguyện']},
+  {name:'Các bộ cần xác minh thêm',items:['Tạp Tiếu Công Văn Yếu Tập 雜醮公文要集','Thiền Môn Nhật Tụng 禪門日誦','Sát Thổ Tổng Hợp Chư Khoa','Văn bản Tứ Phủ theo từng bản hội/vùng miền','Văn bản Trần Triều theo từng truyền bản']}
+ ],sources:[['集諸經禮懺儀 · CBETA hiệu khám','https://www.dazangjing.org/read/zh-hant/T1982_001.html'],['Thư mục Hán Nôm · đầu mối lưu trữ','https://hannom.vass.gov.vn/']]}
 ];
 const services=[
  ['Phong thủy','Khảo sát không gian, trường phái, dữ liệu đầu vào và phạm vi tư vấn được trao đổi trước.'],
@@ -20,7 +40,7 @@ const services=[
 
 
 $('#modules').innerHTML=modules.map(m=>`<article class="module-card"><div class="module-icon">${m[0]}</div><div><h3>${m[1]}</h3><p>${m[2]}</p></div></article>`).join('');
-$('#rituals').innerHTML=rituals.map((r,i)=>`<article class="content-card"><span class="pill ${r.level.includes('MIỄN PHÍ')?'green':'amber'}">${r.level}</span><h4>${r.name}</h4><p>${r.desc}</p><div class="preview">${r.preview}</div>${i<2?'<span class="tiny muted">Nội dung xem trước</span>':'<button class="btn outline" data-locked="'+r.name+'">Xem quyền truy cập</button>'}</article>`).join('');
+$('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Nguồn đối chiếu:</b> ${r.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a>`).join(' · ')}</div></article>`).join('');
 $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
 $('#year').textContent=new Date().getFullYear();
 const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;modal.hidden=false}function hideModal(){modal.hidden=true}
