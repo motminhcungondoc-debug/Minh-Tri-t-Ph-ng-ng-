@@ -200,3 +200,16 @@ footer .image-credit a{color:#e1c78f;text-decoration:underline;text-underline-of
 @media(max-width:1050px){.tier-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.source-list,#sourceList{grid-template-columns:repeat(2,minmax(0,1fr))}.ritual-atlas{grid-template-columns:1fr}}
 @media(max-width:700px){.tier-grid,.split,.service-grid,.source-list,#sourceList,.faq{grid-template-columns:1fr}.ritual-research-grid,.ritual-course-outline{grid-template-columns:1fr}.section{padding:30px 15px}.section-head h2{font-size:27px}.tier{padding:16px!important}.feature-card{padding:16px!important}.source-item{padding:14px!important}.faq details{padding:13px}.topbar nav{gap:4px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Editorial rhythm for the knowledge atlas: differentiated surfaces, calm contrast, no repetitive tile wall. */
+#modules{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+#modules .module-card{padding:19px 20px!important;background:linear-gradient(145deg,#fffaf0,#f0e9da)!important;border:1px solid #ddd1bc!important;border-radius:3px 18px 3px 18px!important;box-shadow:0 10px 25px rgba(34,51,40,.07)!important}
+#modules .module-card:nth-child(5n+2){background:linear-gradient(145deg,#e8eee5,#fffaf2)!important;transform:translateY(8px)}
+#modules .module-card:nth-child(5n+3){background:linear-gradient(145deg,#f0e5d5,#fffaf1)!important;border-radius:18px 3px 18px 3px!important}
+#modules .module-card:nth-child(7n){background:linear-gradient(145deg,#203a30,#2b4a3c)!important;color:#f5eddf}
+#modules .module-card:nth-child(7n) h3{color:#f2e5cc!important}
+#modules .module-card:nth-child(7n) p{color:#d5d9cf!important}
+#modules .module-card:before{background:linear-gradient(180deg,#c9a66a,#c9a66a00)!important;width:3px!important}
+body.single-space #modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+@media(max-width:900px){#modules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#modules,body.single-space #modules{grid-template-columns:1fr}#modules .module-card:nth-child(n){transform:none}}
