@@ -1,5 +1,5 @@
 name: Build public Minh Triet site
-# Public review build: allowlisted static assets only
+# Public review build: allowlisted static assets only; payment configuration is excluded
 on:
   push:
     branches:
