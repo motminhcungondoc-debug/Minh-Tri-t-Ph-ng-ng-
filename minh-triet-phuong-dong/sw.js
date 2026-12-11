@@ -1,4 +1,4 @@
-const CACHE='minh-triet-shell-v13';
+const CACHE='minh-triet-shell-v14';
 const FILES=[
   './',
   './index.html',
@@ -13,6 +13,9 @@ const FILES=[
   '../src/phat-so-hoc/birth-reading.js',
   '../data/catalog/knowledge-domains.json',
   '../data/catalog/source-register.json',
+  '../preview-site/fonts/HanaMinA-ProjectSubset.woff2',
+  '../preview-site/fonts/HanaMinB-ProjectSubset.woff2',
+  '../preview-site/fonts/LICENSE-Hanazono.txt',
   '../data/questionnaires/intake-v1.json'
 ];
 
