@@ -246,3 +246,12 @@ h1,.section-head h2,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,
 .ritual-price-card small{font-size:10px;color:#8a6a36;font-weight:700}
 @media(max-width:900px){.ritual-price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.ritual-price-grid{grid-template-columns:1fr}.ritual-accordion ol{columns:1}.ritual-accordion summary{align-items:flex-start}.ritual-source-list{display:block}.ritual-source-list a{display:inline-block;margin:5px 8px 0 0}}
+
+.ritual-price-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ritual-editorial-standard{margin-top:20px;padding:clamp(16px,3vw,26px);border:1px solid #e0e2d8;border-radius:18px;background:#f8f8f2}
+.ritual-terms{display:grid;gap:0;border:1px solid #e1e3d9;border-radius:12px;overflow:hidden;background:#fffefa}
+.ritual-terms>div{display:grid;grid-template-columns:1fr 1.2fr 1.5fr;gap:12px;padding:11px 14px;border-bottom:1px solid #ecece5;font-size:12px;color:#536056}
+.ritual-terms>div:first-child{background:#e9eee6;color:#294a37;font-weight:800}
+.ritual-terms>div:last-child{border-bottom:0}
+.ritual-terms span:nth-child(2){font-weight:700;color:#2e5941}
+@media(max-width:760px){.ritual-price-grid-two{grid-template-columns:1fr}.ritual-terms>div{grid-template-columns:1fr;gap:4px}.ritual-terms>div:first-child{display:none}.ritual-terms>div span:first-child{font-weight:700;color:#7d6844}}
