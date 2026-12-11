@@ -17,6 +17,24 @@ on:
       - 'scripts/validate-preview.mjs'
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
+      - 'data/research/**'
+      - 'data/algorithms/**'
+      - '.github/workflows/public-site-build.yml'
+  pull_request:
+    paths:
+      - 'public-site/**'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'data/catalog/**'
+      - 'data/research/**'
+      - 'data/algorithms/**'
+      - 'data/questionnaires/**'
+      - 'src/calendar/**'
+      - 'src/human-understanding/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
+      - 'scripts/validate-public-site.mjs'
       - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
 jobs:
