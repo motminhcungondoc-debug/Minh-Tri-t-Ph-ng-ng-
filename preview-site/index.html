@@ -124,6 +124,10 @@ button,a{transition:background-color .18s ease,border-color .18s ease,transform 
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:2px}
 @media(max-width:700px){.card{padding:16px!important}.hero{padding:28px 18px!important}}
 
+/* Research timeline must shrink to the mobile content column, not its long intrinsic text. */
+#research .timeline{display:block;min-width:0;width:100%;max-width:100%}
+#research .timeline-item{display:block;min-width:0;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;word-break:break-word}
+#research .timeline-item>*{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
 </style>
 </head>
 <body><div class="shell">
