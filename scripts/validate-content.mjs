@@ -66,5 +66,7 @@ assert.equal(prayerLibrary.product.payment_status, 'Chưa mở thanh toán; chư
 assert.ok(prayerLibrary.prayers.length >= 3);
 assert.ok(prayerLibrary.prayers.every(prayer => prayer.composition_status === 'original_contemporary_vietnamese_composition'));
 assert.ok(prayerLibrary.prayers.every(prayer => prayer.text && prayer.review_status));
+assert.ok(prayerLibrary.research_references.length >= 7);
+for (const ref of prayerLibrary.research_references) assert.ok(sourceIds.has(ref.source_id), 'unresolved prayer research source: ' + ref.source_id);
 console.log('PASS: Thuy Luc witness register and Vietnamese prayer editorial package validated.');
 console.log('PASS: end-to-end Hán translation sample and evidence-bounded ritual research dossier validated.');
