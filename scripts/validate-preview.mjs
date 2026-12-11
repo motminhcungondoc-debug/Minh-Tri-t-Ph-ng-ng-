@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 const readText=path=>readFile(path,'utf8');
 const readJson=async path=>JSON.parse(await readText(path));
 const html=await readText('preview-site/index.html');
+assert.ok(html.includes('z-index:1000') && html.includes('.hero h1 em{color:#d7b777'), 'mobile bottom navigation must sit above content and hero text must meet contrast styling');
 const manifest=await readJson('preview-site/manifest.json');
 const registry=await readJson('preview-site/data/module-registry.json');
 const snapshot=await readJson('preview-site/data/snapshot-manifest.json');
