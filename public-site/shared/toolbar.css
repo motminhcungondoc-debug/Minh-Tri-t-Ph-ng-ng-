@@ -2,3 +2,6 @@
 .mt-top-tools{border:1px solid #b58a4d;background:#244b39;color:#fff8e9;border-radius:999px;min-height:40px;padding:0 13px;font:700 11px system-ui,sans-serif;cursor:pointer;white-space:nowrap}.mt-top-tools:hover{background:#18372c}@media(max-width:760px){.mt-top-tools{padding:0 9px;font-size:10px;min-height:38px}}
 
 .mt-tools-launcher{left:16px;right:auto;top:42%;bottom:auto;border-radius:4px;width:46px;height:46px}.mt-install-button{left:16px;right:auto;bottom:16px;border-radius:4px}.mt-tools-panel{left:16px;right:auto;bottom:132px;border-radius:6px}@media(max-width:480px){.mt-tools-launcher{left:8px;right:auto;top:auto;bottom:78px}.mt-install-button{left:8px;right:auto;bottom:14px}.mt-tools-panel{left:8px;right:8px;bottom:128px;width:auto}}
+
+/* Avoid collisions with the permanent left navigation in the main app. */
+.mt-tools-panel-app{left:268px;right:16px;bottom:132px;width:min(390px,calc(100vw - 284px))}.mt-install-button-sidebar{position:static;left:auto;right:auto;top:auto;bottom:auto;display:block;width:100%;margin:8px 0 0;border-radius:3px;box-shadow:none;background:#b58a4d;color:#182c25;border:1px solid #d6bd8b;font:700 11px/1.3 system-ui,sans-serif}.mt-install-button-sidebar:hover{background:#d7b777}@media(max-width:900px){.mt-tools-panel-app{left:10px;right:10px;bottom:10px;width:auto;max-height:80vh}}

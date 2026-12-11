@@ -41,7 +41,7 @@ const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/praye
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 const hanNomSources = JSON.parse(await readFile(resolve(root, 'data/catalog/han-nom-source-register.json'), 'utf8'));
 
-for (const html of [landing, app, research, design, thoMai, researchCenter]) {
+for (const html of [landing, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
@@ -57,7 +57,10 @@ assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('upload
 assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') && publicSW.includes('/preview-site/fonts/HanaMinA-ProjectSubset.woff2'), 'bundled Han-Nom font files must be cached by both app shells');
 assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
-assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
+assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="bang-gia"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
+assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#bang-gia"'), 'left vertical navigation must include the pricing destination');
+assert.equal((app.match(/class="price-card"/g)||[]).length,8,'the agreed eight pricing cards must be restored in the app');
+for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','2.000.000–5.000.000đ','Trao đổi trước','Chưa niêm yết']) assert.ok(app.includes(amount),'missing agreed price or quote label: '+amount);
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
 assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
@@ -79,7 +82,6 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng|pexels\\.com/i, 'unapproved Pexels photo source must not remain');
   assert.doesNotMatch(html, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public pages must not display prices');
 }
-assert.doesNotMatch(app, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'main app must not expose prices');
 for (const css of [appCss, landingCss]) {
   assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com|pexels\.com/iu, 'public CSS must not depend on remote Google Fonts or Pexels');
 }

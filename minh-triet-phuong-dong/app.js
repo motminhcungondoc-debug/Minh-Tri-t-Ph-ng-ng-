@@ -225,3 +225,7 @@ function setupCanChiCalculator(){
  });
 }
 setupCanChiCalculator();
+
+
+/* mt-sidebar-scrollspy-v1: keep the left navigation aligned with the visible section. */
+(()=>{const links=Array.from(document.querySelectorAll('#nav a[href^="#"]'));const sections=links.map(link=>document.querySelector(link.getAttribute('href'))).filter(Boolean);if(!sections.length||!('IntersectionObserver'in window))return;const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;for(const link of links){if(link.getAttribute('href')==='#'+visible.target.id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')}},{rootMargin:'-18% 0px -68% 0px',threshold:[0,.12,.3,.55]});sections.forEach(section=>observer.observe(section));})();
