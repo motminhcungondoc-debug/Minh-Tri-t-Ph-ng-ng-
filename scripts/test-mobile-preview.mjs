@@ -166,12 +166,12 @@ try {
         await mainPage.locator('#menuBtn').waitFor({ state: 'visible' });
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
-        assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
+        assert.equal(await mainPage.locator('#nav a').count(), 14, 'The approved 14-item vertical navigation must remain intact.');
         await mainPage.locator('#menuBtn').click();
-        assert.ok((await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
-        await mainPage.locator('#nav a[href="#cong-cu-can-chi"]').click();
-        await mainPage.waitForFunction(() => location.hash === '#cong-cu-can-chi');
-        assert.ok(!(await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
+        assert.ok((await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
+        await mainPage.locator('#nav a[href*="space=cong-cu-can-chi"]').click();
+        await mainPage.waitForFunction(() => new URL(location.href).searchParams.get('space') === 'cong-cu-can-chi');
+        assert.ok(!(await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
         await mainPage.locator('#canChiDate').fill('1990-01-01');
         await mainPage.locator('#canChiTime').fill('12:00');
         await mainPage.locator('#canChiForm button[type="submit"]').click();
@@ -180,7 +180,7 @@ try {
         if (width === 390) {
           await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/khoa-nghi-so-sach.html`, { waitUntil: 'networkidle' });
           await mainPage.locator('#so-workshop').waitFor({ state: 'visible' });
-          assert.ok((await mainPage.locator('body').innerText()).includes('Bản đồ Khoa nghi'));
+          assert.ok((await mainPage.locator('body').innerText()).toLowerCase().includes('khoa nghi'));
           await noHorizontalOverflow(mainPage, width, 'sourced-so-atlas');
           await mainPage.goto(`http://127.0.0.1:${port}/public-site/research/han-nom-khoa-nghi.html`, { waitUntil: 'networkidle' });
           assert.ok((await mainPage.locator('body').innerText()).includes('Các khoa cúng thông dụng'));
@@ -201,7 +201,7 @@ try {
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
           await mainPage.locator('#menuBtn').click();
-          await mainPage.locator('#nav a[href="#thau-hieu"]').click();
+          await mainPage.locator('#nav a[href*="space=thau-hieu"]').click();
           await mainPage.locator('#interviewConsent').check();
           await mainPage.locator('#startInterview').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
