@@ -2,8 +2,8 @@
   "schema_version": "0.1.0",
   "collection_id": "HAN-NOM-LOOKUP",
   "title": "Bộ tra chữ Hán Nôm – dữ liệu mẫu có dẫn chứng",
-  "status": "small_verified_sample_not_exhaustive",
-  "notice": "Đây là mẫu khởi đầu, không phải toàn bộ từ điển. Không tự gán Pinyin Quan thoại cho chữ Nôm. Các mục và dẫn chứng được ghi nguồn; quyền tái phân phối dữ liệu gốc của bên thứ ba chưa được cấp.",
+  "status": "five_cited_sample_entries_not_exhaustive",
+  "notice": "Hiện có 5 mục chữ Nôm mẫu có dẫn chứng. Đây không phải toàn bộ từ điển. Không tự gán Pinyin Quan thoại cho chữ Nôm; không sao chép nguyên kho dữ liệu của Hội Bảo tồn Di sản chữ Nôm.",
   "sources": [
     {
       "id": "vnpf-dan-giai",
@@ -103,5 +103,10 @@
         "vnpf-dan-giai"
       ]
     }
-  ]
+  ],
+  "external_lookup": {
+    "name": "Tự Điển Chữ Nôm Dẫn Giải — Hội Bảo tồn Di sản chữ Nôm",
+    "url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?uiLang=vn",
+    "notice": "Không tái phân phối toàn bộ dữ liệu của bên thứ ba; mở nguồn gốc để tra cứu mục từ đầy đủ."
+  }
 }
