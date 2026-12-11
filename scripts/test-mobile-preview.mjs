@@ -74,6 +74,7 @@ try {
           await page.screenshot({ path: `test-artifacts/mobile-390-${id}.png`, fullPage: true });
         }
 
+        // Public release mobile checks also cover the sớ atlas, source dossier and calculation tool.
         // Home and cross-screen journeys.
         await page.locator('.bottom button[data-screen="home"]').click();
         await page.locator('[data-go="understand"]').first().click();
