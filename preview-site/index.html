@@ -96,6 +96,8 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .phat-footnote{margin-top:16px;padding:13px 16px;background:#e9e4d7;border-left:3px solid #b28a4e;font-size:10px;line-height:1.7;color:#6d6a5d}
 @media(max-width:760px){.phat-cover{grid-template-columns:1fr;padding:26px 21px}.phat-cover-art{min-height:150px}.phat-ring.ring-one{width:135px}.phat-ring.ring-two{width:105px}.phat-seal{width:82px;height:82px;font-size:35px}.phat-founder{grid-template-columns:1fr 42px;gap:8px}.phat-founder-label{grid-column:1/-1}.phat-founder-mark{grid-column:2;grid-row:2}.phat-intro-grid{grid-template-columns:1fr}.phat-chapters{grid-template-columns:1fr}.phat-chapter-head{align-items:flex-start;flex-direction:column}.phat-chapter-body{padding-left:18px}.screen#home .hero:after{right:1%;opacity:.08}}
 
+
+.phat-source-heading{margin:26px 0 12px}.phat-source-heading h3{font:23px Georgia;margin:6px 0}.phat-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.phat-source{padding:15px 16px;background:#f7f2e7;border:1px solid #e1d6c1;min-width:0}.phat-source a{display:block;font:15px Georgia;color:#2a4436;text-decoration:underline;text-decoration-color:#b18a52;text-underline-offset:3px}.phat-source span{display:block;font-size:9px;letter-spacing:.06em;color:#9a7a4d;margin:7px 0}.phat-source p{font-size:10px;line-height:1.65;color:#74776c;margin:0}@media(max-width:760px){.phat-sources{grid-template-columns:1fr}}
 </style>
 </head>
 <body><div class="shell">
@@ -145,6 +147,7 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
  </div>
  <div class="phat-chapter-head" id="phat-chapters"><div><div class="eyebrow">BIÊN KHẢO · TRƯỚC TÁC · NGHIÊN CỨU</div><h3>Đọc chuyên đề theo từng chương</h3><p>Mỗi chương là một phần riêng, có trạng thái và giới hạn nghiên cứu.</p></div><span class="phat-status">BẢN NGHIÊN CỨU 0.1</span></div>
  <div id="phatResearchContent" class="phat-chapters" aria-live="polite"><div class="empty">Đang mở các chương biên khảo…</div></div>
+ <div class="phat-source-heading"><div class="eyebrow">THƯ MỤC NGUỒN</div><h3>Nguồn kinh điển và nghiên cứu khởi đầu</h3></div><div id="phatSources" class="phat-sources" aria-live="polite"></div>
  <div class="phat-footnote">Nguyên tắc: không gán phương pháp mới cho kinh điển; không tuyên bố khoa học chứng minh điều chưa được kiểm nghiệm; không dùng con số để phán định số phận.</div>
 </section>
 <div class="sectionhead"><div><div class="eyebrow">LỐI VÀO CHÍNH</div><h2>Bạn muốn tìm hiểu điều gì?</h2></div></div>
@@ -498,6 +501,14 @@ fetch('./data/phat-so-hoc-research.json').then(response=>{if(!response.ok)throw 
   const body=document.createElement('div');body.className='phat-chapter-body';body.textContent=chapter.content;
   details.append(summary,body);root.append(details);
  });
+ const sources=document.querySelector('#phatSources');
+ if(sources){sources.replaceChildren();data.references.forEach(ref=>{
+  const card=document.createElement('article');card.className='phat-source';
+  const title=document.createElement('a');title.href=ref.url;title.target='_blank';title.rel='noopener noreferrer';title.textContent=ref.title;
+  const meta=document.createElement('span');meta.textContent=[ref.author,ref.year].filter(Boolean).join(' · ');
+  const note=document.createElement('p');note.textContent=ref.note;
+  card.append(title,meta,note);sources.append(card);
+ });}
  const footer=document.createElement('p');footer.className='phat-footnote';footer.textContent='Tài liệu tham khảo: '+data.references.length+' nguồn khởi đầu. Tên cá nhân nhà sáng lập và công thức chính thức vẫn chờ xác nhận.';
  root.append(footer);
 }).catch(()=>{const root=document.querySelector('#phatResearchContent');if(root)root.textContent='Chưa tải được biên khảo. Hãy kiểm tra kết nối hoặc mở lại khi tài nguyên đã được cache.'});
