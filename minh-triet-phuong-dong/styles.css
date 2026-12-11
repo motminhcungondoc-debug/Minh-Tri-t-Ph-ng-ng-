@@ -408,3 +408,15 @@ body.single-space #app>section:not([hidden])>.section-head h2{font-size:clamp(28
 .space-back-link{display:inline-flex;margin:0 0 22px;padding:8px 12px;border:1px solid #cdbb98;background:#fffaf0;color:#49624e;text-decoration:none;font-size:11px;font-weight:700;border-radius:4px}
 body.single-space #app>section:not([hidden]) .module-cluster{margin-bottom:22px}
 @media(max-width:900px){body.single-space #app>section:not([hidden]){padding:25px 14px 48px;min-height:calc(100vh - 62px)}}
+
+/* Mobile navigation reliability: visible hit target, backdrop, safe-area and focus. */
+@media(max-width:900px){
+ #menuBtn{position:relative;z-index:42;display:inline-flex!important;flex:0 0 44px;width:44px;height:44px;min-width:44px;min-height:44px;touch-action:manipulation;cursor:pointer;pointer-events:auto}
+ .mt-sidebar{z-index:41;max-width:min(86vw,320px);padding-top:max(18px,env(safe-area-inset-top));padding-bottom:max(14px,env(safe-area-inset-bottom))}
+ body.mt-menu-open{overflow:hidden}
+ .mt-menu-backdrop{position:fixed;inset:0;z-index:40;background:rgba(9,20,15,.48);border:0;padding:0;margin:0;touch-action:manipulation}
+ .mt-menu-backdrop[hidden]{display:none}
+ .topbar{position:sticky;top:0;z-index:39}
+}
+@media(min-width:901px){.mt-menu-backdrop{display:none!important}}
+#menuBtn:focus-visible{outline:3px solid #b58a4d;outline-offset:3px}
