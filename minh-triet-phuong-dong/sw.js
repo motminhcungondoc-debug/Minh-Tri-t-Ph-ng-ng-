@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v25';
+const CACHE='minh-triet-app-shell-v26';
 const FILES=[
   './',
   './index.html',
@@ -13,6 +13,9 @@ const FILES=[
   './tien-do.html',
   './bang-gia.html',
   './khoa-nghi-so-sach.html',
+  './thu-vien-so-han-nom.html',
+  './cong-cu-tinh-toan.html',
+  '../data/research/han-nom-source-catalog.json',
   './cam-nang-gia-dinh.html',
   '../research/vi-sao-co-so-sach.html',
   '../src/calendar/sexagenary-day-hour.js',
