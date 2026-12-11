@@ -120,7 +120,10 @@
       "script_style": "草書 · Thảo thư",
       "note": "Bản thác (rubbing) trong bộ sưu tập The Met; không phải bút tích gốc của Hoài Tố. Hồ sơ bảo tàng ghi Public Domain; ảnh chỉ hiện khi API xác nhận isPublicDomain=true.",
       "source_url": "https://www.metmuseum.org/art/collection/search/64049",
-      "rights": "Public Domain / The Met Open Access; runtime API verification required."
+      "rights": "Public Domain / The Met Open Access; runtime API verification required.",
+      "source_ids": [
+        "SRC-MET-64049"
+      ]
     },
     {
       "id": "MET-64065",
@@ -135,7 +138,10 @@
       "script_style": "草書 · Thảo thư",
       "note": "Bản thác thư pháp trong bộ sưu tập The Met; không mô tả là bút tích gốc. Ảnh chỉ hiện khi API xác nhận isPublicDomain=true.",
       "source_url": "https://www.metmuseum.org/art/collection/search/64065",
-      "rights": "The Met Open Access; runtime API verification required."
+      "rights": "The Met Open Access; runtime API verification required.",
+      "source_ids": [
+        "SRC-MET-64065"
+      ]
     }
   ],
   "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ đây là bản thác/rubbing, không gán nhầm thành bút tích gốc. Nếu API lỗi hoặc quyền không xác nhận, chỉ hiện liên kết hồ sơ."
