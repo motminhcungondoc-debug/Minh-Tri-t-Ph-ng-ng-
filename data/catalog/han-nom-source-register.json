@@ -124,6 +124,137 @@
         "tư vấn pháp lý cuối cùng"
       ],
       "rights": "Kiểm tra luật hiện hành và từng bản chụp; không dùng nhãn public domain nếu chưa đủ chứng cứ."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-R1352-1849",
+      "name": "Tạp Tiếu chư khoa q.01, R.1352, nlvnpf-0472-01 (1849)",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlMLZqHmU1849&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata q.01, 75 trang, bản khắc 1849",
+        "một số tên khoa được mô tả trong hồ sơ"
+      ],
+      "does_not_prove": [
+        "đủ bộ 5 quyển",
+        "quyền tái phân phối ảnh"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-R1354-1849",
+      "name": "Tạp Tiếu chư khoa q.02, R.1354, nlvnpf-0472-02 (1849)",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlMLZqHmV1849&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata q.02, 80 trang, bản khắc 1849",
+        "mô tả nhóm khoa và cách xem ngày"
+      ],
+      "does_not_prove": [
+        "toàn văn các khoa đã chép",
+        "quyền tái phân phối ảnh"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-R1355-1849",
+      "name": "Tạp Tiếu chư khoa q.03, R.1355, nlvnpf-0472-03 (1849)",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXJKBS&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata q.03, 67 trang, bản khắc 1849",
+        "hồ sơ thư viện mô tả hơn 50 khoa"
+      ],
+      "does_not_prove": [
+        "đã đối chiếu bản Liễu Chàng/Yên Viên/Xuân Lôi"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-R1357-1849",
+      "name": "Tạp Tiếu chư khoa q.05, R.1357, nlvnpf-0472-05 (1849)",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXJKBS&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata q.05, 88 trang, bản khắc 1849"
+      ],
+      "does_not_prove": [
+        "quyển 4 có trong cùng bộ",
+        "đủ toàn bộ năm quyển"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-R1041",
+      "name": "Tân biên soạn tập Tạp Tiếu chư khoa q.02, R.1041",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXNOit&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata q.02, 73 trang",
+        "thư viện ghi chỉ còn q.02 và q.04 trong bộ được mô tả"
+      ],
+      "does_not_prove": [
+        "đồng nhất với Tạp Tiếu chư khoa R.1352–R.1357"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-TAP-CONG-VAN-R1040",
+      "name": "Tạp Tiếu công văn yếu tập, R.1040, nlvnpf-1342",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieahdpl&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata 73 trang",
+        "mô tả 503 mẫu sớ, điệp, hịch, trạng, trát, cáo, biểu, từ"
+      ],
+      "does_not_prove": [
+        "đây là Tạp Tiếu chư khoa",
+        "mọi mẫu đều thuộc một truyền thống duy nhất"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-R1371-R1372",
+      "name": "Thủy Lục chư khoa q.01–q.02, R.1371–R.1372 (1894)",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxw1894&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "q.01 metadata 78 trang",
+        "q.02 metadata 87 trang",
+        "bản khắc 1894 tại Vũ Giang Phù Lang Vĩnh Phúc hợp phái"
+      ],
+      "does_not_prove": [
+        "đồng nhất với bản 1797 hoặc 1924"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-R1054",
+      "name": "Thủy Lục chư khoa q.04, R.1054, nlvnpf-1347-04",
+      "type": "digitized_primary_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxz&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "metadata q.04, 60 trang",
+        "hồ sơ nêu Phóng sinh khoa, Mông Sơn khoa, Phóng đăng khoa"
+      ],
+      "does_not_prove": [
+        "đủ toàn bộ q.01–q.04 cùng một bản"
+      ],
+      "rights": "Tra cứu ảnh trên cổng; kiểm tra quyền trước khi tải lại hoặc công bố."
+    },
+    {
+      "id": "SRC-VJOL-UNG-PHO-DU-BIEN",
+      "name": "Nghiên cứu Ứng phó dư biên tổng tập: văn bản và tác giả",
+      "type": "secondary_scholarly_article",
+      "url": "https://vjol.info.vn/hannom/article/view/224271/",
+      "supports": [
+        "nhận diện văn bản tuyển tập các khoa cúng từ Thủy Lục/Tạp Tiếu và các văn bản khác",
+        "thông tin khảo cứu về đính san năm Thành Thái 7 (1895) và nhà sư Chính Đại"
+      ],
+      "does_not_prove": [
+        "nguyên bản của từng khoa trích dẫn",
+        "toàn bộ văn bản đã có bản dịch chuẩn"
+      ],
+      "rights": "Dẫn nguồn bài nghiên cứu; không chép lại toàn văn khi chưa kiểm tra quyền."
     }
   ],
   "unresolved": [
@@ -136,8 +267,8 @@
     {
       "id": "UNR-SCANS",
       "item": "Scan từng trang của ba truyền bản",
-      "status": "PARTIAL_DISCOVERY",
-      "next": "Lập manifest từng tập/quyển/trang, ghi URL ổn định, quyền, thiếu/trùng trang."
+      "status": "PARTIAL_DISCOVERY_EXPANDED",
+      "next": "Đã xác định thêm các hồ sơ R.1352, R.1354, R.1355, R.1357; R.1041; R.1040; R.1371–R.1372; R.1054. Cần kiểm tra ảnh trang, quyển 4 và quan hệ truyền bản trước khi tuyên bố đủ bộ."
     },
     {
       "id": "UNR-HANVIET",
