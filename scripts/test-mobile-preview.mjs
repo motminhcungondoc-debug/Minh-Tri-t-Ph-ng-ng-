@@ -176,6 +176,24 @@ try {
         await mainPage.locator('#canChiForm button[type="submit"]').click();
         assert.ok((await mainPage.locator('#canChiResult').innerText()).includes('Can Chi ngày'));
         await noHorizontalOverflow(mainPage, width, 'primary-app-calendar');
+        if (width === 390) {
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/thu-vien-so-han-nom.html`, { waitUntil: 'networkidle' });
+          await mainPage.locator('#shrCatalog .shr-card').first().waitFor({ state: 'visible' });
+          await mainPage.locator('#shrSearch').fill('Thủy Lục');
+          assert.ok((await mainPage.locator('#shrCatalog').innerText()).includes('Thủy Lục chư khoa'));
+          assert.ok((await mainPage.locator('#shrSources').innerText()).includes('bản chùa Thắng Nghiêm 1894'));
+          await noHorizontalOverflow(mainPage, width, 'sourced-han-nom-library');
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/cong-cu-tinh-toan.html`, { waitUntil: 'networkidle' });
+          await mainPage.locator('#phatNumber').selectOption('8');
+          await mainPage.locator('#phatLookup').click();
+          assert.ok((await mainPage.locator('#phatResult').innerText()).includes('Bát chính đạo'));
+          await mainPage.locator('#kuaYear').fill('1990');
+          await mainPage.locator('#kuaRule').selectOption('male');
+          await mainPage.locator('#kuaCalculate').click();
+          assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông tứ mệnh'));
+          assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông Nam'));
+          await noHorizontalOverflow(mainPage, width, 'research-calculators');
+        }
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
           await mainPage.locator('#menuBtn').click();
