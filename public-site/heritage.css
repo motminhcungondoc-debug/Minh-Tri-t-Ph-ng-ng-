@@ -134,3 +134,10 @@ h1,h2,h3,h4,.brand b,.brand strong,.quick-card b,.card h3{font-family:Georgia,"T
 .han,.han-calligraphy,.glyph,.characters,.seal,.symbol{font-family:var(--mt-font-han)!important;letter-spacing:normal}
 .hero-photo-credit{display:none!important}
 @media(max-width:760px){body{font-size:15px;line-height:1.72}.section{padding-block:46px}.card{padding:20px}}
+
+
+/* Shared Vietnamese and CJK typography baseline — 2026-12-11 */
+:root{--font-ui:"Be Vietnam Pro",Arial,"Segoe UI",Tahoma,sans-serif;--font-display:"Noto Serif SC","Noto Serif TC","Noto Serif JP",Georgia,serif}
+body,button,input,select,textarea{font-family:var(--font-ui),sans-serif;font-synthesis:none}
+h1,h2,h3,h4,.brand strong,.brand b,.card h3,.quick-card b,.price-card h3{font-family:var(--font-display),Georgia,serif;font-synthesis:none;letter-spacing:normal}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol{font-family:"Noto Serif SC","Noto Serif TC","Noto Serif JP",serif;font-synthesis:none}
