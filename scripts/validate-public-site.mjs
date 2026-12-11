@@ -13,6 +13,7 @@ const required = [
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
+  'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
   'data/catalog/knowledge-domains.json',
   'data/catalog/source-register.json',
   'data/questionnaires/intake-v1.json',
@@ -46,6 +47,10 @@ assert.doesNotMatch(landing, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'public landi
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
+assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm tra quyền tại nguồn') && appJs.includes('source-rights'), 'source cards must expose clickable source and rights links');
+assert.ok(app.includes('commons.wikimedia.org/wiki/File/Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
+assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
+assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
 assert.doesNotMatch(appJs, /500\.000|1\.000\.000|2\.000\.000/, 'service cards must not expose fixed prices');
@@ -57,6 +62,8 @@ assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.
 assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng'));
 assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.gov.vn'));
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
+assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
+assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/i, 'public pages must not require remote Google Fonts');
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng/i, 'photo attribution must not be displayed in page content');
