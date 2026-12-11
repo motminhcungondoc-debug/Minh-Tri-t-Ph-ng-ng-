@@ -10,7 +10,7 @@ const required = [
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
-  'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js',
+  'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'data/catalog/knowledge-domains.json',
@@ -29,12 +29,14 @@ const domains = JSON.parse(await readFile(resolve(root, 'data/catalog/knowledge-
 const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
 const appSW = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
 const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
+const thoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
+const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf8');
 const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8');
 const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
 const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 
-for (const html of [landing, app, research, design]) {
+for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/i, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
@@ -48,15 +50,24 @@ assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be prese
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
 assert.doesNotMatch(appJs, /500\.000|1\.000\.000|2\.000\.000/, 'service cards must not expose fixed prices');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
-assert.ok(research.includes('id="moduleMapGrid"') && research.includes('99.000đ · ngày/giờ chuyên sâu') && research.includes('500.000–2.500.000đ · chuyên sâu'), 'module atlas must show contextual prices only in the relevant module cards');
-assert.ok(research.includes('Miễn phí · thư viện nghiên cứu') && research.includes('BÁO RIÊNG'), 'module atlas must distinguish free research, paid deep work and custom ritual/funeral quotes');
+assert.ok(research.includes('id="moduleMapGrid"') && research.includes('./tho-mai-gia-le.html'), 'module atlas must link to the Tho Mai dossier');
+assert.doesNotMatch(research, /\\d[\\d.,]*\\s?đ|\\b(?:VND|VNĐ)\\b|module-pricing-strip/i, 'research PWA must not display prices or pricing strips');
+assert.ok(thoMai.includes('R.1816') && thoMai.includes('1897') && thoMai.includes('66 trang'));
+assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.includes('Dịch sát') && thoMai.includes('Nghiệm thu chuyên môn'));
+assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng') && thoMai.includes('tho-mai-gia-le.html') === false);
+assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
+for (const html of [landing, app, research, design, thoMai, researchCenter]) {
+  assert.doesNotMatch(html, /fonts\\.googleapis\\.com|fonts\\.gstatic\\.com/i, 'public pages must not require remote Google Fonts');
+  assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng/i, 'photo attribution must not be displayed in page content');
+  assert.doesNotMatch(html, /\\d[\\d.,]*\\s?đ|\\b(?:VND|VNĐ)\\b/i, 'public pages must not display prices');
+}
 assert.doesNotMatch(app, /200\.000đ|1\.990\.000đ|500\.000|Báo giá riêng/i, 'main app must not expose numeric pricing');
 assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
 assert.ok(appManifest.icons.some(icon => icon.src === './icon.svg'));
 assert.ok(appSW.includes("'./icon.svg'"));
-assert.ok(researchSW.includes("'./data/prayer-library.json'"));
+assert.ok(researchSW.includes("'./data/prayer-library.json'") && researchSW.includes("'./tho-mai-gia-le.html'"));
 assert.ok(research.includes('Sao lưu dữ liệu') && research.includes('Khôi phục từ tệp'));
 
 await assert.rejects(access(resolve(root, 'minh-triet-phuong-dong/payment-config.example.json')),'payment example configuration must not be published');
@@ -80,4 +91,5 @@ await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, required data, scalable icon and A/B/C design review.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
-console.log('PASS: public experience has no numeric price table; users select modules and discuss scope.');
+console.log('PASS: public pages contain no displayed prices, no payment flow, and no mandatory remote font dependency.');
+console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
