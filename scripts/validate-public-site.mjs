@@ -5,8 +5,8 @@ import assert from 'node:assert/strict';
 
 const root = resolve('dist-public');
 const required = [
-  'index.html','release.json','robots.txt','design-review/index.html',
-  'minh-triet-phuong-dong/index.html',
+  'index.html','release.json','robots.txt','heritage.css','design-review/index.html',
+  'minh-triet-phuong-dong/index.html','minh-triet-phuong-dong/styles.css','minh-triet-phuong-dong/heritage-app.css',
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
@@ -26,6 +26,9 @@ for (const path of required) await access(resolve(root, path));
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const appJs = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
+const appCss = await readFile(resolve(root, 'minh-triet-phuong-dong/heritage-app.css'), 'utf8');
+const landingCss = await readFile(resolve(root, 'heritage.css'), 'utf8');
+const publicSW = await readFile(resolve(root, 'sw.js'), 'utf8');
 const domains = JSON.parse(await readFile(resolve(root, 'data/catalog/knowledge-domains.json'), 'utf8'));
 const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
 const appSW = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
@@ -47,7 +50,10 @@ assert.doesNotMatch(landing, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'public landi
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
-assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm tra quyền tại nguồn') && appJs.includes('source-rights'), 'source cards must expose clickable source and rights links');
+assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm tra quyền tại nguồn') && appJs.includes('source-rights') && appJs.includes('Điều khoản & quyền'), 'source cards must expose clickable source and rights links');
+assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('upload.wikimedia.org'), 'app must use the compact calm visual system');
+assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('upload.wikimedia.org'), 'landing page must use the same visual system');
+assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') && publicSW.includes('/preview-site/fonts/HanaMinA-ProjectSubset.woff2'), 'bundled Han-Nom font files must be cached by both app shells');
 assert.ok(app.includes('commons.wikimedia.org/wiki/File/Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
