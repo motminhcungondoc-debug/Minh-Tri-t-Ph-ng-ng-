@@ -23,6 +23,10 @@ await mkdir(out, { recursive: true });
 // docs, Git metadata, secrets and development-only files are never published.
 await copy('public-site/index.html', 'index.html');
 await copy('public-site/release.json', 'release.json');
+await copy('public-site/shared', 'shared');
+await copy('public-site/manifest.webmanifest', 'manifest.webmanifest');
+await copy('public-site/sw.js', 'sw.js');
+await copy('public-site/offline.html', 'offline.html');
 await copy('public-site/design-review', 'design-review');
 for (const file of ['index.html','styles.css','app.js','manifest.webmanifest','sw.js','icon.svg']) {
   await copy('minh-triet-phuong-dong/' + file, 'minh-triet-phuong-dong/' + file);
@@ -50,6 +54,15 @@ const landingPath = resolve(out, 'index.html');
 let landing = await readFile(landingPath, 'utf8');
 landing = makeIndexable(landing);
 await writeFile(landingPath, landing, 'utf8');
+
+// Shared tools are injected into each public surface without changing source content.
+for (const relative of ['index.html','minh-triet-phuong-dong/index.html','preview-site/index.html']) {
+  const page = resolve(out, relative);
+  let html = await readFile(page, 'utf8');
+  if (!html.includes('/shared/toolbar.css')) html = html.replace('</head>', '  <link rel="stylesheet" href="/shared/toolbar.css">\\n</head>');
+  if (!html.includes('/shared/toolbar.js')) html = html.replace('</body>', '  <script defer src="/shared/toolbar.js"></script>\\n</body>');
+  await writeFile(page, html, 'utf8');
+}
 
 await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
 console.log('PASS: allowlisted public site assembled at dist-public/.');
