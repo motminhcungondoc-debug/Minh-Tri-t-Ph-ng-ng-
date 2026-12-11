@@ -158,6 +158,11 @@ async function walk(dir) {
 }
 await walk(root);
 assert.equal(release.status, 'public_preview_live');
+const soWorkshop = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+assert.ok(soWorkshop.includes('id="so-workshop"'), 'public sớ workshop must be present');
+assert.ok(soWorkshop.includes('id="soPrintBatch"') && soWorkshop.includes('id="soQueue"'), 'sớ workshop must expose batch print controls');
+assert.ok(soWorkshop.includes('id="soHanText"') && soWorkshop.includes('id="soTranslation"'), 'sớ workshop must expose Hán-Nôm and translation layers');
+assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, online contemplative space, welcome assistant, social-protection proposal and unified interface.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
