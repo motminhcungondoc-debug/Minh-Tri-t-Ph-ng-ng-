@@ -233,3 +233,26 @@ body.single-space #modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:17p
 /* Brush title typography — shared desktop/mobile */
 .hero .han-calligraphy{font-family:"Ma Shan Zheng","Liu Jian Mao Cao","Noto Serif TC",serif!important;font-size:clamp(50px,8vw,86px)!important;line-height:1.12!important;letter-spacing:.13em!important;color:#e0c68e!important;text-shadow:0 4px 18px #0007!important}
 @media(max-width:760px){.hero .han-calligraphy{font-size:clamp(46px,13vw,68px)!important;letter-spacing:.1em!important}}
+
+
+/* Final typography system — one Vietnamese UI face and one Han-Nom fallback chain. */
+:root{
+ --mt-ui-font:Arial,"Segoe UI",Tahoma,sans-serif;
+ --mt-heading-font:Georgia,"Times New Roman",serif;
+ --mt-han-font:"Noto Serif CJK SC","Noto Serif CJK TC","Noto Serif JP","HM HanNom A","HM HanNom B","Microsoft YaHei","Microsoft JhengHei","Yu Mincho","MS Mincho","SimSun",serif;
+}
+body,button,input,select,textarea{font-family:var(--mt-ui-font)!important;font-synthesis:none}
+h1,h2,h3,h4,.section-head h2,.section-head h3,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,.modal-panel h2,.interview-question h3,.interview-summary h3,.preliminary-wait h3,.calendar-result-grid strong{
+ font-family:var(--mt-heading-font)!important;font-synthesis:none;letter-spacing:normal;line-height:1.3
+}
+.hero h1{font-size:clamp(40px,6vw,68px)!important;line-height:1.16!important;letter-spacing:-.018em!important}
+.section-head h2{font-size:clamp(27px,3.7vw,40px)!important;line-height:1.28!important}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.welcome-mark,.han-nom,.han-nom-text,.han-text,.nom-text{
+ font-family:var(--mt-han-font)!important;font-synthesis:none;font-kerning:normal;letter-spacing:.02em
+}
+.han-calligraphy{font-size:clamp(42px,7vw,72px)!important;line-height:1.2!important}
+@media(max-width:760px){
+ body{font-size:15px;line-height:1.72}
+ .hero h1{font-size:clamp(36px,10vw,52px)!important}
+ .section-head h2{font-size:clamp(25px,7vw,32px)!important}
+}
