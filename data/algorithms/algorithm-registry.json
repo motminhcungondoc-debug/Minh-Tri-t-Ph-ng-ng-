@@ -94,12 +94,32 @@
         "east_west_group",
         "eight_directions"
       ],
-      "status": "planned",
+      "status": "prototype_browser_calculator",
       "tests_required": [
         "boundary years",
         "each gua",
         "documented school examples"
-      ]
+      ],
+      "method_version": "0.1.0-prototype",
+      "implementation_ref": "minh-triet-phuong-dong/cong-cu-tinh-toan.html",
+      "validation_status": "transparent_formula_and_direction_table_included; manual_li_chun_year_input; independent_engine_test_suite_pending",
+      "scope": [
+        "Eight Mansions personal Gua from solar birth year and selected traditional table convention",
+        "East/West group classification",
+        "Eight directional assignments per displayed reference table"
+      ],
+      "excluded": [
+        "automatic Li Chun instant conversion",
+        "site-facing compass measurement",
+        "Huyen Kong Flying Stars",
+        "full house assessment",
+        "scientific prediction"
+      ],
+      "sources": [
+        "https://guanyitang.com/en/tools/kua-number",
+        "https://fengshuimasteryinstitute.com/calculators/kua-number-calculator/"
+      ],
+      "notes": "Prototype only. User must provide the year already resolved by Li Chun; competing formulas and year-boundary conventions exist. No auspiciousness claim."
     },
     {
       "id": "ALG-HKFX-001",
@@ -230,8 +250,24 @@
         "symbolic_reflection_profile",
         "practice_suggestions"
       ],
-      "status": "design_required",
-      "warning": "Không phải phương pháp kinh điển được xác lập; không gán nghiệp quá khứ hoặc dự đoán tương lai như sự thật."
+      "status": "doctrinal_lookup_prototype",
+      "warning": "Không phải phương pháp kinh điển được xác lập; không gán nghiệp quá khứ hoặc dự đoán tương lai như sự thật.",
+      "method_version": "0.1.0-prototype",
+      "implementation_ref": "minh-triet-phuong-dong/cong-cu-tinh-toan.html",
+      "validation_status": "source-linked doctrinal lookup and self-reflection prompts; content review pending; no predictive engine",
+      "scope": [
+        "Tứ Diệu Đế",
+        "Bát Chính Đạo",
+        "Thập Nhị Nhân Duyên",
+        "Ngũ Uẩn",
+        "Tứ Niệm Xứ"
+      ],
+      "excluded": [
+        "personal fate prediction from date of birth",
+        "medical/financial/legal advice",
+        "claims that numerical patterns are canonical Buddhist doctrine"
+      ],
+      "notes": "Project method must distinguish canonical Buddhist teachings from the project's own interpretive framework. Current tool is a reference lookup, not a validated personal numerology engine."
     },
     {
       "id": "ALG-DUYEN-KHOI-SO-001",

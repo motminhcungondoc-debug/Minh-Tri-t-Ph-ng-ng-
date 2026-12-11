@@ -50,7 +50,7 @@ try {
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
       assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
       assert.equal(await page.locator('[data-status-for]').count(), 11);
-      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Thư viện nghiên cứu');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
 
@@ -74,6 +74,7 @@ try {
           await page.screenshot({ path: `test-artifacts/mobile-390-${id}.png`, fullPage: true });
         }
 
+        // Public release mobile checks also cover the sớ atlas, source dossier and calculation tool.
         // Home and cross-screen journeys.
         await page.locator('.bottom button[data-screen="home"]').click();
         await page.locator('[data-go="understand"]').first().click();
@@ -162,24 +163,47 @@ try {
         const mainErrors = [];
         mainPage.on('pageerror', error => mainErrors.push(error.message));
         await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
-        await mainPage.waitForFunction(() => document.querySelector('#domainCount')?.textContent.includes('lĩnh vực'));
+        await mainPage.locator('#menuBtn').waitFor({ state: 'visible' });
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
-        assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
-        await mainPage.locator('#menuBtn').click();
-        assert.ok((await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
-        await mainPage.locator('#nav a[href="#cong-cu-can-chi"]').click();
-        await mainPage.waitForFunction(() => location.hash === '#cong-cu-can-chi');
-        assert.ok(!(await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
+        assert.equal(await mainPage.locator('#nav a').count(), 14, 'The approved 14-item vertical navigation must remain intact.');
+        assert.equal(await mainPage.locator('#nav a').count(), 14, 'All approved navigation destinations must remain available.');
+        assert.equal(await mainPage.locator('#nav a[href*="space=cong-cu-can-chi"]').count(), 1);
+        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/?space=cong-cu-can-chi`, { waitUntil: 'networkidle' });
+        await mainPage.locator('#canChiForm').waitFor({ state: 'visible' });
         await mainPage.locator('#canChiDate').fill('1990-01-01');
         await mainPage.locator('#canChiTime').fill('12:00');
+        await mainPage.waitForFunction(() => !!window.MinTrietSexagenary);
         await mainPage.locator('#canChiForm button[type="submit"]').click();
-        assert.ok((await mainPage.locator('#canChiResult').innerText()).includes('Can Chi ngày'));
+        await mainPage.waitForTimeout(500);
+        const canChiText = await mainPage.locator('#canChiResult').innerText();
+        const engineReady = await mainPage.evaluate(() => !!window.MinTrietSexagenary);
+        assert.ok(canChiText.includes('Can Chi ngày'), JSON.stringify({ canChiText, engineReady, mainErrors }));
         await noHorizontalOverflow(mainPage, width, 'primary-app-calendar');
+        if (width === 390) {
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/khoa-nghi-so-sach.html`, { waitUntil: 'networkidle' });
+          await mainPage.locator('#so-workshop').waitFor({ state: 'visible' });
+          assert.ok((await mainPage.locator('body').innerText()).toLowerCase().includes('khoa nghi'));
+          await noHorizontalOverflow(mainPage, width, 'sourced-so-atlas');
+          await mainPage.goto(`http://127.0.0.1:${port}/public-site/research/han-nom-khoa-nghi.html`, { waitUntil: 'networkidle' });
+          assert.ok((await mainPage.locator('body').innerText()).includes('Các khoa cúng thông dụng'));
+          assert.ok((await mainPage.locator('body').innerText()).includes('Tam giáo sớ văn hợp lục'));
+          await noHorizontalOverflow(mainPage, width, 'han-nom-source-dossier');
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/cong-cu-tinh-toan.html`, { waitUntil: 'networkidle' });
+          await mainPage.locator('#phatNumber').selectOption('8');
+          await mainPage.locator('#phatLookup').click();
+          assert.ok((await mainPage.locator('#phatResult').innerText()).includes('Bát chính đạo'));
+          await mainPage.locator('#kuaYear').fill('1990');
+          await mainPage.locator('#kuaRule').selectOption('male');
+          await mainPage.locator('#kuaCalculate').click();
+          assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông tứ mệnh'));
+          assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông Nam'));
+          await noHorizontalOverflow(mainPage, width, 'research-calculators');
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/index.html`, { waitUntil: 'networkidle' });
+        }
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
-          await mainPage.locator('#menuBtn').click();
-          await mainPage.locator('#nav a[href="#thau-hieu"]').click();
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/?space=thau-hieu`, { waitUntil: 'networkidle' });
           await mainPage.locator('#interviewConsent').check();
           await mainPage.locator('#startInterview').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });

@@ -255,6 +255,160 @@
         "toàn bộ văn bản đã có bản dịch chuẩn"
       ],
       "rights": "Dẫn nguồn bài nghiên cứu; không chép lại toàn văn khi chưa kiểm tra quyền."
+    },
+    {
+      "id": "SRC-VD-THUY-LUC-1894-001",
+      "name": "Việt Điển — Thủy Lục chư khoa 水陸諸科, bản 1894 chùa Thắng Nghiêm",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/124/1",
+      "supports": [
+        "Bản trùng san năm Thành Thái 6 (1894), 430 trang theo giao diện số hóa; metadata ghi Từ Sơn, Vũ Giang, Phù Lãng, Vĩnh Phúc, Bắc Ninh và chùa Thắng Nghiêm; có tên Thích Lâm Tuệ Đăng."
+      ],
+      "does_not_prove": [
+        "Không chứng minh bản này đại diện mọi truyền bản Thủy Lục hoặc cho phép tái phân phối ảnh/toàn văn."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-THUY-LUC-PHUNHAN-001",
+      "name": "Việt Điển — Thủy Lục chư khoa 水陸諸科, bộ bản chùa Phổ Nhân",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/433/2",
+      "supports": [
+        "Ba quyển, ký hiệu 普仁禪寺042/043/044; metadata liệt kê Mông Sơn, Thập cúng, thỉnh Mục Liên, thỉnh Địa Tạng, thụ phướn, giải kết và mãn tán."
+      ],
+      "does_not_prove": [
+        "Không đồng nhất với bản 1894 hoặc Hồng Phúc; cần đối chiếu từng trang và quyền."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-THUY-LUC-HONGPHUC-001",
+      "name": "Việt Điển — Thủy Lục chư khoa 水陸諸科, Hồng Phúc tự tàng bản",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/25/1",
+      "supports": [
+        "74 trang; bản khắc in; ký hiệu R.584; metadata ghi Hồng Phúc tự tàng bản."
+      ],
+      "does_not_prove": [
+        "Không chứng minh quyền tái sử dụng ảnh số hóa; không gộp với các bản khác."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-THUY-LUC-MANUSCRIPT-001",
+      "name": "Việt Điển — Thủy Lục chư khoa 水陸諸科, bản viết tay tnvnpf-137",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/687/1",
+      "supports": [
+        "119 trang theo giao diện; bản viết tay chữ Hán; ký hiệu tnvnpf-137; metadata ghi triệu linh, giải kết, tạ quá, Tam phủ, đối khám và tiếp linh."
+      ],
+      "does_not_prove": [
+        "Không tự phục dựng chữ mờ/khuyết; cần chép ngoại giao và đối chiếu bản chứng."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-TAP-TIEU-1849-001",
+      "name": "Việt Điển — Tạp Tiếu chư khoa 雜醮諸科, 1849",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/213/1",
+      "supports": [
+        "Năm Tự Đức nhị niên (1849); 5 quyển; 395 trang hiển thị; bản khắc in; ký hiệu R.1352, R.1354–R.1357; nguồn gốc Thư viện Quốc gia Việt Nam."
+      ],
+      "does_not_prove": [
+        "Metadata thư mục không đủ căn cứ gán toàn bộ văn bản vào một hệ phái; phải phân loại từng khoa."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-KHOA-CUNG-108-001",
+      "name": "Việt Điển — Các khoa cúng thông dụng 各科供通用",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/670/1",
+      "supports": [
+        "Bản viết tay chữ Hán, ký hiệu tnvnpf-092; 108 trang trên bộ sưu tập, mô tả vật lý 110 trang; ghi sám tạ phần mộ, an địa mạch thổ, lễ Táo quân và thí thực khoa."
+      ],
+      "does_not_prove": [
+        "Metadata ghi nhóm Bạ Tịch/Public Registers; không tự gán toàn bộ là Đạo giáo hoặc Phật giáo."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-BIEU-VAN-1731-001",
+      "name": "Việt Điển — Biểu văn tập 表文集",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/492/1",
+      "supports": [
+        "30 trang; bản viết tay chữ Hán; ký hiệu R.1731; tập tấu và thiếp mừng, gồm biểu văn của nhiều tác giả."
+      ],
+      "does_not_prove": [
+        "Không tự động xem toàn bộ tập là sớ nghi lễ tôn giáo."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-CUNG-PHAT-134-001",
+      "name": "Việt Điển — Cúng Phật khoa 供佛科",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/705/1",
+      "supports": [
+        "Bản viết tay chữ Hán, ký hiệu tnvnpf-134; giao diện ghi 185 trang, mô tả vật lý 193 trang; bản số hóa thiếu trang 2, 4 và 67; có cúng Phật, phát tấu, tiếp linh, triệu linh."
+      ],
+      "does_not_prove": [
+        "Phải giữ dấu trang khuyết; không tự điền nội dung còn thiếu."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-CUNG-THANH-139-001",
+      "name": "Việt Điển — Cúng Thánh khoa 供聖科",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/476/1",
+      "supports": [
+        "25 trang; bản viết tay chữ Hán; ký hiệu tnvnpf-139; metadata ghi nghi lễ Đức Thánh Trần trong lễ hội hằng năm."
+      ],
+      "does_not_prove": [
+        "Tách riêng tín ngưỡng thờ Đức Thánh Trần, không nhập vào nghi lễ Phật giáo."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-CHUC-THUC-142-001",
+      "name": "Việt Điển — Chúc thực khoa 祝食科",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/463/1",
+      "supports": [
+        "15 trang; bản viết tay chữ Hán; ký hiệu tnvnpf-142; metadata xếp trong nhóm khoa cúng Phật thông dụng."
+      ],
+      "does_not_prove": [
+        "Cần đọc toàn bản và đối chiếu nghi thức trước khi hướng dẫn thực hành."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
+    },
+    {
+      "id": "SRC-VD-TAM-GIAO-SO-1935-001",
+      "name": "Việt Điển — Tam giáo sớ văn hợp lục 三教疏文合錄, 1935",
+      "type": "digitized_manuscript_record",
+      "url": "https://viet-dien.com/read/27/1",
+      "supports": [
+        "Năm Bảo Đại 10 (1935); khắc in; 2 quyển, 48 và 55 trang; ký hiệu R.1782/R.1783; Ngọc Sơn từ, Hà Thành; nguồn Thư viện Quốc gia Việt Nam."
+      ],
+      "does_not_prove": [
+        "Nhan đề Tam giáo không cho phép gộp nội dung Phật–Đạo–Nho; từng bài phải phân loại riêng."
+      ],
+      "access_status": "public_catalogue_or_digital_record_rights_not_cleared",
+      "rights": "Chỉ dẫn liên kết và metadata. Không sao chép ảnh/toàn văn khi chưa có giấy phép; đối chiếu quyền theo từng bản ghi."
     }
   ],
   "unresolved": [
@@ -318,5 +472,6 @@
       "status": "CLOSED",
       "next": "Không mở trong bản công khai hiện tại; cần phê duyệt riêng về dữ liệu, quyền lợi, bảo mật và chi phí."
     }
-  ]
+  ],
+  "updated_on": "2026-12-11"
 }

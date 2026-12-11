@@ -7,12 +7,12 @@ const root = resolve('dist-public');
 const required = [
   'index.html','release.json','robots.txt','heritage.css','design-review/index.html',
   'minh-triet-phuong-dong/index.html','minh-triet-phuong-dong/styles.css','minh-triet-phuong-dong/heritage-app.css',
-  'minh-triet-phuong-dong/khoa-nghi-so-sach.html','minh-triet-phuong-dong/cam-nang-gia-dinh.html','research/vi-sao-co-so-sach.html',
+  'minh-triet-phuong-dong/khoa-nghi-so-sach.html','minh-triet-phuong-dong/cong-cu-tinh-toan.html','minh-triet-phuong-dong/cam-nang-gia-dinh.html','research/vi-sao-co-so-sach.html',
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
-  'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
+  'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html','research/han-nom-khoa-nghi.html',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
@@ -27,6 +27,7 @@ for (const path of required) await access(resolve(root, path));
 for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
+const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const appJs = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 const appCss = await readFile(resolve(root, 'minh-triet-phuong-dong/heritage-app.css'), 'utf8');
@@ -39,6 +40,8 @@ const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8'
 const thoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
 const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf8');
 const ritualAtlas = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+const calculators = await readFile(resolve(root, 'minh-triet-phuong-dong/cong-cu-tinh-toan.html'), 'utf8');
+const hanNomResearch = await readFile(resolve(root, 'research/han-nom-khoa-nghi.html'), 'utf8');
 const familyManual = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
 const soEssay = await readFile(resolve(root, 'research/vi-sao-co-so-sach.html'), 'utf8');
 const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8');
@@ -176,6 +179,12 @@ assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 assert.ok(appScript.includes('Không tải, sao chép, lưu trữ lại, OCR, đăng lại') && appScript.includes('function buildAIPacket'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
+assert.ok(app.includes('cong-cu-tinh-toan.html') && app.includes('khoa-nghi-so-sach.html') && app.includes('../research/han-nom-khoa-nghi.html'), 'main app must link the calculation tool, 155-item sớ atlas and source dossier');
+assert.ok(calculators.includes('Tứ diệu đế') && calculators.includes('Tính cung phi') && calculators.includes('Lập Xuân') && calculators.includes('Tử Vi Đẩu Số'), 'calculator page must disclose Buddhist number lookup, Ba Zhai prototype and limits of unimplemented engines');
+assert.ok(appSW.includes('./cong-cu-tinh-toan.html') && appSW.includes('../data/catalog/han-nom-source-register.json') && appSW.includes('../data/catalog/so-register-extended.json') && appSW.includes('../research/han-nom-khoa-nghi.html'), 'PWA must cache calculation and Hán-Nôm research data');
+assert.ok(hanNomSources.sources.length >= 28 && hanNomSources.sources.some(x => x.id === 'SRC-VD-THUY-LUC-1894-001') && hanNomSources.sources.some(x => x.id === 'SRC-VD-CUNG-PHAT-134-001'), 'Hán-Nôm source register must include individually catalogued Viet Dien witnesses');
+assert.ok(hanNomResearch.includes('Thủy Lục chư khoa') && hanNomResearch.includes('Các khoa cúng thông dụng') && hanNomResearch.includes('Tam giáo sớ văn hợp lục') && hanNomResearch.includes('Trung Bộ') && hanNomResearch.includes('Nam Bộ'), 'public Hán-Nôm research dossier must show verified manuscript records and regional evidence gaps');
+assert.ok(sitemap.includes('/minh-triet-phuong-dong/cong-cu-tinh-toan.html') && sitemap.includes('/research/han-nom-khoa-nghi.html'), 'sitemap must include the new calculator and Hán-Nôm source dossier');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
