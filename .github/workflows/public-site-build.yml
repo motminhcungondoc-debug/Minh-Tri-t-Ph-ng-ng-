@@ -12,6 +12,8 @@ on:
       - 'src/calendar/**'
       - 'src/human-understanding/**'
       - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
       - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
@@ -23,6 +25,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Validate Hán-Nôm research PWA
+        run: node scripts/validate-preview.mjs
+      - name: Validate source provenance and editorial content
+        run: node scripts/validate-content.mjs
       - name: Assemble allowlisted public output
         run: node scripts/build-public-site.mjs
       - name: Verify public output and privacy boundary
