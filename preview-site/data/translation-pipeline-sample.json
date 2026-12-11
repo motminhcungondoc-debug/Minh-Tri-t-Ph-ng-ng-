@@ -1,8 +1,8 @@
 {
   "schema_version": "0.1.0",
   "record_id": "MT-TEXT-THIEN-TU-VAN-001",
-  "title": "千字文 — bốn chữ mở đầu 天地玄黃",
-  "record_status": "editorial_sample_for_pipeline_not_scholarly_edition",
+  "title": "千字文 — tám chữ mở đầu 天地玄黃宇宙洪荒",
+  "record_status": "complete_text_only_pipeline_sample_pending_specialist_review_not_scholarly_edition",
   "script": "han",
   "language": "lzh",
   "tradition": "Văn học giáo huấn Hán văn; không gán tông phái tôn giáo",
@@ -18,18 +18,19 @@
     }
   ],
   "source_text": {
-    "text": "天地玄黃",
-    "punctuation": "天地玄黃。",
-    "locator": "Mở đầu văn bản; bốn chữ đầu",
+    "text": "天地玄黃宇宙洪荒",
+    "punctuation": "天地玄黃，宇宙洪荒。",
+    "locator": "Tám chữ mở đầu Thiên Tự Văn; dấu câu là biên tập.",
     "source_ids": [
-      "SRC-CTEXT-FAQ"
+      "SRC-CTEXT-001"
     ]
   },
   "transcription": {
-    "diplomatic": "天地玄黃",
-    "normalized": "天地玄黃",
+    "diplomatic": "天地玄黃宇宙洪荒",
+    "normalized": "天地玄黃宇宙洪荒",
     "normalization_notes": [
-      "Bản mẫu giữ nguyên bốn chữ; dấu câu ở trường hiển thị là biên tập, không phải khẳng định dấu câu của mọi truyền bản."
+      "Bản chép văn bản độc lập để minh họa quy trình; chưa dựa trên ảnh scan của một bản chứng xác định.",
+      "Dấu câu do người biên tập thêm; không áp ngược dấu câu này cho mọi truyền bản."
     ]
   },
   "readings": {
@@ -49,6 +50,22 @@
       {
         "unit": "黃",
         "reading": "hoàng"
+      },
+      {
+        "unit": "宇",
+        "reading": "vũ"
+      },
+      {
+        "unit": "宙",
+        "reading": "trụ"
+      },
+      {
+        "unit": "洪",
+        "reading": "hồng"
+      },
+      {
+        "unit": "荒",
+        "reading": "hoang"
       }
     ],
     "mandarin_pinyin": [
@@ -67,6 +84,22 @@
       {
         "unit": "黃",
         "reading": "huáng"
+      },
+      {
+        "unit": "宇",
+        "reading": "yǔ"
+      },
+      {
+        "unit": "宙",
+        "reading": "zhòu"
+      },
+      {
+        "unit": "洪",
+        "reading": "hóng"
+      },
+      {
+        "unit": "荒",
+        "reading": "huāng"
       }
     ],
     "nom_readings": "not_applicable"
@@ -75,76 +108,93 @@
     {
       "span": "天地",
       "literal_gloss": "trời và đất",
-      "context_note": "Cặp từ chỉ trời đất/vũ trụ."
+      "context_note": "Cặp từ chỉ trời đất; có thể chỉ toàn thể thế giới."
     },
     {
       "span": "玄黃",
       "literal_gloss": "huyền và vàng",
-      "context_note": "Hai sắc/thuộc tính được nêu trong câu mở đầu; không giản lược thành một nghĩa triết học duy nhất."
+      "context_note": "Hai sắc/thuộc tính được nêu trong văn bản; không áp một diễn giải duy nhất."
+    },
+    {
+      "span": "宇宙",
+      "literal_gloss": "vũ trụ",
+      "context_note": "Khái niệm không gian bao trùm; chú giải tùy truyền thống."
+    },
+    {
+      "span": "洪荒",
+      "literal_gloss": "rộng lớn và hoang sơ",
+      "context_note": "Chỉ trạng thái mênh mang, nguyên sơ; cần đối chiếu từng ấn bản."
     }
   ],
   "translation": {
-    "literal": "Trời – đất – huyền – vàng.",
-    "smooth": "Trời đất mang sắc huyền và vàng.",
-    "alternative": "Trời đất: huyền tối và sắc vàng.",
+    "literal": "Trời – đất – huyền – vàng; vũ trụ – mênh mang – hoang sơ.",
+    "smooth": "Trời huyền, đất vàng; vũ trụ mênh mang thuở hoang sơ.",
+    "alternative": "Trời đất mang sắc huyền hoàng; vũ trụ mở ra cõi hồng hoang.",
     "translator_notes": [
-      "Bản dịch tự nhiên là phương án biên tập thử nghiệm, không phải bản dịch phê bình đã được chuyên gia duyệt.",
-      "Cần đọc tiếp các câu kế tiếp và đối chiếu chú giải/ấn bản trước khi chốt nghĩa văn cảnh."
+      "Bản dịch thử nghiệm do dự án biên tập, chưa được chuyên gia thẩm định.",
+      "Cần đối chiếu chú giải và bản chứng cụ thể trước khi chốt nghĩa văn cảnh.",
+      "Không dùng một cách diễn giải hiện đại để xóa nghĩa cổ hoặc dị bản."
     ]
   },
   "glossary": [
     {
       "term": "天地",
       "han_viet": "thiên địa",
-      "definition": "Trời và đất; có thể chỉ toàn thể thế giới/vũ trụ theo ngữ cảnh.",
-      "confidence": "high_for_basic_gloss_contextual_interpretation_pending"
+      "definition": "Trời và đất; trong văn cảnh có thể chỉ toàn thể thế giới."
     },
     {
-      "term": "玄",
-      "han_viet": "huyền",
-      "definition": "Đen sẫm; cũng có thể mang nghĩa sâu xa/huyền vi trong ngữ cảnh khác.",
-      "confidence": "high_for_lexical_range_contextual_interpretation_pending"
+      "term": "玄黃",
+      "han_viet": "huyền hoàng",
+      "definition": "Huyền (đen sẫm/sâu xa) và hoàng (vàng); cần xem chú giải từng truyền bản."
     },
     {
-      "term": "黃",
-      "han_viet": "hoàng",
-      "definition": "Màu vàng.",
-      "confidence": "high_for_basic_gloss"
+      "term": "宇宙",
+      "han_viet": "vũ trụ",
+      "definition": "Khái niệm không gian bao trùm; cách giải cổ có thể gắn với thời-không."
+    },
+    {
+      "term": "洪荒",
+      "han_viet": "hồng hoang",
+      "definition": "Cõi mênh mang, hoang sơ; cần đọc theo chú giải và truyền thống văn bản."
     }
   ],
-  "variants": [],
+  "variants": {
+    "status": "not_collated",
+    "note": "Chưa có ảnh scan của các bản chứng cụ thể; không khẳng định văn bản không có dị bản. Mọi dị bản phát hiện sau này phải được ghi riêng, không xóa."
+  },
   "provenance": [
     {
-      "source_id": "SRC-CTEXT-FAQ",
-      "citation": "Chinese Text Project, 千字文, phần mở đầu",
+      "source_id": "SRC-CTEXT-001",
+      "citation": "Chinese Text Project, 千字文, phần mở đầu; dùng làm đầu mối đối chiếu văn bản",
       "url": "https://ctext.org/thousand-character-classic",
-      "locator": "Dòng mở đầu 天地玄黃"
+      "locator": "Dòng mở đầu 天地玄黃宇宙洪荒"
     },
     {
-      "source_id": "SRC-UNICODE-UNIHAN-001",
-      "citation": "Unicode Consortium, Unihan Database / UAX #38",
-      "url": "https://www.unicode.org/reports/tr38/",
-      "locator": "Thuộc tính mã ký tự; cần khóa phiên bản dữ liệu khi nhập corpus"
+      "source_id": "SRC-UNICODE-UNIHAN-18",
+      "citation": "Unicode Consortium, Unihan Database, UCD 18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip",
+      "locator": "kVietnamese, kMandarin, kDefinition"
     }
   ],
-  "rights_status": "textual_work_status_and_digital_transcription_rights_require_separate_review",
-  "editorial_status": "sample_requires_human_review",
+  "rights_status": "classical_work_public_domain; independently prepared text-only sample; no scan or third-party commentary reproduced",
+  "editorial_status": "complete_text_only_pipeline_sample_pending_human_specialist_review",
   "confidence_notes": [
-    "Đây là mẫu kiểm tra đường đi dữ liệu, không chứng minh đã hoàn thành một ấn bản học thuật.",
-    "Không có ảnh scan bản chứng đính kèm; chưa kiểm tra dị bản vật lý.",
-    "Pinyin là âm Quan thoại; Hán-Việt là lớp đọc riêng."
+    "Đã đi qua nguồn, phiên chép văn bản, chuẩn hóa, Hán-Việt, Pinyin, phân đoạn, dịch sát, dịch nghĩa, chú giải và ghi chú dị bản.",
+    "Không có ảnh scan; chưa xác định bản chứng vật lý làm bản nền.",
+    "Pinyin là Quan thoại; Hán-Việt là lớp đọc riêng; không dùng Pinyin cho chữ Nôm."
   ],
   "pipeline_checklist": [
     "source_metadata",
-    "diplomatic_transcription",
-    "normalized_transcription",
+    "witness_identification",
+    "text_transcription",
+    "normalization_log",
     "han_viet",
     "mandarin_pinyin",
     "segmentation",
     "literal_translation",
     "smooth_translation",
     "glossary",
-    "variants",
+    "variant_status",
     "rights_review",
     "human_editorial_review"
   ]

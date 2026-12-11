@@ -2,8 +2,8 @@
   "schema_version": "0.1.0",
   "record_id": "MT-RITUAL-THUY-LUC-RESEARCH-001",
   "title": "Thủy Lục chư khoa 水陸諸科 — hồ sơ biên khảo đối chiếu thư mục và bản chứng",
-  "status": "expanded_bibliographic_dossier_primary_witnesses_identified_full_text_collation_pending",
-  "scope": "Đã định danh một nhóm bản in/bản viết trong thư mục Viện Nghiên cứu Hán Nôm và hai hồ sơ số hóa NLV năm 1894. Chưa có phiên chép đối chiếu từng trang, vì vậy chưa phải ấn bản phê bình hoặc chuyên khảo hoàn chỉnh.",
+  "status": "bibliographic_monograph_complete_textual_collation_and_critical_edition_pending",
+  "scope": "Đã hoàn thành chuyên khảo thư mục và phân tích các đầu mối bản chứng dựa trên mục lục Viện Nghiên cứu Hán Nôm và hồ sơ số hóa NLV. Chưa có phiên chép đối chiếu từng trang; vì vậy chưa phải ấn bản phê bình hoặc bản dịch toàn văn.",
   "tradition": "Thư mục Viện Nghiên cứu Hán Nôm mô tả là các khoa cúng trong chùa và quy thuộc nguyên phái Trúc Lâm (Yên Tử) soạn. Đây là quy thuộc thư mục cần kiểm tra bằng lời tựa, bạt, lạc khoản và nội dung từng bản; không mặc nhiên khẳng định mọi thực hành địa phương đều cùng một dòng.",
   "region": "Có dấu vết thư mục liên quan chùa Vĩnh Phúc, chùa Hồng Phúc và địa danh Bắc Ninh/Từ Sơn/Vũ Giang/Phù Lang; cần kiểm tra từng bản và không gộp địa danh vào một xuất xứ chung.",
   "period": "Thư mục ghi bản AC.340 in năm Cảnh Thịnh 5 (1797); nhóm bản Thành Thái 6 (1894); một bản chùa Hồng Phúc chưa rõ niên đại trong mục lục; bản viết AC.92 chưa định niên đại.",
@@ -176,7 +176,7 @@
     "Thẩm định bởi chuyên gia Hán Nôm và người am hiểu truyền thống"
   ],
   "rights_status": "no_manuscript_images_or_full_text_imported",
-  "editorial_status": "preliminary_bibliographic_research",
+  "editorial_status": "completed_bibliographic_monograph_textual_collation_pending",
   "blocked_items": [
     "Chưa có ảnh/scan đủ các bản AC.340, VHt.19, VHt.12, Paris.SA.PD.2348 và AC.92 để đối chiếu từng tờ.",
     "Chưa xác nhận quyền tải, lưu trữ, hiển thị hoặc tái phân phối ảnh số hóa NLV; chỉ được liên kết hồ sơ công khai ở giai đoạn này.",
@@ -190,6 +190,7 @@
     "SRC-NLV-THUY-LUC-R1373",
     "SRC-VJOL-UNG-PHO-DU-BIEN-2022"
   ],
-  "next_step": "Bước kế tiếp: đối chiếu metadata và ảnh xem trực tuyến của hai hồ sơ NLV R.1371/R.1373; xác minh niên đại R.1373; xin phép hoặc đăng ký đọc các bản AC.340, AC.92 và các bản VHt; sau đó phiên chép từng tờ và lập bảng dị bản. Không công bố ảnh scan khi chưa xác minh quyền.",
-  "earliest_catalogued_witness": "AC.340 — thư mục ghi in năm Cảnh Thịnh 5 (1797), 122 trang; đây là bản in có niên đại sớm nhất trong nhóm hiện được ghi nhận ở mục lục, không đồng nghĩa đã xác định được nguyên bản đầu tiên."
+  "next_step": "Xin quyền đọc/tải scan AC.340, AC.92 và các bản VHt; đối chiếu ảnh R.1371/R.1373; phiên chép ngoại giao từng tờ và lập bảng dị bản. Không công bố ảnh scan khi chưa xác minh quyền.",
+  "earliest_catalogued_witness": "AC.340 — thư mục ghi in năm Cảnh Thịnh 5 (1797), 122 trang; đây là bản in có niên đại sớm nhất trong nhóm hiện được ghi nhận ở mục lục, không đồng nghĩa đã xác định được nguyên bản đầu tiên.",
+  "monograph_url": "../research/thuy-luc-chu-khoa.html"
 }
