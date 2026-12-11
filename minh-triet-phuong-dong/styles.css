@@ -367,3 +367,19 @@ h1,h2,h3,h4,.section-head h2,.psh-chapter h3,.psh-toolbar-title b{font-family:va
 @media(max-width:1100px){.mt-sidebar{width:236px}.topbar{margin-left:236px}#app,body>footer{margin-left:236px}}
 @media(max-width:900px){.mt-sidebar{width:278px}.topbar{margin-left:0}#app,body>footer{margin-left:0}.product-grid,.package-grid,.family-guide-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.product-card,.package-card{padding:16px}.family-guide{padding:16px}.product-table-wrap{padding:12px}}
+
+
+/* Product governance and progress report */
+.progress-space{background:linear-gradient(135deg,#f5f1e8,#edf1e9)}
+.status-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.status-card{padding:18px;border:1px solid #d8cfbd;border-radius:16px;background:#fffdf8;box-shadow:0 8px 22px rgba(43,57,45,.055)}
+.status-card.done{background:linear-gradient(145deg,#e9f0e7,#fffdf8)}.status-card.partial{background:linear-gradient(145deg,#f4ecdd,#fffdf8)}.status-card.todo{background:linear-gradient(145deg,#f0e9e6,#fffdf8)}
+.status-label{font-size:9px;font-weight:800;letter-spacing:.11em;color:#77694f}.status-card h3{font:600 18px/1.35 var(--mt-display);color:#2c4939;margin:9px 0}
+.status-card ul{padding-left:18px;margin:8px 0 0;font-size:12px;line-height:1.7;color:#655e53}.status-card li{margin:5px 0}
+.roadmap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.roadmap-grid article{position:relative;padding:17px 18px 16px 58px;border:1px solid #ddd3c1;border-radius:14px;background:#fffdf8;min-height:150px}
+.roadmap-grid article>span{position:absolute;left:16px;top:17px;width:29px;height:29px;display:grid;place-items:center;border-radius:9px;background:#e6eddf;color:#31513e;font-size:11px;font-weight:800}
+.roadmap-grid h4{font:600 16px/1.4 var(--mt-display);color:#2d4939;margin:0 0 7px}.roadmap-grid p{font-size:12px;line-height:1.65;color:#6a6257;margin:0 0 7px}.roadmap-grid b{font-size:11px;color:#843e35}
+.progress-notice{margin-top:17px;padding:15px 17px;border-radius:12px;font-size:12px;line-height:1.7}
+@media(max-width:1000px){.status-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.roadmap-grid{grid-template-columns:1fr}.roadmap-grid article{min-height:0;padding:16px 15px 15px 54px}}
