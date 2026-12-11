@@ -49,7 +49,7 @@ assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn
 const landingPriceMatch = landing.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/);
 assert.ok(landingPriceMatch, 'public landing must contain the approved pricing section');
 assert.doesNotMatch(landing.replace(landingPriceMatch[0], ''), /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'prices may appear only in the approved pricing section');
-const appPriceMatch = app.match(/<section\\b[^>]*id="bang-gia"[\\s\\S]*?<\\/section>/);
+const appPriceMatch = app.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/);
 assert.ok(appPriceMatch, 'main app must contain the detailed pricing section');
 for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','Từ 1.000.000đ']) assert.ok(landingPriceMatch[0].includes(amount), 'public price overview must retain agreed amount ' + amount);
 for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.000.000đ','500.000–2.500.000đ','1.000.000–2.000.000đ','2.000.000–5.000.000đ','Từ 1.000.000đ']) assert.ok(appPriceMatch[0].includes(amount), 'app price list must retain agreed amount ' + amount);
