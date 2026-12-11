@@ -194,6 +194,7 @@ try {
           assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông tứ mệnh'));
           assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông Nam'));
           await noHorizontalOverflow(mainPage, width, 'research-calculators');
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
         }
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
