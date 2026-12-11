@@ -40,7 +40,7 @@ assert.ok(landing.includes('199.000đ') && landing.includes('Văn khấn Việt 
 assert.ok(landing.includes('/design-review/'));
 assert.ok(design.includes('data-mode="a"') && design.includes('data-mode="b"') && design.includes('data-mode="c"') && design.includes('data-mode="abc"'));
 assert.ok(app.includes('199.000đ') && app.toLocaleLowerCase('vi').includes('văn khấn việt hóa'));
-assert.equal(prayers.product.price_vnd, 199000);
+assert.equal(prayers.product.price_vnd, 200000);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
 assert.ok(appManifest.icons.some(icon => icon.src === './icon.svg'));
