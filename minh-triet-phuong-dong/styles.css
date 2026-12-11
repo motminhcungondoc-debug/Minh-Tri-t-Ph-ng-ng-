@@ -310,3 +310,16 @@ html{scroll-padding-top:96px}
  .psh-chapter h3{font-size:22px}
 }
 @media(prefers-reduced-motion:reduce){.psh-toolbar-links a{transition:none}}
+
+
+/* Typography baseline and vertical navigation rail — 2026-12-11 */
+:root{--font-ui:"Be Vietnam Pro",Arial,"Segoe UI",Tahoma,sans-serif;--font-display:"Noto Serif SC","Noto Serif TC","Noto Serif JP",Georgia,serif}
+body,button,input,select,textarea{font-family:var(--font-ui)!important;font-synthesis:none}
+h1,h2,h3,h4,.section-head h2,.psh-chapter h3,.psh-toolbar-title b{font-family:var(--font-display)!important;font-synthesis:none;letter-spacing:normal}
+.psh-layout{grid-template-columns:minmax(230px,270px) minmax(0,1fr);gap:24px;align-items:start}
+.psh-toolbar{position:sticky;top:94px;display:flex;flex-direction:column;max-height:calc(100vh - 112px);overflow:hidden;border-left:4px solid #843e35}
+.psh-toolbar-links{display:flex;flex-direction:column;gap:4px;overflow-y:auto;max-height:none;min-height:0;padding-right:3px}
+.psh-toolbar-links a{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;min-height:42px;padding:9px 10px;border-left:3px solid transparent;background:rgba(255,253,247,.48);font-size:12px;line-height:1.5}
+.psh-toolbar-links a:hover,.psh-toolbar-links a:focus-visible,.psh-toolbar-links a[aria-current="location"]{background:#e6ddca;border-left-color:#843e35;color:#26372f}
+.psh-chapter{scroll-margin-top:108px}
+@media(max-width:760px){.psh-layout{grid-template-columns:minmax(0,1fr);gap:14px}.psh-toolbar{position:relative;top:auto;max-height:none;overflow:visible}.psh-toolbar-links{display:flex;flex-direction:column;max-height:260px;overflow-y:auto}.psh-toolbar-links a{min-height:42px}.psh-chapter{scroll-margin-top:82px}}
