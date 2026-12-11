@@ -74,7 +74,7 @@ for (const relative of ['index.html','minh-triet-phuong-dong/index.html','previe
   await writeFile(page, html, 'utf8');
 }
 
-await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
+await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\n', 'utf8');
 console.log('PASS: allowlisted public site assembled at dist-public/.');
 console.log('Included: public landing, main PWA, Hán-Nôm research PWA, public catalog data and required engines.');
 console.log('Excluded: api/, admin/, backups/, docs/, .github/, repository metadata and secrets.');
