@@ -1,9 +1,10 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v9",
+  "release": "public-review-2026-12-11-v10",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
+    "Replaced the A/B/C design comparison with one unified Minh Triet visual direction; removed internal project labels from public navigation and standardized Vietnamese/Han-Nom typography.",
     "Unified the shared navigation across the public landing page, main app, Hán-Nôm library, research center and A/B/C design comparison area.",
     "Renamed the A/B/C destination to 'Phòng xem phương án thiết kế A · B · C' and clarified that A, B and C are distinct presentation approaches.",
     "Added a privacy-conscious community panel with the approved Zalo contact and Facebook page-sharing action; refreshed public PWA cache versions.",
@@ -12,7 +13,9 @@
     "Added three practical family manuals: ancestor worship and death anniversaries; lunar first/full moon days and seasonal observances; moving into a new home.",
     "Added a research essay explaining the historical background, documentary functions and distinctions among sớ, biểu, điệp, trạng, thiếp and other ritual documents.",
     "Added provisional, itemized planning budgets for small Mông Sơn rites, medium chẩn tế and multi-day Thủy Lục; clearly marked as internal assumptions requiring local supplier quotations.",
-    "Added source notes and explicit editorial boundaries to the three family manuals; refreshed the in-app progress report with the verified catalogue counts."
+    "Added source notes and explicit editorial boundaries to the three family manuals; refreshed the in-app progress report with the verified catalogue counts.",
+    "Added a sourced Cao Linh reference section: Nhân Gian Phật Giáo app metadata (52 books in the Khoa Cúng Phương Tiện category) and a 46-heading retailer-listed index for Phương Tiện Thông Dụng Khoa, clearly marked as secondary catalogue evidence.",
+    "Added separate research records for Mông Sơn text sections, the Sớ Giải Oan Bạt Độ, the Giải Oan Kết ritual in Thủy Lục chư khoa, and commercial evidence distinguishing the đàn kết kit from the sớ đàn kết."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -24,6 +27,9 @@
     "The Zalo action opens the approved public contact so visitors can request a group invitation; it does not automatically add anyone to a group.",
     "The Facebook action shares the current public page. A direct Facebook-group invitation link and official TikTok/YouTube channel URLs are not configured because no verified project links were provided.",
     "The community panel does not collect or store visitor personal data.",
-    "The family manuals are original practical guides, not a critical edition or reconstruction of Thọ Mai Gia Lễ; regional and tradition-specific review remains before commercial release."
+    "The family manuals are original practical guides, not a critical edition or reconstruction of Thọ Mai Gia Lễ; regional and tradition-specific review remains before commercial release.",
+    "The 52 books reported in the Nhân Gian Phật Giáo App Store description are not all individually named in public metadata; do not claim a complete 52-title list.",
+    "The 46 entries attributed to Phương Tiện Thông Dụng Khoa are reproduced as retailer-listed headings, not verified against a scanned original table of contents.",
+    "The Mông Sơn PDF includes modern editorial material alongside references to a 1922 print witness; transcription must separate the historical witness from modern editorial content and check rights."
   ]
 }
