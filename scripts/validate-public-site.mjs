@@ -7,6 +7,7 @@ const root = resolve('dist-public');
 const required = [
   'index.html','release.json','robots.txt','heritage.css','design-review/index.html',
   'minh-triet-phuong-dong/index.html','minh-triet-phuong-dong/styles.css','minh-triet-phuong-dong/heritage-app.css',
+  'minh-triet-phuong-dong/khoa-nghi-so-sach.html','minh-triet-phuong-dong/cam-nang-gia-dinh.html','research/vi-sao-co-so-sach.html',
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
@@ -36,6 +37,9 @@ const appSW = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf
 const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
 const thoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
 const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf8');
+const ritualAtlas = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+const familyManual = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
+const soEssay = await readFile(resolve(root, 'research/vi-sao-co-so-sach.html'), 'utf8');
 const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8');
 const sharedToolbar = await readFile(resolve(root, 'shared/toolbar.js'), 'utf8');
 const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
@@ -88,6 +92,12 @@ assert.match(pricing, /<meta name="robots" content="index,follow">/);
 assert.equal((pricing.match(/class="card"/g)||[]).length,8,'pricing page must contain eight approved product/service categories');
 for(const price of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','2.000.000–5.000.000đ']) assert.ok(pricing.includes(price),'missing approved price band: '+price);
 assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN MẪU') && app.includes('LỘ TRÌNH ĐỀ XUẤT'), 'progress report and roadmap must be present in the app');
+assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-dinh.html') && app.includes('vi-sao-co-so-sach.html'), 'main app must link the expanded ritual atlas, family manuals and sớ essay');
+assert.ok(ritualAtlas.includes('21') && ritualAtlas.includes('13 ĐIỆP CẦU SIÊU') && ritualAtlas.includes('8 ĐIỆP CÚNG ĐÁM') && ritualAtlas.includes('10 TRẠNG'), 'ritual atlas must show documented sớ/điệp/trạng counts');
+assert.ok(ritualAtlas.includes('Thủy Lục đại đàn') && ritualAtlas.includes('55.000.000–145.000.000đ+') && ritualAtlas.includes('dự toán nội bộ'), 'ritual atlas must disclose multi-scale đàn tràng budget assumptions');
+assert.ok(familyManual.includes('id="cam-nang-1"') && familyManual.includes('id="cam-nang-2"') && familyManual.includes('id="cam-nang-3"') && familyManual.includes('Lời tưởng niệm mẫu') && familyManual.includes('Lời trình bày khi gia đình chuyển đến nơi ở mới'), 'all three family manuals must contain practical steps and original sample wording');
+assert.ok(soEssay.includes('Vì sao lại có sớ sách?') && soEssay.includes('Sớ, biểu, điệp, trạng') && soEssay.includes('21 mẫu'), 'research essay must explain the historical and documentary role of sớ');
+assert.ok(researchCenter.includes('vi-sao-co-so-sach.html'), 'research center must link the sớ essay');
 assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
 assert.equal((app.match(/class="package-card/g)||[]).length,4,'four ritual service package options must be present');
 for (const term of ['Gói gia đình tự chuẩn bị','Gói hướng dẫn trước lễ','Gói công nghi lễ tại nhà','Gói hành lễ &amp; lễ phẩm cơ bản','Khi gia đình không có điều kiện mời người hành lễ','chưa phải giá niêm yết']) assert.ok(app.includes(term),'missing product or family guidance content: '+term);
