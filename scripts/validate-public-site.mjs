@@ -41,7 +41,7 @@ const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/praye
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 const hanNomSources = JSON.parse(await readFile(resolve(root, 'data/catalog/han-nom-source-register.json'), 'utf8'));
 
-for (const html of [landing, research, design, thoMai, researchCenter]) {
+for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
@@ -77,7 +77,7 @@ assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.g
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
 assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
-for (const html of [landing, app, research, design, thoMai, researchCenter]) {
+for (const html of [landing, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/iu, 'public pages must not require remote Google Fonts');
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng|pexels\\.com/i, 'unapproved Pexels photo source must not remain');
   assert.doesNotMatch(html, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public pages must not display prices');
