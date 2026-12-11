@@ -35,7 +35,7 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
  .style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .hero-actions{flex-wrap:wrap}
  .hero-actions .btn{width:100%;justify-content:center}
- .lookup-results,.record-card,.timeline-item{overflow-wrap:anywhere}
+ .lookup-results,.record-card,.timeline-item{overflow-wrap:anywhere}#research .timeline{display:block!important;min-width:0!important;width:100%!important;max-width:100%!important;overflow-wrap:anywhere!important}#research .timeline-item{display:block!important;min-width:0!important;width:auto!important;max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important;word-break:break-word!important}#research .timeline-item *{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important}
  .characters{font-size:clamp(30px,9vw,48px);letter-spacing:0}
 }
 @media(min-width:360px) and (max-width:412px){.screen h1{font-size:clamp(27px,7.2vw,36px)}.lookup-box{padding:14px}.bottom button{font-size:11px}}
@@ -124,6 +124,10 @@ button,a{transition:background-color .18s ease,border-color .18s ease,transform 
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:2px}
 @media(max-width:700px){.card{padding:16px!important}.hero{padding:28px 18px!important}}
 
+/* Research timeline must shrink to the mobile content column, not its long intrinsic text. */
+#research .timeline{display:block;min-width:0;width:100%;max-width:100%}
+#research .timeline-item{display:block;min-width:0;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;word-break:break-word}
+#research .timeline-item>*{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
 </style>
 </head>
 <body><div class="shell">
@@ -575,4 +579,9 @@ document.querySelector('#soundToggle').addEventListener('click',()=>{
 });
 
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
-</script></body></html>
+</script><style id="research-mobile-overflow-fix">
+#research .timeline{display:block!important;min-width:0!important;width:100%!important;max-width:100%!important}
+#research .timeline-item{display:block!important;min-width:0!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+#research .timeline-item>*{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+</style>
+</body></html>

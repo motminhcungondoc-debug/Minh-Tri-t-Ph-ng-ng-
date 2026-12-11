@@ -18,6 +18,21 @@ on:
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
       - '.github/workflows/public-site-build.yml'
+  pull_request:
+    paths:
+      - 'public-site/**'
+      - 'public-site/release.json'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'data/catalog/**'
+      - 'data/questionnaires/**'
+      - 'src/calendar/**'
+      - 'src/human-understanding/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
+      - 'scripts/validate-public-site.mjs'
+      - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
 jobs:
   build-and-validate:

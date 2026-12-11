@@ -217,5 +217,6 @@ const select=document.getElementById('language');
 function setLanguage(lang){const d=copy[lang]||copy.vi;document.documentElement.lang=lang;document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(d[key]!==undefined)el.innerHTML=d[key];else if(copy.vi[key]!==undefined)el.innerHTML=copy.vi[key];else if(copy.vi[key]!==undefined)el.innerHTML=copy.vi[key]});select.value=lang}
 select.addEventListener('change',()=>setLanguage(select.value));setLanguage('vi');
 </script>
+<script src="/shared/social-links.js" defer></script>
 </body>
 </html>

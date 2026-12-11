@@ -32,4 +32,44 @@ if(!document.body.classList.contains('ed-home')&&!$('.ed-reading-cover')){
 }
 if(!$('.ed-toolsbar')&&!document.body.classList.contains('ed-home')){const top=$('.top');if(top){const bar=document.createElement('div');bar.className='ed-toolsbar';bar.innerHTML='<span>GÓC ĐỌC NGHIÊN CỨU · CÓ THỂ IN HOẶC LƯU PDF</span><div><button type="button" data-ed-print>In / Lưu PDF</button> <button type="button" data-ed-audio aria-pressed="false">♫ Nhạc nền: Tắt</button> <select class="ed-select" id="edAudioMode" aria-label="Chọn âm thanh"><option value="piano">Piano nhẹ</option><option value="bell">Chuông thiền</option></select></div>';top.insertAdjacentElement('afterend',bar);bar.querySelector('[data-ed-print]').addEventListener('click',()=>window.print());const dynamicAudio=bar.querySelector('[data-ed-audio]');audioButtons.push(dynamicAudio);dynamicAudio.addEventListener('click',toggleAudio);bar.querySelector('#edAudioMode').addEventListener('change',e=>{mode=e.target.value;if(audioCtx){stopAudio();toggleAudio()}})}}
 window.addEventListener('pagehide',stopAudio);
+
+/* Official social channels: render only verified URLs from the local configuration. */
+async function mountOfficialChannels(){
+ try{
+  const response=await fetch('/shared/social-channels.json',{cache:'no-store'});
+  if(!response.ok)return;
+  const config=await response.json();
+  const channels=config.channels||{};
+  const rules={
+   tiktok:['tiktok.com','www.tiktok.com'],
+   youtube:['youtube.com','www.youtube.com','youtu.be'],
+   facebook:['facebook.com','www.facebook.com','fb.watch'],
+   zalo:['zalo.me','oa.zalo.me']
+  };
+  const links=[];
+  for(const [key,hosts] of Object.entries(rules)){
+   const item=channels[key];
+   if(!item||typeof item.url!=='string'||!item.url.trim())continue;
+   try{
+    const u=new URL(item.url);
+    if(u.protocol!=='https:'||!hosts.includes(u.hostname.toLowerCase()))continue;
+    links.push({key,label:item.label||key,url:u.href});
+   }catch(_){}
+  }
+  if(!links.length)return;
+  const nav=document.createElement('nav');
+  nav.className='ed-social-links';
+  nav.setAttribute('aria-label','Kênh chính thức Minh Triết Phương Đông');
+  const title=document.createElement('span');title.textContent='THEO DÕI MINH TRIẾT';nav.append(title);
+  links.forEach(item=>{
+   const a=document.createElement('a');a.href=item.url;a.textContent=item.label;
+   a.target='_blank';a.rel='noopener noreferrer';nav.append(a);
+  });
+  const footer=document.querySelector('.ed-footer,body>footer');
+  if(footer)footer.insertAdjacentElement('beforebegin',nav);
+  else document.body.append(nav);
+ }catch(_){}
+}
+mountOfficialChannels();
+
 })();

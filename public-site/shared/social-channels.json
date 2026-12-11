@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "note": "Chỉ điền URL tài khoản/kênh chính thức sau khi chủ dự án tạo và xác nhận. Không điền link trang chủ nền tảng thay cho kênh riêng.",
+  "channels": {
+    "tiktok": {
+      "label": "TikTok",
+      "url": "",
+      "status": "not_created"
+    },
+    "youtube": {
+      "label": "YouTube",
+      "url": "",
+      "status": "not_created"
+    },
+    "facebook": {
+      "label": "Facebook",
+      "url": "",
+      "status": "not_created"
+    },
+    "zalo": {
+      "label": "Zalo",
+      "url": "",
+      "status": "not_created"
+    }
+  }
+}

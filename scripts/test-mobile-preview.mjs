@@ -12,18 +12,22 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function waitForServer() {
   for (let i = 0; i < 40; i++) {
-    try { const response = await fetch(baseUrl); if (response.ok) return; } catch {}
+    try { const response = await fetch(baseUrl); if (response.ok) { await response.arrayBuffer(); return; } } catch {}
     await wait(250);
   }
   throw new Error('Static preview server did not start.');
 }
 async function noHorizontalOverflow(page, width, screen) {
-  const metrics = await page.evaluate(() => ({
-    viewport: document.documentElement.clientWidth,
-    document: document.documentElement.scrollWidth,
-    body: document.body.scrollWidth,
-    main: document.querySelector('.main')?.scrollWidth
-  }));
+  const metrics = await page.evaluate(() => {
+    const viewport = document.documentElement.clientWidth;
+    const offenders = [...document.querySelectorAll('body *')].map(el => {
+      const r = el.getBoundingClientRect();
+      const cs=getComputedStyle(el),pr=el.parentElement,prr=pr?.getBoundingClientRect();
+      return {tag:el.tagName.toLowerCase(),id:el.id,cls:typeof el.className==='string'?el.className:'',inResearch:!!el.closest('#research'),left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),computedWidth:cs.width,minWidth:cs.minWidth,maxWidth:cs.maxWidth,display:cs.display,boxSizing:cs.boxSizing,overflowWrap:cs.overflowWrap,parent:pr?{tag:pr.tagName.toLowerCase(),id:pr.id,cls:typeof pr.className==='string'?pr.className:'',left:Math.round(prr.left),right:Math.round(prr.right),width:Math.round(prr.width),scrollWidth:pr.scrollWidth,clientWidth:pr.clientWidth}:null,scrollWidth:el.scrollWidth,clientWidth:el.clientWidth};
+    }).filter(x => x.right > viewport + 1 || x.left < -1 || x.scrollWidth > x.clientWidth + 1)
+      .sort((a,b) => b.right-a.right).slice(0,12);
+    return {viewport,document:document.documentElement.scrollWidth,body:document.body.scrollWidth,main:document.querySelector('.main')?.scrollWidth,offenders};
+  });
   assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
   assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
 }
@@ -50,7 +54,7 @@ try {
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
       assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
       assert.equal(await page.locator('[data-status-for]').count(), 11);
-      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Thư viện nghiên cứu');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
 
@@ -162,7 +166,12 @@ try {
         const mainErrors = [];
         mainPage.on('pageerror', error => mainErrors.push(error.message));
         await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
-        await mainPage.waitForFunction(() => document.querySelector('#domainCount')?.textContent.includes('lĩnh vực'));
+        try {
+          await mainPage.waitForFunction(() => document.querySelector('#moduleCount')?.textContent.includes('lĩnh vực'), { timeout: 10000 });
+        } catch (error) {
+          const state = await mainPage.evaluate(() => ({ title: document.title, moduleCount: document.querySelector('#moduleCount')?.textContent, moduleCards: document.querySelectorAll('#modules .module-card').length }));
+          throw new Error(`Primary app failed to load its knowledge catalog: ${JSON.stringify({ state, mainErrors })}; ${error.message}`);
+        }
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
