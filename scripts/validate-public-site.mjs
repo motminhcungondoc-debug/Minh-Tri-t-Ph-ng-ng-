@@ -55,11 +55,13 @@ assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/0988559
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
 assert.ok(landing.includes('/design-review/'));
-assert.ok(landing.includes('Phòng xem phương án thiết kế A · B · C'), 'landing page must use the approved A/B/C design-room title.');
-assert.ok(app.includes('Phòng xem phương án thiết kế A · B · C'), 'app navigation must use the approved A/B/C design-room name.');
-assert.ok(design.includes('Phòng xem phương án thiết kế') && design.includes('ba định hướng trình bày khác nhau'), 'A/B/C room must use the approved title and explain three distinct approaches.');
+assert.ok(landing.includes('Giao diện Minh Triết'), 'landing page must link to the unified public interface direction.');
+assert.doesNotMatch(landing, /Phòng xem phương án thiết kế A · B · C|<option value="fr">Français<\/option>/u, 'public landing must not expose internal A/B/C review labels or an unsupported French language option.');
+assert.doesNotMatch(app, /Phòng xem phương án thiết kế A · B · C|QUICK TRANSLATE|<button type="button" data-target-lang="fr">/u, 'main app navigation must not expose internal design-review labels or unsupported language shortcuts.');
+assert.ok(design.includes('Giao diện Minh Triết Phương Đông') && design.includes('Thiết kế theo nội dung'), 'design page must present one unified interface direction.');
+assert.ok(appCss.includes('Final typography system') && landingCss.includes('Final public typography system'), 'app and public landing must include the final unified typography rules.');
 assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
-assert.ok(design.includes('zalo.me/09885599920'), 'A/B/C page must provide a verified Zalo contact for group invitations.');
+assert.ok(design.includes('zalo.me/09885599920'), 'unified interface page must provide the verified Zalo contact.');
 assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
 assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
 
@@ -156,7 +158,7 @@ async function walk(dir) {
 }
 await walk(root);
 assert.equal(release.status, 'public_preview_live');
-console.log('PASS: public output contains both PWAs, all 27 knowledge domains, online contemplative space, welcome assistant, social-protection proposal and design review.');
+console.log('PASS: public output contains both PWAs, all 27 knowledge domains, online contemplative space, welcome assistant, social-protection proposal and unified interface.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
 console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
