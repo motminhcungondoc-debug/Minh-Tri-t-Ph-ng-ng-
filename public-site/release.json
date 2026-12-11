@@ -4,12 +4,11 @@
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
+    "Expanded all 27 knowledge domains with editorial overview, subtopics, research approach, limits and grouped discovery.",
+    "Added module selection and inquiry handoff; public numeric price tables removed.",
+    "Added no-API-token AI handoff to Gemini, ChatGPT and Copilot using a shared research prompt; no automatic external data transfer.",
+    "Added a subtle CC0 Buddha image treatment to concise content spaces and preserved clean backgrounds for text-heavy research.",
     "Added a live design-review page with A, B, C and combined A+B+C presentation modes.",
-    "Expanded Thuy Luc catalogue research dossier",
-    "Vietnamese prayer editorial samples",
-    "PWA device transfer via JSON backup and restore",
-    "Public build now adds indexable metadata to the main app and research PWA.",
-    "Added Gia lễ hoặc vấn, Thọ Mai gia lễ and Vietnamese prayer corpus research references; no third-party full texts imported.",
     "Public pricing tables removed; visitors choose knowledge areas and discuss scope before any service is confirmed."
   ],
   "notes": [
@@ -18,6 +17,7 @@
     "No payment processing is active.",
     "Public preview is deployed on Render Static Site: https://minh-triet-phuong-dong-public.onrender.com .",
     "The GitHub repository remains private; the deployed website is publicly accessible by URL.",
-    "No numeric price is displayed in the public knowledge spaces; payment remains disabled."
+    "AI web handoff uses free provider websites and a shared prompt packet; it is not an automatic API integration and does not store API keys.",
+    "Decorative Buddha image: Boonlert Aroonpiboon, Wikimedia Commons, CC0 1.0."
   ]
 }
