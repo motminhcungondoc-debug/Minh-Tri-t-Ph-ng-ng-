@@ -1,19 +1,21 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v6",
+  "release": "public-review-2026-12-11-v7",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
-    "Reorganized the left navigation into grouped editorial sections and added a dedicated progress and roadmap section.",
-    "Added an honest status report separating deployed foundations, prototype-level modules and unfinished production requirements.",
-    "Added a family self-preparation guide with simple offering options, safe setup and limits for specialist rites.",
-    "Added product definitions for family ritual guides, sourced prayer and sớ templates, personalized sớ preparation and Hán-Nôm editorial work.",
-    "Added provisional service package estimates and ritual planning ranges, clearly labeled as non-binding pending verification of officiants, suppliers and actual costs."
+    "Added a sourced ritual atlas separating Buddhist liturgies, Daoist and folk practices, family rites, and local religious traditions.",
+    "Added a documented register of 21 named sớ examples in one specific catalogue, plus 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and other ritual documents; counts are not claimed as nationwide totals.",
+    "Added three practical family manuals: ancestor worship and death anniversaries; lunar first/full moon days and seasonal observances; moving into a new home.",
+    "Added a research essay explaining the historical background, documentary functions and distinctions among sớ, biểu, điệp, trạng, thiếp and other ritual documents.",
+    "Added provisional, itemized planning budgets for small Mông Sơn rites, medium chẩn tế and multi-day Thủy Lục; clearly marked as internal assumptions requiring local supplier quotations."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
-    "Proposed prices are planning estimates based on publicly advertised market ranges and are not confirmed quotes or proof of available service capacity.",
-    "No ritual service should be accepted until a suitable officiant, ritual tradition, suppliers, travel costs and final scope are verified with the family.",
+    "Ritual names and counts are source-bound and tradition-specific; the atlas is not a claim to enumerate every rite practiced in Vietnam.",
+    "Full text, scan reuse and publication rights must be checked for each manuscript or printed edition before reproduction or sale.",
+    "Large đàn tràng budgets are planning assumptions, not confirmed market quotes or an offer to provide the service.",
+    "No ritual service should be accepted until a suitable officiant, religious institution, ritual lineage, suppliers, travel costs and final scope are verified.",
     "No API keys, paid AI APIs, payment gateway or automatic booking flow were added."
   ]
 }
