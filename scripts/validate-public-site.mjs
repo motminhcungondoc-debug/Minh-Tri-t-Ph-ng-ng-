@@ -42,7 +42,6 @@ assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(app.includes('Chọn nội dung này') && app.includes('Chọn lĩnh vực'));
 assert.doesNotMatch(app, /200\.000đ|1\.990\.000đ|500\.000|Báo giá riêng/i, 'main app must not expose numeric pricing');
-assert.ok(app.includes('id=\"modules-space\"') && app.includes('data-ai-provider=\"gemini\"'));\nassert.ok(app.includes('Chọn nội dung này') && app.includes('Chọn lĩnh vực'));\nassert.doesNotMatch(app, /200\\.000đ|1\\.990\\.000đ|500\\.000|Báo giá riêng/i, 'main app must not expose numeric pricing');
 assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
