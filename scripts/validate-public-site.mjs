@@ -70,7 +70,7 @@ async function walk(dir) {
       const ext = entry.name.toLowerCase().split('.').pop();
       if (['html','js','json','txt','webmanifest','svg','css'].includes(ext)) {
         const text = await readFile(path, 'utf8');
-        if (path !== resolve(root, 'minh-triet-phuong-dong/index.html')) assert.doesNotMatch(text, /0988\s*559\s*9920|09885599920/, 'approved contact must appear only in the app: '+path);
+        if (![resolve(root, 'minh-triet-phuong-dong/index.html'), resolve(root, 'index.html')].includes(path)) assert.doesNotMatch(text, /0988\s*559\s*9920|09885599920/, 'approved contact must appear only on approved public landing/app: '+path);
       }
     }
   }
@@ -78,5 +78,5 @@ async function walk(dir) {
 await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, required data, scalable icon and A/B/C design review.');
-console.log('PASS: owner-approved Zalo contact appears only in the app; private project folders are excluded.');
+console.log('PASS: owner-approved Zalo contact appears only on the approved landing page and app; private project folders are excluded.');
 console.log('PASS: public experience has no numeric price table; users select modules and discuss scope.');
