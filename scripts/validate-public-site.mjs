@@ -42,7 +42,7 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
-assert.doesNotMatch(landing, /200\.000đ|1\.990\.000đ|500\.000|#bang-gia/i, 'public landing must not expose a price table');
+assert.doesNotMatch(landing, /\d[\d.,]*\s?đ|\b(?:VND|VNĐ)\b/i, 'public landing must not expose prices');
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
@@ -51,18 +51,18 @@ assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.g
 assert.doesNotMatch(appJs, /500\.000|1\.000\.000|2\.000\.000/, 'service cards must not expose fixed prices');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
 assert.ok(research.includes('id="moduleMapGrid"') && research.includes('./tho-mai-gia-le.html'), 'module atlas must link to the Tho Mai dossier');
-assert.doesNotMatch(research, /\\d[\\d.,]*\\s?đ|\\b(?:VND|VNĐ)\\b|module-pricing-strip/i, 'research PWA must not display prices or pricing strips');
+assert.doesNotMatch(research, /\d[\d.,]*\s?đ|\b(?:VND|VNĐ)\b|module-pricing-strip/i, 'research PWA must not display prices or pricing strips');
 assert.ok(thoMai.includes('R.1816') && thoMai.includes('1897') && thoMai.includes('66 trang'));
 assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.includes('Dịch sát') && thoMai.includes('Nghiệm thu chuyên môn'));
 assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng'));
 assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.gov.vn'));
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
-  assert.doesNotMatch(html, /fonts\\.googleapis\\.com|fonts\\.gstatic\\.com/i, 'public pages must not require remote Google Fonts');
+  assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/i, 'public pages must not require remote Google Fonts');
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng/i, 'photo attribution must not be displayed in page content');
-  assert.doesNotMatch(html, /\\d[\\d.,]*\\s?đ|\\b(?:VND|VNĐ)\\b/i, 'public pages must not display prices');
+  assert.doesNotMatch(html, /\d[\d.,]*\s?đ|\b(?:VND|VNĐ)\b/i, 'public pages must not display prices');
 }
-assert.doesNotMatch(app, /200\.000đ|1\.990\.000đ|500\.000|Báo giá riêng/i, 'main app must not expose numeric pricing');
+assert.doesNotMatch(app, /\d[\d.,]*\s?đ|\b(?:VND|VNĐ)\b/i, 'main app must not expose prices');
 assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
