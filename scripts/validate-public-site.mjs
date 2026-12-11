@@ -11,7 +11,7 @@ const required = [
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
-  'minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
+  'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
@@ -24,6 +24,7 @@ const required = [
   'src/human-understanding/preliminary-report.js'
 ];
 for (const path of required) await access(resolve(root, path));
+for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
@@ -53,7 +54,7 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
 assert.ok(app.includes('Khám phá các lĩnh vực') && landing.includes('Chọn lĩnh vực'));
-assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
+assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|cúng dường tự nguyện|Không gian chiêm bái trực tuyến/iu, 'public landing must not expose prices or imply a temple/offering service');
 assert.ok(landing.includes('/design-review/'));
 assert.ok(landing.includes('Giao diện Minh Triết'), 'landing page must link to the unified public interface direction.');
 assert.doesNotMatch(landing, /Phòng xem phương án thiết kế A · B · C|<option value="fr">Français<\/option>/u, 'public landing must not expose internal A/B/C review labels or an unsupported French language option.');
@@ -78,17 +79,12 @@ assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"')
 assert.ok(app.includes('mt-sidebar-language') && app.includes('id="quickTranslate"'), 'left navigation must expose language shortcuts while the header keeps inline quick translation');
 const learningPath = await readFile(resolve(root, 'research/lo-trinh-hoc-tap.html'), 'utf8');
 assert.ok(learningPath.includes('Lộ trình học từ sơ đến chuyên') && !learningPath.includes('fonts.googleapis.com'), 'learning pathway must be public and must not require remote fonts');
-assert.ok(app.includes('khong-gian-chua.html') && app.includes('tro-ly.html') && app.includes('an-sinh-tang-ni.html'), 'left navigation must expose the online temple, welcome assistant and monastic social-protection proposal');
+assert.ok(!app.includes('khong-gian-chua.html') && app.includes('tro-ly.html') && !app.includes('an-sinh-tang-ni.html'), 'left navigation must not present the owner as a temple or publish the private monastic livelihood idea');
 assert.ok(app.includes('?space=modules-space') && appJs.includes('single-space') && appJs.includes('Trở về tổng quan'), 'left navigation must open focused page-like content spaces and provide a return route');
-const temple = await readFile(resolve(root, 'minh-triet-phuong-dong/khong-gian-chua.html'), 'utf8');
 const assistant = await readFile(resolve(root, 'minh-triet-phuong-dong/tro-ly.html'), 'utf8');
-const welfare = await readFile(resolve(root, 'minh-triet-phuong-dong/an-sinh-tang-ni.html'), 'utf8');
 const progressReport = await readFile(resolve(root, 'minh-triet-phuong-dong/tien-do.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'minh-triet-phuong-dong/bang-gia.html'), 'utf8');
-assert.ok(temple.includes('Chưa mở tiếp nhận tiền') && temple.includes('10.000đ'), 'online temple must display the proposed voluntary amount and no-payment safeguard');
 assert.ok(assistant.includes('data-guide="female"') && assistant.includes('data-guide="male"') && assistant.includes('chưa kết nối mô hình AI tạo sinh'), 'welcome assistant must allow male/female guide selection and disclose its current automation limits');
-assert.ok(welfare.includes('Điều 68') && welfare.includes('BHXH tự nguyện') && welfare.includes('ba dòng tiền'), 'monastic welfare proposal must explain legal basis and separate funds');
-assert.ok(welfare.includes('Nghị quyết 17/2026/NQ-HĐND') && welfare.includes('BHYT 100% mức đóng') && welfare.includes('người sinh sống, làm việc'), 'welfare proposal must preserve the Hanoi-specific health and social insurance support pathway');
 assert.ok(progressReport.includes('17 CODEPOINT') && progressReport.includes('27 HM-MT') && progressReport.includes('37 HM-DOM'), 'public progress report must preserve the unresolved font and HUMAN MAP discrepancies');
 assert.match(pricing, /<meta name="robots" content="index,follow">/);
 assert.equal((pricing.match(/class="card"/g)||[]).length,8,'pricing page must contain eight approved product/service categories');
@@ -172,7 +168,7 @@ assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 assert.ok(appScript.includes('Không tải, sao chép, lưu trữ lại, OCR, đăng lại') && appScript.includes('function buildAIPacket'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
-console.log('PASS: public output contains both PWAs, all 27 knowledge domains, online contemplative space, welcome assistant, social-protection proposal and unified interface.');
+console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
 console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
