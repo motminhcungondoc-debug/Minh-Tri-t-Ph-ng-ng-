@@ -98,5 +98,50 @@
     "Đối chiếu cách xưng hô, lễ vật và tập quán theo Bắc Bộ, Trung Bộ, Nam Bộ; không gộp thành một quy tắc duy nhất.",
     "Phân nhóm rõ gia tiên, thần linh theo phong tục địa phương, Phật giáo, Đạo giáo, tín ngưỡng dân gian và nghi lễ tại chùa.",
     "Mỗi văn bản có người biên soạn, người hiệu đính, ngày cập nhật, nguồn và phạm vi sử dụng."
+  ],
+  "research_status": "preliminary_source_mapping_expanded",
+  "research_references": [
+    {
+      "source_id": "SRC-NLV-GIA-LE-OR-VAN-R61",
+      "finding": "Gia lễ hoặc vấn R.61 là bản viết tay 31 trang, dạng hỏi đáp 52 câu về nghi lễ tế tự; có câu hỏi trực tiếp về ý nghĩa văn khấn, cách dâng hương và số tuần rượu. Đây là tư liệu để hiểu cách người xưa lý giải nghi tiết, không phải mẫu văn khấn phổ quát.",
+      "use_in_project": "Đối chiếu khái niệm và nghi tiết; chưa chép lại nội dung."
+    },
+    {
+      "source_id": "SRC-NLV-THO-MAI-R1816-1897",
+      "finding": "Thọ Mai gia lễ R.1816, bản in 1897, 66 trang; thư mục ghi các nghi thức tang lễ và hương đèn thờ cúng trong thời gian để tang.",
+      "use_in_project": "Lập nhánh nghiên cứu gia lễ/tang lễ riêng; không đồng nhất với văn khấn ngày thường."
+    },
+    {
+      "source_id": "SRC-VASS-GIA-LE-RESEARCH-2014",
+      "finding": "Nghiên cứu của Vũ Việt Bằng cho thấy tư liệu gia lễ Việt Nam có cách cấu trúc và điều chỉnh riêng, không thể dịch nguyên xi gia lễ Trung Quốc rồi coi là tập quán Việt Nam.",
+      "use_in_project": "Nguyên tắc biên soạn theo lịch sử và thực hành Việt Nam; ghi rõ khác biệt vùng miền và quan hệ thân thuộc."
+    },
+    {
+      "source_id": "SRC-NHATNGUYET-VAN-CUNG-2026",
+      "finding": "Có một chỉ mục hiện đại công bố 456 văn bản, trong đó 348 bài có địa chỉ nguồn và 108 bài chưa rõ nguồn.",
+      "use_in_project": "Dùng để phát hiện bài cần truy nguồn; chưa nhập corpus do chưa xác minh giấy phép và độ tin cậy từng dòng."
+    },
+    {
+      "source_id": "SRC-NOMFOUNDATION-HANNOM-DIGITAL-LIBRARY",
+      "finding": "Thư viện số Hán Nôm do VNPF phối hợp với NLV là đầu mối quan trọng để tìm ảnh bản chứng và metadata.",
+      "use_in_project": "Tìm bản gốc để đối chiếu; quyền ảnh được xét riêng."
+    },
+    {
+      "source_id": "SRC-DCV-VAN-KHAN-NOM-2009",
+      "finding": "Có ấn bản Văn khấn cổ truyền Việt Nam. Văn khấn Nôm (Hồng Đức, 2009), 120 trang, chia theo lễ tiết, vòng đời, tại gia và nơi thờ tự.",
+      "use_in_project": "Dùng mục lục thư viện để lập danh sách chủ đề; không sao chép văn bản có bản quyền."
+    },
+    {
+      "source_id": "SRC-EMICLIB-VAN-KHAN-NOM-2019",
+      "finding": "Có sách Văn khấn Nôm truyền thống (2019), 107 trang, giới thiệu văn khấn ở nhiều không gian thờ tự.",
+      "use_in_project": "Đối chiếu phạm vi thể loại; cần mượn/đọc bản sách hợp pháp và không sao chép toàn văn."
+    }
+  ],
+  "editorial_method_updates": [
+    "Không dùng một bài văn khấn trên internet làm chuẩn duy nhất; đối chiếu tối thiểu một thư mục/bản chứng và một nghiên cứu thứ cấp khi đưa ra nhận định lịch sử.",
+    "Phân biệt văn khấn (lời cáo/khấn), văn tế, sớ, sám kệ và văn bản khoa nghi; không gộp chỉ vì cùng xuất hiện trong một bộ sưu tập.",
+    "Phân loại theo không gian và truyền thống: gia tiên tại gia, lễ tiết, vòng đời, đình/đền/miếu/phủ, chùa và các khoa nghi Phật giáo/Đạo giáo.",
+    "Không dùng dữ liệu corpus có nguồn không rõ để làm bản chuẩn; mỗi văn bản phải có source URL, bản chứng, vùng miền, thời điểm và rights status.",
+    "Biên soạn Việt ngữ hiện đại phải ghi là bản biên soạn/diễn đạt lại; chỉ gọi là bản dịch khi có nguyên văn và thông tin bản chứng."
   ]
 }
