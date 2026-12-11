@@ -177,7 +177,7 @@
     }
   ],
   "rights_status": "classical_work_public_domain; independently prepared text-only sample; no scan or third-party commentary reproduced",
-  "editorial_status": "complete_text_only_pipeline_sample_pending_human_specialist_review",
+  "editorial_status": "sample_requires_human_review",
   "confidence_notes": [
     "Đã đi qua nguồn, phiên chép văn bản, chuẩn hóa, Hán-Việt, Pinyin, phân đoạn, dịch sát, dịch nghĩa, chú giải và ghi chú dị bản.",
     "Không có ảnh scan; chưa xác định bản chứng vật lý làm bản nền.",
@@ -197,5 +197,6 @@
     "variant_status",
     "rights_review",
     "human_editorial_review"
-  ]
+  ],
+  "editorial_note": "Complete text-only sample of the pipeline stages; no scan of a specifically identified witness has been collated, and this is not a critical edition. Specialist review remains pending."
 }
