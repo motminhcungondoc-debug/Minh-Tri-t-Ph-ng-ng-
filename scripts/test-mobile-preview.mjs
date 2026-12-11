@@ -181,7 +181,7 @@ try {
           await mainPage.locator('#shrCatalog .shr-card').first().waitFor({ state: 'visible' });
           await mainPage.locator('#shrSearch').fill('Thủy Lục');
           assert.ok((await mainPage.locator('#shrCatalog').innerText()).includes('Thủy Lục chư khoa'));
-          assert.ok((await mainPage.locator('#shrSources').innerText()).includes('bản chùa Thắng Nghiêm 1894'));
+          assert.ok((await mainPage.locator('#shrSources').innerText()).includes('bản 1894, chùa Thắng Nghiêm'));
           await noHorizontalOverflow(mainPage, width, 'sourced-han-nom-library');
           await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/cong-cu-tinh-toan.html`, { waitUntil: 'networkidle' });
           await mainPage.locator('#phatNumber').selectOption('8');
