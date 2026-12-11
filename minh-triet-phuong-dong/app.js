@@ -120,7 +120,7 @@ async function loadKnowledgeLibrary(){
   const selected=sources;
   sourceList.innerHTML=selected.map(s=>{
    const sourceUrls=String(s.url||'').split(';').map(u=>u.trim()).filter(u=>u.startsWith('https://')||u.startsWith('http://'));
-   const noteUrls=String(s.rights_note||'').replaceAll('\\n',' ').split(' ').map(u=>{while(['.',',',';',')'].some(mark=>u.endsWith(mark)))u=u.slice(0,-1);return u;}).filter(u=>u.startsWith('https://')||u.startsWith('http://'));
+   const noteUrls=String(s.rights_note||'').replaceAll(String.fromCharCode(10),' ').split(' ').map(u=>{while(['.',',',';',')'].some(mark=>u.endsWith(mark)))u=u.slice(0,-1);return u;}).filter(u=>u.startsWith('https://')||u.startsWith('http://'));
    const rightsUrls=[...new Set([...noteUrls,rightsUrlByStatus[s.access_status]].filter(Boolean))];
    const sourceLinks=sourceUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(sourceUrls.length>1?(i===0?'Mở nguồn chính':'Điều khoản & quyền'):'Mở nguồn tham khảo')+'</a>').join('');
    const rightsLinks=rightsUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(u.includes('creativecommons.org')?'Xem giấy phép CC BY-SA':u.includes('cbeta')?'Điều khoản CBETA':'Mở tài liệu quyền')+'</a>').join('');
