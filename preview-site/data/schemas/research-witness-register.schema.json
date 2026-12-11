@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minh-triet.local/schemas/research-witness-register.schema.json",
+  "title": "Minh Triết research work, witness and rights register",
+  "description": "Bibliographic and rights inventory. A public catalogue link is not permission to reproduce a digital surrogate.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "work_id",
+        "title",
+        "record_type",
+        "script",
+        "languages",
+        "tradition_status",
+        "witnesses",
+        "source_ids",
+        "editorial_status"
+      ],
+      "properties": {
+        "work_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternate_titles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "record_type": {
+          "enum": [
+            "work",
+            "text_edition",
+            "collection"
+          ]
+        },
+        "script": {
+          "enum": [
+            "han",
+            "nom",
+            "mixed",
+            "other",
+            "unknown"
+          ]
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 2
+          },
+          "minItems": 1
+        },
+        "tradition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tradition_status": {
+          "enum": [
+            "verified",
+            "probable",
+            "disputed",
+            "unknown"
+          ]
+        },
+        "summary": {
+          "type": "string"
+        },
+        "witnesses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/witness"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "editorial_status": {
+          "enum": [
+            "bibliographic_record_only",
+            "rights_review_pending",
+            "research_dossier",
+            "transcription_in_progress",
+            "reviewed",
+            "published"
+          ]
+        },
+        "blocked_actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "witness": {
+      "type": "object",
+      "required": [
+        "witness_id",
+        "repository",
+        "shelfmark",
+        "catalogue_url",
+        "date_status",
+        "digital_surrogate",
+        "rights"
+      ],
+      "properties": {
+        "witness_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "shelfmark": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catalogue_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "date_or_period": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_status": {
+          "enum": [
+            "exact",
+            "approximate",
+            "unknown"
+          ]
+        },
+        "physical_description": {
+          "type": "object",
+          "properties": {
+            "page_count": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "leaf_count": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "dimensions": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "format": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "binding": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "digital_surrogate": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "catalogue_record_only",
+                "online_viewer",
+                "iiif_manifest",
+                "not_located"
+              ]
+            },
+            "viewer_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "manifest_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "local_image_in_repository": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "rights": {
+          "type": "object",
+          "required": [
+            "status",
+            "permitted_uses",
+            "prohibited_uses",
+            "evidence_url",
+            "reviewed_on"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "catalogue_only",
+                "permission_required",
+                "research_only",
+                "noncommercial_sharealike_default_item_check_required",
+                "public_domain_item_verified",
+                "open_license_item_verified",
+                "permission_granted"
+              ]
+            },
+            "license": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "permitted_uses": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "prohibited_uses": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "permission_reference": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reviewed_on": {
+              "type": "string",
+              "format": "date"
+            },
+            "notes": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "research_priority": {
+          "enum": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

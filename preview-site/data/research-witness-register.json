@@ -1,0 +1,577 @@
+{
+  "schema_version": "0.1.0",
+  "records": [
+    {
+      "work_id": "WORK-SHUILU-ZHUKE-001",
+      "title": "水陸諸科 — Thủy Lục chư khoa",
+      "alternate_titles": [
+        "Thủy Lục chư khoa",
+        "水陸諸科"
+      ],
+      "record_type": "work",
+      "script": "han",
+      "languages": [
+        "zh-classical",
+        "vi"
+      ],
+      "tradition": "Phật giáo Việt Nam theo mô tả thư mục; cần xác minh truyền bản và phạm vi từng quyển",
+      "tradition_status": "probable",
+      "summary": "Bộ khoa nghi nhiều quyển. Bốn hồ sơ NLV được ghi nhận riêng; không giả định quyển 3 cùng niên đại với quyển 1–2.",
+      "witnesses": [
+        {
+          "witness_id": "WIT-NLV-R1052-Q01",
+          "repository": "Thư viện Quốc gia Việt Nam / Kho tàng thư tịch cổ Hán Nôm",
+          "shelfmark": "R.1052; nlvnpf-1347-01",
+          "catalogue_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxw1924&e=-------vi-20--1--txt-txIN%7CtxME------",
+          "date_or_period": "Khải Định 9 (1924), Hưng Phúc Tự, Bắc Ninh",
+          "date_status": "exact",
+          "physical_description": {
+            "page_count": 54,
+            "leaf_count": null,
+            "dimensions": "25 × 15 cm",
+            "format": "khắc in",
+            "binding": null,
+            "notes": [
+              "Catalogue ghi năm 1924; cần đối chiếu colophon trên bản chứng."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxw1924&e=-------vi-20--1--txt-txIN%7CtxME------",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "catalogue_only",
+            "license": null,
+            "permitted_uses": [
+              "link_to_catalogue",
+              "cite_bibliographic_metadata"
+            ],
+            "prohibited_uses": [
+              "copy_or_host_scan",
+              "redistribute_images",
+              "publish_derived_transcription_without_rights_review",
+              "commercial_use_without_written_permission"
+            ],
+            "evidence_url": "https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "NLV/VNPF catalogue is accessible; permission to reproduce images or digital surrogates has not been verified."
+          },
+          "research_priority": "P1"
+        },
+        {
+          "witness_id": "WIT-NLV-R1053-Q02",
+          "repository": "Thư viện Quốc gia Việt Nam / Kho tàng thư tịch cổ Hán Nôm",
+          "shelfmark": "R.1053; nlvnpf-1347-02",
+          "catalogue_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxx1924&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+          "date_or_period": "1924",
+          "date_status": "exact",
+          "physical_description": {
+            "page_count": 66,
+            "leaf_count": null,
+            "dimensions": "25 × 15 cm",
+            "format": "khắc in",
+            "binding": null,
+            "notes": []
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxx1924&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "catalogue_only",
+            "license": null,
+            "permitted_uses": [
+              "link_to_catalogue",
+              "cite_bibliographic_metadata"
+            ],
+            "prohibited_uses": [
+              "copy_or_host_scan",
+              "redistribute_images",
+              "publish_derived_transcription_without_rights_review",
+              "commercial_use_without_written_permission"
+            ],
+            "evidence_url": "https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Digital image reuse permission not verified."
+          },
+          "research_priority": "P1"
+        },
+        {
+          "witness_id": "WIT-NLV-R1373-Q03",
+          "repository": "Thư viện Quốc gia Việt Nam / Kho tàng thư tịch cổ Hán Nôm",
+          "shelfmark": "R.1373; nlvnpf-1348-03",
+          "catalogue_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOm&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+          "date_or_period": null,
+          "date_status": "unknown",
+          "physical_description": {
+            "page_count": 72,
+            "leaf_count": null,
+            "dimensions": "31 × 20 cm",
+            "format": "khắc in",
+            "binding": null,
+            "notes": [
+              "Không tự suy ra năm xuất bản từ quyển 1–2."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOm&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "catalogue_only",
+            "license": null,
+            "permitted_uses": [
+              "link_to_catalogue",
+              "cite_bibliographic_metadata"
+            ],
+            "prohibited_uses": [
+              "copy_or_host_scan",
+              "redistribute_images",
+              "publish_derived_transcription_without_rights_review",
+              "commercial_use_without_written_permission"
+            ],
+            "evidence_url": "https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Publication date and scan reuse rights require further confirmation."
+          },
+          "research_priority": "P1"
+        },
+        {
+          "witness_id": "WIT-NLV-R1054-Q04",
+          "repository": "Thư viện Quốc gia Việt Nam / Kho tàng thư tịch cổ Hán Nôm",
+          "shelfmark": "R.1054; nlvnpf-1347-04",
+          "catalogue_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxz&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+          "date_or_period": null,
+          "date_status": "unknown",
+          "physical_description": {
+            "page_count": 60,
+            "leaf_count": null,
+            "dimensions": "25 × 15 cm",
+            "format": "khắc in",
+            "binding": null,
+            "notes": [
+              "Catalogue summary mentions Phóng sinh, Mông Sơn and Phóng đăng khoa."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxz&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "catalogue_only",
+            "license": null,
+            "permitted_uses": [
+              "link_to_catalogue",
+              "cite_bibliographic_metadata"
+            ],
+            "prohibited_uses": [
+              "copy_or_host_scan",
+              "redistribute_images",
+              "publish_derived_transcription_without_rights_review",
+              "commercial_use_without_written_permission"
+            ],
+            "evidence_url": "https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "No image reproduction permission verified."
+          },
+          "research_priority": "P1"
+        }
+      ],
+      "source_ids": [
+        "SRC-NLV-THUY-LUC-Q01",
+        "SRC-NLV-THUY-LUC-Q02",
+        "SRC-NLV-THUY-LUC-Q03",
+        "SRC-NLV-THUY-LUC-Q04",
+        "SRC-VNPF-TERMS-001"
+      ],
+      "editorial_status": "bibliographic_record_only",
+      "blocked_actions": [
+        "Do not download, rehost or embed images until written permission is documented.",
+        "Do not claim the q.3 publication year until the colophon or authoritative catalogue is checked.",
+        "Do not infer a single uniform ritual order across all volumes."
+      ]
+    },
+    {
+      "work_id": "WORK-CIBEI-SHUICHAN-001",
+      "title": "慈悲水懺法 — Từ bi Thủy sám pháp",
+      "alternate_titles": [
+        "Ci bei shui chan fa"
+      ],
+      "record_type": "work",
+      "script": "mixed",
+      "languages": [
+        "zh",
+        "vi"
+      ],
+      "tradition": "Phật giáo",
+      "tradition_status": "probable",
+      "summary": "Hai bản chứng Hán-Nôm riêng biệt trong Cảnh Phước Collection; cần so sánh bố cục, chữ Nôm, dị bản và lịch sử truyền bản.",
+      "witnesses": [
+        {
+          "witness_id": "WIT-KYOTO-RB00034036",
+          "repository": "Kyoto University, Center for Southeast Asian Studies",
+          "shelfmark": "IV WS||040; RB00034036; WS040",
+          "catalogue_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00034036",
+          "date_or_period": null,
+          "date_status": "unknown",
+          "physical_description": {
+            "page_count": null,
+            "leaf_count": 49,
+            "dimensions": "26 cm",
+            "format": "manuscript; Hán-Nôm",
+            "binding": "six-hole thread binding",
+            "notes": [
+              "Catalogue language: Chinese and Vietnamese.",
+              "Undated manuscript."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "iiif_manifest",
+            "viewer_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00034036",
+            "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00034036/manifest.json",
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "permission_required",
+            "license": null,
+            "permitted_uses": [
+              "link_to_record",
+              "cite_bibliographic_metadata"
+            ],
+            "prohibited_uses": [
+              "copy_or_host_images",
+              "public_transmission",
+              "adaptation",
+              "redistribution"
+            ],
+            "evidence_url": "https://kyoto.cseas.kyoto-u.ac.jp/en/site-policy/",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Record points to CSEAS Library for secondary use; obtain prior written consent."
+          },
+          "research_priority": "P1"
+        },
+        {
+          "witness_id": "WIT-KYOTO-RB00034054",
+          "repository": "Kyoto University, Center for Southeast Asian Studies",
+          "shelfmark": "IV WS||058; RB00034054; WS058",
+          "catalogue_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00034054",
+          "date_or_period": null,
+          "date_status": "unknown",
+          "physical_description": {
+            "page_count": null,
+            "leaf_count": 34,
+            "dimensions": "25 cm",
+            "format": "manuscript; Hán-Nôm",
+            "binding": "six-hole thread binding",
+            "notes": [
+              "Catalogue language: Chinese and Vietnamese.",
+              "Undated manuscript; second witness of same title."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "iiif_manifest",
+            "viewer_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00034054",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "permission_required",
+            "license": null,
+            "permitted_uses": [
+              "link_to_record",
+              "cite_bibliographic_metadata"
+            ],
+            "prohibited_uses": [
+              "copy_or_host_images",
+              "public_transmission",
+              "adaptation",
+              "redistribution"
+            ],
+            "evidence_url": "https://kyoto.cseas.kyoto-u.ac.jp/en/site-policy/",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Obtain prior written consent from CSEAS for any reproduction or public use."
+          },
+          "research_priority": "P1"
+        }
+      ],
+      "source_ids": [
+        "SRC-KYOTO-CANHPHUOC-001",
+        "SRC-KYOTO-CANHPHUOC-SHUI-CHAN-001",
+        "SRC-KYOTO-CANHPHUOC-SHUI-CHAN-002",
+        "SRC-CSEAS-SITE-POLICY-001"
+      ],
+      "editorial_status": "rights_review_pending",
+      "blocked_actions": [
+        "Do not download or publish the IIIF images until CSEAS grants written permission.",
+        "Do not assume Kyoto Main Library reuse rules apply to CSEAS-owned materials."
+      ]
+    },
+    {
+      "work_id": "COLL-DARTMOUTH-SINOVIET-RITUAL-003209",
+      "title": "Sino-Viet Ritual Texts — Codex 003209",
+      "record_type": "collection",
+      "script": "mixed",
+      "languages": [
+        "zh-classical",
+        "vi"
+      ],
+      "tradition": "Phật giáo và Đạo giáo trong tư liệu mô tả; cần xác định từng bản",
+      "tradition_status": "probable",
+      "summary": "Dartmouth describes three unique Chinese and Vietnamese Nôm ritual manuscripts from the 19th/early 20th centuries, one dated 1924; original materials are at Rauner Special Collections.",
+      "witnesses": [
+        {
+          "witness_id": "WIT-DARTMOUTH-CODEX-003209",
+          "repository": "Dartmouth College, Rauner Special Collections Library",
+          "shelfmark": "Codex 003209",
+          "catalogue_url": "https://www.library.dartmouth.edu/digital/digital-collections/sino-viet-ritual-texts",
+          "date_or_period": "19th–early 20th century; one item dated 1924",
+          "date_status": "approximate",
+          "physical_description": {
+            "page_count": null,
+            "leaf_count": null,
+            "dimensions": null,
+            "format": "three ritual manuscripts",
+            "binding": null,
+            "notes": [
+              "Ritual subjects include death, healing and natural disasters.",
+              "Origins described as unknown."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://www.library.dartmouth.edu/digital/digital-collections/sino-viet-ritual-texts",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "permission_required",
+            "license": null,
+            "permitted_uses": [
+              "link_to_collection",
+              "cite_collection_description"
+            ],
+            "prohibited_uses": [
+              "reproduce_images_without_permission",
+              "redistribute_manuscript_scans"
+            ],
+            "evidence_url": "https://www.library.dartmouth.edu/digital/digital-collections/sino-viet-ritual-texts",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Originals available for use at Rauner; image reuse terms not confirmed."
+          },
+          "research_priority": "P2"
+        }
+      ],
+      "source_ids": [
+        "SRC-DARTMOUTH-RITUAL-CODEX-003209"
+      ],
+      "editorial_status": "bibliographic_record_only",
+      "blocked_actions": [
+        "Request item-level metadata and reproduction rights from Dartmouth before using images."
+      ]
+    },
+    {
+      "work_id": "EDITION-CBETA-SHUILU-X74N1497",
+      "title": "法界聖凡水陸勝會修齋儀軌 — CBETA X74 No.1497",
+      "record_type": "text_edition",
+      "script": "han",
+      "languages": [
+        "zh-classical"
+      ],
+      "tradition": "Chinese Buddhist ritual text",
+      "tradition_status": "verified",
+      "summary": "Six-fascicle Chinese ritual edition attributed in CBETA to 宋 志磐 and 明 袾宏. Comparative text only; not a Vietnamese manuscript witness.",
+      "witnesses": [
+        {
+          "witness_id": "WIT-CBETA-X74N1497",
+          "repository": "CBETA Foundation",
+          "shelfmark": "X74 No.1497",
+          "catalogue_url": "https://tripitaka.cbeta.org/mobile/index.php?index=X74n1497",
+          "date_or_period": "Song text; revised in Ming; specific edition metadata must be checked",
+          "date_status": "approximate",
+          "physical_description": {
+            "page_count": null,
+            "leaf_count": null,
+            "dimensions": null,
+            "format": "digital text edition",
+            "binding": null,
+            "notes": [
+              "Six fascicles."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://tripitaka.cbeta.org/mobile/index.php?index=X74n1497",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "noncommercial_sharealike_default_item_check_required",
+            "license": "CC BY-NC-SA 4.0 by default, subject to source-level exceptions",
+            "permitted_uses": [
+              "noncommercial_research_with_attribution_if_item_covered"
+            ],
+            "prohibited_uses": [
+              "commercial_use_without_separate_permission",
+              "remove_license_notice",
+              "ignore_sharealike_terms"
+            ],
+            "evidence_url": "https://cbeta.org/copyright",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Check CBETA source/edition classification for this exact item before any redistribution."
+          },
+          "research_priority": "P2"
+        }
+      ],
+      "source_ids": [
+        "SRC-CBETA-SHUILU-1497",
+        "SRC-CBETA-COPYRIGHT-2026"
+      ],
+      "editorial_status": "rights_review_pending",
+      "blocked_actions": [
+        "Keep in non-commercial research only unless a separate commercial license is obtained.",
+        "Do not represent this Chinese edition as a Vietnamese witness."
+      ]
+    },
+    {
+      "work_id": "EDITION-CBETA-MENGSHAN-J19B044",
+      "title": "諸經日誦集要 — CBETA J19 No.B044, 蒙山施食",
+      "record_type": "text_edition",
+      "script": "han",
+      "languages": [
+        "zh-classical"
+      ],
+      "tradition": "Chinese Buddhist liturgy",
+      "tradition_status": "verified",
+      "summary": "CBETA digital text includes a section titled 蒙山施食. Candidate short passage for non-commercial pipeline testing only.",
+      "witnesses": [
+        {
+          "witness_id": "WIT-CBETA-J19B044-Q03",
+          "repository": "CBETA / Taipei edition interface",
+          "shelfmark": "J19 No.B044, fascicle 3",
+          "catalogue_url": "https://taipei3.cbeta.org/sutra/JB044_003.php",
+          "date_or_period": null,
+          "date_status": "unknown",
+          "physical_description": {
+            "page_count": null,
+            "leaf_count": null,
+            "dimensions": null,
+            "format": "digital text edition",
+            "binding": null,
+            "notes": [
+              "Section 蒙山施食 appears in the retrieved record."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://taipei3.cbeta.org/sutra/JB044_003.php",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "noncommercial_sharealike_default_item_check_required",
+            "license": "CC BY-NC-SA 4.0 by default, subject to source-level exceptions",
+            "permitted_uses": [
+              "noncommercial_research_with_attribution_if_item_covered"
+            ],
+            "prohibited_uses": [
+              "commercial_use_without_separate_permission",
+              "redistribution_without_license_notice"
+            ],
+            "evidence_url": "https://cbeta.org/copyright",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "Confirm exact source classification and edition rights before reusing the text."
+          },
+          "research_priority": "P2"
+        }
+      ],
+      "source_ids": [
+        "SRC-CBETA-MENGSHAN-J19B044",
+        "SRC-CBETA-COPYRIGHT-2026"
+      ],
+      "editorial_status": "rights_review_pending",
+      "blocked_actions": [
+        "Do not put in a commercial corpus without separate permission."
+      ]
+    },
+    {
+      "work_id": "COLL-BL-EAP219-VIETNAM-001",
+      "title": "British Library EAP219 — Vietnamese Hán-Nôm and Buddhist materials",
+      "record_type": "collection",
+      "script": "mixed",
+      "languages": [
+        "zh",
+        "vi"
+      ],
+      "tradition": "Mixed collection; identify item by item",
+      "tradition_status": "unknown",
+      "summary": "EAP219/1 contains 105 files / 19,039 TIFF images from an unclassified Hán-Nôm collection; EAP219/1/1 records the 1943 Việt Nam Phật điển tùng san with 695 TIFF images.",
+      "witnesses": [
+        {
+          "witness_id": "WIT-BL-EAP219-1-1",
+          "repository": "British Library Endangered Archives Programme",
+          "shelfmark": "EAP219/1/1",
+          "catalogue_url": "https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Endangered+Archives+Programme&f%5Brelated_places_ssim%5D%5B%5D=Vietnam%2C+Asia&per_page=100&search_field=all_fields&sort=hierarchy",
+          "date_or_period": "1943",
+          "date_status": "exact",
+          "physical_description": {
+            "page_count": null,
+            "leaf_count": null,
+            "dimensions": null,
+            "format": "695 TIFF images",
+            "binding": null,
+            "notes": [
+              "Vietnamese Buddhist Scriptures reprint series."
+            ]
+          },
+          "digital_surrogate": {
+            "status": "online_viewer",
+            "viewer_url": "https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Endangered+Archives+Programme&f%5Brelated_places_ssim%5D%5B%5D=Vietnam%2C+Asia&per_page=100&search_field=all_fields&sort=hierarchy",
+            "manifest_url": null,
+            "local_image_in_repository": false
+          },
+          "rights": {
+            "status": "research_only",
+            "license": null,
+            "permitted_uses": [
+              "research_access_subject_to_item_terms",
+              "cite_catalogue"
+            ],
+            "prohibited_uses": [
+              "commercial_reuse_without_owner_permission",
+              "assume_free_redistribution"
+            ],
+            "evidence_url": "https://eap.bl.uk/sites/default/files/2023-09/Guide_for_Applicants_September_2023.pdf",
+            "permission_reference": null,
+            "reviewed_on": "2026-12-11",
+            "notes": "EAP principles refer commercial reuse to archive owners/partners."
+          },
+          "research_priority": "P2"
+        }
+      ],
+      "source_ids": [
+        "SRC-BL-EAP-VIETNAM-001"
+      ],
+      "editorial_status": "bibliographic_record_only",
+      "blocked_actions": [
+        "Confirm item-level rights and owner/partner permissions before reproduction."
+      ]
+    }
+  ]
+}

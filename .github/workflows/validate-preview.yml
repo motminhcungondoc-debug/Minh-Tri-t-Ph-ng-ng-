@@ -3,9 +3,12 @@ on:
   push:
     branches:
       - feature/han-nom-research-library-v0.1
+      - research/han-nom-source-atlas-2026-12-11
     paths:
       - 'preview-site/**'
       - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-research-atlas.mjs'
+      - 'docs/RESEARCH_SOURCE_ATLAS_HAN_NOM_RITUAL_V0_1.md'
       - 'tests/**'
       - '.github/workflows/validate-preview.yml'
   pull_request:
@@ -24,5 +27,6 @@ jobs:
           node-version: 22
       - run: node scripts/validate-preview.mjs
       - run: node scripts/validate-content.mjs
+      - run: node scripts/validate-research-atlas.mjs
       - name: Run core unit tests
         run: node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs
