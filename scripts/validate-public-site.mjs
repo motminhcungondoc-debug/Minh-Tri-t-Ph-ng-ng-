@@ -54,7 +54,8 @@ assert.ok(research.includes('id="moduleMapGrid"') && research.includes('./tho-ma
 assert.doesNotMatch(research, /\\d[\\d.,]*\\s?đ|\\b(?:VND|VNĐ)\\b|module-pricing-strip/i, 'research PWA must not display prices or pricing strips');
 assert.ok(thoMai.includes('R.1816') && thoMai.includes('1897') && thoMai.includes('66 trang'));
 assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.includes('Dịch sát') && thoMai.includes('Nghiệm thu chuyên môn'));
-assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng') && thoMai.includes('tho-mai-gia-le.html') === false);
+assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng'));
+assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.gov.vn'));
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\\.googleapis\\.com|fonts\\.gstatic\\.com/i, 'public pages must not require remote Google Fonts');
