@@ -39,6 +39,63 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 }
 @media(min-width:360px) and (max-width:412px){.screen h1{font-size:clamp(27px,7.2vw,36px)}.lookup-box{padding:14px}.bottom button{font-size:11px}}
 
+
+/* Phật Số Học — editorial / heritage / cinematic visual system */
+:root{--brush-stack:"Zhi Mang Xing","Ma Shan Zheng","Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku",var(--han-font),serif}
+.brand .seal,.welcome-mark,.symbol,.glyph,.phat-calligraphy,.phat-seal{font-family:var(--brush-stack)}
+.screen#home .hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(38px,6vw,74px) clamp(20px,4vw,46px);border:1px solid #d7cbb5;border-radius:18px;background:radial-gradient(ellipse at 84% 18%,#647365 0,transparent 36%),linear-gradient(125deg,#162e27 0%,#244238 58%,#3a362b 100%);color:#f4eddd}
+.screen#home .hero:after{content:"山水";position:absolute;z-index:-1;right:7%;top:4%;font:clamp(90px,17vw,180px)/.9 var(--brush-stack);writing-mode:vertical-rl;color:#d7bd88;opacity:.12;pointer-events:none}
+.screen#home .hero .eyebrow{color:#d4b77e}
+.screen#home .hero h1{font:500 clamp(38px,5.7vw,64px)/1.05 "Iowan Old Style",Baskerville,Georgia,serif;color:#fff7e8}
+.screen#home .hero h1 em{color:#d9bf8d}
+.screen#home .hero .lead{color:#d6ddcf;max-width:620px;line-height:1.85}
+.screen#home .hero .btn{background:#d7bd88;color:#1a3027;border-color:#d7bd88}
+.screen#home .hero .btn.primary{background:#f4eddf;color:#1a3027;border-color:#f4eddf}
+.screen#home .welcome{border-radius:2px;background:linear-gradient(110deg,#ece6d7,#f8f4e9);border-color:#d8cbb4}
+.screen#home .welcome-mark{font-size:66px;color:#8d7046}
+.phat-editorial{margin:34px 0 10px}
+.phat-cover{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(180px,.7fr);gap:20px;min-height:370px;padding:clamp(25px,4vw,48px);background:radial-gradient(ellipse at 82% 20%,#64715b 0,transparent 38%),linear-gradient(130deg,#142a25,#203a31 65%,#3a3328);color:#f5efdf;border:1px solid #a88b5d}
+.phat-cover:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.11;background:repeating-linear-gradient(135deg,transparent 0 28px,#d6c49c 29px,transparent 30px 58px)}
+.phat-cover-copy{position:relative;z-index:1;max-width:690px}
+.phat-cover .eyebrow,.phat-intro-grid span,.phat-founder-label,.phat-chapter-head .eyebrow{color:#d4b77e}
+.phat-calligraphy{font-size:clamp(72px,11vw,132px);line-height:1.05;letter-spacing:.1em;color:#e0c58f;text-shadow:0 10px 28px #0006;margin:14px 0 3px}
+.phat-overline{font-size:9px;letter-spacing:.27em;color:#d4b77e;margin:8px 0 13px}
+.phat-cover h2{font:500 clamp(29px,4vw,47px)/1.12 "Iowan Old Style",Baskerville,Georgia,serif;letter-spacing:-.025em;margin:0 0 15px}
+.phat-cover h2 em{color:#dfc18b}
+.phat-cover-copy>p{font-size:13px;line-height:1.9;color:#d4dbd0;max-width:630px}
+.phat-cta{display:inline-flex;margin-top:9px;padding:11px 15px;background:#d8bd88;color:#1b3028;text-decoration:none;font-size:11px;font-weight:800;border:1px solid #d8bd88}
+.phat-cover-art{position:relative;display:grid;place-items:center;min-height:250px}
+.phat-ring{position:absolute;border:1px solid #d9c18e55;border-radius:50%;aspect-ratio:1}
+.ring-one{width:min(240px,90%)}.ring-two{width:min(185px,70%);border-style:dashed;transform:rotate(22deg)}
+.phat-seal{position:relative;z-index:1;width:112px;height:112px;border:1px solid #d8bd88;outline:1px solid #d8bd88;outline-offset:7px;display:grid;place-content:center;text-align:center;font-size:48px;line-height:.9;color:#e4ca98;transform:rotate(-5deg)}
+.phat-seal small{font:11px system-ui;letter-spacing:.2em;margin-top:10px}
+.phat-art-caption{position:absolute;bottom:8px;font-size:8px;letter-spacing:.18em;color:#cfc4a8}
+.phat-founder{display:grid;grid-template-columns:190px 1fr 58px;gap:18px;align-items:center;padding:23px 24px;margin:14px 0;background:#eee7d8;border:1px solid #d7c9ae}
+.phat-founder-label{font-size:9px;letter-spacing:.17em;font-weight:800;color:#927344}
+.phat-founder h3{font:22px Georgia;margin:0 0 5px;color:#263d31}
+.phat-founder p{font-size:11px;line-height:1.75;color:#6d7469;margin:0}
+.phat-founder-mark{font:22px var(--brush-stack);color:#9d7a47;border:1px solid #c9b58f;width:50px;height:50px;display:grid;place-items:center}
+.phat-intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 34px}
+.phat-intro-grid article{padding:20px;background:#fbf8ef;border:1px solid #e0d7c5;border-top:2px solid #b28a4e}
+.phat-intro-grid span{font-size:8px;letter-spacing:.2em;color:#987643}
+.phat-intro-grid h3{font:19px Georgia;margin:10px 0 7px;color:#263c31}
+.phat-intro-grid p{font-size:11px;line-height:1.75;color:#72796f;margin:0}
+.phat-chapter-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}
+.phat-chapter-head h3{font:27px Georgia;margin:6px 0}
+.phat-chapter-head p{font-size:11px;color:var(--muted);margin:0}
+.phat-status{font-size:8px;letter-spacing:.16em;padding:7px 9px;border:1px solid #d2c3a6;color:#8d7046;white-space:nowrap}
+.phat-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.phat-chapter{background:#fbf8ef;border:1px solid #e1d8c7;min-width:0}
+.phat-chapter summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:35px 1fr 20px;gap:10px;align-items:center;padding:16px}
+.phat-chapter summary::-webkit-details-marker{display:none}
+.phat-chapter summary .n{font:18px Georgia;color:#a0804d}
+.phat-chapter summary b{font:15px Georgia;color:#2c4236}
+.phat-chapter summary i{font:16px system-ui;color:#9d845a;font-style:normal;transition:transform .2s}
+.phat-chapter[open] summary i{transform:rotate(45deg)}
+.phat-chapter-body{padding:0 18px 18px 61px;font-size:11px;line-height:1.85;color:#667168;white-space:pre-line}
+.phat-footnote{margin-top:16px;padding:13px 16px;background:#e9e4d7;border-left:3px solid #b28a4e;font-size:10px;line-height:1.7;color:#6d6a5d}
+@media(max-width:760px){.phat-cover{grid-template-columns:1fr;padding:26px 21px}.phat-cover-art{min-height:150px}.phat-ring.ring-one{width:135px}.phat-ring.ring-two{width:105px}.phat-seal{width:82px;height:82px;font-size:35px}.phat-founder{grid-template-columns:1fr 42px;gap:8px}.phat-founder-label{grid-column:1/-1}.phat-founder-mark{grid-column:2;grid-row:2}.phat-intro-grid{grid-template-columns:1fr}.phat-chapters{grid-template-columns:1fr}.phat-chapter-head{align-items:flex-start;flex-direction:column}.phat-chapter-body{padding-left:18px}.screen#home .hero:after{right:1%;opacity:.08}}
+
 </style>
 </head>
 <body><div class="shell">
@@ -64,6 +121,32 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 <p id="status-home" class="screen-status" data-status-for="home" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="hero"><div class="eyebrow">HIỂU MÌNH · HIỂU NGƯỜI · HIỂU ĐỜI</div><h1>Minh Triết<br><em>Phương Đông</em></h1><p class="lead">Một không gian kết nối tri thức phương Đông với tâm lý học, khoa học nhân cách, hành vi và triết học — để mỗi người hiểu rõ hơn về bản thân và những lựa chọn của mình.</p><div class="hero-actions"><button class="btn primary" data-go="understand">Bắt đầu tìm hiểu bản thân</button><button class="btn" data-go="library">Khám phá thư viện</button></div></div>
 <div class="welcome"><div><div class="eyebrow">HÀNH TRÌNH CỦA BẠN</div><h2 style="font:25px Georgia;margin:7px 0">Tri thức mở ra góc nhìn</h2><p>Không phán xét, không định mệnh hóa. Bắt đầu từ câu chuyện, hoàn cảnh và điều bạn thực sự muốn hiểu.</p></div><div class="welcome-mark">道</div></div>
+<section id="phat-so-hoc" class="phat-editorial">
+ <div class="phat-cover">
+  <div class="phat-cover-copy">
+   <div class="eyebrow">CHUYÊN ĐỀ SÁNG LẬP · MTPD–PSH–001</div>
+   <div class="phat-calligraphy" aria-label="Phật số">佛數</div>
+   <div class="phat-overline">PHẬT SỐ HỌC · RESEARCH MONOGRAPH 0.1</div>
+   <h2>Một phương pháp mới.<br><em>Một cuộc đối thoại nhiều ngành tri thức.</em></h2>
+   <p>Kết nối Phật học, biểu tượng số, toán học, khoa học dữ liệu, tâm lý học, khoa học hành vi, triết học và văn hóa trong một khung nghiên cứu có phân tầng nguồn và giới hạn.</p>
+   <a class="phat-cta" href="#phat-chapters">Đọc biên khảo và mở từng chương ↗</a>
+  </div>
+  <div class="phat-cover-art" aria-hidden="true"><div class="phat-ring ring-one"></div><div class="phat-ring ring-two"></div><div class="phat-seal">明<br><small>慧 · 覺 · 行</small></div><span class="phat-art-caption">TRÍ TUỆ · TỈNH THỨC · THỰC HÀNH</span></div>
+ </div>
+ <div class="phat-founder">
+  <div class="phat-founder-label">NGƯỜI SÁNG LẬP & KHỞI XƯỚNG PHƯƠNG PHÁP</div>
+  <div><h3>Nhà sáng lập Minh Triết Phương Đông</h3><p>Người khởi xướng, định hướng và phát triển phương pháp Phật Số Học trong khuôn khổ Minh Triết. Hồ sơ tên riêng và tiểu sử sẽ được công bố theo xác nhận trực tiếp của nhà sáng lập.</p></div>
+  <span class="phat-founder-mark">創立</span>
+ </div>
+ <div class="phat-intro-grid">
+  <article><span>01 / PHẬT HỌC</span><h3>Đọc đúng văn bản</h3><p>Tứ diệu đế, Ngũ uẩn, Lục xứ, Bát chánh đạo, Thập nhị nhân duyên — khảo cứu theo nguồn, không biến thành số mệnh.</p></article>
+  <article><span>02 / KHOA HỌC</span><h3>Phân biệt bằng chứng</h3><p>Tách phép tính, giả thuyết, nghiên cứu thực nghiệm, trải nghiệm cá nhân và chiêm nghiệm triết học.</p></article>
+  <article><span>03 / MINH TRIẾT</span><h3>Hiểu để sống tốt hơn</h3><p>Không đóng khung con người bằng một con số; mở ra câu hỏi tự soi chiếu và lựa chọn có trách nhiệm.</p></article>
+ </div>
+ <div class="phat-chapter-head" id="phat-chapters"><div><div class="eyebrow">BIÊN KHẢO · TRƯỚC TÁC · NGHIÊN CỨU</div><h3>Đọc chuyên đề theo từng chương</h3><p>Mỗi chương là một phần riêng, có trạng thái và giới hạn nghiên cứu.</p></div><span class="phat-status">BẢN NGHIÊN CỨU 0.1</span></div>
+ <div id="phatResearchContent" class="phat-chapters" aria-live="polite"><div class="empty">Đang mở các chương biên khảo…</div></div>
+ <div class="phat-footnote">Nguyên tắc: không gán phương pháp mới cho kinh điển; không tuyên bố khoa học chứng minh điều chưa được kiểm nghiệm; không dùng con số để phán định số phận.</div>
+</section>
 <div class="sectionhead"><div><div class="eyebrow">LỐI VÀO CHÍNH</div><h2>Bạn muốn tìm hiểu điều gì?</h2></div></div>
 <div class="grid">
 <article class="card module"><div class="symbol">知</div><div><h3>Hiểu mình</h3><p>Nhận diện giá trị, thói quen, cách phản ứng và mục tiêu.</p></div></article>
@@ -400,4 +483,23 @@ document.querySelector('#soundToggle').addEventListener('click',()=>{
 });
 
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+
+// Phật Số Học: render chapters from the versioned research record, keeping text escaped by DOM APIs.
+fetch('./data/phat-so-hoc-research.json').then(response=>{if(!response.ok)throw new Error('research data unavailable');return response.json()}).then(data=>{
+ const root=document.querySelector('#phatResearchContent');if(!root)return;
+ root.replaceChildren();
+ data.chapters.forEach(chapter=>{
+  const details=document.createElement('details');details.className='phat-chapter';
+  const summary=document.createElement('summary');
+  const number=document.createElement('span');number.className='n';number.textContent=chapter.number;
+  const title=document.createElement('b');title.textContent=chapter.title;
+  const plus=document.createElement('i');plus.textContent='+';plus.setAttribute('aria-hidden','true');
+  summary.append(number,title,plus);
+  const body=document.createElement('div');body.className='phat-chapter-body';body.textContent=chapter.content;
+  details.append(summary,body);root.append(details);
+ });
+ const footer=document.createElement('p');footer.className='phat-footnote';footer.textContent='Tài liệu tham khảo: '+data.references.length+' nguồn khởi đầu. Tên cá nhân nhà sáng lập và công thức chính thức vẫn chờ xác nhận.';
+ root.append(footer);
+}).catch(()=>{const root=document.querySelector('#phatResearchContent');if(root)root.textContent='Chưa tải được biên khảo. Hãy kiểm tra kết nối hoặc mở lại khi tài nguyên đã được cache.'});
+
 </script></body></html>
