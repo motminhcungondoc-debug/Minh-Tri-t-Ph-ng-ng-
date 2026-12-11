@@ -24,7 +24,6 @@ translatePane.append(source,target,textArea,consentLabel,translateBtn,translateS
 const install=el('button',{type:'button',class:'mt-install-button'},t('install'));document.body.append(install);let installPrompt=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;install.hidden=false});window.addEventListener('appinstalled',()=>{install.textContent='Đã cài Minh Triết';install.disabled=true;installPrompt=null});
 install.addEventListener('click',async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;return}const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);alert(ios?'Trên iPhone/iPad: chọn Chia sẻ → Thêm vào MH chính.':'Trong trình duyệt: mở menu ⋮ hoặc nút Cài đặt trang → Cài đặt ứng dụng/Thêm vào màn hình chính. Không cần Google Play hay tài khoản Google.')});
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(()=>{});
 launcher.addEventListener('click',()=>{panel.hidden=!panel.hidden;launcher.setAttribute('aria-expanded',String(!panel.hidden));launcher.textContent=panel.hidden?'文 A':'×'});close.addEventListener('click',()=>{panel.hidden=true;launcher.setAttribute('aria-expanded','false')});
 function switchTab(which){const s=which==='search';searchPane.hidden=!s;translatePane.hidden=s;searchTab.classList.toggle('active',s);translateTab.classList.toggle('active',!s)}
 searchTab.addEventListener('click',()=>switchTab('search'));translateTab.addEventListener('click',()=>switchTab('translate'));
