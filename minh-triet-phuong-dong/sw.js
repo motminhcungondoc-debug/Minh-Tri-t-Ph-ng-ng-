@@ -1,4 +1,4 @@
-const CACHE='minh-triet-shell-v18';
+const CACHE='minh-triet-shell-v19';
 const FILES=[
   './',
   './index.html',
@@ -42,7 +42,7 @@ self.addEventListener('fetch',event=>{
   if(requestUrl.origin!==self.location.origin)return;
 
   event.respondWith(
-    caches.match(request).then(cached=>{
+    caches.match(request,{ignoreSearch:true}).then(cached=>{
       if(cached)return cached;
       return fetch(request).then(response=>{
         if(response.ok&&response.type==='basic'){
