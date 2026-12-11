@@ -36,11 +36,11 @@ for (const html of [landing, app, research, design]) {
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
-assert.ok(landing.includes('200.000đ') && landing.includes('Văn khấn Việt hóa'));
+assert.ok(landing.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));\nassert.doesNotMatch(landing, /200\\.000đ|1\\.990\\.000đ|500\\.000|#bang-gia/i, 'public landing must not expose a price table');
 assert.ok(landing.includes('/design-review/'));
 assert.ok(design.includes('data-mode="a"') && design.includes('data-mode="b"') && design.includes('data-mode="c"') && design.includes('data-mode="abc"'));
-assert.ok(app.includes('200.000đ') && app.toLocaleLowerCase('vi').includes('văn khấn việt hóa'));
-assert.equal(prayers.product.price_vnd, 200000);
+assert.ok(app.includes('id=\"modules-space\"') && app.includes('data-ai-provider=\"gemini\"'));\nassert.ok(app.includes('Chọn nội dung này') && app.includes('Chọn lĩnh vực'));\nassert.doesNotMatch(app, /200\\.000đ|1\\.990\\.000đ|500\\.000|Báo giá riêng/i, 'main app must not expose numeric pricing');
+assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
 assert.ok(appManifest.icons.some(icon => icon.src === './icon.svg'));
@@ -69,4 +69,4 @@ await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, required data, scalable icon and A/B/C design review.');
 console.log('PASS: owner-approved Zalo contact appears only in the app; private project folders are excluded.');
-console.log('PASS: Vietnamese prayer lifetime package is listed at 200,000 VND with payment disabled.');
+console.log('PASS: public experience has no numeric price table; users select modules and discuss scope.');
