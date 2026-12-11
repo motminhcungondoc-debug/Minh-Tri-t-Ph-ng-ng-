@@ -1,0 +1,59 @@
+/* Heritage Library design layer for the main Minh Triet PWA */
+:root{
+ --hm-ivory:#e9e0ce;--hm-paper:#f5f0e5;--hm-ink:#26372f;--hm-gold:#a7864f;
+ --hm-brown:#332a24;--hm-seal:#843e35;--hm-stone:#b7b29f;
+ --bg:var(--hm-paper);--paper:#fbf8f0;--ink:var(--hm-brown);--green:var(--hm-ink);
+ --green2:#e8e4d8;--gold:var(--hm-gold);--line:#d8cfbd;--soft:#eee7d8;
+ --shadow:0 14px 34px rgba(51,42,36,.07)
+}
+body{background:var(--hm-paper);color:var(--hm-brown);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.72}
+.topbar{height:auto;min-height:76px;padding:12px clamp(16px,4vw,48px);background:rgba(245,240,229,.96);border-bottom:1px solid #cfc2a8;box-shadow:0 4px 18px #332a2408}
+.brand{gap:12px}.brand-mark{width:44px;height:44px;border-radius:2px;background:var(--hm-seal);color:#f4e8cf;border:1px solid #d6bd8b;box-shadow:inset 0 0 0 3px var(--hm-seal),inset 0 0 0 4px #d6bd8b;font:27px "Noto Serif SC",serif;display:grid;place-items:center}
+.brand b{font-family:"Noto Serif",Georgia,serif;letter-spacing:.2em;color:var(--hm-ink)}
+.brand small{letter-spacing:.2em;color:#786d5b}
+.topbar nav a{font-size:12px;color:#665d50;border-radius:2px}
+.topbar nav a:hover,.topbar nav a.active{background:#e8dfce;color:var(--hm-ink)}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(58px,8vw,108px) clamp(18px,5vw,64px) 74px;
+ background:radial-gradient(circle at 78% 24%,rgba(210,181,125,.25) 0 1px,transparent 2px 100%),radial-gradient(ellipse at 78% 24%,rgba(196,161,99,.3) 0 11%,transparent 11.5%),linear-gradient(125deg,#172820 0%,#26372f 58%,#38453a 100%);
+ border:1px solid #a7864f;margin:24px clamp(14px,3vw,32px) 0;box-shadow:0 22px 55px rgba(35,49,40,.16)
+}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.85;background:
+ linear-gradient(150deg,transparent 0 54%,rgba(9,22,17,.52) 54.2% 100%),
+ linear-gradient(140deg,transparent 0 64%,rgba(112,127,101,.35) 64.2% 100%),
+ linear-gradient(168deg,transparent 0 72%,rgba(12,27,23,.78) 72.2% 100%)}
+.hero:after{content:"";position:absolute;inset:12px;border:1px solid rgba(224,199,151,.25);pointer-events:none}
+.hero .eyebrow{color:#d9c08e;letter-spacing:.22em}
+.hero h1{font:clamp(43px,7vw,78px)/1.18 "Noto Serif",Georgia,serif;color:#f5eddd;letter-spacing:.01em;margin:20px 0}
+.hero h1 em{color:#d8bd87;font-weight:400}
+.hero p{max-width:700px;color:#e6e1d5;line-height:1.9}
+.hero-note{color:#c6c2b6;font-size:12px}
+.hero .btn.primary{background:var(--hm-gold);color:#1d2b23;border-color:#d1b77f}
+.hero .btn.ghost{background:transparent;color:#f3ead7;border-color:#d0bb8c}
+.section{padding:clamp(42px,6vw,72px) clamp(16px,3vw,34px)}
+.section:nth-of-type(even),.section.tinted{background:#eee7d8}
+.section-head h2{font:clamp(28px,4vw,43px)/1.3 "Noto Serif",Georgia,serif;color:var(--hm-ink);letter-spacing:.005em}
+.section-head .eyebrow,.eyebrow{color:#8b7045;letter-spacing:.18em}
+.muted{color:#746b5d}
+.module-card,.feature-card,.tier,.qr-card,.contact-card,.domain-card,.source-panel,.calendar-tool,.calendar-result-card,.interview-question,.interview-summary,.content-card,.service-card{
+ background:#fbf8f0;border:1px solid #d9cfbd;border-radius:2px;box-shadow:var(--shadow)
+}
+.module-card,.feature-card,.tier,.domain-card,.service-card{position:relative}
+.module-card:before,.feature-card:before,.tier:before,.domain-card:before,.service-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(var(--hm-gold),transparent)}
+.module-card h3,.feature-card h3,.tier h3,.service-card h3,.domain-card h3{font-family:"Noto Serif",Georgia,serif;color:var(--hm-ink)}
+.feature-icon{background:#e9e0ce;color:var(--hm-seal);border:1px solid #d6c7ac;border-radius:2px}
+.price{color:var(--hm-seal);font-family:"Noto Serif",Georgia,serif}
+.pill{border-radius:1px}
+.pill.green{background:#e5e9dd;color:#40543f}.pill.amber{background:#eee2cb;color:#785c31}
+.notice{border-left-color:var(--hm-seal);background:#eee6d8;color:#685d4c}
+.library-controls input,.library-controls select,.calendar-tool input,.calendar-tool select,.field input,.field select,.field textarea{border-color:#cfc2a8;border-radius:2px;background:#fffdf7}
+.btn{border-radius:2px}.btn.primary{background:var(--hm-ink);border-color:var(--hm-ink)}
+.btn.outline{border-color:#bca77f;color:var(--hm-ink);background:transparent}
+.contact-card{border-left:3px solid var(--hm-seal)}
+footer{background:#e9e0ce;border-top:1px solid #cfc2a8;color:#716757}
+footer .brand-mark{border-radius:2px}
+:focus-visible{outline:3px solid #a7864f;outline-offset:3px}
+@media(max-width:760px){
+ .topbar{padding:10px 14px}.hero{margin:12px 10px 0;padding:58px 18px 48px}.hero:after{inset:8px}
+ .hero h1{font-size:clamp(40px,11vw,60px)}.section{padding:42px 15px}
+ .section-head h2{font-size:30px}
+}
