@@ -173,8 +173,11 @@ try {
         await mainPage.locator('#canChiForm').waitFor({ state: 'visible' });
         await mainPage.locator('#canChiDate').fill('1990-01-01');
         await mainPage.locator('#canChiTime').fill('12:00');
+        await mainPage.waitForFunction(() => !!window.MinTrietSexagenary);
         await mainPage.locator('#canChiForm button[type="submit"]').click();
-        assert.ok((await mainPage.locator('#canChiResult').innerText()).includes('Can Chi ngày'));
+        await mainPage.locator('#canChiResult .calendar-result-card').waitFor({ state: 'visible' });
+        const canChiText = await mainPage.locator('#canChiResult').innerText();
+        assert.ok(canChiText.includes('Can Chi ngày'), JSON.stringify({ canChiText, mainErrors }));
         await noHorizontalOverflow(mainPage, width, 'primary-app-calendar');
         if (width === 390) {
           await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/khoa-nghi-so-sach.html`, { waitUntil: 'networkidle' });
