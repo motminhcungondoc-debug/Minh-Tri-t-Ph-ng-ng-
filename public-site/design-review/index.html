@@ -4,8 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#14251f"><meta name="robots" content="index,follow">
 <meta name="description" content="Minh Triết Phương Đông — phòng xem và phối hợp ba ngôn ngữ thiết kế A, B, C.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Liu+Jian+Mao+Cao&family=Noto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <title>Phòng thiết kế A · B · C — Minh Triết Phương Đông</title>
 <style>
 :root{--ink:#1b2a22;--muted:#6d786f;--paper:#f5f2e8;--panel:#fffdf7;--green:#234b39;--gold:#b18a4f;--line:#ded8c8;--shadow:0 18px 48px #101c1720}
@@ -39,3 +38,11 @@ const labels={a:"MẪU A · EDITORIAL CAO CẤP",b:"MẪU B · THƯ VIỆN DI S�
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>{const mode=button.dataset.mode;document.body.className="mode-"+mode;document.querySelectorAll("[data-mode]").forEach(b=>b.classList.toggle("active",b===button));document.getElementById("modeTitle").textContent=labels[mode];}));
 </script>
 </body></html>
+<style>
+@font-face{font-family:"HM HanNom A";src:url("/preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+@font-face{font-family:"HM HanNom B";src:url("/preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+:root{--mt-font-ui:Arial,"Segoe UI",Tahoma,sans-serif;--mt-font-han:"Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho",SimSun,"HM HanNom A","HM HanNom B",serif}
+body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif!important;letter-spacing:normal}
+.han,.han-text,.glyph,.seal{font-family:var(--mt-font-han)!important}
+</style>
