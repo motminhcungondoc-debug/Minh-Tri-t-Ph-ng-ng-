@@ -205,18 +205,18 @@
       "rights_note": "Independent technical reference; retain its stated assumptions and cross-check with published almanacs."
     },
     {
+      "id": "SRC-MET-51869",
+      "name": "The Metropolitan Museum of Art — Calligraphy (Caoshu), 1989.363.1",
+      "url": "https://www.metmuseum.org/art/collection/search/51869",
+      "type": "museum_object_open_access",
+      "use": "Hồ sơ tác phẩm Thảo thư (Caoshu), tác giả vô danh theo phong cách Hoài Tố; ảnh chỉ hiển thị khi API The Met xác nhận isPublicDomain=true.",
+      "access_status": "public_domain_object_page_api_rights_check_required",
+      "rights_note": "Không quy tác phẩm cho Hoài Tố; tác phẩm được mô tả là After Huaisu. API runtime vẫn phải xác nhận isPublicDomain=true."
+    },
+    {
       "id": "SRC-MET-64049",
       "name": "The Metropolitan Museum of Art — Thousand-character Essay written in cursive script, 1977.375.34a–c",
       "url": "https://www.metmuseum.org/art/collection/search/64049",
-      "type": "museum_object_open_access",
-      "use": "Hồ sơ tác phẩm thảo thư dạng bản thác; ảnh chỉ hiển thị khi API The Met xác nhận isPublicDomain=true.",
-      "access_status": "public_object_page_api_rights_check_required",
-      "rights_note": "Bản thác/rubbing; không mô tả là bút tích gốc. Không dùng ảnh nếu API không xác nhận quyền."
-    },
-    {
-      "id": "SRC-MET-64065",
-      "name": "The Metropolitan Museum of Art — Cursive Calligraphy, 1977.375.50a–b",
-      "url": "https://www.metmuseum.org/art/collection/search/64065",
       "type": "museum_object_open_access",
       "use": "Hồ sơ tác phẩm thảo thư dạng bản thác; ảnh chỉ hiển thị khi API The Met xác nhận isPublicDomain=true.",
       "access_status": "public_object_page_api_rights_check_required",
