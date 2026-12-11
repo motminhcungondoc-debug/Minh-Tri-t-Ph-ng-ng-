@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 
 const root = resolve('dist-public');
 const required = [
-  'index.html','release.json','robots.txt',
+  'index.html','release.json','robots.txt','design-review/index.html',
   'minh-triet-phuong-dong/index.html',
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
@@ -26,16 +26,19 @@ const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), '
 const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
 const appSW = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
 const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
+const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8');
 const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
 const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 
-for (const html of [landing, app, research]) {
+for (const html of [landing, app, research, design]) {
   assert.match(html, /<meta name="robots" content="index,follow">/i, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
 assert.doesNotMatch(app, /0988\s*559\s*9920|09885599920|zalo\.me\/09885599920/i, 'unconfirmed private contact must not be exposed');
 assert.ok(landing.includes('199.000đ') && landing.includes('Văn khấn Việt hóa'));
+assert.ok(landing.includes('/design-review/'));
+assert.ok(design.includes('data-mode="a"') && design.includes('data-mode="b"') && design.includes('data-mode="c"') && design.includes('data-mode="abc"'));
 assert.ok(app.includes('199.000đ') && app.toLocaleLowerCase('vi').includes('văn khấn việt hóa'));
 assert.equal(prayers.product.price_vnd, 199000);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
@@ -64,6 +67,6 @@ async function walk(dir) {
 }
 await walk(root);
 assert.equal(release.status, 'public_preview_prepared_not_deployed');
-console.log('PASS: public output contains both PWAs, required data and scalable icon.');
+console.log('PASS: public output contains both PWAs, required data, scalable icon and A/B/C design review.');
 console.log('PASS: noindex removed; unconfirmed contact details and private project folders excluded.');
 console.log('PASS: Vietnamese prayer lifetime package is listed at 199,000 VND with payment disabled.');
