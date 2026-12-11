@@ -1,19 +1,20 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v3",
+  "release": "public-review-2026-12-11-v4",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
-    "Removed all displayed price amounts, price tables and payment-oriented calls to action; the public preview is for choosing and researching topics only.",
-    "Created a researched Thọ Mai gia lễ dossier with a specific R.1816 witness record, edition comparison, four-stage editorial workflow and practical-course outline.",
-    "Removed visible Pexels photo credit text while retaining the selected background image.",
-    "Removed mandatory Google Fonts loading and added system/local fallback stacks for Vietnamese, Han-Nom, Chinese and Japanese text across the public pages.",
-    "Added the Thọ Mai dossier to the research PWA offline cache and refreshed application caches."
+    "Redesigned the public landing page, Minh Triết app, research center, A/B/C design review, Hán-Nôm preview and Thọ Mai dossier with compact rounded cards, balanced grids, restrained colors and subtle CC0 image backgrounds.",
+    "Standardized typography with system font stacks and bundled Hanazono Hán-Nôm subsets; removed mandatory Google Fonts network requests and linked the font licence.",
+    "Made source-register records, related source URLs, rights notes and applicable licence/terms links directly clickable.",
+    "Removed all remaining displayed service/software price amounts and corrected the Sớ sách library link to the actual source-library section.",
+    "Kept all existing research sections, catalogue entries, Thọ Mai dossier, FAQ and service contact content while improving spacing, mobile layout and PWA cache."
   ],
   "notes": [
     "The GitHub repository remains private; the review website is publicly accessible by URL.",
+    "Image background uses the Wikimedia Commons Buddha statue CC0 file; its source page is linked in the site footer.",
+    "Hanazono font subsets are bundled under the included Hanazono Font License / SIL Open Font License notice; the licence file is linked in the app footer.",
     "The Thọ Mai dossier distinguishes the R.1816 1897 witness from other editions; it does not claim a complete critical edition or expert-approved ritual manual.",
-    "The course outline is an editorial curriculum draft; no teacher, tradition-specific teaching authorization, schedule or enrolment is asserted.",
     "No API keys or paid AI API calls are used."
   ]
 }
