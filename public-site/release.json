@@ -7,16 +7,17 @@
     "Added a live design-review page with A, B, C and combined A+B+C presentation modes.",
     "Expanded Thuy Luc catalogue research dossier",
     "Vietnamese prayer editorial samples",
-    "Lifetime prayer package listed at 200000 VND; payments disabled",
     "PWA device transfer via JSON backup and restore",
     "Public build now adds indexable metadata to the main app and research PWA.",
-    "Added Gia lễ hoặc vấn, Thọ Mai gia lễ and Vietnamese prayer corpus research references; no third-party full texts imported."
+    "Added Gia lễ hoặc vấn, Thọ Mai gia lễ and Vietnamese prayer corpus research references; no third-party full texts imported.",
+    "Public pricing tables removed; visitors choose knowledge areas and discuss scope before any service is confirmed."
   ],
   "notes": [
     "Static public site build is allowlisted; internal docs and backups are excluded.",
     "User-created digitization records remain local unless exported and imported on a new device.",
     "No payment processing is active.",
     "Public preview is deployed on Render Static Site: https://minh-triet-phuong-dong-public.onrender.com .",
-    "The GitHub repository remains private; the deployed website is publicly accessible by URL."
+    "The GitHub repository remains private; the deployed website is publicly accessible by URL.",
+    "No numeric price is displayed in the public knowledge spaces; payment remains disabled."
   ]
 }
