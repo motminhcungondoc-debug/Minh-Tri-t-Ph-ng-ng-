@@ -1,0 +1,29 @@
+name: Build public Minh Triet site
+on:
+  push:
+    branches:
+      - release/public-review-2026-12-11-v2
+    paths:
+      - 'public-site/**'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'data/catalog/**'
+      - 'data/questionnaires/**'
+      - 'src/calendar/**'
+      - 'src/human-understanding/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-public-site.mjs'
+      - '.github/workflows/public-site-build.yml'
+  workflow_dispatch:
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Assemble allowlisted public output
+        run: node scripts/build-public-site.mjs
+      - name: Verify public output and privacy boundary
+        run: node scripts/validate-public-site.mjs
