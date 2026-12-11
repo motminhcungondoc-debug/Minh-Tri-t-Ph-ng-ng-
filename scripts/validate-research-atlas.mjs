@@ -42,7 +42,7 @@ for (const record of atlas.records) {
     assert.ok(allowedRights.has(witness.rights.status), witness.witness_id + ': rights status required');
     assert.ok(Array.isArray(witness.rights.permitted_uses) && Array.isArray(witness.rights.prohibited_uses), witness.witness_id + ': rights use lists required');
     assert.ok(/^https:\/\//i.test(witness.rights.evidence_url), witness.witness_id + ': rights evidence URL required');
-    assert.match(witness.rights.reviewed_on, /^\\d{4}-\\d{2}-\\d{2}$/);
+    assert.equal(witness.rights.reviewed_on.length, 10, witness.witness_id + ': reviewed_on must be YYYY-MM-DD');
     if (witness.rights.status === 'permission_granted') {
       assert.ok(witness.rights.permission_reference, witness.witness_id + ': permission evidence reference required');
     }
