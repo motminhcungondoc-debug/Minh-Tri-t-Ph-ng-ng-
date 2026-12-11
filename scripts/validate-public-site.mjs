@@ -17,14 +17,14 @@ const required = [
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
   'data/catalog/knowledge-domains.json',
-  'data/catalog/source-register.json','data/catalog/han-nom-source-register.json',
+  'data/catalog/source-register.json','data/catalog/han-nom-source-register.json','data/catalog/so-register-extended.json',
   'data/questionnaires/intake-v1.json',
   'src/calendar/sexagenary-day-hour.js',
   'src/human-understanding/adaptive-interview.js',
   'src/human-understanding/preliminary-report.js'
 ];
 for (const path of required) await access(resolve(root, path));
-for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
+for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
@@ -47,6 +47,7 @@ const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
 const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 const hanNomSources = JSON.parse(await readFile(resolve(root, 'data/catalog/han-nom-source-register.json'), 'utf8'));
+const soRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
 
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
@@ -92,6 +93,11 @@ assert.equal((pricing.match(/class="card"/g)||[]).length,7,'pricing page must co
 for(const price of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','2.000.000–5.000.000đ']) assert.ok(pricing.includes(price),'missing approved price band: '+price);
 assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN MẪU') && app.includes('LỘ TRÌNH ĐỀ XUẤT'), 'progress report and roadmap must be present in the app');
 assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-dinh.html') && app.includes('vi-sao-co-so-sach.html'), 'main app must link the expanded ritual atlas, family manuals and sớ essay');
+assert.equal(soRegister.records.length,152,'extended sớ register must preserve all 152 source-labelled records');
+assert.equal(new Set(soRegister.records.map(record=>record.title)).size,152,'extended sớ register titles must be unique within this register');
+assert.ok(ritualAtlas.includes('so-register-extended.json') && ritualAtlas.includes('atlasRecordResults'),'the single ritual atlas must search the extended register');
+assert.ok(publicSW.includes('/data/catalog/so-register-extended.json') && appSW.includes('../data/catalog/so-register-extended.json'),'both public and app service workers must cache the extended sớ register');
+assert.ok(soRegister.records.some(record=>record.source_status==='thirdparty') && soRegister.records.some(record=>record.source_status==='source'),'extended sớ register must preserve verified and unverified provenance separately');
 assert.ok(ritualAtlas.includes('23 đầu sớ') && ritualAtlas.includes('13 ĐIỆP CẦU SIÊU') && ritualAtlas.includes('8 ĐIỆP CÚNG ĐÁM') && ritualAtlas.includes('10 TRẠNG') && ritualAtlas.includes('16 MỤC') && ritualAtlas.includes('37 MỤC') && ritualAtlas.includes('Sớ Cúng Thiên Lôi Giải Trùng Tang'), 'ritual atlas must show source-indexed sớ groups and the expanded list');
 assert.ok(ritualAtlas.includes('Chuẩn bị vừa đủ, không đặt nặng tiền lễ') && ritualAtlas.includes('không công bố bảng giá đi lễ') && !ritualAtlas.includes('55.000.000–145.000.000đ+') && !ritualAtlas.includes('16.000.000–33.000.000đ'), 'ritual atlas must keep modest family guidance and remove inflated ritual price bands');
 assert.ok(!app.includes('package-grid') && !app.includes('product-table') && !app.includes('8.000.000–17.000.000đ') && app.includes('không công bố bảng giá đi lễ'), 'main app must not show ritual service packages or a public ritual price table');
