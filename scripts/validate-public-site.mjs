@@ -46,7 +46,11 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
-assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
+const landingPriceMatch = landing.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/);
+assert.ok(landingPriceMatch, 'public landing must contain the approved pricing section');
+assert.doesNotMatch(landing.replace(landingPriceMatch[0], ''), /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'prices may appear only in the approved pricing section');
+assert.ok(app.includes('id="bang-gia"'), 'main app must contain the detailed pricing section');
+for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ']) assert.ok(landingPriceMatch[0].includes(amount), 'public price overview must retain agreed amount ' + amount);
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
