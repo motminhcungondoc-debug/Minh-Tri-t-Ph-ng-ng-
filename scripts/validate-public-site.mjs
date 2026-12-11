@@ -54,7 +54,7 @@ assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm 
 assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('upload.wikimedia.org'), 'app must use the compact calm visual system');
 assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('upload.wikimedia.org'), 'landing page must use the same visual system');
 assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') && publicSW.includes('/preview-site/fonts/HanaMinA-ProjectSubset.woff2'), 'bundled Han-Nom font files must be cached by both app shells');
-assert.ok(app.includes('commons.wikimedia.org/wiki/File/Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
+assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
