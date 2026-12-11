@@ -76,7 +76,7 @@ assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && a
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="san-pham"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'core product, ritual, library and service sections must remain present');
 assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"') && app.includes('mt-nav-heading'), 'left navigation must expose grouped product navigation');
-assert.ok(app.includes('mt-sidebar-language') && app.includes('id="quickTranslate"'), 'left navigation must expose language shortcuts while the header keeps inline quick translation');
+assert.ok(!app.includes('mt-sidebar-language') && app.includes('id="quickTranslate"') && app.includes('id="translateTarget"'), 'main toolbar must remain category-focused; language choice belongs in the compact header translation control');
 const learningPath = await readFile(resolve(root, 'research/lo-trinh-hoc-tap.html'), 'utf8');
 assert.ok(learningPath.includes('Lộ trình học từ sơ đến chuyên') && !learningPath.includes('fonts.googleapis.com'), 'learning pathway must be public and must not require remote fonts');
 assert.ok(!app.includes('khong-gian-chua.html') && app.includes('tro-ly.html') && !app.includes('an-sinh-tang-ni.html'), 'left navigation must not present the owner as a temple or publish the private monastic livelihood idea');
