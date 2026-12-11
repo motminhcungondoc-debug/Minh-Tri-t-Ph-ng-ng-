@@ -1,7 +1,8 @@
 # Nạp dữ liệu Unicode Unihan UCD 18.0.0
 - Nguồn: Unicode Consortium, UCD 18.0.0, thư mục Unihan.
 - Thuộc tính: kVietnamese, kMandarin, kDefinition, kRSUnicode, kTotalStrokes, kHanyuPinlu, kTraditionalVariant, kSimplifiedVariant.
-- Lõi: tối đa 1.000 mục có âm Hán-Việt, âm Quan thoại và định nghĩa tiếng Anh; sắp theo tần suất Quan thoại hiện đại. Các mục biên tập tiếng Việt được giữ nguyên và đứng trước.
+- Lõi: 1.000 mục Unihan-derived có âm Hán-Việt, âm Quan thoại và định nghĩa tiếng Anh; sắp theo tần suất Quan thoại hiện đại. Các mục biên tập tiếng Việt được giữ nguyên và đứng trước.
+- Tổng JSON hiện tại: 1.012 mục = 1.000 mục từ Unihan + 12 mục biên tập/đã có trước; không được gọi 1.012 mục này là toàn bộ từ điển Hán.
 - kHanyuPinlu phản ánh tần suất Quan thoại hiện đại, không phải tần suất trong văn bản Hán cổ.
 - Nghĩa tiếng Anh là dữ liệu gốc Unihan; không tự động dịch thành nghĩa tiếng Việt.
 - Không coi bộ này là từ điển Hán học toàn diện hoặc từ điển chữ Nôm.
