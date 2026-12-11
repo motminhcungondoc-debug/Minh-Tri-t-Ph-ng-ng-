@@ -203,3 +203,13 @@ h1,h2,h3,h4,.brand strong{font-family:var(--hm-font-title)!important;letter-spac
 .image-credit a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.grid,.competitors{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.grid,.competitors,.quick-links,.ritual-offer-grid{grid-template-columns:1fr}.hero{min-height:400px;padding:62px 0 52px}.ritual-list{columns:1}.section{padding:28px 0}.card{padding:16px!important}}
+
+/* The home page's discovery cards use varied rhythm instead of a uniform tile wall. */
+.quick-links{grid-template-columns:repeat(12,minmax(0,1fr));align-items:stretch;gap:14px}
+.quick-card{grid-column:span 4;min-height:142px;padding:20px 21px;display:flex;flex-direction:column;justify-content:space-between;border-radius:3px 18px 3px 18px;box-shadow:0 12px 30px #24372a0b;transition:transform .2s ease,box-shadow .2s ease}
+.quick-card:nth-child(3n+1){grid-column:span 5;background:linear-gradient(145deg,#fffaf0,#eee6d6)}
+.quick-card:nth-child(3n+2){grid-column:span 3;background:linear-gradient(145deg,#e8eee5,#fffaf1);transform:translateY(9px)}
+.quick-card:nth-child(3n){grid-column:span 4;background:linear-gradient(145deg,#1e3a30,#2c4b3d);color:#f4eddf}
+.quick-card:nth-child(3n) span{color:#d9ded4}
+.quick-card:hover{transform:translateY(-3px);box-shadow:0 17px 34px #24372a18}
+@media(max-width:760px){.quick-links{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card,.quick-card:nth-child(3n+1),.quick-card:nth-child(3n+2),.quick-card:nth-child(3n){grid-column:span 1;transform:none;min-height:128px;padding:15px}.quick-card:last-child{grid-column:1/-1}}
