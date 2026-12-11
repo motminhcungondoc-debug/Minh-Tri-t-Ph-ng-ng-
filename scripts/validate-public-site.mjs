@@ -115,5 +115,5 @@ await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, required data, scalable icon and A/B/C design review.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
-console.log('PASS: public pages contain no displayed prices, no payment flow, and no mandatory remote font dependency.');
+console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
 console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
