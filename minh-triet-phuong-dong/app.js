@@ -18,8 +18,7 @@ const services=[
  ['Nghi lễ & sớ sách','Chọn truyền thống, văn bản, vùng miền, mức độ biên khảo và yêu cầu thực tế.']
 ];
 
-const services=[['Phong thủy','500.000–2.000.000đ; thông thường từ 1.000.000đ; chuyên sâu/khảo sát 2.000.000–5.000.000đ.'],['Tử vi','500.000–2 triệu.'],['Bát tự','500.000–2 triệu.'],['Thần số học','500.000–2 triệu.'],['Phật số học','500.000–2 triệu.'],['Duyên khởi số học','500.000–2 triệu.'],['Sinh trắc học dấu vân tay','500.000–2 triệu; có giới hạn khoa học và yêu cầu bảo vệ dữ liệu.'],['Khoa cúng trực tiếp','Từ 1 triệu; đi lại, lễ vật, nhân sự và địa điểm tính riêng.']];
-const $=s=>document.querySelector(s);
+
 $('#modules').innerHTML=modules.map(m=>`<article class="module-card"><div class="module-icon">${m[0]}</div><div><h3>${m[1]}</h3><p>${m[2]}</p></div></article>`).join('');
 $('#rituals').innerHTML=rituals.map((r,i)=>`<article class="content-card"><span class="pill ${r.level.includes('MIỄN PHÍ')?'green':'amber'}">${r.level}</span><h4>${r.name}</h4><p>${r.desc}</p><div class="preview">${r.preview}</div>${i<2?'<span class="tiny muted">Nội dung xem trước</span>':'<button class="btn outline" data-locked="'+r.name+'">Xem quyền truy cập</button>'}</article>`).join('');
 $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
