@@ -110,6 +110,20 @@ h1,h2,h3,h4,.brand b,.brand strong{font-family:Georgia,"Times New Roman",serif!i
 .han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.welcome-mark{font-family:var(--han-font)!important;letter-spacing:normal}
 .module-detail-link{display:inline-flex;margin-top:12px;padding:8px 12px;border:1px solid #b28a4e;background:#fffdf6;color:#244b39;text-decoration:none;font-size:12px;font-weight:700}
 .module-detail-link:hover{background:#e8efe8}
+
+:root{--font-ui:Arial,"Segoe UI",Tahoma,sans-serif;--font-title:Georgia,"Times New Roman",serif}
+body{font-family:var(--font-ui)!important;line-height:1.65}
+h1,h2,h3,h4,.brand,.sectionhead h2{font-family:var(--font-title)!important;letter-spacing:normal}
+.card,.question,.notice,.course,.source,.step{border-radius:15px!important;box-shadow:0 8px 24px rgba(43,57,45,.065)}
+.card{background:linear-gradient(145deg,#fbf8f0,#f0f2e9)!important}
+.card:nth-child(3n+2){background:linear-gradient(145deg,#eaf0e7,#fbfaf4)!important}
+.card:nth-child(3n){background:linear-gradient(145deg,#f1e9dc,#fcfaf5)!important}
+.hero{border-radius:0 0 20px 20px;background-image:linear-gradient(110deg,rgba(20,38,32,.94),rgba(38,73,59,.78)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg")!important;background-position:center,right center;background-size:cover,340px auto;background-repeat:no-repeat}
+.sectionhead{margin-bottom:18px}
+button,a{transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:2px}
+@media(max-width:700px){.card{padding:16px!important}.hero{padding:28px 18px!important}}
+
 </style>
 </head>
 <body><div class="shell">
