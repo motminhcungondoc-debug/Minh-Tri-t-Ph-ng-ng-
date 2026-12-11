@@ -47,7 +47,12 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
-assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
+const pricePattern = /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu;
+const landingPriceMatch = landing.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/);
+assert.ok(landingPriceMatch, 'public landing must contain the owner-approved pricing section');
+assert.equal((landingPriceMatch[0].match(/class="price-card"/g)||[]).length,8,'public landing must show the same eight approved pricing categories');
+assert.doesNotMatch(landing.replace(landingPriceMatch[0], ''), pricePattern, 'landing prices may appear only in the approved pricing section');
+assert.ok(landing.includes('data-i18n="priceK"') && landing.includes('data-i18n="langLabel"'), 'pricing link and language label must be translated');
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
@@ -60,7 +65,9 @@ assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="bang-gia"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
 assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#bang-gia"'), 'left vertical navigation must include the pricing destination');
 assert.equal((app.match(/class="price-card"/g)||[]).length,8,'the agreed eight pricing cards must be restored in the app');
-for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','2.000.000–5.000.000đ','Trao đổi trước','Chưa niêm yết']) assert.ok(app.includes(amount),'missing agreed price or quote label: '+amount);
+for (const amount of ['200.000đ','1.990.000đ','1.000.000–2.000.000đ','2.000.000–5.000.000đ','500.000–2.000.000đ','Từ 1.000.000đ','Báo giá riêng / chưa niêm yết','0988 559 9920']) assert.ok(app.includes(amount),'missing owner-approved price or contact: '+amount);
+assert.doesNotMatch(app.replace(/<section\\b[^>]*id="bang-gia"[\\s\\S]*?<\\/section>/u,''),pricePattern,'app prices may appear only inside the approved pricing section');
+for (const amount of ['200.000đ','1.990.000đ','1.000.000–2.000.000đ','2.000.000–5.000.000đ','500.000–2.000.000đ','Từ 1.000.000đ']) assert.ok(landingPriceMatch[0].includes(amount),'landing is missing approved price '+amount);
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
 assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
@@ -77,10 +84,10 @@ assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.g
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
 assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
+for (const html of [research, design, thoMai, researchCenter]) assert.doesNotMatch(html, pricePattern, 'research and design pages must not display service prices');
 for (const html of [landing, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/iu, 'public pages must not require remote Google Fonts');
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng|pexels\\.com/i, 'unapproved Pexels photo source must not remain');
-  assert.doesNotMatch(html, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public pages must not display prices');
 }
 for (const css of [appCss, landingCss]) {
   assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com|pexels\.com/iu, 'public CSS must not depend on remote Google Fonts or Pexels');
@@ -115,5 +122,5 @@ await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, required data, scalable icon and A/B/C design review.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
-console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
+console.log('PASS: owner-approved prices appear only in the app and landing pricing sections; research pages remain non-commercial; no payment flow or mandatory remote font dependency is enabled.');
 console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
