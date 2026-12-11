@@ -533,6 +533,15 @@
       "use": "Thiết kế precache, runtime cache, cập nhật dữ liệu offline và chiến lược lưu tài nguyên.",
       "access_status": "public_technical_documentation",
       "rights_note": "Áp dụng nguyên tắc cache có phiên bản, tránh cache nhầm dữ liệu cá nhân; kiểm thử offline trên thiết bị thật."
+    },
+    {
+      "id": "SRC-HANAZONO-LICENSE-001",
+      "name": "GlyphWiki / Hanazono — HanaMin font license and font files",
+      "url": "https://glyphwiki.org/hanazono/",
+      "type": "open_font_license_and_glyph_coverage",
+      "use": "Kiểm tra giấy phép gốc và coverage cho HanaMinA/HanaMinB đang được PWA sử dụng; giữ đúng license file cùng font subset.",
+      "access_status": "dual_license_hanazono_font_license_or_sil_ofl_1_1_verify_distributed_notice",
+      "rights_note": "Các bản HanaMin 2017 được công bố theo Hanazono Font License và SIL OFL 1.1; khi phát hành phải giữ LICENSE/notice và Reserved Font Names theo OFL nếu dùng nhánh OFL."
     }
   ]
 }
