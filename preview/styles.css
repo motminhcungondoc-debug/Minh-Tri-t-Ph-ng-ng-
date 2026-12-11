@@ -44,3 +44,44 @@
 .filter-chip.active{background:#203b32;border-color:#203b32;color:#f7f1e3}
 .library-result{font-size:10px;color:#8b826e;margin:12px 0}
 .library-empty{grid-column:1/-1;padding:30px;background:#f4f0e6;color:#786f5d;font-size:13px}
+
+/* Editorial A+B+C: tạp chí tri thức, thư viện di sản và sắc thái điện ảnh */
+:root{--phat-ink:#172c27;--phat-paper:#f2ecdf;--phat-gold:#b18a52;--phat-red:#7b3027}
+.top{background:rgba(244,240,230,.94);border-bottom-color:#d8cdb8}
+.brand .seal{font-family:"Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku","Hiragino Mincho ProN",serif;font-size:25px;font-weight:400}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 8%,#d8dfd3 0,transparent 48%),linear-gradient(155deg,#ede6d7 0%,#f7f3e9 48%,#e7e4d7 100%)}
+.hero:before{content:"山水";position:absolute;right:4vw;top:18px;font:clamp(90px,17vw,210px)/1 "Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku",serif;color:#29443a;opacity:.055;writing-mode:vertical-rl;pointer-events:none}
+.hero h1{font-family:"Iowan Old Style",Baskerville,Georgia,serif;letter-spacing:-.035em}
+.hero h1 em{font-style:italic;color:#7b3027}
+.section-head h2,.method h2,.principles h2,.member-panel h2{font-family:"Iowan Old Style",Baskerville,Georgia,serif}
+.card,.book-card{border-color:#d9d0bf}
+.card.featured{background:linear-gradient(145deg,#1b332c,#263d34 58%,#4b4537);color:#f7f0e2}
+.card.featured p,.card.featured a{color:#e4d9c5}
+.card .symbol,.book-symbol{font-family:"Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku","Hiragino Mincho ProN",serif}
+.phat-feature{position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,8vw,112px) max(7vw,calc((100% - 1100px)/2));background:radial-gradient(ellipse at 82% 12%,#5d6956 0,transparent 34%),linear-gradient(125deg,#142a25 0%,#203b32 56%,#312e27 100%);color:#f3eddf}
+.phat-feature:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.13;background:repeating-linear-gradient(135deg,transparent 0 34px,#d8c69e 35px,transparent 36px 72px);mask-image:linear-gradient(90deg,transparent,#000)}
+.phat-heading{max-width:790px;position:relative}
+.phat-calligraphy{font:clamp(72px,12vw,144px)/.95 "Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku","Hiragino Mincho ProN",serif;color:#d6bd8b;letter-spacing:.08em;text-shadow:0 8px 32px #0005;margin:26px 0 8px}
+.phat-kicker{font-size:11px;letter-spacing:.32em;color:#d4b77c;margin:0 0 12px}
+.phat-heading h2{font:500 clamp(34px,5vw,62px)/1.13 "Iowan Old Style",Baskerville,Georgia,serif;letter-spacing:-.025em;margin:0 0 20px}
+.phat-heading h2 em{font-weight:400;color:#d5b77a}
+.phat-intro{max-width:650px;color:#d6d9cd;font-size:15px;line-height:1.9;margin-bottom:26px}
+.phat-feature .primary{background:#d7bd88;color:#1c3028;border-color:#d7bd88}
+.phat-side{position:absolute;right:max(7vw,calc((100% - 1100px)/2));top:110px;text-align:center;opacity:.78}
+.phat-seal{width:118px;height:118px;border:1px solid #c6a56e;outline:1px solid #c6a56e;outline-offset:7px;display:grid;place-content:center;font:48px/.95 "Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku",serif;color:#d7bd88;transform:rotate(5deg)}
+.phat-seal span{font:10px system-ui;letter-spacing:.3em;margin-top:7px}
+.phat-side-note{font:24px "Kaiti SC","STKaiti","KaiTi","DFKai-SB","Yuji Syuku",serif;letter-spacing:.35em;color:#d7bd88;margin:28px 0 5px}
+.phat-caption{font-size:9px;letter-spacing:.2em;color:#c3c0ae}
+.phat-details{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:72px;border-top:1px solid #b7a67c66;border-bottom:1px solid #b7a67c66}
+.phat-details article{padding:24px 24px 28px 0}
+.phat-details article+article{padding-left:24px;border-left:1px solid #b7a67c55}
+.phat-details span,.phat-principle>span{font-size:9px;letter-spacing:.22em;color:#d2b77f}
+.phat-details h3{font:500 22px Georgia,serif;margin:12px 0 8px;color:#f4ecdb}
+.phat-details p{font-size:12px;line-height:1.8;color:#c9d0c4;margin:0}
+.phat-principle{display:grid;grid-template-columns:170px 1fr;gap:22px;align-items:start;padding-top:26px}
+.phat-principle p{font:italic 21px/1.55 Georgia,serif;color:#e4d3ae;margin:0;max-width:720px}
+.reader-shell{background:#eee7d8;border-color:#b89d6d}
+.reader-page{background:linear-gradient(90deg,#e2d8c3 0,#f7f0e1 5%,#fffaf0 52%,#f0e7d5 100%)}
+.reader-page h2{font-family:"Iowan Old Style",Baskerville,Georgia,serif}
+.reader-page p{font-family:"Iowan Old Style",Baskerville,Georgia,serif}
+@media(max-width:760px){.phat-feature{padding:70px 7vw}.phat-side{position:relative;top:auto;right:auto;display:flex;align-items:center;gap:18px;margin:45px 0 0}.phat-seal{width:74px;height:74px;font-size:30px}.phat-side-note{margin:0;font-size:18px}.phat-caption{display:none}.phat-details{grid-template-columns:1fr;margin-top:48px}.phat-details article,.phat-details article+article{padding:20px 0;border-left:0;border-bottom:1px solid #b7a67c55}.phat-principle{grid-template-columns:1fr;gap:8px}.phat-principle p{font-size:18px}.top nav{display:none}}

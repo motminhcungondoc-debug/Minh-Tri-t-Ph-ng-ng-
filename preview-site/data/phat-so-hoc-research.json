@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "id": "MTPD-PSH-001",
+  "title": "Phật Số Học",
+  "version": "0.1.0",
+  "status": "research_draft_not_approved_for_algorithmic_use",
+  "origin": {
+    "project": "Minh Triết Phương Đông",
+    "founder_role": "Nhà sáng lập Minh Triết Phương Đông",
+    "credit": "Người tìm ra hướng tiếp cận Phật Số Học, khởi xướng, định hướng và hệ thống hóa phương pháp trong khuôn khổ dự án.",
+    "personal_name": "pending_direct_confirmation",
+    "biography": "pending_direct_confirmation"
+  },
+  "position": "Phương pháp nghiên cứu và chiêm nghiệm liên ngành do dự án định nghĩa; không phải một môn số học kinh điển đã được Phật giáo xác lập.",
+  "integration_scope": [
+    "Phật học và lịch sử tư tưởng",
+    "Văn bản học và ngữ văn học",
+    "Biểu tượng số truyền thống",
+    "Toán học và logic",
+    "Khoa học dữ liệu",
+    "Tâm lý học và khoa học hành vi",
+    "Khoa học xã hội và nhân văn",
+    "Triết học, đạo đức và thực hành tâm linh"
+  ],
+  "chapters": [
+    {
+      "number": "01",
+      "title": "Tuyên ngôn và định vị",
+      "summary": "Phương pháp hiện đại do Minh Triết khởi xướng; tích hợp liên ngành nhưng không đánh đồng khoa học với niềm tin.",
+      "content": "Phật Số Học là phương pháp nghiên cứu và chiêm nghiệm hiện đại do Minh Triết Phương Đông khởi xướng và phát triển. Mục tiêu là kết nối tri thức Phật học, biểu tượng số truyền thống, toán học, khoa học dữ liệu, tâm lý học, khoa học hành vi, triết học và khoa học xã hội. Đây là chương trình tích hợp liên ngành, không phải tuyên bố mọi ngành đã được hợp nhất hoặc mọi diễn giải tâm linh đã được khoa học chứng minh."
+    },
+    {
+      "number": "02",
+      "title": "Người sáng lập và nguồn gốc",
+      "summary": "Ghi nhận nhà sáng lập là người tìm ra hướng tiếp cận, khởi xướng và hệ thống hóa Phật Số Học.",
+      "content": "Nhà sáng lập Minh Triết Phương Đông là người tìm ra hướng tiếp cận Phật Số Học, đồng thời khởi xướng, định hướng và hệ thống hóa phương pháp này trong khuôn khổ dự án. Phương pháp cần có lịch sử phiên bản, định nghĩa, nguồn, quy tắc và cơ chế phản biện. Không tự nhận đây là môn số học cổ do Đức Phật truyền dạy, cũng không tuyên bố độc quyền phát hiện mọi hình thức tư duy số trong Phật giáo. Tên cá nhân và tiểu sử chính thức chỉ công bố sau khi nhà sáng lập xác nhận."
+    },
+    {
+      "number": "03",
+      "title": "Cấu trúc số trong Phật học",
+      "summary": "Tứ diệu đế, Ngũ uẩn, Lục xứ, Thất giác chi, Bát chánh đạo và Thập nhị nhân duyên.",
+      "content": "Tứ diệu đế (4): khổ, tập, diệt, đạo. Ngũ uẩn (5): sắc, thọ, tưởng, hành, thức. Lục xứ (6): sáu căn và phạm vi tiếp xúc. Thất giác chi (7): bảy yếu tố giác ngộ. Bát chánh đạo (8): tám phương diện tu tập. Thập nhị nhân duyên (12): các chi duyên khởi trong một số trình bày kinh điển. Những nhóm số này thường giúp tổ chức, ghi nhớ, giảng dạy và phân tích giáo pháp; không mặc định là mật mã vận mệnh."
+    },
+    {
+      "number": "04",
+      "title": "Tám lớp liên ngành",
+      "summary": "Văn bản học, Phật học, biểu tượng số, toán học, dữ liệu, tâm lý, nhân văn và đạo đức.",
+      "content": "1. Văn bản học: Pāli, Sanskrit, Hán văn, Hán–Việt, bản dịch và dị bản. 2. Phật học và triết học: khái niệm, lập luận, mục đích tu tập. 3. Biểu tượng số: từng trường phái và nguồn riêng. 4. Toán học: biến, miền giá trị, công thức, ngoại lệ. 5. Khoa học dữ liệu: provenance, phiên bản, kiểm thử và tái lập. 6. Tâm lý học: cảm xúc, nhận thức, thói quen và hành vi; thang đo phải được xác thực. 7. Khoa học xã hội: văn hóa, gia đình, lịch sử và môi trường. 8. Đạo đức và thực hành: tự soi chiếu và hành động có trách nhiệm."
+    },
+    {
+      "number": "05",
+      "title": "Quy trình luận giải",
+      "summary": "Câu hỏi → dữ liệu → phép tính → nguồn → bằng chứng → phản tư → hành động.",
+      "content": "Xác định câu hỏi; công bố dữ liệu đầu vào và mục đích; tính toán có thể tái lập; đối chiếu nguồn; đặt cạnh nghiên cứu khoa học đúng phạm vi; dùng câu hỏi trung tính để người dùng tự phản tỉnh; tổng hợp điểm tương hợp, khác biệt, điều chưa biết và hành động nhỏ. Người dùng có quyền bỏ qua dữ liệu nhạy cảm và tự quyết định."
+    },
+    {
+      "number": "06",
+      "title": "Ví dụ tự quán",
+      "summary": "Dùng Tứ diệu đế, Bát chánh đạo và Ngũ uẩn như lăng kính suy ngẫm, không phải công cụ chẩn đoán.",
+      "content": "Tứ diệu đế gợi bốn câu hỏi: khó khăn là gì; điều kiện nào duy trì nó; điều gì có thể thay đổi; bước thực hành nào khả thi? Bát chánh đạo có thể là khung tự rà soát nhận thức, ý định, lời nói, hành động, sinh kế, nỗ lực, chú tâm và định tâm. Ngũ uẩn gợi quan sát thân thể, cảm thọ, nhận diện, phản ứng/tạo tác và nhận biết. Đây là lăng kính Phật học để tự quán, không phải phép tính số mệnh, chẩn đoán hay thang đo tâm lý."
+    },
+    {
+      "number": "07",
+      "title": "Công thức và kiểm chứng",
+      "summary": "Chưa tự bịa công thức; phải có đặc tả, ví dụ tính tay, test chuẩn và phản biện.",
+      "content": "Trước khi lập engine cần chốt đầu vào, định nghĩa biến, quy tắc chuẩn hóa, phép biến đổi, ngoại lệ, ví dụ tính tay, test chuẩn, test biên, test hồi quy, phân tích độ nhạy và người phê duyệt. Mọi ánh xạ số–biểu tượng phải có nguồn hoặc được đánh dấu là giả thuyết sáng tạo. Phép tính tái lập được không đồng nghĩa diễn giải đã đúng về mặt khoa học."
+    },
+    {
+      "number": "08",
+      "title": "Ranh giới khoa học và đạo đức",
+      "summary": "Không định mệnh hóa, không hù dọa, không gán bệnh lý hoặc dự báo chắc chắn.",
+      "content": "Không tuyên bố dự báo chính xác sức khỏe, tình duyên, tài chính hay tương lai; không dọa nghiệp hoặc tai họa; không suy ra trí tuệ, bệnh lý, đạo đức hay năng lực từ ngày sinh, tên gọi, dấu vân tay hoặc một con số. Không thay thế bác sĩ, chuyên gia tâm lý, luật sư hoặc chuyên gia tài chính. Không dùng cơ học lượng tử, DNA, năng lượng hay thần kinh học như từ ngữ trang trí nếu không có chứng cứ phù hợp."
+    },
+    {
+      "number": "09",
+      "title": "Lộ trình nghiên cứu",
+      "summary": "Khảo cứu nguồn → định nghĩa → đặc tả → phản biện → thử nghiệm giới hạn → phát hành có điều kiện.",
+      "content": "Giai đoạn I: khảo cứu nguồn, văn bản, bản dịch và quyền. Giai đoạn II: nhà sáng lập chốt mục tiêu, khái niệm, phần kế thừa và phần sáng tạo. Giai đoạn III: đặc tả biến, công thức, ví dụ và test. Giai đoạn IV: phản biện chuyên môn đúng lĩnh vực. Giai đoạn V: thử nghiệm giới hạn với người trưởng thành tự nguyện, đánh giá khả năng hiểu và tác dụng ngoài ý muốn. Giai đoạn VI: chỉ phát hành khi nguồn, quyền, công thức, kiểm thử, review độc lập và chính sách dữ liệu đã đạt."
+    }
+  ],
+  "references": [
+    {
+      "title": "Two Systems of Numerical Notation in Pali Buddhism",
+      "author": "Javier Schnake",
+      "year": "2024",
+      "url": "https://palitextsociety.org/wp-content/uploads/2024/12/JPTS-Vol-35-Schnake.pdf",
+      "note": "Nghiên cứu về cách dùng danh mục số và hệ ghi số trong truyền thống Pāli."
+    },
+    {
+      "title": "Lists as Dynamic Devices in Early Buddhist Doctrine and Textual Tradition",
+      "author": "Bart Dessein",
+      "year": "2013",
+      "url": "https://backoffice.biblio.ugent.be/download/4167963/6804221",
+      "note": "Nghiên cứu chức năng của danh mục số trong giáo lý và truyền thống văn bản Phật giáo."
+    },
+    {
+      "title": "Paṭiccasamuppādasutta — SN 12.1",
+      "author": "Bhikkhu Bodhi / SuttaCentral",
+      "year": "",
+      "url": "https://suttacentral.net/sn12.1/en/bodhi",
+      "note": "Nguồn văn bản về duyên khởi."
+    },
+    {
+      "title": "Dhammacakkappavattanasutta — SN 56.11",
+      "author": "Bhikkhu Bodhi / SuttaCentral",
+      "year": "",
+      "url": "https://suttacentral.net/sn56.11/en/bodhi",
+      "note": "Nguồn văn bản về Tứ diệu đế và Bát chánh đạo."
+    },
+    {
+      "title": "Mind in Indian Buddhist Philosophy",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "year": "",
+      "url": "https://plato.stanford.edu/archives/sum2019/entries/mind-indian-buddhism/",
+      "note": "Tổng quan học thuật về duyên khởi và Ngũ uẩn."
+    },
+    {
+      "title": "Guidelines for Psychological Assessment and Evaluation",
+      "author": "American Psychological Association",
+      "year": "2020",
+      "url": "https://www.apa.org/about/policy/guidelines-psychological-assessment-evaluation.pdf",
+      "note": "Nguyên tắc bằng chứng độ giá trị, độ tin cậy và giới hạn diễn giải thang đo."
+    }
+  ],
+  "editorial_limits": [
+    "Đây là phương pháp do dự án định nghĩa, không phải giáo lý kinh điển đã được Phật giáo xác lập.",
+    "Không có công thức chính thức được duyệt ở phiên bản 0.1.",
+    "Tên riêng và tiểu sử nhà sáng lập chờ xác nhận.",
+    "Không gọi bảng hỏi tự soạn là thang đo tâm lý chuẩn hóa.",
+    "Mọi nguồn, bản dịch và nội dung có bản quyền phải được rà soát quyền sử dụng."
+  ]
+}

@@ -8,9 +8,10 @@
       "stage": "data_driven_overview",
       "data_sources": [
         "./data/knowledge-domains.json",
-        "./data/source-register.json"
+        "./data/source-register.json",
+        "./data/phat-so-hoc-research.json"
       ],
-      "ready_message": "Đã nạp danh mục 27 lĩnh vực và 30 nguồn tham khảo. Đây là dữ liệu nền, không phải toàn bộ nội dung đã biên soạn."
+      "ready_message": "Đã nạp danh mục tri thức, nguồn tham khảo và biên khảo Phật Số Học 0.1. Đây là nghiên cứu nền tảng; công thức và engine chưa được duyệt."
     },
     {
       "id": "understand",
