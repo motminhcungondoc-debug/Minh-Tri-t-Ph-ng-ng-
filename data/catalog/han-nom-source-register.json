@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "register_id": "HM-HN-SOURCE-REGISTER-2026-12-11",
+  "accessed_date": "2026-12-11",
+  "policy": "Nguồn là đầu mối tra cứu, không phải giấy phép tái phân phối. Ghi riêng nguồn sơ cấp, thứ cấp, dữ liệu tham chiếu và điều kiện quyền. Không tạo toàn văn, bản scan, phiên âm, Pinyin, dịch hoặc giáo trình nếu chưa có bản chứng và người hiệu đính.",
+  "sources": [
+    {
+      "id": "SRC-NLV-HANNOM-001",
+      "name": "Thư viện Quốc gia Việt Nam — Kho tàng thư tịch Hán Nôm",
+      "type": "primary_catalogue_and_digitized_facsimiles",
+      "url": "https://hannom.nlv.gov.vn/",
+      "supports": [
+        "tra cứu hồ sơ thư mục",
+        "xem ảnh số hóa của từng tài liệu khi có"
+      ],
+      "does_not_prove": [
+        "quyền tái phân phối ảnh",
+        "đủ toàn bộ các truyền bản Tạp Tiếu/Thủy Lục"
+      ],
+      "observed_catalogue_count": "1,907 tài liệu; 133,495 trang hiển thị tại thời điểm tra cứu",
+      "rights": "Kiểm tra điều khoản và quyền từng bản ghi/ảnh trước khi lưu hoặc công bố."
+    },
+    {
+      "id": "SRC-DVN-HANNOM-001",
+      "name": "Digitizing Việt Nam — Hán-Nôm Research Hub",
+      "type": "digital_research_platform",
+      "url": "https://www.digitizingvietnam.com/vi/research/han-nom",
+      "supports": [
+        "tìm kiếm corpus",
+        "ảnh trang cùng OCR",
+        "từ điển và công cụ nghiên cứu",
+        "đầu mối MARKUS/IMMARKUS"
+      ],
+      "does_not_prove": [
+        "OCR là bản chép chuẩn",
+        "được tải lại toàn bộ ảnh hoặc corpus"
+      ],
+      "rights": "Dùng như cổng khám phá; kiểm tra điều khoản và giấy phép ở từng tài nguyên."
+    },
+    {
+      "id": "SRC-DVN-CORPUS-001",
+      "name": "Digitizing Việt Nam — Hán-Nôm Corpus Search",
+      "type": "corpus_search",
+      "url": "https://www.digitizingvietnam.com/vi/research/han-nom/search-database",
+      "supports": [
+        "tìm theo tiêu đề và toàn văn trong corpus đang có"
+      ],
+      "does_not_prove": [
+        "corpus bao phủ toàn bộ thư tịch Hán Nôm"
+      ],
+      "rights": "Tra cứu và dẫn liên kết; không sao chép hàng loạt."
+    },
+    {
+      "id": "SRC-VNPF-DIGITIZATION-001",
+      "name": "Vietnamese Nôm Preservation Foundation — Project Overview",
+      "type": "digitization_project_documentation",
+      "url": "https://www.nomfoundation.org/nom-project/Digital-Library-of-Han-Nom/Project-Overview?uiLang=en",
+      "supports": [
+        "bối cảnh hợp tác số hóa với Thư viện Quốc gia",
+        "mô tả quy mô mục tiêu bộ sưu tập đặc biệt hơn 4.000 văn bản"
+      ],
+      "does_not_prove": [
+        "số lượng tài liệu đang truy cập được hiện nay",
+        "quyền dùng thương mại cho mọi bản số hóa"
+      ],
+      "rights": "Ghi nhận dự án và nguồn gốc số hóa; hỏi đơn vị lưu trữ trước khi tái sử dụng."
+    },
+    {
+      "id": "SRC-HQ-TAP-TIEU-001",
+      "name": "Thích Không Hạnh — Các truyền bản Tạp tiếu chư khoa",
+      "type": "secondary_scholarly_study",
+      "url": "https://thuvienhuequang.vn/blogs/bai-viet/cac-truyen-ban-tap-tieu-chu-khoa",
+      "supports": [
+        "Liễu Chàng 1848: 5 tập, 37 khoa, 380 trang",
+        "Yên Viên 1858: 7 tập, 444 trang, 56 khoa",
+        "Xuân Lôi 1892: 5 tập, 57 khoa",
+        "bảng kê đối chiếu tên khoa theo tập/quyển"
+      ],
+      "does_not_prove": [
+        "đọc ngoại giao từng trang của mọi bản",
+        "mọi suy luận về quan hệ truyền bản là kết luận cuối cùng"
+      ],
+      "rights": "Dẫn nguồn và ghi rõ đây là khảo cứu thứ cấp; kiểm bản ảnh trước khi chốt dị bản."
+    },
+    {
+      "id": "SRC-UNICODE-UNIHAN-001",
+      "name": "Unicode Standard Annex #38 — Unihan Database",
+      "type": "character_reference_data",
+      "url": "https://www.unicode.org/reports/tr38/",
+      "supports": [
+        "thuộc tính chữ Hán",
+        "các trường âm đọc Mandarin và Sino-Vietnamese cùng hệ đọc khác"
+      ],
+      "does_not_prove": [
+        "âm đọc chính xác của mọi chữ trong mọi văn cảnh",
+        "Pinyin cho chữ Nôm"
+      ],
+      "rights": "Tuân thủ điều khoản dữ liệu Unicode và ghi phiên bản."
+    },
+    {
+      "id": "SRC-SI-CALLIGRAPHY-001",
+      "name": "Smithsonian — Chinese Calligraphy search",
+      "type": "museum_object_discovery",
+      "url": "https://www.si.edu/es/search/images?edan_fq%5B0%5D=culture%3A%22Chinese%22&edan_fq%5B1%5D=object_type%3A%22Calligraphy+%28visual+works%29%22",
+      "supports": [
+        "tìm hiện vật thư pháp chữ Hán theo thể Khải/Chân, Lệ, Triện, Thảo, Hành"
+      ],
+      "does_not_prove": [
+        "đây là thư pháp Việt Nam",
+        "mọi ảnh trong kết quả đều CC0"
+      ],
+      "rights": "Chỉ lấy từng hiện vật có trường Free to Use/CC0 và giữ attribution/metadata theo Smithsonian."
+    },
+    {
+      "id": "SRC-COMMONS-VN-RIGHTS-001",
+      "name": "Wikimedia Commons — Copyright rules by territory: Vietnam",
+      "type": "rights_reference",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Vietnam/en",
+      "supports": [
+        "đầu mối tham khảo thời hạn bảo hộ tại Việt Nam và yêu cầu quyền khi đăng Commons"
+      ],
+      "does_not_prove": [
+        "tình trạng quyền của một ảnh cụ thể",
+        "tư vấn pháp lý cuối cùng"
+      ],
+      "rights": "Kiểm tra luật hiện hành và từng bản chụp; không dùng nhãn public domain nếu chưa đủ chứng cứ."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "UNR-FULLTEXT",
+      "item": "Toàn văn Hán văn từng khoa",
+      "status": "NOT_VERIFIED",
+      "next": "Chọn từng tác phẩm và bản chứng; chụp/đối chiếu đủ tờ, mặt, dòng; lập bản chép ngoại giao."
+    },
+    {
+      "id": "UNR-SCANS",
+      "item": "Scan từng trang của ba truyền bản",
+      "status": "PARTIAL_DISCOVERY",
+      "next": "Lập manifest từng tập/quyển/trang, ghi URL ổn định, quyền, thiếu/trùng trang."
+    },
+    {
+      "id": "UNR-HANVIET",
+      "item": "Phiên âm Hán–Việt",
+      "status": "NOT_EDITED",
+      "next": "Lập lớp âm đọc độc lập theo từng câu, ghi nguồn từ điển và dị đọc."
+    },
+    {
+      "id": "UNR-PINYIN",
+      "item": "Pinyin Quan thoại",
+      "status": "NOT_COMPLETE",
+      "next": "Chỉ gán cho chữ Hán phù hợp; ghi nhiều âm và ngữ cảnh; không áp dụng cho chữ Nôm."
+    },
+    {
+      "id": "UNR-TRANSLATION",
+      "item": "Dịch nghĩa và chú giải",
+      "status": "NOT_FULL_TRANSLATION",
+      "next": "Tách dịch sát/dịch nghĩa/chú giải; ghi người dịch và hiệu đính."
+    },
+    {
+      "id": "UNR-VARIANTS",
+      "item": "Đối chiếu dị bản",
+      "status": "SECONDARY_STUDY_ONLY",
+      "next": "Đối chiếu theo trang/dòng với ảnh từng bản, giữ nguyên từng truyền bản."
+    },
+    {
+      "id": "UNR-CALLIGRAPHY",
+      "item": "Ảnh thư pháp chân/hành/thảo/lệ/triện",
+      "status": "NO_VERIFIED_VIETNAMESE_SET",
+      "next": "Tuyển hiện vật Việt Nam hoặc ghi rõ hiện vật tham khảo Trung Hoa; xác minh tác giả, niên đại, nguồn và quyền từng ảnh."
+    },
+    {
+      "id": "UNR-COURSE",
+      "item": "Giáo trình đại đàn",
+      "status": "NOT_COMPLETE",
+      "next": "Chỉ soạn sau khi xác định nghi quỹ, truyền thống, chuyên gia chịu trách nhiệm và giới hạn thực hành."
+    },
+    {
+      "id": "UNR-TEACHER",
+      "item": "Người truyền dạy và lịch học",
+      "status": "NOT_IDENTIFIED",
+      "next": "Chưa có người dạy/lịch được xác nhận; không tự tạo hồ sơ hoặc mở đăng ký."
+    },
+    {
+      "id": "UNR-MEMBERSHIP",
+      "item": "Thanh toán và thành viên",
+      "status": "CLOSED",
+      "next": "Không mở trong bản công khai hiện tại; cần phê duyệt riêng về dữ liệu, quyền lợi, bảo mật và chi phí."
+    }
+  ]
+}
