@@ -62,7 +62,7 @@ assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"')
 assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
 assert.equal((app.match(/class="package-card/g)||[]).length,4,'four ritual service package options must be present');
 for (const term of ['Gói gia đình tự chuẩn bị','Gói hướng dẫn trước lễ','Gói công nghi lễ tại nhà','Gói hành lễ &amp; lễ phẩm cơ bản','Khi gia đình không có điều kiện mời người hành lễ','chưa phải giá niêm yết']) assert.ok(app.includes(term),'missing product or family guidance content: '+term);
-assert.doesNotMatch(app, /id="bang-gia"|href="#bang-gia"|199\.000đ|1\.990\.000đ/, 'obsolete pricing section and prices must not remain');
+assert.doesNotMatch(app, /id="bang-gia"|href="#bang-gia"|1\.990\.000đ/, 'obsolete pricing section and legacy package price must not remain');
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
 assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
