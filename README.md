@@ -2,8 +2,12 @@
 
 Nền tảng tri thức phương Đông theo hướng dữ liệu có nguồn gốc, phiên bản, quyền sử dụng và khả năng sao lưu/di chuyển.
 
-## Xem giao diện mẫu
-Mở [preview/index.html](preview/index.html) để xem mã giao diện. GitHub không chạy HTML như hosting; tải ZIP về, giải nén và mở file này bằng trình duyệt. Hướng dẫn: [docs/PREVIEW_AND_RELEASE_GUIDE.md](docs/PREVIEW_AND_RELEASE_GUIDE.md).
+## Các điểm vào giao diện
+- **Ứng dụng PWA chính:** [minh-triet-phuong-dong/](minh-triet-phuong-dong/) — giao diện ứng dụng nhẹ, đọc dữ liệu chuẩn trong `data/` và mã dùng chung trong `src/`.
+- **Thư viện nghiên cứu Hán Nôm:** [preview-site/](preview-site/) — PWA nghiên cứu riêng, có bộ từ điển mẫu và xưởng số hóa văn bản.
+- **Bản prototype giao diện:** [preview/index.html](preview/index.html) — bản minh họa UI tĩnh, không phải điểm vào dữ liệu của ứng dụng chính.
+
+GitHub không tự chạy HTML như hosting. Để chạy ứng dụng chính từ thư mục gốc, dùng `python -m http.server 8000` rồi mở `http://localhost:8000/minh-triet-phuong-dong/`. Hướng dẫn phát hành: [docs/PREVIEW_AND_RELEASE_GUIDE.md](docs/PREVIEW_AND_RELEASE_GUIDE.md).
 
 ## Tình trạng dự án
 - Giao diện preview tĩnh: đã có.
@@ -21,16 +25,23 @@ Mở [preview/index.html](preview/index.html) để xem mã giao diện. GitHub 
 - Không công khai website hay triển khai dịch vụ trước khi chủ dự án duyệt.
 
 ## Cấu trúc
-- `preview/`: giao diện xem trước tĩnh.
+- `minh-triet-phuong-dong/`: PWA chính, responsive, đọc `../data/` và `../src/`.
+- `preview-site/`: PWA thư viện nghiên cứu Hán Nôm độc lập.
+- `preview/`: prototype UI tĩnh.
+- `data/`: danh mục tri thức, nguồn, câu hỏi, schema và metadata văn bản.
+- `src/`: các engine và lõi xử lý dùng chung.
+- `tests/`: kiểm thử tự động cho engine.
+- `scripts/`: validator nội dung và PWA.
 - `docs/`: kiến trúc, quản trị nội dung, lộ trình và hướng dẫn.
-- `data/`: danh mục tri thức, nguồn và thuật toán.
 - `api/`: mã nguồn backend và migration nền tảng.
 - `admin/`: đặc tả quản trị.
 - `backups/`: quy trình sao lưu/phục hồi.
 
-## Bản xem trước
-Không yêu cầu Node.js. Trên máy tính có thể mở `preview/index.html` trực tiếp. Nếu muốn chạy máy chủ tĩnh từ thư mục gốc:
+## Chạy ứng dụng chính
+Không yêu cầu Node.js hoặc cài thư viện. Từ thư mục gốc repository:
 ```bash
 python -m http.server 8000
 ```
-Sau đó mở `http://localhost:8000/preview/`.
+Mở `http://localhost:8000/minh-triet-phuong-dong/`. Không mở `minh-triet-phuong-dong/index.html` bằng `file://`, vì trình duyệt có thể chặn các yêu cầu đọc JSON trong `data/`.
+
+Các đường dẫn khác khi chạy cùng máy chủ: `http://localhost:8000/preview-site/` (thư viện Hán Nôm) và `http://localhost:8000/preview/` (prototype UI).

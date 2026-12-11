@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minh-triet.local/schemas/classical-text-record.schema.json",
+  "title": "Minh Triết classical text and ritual edition record",
+  "description": "Editorial record for digitized Hán/Hán-Nôm texts. Preserve witness images and diplomatic transcription separately from normalized text and translations.",
+  "type": "object",
+  "required": ["record_id", "title", "script", "tradition_status", "witnesses", "transcription", "translation", "sources", "rights_status", "editorial_status"],
+  "properties": {
+    "record_id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "alternate_titles": { "type": "array", "items": { "type": "string" } },
+    "script": { "enum": ["han", "nom", "mixed", "vietnamese", "other"] },
+    "tradition": { "type": ["string", "null"] },
+    "tradition_status": { "enum": ["verified", "probable", "disputed", "unknown"] },
+    "region": { "type": ["string", "null"] },
+    "period": { "type": ["string", "null"] },
+    "witnesses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["witness_id", "repository_or_owner", "shelfmark_or_description", "rights_status"],
+        "properties": {
+          "witness_id": { "type": "string" },
+          "repository_or_owner": { "type": "string" },
+          "shelfmark_or_description": { "type": "string" },
+          "date_or_period": { "type": ["string", "null"] },
+          "image_uri": { "type": ["string", "null"], "format": "uri" },
+          "rights_status": { "enum": ["public_domain", "open_license", "permission_granted", "restricted", "unknown_do_not_republish"] },
+          "credit_line": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "transcription": {
+      "type": "object",
+      "required": ["diplomatic", "normalized"],
+      "properties": {
+        "diplomatic": { "type": ["string", "null"], "description": "Faithful transcription preserving original forms and lineation where possible." },
+        "normalized": { "type": ["string", "null"], "description": "Normalized reading; never overwrite diplomatic transcription." },
+        "normalization_notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "han_viet": { "type": ["string", "null"] },
+    "mandarin_pinyin": { "type": ["string", "null"], "description": "Only for applicable Hán text; do not invent for Nôm-only text." },
+    "translation": {
+      "type": "object",
+      "required": ["literal", "smooth"],
+      "properties": {
+        "literal": { "type": ["string", "null"] },
+        "smooth": { "type": ["string", "null"] },
+        "translator_notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "glossary": { "type": "array", "items": { "type": "object", "required": ["term", "explanation"], "properties": { "term": { "type": "string" }, "reading": { "type": ["string", "null"] }, "explanation": { "type": "string" }, "source_ids": { "type": "array", "items": { "type": "string" } } } } },
+    "variants": { "type": "array", "items": { "type": "object", "required": ["location", "readings"], "properties": { "location": { "type": "string" }, "readings": { "type": "array", "items": { "type": "string" } }, "evidence_note": { "type": ["string", "null"] } } } },
+    "sources": { "type": "array", "items": { "type": "object", "required": ["source_id", "citation"], "properties": { "source_id": { "type": "string" }, "citation": { "type": "string" }, "url": { "type": ["string", "null"], "format": "uri" }, "page_or_folio": { "type": ["string", "null"] }, "accessed_on": { "type": ["string", "null"], "format": "date" } } } },
+    "rights_status": { "enum": ["public_domain", "open_license", "permission_granted", "restricted", "unknown_do_not_republish"] },
+    "editorial_status": { "enum": ["unprocessed", "transcribed", "proofread", "translated", "peer_reviewed", "published"] },
+    "confidence_notes": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

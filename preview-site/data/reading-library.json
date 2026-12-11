@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "status": "curated_catalogue_shell_no_unlicensed_full_text",
+  "categories": [
+    {
+      "id": "letters",
+      "title": "Thư từ và những bức thư",
+      "description": "Thư triết lý, thư gửi bạn, thư gửi người trẻ; tác phẩm kiểu tuyển tập '99 bức thư' chỉ đưa vào khi xác định đúng tên, tác giả, ấn bản và quyền.",
+      "items": []
+    },
+    {
+      "id": "short-essays",
+      "title": "Đoản văn và tản văn",
+      "description": "Bài ngắn về đời sống, tình cảm, nhân sinh và văn hóa.",
+      "items": []
+    },
+    {
+      "id": "philosophy-life",
+      "title": "Triết lý đời sống",
+      "description": "Tác phẩm nhập môn, dễ đọc nhưng có nguồn và chú giải.",
+      "items": []
+    },
+    {
+      "id": "classics-adapted",
+      "title": "Cổ thư đọc nhẹ nhàng",
+      "description": "Tuyển đoạn cổ thư có bản quyền phù hợp; phân biệt trích đoạn, tóm lược và dịch toàn văn.",
+      "items": []
+    }
+  ],
+  "record_fields": [
+    "title",
+    "author",
+    "original_title",
+    "language",
+    "translator",
+    "edition",
+    "publication_year",
+    "genre",
+    "reading_level",
+    "rights_status",
+    "source_url"
+  ],
+  "rules": [
+    "Không tự bịa nhan đề/tác giả từ cụm mô tả chưa rõ.",
+    "Không sao chép tác phẩm còn bản quyền; ưu tiên tác phẩm public domain hoặc giấy phép mở.",
+    "Bản tóm lược phải ghi rõ là tóm lược, không giả làm bản dịch."
+  ]
+}

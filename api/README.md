@@ -38,3 +38,9 @@ Never accept a client-side "payment success" flag or screenshot as authoritative
 - POST /api/v1/admin/content/:id/publish
 
 All endpoints require input validation, authorization, rate limiting and audit logging appropriate to their risk.
+
+
+## Activation safety — current state
+- Order and payment routes are **disabled by default**. The Worker returns `404 PAYMENTS_DISABLED` unless the runtime variable `PAYMENTS_ENABLED` is exactly `"true"`.
+- `wrangler.toml.example` explicitly sets `PAYMENTS_ENABLED = "false"`. The D1 database ID remains a placeholder; no production Worker, D1 database, bank account or webhook secret is configured in this repository.
+- Do not set the flag to true, create/configure D1, connect a payment provider, or add secrets without the owner's explicit approval.

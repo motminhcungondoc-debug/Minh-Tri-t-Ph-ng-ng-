@@ -1,0 +1,407 @@
+{
+  "schema_version": "1.0.0",
+  "status": "seed_catalogue_not_complete",
+  "domains": [
+    {
+      "id": "HM-MT-001",
+      "slug": "khoa-nghi",
+      "name": "Khoa nghi và nghi lễ",
+      "subdomains": [
+        "Thủy Lục",
+        "Tạp Tiếu",
+        "Thiền môn",
+        "khoa cầu an",
+        "khoa cầu siêu",
+        "chẩn tế",
+        "thí thực",
+        "sám hối",
+        "an vị",
+        "khai quang",
+        "tống táng",
+        "sát thổ",
+        "Tứ phủ",
+        "Trần triều",
+        "gia lễ"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-002",
+      "slug": "van-khan",
+      "name": "Thư viện văn khấn",
+      "subdomains": [
+        "gia tiên",
+        "lễ tiết",
+        "cưới hỏi",
+        "tang ma",
+        "khai trương",
+        "động thổ",
+        "nhập trạch",
+        "thần linh bản gia",
+        "đền phủ",
+        "chùa"
+      ],
+      "status": "catalogue_seed",
+      "product_id": "LIB-VAN-KHAN-LIFETIME"
+    },
+    {
+      "id": "HM-MT-003",
+      "slug": "han-nom",
+      "name": "Hán Nôm và văn bản cổ",
+      "subdomains": [
+        "nguyên bản",
+        "phiên âm",
+        "dịch nghĩa",
+        "chú giải",
+        "từ điển",
+        "dị bản",
+        "OCR có kiểm tra"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-004",
+      "slug": "so-sach",
+      "name": "Sớ sách và phần mềm viết sớ",
+      "subdomains": [
+        "mẫu sớ",
+        "sớ Hán văn",
+        "sớ Nôm",
+        "phiên âm",
+        "dịch nghĩa",
+        "mẫu điền thông tin",
+        "xuất bản in"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-005",
+      "slug": "phat-hoc",
+      "name": "Phật học",
+      "subdomains": [
+        "Duyên khởi",
+        "Nhân quả",
+        "Tứ diệu đế",
+        "Bát chánh đạo",
+        "Bát Nhã",
+        "Trung Quán",
+        "Duy Thức",
+        "Giới-Định-Tuệ",
+        "kinh luận",
+        "lịch sử Phật giáo Việt Nam"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-006",
+      "slug": "dao-hoc",
+      "name": "Đạo học và Đạo giáo",
+      "subdomains": [
+        "Đạo Đức Kinh",
+        "Trang Tử",
+        "nội đan",
+        "nghi lễ Đạo giáo",
+        "vũ trụ quan",
+        "tu dưỡng"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-007",
+      "slug": "nho-hoc",
+      "name": "Nho học",
+      "subdomains": [
+        "Tứ thư",
+        "Ngũ kinh",
+        "tu thân",
+        "lễ học",
+        "đạo đức học",
+        "lịch sử tư tưởng"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-008",
+      "slug": "kinh-dich",
+      "name": "Dịch học",
+      "subdomains": [
+        "Kinh Dịch",
+        "64 quẻ",
+        "hào từ",
+        "tượng số",
+        "Hà Đồ-Lạc Thư",
+        "Mai Hoa Dịch Số",
+        "Lục Hào",
+        "dị bản và trường phái"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-009",
+      "slug": "thien",
+      "name": "Thiền",
+      "subdomains": [
+        "Thiền chỉ",
+        "Thiền quán",
+        "Thiền Vipassanā",
+        "Thiền tông",
+        "Thiền Trúc Lâm",
+        "chánh niệm",
+        "thực hành an toàn"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-010",
+      "slug": "phong-thuy",
+      "name": "Phong thủy",
+      "subdomains": [
+        "Loan đầu",
+        "Lý khí",
+        "Bát trạch",
+        "Huyền không",
+        "Tam hợp",
+        "Dương trạch",
+        "Âm trạch",
+        "La bàn",
+        "hình thế và môi trường"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-011",
+      "slug": "tu-vi",
+      "name": "Tử Vi Đẩu Số",
+      "subdomains": [
+        "lịch và giờ sinh",
+        "an cung",
+        "an sao",
+        "12 cung",
+        "Tứ Hóa",
+        "đại hạn",
+        "tiểu hạn",
+        "lưu niên",
+        "các phái và quy tắc"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-012",
+      "slug": "bat-tu",
+      "name": "Bát Tự / Tứ Trụ",
+      "subdomains": [
+        "Can Chi",
+        "tiết khí",
+        "tứ trụ",
+        "thập thần",
+        "tàng can",
+        "đại vận",
+        "lưu niên",
+        "dụng thần theo trường phái"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-013",
+      "slug": "than-so-hoc",
+      "name": "Thần số học",
+      "subdomains": [
+        "hệ Pythagoras",
+        "hệ Chaldean (nếu có nguồn)",
+        "quy tắc quy đổi chữ",
+        "chỉ số và cách tính",
+        "giới hạn diễn giải"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-014",
+      "slug": "phat-so-hoc",
+      "name": "Phật Số Học",
+      "subdomains": [
+        "khung khái niệm do dự án định nghĩa",
+        "liên hệ biểu tượng số trong nguồn Phật học",
+        "công thức phiên bản hóa",
+        "ví dụ kiểm thử"
+      ],
+      "status": "design_required"
+    },
+    {
+      "id": "HM-MT-015",
+      "slug": "duyen-khoi-so-hoc",
+      "name": "Duyên Khởi Số Học",
+      "subdomains": [
+        "khung duyên khởi",
+        "mô hình quan hệ điều kiện",
+        "quy tắc tính do dự án định nghĩa",
+        "ví dụ kiểm thử",
+        "giới hạn diễn giải"
+      ],
+      "status": "design_required"
+    },
+    {
+      "id": "HM-MT-016",
+      "slug": "sinh-trac-hoc",
+      "name": "Sinh trắc học dấu vân tay",
+      "subdomains": [
+        "kiến thức khoa học về vân da",
+        "lịch sử và giới hạn phương pháp",
+        "đạo đức và quyền riêng tư",
+        "không suy đoán trí tuệ/tính cách từ dấu vân tay"
+      ],
+      "status": "education_only_no_raw_biometrics"
+    },
+    {
+      "id": "HM-MT-017",
+      "slug": "tam-ly",
+      "name": "Tâm lý và thực hành tự hiểu",
+      "subdomains": [
+        "tâm lý học có bằng chứng",
+        "tự quan sát",
+        "thói quen",
+        "quản lý cảm xúc",
+        "ranh giới với chẩn đoán lâm sàng"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-018",
+      "slug": "van-hoa-lich-su",
+      "name": "Văn hóa, lịch sử và thời cuộc",
+      "subdomains": [
+        "lịch sử Việt Nam",
+        "lịch sử tôn giáo",
+        "lịch sử nghi lễ",
+        "văn hóa vùng miền",
+        "thuật ngữ và niên đại"
+      ],
+      "status": "catalogue_seed"
+    },
+    {
+      "id": "HM-MT-019",
+      "slug": "boi-kieu",
+      "name": "Bói Kiều",
+      "subdomains": [
+        "bản Truyện Kiều và dị bản",
+        "đánh số câu và đối chiếu văn bản",
+        "quy trình chọn hoặc rút câu",
+        "chú giải văn học",
+        "diễn giải chiêm nghiệm có ghi nguồn"
+      ],
+      "status": "design_required"
+    },
+    {
+      "id": "HM-MT-020",
+      "slug": "boi-bai-tay",
+      "name": "Bói bài Tây",
+      "subdomains": [
+        "bộ bài 52 lá",
+        "quy tắc xào và rút",
+        "các kiểu trải bài",
+        "ý nghĩa lá theo từng trường phái",
+        "tổ hợp lá và giới hạn diễn giải"
+      ],
+      "status": "design_required"
+    },
+    {
+      "id": "HM-MT-021",
+      "slug": "khoa-hoc-nhan-cach",
+      "name": "Khoa học nhân cách",
+      "subdomains": [
+        "mô hình nhân cách và cấu trúc tính cách",
+        "khác biệt cá nhân",
+        "tính ổn định và thay đổi theo thời gian",
+        "đo lường và giới hạn suy luận",
+        "khác biệt văn hóa"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-022",
+      "slug": "khoa-hoc-hanh-vi",
+      "name": "Khoa học hành vi và ra quyết định",
+      "subdomains": [
+        "ra quyết định",
+        "thói quen và học tập",
+        "động lực",
+        "thiên kiến nhận thức",
+        "hành vi trong bối cảnh xã hội"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-023",
+      "slug": "tam-ly-nhan-thuc",
+      "name": "Tâm lý học nhận thức",
+      "subdomains": [
+        "chú ý",
+        "trí nhớ",
+        "ngôn ngữ",
+        "tư duy và giải quyết vấn đề",
+        "nhận thức xã hội",
+        "giới hạn đo lường"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-024",
+      "slug": "triet-hoc-dong-tay",
+      "name": "Triết học Đông – Tây",
+      "subdomains": [
+        "triết học cổ đại và hiện đại",
+        "triết học con người",
+        "triết học hiện sinh",
+        "đạo đức học",
+        "nhận thức luận",
+        "triết học thực hành"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-025",
+      "slug": "nhan-hoc-xa-hoi-hoc",
+      "name": "Nhân học và xã hội học",
+      "subdomains": [
+        "gia đình và quan hệ xã hội",
+        "văn hóa và cộng đồng",
+        "vai trò xã hội",
+        "bối cảnh kinh tế-xã hội",
+        "nghiên cứu định tính và định lượng"
+      ],
+      "status": "research_catalogue_only"
+    },
+    {
+      "id": "HM-MT-026",
+      "slug": "thien-van-lich-phap",
+      "name": "Thiên văn học và lịch pháp",
+      "subdomains": [
+        "cơ học thiên thể cơ bản",
+        "điểm sóc và pha Mặt Trăng",
+        "kinh độ biểu kiến Mặt Trời",
+        "24 tiết khí",
+        "múi giờ và thời gian",
+        "lịch Gregory và âm dương lịch"
+      ],
+      "status": "research_and_calculation_foundation"
+    },
+    {
+      "id": "HM-MT-027",
+      "slug": "phuong-phap-nghien-cuu",
+      "name": "Phương pháp nghiên cứu và thống kê",
+      "subdomains": [
+        "thiết kế nghiên cứu",
+        "định lượng và định tính",
+        "thống kê mô tả và suy luận",
+        "độ tin cậy và độ giá trị",
+        "tái lập và sai lệch",
+        "đạo đức nghiên cứu"
+      ],
+      "status": "research_catalogue_only"
+    }
+  ],
+  "catalogue_policy": {
+    "note": "Danh mục là bản đồ lĩnh vực, không phải danh sách mô-đun đã nghiệm thu. Trạng thái research_catalogue_only không được phát claim cá nhân hóa.",
+    "added_in": "Knowledge normalization v1.0.0",
+    "date": "2026-12-10"
+  }
+}

@@ -1,5 +1,52 @@
-const CACHE='minh-triet-shell-v2';
-const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','../src/calendar/sexagenary-day-hour.js'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
-self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request).then(res=>{const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy));return res}).catch(()=>caches.match('./index.html'))))});
+const CACHE='minh-triet-shell-v3';
+const FILES=[
+  './',
+  './index.html',
+  './styles.css',
+  './app.js',
+  './manifest.webmanifest',
+  '../src/calendar/sexagenary-day-hour.js',
+  '../src/human-understanding/adaptive-interview.js',
+  '../src/human-understanding/preliminary-report.js',
+  '../data/catalog/knowledge-domains.json',
+  '../data/catalog/source-register.json',
+  '../data/questionnaires/intake-v1.json'
+];
+
+self.addEventListener('install',event=>{
+  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));
+});
+
+self.addEventListener('activate',event=>{
+  event.waitUntil(
+    caches.keys()
+      .then(keys=>Promise.all(keys.filter(key=>key.startsWith('minh-triet-shell-')&&key!==CACHE).map(key=>caches.delete(key))))
+      .then(()=>self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch',event=>{
+  const request=event.request;
+  if(request.method!=='GET')return;
+  const requestUrl=new URL(request.url);
+  if(requestUrl.origin!==self.location.origin)return;
+
+  event.respondWith(
+    caches.match(request).then(cached=>{
+      if(cached)return cached;
+      return fetch(request).then(response=>{
+        if(response.ok&&response.type==='basic'){
+          const copy=response.clone();
+          caches.open(CACHE).then(cache=>cache.put(request,copy));
+        }
+        return response;
+      }).catch(()=>{
+        if(request.mode==='navigate')return caches.match('./index.html');
+        return new Response('Tài nguyên này chưa có trong bộ nhớ ngoại tuyến.',{
+          status:503,
+          headers:{'Content-Type':'text/plain; charset=utf-8'}
+        });
+      });
+    })
+  );
+});

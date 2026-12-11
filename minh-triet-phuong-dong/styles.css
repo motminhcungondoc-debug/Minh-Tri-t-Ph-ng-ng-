@@ -59,3 +59,94 @@
 .calendar-result-grid strong{font:30px Georgia,serif;color:var(--green)}
 .error-text{color:#a33}
 @media(max-width:700px){.calendar-tool{grid-template-columns:1fr}.calendar-result-grid strong{font-size:25px}}
+
+
+/* Accessibility, Han/Nom glyph fallback, and small-screen finishing pass. */
+:root{
+  --font-ui:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --font-han:"Noto Serif CJK SC","Noto Serif CJK TC","Noto Serif JP","Source Han Serif SC","Source Han Serif TC","Noto Serif","Songti SC","SimSun",serif;
+}
+html{
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+  scroll-padding-top:76px;
+}
+body{
+  min-width:320px;
+  overflow-x:hidden;
+  font-family:var(--font-ui);
+  overflow-wrap:anywhere;
+}
+button,input,select,textarea{font-family:inherit}
+button,a,select,input{touch-action:manipulation}
+button,.btn{min-height:44px}
+.brand-mark,.feature-icon,.module-icon,.han-nom,.han-nom-text,.han-text,.nom-text{
+  font-family:var(--font-han);
+  font-synthesis:none;
+  font-kerning:normal;
+}
+.han-nom,.han-nom-text,.han-text,.nom-text{
+  font-size:1.08em;
+  line-height:1.8;
+  letter-spacing:0;
+  word-break:normal;
+  overflow-wrap:anywhere;
+}
+.han-nom-glyph{
+  display:inline-block;
+  font-family:var(--font-han);
+  font-size:1.45em;
+  line-height:1.5;
+  vertical-align:middle;
+  font-synthesis:none;
+}
+.module-card,.tier,.feature-card,.qr-card,.service-card,.content-card,.domain-card,.source-item{
+  min-width:0;
+}
+.module-card p,.service-card p,.feature-card p,.tier p,.content-card p{
+  overflow-wrap:anywhere;
+}
+img,svg,video{max-width:100%}
+:focus-visible{
+  outline:3px solid #bd9654;
+  outline-offset:3px;
+}
+@media(max-width:760px){
+  .topbar{
+    padding-left:max(14px,env(safe-area-inset-left));
+    padding-right:max(14px,env(safe-area-inset-right));
+  }
+  .icon-btn{
+    display:grid;
+    place-items:center;
+    min-width:44px;
+    min-height:44px;
+  }
+  nav a{display:flex;align-items:center;min-height:44px}
+  .hero{padding-left:18px;padding-right:18px}
+  .hero-actions .btn{min-height:46px}
+  .section{padding:48px 16px}
+  .tinted{padding-left:16px;padding-right:16px}
+  .section-head h2{font-size:clamp(28px,7vw,36px)}
+  .module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .module-card{min-width:0}
+  .library-controls{grid-template-columns:minmax(0,1fr)}
+  .calendar-tool{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:420px){
+  .module-grid,.domain-grid,.source-list,.tier-grid,.content-grid,.service-grid,.split,.payment-layout{
+    grid-template-columns:minmax(0,1fr);
+  }
+  .hero{padding-top:58px;padding-bottom:48px}
+  .hero h1{font-size:clamp(40px,12vw,50px)}
+  .hero-actions{align-items:stretch}
+  .hero-actions .btn{width:100%}
+  .module-card{padding:15px}
+  .interview-start,.interview-panel{padding:15px}
+  .interview-actions{flex-direction:column}
+  .interview-actions .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}

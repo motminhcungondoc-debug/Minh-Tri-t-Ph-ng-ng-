@@ -7,7 +7,7 @@ Nguyên tắc: làm theo ngày và theo đầu ra có thể kiểm tra; không c
 
 | Hạng mục | Trạng thái | Bằng chứng / điều kiện hoàn thành |
 |---|---|---|
-| Danh mục 20 lĩnh vực tri thức | Có khung dữ liệu | data/catalog/knowledge-domains.json; chưa đủ nội dung và nguồn cho từng bản ghi |
+| Danh mục 27 lĩnh vực tri thức | Có khung dữ liệu | data/catalog/knowledge-domains.json; chưa đủ nội dung và nguồn cho từng bản ghi |
 | Registry 12 thuật toán | Có khung dữ liệu | data/algorithms/algorithm-registry.json; chưa phải 10 máy tính hoạt động |
 | Danh mục khoa nghi và nguồn | Có dữ liệu khởi tạo | Cần bổ sung từng truyền bản, nguồn, quyền sử dụng và toàn văn |
 | Giao diện giới thiệu | Có bản xem trước | preview/index.html |
@@ -214,3 +214,46 @@ Ta có thể tiếp tục làm từng hạng mục trong các phiên trò chuy�
 - Source register hiện có 30 bản ghi; bốn nguồn liên quan lịch âm/ΔT mới được thêm cùng ghi chú quyền và giới hạn. Metadata các nguồn cũ chưa được migrate toàn bộ theo schema mới.
 - Đã fetch lại 13 tài liệu/schema/danh mục quan trọng trên nhánh; tất cả tệp JSON kiểm tra parse thành công. Đây là kiểm tra cấu trúc JSON, chưa phải JSON Schema validation toàn bộ dữ liệu.
 - So sánh nhánh cho thấy main không đi trước nhánh công việc; chưa merge, không phát hành và không công khai repository.
+
+
+## 10/12/2026 — Snapshot kiến trúc và trạng thái nghiệm thu preview-site
+
+### Sơ đồ trách nhiệm thư mục
+- `minh-triet-phuong-dong/`: PWA chính; dùng dữ liệu gốc tại `data/` và engine trong `src/`.
+- `preview-site/`: bản xem trước static độc lập; không phải ứng dụng production.
+- `data/`: nguồn dữ liệu chuẩn. Các bản sao ở `preview-site/data/` chỉ phục vụ deploy độc lập và có `snapshot-manifest.json` ghi nguồn/SHA.
+- `src/`: engine và logic dùng chung; `tests/` kiểm thử nghiệp vụ/engine; `scripts/` kiểm tra, nhập và tạo tài nguyên.
+- `api/`: phần API/Worker và migration; chưa triển khai endpoint production.
+- `docs/`: đặc tả, nguồn, tiêu chuẩn và bảng tiến độ.
+- `preview/`: prototype giao diện cũ, giữ để đối chiếu; chưa xóa hoặc di chuyển.
+
+### Preview-site — trạng thái kỹ thuật
+- Có đủ 11 màn hình điều hướng và registry ánh xạ từng màn hình tới tệp JSON/schema trong chính thư mục `preview-site/data/`.
+- Danh mục thư viện được render từ 27 lĩnh vực; màn Công cụ render 12 bản ghi thuật toán.
+- Hai bộ từ điển Hán và Hán Nôm tiếp tục tách biệt. Không tự gán Pinyin cho chữ Nôm.
+- Xưởng số hóa lưu bản nháp trong localStorage của trình duyệt; không đồng bộ máy chủ, không phải kho lưu trữ bảo mật.
+- Thư pháp hiện có danh mục thể chữ nhưng chưa có tác phẩm ảnh được xác minh; Sách đọc mới có danh mục thể loại; Biên khảo mới có khung quy trình và dòng thời gian.
+- Cloudflare Pages: cấu hình static được chuẩn bị với output directory `preview-site`, không cần build command. Chưa deploy. Cloudflare Access chưa được cấu hình và kiểm thử nên chưa được gọi là private deployment đã nghiệm thu.
+- Thanh toán, tài khoản và API không được bật trong preview.
+
+### Kiểm thử đã có bằng chứng
+- Playwright Chromium: PASS tại 360px, 390px và 412px trên commit `dca367b90a8318e28b4bc1b4de66e1d37b182b4b`; đủ 11 màn hình, không tràn ngang; tra cứu Hán/Nôm, thư viện, thư pháp, biên khảo, số hóa, xuất JSON và đọc dữ liệu offline đã được kiểm tra. Commit tiếp theo chỉ sửa đường dẫn import của test Node, không thay đổi giao diện.
+- `scripts/validate-preview.mjs`, `scripts/validate-content.mjs` và `node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs`: PASS trên commit `cc8bfe777c46269194683c3451b88f0470a72e83`; 23/23 unit tests PASS, bao gồm khóa thanh toán mặc định.
+- Kiểm thử Chromium là giả lập kích thước, không thay thế nghiệm thu trên điện thoại Android thật.
+- Font HanaMin A/B subset hiện chứa 17 ký tự từ corpus mẫu, gồm 5 ký tự Extension B. Các dải Unicode mở rộng khác có fallback; glyph chưa được font hỗ trợ phải hiển thị mã Unicode thay vì ô vuông. Chưa có corpus Extension C–F để chứng minh độ phủ glyph ở các dải đó.
+
+### Giai đoạn tổng thể và việc còn thiếu
+- Giai đoạn tổng thể: Prototype / Early MVP; chưa phải sản phẩm phát hành.
+- 27 lĩnh vực và 12 thuật toán là registry/danh mục, không có nghĩa 27 lĩnh vực hay 12 engine đã hoạt động.
+- Can Chi ngày/giờ mới là engine một phần. Lịch âm Việt Nam, tiết khí, Bát Tự, Tử Vi, Phong thủy, Phật Số Học, Duyên Khởi Số Học, Bói Kiều và Bói bài Tây còn cần đặc tả/engine/test/đối chiếu chuyên môn theo từng cổng.
+- Còn thiếu corpus kinh điển/khoa nghi có nguồn, truyền bản, bản quyền, kiểm kê dị bản và biên tập; thiếu kiểm định thang đo tâm lý tiếng Việt; thiếu tài khoản, phân quyền, đồng bộ, sao lưu/khôi phục và kiểm thử bảo mật production.
+- API Worker là mã nguồn chưa triển khai; hiện có route tạo đơn và SePay webhook nhưng đã được khóa mặc định bằng `PAYMENTS_ENABLED=false`. Không có D1 ID thật, bank account, webhook secret hoặc Worker production. Chỉ được mở cờ khi chủ dự án duyệt rõ.
+- APK Android chưa được build/phát hành. Không tạo tài khoản dịch vụ, deploy, bật thanh toán hoặc phát sinh phí nếu chưa có duyệt riêng.
+- PR #2 vẫn là Draft và đang nhắm tới nhánh `work/human-understanding-core`, không phải `main`. Không merge hoặc đổi base trong đợt này.
+
+### Thứ tự ưu tiên tiếp theo
+1. Hoàn tất kiểm tra trên điện thoại Android thật; validator, 21 Node unit tests và Playwright 360/390/412 đã PASS.
+2. Chốt một engine có phạm vi hẹp (lịch/Can Chi) với nguồn, test vectors và đối chiếu độc lập trước khi mở rộng engine khác.
+3. Hoàn thiện data provenance, quyền sử dụng và corpus theo từng bản ghi; không nhập toàn văn khi chưa rõ quyền.
+4. Hoàn thiện Human Understanding theo chuẩn đo lường/đạo đức; không trình bày bản mô phỏng như đánh giá tâm lý.
+5. Chỉ sau khi các lõi đạt cổng mới thiết kế đăng nhập, đồng bộ, quản trị, sao lưu và xem xét phát hành.

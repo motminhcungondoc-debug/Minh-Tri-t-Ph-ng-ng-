@@ -249,6 +249,8 @@ async function sepayWebhook(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const isPaymentRoute = url.pathname === "/api/v1/orders" || /^\/api\/v1\/orders\/[0-9a-f-]{36}$/i.test(url.pathname) || url.pathname.startsWith("/api/v1/payments/");
+    if (isPaymentRoute && env.PAYMENTS_ENABLED !== "true") return json({ error: "PAYMENTS_DISABLED" }, 404);
     if (request.method === "POST" && url.pathname === "/api/v1/orders") return createOrder(request, env);
     const orderMatch = url.pathname.match(/^\/api\/v1\/orders\/([0-9a-f-]{36})$/i);
     if (request.method === "GET" && orderMatch) return getOrder(request, env, orderMatch[1]);

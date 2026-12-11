@@ -5,7 +5,7 @@ This folder is the isolated, static review build for the Minh Triết interface.
 
 ## Cloudflare Pages settings
 - Connect the existing **private** GitHub repository. Do not change repository visibility.
-- Production branch: `work/human-understanding-core` (review branch only).
+- Production branch for the isolated review project: `feature/han-nom-research-library-v0.1`. This project must remain a private review deployment; do not merge or promote it to the main product.
 - Root directory: leave blank.
 - Build command: leave blank (static HTML).
 - Build output directory: `preview-site`.
@@ -22,7 +22,7 @@ This folder is the isolated, static review build for the Minh Triết interface.
 
 ## Preview data boundary
 - Static sample content only.
-- No network requests, analytics, cookies, local storage, or database writes are intended.
+- No external network requests, analytics, cookies, or database writes are used by this static preview. The digitization editor stores draft records in the current browser profile's `localStorage` on this device only; it does not sync or transmit them. The interview demonstration does not persist answers. Do not enter personal or sensitive information. Clear drafts by clearing this site's browser storage.
 - The interview flow is illustrative and must not collect real personal or sensitive data.
 - Search and navigation operate locally in the page.
 - No payment, pricing, account registration, or bank information is enabled.
