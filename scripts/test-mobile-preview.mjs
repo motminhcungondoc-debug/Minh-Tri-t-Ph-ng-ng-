@@ -50,7 +50,7 @@ try {
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
       assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
       assert.equal(await page.locator('[data-status-for]').count(), 11);
-      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Thư viện nghiên cứu');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
 
