@@ -290,6 +290,249 @@
       "use": "Tham chiếu thuộc tính mã CJK và âm đọc chuẩn; phải khóa phiên bản UCD/Unihan và lưu trường dữ liệu cụ thể cho từng bản ghi.",
       "access_status": "public_standard_reference",
       "rights_note": "Ghi phiên bản dữ liệu và trích dẫn; không coi Unihan là từ điển nghĩa tiếng Việt hay nguồn duy nhất để xác định nghĩa văn cảnh."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-Q01",
+      "name": "NLV — 水陸諸科 Thủy Lục chư khoa, quyển 1, R.1052 (1924)",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxw1924&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "type": "primary_source_catalogue_record",
+      "use": "Hồ sơ thư mục quyển 1: Bắc Ninh, Hưng Phúc Tự, Khải Định 9 (1924), 54 trang; dùng xác minh metadata và vị trí bản chứng.",
+      "access_status": "catalogue_access_rights_for_reproduction_unverified",
+      "rights_note": "Chỉ dẫn liên kết và trích dẫn metadata; không tải hàng loạt, sao chép ảnh hoặc tái phân phối khi chưa có chấp thuận bằng văn bản."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-Q02",
+      "name": "NLV — 水陸諸科 Thủy Lục chư khoa, quyển 2, R.1053 (1924)",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxx1924&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "type": "primary_source_catalogue_record",
+      "use": "Hồ sơ thư mục quyển 2: 66 trang; đối chiếu cấu trúc bộ sách.",
+      "access_status": "catalogue_access_rights_for_reproduction_unverified",
+      "rights_note": "Metadata công khai không tự cấp quyền tái sử dụng ảnh số hóa."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-Q03",
+      "name": "NLV — 水陸諸科 Thủy Lục chư khoa, quyển 3, R.1373",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOm&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "type": "primary_source_catalogue_record",
+      "use": "Hồ sơ thư mục quyển 3: 72 trang; năm xuất bản chưa xác nhận từ record đang xem.",
+      "access_status": "catalogue_access_rights_for_reproduction_unverified",
+      "rights_note": "Không tự suy ra niên đại từ các quyển khác; cần xem scan và metadata đầy đủ."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-Q04",
+      "name": "NLV — 水陸諸科 Thủy Lục chư khoa, quyển 4, R.1054",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxz&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "type": "primary_source_catalogue_record",
+      "use": "Hồ sơ thư mục quyển 4: 60 trang; mô tả có Phóng sinh khoa, Mông Sơn khoa, Phóng đăng khoa.",
+      "access_status": "catalogue_access_rights_for_reproduction_unverified",
+      "rights_note": "Chỉ dùng làm đầu mối thư mục cho đến khi xác minh quyền bản scan."
+    },
+    {
+      "id": "SRC-VNPF-TERMS-001",
+      "name": "Vietnamese Nôm Preservation Foundation — Điều khoản sử dụng",
+      "url": "https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn",
+      "type": "rights_policy",
+      "use": "Xác định phạm vi dùng website, ảnh, tài liệu và yêu cầu xin phép tái xuất bản.",
+      "access_status": "personal_internal_use_only_without_written_permission",
+      "rights_note": "Điều khoản nêu tài nguyên thuộc quyền VNPF; sử dụng cá nhân/nội bộ phi thương mại được cho phép theo điều khoản; sao chép, sửa đổi, tái xuất bản, phân phối hoặc dùng thương mại cần chấp thuận trước bằng văn bản."
+    },
+    {
+      "id": "SRC-COLUMBIA-NPF-COLLECTION-001",
+      "name": "Columbia University Libraries — Vietnamese Hán-Nôm Digital Collection",
+      "url": "https://dlc.library.columbia.edu/npf_vietnamese",
+      "type": "digital_primary_source_collection",
+      "use": "Tra cứu khoảng 1.100 tư liệu từ NLV, chùa Thắng Nghiêm và chùa Phổ Nhân; xác định từng item, mã lưu trữ và quyền.",
+      "access_status": "public_discovery_item_level_rights_required",
+      "rights_note": "Không suy quyền từ khả năng xem; kiểm tra rights statement ở từng record và liên hệ Columbia khi cần tái sử dụng."
+    },
+    {
+      "id": "SRC-DVN-EXTERNAL-ARCHIVES-001",
+      "name": "Digitizing Việt Nam — External Hán-Nôm Archives",
+      "url": "https://www.digitizingvietnam.com/en/research/han-nom/external-archives",
+      "type": "research_portal",
+      "use": "Danh mục đầu mối NLV, Vietnamica, Vatican, Yale, British Library EAP, Temple, Internet Archive, Kyoto, Kanripo, Shidian Guji và các thư viện vật lý.",
+      "access_status": "discovery_index_not_reuse_license",
+      "rights_note": "Cổng chỉ dẫn đến nguồn; quyền phải kiểm tra tại tổ chức nắm giữ từng tư liệu."
+    },
+    {
+      "id": "SRC-DARTMOUTH-RITUAL-CODEX-003209",
+      "name": "Dartmouth Libraries — Sino-Viet Ritual Texts, Codex 003209",
+      "url": "https://www.library.dartmouth.edu/digital/digital-collections/sino-viet-ritual-texts",
+      "type": "ritual_manuscript_collection",
+      "use": "Ba bản thảo nghi lễ Hán văn và Nôm thế kỷ 19–20, gồm một bản ghi năm 1924; nghiên cứu so sánh nghi lễ Phật–Đạo về tang lễ, chữa bệnh và thiên tai.",
+      "access_status": "digital_discovery_original_on_site_reproduction_permission_required",
+      "rights_note": "Bản gốc được tra cứu tại Rauner Special Collections Library; không mặc nhiên có quyền tải/tái xuất bản ảnh."
+    },
+    {
+      "id": "SRC-TEMPLE-NOM-MANUSCRIPTS-001",
+      "name": "Temple University — Vietnam Nôm Manuscripts Field Digitization Project",
+      "url": "https://digital.library.temple.edu/digital/collection/p16002coll24",
+      "type": "digital_manuscript_collection",
+      "use": "Tìm bản facsimile Nôm số hóa cùng Thư viện Tổng hợp Thừa Thiên Huế; xem metadata và quyền từng item.",
+      "access_status": "private_study_scholarship_research_only_item_rights",
+      "rights_note": "Một item hiển thị RightsStatements InC-RUU và yêu cầu liên hệ Temple để xin quyền sao chép; không dùng làm tài sản phát hành."
+    },
+    {
+      "id": "SRC-BL-EAP-VIETNAM-001",
+      "name": "British Library Endangered Archives Programme — Vietnam collections, EAP219",
+      "url": "https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Endangered+Archives+Programme&f%5Brelated_places_ssim%5D%5B%5D=Vietnam%2C+Asia&per_page=100&search_field=all_fields&sort=hierarchy",
+      "type": "archival_catalogue_and_digital_images",
+      "use": "Tìm Hán Nôm và Việt Nam Phật điển tùng san 1943; EAP219/1 có 19,039 ảnh TIFF thuộc 105 hồ sơ.",
+      "access_status": "research_access_reuse_permission_required",
+      "rights_note": "Ảnh hạ độ phân giải được cung cấp miễn phí cho nghiên cứu; yêu cầu sử dụng thương mại chuyển về chủ sở hữu/đối tác lưu trữ."
+    },
+    {
+      "id": "SRC-KYOTO-RMDA-REUSE-001",
+      "name": "Kyoto University Rare Materials Digital Archive — Guide for Content Reuse",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse",
+      "type": "rights_policy",
+      "use": "Kiểm tra quyền tái sử dụng ảnh theo đơn vị lưu trữ; một số thư viện cho phép sao chép, sửa đổi và phân phối không phí kèm ghi công và liên kết.",
+      "access_status": "conditional_reuse_by_holding_and_record",
+      "rights_note": "Không áp dụng một quyền chung cho toàn kho; phải kiểm tra đơn vị sở hữu và Rights ở từng record. Các bộ sưu tập ngoài nhóm được nêu phải hỏi thư viện."
+    },
+    {
+      "id": "SRC-KYOTO-CANHPHUOC-001",
+      "name": "Kyoto University Rare Materials Digital Archive — Cảnh Phước Vietnamese Buddhist Hán-Nôm Collection",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/en",
+      "type": "digital_primary_source_collection",
+      "use": "Đầu mối 98 tư liệu Phật giáo Hán-Nôm Cảnh Phước, cuối thế kỷ 19 đến thế kỷ 20; xác minh từng record và quyền.",
+      "access_status": "record_level_rights_review_required",
+      "rights_note": "Không suy quyền tái sử dụng của toàn bộ bộ sưu tập từ chính sách của một số thư viện thuộc Kyoto."
+    },
+    {
+      "id": "SRC-YALE-MAURICE-DURAND-001",
+      "name": "Yale University Library — Maurice Durand Hán-Nôm Collection",
+      "url": "https://guides.library.yale.edu/c.php?g=296172&p=1976564",
+      "type": "archival_finding_aid",
+      "use": "Tra cứu bản chép tay, bản khắc gỗ, ảnh, nghiên cứu và tài liệu Maurice Durand; dùng xác định hộp, hồ sơ và yêu cầu reproductions.",
+      "access_status": "research_catalogue_reproduction_request_required",
+      "rights_note": "Danh mục và quyền tiếp cận không đồng nghĩa quyền sao chép hoặc phát hành ảnh."
+    },
+    {
+      "id": "SRC-VIETNAMICA-ESTAMPAGES-001",
+      "name": "Vietnamica — Database of Vietnamese Stele Rubbings",
+      "url": "https://carto.vietnamica.online/",
+      "type": "epigraphic_image_database",
+      "use": "Tra cứu 20.980 bản dập bia do EFEO thực hiện 1910–1944; thuộc sưu tập Viện Nghiên cứu Hán Nôm, VASS.",
+      "access_status": "public_discovery_owner_rights_reserved",
+      "rights_note": "Nguồn ghi sưu tập thuộc Viện Hán-Nôm; xin phép chủ sở hữu trước khi tái sử dụng ảnh."
+    },
+    {
+      "id": "SRC-MOCBAN-NGUYEN-001",
+      "name": "Trung tâm Lưu trữ quốc gia IV — Mộc bản triều Nguyễn",
+      "url": "https://mocban.vn/en/about-us/significant-collections/",
+      "type": "national_archival_collection",
+      "use": "Tra cứu mô tả 34.619 ván, 55.320 mặt, niên đại 1802–1945; đầu mối văn bản lịch sử, địa lý, luật, tôn giáo, triết học và văn học.",
+      "access_status": "catalogue_and_reading_room_access_reuse_permission_required",
+      "rights_note": "Trang mô tả quyền tra cứu tại phòng đọc; không coi là giấy phép tải hay tái phân phối ảnh."
+    },
+    {
+      "id": "SRC-BDRC-ACCESS-001",
+      "name": "Buddhist Digital Resource Center — Access Policies",
+      "url": "https://www.bdrc.io/access-policies/",
+      "type": "buddhist_collection_rights_policy",
+      "use": "Tìm văn bản Phật giáo; phân biệt Open Access, limited copyright access và sealed texts.",
+      "access_status": "item_level_open_access_only",
+      "rights_note": "Chỉ tư liệu được đánh dấu public domain/open access mới được chia sẻ và chuyển thể; nội dung giới hạn bản quyền hoặc hạn chế văn hóa không được tái sử dụng."
+    },
+    {
+      "id": "SRC-CBETA-SHUILU-1497",
+      "name": "CBETA — X74 No.1497 法界聖凡水陸勝會修齋儀軌",
+      "url": "https://tripitaka.cbeta.org/mobile/index.php?index=X74n1497",
+      "type": "ritual_text_edition",
+      "use": "Ứng viên đối chiếu nghi thức Thủy Lục sáu quyển;宋志磐撰, 明袾宏重訂. Chỉ dùng trong nghiên cứu phi thương mại theo điều khoản CBETA.",
+      "access_status": "cc_by_nc_sa_4_0_default_with_item_level_exceptions",
+      "rights_note": "CBETA mặc định CC BY-NC-SA 4.0 với ngoại lệ theo nguồn bản; không dùng cho hoạt động thương mại nếu chưa được cấp quyền riêng."
+    },
+    {
+      "id": "SRC-CBETA-MENGSHAN-J19B044",
+      "name": "CBETA — J19 No.B044 諸經日誦集要, quyển 3, 蒙山施食",
+      "url": "https://taipei3.cbeta.org/sutra/JB044_003.php",
+      "type": "ritual_text_edition",
+      "use": "Ứng viên mẫu ngắn cho quy trình đọc–phiên âm–dịch–chú giải về Mông Sơn thí thực; phải xác minh source edition và bản quyền trước khi tái sử dụng.",
+      "access_status": "noncommercial_license_default_item_level_review",
+      "rights_note": "Không tái phân phối vào sản phẩm thương mại; cần giữ attribution, version và ShareAlike khi áp dụng CC BY-NC-SA."
+    },
+    {
+      "id": "SRC-CBETA-COPYRIGHT-2026",
+      "name": "CBETA Foundation — Copyright Declaration",
+      "url": "https://cbeta.org/copyright",
+      "type": "rights_policy",
+      "use": "Nguồn chính thức về CC BY-NC-SA 4.0 mặc định và danh sách ngoại lệ không nằm trong giấy phép.",
+      "access_status": "noncommercial_sharealike_with_exceptions",
+      "rights_note": "Phần mặc định phi thương mại; một số tuyển tập loại trừ khỏi CC, phải xem phân loại nguồn từng văn bản."
+    },
+    {
+      "id": "SRC-KANRIPO-001",
+      "name": "Kanripo 漢籍リポジトリ — Premodern Chinese Text Repository",
+      "url": "https://www.kanripo.org/",
+      "type": "classical_chinese_text_corpus",
+      "use": "Đầu mối khoảng 9.000 văn bản Hán tiền hiện đại, gồm Kinh–Sử–Tử–Tập, Đạo tạng và Phật tạng; kiểm tra license từng repository snapshot.",
+      "access_status": "creative_commons_claim_verify_repo_and_item",
+      "rights_note": "Cổng Digitizing Việt Nam mô tả kho theo Creative Commons; cần xác nhận license trong repository và metadata của từng bản."
+    },
+    {
+      "id": "SRC-TEI-P5-001",
+      "name": "Text Encoding Initiative — TEI P5 Guidelines",
+      "url": "https://www.tei-c.org/release/doc/tei-p5-doc/en/html/HD.html",
+      "type": "scholarly_text_encoding_standard",
+      "use": "Chuẩn metadata văn bản, bản chứng, người biên tập, lịch sử sửa, mô tả bản thảo; kết hợp các module facsimile và critical apparatus.",
+      "access_status": "open_standard_reference",
+      "rights_note": "Dùng làm chuẩn mô hình hóa; không sao chép văn bản có bản quyền từ các ấn bản."
+    },
+    {
+      "id": "SRC-IIIF-API-001",
+      "name": "International Image Interoperability Framework — API Specifications",
+      "url": "https://iiif.io/api/",
+      "type": "digital_facsimile_interoperability_standard",
+      "use": "Chuẩn Image API, Presentation API và Content Search để xem bản scan nhiều tờ, vùng ảnh, phóng to và gắn phiên chép theo vị trí.",
+      "access_status": "open_specification",
+      "rights_note": "Chuẩn kỹ thuật không cấp quyền đối với ảnh của thư viện; quyền ảnh vẫn do đơn vị nắm giữ quyết định."
+    },
+    {
+      "id": "SRC-UNICODE-NORMALIZATION-001",
+      "name": "Unicode Consortium — Normalization FAQ / UAX #15",
+      "url": "https://www.unicode.org/faq/normalization.html",
+      "type": "unicode_text_processing_standard",
+      "use": "Thiết kế tìm kiếm và chuẩn hóa chuỗi; NFC cho văn bản chung, tránh NFKC làm mất phân biệt chữ dị thể/compatibility trong dữ liệu thư tịch.",
+      "access_status": "public_standard_reference",
+      "rights_note": "Không thay thế bảo tồn nguyên văn và mã ký tự gốc; giữ raw string cùng normalized search key."
+    },
+    {
+      "id": "SRC-NOTO-CJK-OFL-001",
+      "name": "Noto CJK — Font source and SIL Open Font License",
+      "url": "https://github.com/notofonts/noto-cjk",
+      "type": "open_font_and_glyph_coverage",
+      "use": "Phông UI cho Hán giản thể/phồn thể, Nhật, Hàn; kiểm tra glyph coverage, vùng ngôn ngữ và bản quyền từng file font.",
+      "access_status": "sil_open_font_license_v1_1_for_current_release_verify_file",
+      "rights_note": "Phiên bản 1.002+ dùng SIL OFL 1.1; các bản cũ có thể dùng Apache 2.0. Giữ LICENSE và attribution đúng phiên bản."
+    },
+    {
+      "id": "SRC-MET-OPEN-ACCESS-001",
+      "name": "The Metropolitan Museum of Art — Open Access",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "type": "open_art_image_collection",
+      "use": "Nguồn hình ảnh nghệ thuật public domain CC0, có thể dùng làm mẫu giao diện thư pháp/nghệ thuật nếu từng tác phẩm được gắn Open Access.",
+      "access_status": "cc0_for_designated_public_domain_artworks",
+      "rights_note": "Chỉ dùng ảnh/tác phẩm có trạng thái Open Access/CC0 trong record; không suy quyền cho mọi ảnh trên website."
+    },
+    {
+      "id": "SRC-WIKIMEDIA-CALLIGRAPHY-001",
+      "name": "Wikimedia Commons — Chinese Calligraphy Categories",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chinese_calligraphy",
+      "type": "community_media_catalogue",
+      "use": "Khám phá hình thư pháp theo tác giả, thể chữ, bảo tàng và quốc gia; chọn từng file có giấy phép phù hợp.",
+      "access_status": "per_file_license_and_attribution_required",
+      "rights_note": "Không có license chung cho category; kiểm tra trang file, tác giả, nguồn, license và yêu cầu share-alike."
+    },
+    {
+      "id": "SRC-MDN-PWA-CACHE-001",
+      "name": "MDN — PWA Caching Guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Caching",
+      "type": "pwa_technical_reference",
+      "use": "Thiết kế precache, runtime cache, cập nhật dữ liệu offline và chiến lược lưu tài nguyên.",
+      "access_status": "public_technical_documentation",
+      "rights_note": "Áp dụng nguyên tắc cache có phiên bản, tránh cache nhầm dữ liệu cá nhân; kiểm thử offline trên thiết bị thật."
     }
   ]
 }
