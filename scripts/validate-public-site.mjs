@@ -64,7 +64,8 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
 }
 assert.doesNotMatch(app, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'main app must not expose prices');
 assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
-assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
+assert.equal(Object.hasOwn(prayers.product, 'payment_status'), false);
+assert.equal(prayers.editorial_status, 'public_sample_editorial_preview');
 assert.ok(prayers.prayers.length >= 3);
 assert.ok(appManifest.icons.some(icon => icon.src === './icon.svg'));
 assert.ok(appSW.includes("'./icon.svg'"));
