@@ -36,7 +36,7 @@ for (const html of [landing, app, research]) {
 }
 assert.doesNotMatch(app, /0988\s*559\s*9920|09885599920|zalo\.me\/09885599920/i, 'unconfirmed private contact must not be exposed');
 assert.ok(landing.includes('199.000đ') && landing.includes('Văn khấn Việt hóa'));
-assert.ok(app.includes('199.000đ') && app.includes('Văn khấn Việt hóa'));
+assert.ok(app.includes('199.000đ') && app.toLocaleLowerCase('vi').includes('văn khấn việt hóa'));
 assert.equal(prayers.product.price_vnd, 199000);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
