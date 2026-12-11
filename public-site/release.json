@@ -1,6 +1,6 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v8",
+  "release": "public-review-2026-12-11-v9",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
@@ -11,7 +11,8 @@
     "Added a documented register of 21 named sớ examples in one specific catalogue, plus 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and other ritual documents; counts are not claimed as nationwide totals.",
     "Added three practical family manuals: ancestor worship and death anniversaries; lunar first/full moon days and seasonal observances; moving into a new home.",
     "Added a research essay explaining the historical background, documentary functions and distinctions among sớ, biểu, điệp, trạng, thiếp and other ritual documents.",
-    "Added provisional, itemized planning budgets for small Mông Sơn rites, medium chẩn tế and multi-day Thủy Lục; clearly marked as internal assumptions requiring local supplier quotations."
+    "Added provisional, itemized planning budgets for small Mông Sơn rites, medium chẩn tế and multi-day Thủy Lục; clearly marked as internal assumptions requiring local supplier quotations.",
+    "Added source notes and explicit editorial boundaries to the three family manuals; refreshed the in-app progress report with the verified catalogue counts."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -22,6 +23,7 @@
     "No API keys, paid AI APIs, payment gateway or automatic booking flow were added.",
     "The Zalo action opens the approved public contact so visitors can request a group invitation; it does not automatically add anyone to a group.",
     "The Facebook action shares the current public page. A direct Facebook-group invitation link and official TikTok/YouTube channel URLs are not configured because no verified project links were provided.",
-    "The community panel does not collect or store visitor personal data."
+    "The community panel does not collect or store visitor personal data.",
+    "The family manuals are original practical guides, not a critical edition or reconstruction of Thọ Mai Gia Lễ; regional and tradition-specific review remains before commercial release."
   ]
 }
