@@ -1,9 +1,10 @@
-const CACHE='minh-triet-app-shell-v26';
+const CACHE='minh-triet-app-shell-v27';
 const FILES=[
   './',
   './index.html',
   './styles.css',
   './heritage-app.css',
+  './design-system.css',
   './app.js',
   './manifest.webmanifest',
   './icon.svg',
@@ -34,7 +35,7 @@ self.addEventListener('install',event=>{
 self.addEventListener('activate',event=>{
   event.waitUntil(
     caches.keys()
-      .then(keys=>Promise.all(keys.filter(key=>key.startsWith('minh-triet-shell-')&&key!==CACHE).map(key=>caches.delete(key))))
+      .then(keys=>Promise.all(keys.filter(key=>key.startsWith('minh-triet-app-shell-')&&key!==CACHE).map(key=>caches.delete(key))))
       .then(()=>self.clients.claim())
   );
 });
