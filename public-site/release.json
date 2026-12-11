@@ -1,6 +1,6 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v11",
+  "release": "public-review-2026-12-11-v12",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
@@ -17,7 +17,9 @@
     "Added a sourced Cao Linh reference section: Nhân Gian Phật Giáo app metadata (52 books in the Khoa Cúng Phương Tiện category) and a 46-heading retailer-listed index for Phương Tiện Thông Dụng Khoa, clearly marked as secondary catalogue evidence.",
     "Added separate research records for Mông Sơn text sections, the Sớ Giải Oan Bạt Độ, the Giải Oan Kết ritual in Thủy Lục chư khoa, and commercial evidence distinguishing the đàn kết kit from the sớ đàn kết.",
     "Expanded the sớ catalogue to all 23 named entries in the consulted Sớ Điệp Công Văn PDF and added full lists of 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and 6 other ritual documents.",
-    "Added digitized primary witnesses: 1894 woodblock Thủy Lục Chư Khoa, a 122-page handwritten Thủy Lục Chư Khoa, and Phổ Nhân temple ritual volumes with Mông Sơn and Giải Kết entries."
+    "Added digitized primary witnesses: 1894 woodblock Thủy Lục Chư Khoa, a 122-page handwritten Thủy Lục Chư Khoa, and Phổ Nhân temple ritual volumes with Mông Sơn and Giải Kết entries.",
+    "Added the public Xưởng soạn sớ inside the existing Khoa nghi & Sớ sách atlas, with ritual-family selection, draft preview, local save/load/delete, multi-household print queue, browser print/PDF, and JSON backup/import.",
+    "Added separate manual input layers for verified Hán/Nôm original text, Hán-Việt reading, Vietnamese translation/annotation, and manually verified lunar date/Can Chi; the tool does not fabricate readings or calculate unsupported calendar values."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -33,6 +35,10 @@
     "The 52 books reported in the Nhân Gian Phật Giáo App Store description are not all individually named in public metadata; do not claim a complete 52-title list.",
     "The 46 entries attributed to Phương Tiện Thông Dụng Khoa are reproduced as retailer-listed headings, not verified against a scanned original table of contents.",
     "The Mông Sơn PDF includes modern editorial material alongside references to a 1922 print witness; transcription must separate the historical witness from modern editorial content and check rights.",
-    "The source PDF Sớ Điệp Công Văn was checked line by line: it lists 23 sớ (3 cầu an, 10 cầu siêu, 10 other), 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and 6 other văn bản. Older 21-sớ count omitted two Vu Lan sớ and is superseded."
+    "The source PDF Sớ Điệp Công Văn was checked line by line: it lists 23 sớ (3 cầu an, 10 cầu siêu, 10 other), 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and 6 other văn bản. Older 21-sớ count omitted two Vu Lan sớ and is superseded.",
+    "The sớ workshop is a local-first editorial MVP: drafts and print queues stay in the visitor's browser; no account, server storage, paid API or payment flow is used.",
+    "The 0.1 workshop generates a clearly labeled editorial Quốc ngữ scaffold and accepts manually verified Hán/Nôm, reading and translation layers. It is not a critical edition or approved ritual form.",
+    "Automatic Hán/Nôm conversion, automatic lunar/Can Chi/solar-term calculations, star/fortune calculations, exact traditional sớ layout profiles and a validated batch printer engine remain disabled pending source collation, lineage review and independent test cases.",
+    "Browser print/PDF is provided as an initial batch-print workflow; exact printer-specific paper calibration and hundreds-of-households throughput have not yet been benchmarked."
   ]
 }
