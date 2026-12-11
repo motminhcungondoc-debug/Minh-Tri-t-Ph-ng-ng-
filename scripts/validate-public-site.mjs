@@ -99,7 +99,7 @@ assert.ok(soEssay.includes('Vì sao lại có sớ sách?') && soEssay.toLocaleL
 assert.ok(researchCenter.includes('vi-sao-co-so-sach.html'), 'research center must link the sớ essay');
 assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
 assert.equal((app.match(/class="package-card/g)||[]).length,0,'public app must not show fixed ritual service package cards');
-for (const term of ['Sản phẩm số và biên soạn','Chuẩn bị lễ phẩm đơn giản theo phong tục','không công bố bảng giá đi lễ','không vay mượn hoặc sắm lễ vượt khả năng']) assert.ok(app.includes(term),'missing modest family ritual guidance: '+term);
+for (const term of ['Sản phẩm số và biên soạn','Gia đình có thể tự chuẩn bị lễ phẩm đơn giản theo phong tục','không công bố bảng giá đi lễ','không vay mượn hoặc sắm lễ vượt khả năng']) assert.ok(app.includes(term),'missing modest family ritual guidance: '+term);
 assert.doesNotMatch(app, /id="bang-gia"|href="#bang-gia"|1\.990\.000đ/, 'obsolete pricing section and legacy package price must not remain');
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
