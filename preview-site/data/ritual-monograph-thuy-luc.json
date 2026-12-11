@@ -38,11 +38,11 @@
     },
     {
       "id": "E3",
-      "source_id": "SRC-NLV-THUY-LUC-R1373-1894",
+      "source_id": "SRC-NLV-THUY-LUC-R1373",
       "type": "digitized_library_catalogue",
-      "claim": "Quyển 3, mã số hóa nlvnpf-1348-03, ký hiệu R.1373, năm 1894, 72 trang, khổ 31 x 20 cm.",
+      "claim": "Quyển 3, mã số hóa nlvnpf-1348-03, ký hiệu R.1373, 72 trang, khổ 31 x 20 cm; hồ sơ đang truy cập không đủ căn cứ chốt năm in.",
       "locator": "Hồ sơ số hóa Thủy Lục chư khoa (q.03)",
-      "strength": "catalogue_metadata_scan_reuse_rights_unverified",
+      "strength": "catalogue_metadata_date_unverified",
       "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOm&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----"
     },
     {
@@ -57,7 +57,7 @@
   ],
   "provisional_findings": [
     "Thư mục Viện Nghiên cứu Hán Nôm ghi nhận 4 bản in và 1 bản viết, gồm AC.340 (1797), VHt.19 (1894), VHt.12, Paris.SA.PD.2348 và AC.92.",
-    "Đã tìm được hai hồ sơ số hóa NLV năm 1894: R.1371 quyển 1 (78 trang) và R.1373 quyển 3 (72 trang). Chưa xác nhận hai hồ sơ này đồng nhất hoàn toàn với VHt.19.",
+    "Đã tìm được hồ sơ số hóa NLV: R.1371 quyển 1 (78 trang, hồ sơ ghi năm 1894) và R.1373 quyển 3 (72 trang; niên đại chưa chốt từ hồ sơ đang truy cập). Chưa xác nhận hai hồ sơ này đồng nhất hoàn toàn với VHt.19.",
     "Thư mục quy thuộc việc soạn cho Nguyên phái Trúc Lâm (Yên Tử); cần kiểm tra lời tựa, bạt, lạc khoản và đối chiếu văn bản trước khi kết luận tác giả/tập thể biên soạn.",
     "Thư mục mô tả nội dung gồm các khoa thỉnh Phật, nghinh sư, chiêu hồn, tiếp vong linh, tẩy uế, tạo lỗi, sám hối; đây là mô tả tóm lược, không phải danh sách đầy đủ mọi bản.",
     "Nghiên cứu về Ứng phó dư biên tổng tập mở ra hướng khảo sát trích dẫn và chuyển thể các khoa cúng từ Hán văn sang Nôm lục bát; cần truy vết từng đoạn về bản chứng.",
@@ -152,9 +152,9 @@
       "witness_id": "WIT-NLV-R1373",
       "shelfmark": "R.1373 / nlvnpf-1348-03",
       "form": "digitized_print_record",
-      "date": "1894",
+      "date": "Chưa xác minh trong hồ sơ NLV đã truy cập",
       "extent": "Quyển 3; 72 trang; 31 x 20 cm",
-      "catalogue_note": "Hồ sơ số hóa NLV; chưa xác nhận quan hệ đồng nhất với VHt.19.",
+      "catalogue_note": "Hồ sơ số hóa NLV; chưa xác nhận năm in hoặc quan hệ đồng nhất với VHt.19.",
       "source_ids": [
         "SRC-NLV-THUY-LUC-R1373-1894"
       ],
@@ -187,9 +187,9 @@
   "source_ids": [
     "SRC-VASS-THUY-LUC-CATALOG-001",
     "SRC-NLV-THUY-LUC-R1371-1894",
-    "SRC-NLV-THUY-LUC-R1373-1894",
+    "SRC-NLV-THUY-LUC-R1373",
     "SRC-VJOL-UNG-PHO-DU-BIEN-2022"
   ],
-  "next_step": "Bước kế tiếp: đối chiếu metadata và ảnh xem trực tuyến của hai hồ sơ NLV R.1371/R.1373; xin phép hoặc đăng ký đọc các bản AC.340, AC.92 và các bản VHt; sau đó phiên chép từng tờ và lập bảng dị bản. Không công bố ảnh scan khi chưa xác minh quyền.",
+  "next_step": "Bước kế tiếp: đối chiếu metadata và ảnh xem trực tuyến của hai hồ sơ NLV R.1371/R.1373; xác minh niên đại R.1373; xin phép hoặc đăng ký đọc các bản AC.340, AC.92 và các bản VHt; sau đó phiên chép từng tờ và lập bảng dị bản. Không công bố ảnh scan khi chưa xác minh quyền.",
   "earliest_catalogued_witness": "AC.340 — thư mục ghi in năm Cảnh Thịnh 5 (1797), 122 trang; đây là bản in có niên đại sớm nhất trong nhóm hiện được ghi nhận ở mục lục, không đồng nghĩa đã xác định được nguyên bản đầu tiên."
 }
