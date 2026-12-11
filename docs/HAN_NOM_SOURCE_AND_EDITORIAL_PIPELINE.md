@@ -70,3 +70,24 @@ OCR chỉ là gợi ý. Chỗ mờ hoặc không chắc phải đánh dấu [khu
 - Không có căn cứ gọi một mẫu Hoa ngữ là bản sớ Việt Nam.
 - Chưa có chuyên gia/nhà nghiên cứu được chỉ định để nghiệm thu cuối cùng.
 - Đây là đợt truy xuất nguồn và xây khung thư viện công khai đầu tiên, không phải hoàn tất toàn bộ kho.
+
+
+## Các bản ghi cụ thể đã truy xuất ngày 11/12/2026
+
+### Thủy Lục chư khoa 水陸諸科
+- Viện Nghiên cứu Hán Nôm, hồ sơ 3638: https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8351 — ghi 4 bản in và 1 bản viết; AC.340 (1797), VHt.19 (1894), VHt.12, Paris SA.PD.2348 và AC.92.
+- Việt Điển, bản 1894 tại chùa Thắng Nghiêm: https://viet-dien.com/read/124/1 — 430 trang theo giao diện; ghi nơi trùng san tại Bắc Ninh và người soạn/đóng góp Thích Lâm Tuệ Đăng.
+- Việt Điển, bản chùa Phổ Nhân: https://viet-dien.com/read/433/2 — ba quyển, ký hiệu 普仁禪寺042/043/044; metadata liệt kê nhiều khoa.
+- Việt Điển, Hồng Phúc tự tàng bản: https://viet-dien.com/read/25/1 — 74 trang, R.584.
+- Việt Điển, bản viết tay tnvnpf-137: https://viet-dien.com/read/687/1 — 119 trang, ghi các khoa triệu linh, giải kết, tạ quá, Tam phủ, đối khám, tiếp linh.
+
+### Các bản ghi nghi lễ khác
+- Tạp Tiếu chư khoa 雜醮諸科 (1849): https://viet-dien.com/read/213/1 — năm Tự Đức nhị niên, 5 quyển, 395 trang hiển thị, R.1352/R.1354–R.1357; metadata không đủ để tự gán toàn bộ là Đạo giáo.
+- Các khoa cúng thông dụng 各科供通用: https://viet-dien.com/read/670/1 — bản viết tay tnvnpf-092; ghi sám tạ phần mộ, an địa mạch thổ, lễ Táo quân, thí thực.
+- Biểu văn tập 表文集: https://viet-dien.com/read/492/1 — bản viết tay R.1731, 30 trang; tập tấu và thiếp mừng.
+- Cúng Phật khoa 供佛科: https://viet-dien.com/read/705/1 — bản viết tay tnvnpf-134; bản số hóa thiếu trang 2, 4 và 67.
+- Cúng Thánh khoa 供聖科: https://viet-dien.com/read/476/1 — tnvnpf-139, nghi lễ Đức Thánh Trần.
+- Chúc thực khoa 祝食科: https://viet-dien.com/read/463/1 — tnvnpf-142, metadata ghi thuộc nhóm khoa cúng Phật.
+- Tam giáo sớ văn hợp lục 三教疏文合錄 (1935): https://viet-dien.com/read/27/1 — hai quyển, R.1782/R.1783, Ngọc Sơn từ, Hà Thành. Phải phân loại từng văn bản con, không gộp thành một truyền thống.
+
+Các URL trên là đường dẫn đến bản ghi số hóa của thư viện. Chúng không đồng nghĩa dự án được quyền tải, tái xuất bản ảnh hoặc sao chép toàn bộ văn bản. Bản chép, phiên âm, dịch và hướng dẫn nghi lễ phải được làm từng bản, ghi vị trí trang/tờ, đối chiếu và kiểm quyền.
