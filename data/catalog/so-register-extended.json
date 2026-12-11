@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "status": "research_register_not_full_text",
-  "record_count": 152,
-  "unique_title_count": 152,
+  "record_count": 155,
+  "unique_title_count": 155,
   "description": "Sổ tra cứu bổ sung trích từ danh mục biên tập hiện có. Mục lục nguồn, thư viện số, thuật ngữ tham chiếu, danh mục chủ dự án cung cấp, đầu mục dự án và đầu mối sưu tầm được gắn trạng thái riêng. Không phải 152 bản văn đầy đủ hoặc 152 mẫu sớ đã nghiệm thu; một số mục có thể trùng/gần nghĩa với danh mục ở phần khác.",
   "source_note": "Giữ nguyên tên và ghi chú như hồ sơ nguồn. Đầu mối thirdparty chưa xác minh không được trình bày như văn bản cổ đã được chứng thực.",
   "records": [
@@ -1525,6 +1525,36 @@
       "status_label": "Đầu mối sưu tầm · chưa xác minh",
       "status_class": "red",
       "note": "Tài liệu sưu tầm; cần tách từng lễ tiết và dị bản."
+    },
+    {
+      "id": "SO-REG-153",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Khai Kinh Nhập Đàn (Giác Đạo Nguy Nguy)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên có trong mục lục Sớ Văn do Chùa Long Hưng công bố; cần đối chiếu bản scan và truyền bản."
+    },
+    {
+      "id": "SO-REG-154",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng I (Tội Do Tâm Tạo)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên có trong mục lục Sớ Văn do Chùa Long Hưng công bố; văn bản liên quan tạ quá/hoàn kinh đàn tràng, không tự đồng nhất với toàn bộ khoa Mông Sơn."
+    },
+    {
+      "id": "SO-REG-155",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng II (Phật Tâm Bất Muội)",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục nguồn",
+      "status_class": "",
+      "note": "Tên có trong mục lục Sớ Văn do Chùa Long Hưng công bố; là mục riêng, cần đối chiếu bản scan và dị bản."
     }
   ]
 }
