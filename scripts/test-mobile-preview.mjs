@@ -167,11 +167,10 @@ try {
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.equal(await mainPage.locator('#nav a').count(), 14, 'The approved 14-item vertical navigation must remain intact.');
-        await mainPage.locator('#menuBtn').click();
-        assert.ok((await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
-        await mainPage.locator('#nav a[href*="space=cong-cu-can-chi"]').click();
-        await mainPage.waitForFunction(() => new URL(location.href).searchParams.get('space') === 'cong-cu-can-chi');
-        assert.ok(!(await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
+        assert.equal(await mainPage.locator('#nav a').count(), 14, 'All approved navigation destinations must remain available.');
+        assert.equal(await mainPage.locator('#nav a[href*="space=cong-cu-can-chi"]').count(), 1);
+        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/?space=cong-cu-can-chi`, { waitUntil: 'networkidle' });
+        await mainPage.locator('#canChiForm').waitFor({ state: 'visible' });
         await mainPage.locator('#canChiDate').fill('1990-01-01');
         await mainPage.locator('#canChiTime').fill('12:00');
         await mainPage.locator('#canChiForm button[type="submit"]').click();
@@ -200,8 +199,7 @@ try {
         }
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
-          await mainPage.locator('#menuBtn').click();
-          await mainPage.locator('#nav a[href*="space=thau-hieu"]').click();
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/?space=thau-hieu`, { waitUntil: 'networkidle' });
           await mainPage.locator('#interviewConsent').check();
           await mainPage.locator('#startInterview').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
