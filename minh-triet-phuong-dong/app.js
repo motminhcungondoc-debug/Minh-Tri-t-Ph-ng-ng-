@@ -93,10 +93,25 @@ function buildInquiryText(){
  const chosen=moduleState.domains.filter(d=>moduleState.selected.has(d.id));
  return 'MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU TÌM HIỂU\n\nTôi muốn tìm hiểu các phân hệ sau:\n'+chosen.map(d=>'• '+d.name+' ('+d.id+')').join('\n')+'\n\nXin trao đổi về nội dung hiện có, phạm vi biên khảo, tình trạng hoàn thiện và cách tiếp cận phù hợp. Chưa xác nhận dịch vụ hoặc chi phí.';
 }
+function buildAIPacket(){
+ const selectedDomains=moduleState.domains.filter(d=>moduleState.selected.has(d.id)).map(d=>d.name).join('; ')||'Không gian tri thức Minh Triết Phương Đông';
+ return `Bạn là trợ lý nghiên cứu cộng tác của Minh Triết Phương Đông.
+1. Không bịa nguồn, số hiệu thư mục, bản in, niên đại, chữ Hán, âm đọc, bản dịch hoặc nghi thức.
+2. Phân biệt bản chứng sơ cấp, thư mục, nghiên cứu thứ cấp, truyền thống thực hành và diễn giải.
+3. Khi tìm nguồn sớ/khoa nghi, chỉ lập metadata thư mục và liên kết trực tiếp tới đơn vị lưu trữ. Không tải, sao chép, lưu trữ lại, OCR, đăng lại hoặc trích toàn văn ảnh scan; muốn xem bản số hóa thì mở tại kho gốc và tuân thủ điều khoản của họ.
+4. Không tạo bản văn giả cổ, không phục dựng phần khuyết bằng suy đoán, không biến danh mục thành bản nghi lễ hoàn chỉnh.
+5. Không ghép khoa, nghi thức, thần danh hoặc quy tắc thuộc truyền thống, địa phương, dòng truyền thừa khác nhau thành nghi quỹ mới. Dị bản phải ghi riêng.
+6. Ghi tên tài liệu, chữ Hán (nếu nguồn có), tác giả/biên soạn, niên đại, nơi lưu trữ, ký hiệu, quyển/tờ/trang, loại văn bản, truyền thống, đường dẫn, quyền và điều chưa xác minh.
+7. Tách nguyên văn, âm Hán-Việt, Pinyin khi áp dụng, dịch sát, dịch nghĩa và chú giải. Không gán Pinyin cho chữ Nôm.
+8. AI chỉ tạo bản nháp; người phụ trách Hán Nôm và người am hiểu đúng truyền thống hiệu đính; chủ dự án duyệt trước công bố.
+9. Không đưa dữ liệu cá nhân, bí mật, hồ sơ riêng hoặc tài liệu chưa được phép chia sẻ vào câu lệnh.
+LĨNH VỰC ĐANG CHỌN: ${selectedDomains}
+Chờ người dùng chủ động dán câu hỏi hoặc tài liệu được phép xử lý; nêu nguồn và mức độ chắc chắn.`;
+}
 function connectFreeAI(provider){
  const urls={gemini:'https://gemini.google.com/app',chatgpt:'https://chatgpt.com/',copilot:'https://copilot.microsoft.com/'};
- const packet='Bạn là trợ lý nghiên cứu của dự án Minh Triết Phương Đông. Hãy hỗ trợ theo các nguyên tắc: không bịa nguồn; tách dữ kiện, giả thuyết, truyền thống và diễn giải; giữ nguyên văn bản gốc và dị bản; ghi nguồn, phiên bản, giấy phép và mức độ chắc chắn; không biến huyền học thành kết luận khoa học; không đưa dữ liệu cá nhân hoặc bí mật vào câu trả lời. Hãy xử lý nội dung do người dùng chủ động dán vào sau chỉ dẫn này.\n\n[NGỮ CẢNH PHÂN HỆ] '+(moduleState.domains.filter(d=>moduleState.selected.has(d.id)).map(d=>d.name).join('; ')||'Không gian tri thức Minh Triết Phương Đông');
- try{navigator.clipboard?.writeText(packet).then(()=>toast('Đã sao chép bộ chỉ dẫn dùng chung. Dán vào AI vừa mở để tiếp tục.')).catch(()=>toast('Không thể tự sao chép; hãy dùng nút sao chép chỉ dẫn.'));}catch{}
+ const packet=buildAIPacket();
+ try{navigator.clipboard?.writeText(packet).then(()=>toast('Đã sao chép bộ chỉ dẫn và lĩnh vực đang chọn. Hãy tự dán vào trợ lý AI.')).catch(()=>toast('Không thể tự sao chép; dùng nút Sao chép bộ chỉ dẫn.'));}catch{}
  window.open(urls[provider]||urls.gemini,'_blank','noopener');
 }
 async function loadKnowledgeLibrary(){
@@ -104,6 +119,7 @@ async function loadKnowledgeLibrary(){
  const count=$('#moduleCount'),sourceList=$('#sourceList');
  const rightsLabel={
   public_domain_work_cc_by_sa_transcription:'Tác phẩm công cộng; bản chép cần ghi công/chia sẻ tương tự',
+  metadata_only_link_no_scan_copy:'Chỉ hiển thị metadata và liên kết nguồn; không sao chép scan',
   public_domain_claim_rights_review:'Tác phẩm cổ; bản chép/ảnh cần rà soát riêng',
   public_access_rights_unknown:'Có thể tra cứu; quyền tái phân phối chưa rõ',
   open_metadata_cc_by_sa_source_files_linked:'Metadata CC BY-SA; kiểm tra quyền từng tệp',
@@ -133,7 +149,9 @@ async function loadKnowledgeLibrary(){
    const sourceLinks=sourceUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(sourceUrls.length>1?(i===0?'Mở nguồn chính':'Điều khoản & quyền'):'Mở nguồn tham khảo')+'</a>').join('');
    const rightsLinks=rightsUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(u.includes('creativecommons.org')?'Xem giấy phép CC BY-SA':u.includes('cbeta')?'Điều khoản CBETA':'Mở tài liệu quyền')+'</a>').join('');
    const fallbackRight=rightsLinks|| (sourceUrls.length?'<a href="'+esc(sourceUrls[0])+'" target="_blank" rel="noopener noreferrer">Kiểm tra quyền tại nguồn</a>':'');
-   return '<article class="source-item"><div class="source-item-head"><div><h4>'+esc(s.name)+'</h4><small class="source-id">'+esc(s.id||'')+'</small></div><span class="source-type">'+esc(s.type||'Tư liệu')+'</span></div><p>'+esc(s.use||'')+'</p><small class="source-access">'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.rights_note?'<details class="source-rights"><summary>Quyền sử dụng và giới hạn</summary><p>'+esc(s.rights_note)+'</p></details>':'')+'<div class="source-links">'+(sourceLinks||'<span>Chưa có liên kết nguồn</span>')+fallbackRight+'</div></article>';
+   const metaLabels={tradition:'Truyền thống',catalogue_id:'Mã thư mục',call_number:'Ký hiệu kho',date:'Niên đại',extent:'Quy cách / số trang',format:'Loại hình',repository:'Nơi lưu trữ',description:'Mô tả thư mục'};
+   const metadataMarkup=s.metadata?'<dl class="source-metadata">'+Object.entries(metaLabels).filter(([key])=>s.metadata[key]).map(([key,label])=>'<div><dt>'+esc(label)+'</dt><dd>'+esc(s.metadata[key])+'</dd></div>').join('')+'</dl>':'';
+   return '<article class="source-item"><div class="source-item-head"><div><h4>'+esc(s.name)+'</h4><small class="source-id">'+esc(s.id||'')+'</small></div><span class="source-type">'+esc(s.type||'Tư liệu')+'</span></div><p>'+esc(s.use||'')+'</p>'+metadataMarkup+'<small class="source-access">'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.rights_note?'<details class="source-rights"><summary>Quyền sử dụng và giới hạn</summary><p>'+esc(s.rights_note)+'</p></details>':'')+'<div class="source-links">'+(sourceLinks||'<span>Chưa có liên kết nguồn</span>')+fallbackRight+'</div></article>';
   }).join('');
  }catch(error){
   count.textContent='Chưa nạp được kho dữ liệu. Danh mục gốc vẫn được giữ nguyên trong data/catalog/.';
@@ -149,7 +167,7 @@ document.addEventListener('click',async e=>{
  const serviceButton=e.target.closest('[data-select-service]');
  if(serviceButton){const name=serviceButton.dataset.selectService;const text='MINH TRIẾT PHƯƠNG ĐÔNG — TÔI MUỐN TRAO ĐỔI VỀ: '+name+'\nXin giới thiệu nội dung, phạm vi và trạng thái hoàn thiện hiện tại.';const contactUrl=$('.top-zalo')?.href;if(contactUrl)window.open(contactUrl,'_blank','noopener');try{await navigator.clipboard.writeText(text);toast('Đã sao chép lựa chọn. Dán nội dung vào cuộc trò chuyện Zalo.');}catch{toast('Đã mở Zalo. Trình duyệt chưa cấp quyền sao chép; cậu có thể tự ghi tên lĩnh vực.');}}
  const provider=e.target.closest('[data-ai-provider]');if(provider)connectFreeAI(provider.dataset.aiProvider);
- const copyAI=e.target.closest('[data-copy-ai-packet]');if(copyAI){const packet='Bạn là trợ lý nghiên cứu của Minh Triết Phương Đông. Không bịa nguồn; phân biệt chứng cứ, giả thuyết, truyền thống và diễn giải; giữ nguyên văn bản gốc và dị bản; nêu rõ nguồn, giấy phép và giới hạn. Không nhập dữ liệu cá nhân hoặc bí mật.';try{await navigator.clipboard.writeText(packet);toast('Đã sao chép bộ chỉ dẫn nghiên cứu dùng chung.');}catch{toast('Trình duyệt chưa cấp quyền sao chép.');}}
+ const copyAI=e.target.closest('[data-copy-ai-packet]');if(copyAI){const packet=buildAIPacket();try{await navigator.clipboard.writeText(packet);toast('Đã sao chép bộ chỉ dẫn, quy tắc nguồn và lĩnh vực đang chọn.');}catch{toast('Trình duyệt chưa cấp quyền sao chép.');}}
  const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}const contactUrl=$('.top-zalo')?.href;if(contactUrl)window.open(contactUrl,'_blank','noopener');try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu. Dán nội dung vào cuộc trò chuyện Zalo.');}catch{toast('Đã mở Zalo. Trình duyệt chưa cấp quyền sao chép; cậu có thể tự ghi lĩnh vực đã chọn.');}}
  const clear=e.target.closest('[data-clear-module-selection]');if(clear){moduleState.selected.clear();renderKnowledgeModules();}
 });

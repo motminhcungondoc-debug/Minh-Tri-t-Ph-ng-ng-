@@ -1,6 +1,6 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v17",
+  "release": "public-review-2026-12-11-v18",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
@@ -21,7 +21,10 @@
     "Added separate manual input layers for verified Hán/Nôm original text, Hán-Việt reading, Vietnamese translation/annotation, and manually verified lunar date/Can Chi; the tool does not fabricate readings or calculate unsupported calendar values.",
     "Refined the sớ editor with debounced local autosave and accurate output labels for the selected language layer.",
     "Clarified that Hán/Nôm and bilingual modes accept manually supplied, already-collated text layers; they do not auto-generate classical text.",
-    "Added visible cautions that ritual catalogue headings remain research leads until verified against local traditions and source witnesses, and that paper sizes still need printer-specific calibration."
+    "Added visible cautions that ritual catalogue headings remain research leads until verified against local traditions and source witnesses, and that paper sizes still need printer-specific calibration.",
+    "Added metadata-only source records for Buddhist, Daoist, multi-genre historical and Sán Dìu ritual materials, with repository links; no scans or full texts are copied.",
+    "Expanded the no-API-token AI handoff with source, rights and ritual-lineage safeguards.",
+    "Added a lightweight touch-flip reader for sớ drafts and device-native speech synthesis without third-party flipbook libraries or downloaded audio packs."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -45,6 +48,11 @@
     "Local autosave is browser/device-specific; visitors should export JSON to move drafts between devices or browsers. Clearing browser site data may remove local drafts.",
     "Hán/Nôm and bilingual options are available for manually entered source text, Hán-Việt reading and translation. Automated translation and unverified transcription remain off.",
     "The paper-size selector records the intended format only; the current browser print flow is not yet calibrated to specific sớ paper dimensions or printer drivers.",
-    "The expanded type selector contains research leads supplied by the project and sourced catalogues; each named sớ still requires its own edition/source record before being treated as a verified template."
+    "The expanded type selector contains research leads supplied by the project and sourced catalogues; each named sớ still requires its own edition/source record before being treated as a verified template.",
+    "The source register exposes bibliographic metadata and outbound links only; it does not embed, download, OCR, cache or republish scans.",
+    "Mixed historical compendia remain bibliographic collections; individual items require separate classification. Different Buddhist, Daoist and local traditions are not merged into a new ritual.",
+    "The flip reader paginates only user-entered draft fields; it does not create classical source text. Touch gestures and speech require browser/device testing.",
+    "Speech synthesis uses the browser/device voice engine. Raw Hán/Nôm reading is disabled to avoid false pronunciation; users may listen to verified Hán-Việt readings or Vietnamese translations.",
+    "AI handoff is manual copy/paste only. It does not use API tokens, automatically send content, or guarantee provider free-tier availability."
   ]
 }
