@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Danh mục nguồn mở và bản chứng nghiên cứu sớ Hán Nôm",
+  "updated": "2026-12-11",
+  "editorial_notice": "Danh mục nguồn để truy cập và đối chiếu. Không phải giấy phép sao chép toàn văn. Tình trạng quyền phải kiểm tra theo từng bản ghi và từng ảnh số hóa.",
+  "sources": [
+    {
+      "id": "SRC-DVN-HN-001",
+      "name": "Bộ sưu tập Hán-Nôm — Digitizing Việt Nam",
+      "kind": "digital_collection",
+      "url": "https://www.digitizingvietnam.com/vi/our-collections/han-nom-collection",
+      "coverage": [
+        "Hán",
+        "Nôm",
+        "văn bản chùa Thắng Nghiêm",
+        "văn bản chùa Phổ Nhân",
+        "tư liệu Thư viện Quốc gia"
+      ],
+      "regions": [
+        "Bắc Bộ"
+      ],
+      "region_status": "Có tư liệu chùa tại miền Bắc; không suy rộng mọi bản ghi thành bản Bắc Bộ.",
+      "access": "catalogue_and_digital_items",
+      "rights": "Kiểm tra điều khoản và quyền từng đối tượng; không mặc định được tái phân phối.",
+      "notes": "Nguồn số hóa do Hội Bảo tồn Chữ Nôm Việt Nam phối hợp Thư viện Quốc gia Việt Nam."
+    },
+    {
+      "id": "SRC-DVN-HUB-002",
+      "name": "Hán-Nôm Research Hub",
+      "kind": "research_portal",
+      "url": "https://www.digitizingvietnam.com/en/research/han-nom",
+      "coverage": [
+        "OCR Hán Nôm",
+        "tra cứu từ điển",
+        "MARKUS/IMMARKUS",
+        "kho số hóa"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Cổng nghiên cứu; vùng miền xác định theo từng tư liệu.",
+      "access": "open_portal",
+      "rights": "Tuân thủ điều khoản từng bộ sưu tập và công cụ.",
+      "notes": "Cổng tích hợp kho số hóa, OCR và công cụ nghiên cứu văn bản."
+    },
+    {
+      "id": "SRC-VNPF-003",
+      "name": "Thư viện số Hán-Nôm — VNPF và Thư viện Quốc gia Việt Nam",
+      "kind": "digital_library",
+      "url": "https://lib.nomfoundation.org/",
+      "coverage": [
+        "bản số hóa Hán Nôm",
+        "tư liệu Thư viện Quốc gia",
+        "tư liệu chùa"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Cần đọc metadata từng bản.",
+      "access": "digital_facsimiles",
+      "rights": "Không mặc định quyền tái sử dụng ảnh scan.",
+      "notes": "Dự án hợp tác số hóa từ năm 2006; metadata và ảnh phục vụ nghiên cứu."
+    },
+    {
+      "id": "SRC-VIETDIEN-004",
+      "name": "Việt Điển — Bộ sưu tập văn bản Hán-Nôm",
+      "kind": "digital_corpus",
+      "url": "https://viet-dien.com/collection?lang=vi",
+      "coverage": [
+        "777 văn bản",
+        "100,374 trang được công bố trên trang bộ sưu tập",
+        "表文集",
+        "各科供通用"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Không suy đoán vùng miền từ tên văn bản; cần metadata chi tiết.",
+      "access": "catalogue_with_page_images_and_OCR",
+      "rights": "Kiểm tra quyền từng văn bản/ảnh; không tải lại hàng loạt khi chưa có phép.",
+      "notes": "Hai nhan đề liên quan trực tiếp đến biểu văn và các khoa cúng; cần xác minh từng mục lục, bản và trang."
+    },
+    {
+      "id": "SRC-NLV-005",
+      "name": "Thư viện Quốc gia Việt Nam — Bộ sưu tập Hán-Nôm",
+      "kind": "national_library",
+      "url": "https://nlv.gov.vn/ef/han-nom-collection.html",
+      "coverage": [
+        "thư tịch Hán Nôm"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Theo hồ sơ từng thư tịch.",
+      "access": "catalogue_and_reference",
+      "rights": "Theo quy định của Thư viện Quốc gia.",
+      "notes": "Nguồn lưu trữ và tra cứu thư mục."
+    },
+    {
+      "id": "SRC-HANNOM-006",
+      "name": "Viện Nghiên cứu Hán Nôm",
+      "kind": "research_institute",
+      "url": "https://hannom.vass.gov.vn/",
+      "coverage": [
+        "thư mục Hán Nôm",
+        "bản in",
+        "bản viết",
+        "khoa nghi"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Phải tra từng ký hiệu và xuất xứ.",
+      "access": "catalogue_and_reading_room",
+      "rights": "Không mặc định có scan công khai hoặc quyền sao chép.",
+      "notes": "Một số tư liệu chỉ tra cứu tại phòng đọc; phải ghi rõ số hiệu, tờ và tình trạng tiếp cận."
+    },
+    {
+      "id": "SRC-VNPF-NOM-007",
+      "name": "Từ điển và công cụ chữ Nôm — VNPF",
+      "kind": "dictionary",
+      "url": "https://nomfoundation.org/nom-tools/Nom-Dictionary?uiLang=vi",
+      "coverage": [
+        "tra chữ Nôm",
+        "âm đọc",
+        "nghĩa"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Công cụ tra cứu; không phải bản chứng nghi lễ.",
+      "access": "online_lookup",
+      "rights": "Không sao chép cơ sở dữ liệu hàng loạt.",
+      "notes": "Dùng để đối chiếu chữ Nôm, không thay thế ảnh bản gốc."
+    },
+    {
+      "id": "SRC-UNICODE-008",
+      "name": "Unicode Unihan Database",
+      "kind": "character_reference",
+      "url": "https://www.unicode.org/charts/unihan.html",
+      "coverage": [
+        "thuộc tính chữ Hán",
+        "âm đọc tham chiếu",
+        "mã Unicode"
+      ],
+      "regions": [
+        "Không áp dụng"
+      ],
+      "region_status": "Nguồn kỹ thuật chữ Hán quốc tế.",
+      "access": "open_database",
+      "rights": "Unicode License 3.0; giữ thông báo bản quyền khi phân phối dữ liệu.",
+      "notes": "Không dùng Unihan để tự suy diễn âm Hán Việt hoặc âm chữ Nôm."
+    },
+    {
+      "id": "SRC-CHANT-009",
+      "name": "Mẫu văn sớ Phật giáo Hán văn đối chiếu — AMTB",
+      "kind": "comparative_sample",
+      "url": "https://www.amtb.tw/pdf/CH25-01-05.pdf",
+      "coverage": [
+        "biểu mẫu độ vong",
+        "văn sớ Phật giáo chữ Hán"
+      ],
+      "regions": [
+        "Ngoài Việt Nam"
+      ],
+      "region_status": "Tư liệu đối chiếu Phật giáo Hoa ngữ, không đại diện truyền thống Việt Nam.",
+      "access": "public_pdf",
+      "rights": "Chỉ dẫn liên kết; không sao chép bản PDF.",
+      "notes": "Có thể dùng để khảo sát cấu trúc biểu mẫu, không dùng làm bản mẫu Việt Nam."
+    },
+    {
+      "id": "SRC-PRAYER-010",
+      "name": "Dữ liệu Văn cúng Việt Nam — Nhật Nguyệt",
+      "kind": "modern_corpus",
+      "url": "https://nhatnguyet.org/bang/van-cung-viet-nam?lang=vi",
+      "coverage": [
+        "văn khấn",
+        "văn tế",
+        "sớ",
+        "sám kệ",
+        "metadata vùng miền"
+      ],
+      "regions": [
+        "Bắc Bộ",
+        "Trung Bộ",
+        "Nam Bộ"
+      ],
+      "region_status": "Mỗi dòng có trường vùng miền; phải xem nguồn gốc cụ thể. Có bản sưu tầm không nêu nguồn.",
+      "access": "open_data_catalogue",
+      "rights": "Không tự nhận quyền tái phân phối; trích dẫn và dẫn người đọc về nguồn.",
+      "notes": "Bộ dữ liệu công bố 456 dòng, trong đó có các mục không nêu nguồn; chỉ dùng để lập bản đồ nguồn và đối chiếu, không nhập toàn văn vào kho dự án."
+    },
+    {
+      "id": "SRC-DVN-BOOK-011",
+      "name": "Kho sách và tạp chí Hán-Nôm — Digitizing Việt Nam",
+      "kind": "bibliography",
+      "url": "https://www.digitizingvietnam.com/en/research/han-nom",
+      "coverage": [
+        "sách nghiên cứu",
+        "tạp chí",
+        "tư liệu tham khảo"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Theo từng ấn phẩm.",
+      "access": "open_portal",
+      "rights": "Theo quyền của từng ấn phẩm."
+    }
+  ],
+  "record_statuses": [
+    "catalogued",
+    "source_verified",
+    "scan_accessible",
+    "transcribed_diplomatic",
+    "transcribed_normalized",
+    "han_viet_reviewed",
+    "pinyin_reviewed_if_applicable",
+    "literal_translation_reviewed",
+    "literary_translation_reviewed",
+    "ritual_reviewed",
+    "rights_cleared",
+    "editor_approved",
+    "public"
+  ],
+  "regional_policy": {
+    "north": "Chỉ gán Bắc Bộ khi metadata/địa danh/tổ chức truyền thừa hoặc nghiên cứu chuyên ngành chứng minh.",
+    "central": "Chỉ gán Trung Bộ khi có bằng chứng xuất xứ cụ thể.",
+    "south": "Chỉ gán Nam Bộ khi có bằng chứng xuất xứ cụ thể.",
+    "unknown": "Mặc định chưa xác định vùng miền; không gán theo suy đoán."
+  }
+}
