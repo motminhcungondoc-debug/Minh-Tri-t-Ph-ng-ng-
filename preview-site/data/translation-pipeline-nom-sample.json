@@ -77,7 +77,7 @@
     }
   ],
   "rights_status": "only one character, reading and minimal bibliographic citation used; full third-party dictionary entry not redistributed",
-  "editorial_status": "lexeme_level_sample_pending_human_specialist_review",
+  "editorial_status": "sample_requires_human_review",
   "pipeline_checklist": [
     "source_metadata",
     "unicode_identification",
@@ -88,5 +88,6 @@
     "variant_status",
     "rights_review",
     "human_editorial_review"
-  ]
+  ],
+  "editorial_note": "Lexeme-level Nôm pipeline sample based on one cited dictionary entry; not a full textual witness or critical edition. Specialist review remains pending."
 }
