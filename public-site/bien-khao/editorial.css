@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 :root{--ed-ink:#24372e;--ed-paper:#f4efe3;--ed-paper2:#ebe4d5;--ed-gold:#b4935c;--ed-rust:#87483d;--ed-muted:#756d60;--ed-line:#d8cebb;--ed-serif:Georgia,"Times New Roman",serif;--ed-sans:Arial,"Segoe UI",sans-serif}
 body{background:var(--ed-paper);color:#302b24;font-family:var(--ed-sans)}
 .ed-wrap{width:min(1180px,calc(100% - 42px));margin-inline:auto}
@@ -71,3 +72,10 @@ body{background:var(--ed-paper);color:#302b24;font-family:var(--ed-sans)}
 .ed-reading-cover img{display:block;width:100%;height:clamp(190px,32vw,360px);object-fit:cover;object-position:center 42%;filter:saturate(.78)}
 .ed-reading-cover figcaption{padding:9px 14px;color:#756b5b;font-size:10px;letter-spacing:.06em}
 @media print{.ed-reading-cover{width:100%;margin:10px 0}.ed-reading-cover img{height:150px}}
+
+/* Minh Triet unified Vietnamese and Han typography */
+:root{--mt-font-ui:"Be Vietnam Pro",Arial,system-ui,sans-serif;--mt-font-display:"Noto Serif","Noto Serif SC","Noto Serif TC",Georgia,serif;--mt-font-han:"Noto Serif SC","Noto Serif TC","Noto Serif JP","HM HanNom A","HM HanNom B",serif}
+html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+h1,h2,h3,h4,h5,h6,.brand strong,.quick-card b,.price-card h3,.ed-title,.ed-section-head h2,.ed-feature h3,.ed-card h3{font-family:var(--mt-font-display)!important}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.calligraphy-preview .characters,.han-nom,.han-text,.nom-text{font-family:var(--mt-font-han)!important}

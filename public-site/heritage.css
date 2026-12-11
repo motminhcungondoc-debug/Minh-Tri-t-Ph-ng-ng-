@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 /* Minh Triet Heritage Library visual system — additive overrides */
 :root{
   --hm-ivory:#e9e0ce;--hm-paper:#f5f0e5;--hm-ink:#26372f;--hm-gold:#a7864f;
@@ -223,3 +224,10 @@ h1,h2,h3,h4,.section h2,.card h3,.quick-card b,.price-card h3,.essay h1,.essay h
 .hero h1{font-size:clamp(42px,6.5vw,76px);line-height:1.14;letter-spacing:-.02em}
 .section h2{font-size:clamp(28px,4vw,42px);line-height:1.28}
 @media(max-width:760px){body{font-size:15px;line-height:1.72}.hero h1{font-size:clamp(38px,10vw,54px)}.section h2{font-size:clamp(26px,7vw,33px)}}
+
+/* Minh Triet unified Vietnamese and Han typography */
+:root{--mt-font-ui:"Be Vietnam Pro",Arial,system-ui,sans-serif;--mt-font-display:"Noto Serif","Noto Serif SC","Noto Serif TC",Georgia,serif;--mt-font-han:"Noto Serif SC","Noto Serif TC","Noto Serif JP","HM HanNom A","HM HanNom B",serif}
+html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+h1,h2,h3,h4,h5,h6,.brand strong,.quick-card b,.price-card h3,.ed-title,.ed-section-head h2,.ed-feature h3,.ed-card h3{font-family:var(--mt-font-display)!important}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.calligraphy-preview .characters,.han-nom,.han-text,.nom-text{font-family:var(--mt-font-han)!important}
