@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Danh mục nguồn mở và bản chứng nghiên cứu sớ Hán Nôm",
+  "updated": "2026-12-11",
+  "editorial_notice": "Danh mục nguồn để truy cập và đối chiếu. Không phải giấy phép sao chép toàn văn. Tình trạng quyền phải kiểm tra theo từng bản ghi và từng ảnh số hóa. Đã truy xuất được các hồ sơ bản cụ thể của Thủy Lục chư khoa, Tạp Tiếu chư khoa, Biểu văn tập, Các khoa cúng thông dụng, Cúng Phật khoa, Cúng Thánh khoa, Chúc thực khoa và Tam giáo sớ văn hợp lục.",
+  "sources": [
+    {
+      "id": "SRC-DVN-HN-001",
+      "name": "Bộ sưu tập Hán-Nôm — Digitizing Việt Nam",
+      "kind": "digital_collection",
+      "url": "https://www.digitizingvietnam.com/vi/our-collections/han-nom-collection",
+      "coverage": [
+        "Hán",
+        "Nôm",
+        "văn bản chùa Thắng Nghiêm",
+        "văn bản chùa Phổ Nhân",
+        "tư liệu Thư viện Quốc gia"
+      ],
+      "regions": [
+        "Bắc Bộ"
+      ],
+      "region_status": "Có tư liệu chùa tại miền Bắc; không suy rộng mọi bản ghi thành bản Bắc Bộ.",
+      "access": "catalogue_and_digital_items",
+      "rights": "Kiểm tra điều khoản và quyền từng đối tượng; không mặc định được tái phân phối.",
+      "notes": "Nguồn số hóa do Hội Bảo tồn Chữ Nôm Việt Nam phối hợp Thư viện Quốc gia Việt Nam."
+    },
+    {
+      "id": "SRC-DVN-HUB-002",
+      "name": "Hán-Nôm Research Hub",
+      "kind": "research_portal",
+      "url": "https://www.digitizingvietnam.com/en/research/han-nom",
+      "coverage": [
+        "OCR Hán Nôm",
+        "tra cứu từ điển",
+        "MARKUS/IMMARKUS",
+        "kho số hóa"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Cổng nghiên cứu; vùng miền xác định theo từng tư liệu.",
+      "access": "open_portal",
+      "rights": "Tuân thủ điều khoản từng bộ sưu tập và công cụ.",
+      "notes": "Cổng tích hợp kho số hóa, OCR và công cụ nghiên cứu văn bản."
+    },
+    {
+      "id": "SRC-VNPF-003",
+      "name": "Thư viện số Hán-Nôm — VNPF và Thư viện Quốc gia Việt Nam",
+      "kind": "digital_library",
+      "url": "https://lib.nomfoundation.org/",
+      "coverage": [
+        "bản số hóa Hán Nôm",
+        "tư liệu Thư viện Quốc gia",
+        "tư liệu chùa"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Cần đọc metadata từng bản.",
+      "access": "digital_facsimiles",
+      "rights": "Không mặc định quyền tái sử dụng ảnh scan.",
+      "notes": "Dự án hợp tác số hóa từ năm 2006; metadata và ảnh phục vụ nghiên cứu."
+    },
+    {
+      "id": "SRC-VIETDIEN-004",
+      "name": "Việt Điển — Bộ sưu tập văn bản Hán-Nôm",
+      "kind": "digital_corpus",
+      "url": "https://viet-dien.com/collection?lang=vi",
+      "coverage": [
+        "777 văn bản",
+        "100,374 trang được công bố trên trang bộ sưu tập",
+        "表文集",
+        "各科供通用"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Không suy đoán vùng miền từ tên văn bản; cần metadata chi tiết.",
+      "access": "catalogue_with_page_images_and_OCR",
+      "rights": "Kiểm tra quyền từng văn bản/ảnh; không tải lại hàng loạt khi chưa có phép.",
+      "notes": "Hai nhan đề liên quan trực tiếp đến biểu văn và các khoa cúng; cần xác minh từng mục lục, bản và trang."
+    },
+    {
+      "id": "SRC-NLV-005",
+      "name": "Thư viện Quốc gia Việt Nam — Bộ sưu tập Hán-Nôm",
+      "kind": "national_library",
+      "url": "https://nlv.gov.vn/ef/han-nom-collection.html",
+      "coverage": [
+        "thư tịch Hán Nôm"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Theo hồ sơ từng thư tịch.",
+      "access": "catalogue_and_reference",
+      "rights": "Theo quy định của Thư viện Quốc gia.",
+      "notes": "Nguồn lưu trữ và tra cứu thư mục."
+    },
+    {
+      "id": "SRC-HANNOM-006",
+      "name": "Viện Nghiên cứu Hán Nôm",
+      "kind": "research_institute",
+      "url": "https://hannom.vass.gov.vn/",
+      "coverage": [
+        "thư mục Hán Nôm",
+        "bản in",
+        "bản viết",
+        "khoa nghi"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Phải tra từng ký hiệu và xuất xứ.",
+      "access": "catalogue_and_reading_room",
+      "rights": "Không mặc định có scan công khai hoặc quyền sao chép.",
+      "notes": "Một số tư liệu chỉ tra cứu tại phòng đọc; phải ghi rõ số hiệu, tờ và tình trạng tiếp cận."
+    },
+    {
+      "id": "SRC-VNPF-NOM-007",
+      "name": "Từ điển và công cụ chữ Nôm — VNPF",
+      "kind": "dictionary",
+      "url": "https://nomfoundation.org/nom-tools/Nom-Dictionary?uiLang=vi",
+      "coverage": [
+        "tra chữ Nôm",
+        "âm đọc",
+        "nghĩa"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Công cụ tra cứu; không phải bản chứng nghi lễ.",
+      "access": "online_lookup",
+      "rights": "Không sao chép cơ sở dữ liệu hàng loạt.",
+      "notes": "Dùng để đối chiếu chữ Nôm, không thay thế ảnh bản gốc."
+    },
+    {
+      "id": "SRC-UNICODE-008",
+      "name": "Unicode Unihan Database",
+      "kind": "character_reference",
+      "url": "https://www.unicode.org/charts/unihan.html",
+      "coverage": [
+        "thuộc tính chữ Hán",
+        "âm đọc tham chiếu",
+        "mã Unicode"
+      ],
+      "regions": [
+        "Không áp dụng"
+      ],
+      "region_status": "Nguồn kỹ thuật chữ Hán quốc tế.",
+      "access": "open_database",
+      "rights": "Unicode License 3.0; giữ thông báo bản quyền khi phân phối dữ liệu.",
+      "notes": "Không dùng Unihan để tự suy diễn âm Hán Việt hoặc âm chữ Nôm."
+    },
+    {
+      "id": "SRC-CHANT-009",
+      "name": "Mẫu văn sớ Phật giáo Hán văn đối chiếu — AMTB",
+      "kind": "comparative_sample",
+      "url": "https://www.amtb.tw/pdf/CH25-01-05.pdf",
+      "coverage": [
+        "biểu mẫu độ vong",
+        "văn sớ Phật giáo chữ Hán"
+      ],
+      "regions": [
+        "Ngoài Việt Nam"
+      ],
+      "region_status": "Tư liệu đối chiếu Phật giáo Hoa ngữ, không đại diện truyền thống Việt Nam.",
+      "access": "public_pdf",
+      "rights": "Chỉ dẫn liên kết; không sao chép bản PDF.",
+      "notes": "Có thể dùng để khảo sát cấu trúc biểu mẫu, không dùng làm bản mẫu Việt Nam."
+    },
+    {
+      "id": "SRC-PRAYER-010",
+      "name": "Dữ liệu Văn cúng Việt Nam — Nhật Nguyệt",
+      "kind": "modern_corpus",
+      "url": "https://nhatnguyet.org/bang/van-cung-viet-nam?lang=vi",
+      "coverage": [
+        "văn khấn",
+        "văn tế",
+        "sớ",
+        "sám kệ",
+        "metadata vùng miền"
+      ],
+      "regions": [
+        "Bắc Bộ",
+        "Trung Bộ",
+        "Nam Bộ"
+      ],
+      "region_status": "Mỗi dòng có trường vùng miền; phải xem nguồn gốc cụ thể. Có bản sưu tầm không nêu nguồn.",
+      "access": "open_data_catalogue",
+      "rights": "Không tự nhận quyền tái phân phối; trích dẫn và dẫn người đọc về nguồn.",
+      "notes": "Bộ dữ liệu công bố 456 dòng, trong đó có các mục không nêu nguồn; chỉ dùng để lập bản đồ nguồn và đối chiếu, không nhập toàn văn vào kho dự án."
+    },
+    {
+      "id": "SRC-DVN-BOOK-011",
+      "name": "Kho sách và tạp chí Hán-Nôm — Digitizing Việt Nam",
+      "kind": "bibliography",
+      "url": "https://www.digitizingvietnam.com/en/research/han-nom",
+      "coverage": [
+        "sách nghiên cứu",
+        "tạp chí",
+        "tư liệu tham khảo"
+      ],
+      "regions": [
+        "Toàn quốc"
+      ],
+      "region_status": "Theo từng ấn phẩm.",
+      "access": "open_portal",
+      "rights": "Theo quyền của từng ấn phẩm."
+    }
+  ],
+  "record_statuses": [
+    "catalogued",
+    "source_verified",
+    "scan_accessible",
+    "transcribed_diplomatic",
+    "transcribed_normalized",
+    "han_viet_reviewed",
+    "pinyin_reviewed_if_applicable",
+    "literal_translation_reviewed",
+    "literary_translation_reviewed",
+    "ritual_reviewed",
+    "rights_cleared",
+    "editor_approved",
+    "public"
+  ],
+  "regional_policy": {
+    "north": "Chỉ gán Bắc Bộ khi metadata/địa danh/tổ chức truyền thừa hoặc nghiên cứu chuyên ngành chứng minh.",
+    "central": "Chỉ gán Trung Bộ khi có bằng chứng xuất xứ cụ thể.",
+    "south": "Chỉ gán Nam Bộ khi có bằng chứng xuất xứ cụ thể.",
+    "unknown": "Mặc định chưa xác định vùng miền; không gán theo suy đoán."
+  },
+  "verified_records": [
+    {
+      "id": "WIT-THUY-LUC-VASS-3638",
+      "title": "Thủy Lục chư khoa 水陸諸科",
+      "source": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8351",
+      "status": "institutional_catalogue_verified",
+      "tradition": "Phật giáo",
+      "region": "Chưa gán vùng cho toàn bộ tập hợp",
+      "metadata": "Viện Nghiên cứu Hán Nôm ghi 4 bản in và 1 bản viết: AC.340 in năm Cảnh Thịnh 5 (1797), 122 trang; VHt.19 chùa Vĩnh Phúc in năm Thành Thái 6 (1894), 150 trang; VHt.12 cùng lần in VHt.19, 106 trang; Paris SA.PD.2348 in tại chùa Hồng Phúc, 288 trang; AC.92 bản viết, 106 trang.",
+      "note": "Danh mục ghi các khoa trong chùa như thỉnh Phật, nghinh sư, chiêu hồn, tiếp vong linh, tẩy uế, tạo lỗi, sám hối. Phải mở từng bản để đối chiếu dị bản."
+    },
+    {
+      "id": "WIT-THUY-LUC-TN-1894",
+      "title": "Thủy Lục chư khoa 水陸諸科 — bản 1894",
+      "source": "https://viet-dien.com/read/124/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Phật giáo",
+      "region": "Bắc Bộ (Bắc Ninh theo thông tin nơi khắc/in)",
+      "metadata": "Ghi người soạn/đóng góp Thích Lâm Tuệ Đăng; năm Thành Thái 6 (1894); bản trùng san tại Từ Sơn, Vũ Giang, Phù Lãng, Vĩnh Phúc; lưu tại chùa Thắng Nghiêm; 430 trang theo giao diện số hóa.",
+      "note": "Metadata gốc của Việt Điển nêu nhiều khoa: nghinh sư, tiếp linh, chuyển luân, cấp thủy, tịnh trù, giải uế, phá ngục, giải kết, Mông Sơn, bảo đài, tạ quá."
+    },
+    {
+      "id": "WIT-THUY-LUC-PN",
+      "title": "Thủy Lục chư khoa 水陸諸科 — bộ bản chùa Phổ Nhân",
+      "source": "https://viet-dien.com/read/433/2",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Phật giáo",
+      "region": "Chưa xác định",
+      "metadata": "Ba quyển, 136/158/148 trang; bản khắc in; ký hiệu 普仁禪寺042/043/044; nguồn gốc chùa Phổ Nhân; metadata liệt kê Mông Sơn, thăng bảo đài, chúc thực, thập cúng, thỉnh Mục Liên, thỉnh Địa Tạng, thụ phướn, giải kết, mãn tán tạ khóa nghi.",
+      "note": "Trang mở là trang 2; cần duyệt từng trang trước khi chép toàn văn."
+    },
+    {
+      "id": "WIT-THUY-LUC-HONGPHUC",
+      "title": "Thủy Lục chư khoa 水陸諸科 — bản Hồng Phúc",
+      "source": "https://viet-dien.com/read/25/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Phật giáo",
+      "region": "Chưa xác định",
+      "metadata": "74 trang; bản khắc in; Hồng Phúc tự tàng bản; ký hiệu R.584; lưu dấu nguồn gốc Thư viện Quốc gia Việt Nam.",
+      "note": "Không đồng nhất với các bản 1894 hoặc bản Phổ Nhân."
+    },
+    {
+      "id": "WIT-THUY-LUC-MANUSCRIPT",
+      "title": "Thủy Lục chư khoa 水陸諸科 — bản viết tnvnpf-137",
+      "source": "https://viet-dien.com/read/687/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Phật giáo (theo ghi chú danh mục)",
+      "region": "Chưa xác định",
+      "metadata": "119 trang theo giao diện; bản viết tay chữ Hán; ký hiệu tnvnpf-137; ghi các khoa triệu linh, giải kết, tạ quá, kết giải, Tam phủ, đối khám, tiếp linh.",
+      "note": "Bản viết tay khác biệt với các bản khắc in; cần giữ nguyên các dị thể."
+    },
+    {
+      "id": "WIT-TAP-TIEU-1849",
+      "title": "Tạp Tiếu chư khoa 雜醮諸科",
+      "source": "https://viet-dien.com/read/213/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Khoa nghi — chưa phân định hệ phái",
+      "region": "Chưa xác định",
+      "metadata": "Năm Tự Đức nhị niên (1849); 5 quyển, tổng hiển thị 395 trang; bản khắc in; ký hiệu R.1352, R.1354, R.1355, R.1356, R.1357; bản gốc tại Thư viện Quốc gia Việt Nam.",
+      "note": "Danh mục ghi subject Philosophy, không đủ căn cứ tự gán toàn bộ văn bản là Đạo giáo."
+    },
+    {
+      "id": "WIT-ALL-RITES-108",
+      "title": "Các khoa cúng thông dụng 各科供通用",
+      "source": "https://viet-dien.com/read/670/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Khoa cúng — chưa phân định hệ phái",
+      "region": "Chưa xác định",
+      "metadata": "Bản viết tay chữ Hán; ký hiệu tnvnpf-092; 108 trang trên bộ sưu tập, 110 trang trong mô tả vật lý; ghi chép bốn khoa: sám tạ phần mộ, an địa mạch thổ, lễ Táo quân, thí thực khoa; nguồn gốc Việt Nam.",
+      "note": "Metadata ghi subject Bạ Tịch/Public Registers. Cần giữ nguyên phân loại thư mục, không gán mặc định là Đạo giáo."
+    },
+    {
+      "id": "WIT-BIEU-VAN-R1731",
+      "title": "Biểu văn tập 表文集",
+      "source": "https://viet-dien.com/read/492/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Biểu văn / công văn — chưa phân định nghi lễ",
+      "region": "Chưa xác định",
+      "metadata": "30 trang; bản viết tay chữ Hán; ký hiệu R.1731; bản gốc tại Thư viện Quốc gia Việt Nam; tập tấu và thiếp mừng, gồm nhiều biểu văn của các tác giả khác nhau.",
+      "note": "Không tự động xem toàn bộ tập này là sớ nghi lễ tôn giáo."
+    },
+    {
+      "id": "WIT-CUNG-PHAT-134",
+      "title": "Cúng Phật khoa 供佛科",
+      "source": "https://viet-dien.com/read/705/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Phật giáo",
+      "region": "Chưa xác định",
+      "metadata": "Bản viết tay chữ Hán; ký hiệu tnvnpf-134; 185 trang trên giao diện, mô tả vật lý 193 trang; bản số hóa thiếu trang 2, 4 và 67; ghi nhiều khoa như cúng Phật, phát tấu, phát đại quan đơn, tiếp linh, triệu linh.",
+      "note": "Phải đánh dấu trang khuyết; không tự điền nội dung còn thiếu."
+    },
+    {
+      "id": "WIT-CUNG-THANH-139",
+      "title": "Cúng Thánh khoa 供聖科",
+      "source": "https://viet-dien.com/read/476/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Tín ngưỡng thờ Đức Thánh Trần",
+      "region": "Chưa xác định",
+      "metadata": "25 trang; bản viết tay chữ Hán; ký hiệu tnvnpf-139; ghi là khoa lễ Đức Thánh Trần dùng trong lễ hội Đức Thánh Trần hằng năm.",
+      "note": "Tách riêng với khoa Phật giáo."
+    },
+    {
+      "id": "WIT-CHUC-THUC-142",
+      "title": "Chúc thực khoa 祝食科",
+      "source": "https://viet-dien.com/read/463/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Phật giáo",
+      "region": "Chưa xác định",
+      "metadata": "15 trang; bản viết tay chữ Hán; ký hiệu tnvnpf-142; được ghi là một trong các khoa cúng Phật thông dụng; liên hệ Giải tống hung thần khoa, Tam xa khoa, Quy sơn sớ.",
+      "note": "Cần đọc toàn bản để xác định phạm vi và cách dùng."
+    },
+    {
+      "id": "WIT-TAM-GIAO-SO-1935",
+      "title": "Tam giáo sớ văn hợp lục 三教疏文合錄",
+      "source": "https://viet-dien.com/read/27/1",
+      "status": "digital_record_and_catalogue_verified",
+      "tradition": "Tập hợp văn sớ Tam giáo — phải phân loại từng văn bản con",
+      "region": "Bắc Bộ (Ngọc Sơn từ, Hà Thành theo metadata)",
+      "metadata": "Năm Bảo Đại 10 (1935); khắc in; 2 quyển, 48 và 55 trang; ký hiệu R.1782/R.1783; nơi khắc/in Ngọc Sơn từ, Hà Thành; nguồn gốc Thư viện Quốc gia Việt Nam.",
+      "note": "Nhan đề Tam giáo không cho phép gộp nội dung Phật–Đạo–Nho; từng bài phải được định loại riêng."
+    }
+  ]
+}
