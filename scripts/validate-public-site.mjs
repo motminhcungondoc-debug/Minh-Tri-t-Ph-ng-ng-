@@ -17,7 +17,7 @@ const required = [
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
   'data/catalog/knowledge-domains.json',
-  'data/catalog/source-register.json','data/catalog/han-nom-source-register.json',
+  'data/catalog/source-register.json','data/research/han-nom-source-catalog.json','data/catalog/han-nom-source-register.json',
   'data/questionnaires/intake-v1.json',
   'src/calendar/sexagenary-day-hour.js',
   'src/human-understanding/adaptive-interview.js',
@@ -97,6 +97,8 @@ assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-d
 assert.ok(ritualAtlas.includes('21') && ritualAtlas.includes('13 ĐIỆP CẦU SIÊU') && ritualAtlas.includes('8 ĐIỆP CÚNG ĐÁM') && ritualAtlas.includes('10 TRẠNG'), 'ritual atlas must show documented sớ/điệp/trạng counts');
 assert.ok(ritualAtlas.includes('Thủy Lục đại đàn') && ritualAtlas.includes('55.000.000–145.000.000đ+') && ritualAtlas.includes('dự toán nội bộ'), 'ritual atlas must disclose multi-scale đàn tràng budget assumptions');
 assert.ok(hanNomLibrary.includes('Bộ sưu tập Hán-Nôm') && hanNomLibrary.includes('Việt Điển') && hanNomLibrary.includes('Bắc Bộ') && hanNomLibrary.includes('Trung Bộ') && hanNomLibrary.includes('Nam Bộ'), 'sourced Hán-Nôm library must expose public collections and regional evidence policy');
+assert.match(hanNomLibrary, /<meta name="robots" content="index,follow">/);
+assert.match(calculators, /<meta name="robots" content="index,follow">/);
 assert.ok(calculators.includes('Tứ diệu đế') && calculators.includes('Tính cung phi') && calculators.includes('Lập Xuân') && calculators.includes('Tử Vi Đẩu Số'), 'public calculator page must expose Buddhist number lookup, Ba Zhai prototype and honest engine limits');
 assert.ok(hanNomCatalog.sources.length >= 10 && hanNomCatalog.sources.every(source => source.id && source.url && source.rights), 'Hán-Nôm source catalogue must include source identity, links and rights status');
 assert.ok(app.includes('thu-vien-so-han-nom.html') && app.includes('cong-cu-tinh-toan.html'), 'main app must link the new public research library and calculator');
