@@ -176,6 +176,27 @@ try {
         await mainPage.locator('#canChiForm button[type="submit"]').click();
         assert.ok((await mainPage.locator('#canChiResult').innerText()).includes('Can Chi ngày'));
         await noHorizontalOverflow(mainPage, width, 'primary-app-calendar');
+        if (width === 390) {
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/khoa-nghi-so-sach.html`, { waitUntil: 'networkidle' });
+          await mainPage.locator('#so-workshop').waitFor({ state: 'visible' });
+          assert.ok((await mainPage.locator('body').innerText()).includes('Bản đồ Khoa nghi'));
+          await noHorizontalOverflow(mainPage, width, 'sourced-so-atlas');
+          await mainPage.goto(`http://127.0.0.1:${port}/public-site/research/han-nom-khoa-nghi.html`, { waitUntil: 'networkidle' });
+          assert.ok((await mainPage.locator('body').innerText()).includes('Các khoa cúng thông dụng'));
+          assert.ok((await mainPage.locator('body').innerText()).includes('Tam giáo sớ văn hợp lục'));
+          await noHorizontalOverflow(mainPage, width, 'han-nom-source-dossier');
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/cong-cu-tinh-toan.html`, { waitUntil: 'networkidle' });
+          await mainPage.locator('#phatNumber').selectOption('8');
+          await mainPage.locator('#phatLookup').click();
+          assert.ok((await mainPage.locator('#phatResult').innerText()).includes('Bát chính đạo'));
+          await mainPage.locator('#kuaYear').fill('1990');
+          await mainPage.locator('#kuaRule').selectOption('male');
+          await mainPage.locator('#kuaCalculate').click();
+          assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông tứ mệnh'));
+          assert.ok((await mainPage.locator('#kuaResult').innerText()).includes('Đông Nam'));
+          await noHorizontalOverflow(mainPage, width, 'research-calculators');
+          await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/index.html`, { waitUntil: 'networkidle' });
+        }
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
           await mainPage.locator('#menuBtn').click();
