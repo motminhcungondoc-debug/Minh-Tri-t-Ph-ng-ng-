@@ -1,6 +1,6 @@
 {
   "schema_version": "0.3.0",
-  "status": "two_met_cursive_rubbing_records_api_checked_before_display",
+  "status": "two_met_cursive_calligraphy_records_api_rights_checked_before_display",
   "sample_text": {
     "text": "天地玄黃",
     "han_viet": "Thiên Địa Huyền Hoàng",
@@ -126,23 +126,23 @@
       ]
     },
     {
-      "id": "MET-64065",
-      "met_object_id": 64065,
-      "title": "Cursive Calligraphy",
-      "title_vi": "Cursive Calligraphy — bản thác thư pháp",
-      "date": "Thế kỷ 20",
+      "id": "MET-51869",
+      "met_object_id": 51869,
+      "title": "Calligraphy (Caoshu)",
+      "title_vi": "Thảo thư (Caoshu) — mô phỏng phong cách Hoài Tố",
+      "date": "Ming or Qing dynasty (The Met record)",
       "culture": "China",
-      "medium": "Ink on paper",
-      "classification": "Rubbing",
-      "object_number": "1977.375.50a, b",
+      "medium": "Handscroll; ink on paper",
+      "classification": "Calligraphy",
+      "object_number": "1989.363.1",
       "script_style": "草書 · Thảo thư",
-      "note": "Bản thác thư pháp trong bộ sưu tập The Met; không mô tả là bút tích gốc. Ảnh chỉ hiện khi API xác nhận isPublicDomain=true.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/64065",
-      "rights": "The Met Open Access; runtime API verification required.",
+      "note": "The Met ghi tác giả vô danh, theo phong cách Hoài Tố (After Huaisu); không phải bút tích của Hoài Tố và không gán tác giả cụ thể.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/51869",
+      "rights": "The Met Public Domain; runtime API verification required.",
       "source_ids": [
-        "SRC-MET-64065"
+        "SRC-MET-51869"
       ]
     }
   ],
-  "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ đây là bản thác/rubbing, không gán nhầm thành bút tích gốc. Nếu API lỗi hoặc quyền không xác nhận, chỉ hiện liên kết hồ sơ."
+  "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ phân loại, tác giả hoặc tình trạng khuyết danh của từng tác phẩm; không nhầm bản thác với bút tích gốc hoặc gán sai tác giả."
 }
