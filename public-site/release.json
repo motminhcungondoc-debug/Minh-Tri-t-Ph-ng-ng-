@@ -7,7 +7,8 @@
     "Expanded Thuy Luc catalogue research dossier",
     "Vietnamese prayer editorial samples",
     "Lifetime prayer package listed at 199000 VND; payments disabled",
-    "PWA device transfer via JSON backup and restore"
+    "PWA device transfer via JSON backup and restore",
+    "Public build now adds indexable metadata to the main app and research PWA."
   ],
   "notes": [
     "Static public site build is allowlisted; internal docs and backups are excluded.",
