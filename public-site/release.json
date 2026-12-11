@@ -8,7 +8,8 @@
     "Vietnamese prayer editorial samples",
     "Lifetime prayer package listed at 199000 VND; payments disabled",
     "PWA device transfer via JSON backup and restore",
-    "Public build now adds indexable metadata to the main app and research PWA."
+    "Public build now adds indexable metadata to the main app and research PWA.",
+    "Added Gia lễ hoặc vấn, Thọ Mai gia lễ and Vietnamese prayer corpus research references; no third-party full texts imported."
   ],
   "notes": [
     "Static public site build is allowlisted; internal docs and backups are excluded.",
