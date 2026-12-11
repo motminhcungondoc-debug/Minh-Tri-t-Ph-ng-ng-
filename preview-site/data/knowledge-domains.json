@@ -21,9 +21,17 @@
         "sát thổ",
         "Tứ phủ",
         "Trần triều",
-        "gia lễ"
+        "gia lễ",
+        "nghi thức tang lễ",
+        "lễ tưởng niệm"
       ],
-      "status": "catalogue_seed"
+      "status": "catalogue_seed",
+      "life_stages": [
+        "family",
+        "later",
+        "farewell"
+      ],
+      "editorial_note": "Bổ sung nhánh tang lễ và tưởng niệm; từng nghi thức phải ghi rõ truyền thống, vùng miền, bản chứng và nguồn."
     },
     {
       "id": "HM-MT-002",
@@ -39,10 +47,20 @@
         "nhập trạch",
         "thần linh bản gia",
         "đền phủ",
-        "chùa"
+        "chùa",
+        "Thọ Mai Gia Lễ",
+        "lễ thành phục",
+        "lễ an táng",
+        "lễ giỗ và tưởng niệm"
       ],
       "status": "catalogue_seed",
-      "product_id": "LIB-VAN-KHAN-LIFETIME"
+      "product_id": "LIB-VAN-KHAN-LIFETIME",
+      "life_stages": [
+        "family",
+        "later",
+        "farewell"
+      ],
+      "editorial_note": "Bổ sung Thọ Mai Gia Lễ như một đầu mối nghiên cứu gia lễ; không tự coi một dị bản là quy chuẩn duy nhất."
     },
     {
       "id": "HM-MT-003",
