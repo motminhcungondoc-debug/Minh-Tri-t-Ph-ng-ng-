@@ -8,6 +8,14 @@ const copy = async (source, target) => {
   await cp(resolve(root, source), resolve(out, target), { recursive: true, force: true });
 };
 
+const makeIndexable = html => {
+  const tag = '<meta name="robots" content="index,follow">';
+  if (/<meta name="robots" content="[^"]+">/i.test(html)) {
+    return html.replace(/<meta name="robots" content="[^"]+">/i, tag);
+  }
+  return html.replace(/<meta charset="[^"]+">/i, match => match + '\n  ' + tag);
+};
+
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
@@ -24,7 +32,7 @@ await copy('src/human-understanding', 'src/human-understanding');
 
 const appIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
 let appIndex = await readFile(appIndexPath, 'utf8');
-appIndex = appIndex.replace(/<meta name="robots" content="[^"]+">/i, '<meta name="robots" content="index,follow">');
+appIndex = makeIndexable(appIndex);
 const contactPattern = /<div class="contact-card">[\s\S]*?<\/section>/i;
 if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish an unreviewed contact detail.');
 appIndex = appIndex.replace(contactPattern, '<div class="contact-card"><div><div class="eyebrow">KÊNH LIÊN HỆ</div><h3>Thông tin liên hệ chính thức</h3><small>Kênh liên hệ sẽ được cập nhật sau khi chủ dự án xác nhận thông tin công khai.</small></div></div></section>');
@@ -32,12 +40,12 @@ await writeFile(appIndexPath, appIndex, 'utf8');
 
 const researchIndexPath = resolve(out, 'preview-site/index.html');
 let researchIndex = await readFile(researchIndexPath, 'utf8');
-researchIndex = researchIndex.replace(/<meta name="robots" content="[^"]+">/i, '<meta name="robots" content="index,follow">');
+researchIndex = makeIndexable(researchIndex);
 await writeFile(researchIndexPath, researchIndex, 'utf8');
 
 const landingPath = resolve(out, 'index.html');
 let landing = await readFile(landingPath, 'utf8');
-landing = landing.replace(/<meta name="robots" content="[^"]+">/i, '<meta name="robots" content="index,follow">');
+landing = makeIndexable(landing);
 await writeFile(landingPath, landing, 'utf8');
 
 await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
