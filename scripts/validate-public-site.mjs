@@ -57,10 +57,12 @@ assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('upload
 assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') && publicSW.includes('/preview-site/fonts/HanaMinA-ProjectSubset.woff2'), 'bundled Han-Nom font files must be cached by both app shells');
 assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
-assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="bang-gia"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
-assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#bang-gia"'), 'left vertical navigation must include the pricing destination');
-assert.equal((app.match(/class="price-card"/g)||[]).length,8,'the agreed eight pricing cards must be restored in the app');
-for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','2.000.000–5.000.000đ','Trao đổi trước','Chưa niêm yết']) assert.ok(app.includes(amount),'missing agreed price or quote label: '+amount);
+assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="san-pham"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'core product, ritual, library and service sections must remain present');
+assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"') && app.includes('mt-nav-heading'), 'left navigation must expose grouped product navigation');
+assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
+assert.equal((app.match(/class="package-card/g)||[]).length,4,'four ritual service package options must be present');
+for (const term of ['Gói gia đình tự chuẩn bị','Gói hướng dẫn trước lễ','Gói công nghi lễ tại nhà','Gói hành lễ &amp; lễ phẩm cơ bản','Khi gia đình không có điều kiện mời người hành lễ','chưa phải giá niêm yết']) assert.ok(app.includes(term),'missing product or family guidance content: '+term);
+assert.doesNotMatch(app, /id="bang-gia"|href="#bang-gia"|199\.000đ|1\.990\.000đ/, 'obsolete pricing section and prices must not remain');
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
 assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
