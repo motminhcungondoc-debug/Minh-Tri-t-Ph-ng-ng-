@@ -215,6 +215,18 @@ Object.assign(copy.ja,{catalogueK:"公開研究目録",catalogueH:"記録済み�
 Object.assign(copy["zh-Hans"],{catalogueK:"开放研究目录",catalogueH:"已记录的条目与仍待核对的内容",catalogueIntro:"以下名称属于研究条目，并非适用于所有版本的正式目录。各版本、来源与异文分别保存，不补造缺乏证据的条目。",catalogueSources:"用于对照的书目来源"});
 Object.assign(copy["zh-Hant"],{catalogueK:"開放研究目錄",catalogueH:"已記錄的項目與仍待核對的內容",catalogueIntro:"以下名稱屬於研究項目，並非適用於所有版本的正式目錄。各版本、來源與異文分別保存，不補造缺乏證據的項目。",catalogueSources:"用於對照的書目來源"});
 
+Object.assign(copy.vi,{
+ design:"Giao diện Minh Triết",
+ note:"Tra cứu tri thức · Đọc văn bản · Tìm hiểu nghi lễ.",
+ scopeK:"CÁC LĨNH VỰC TRI THỨC",
+ scopeH:"Những không gian nghiên cứu",
+ scopeP:"Mỗi lĩnh vực có nội dung và cách tra cứu riêng; nguồn tư liệu, bản biên soạn và phần đang nghiên cứu được phân biệt rõ.",
+ footer:"Minh Triết Phương Đông · Tri thức có nguồn, biên khảo có căn cứ."
+});
+Object.assign(copy.en,{design:"Minh Triet interface",note:"Explore knowledge · Read texts · Study traditions.",scopeK:"KNOWLEDGE AREAS",scopeH:"Research spaces",scopeP:"Each area has its own content and reading tools, with sources and editorial status clearly identified."});
+Object.assign(copy.ja,{design:"Minh Triết の画面",note:"知識を調べる · 文献を読む · 儀礼を学ぶ",scopeK:"知識分野",scopeH:"研究スペース",scopeP:"分野ごとに内容と検索方法を整え、資料と編集状況を明確に示します。"});
+Object.assign(copy["zh-Hans"],{design:"Minh Triết 界面",note:"查阅知识 · 阅读文献 · 了解仪礼",scopeK:"知识领域",scopeH:"研究空间",scopeP:"各领域采用适合内容的阅读与检索方式，并清楚标注资料来源和编校状态。"});
+Object.assign(copy["zh-Hant"],{design:"Minh Triết 介面",note:"查閱知識 · 閱讀文獻 · 認識儀禮",scopeK:"知識領域",scopeH:"研究空間",scopeP:"各領域採用適合內容的閱讀與檢索方式，並清楚標示資料來源與編校狀態。"});
 const select=document.getElementById('language');
 function setLanguage(lang){const d=copy[lang]||copy.vi;document.documentElement.lang=lang;document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(d[key]!==undefined)el.innerHTML=d[key];else if(copy.vi[key]!==undefined)el.innerHTML=copy.vi[key];else if(copy.vi[key]!==undefined)el.innerHTML=copy.vi[key]});select.value=lang}
 select.addEventListener('change',()=>setLanguage(select.value));setLanguage('vi');
