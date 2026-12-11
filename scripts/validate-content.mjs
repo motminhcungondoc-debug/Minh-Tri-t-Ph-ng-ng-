@@ -44,11 +44,15 @@ console.log('Hán entries: ' + han.entries.length + '; Nôm entries: ' + nom.ent
 
 const translationSample = await readJson('preview-site/data/translation-pipeline-sample.json');
 const ritualDossier = await readJson('preview-site/data/ritual-monograph-thuy-luc.json');
+const sourceRegister = await readJson('preview-site/data/source-register.json');
+const sourceIds = new Set(sourceRegister.sources.map(source => source.id));
 assert.equal(translationSample.script, 'han');
 assert.ok(translationSample.source_text.text && translationSample.transcription.diplomatic);
 assert.ok(translationSample.readings.han_viet.length && translationSample.readings.mandarin_pinyin.length);
 assert.ok(translationSample.translation.literal && translationSample.translation.smooth);
 assert.ok(translationSample.glossary.length && translationSample.provenance.length);
+for (const id of translationSample.provenance.map(source => source.source_id)) assert.ok(sourceIds.has(id), 'unresolved translation source: ' + id);
+for (const id of ritualDossier.source_ids) assert.ok(sourceIds.has(id), 'unresolved ritual source: ' + id);
 assert.equal(translationSample.editorial_status, 'sample_requires_human_review');
 assert.ok(!translationSample.readings.nom_readings || translationSample.readings.nom_readings === 'not_applicable');
 assert.equal(ritualDossier.status, 'source_based_research_dossier_not_completed_monograph');
