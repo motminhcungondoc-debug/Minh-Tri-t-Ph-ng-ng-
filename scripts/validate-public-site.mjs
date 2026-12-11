@@ -60,6 +60,7 @@ assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && a
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="san-pham"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'core product, ritual, library and service sections must remain present');
 assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"') && app.includes('mt-nav-heading'), 'left navigation must expose grouped product navigation');
+assert.ok(app.includes('mt-sidebar-language') && app.includes('id="quickTranslate"'), 'left navigation must expose language shortcuts while the header keeps inline quick translation');
 assert.ok(app.includes('khong-gian-chua.html') && app.includes('tro-ly.html') && app.includes('an-sinh-tang-ni.html'), 'left navigation must expose the online temple, welcome assistant and monastic social-protection proposal');
 assert.ok(app.includes('?space=modules-space') && appJs.includes('single-space') && appJs.includes('Trở về tổng quan'), 'left navigation must open focused page-like content spaces and provide a return route');
 const temple = await readFile(resolve(root, 'minh-triet-phuong-dong/khong-gian-chua.html'), 'utf8');
