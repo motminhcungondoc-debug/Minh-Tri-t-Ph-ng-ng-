@@ -166,7 +166,12 @@ try {
         const mainErrors = [];
         mainPage.on('pageerror', error => mainErrors.push(error.message));
         await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
-        await mainPage.waitForFunction(() => document.querySelector('#moduleCount')?.textContent.includes('lĩnh vực'));
+        try {
+          await mainPage.waitForFunction(() => document.querySelector('#moduleCount')?.textContent.includes('lĩnh vực'), { timeout: 10000 });
+        } catch (error) {
+          const state = await mainPage.evaluate(() => ({ title: document.title, moduleCount: document.querySelector('#moduleCount')?.textContent, moduleCards: document.querySelectorAll('#modules .module-card').length }));
+          throw new Error(`Primary app failed to load its knowledge catalog: ${JSON.stringify({ state, mainErrors })}; ${error.message}`);
+        }
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
