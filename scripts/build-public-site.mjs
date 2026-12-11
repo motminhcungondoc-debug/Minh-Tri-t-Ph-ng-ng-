@@ -34,7 +34,7 @@ await copy('public-site/icon-192.svg', 'icon-192.svg');
 await copy('public-site/icon-512.svg', 'icon-512.svg');
 await copy('public-site/design-review', 'design-review');
 await copy('public-site/research', 'research');
-for (const file of ['index.html','styles.css','heritage-app.css','app.js','manifest.webmanifest','sw.js','icon.svg','tro-ly.html','tien-do.html','bang-gia.html','khoa-nghi-so-sach.html','cam-nang-gia-dinh.html']) {
+for (const file of ['index.html','styles.css','heritage-app.css','design-system.css','app.js','manifest.webmanifest','sw.js','icon.svg','tro-ly.html','tien-do.html','bang-gia.html','khoa-nghi-so-sach.html','cam-nang-gia-dinh.html']) {
   await copy('minh-triet-phuong-dong/' + file, 'minh-triet-phuong-dong/' + file);
 }
 await copy('preview-site', 'preview-site');
