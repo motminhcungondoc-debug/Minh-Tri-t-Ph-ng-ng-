@@ -66,7 +66,7 @@ assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0')
 assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/i, 'public pages must not require remote Google Fonts');
-  assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng/i, 'photo attribution must not be displayed in page content');
+  assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng|pexels\\.com/i, 'unapproved Pexels photo source must not remain');
   assert.doesNotMatch(html, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'public pages must not display prices');
 }
 assert.doesNotMatch(app, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'main app must not expose prices');
