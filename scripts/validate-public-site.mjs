@@ -52,7 +52,7 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
 assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
-assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
+assert.ok(app.includes('Khám phá các lĩnh vực') && landing.includes('Chọn lĩnh vực'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
 assert.ok(landing.includes('/design-review/'));
 assert.ok(landing.includes('Giao diện Minh Triết'), 'landing page must link to the unified public interface direction.');
