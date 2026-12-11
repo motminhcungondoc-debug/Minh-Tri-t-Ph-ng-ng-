@@ -76,6 +76,9 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'public pages must not display prices');
 }
 assert.doesNotMatch(app, /\d[\d.,]*\s?đ\b|\b(?:VND|VNĐ)\b/i, 'main app must not expose prices');
+for (const css of [appCss, landingCss]) {
+  assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com|pexels\.com/i, 'public CSS must not depend on remote Google Fonts or Pexels');
+}
 assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
 assert.equal(Object.hasOwn(prayers.product, 'payment_status'), false);
 assert.equal(prayers.editorial_status, 'public_sample_editorial_preview');
