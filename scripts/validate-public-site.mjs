@@ -53,6 +53,8 @@ assert.ok(landingPriceMatch, 'public landing must contain the owner-approved pri
 assert.equal((landingPriceMatch[0].match(/class="price-card"/g)||[]).length,8,'public landing must show the same eight approved pricing categories');
 assert.doesNotMatch(landing.replace(landingPriceMatch[0], ''), pricePattern, 'landing prices may appear only in the approved pricing section');
 assert.ok(landing.includes('data-i18n="priceK"') && landing.includes('data-i18n="langLabel"'), 'pricing link and language label must be translated');
+for (const lang of ['vi','en','fr','ja']) assert.ok(landing.includes('Object.assign(copy.'+lang+','),'pricing translation missing for '+lang);
+for (const lang of ['zh-Hans','zh-Hant']) assert.ok(landing.includes('Object.assign(copy["'+lang+'"],'),'pricing translation missing for '+lang);
 assert.ok(landing.includes('/design-review/'));
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
