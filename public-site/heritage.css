@@ -92,8 +92,8 @@ body{background:var(--hm-paper);color:var(--hm-brown);letter-spacing:.005em}
 .edition-grid div{padding:13px;border:1px solid #ded4c2;background:#f5f0e5;display:grid;gap:5px}
 .edition-grid b{font:15px "Noto Serif",Georgia,serif;color:var(--hm-ink)}
 .edition-grid span{font-size:12px;color:#746b5d;line-height:1.7}
-.sớ-groups{padding:4px 0 10px;color:#51483d;font-size:13px;line-height:1.85}
-.sớ-groups p{margin:8px 0}
+.so-groups{padding:4px 0 10px;color:#51483d;font-size:13px;line-height:1.85}
+.so-groups p{margin:8px 0}
 .ritual-sources{display:grid;gap:7px;padding:18px;background:#eee7d8;border:1px solid #d9cfbd}
 .ritual-sources b{font:16px "Noto Serif",Georgia,serif;color:var(--hm-ink)}
 .ritual-sources a{font-size:12px;color:#49624e;text-decoration:underline;overflow-wrap:anywhere}
