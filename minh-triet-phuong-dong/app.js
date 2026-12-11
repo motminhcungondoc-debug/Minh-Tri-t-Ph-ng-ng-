@@ -229,3 +229,13 @@ setupCanChiCalculator();
 
 /* mt-sidebar-scrollspy-v1: keep the left navigation aligned with the visible section. */
 (()=>{const links=Array.from(document.querySelectorAll('#nav a[href^="#"]'));const sections=links.map(link=>document.querySelector(link.getAttribute('href'))).filter(Boolean);if(!sections.length||!('IntersectionObserver'in window))return;const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;for(const link of links){if(link.getAttribute('href')==='#'+visible.target.id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')}},{rootMargin:'-18% 0px -68% 0px',threshold:[0,.12,.3,.55]});sections.forEach(section=>observer.observe(section));})();
+
+/* Inline quick translation: external machine translation, never presented as scholarly translation. */
+document.querySelector('#quickTranslate')?.addEventListener('submit',event=>{
+ event.preventDefault();
+ const text=document.querySelector('#translateText')?.value.trim();
+ const target=document.querySelector('#translateTarget')?.value||'en';
+ if(!text){document.querySelector('#translateText')?.focus();return;}
+ const url='https://translate.google.com/?sl=auto&tl='+encodeURIComponent(target)+'&text='+encodeURIComponent(text)+'&op=translate';
+ window.open(url,'_blank','noopener,noreferrer');
+});
