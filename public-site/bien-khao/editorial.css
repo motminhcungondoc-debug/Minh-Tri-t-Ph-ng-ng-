@@ -33,7 +33,7 @@ body{background:var(--ed-paper);color:#302b24;font-family:var(--ed-sans)}
 .ed-category-menu button{display:block;width:100%;text-align:left;padding:12px;border:0;border-bottom:1px solid #e8e0d1;background:transparent;color:#344638;cursor:pointer;font-size:12px}
 .ed-category-menu button:hover{background:#eee7d8}
 .ed-feature{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);min-height:390px;background:#e9e2d2;border:1px solid #d2c5ae}
-.ed-feature-image{min-height:320px;background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 38%/cover no-repeat}
+.ed-feature-image{min-height:320px;background:url("https://collectionapi.metmuseum.org/api/collection/v1/iiif/38237/1567513/main-image") center 38%/cover no-repeat}
 .ed-feature-copy{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
 .ed-feature h3{font:clamp(27px,3.5vw,39px)/1.22 var(--ed-serif);font-weight:400;color:var(--ed-ink);margin:12px 0}
 .ed-feature p{color:#625b4e;font-size:14px;line-height:1.85}
