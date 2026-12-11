@@ -1,0 +1,67 @@
+{
+  "schema_version": "0.1.0",
+  "record_id": "MT-RITUAL-THUY-LUC-RESEARCH-001",
+  "title": "Thủy Lục chư khoa 水陸諸科 — hồ sơ biên khảo sơ bộ",
+  "status": "source_based_research_dossier_not_completed_monograph",
+  "scope": "Khảo sát thư mục và xác lập phương pháp; chưa hiệu đính toàn văn một bản khoa nghi cụ thể.",
+  "tradition": "Phật giáo — giả thuyết phân loại thư mục cần kiểm chứng theo từng bản; không suy rộng thành thực hành thống nhất mọi địa phương.",
+  "region": "Việt Nam; địa điểm và truyền bản cụ thể chưa xác định",
+  "period": "Chưa xác định cho bản chứng cụ thể",
+  "primary_questions": [
+    "Tên gọi 水陸諸科 xuất hiện trong những bản thư mục nào và có dị danh gì?",
+    "Các bản được ghi nhận có bao nhiêu quyển/khoa; cấu trúc giữa các bản có đồng nhất không?",
+    "Bản nào là bản chứng sớm nhất có thể tiếp cận; ký hiệu lưu trữ, niên đại và người sao/khắc là gì?",
+    "Nội dung nào là văn bản nghi lễ, nội dung nào là lời dẫn/ghi chú của người biên tập hoặc thực hành địa phương?"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "SRC-NLV-LIST-001",
+      "type": "catalogue_finding",
+      "claim": "Danh mục Hán Nôm của Thư viện Quốc gia Việt Nam có các nhan đề liên quan như Thủy lục chư khoa và Thủy lục toàn tập.",
+      "locator": "Kết quả danh mục được ghi trong sổ nguồn dự án",
+      "strength": "catalogue_lead_not_full_text_evidence",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=cl&cl=CL1&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----"
+    },
+    {
+      "id": "E2",
+      "source_id": "SRC-VASS-HANNOM-001",
+      "type": "scholarly_secondary_reference",
+      "claim": "Có nghiên cứu thứ cấp của Tạp chí Hán Nôm về Thủy Lục Chư Khoa; cần đọc toàn bài và kiểm tra các dẫn chiếu đến bản gốc trước khi kết luận về lịch sử truyền bản.",
+      "locator": "Bài nghiên cứu trực tuyến",
+      "strength": "secondary_source_lead_not_substitute_for_manuscript",
+      "url": "https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm"
+    }
+  ],
+  "provisional_findings": [
+    "Có cơ sở thư mục để mở một hồ sơ nghiên cứu riêng về Thủy Lục chư khoa.",
+    "Chưa đủ dữ liệu để xác định một bản văn cụ thể, niên đại, địa phương, dòng truyền thừa hoặc trình tự nghi lễ.",
+    "Không được lấy con số quyển/khoa trong một bài nghiên cứu rồi gán cho mọi truyền bản."
+  ],
+  "manuscript_register": [],
+  "textual_workflow": [
+    "Thu thập bản scan có quyền và metadata đầy đủ",
+    "Định danh từng bản chứng và ký hiệu lưu trữ",
+    "Chụp/đối chiếu từng tờ, ghi khuyết rách và chữ mờ",
+    "Phiên chép ngoại giao, giữ nguyên dị thể và xuống dòng",
+    "Chuẩn hóa có nhật ký, không ghi đè bản ngoại giao",
+    "Phiên âm Hán-Việt; Pinyin chỉ với Hán văn có âm Quan thoại xác định",
+    "Dịch sát, dịch nghĩa, chú giải thuật ngữ và điển tích",
+    "Đối chiếu dị bản theo từng tờ/dòng",
+    "Phân tích cấu trúc nghi lễ dựa trên văn bản và tư liệu thực hành độc lập",
+    "Thẩm định bởi chuyên gia Hán Nôm và người am hiểu truyền thống"
+  ],
+  "rights_status": "no_manuscript_images_or_full_text_imported",
+  "editorial_status": "preliminary_bibliographic_research",
+  "blocked_items": [
+    "Chưa có bản scan/bản chụp cụ thể được phép nghiên cứu",
+    "Chưa có metadata đầy đủ cho từng bản chứng",
+    "Chưa có phiên chép ngoại giao để phân tích văn bản",
+    "Chưa có chuyên gia độc lập thẩm định"
+  ],
+  "source_ids": [
+    "SRC-NLV-LIST-001",
+    "SRC-VASS-HANNOM-001"
+  ],
+  "next_step": "Chủ dự án cung cấp một bản scan được phép nghiên cứu hoặc chọn một ký hiệu bản cụ thể trong danh mục NLV; sau đó mới tiến hành phiên chép và biên khảo văn bản."
+}
