@@ -15,7 +15,7 @@ const required = [
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
   'data/catalog/knowledge-domains.json',
-  'data/catalog/source-register.json',
+  'data/catalog/source-register.json','data/catalog/han-nom-source-register.json',
   'data/questionnaires/intake-v1.json',
   'src/calendar/sexagenary-day-hour.js',
   'src/human-understanding/adaptive-interview.js',
@@ -39,6 +39,7 @@ const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8')
 const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
 const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
+const hanNomSources = JSON.parse(await readFile(resolve(root, 'data/catalog/han-nom-source-register.json'), 'utf8'));
 
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
@@ -58,6 +59,9 @@ assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && a
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'requested sections must remain present');
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
+assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
+assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
+assert.ok(hanNomSources.sources.every(source => source.id && source.name && source.url && source.supports.length && source.does_not_prove.length && source.rights), 'each Han-Nom source must state evidence scope and rights limits.');
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
 assert.doesNotMatch(appJs, /500\.000|1\.000\.000|2\.000\.000/, 'service cards must not expose fixed prices');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
