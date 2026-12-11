@@ -1,10 +1,12 @@
 name: Build public Minh Triet site
+# Public review build: allowlisted static assets only
 on:
   push:
     branches:
       - release/public-review-2026-12-11-v2
     paths:
       - 'public-site/**'
+      - 'public-site/release.json'
       - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'
       - 'data/catalog/**'
