@@ -4,12 +4,9 @@
   "title": "Gói Văn khấn Việt hóa — bản biên soạn mở đầu",
   "editorial_status": "public_sample_editorial_preview_not_complete_paid_package",
   "product": {
-    "name": "Văn khấn Việt hóa — Gói trọn đời",
-    "price_vnd": 200000,
-    "pricing_model": "one_time_lifetime_access",
-    "owner_decision": "Giá và định hướng gói do chủ dự án xác lập ngày 11/12/2026.",
-    "status": "content_in_development_payment_not_enabled",
-    "proposed_entitlement": "Quyền sử dụng trọn đời các nội dung thuộc gói trong vòng đời sản phẩm; nhận các bản sửa lỗi, hiệu đính và nội dung bổ sung thuộc phạm vi gói.",
+    "name": "Thư viện văn khấn Việt hóa",
+    "status": "Đang biên soạn và thẩm định; chưa mở thanh toán.",
+    "proposed_entitlement": "Phạm vi quyền truy cập và sử dụng sẽ được công bố sau khi nội dung, quyền tư liệu và điều kiện cung cấp được nghiệm thu.",
     "exclusions": [
       "Không bao gồm dịch vụ hành lễ trực tiếp hoặc tư vấn riêng.",
       "Không bao gồm dịch vụ AI trực tuyến không giới hạn, lưu trữ đám mây hoặc dịch vụ bên thứ ba phát sinh chi phí.",
