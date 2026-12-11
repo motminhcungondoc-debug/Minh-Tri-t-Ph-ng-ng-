@@ -23,7 +23,7 @@ async function noHorizontalOverflow(page, width, screen) {
       const r = el.getBoundingClientRect();
       return { tag: el.tagName.toLowerCase(), id: el.id, className: typeof el.className === 'string' ? el.className.slice(0,80) : '', left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), clientWidth: el.clientWidth, scrollWidth: el.scrollWidth };
     }).filter(x => x.width > 0 && (x.right > document.documentElement.clientWidth + 1 || x.left < -1 || x.scrollWidth > x.clientWidth + 2)).sort((a,b) => b.right-a.right).slice(0,12);
-    return { viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth, body: document.body.scrollWidth, main: document.querySelector('.main')?.scrollWidth, offenders };
+    const nav = document.querySelector('.bottom'), main = document.querySelector('.main'), screen = document.querySelector('#research'); const style = el => el ? { width: getComputedStyle(el).width, maxWidth: getComputedStyle(el).maxWidth, display: getComputedStyle(el).display, overflowX: getComputedStyle(el).overflowX, minWidth: getComputedStyle(el).minWidth } : null; return { viewport: document.documentElement.clientWidth, innerWidth: window.innerWidth, document: document.documentElement.scrollWidth, body: document.body.scrollWidth, main: main?.scrollWidth, navStyle: style(nav), mainStyle: style(main), screenStyle: style(screen), offenders };
   });
   assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
   assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
