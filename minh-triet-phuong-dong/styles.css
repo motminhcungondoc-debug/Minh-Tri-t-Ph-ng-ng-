@@ -160,3 +160,58 @@ h1,.section-head h2,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,
 .brand{letter-spacing:.06em}.brand small{letter-spacing:.12em}
 .hero{position:relative;overflow:hidden;color:#f6f1e6;background:radial-gradient(ellipse at 78% 12%,#bd965455 0,transparent 28%),radial-gradient(ellipse at 8% 100%,#55736388 0,transparent 42%),linear-gradient(125deg,#142622 0%,#203d36 58%,#182d32 100%);border-bottom:1px solid #bd965455}
 .hero h1{color:#f6f1e6;letter-spacing:-.012em}.hero h1 em{color:#d9bb7c}.hero .eyebrow{color:#d9bb7c}.hero p{color:#e1e7dd}.hero-note{color:#c7d1c7}.hero .ghost{border-color:#c4b38e;color:#f6f1e6;background:#ffffff12}
+
+
+/* Knowledge space v2 — grouped editorial cards, quiet Buddhist image treatment */
+.hero{
+ background-image:linear-gradient(180deg,rgba(245,240,229,.84),rgba(245,240,229,.94)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg");
+ background-position:center 38%;background-size:cover;background-repeat:no-repeat
+}
+.knowledge-space{max-width:none;padding-left:max(18px,calc((100% - 1180px)/2));padding-right:max(18px,calc((100% - 1180px)/2));background:linear-gradient(180deg,#f5f0e5f2,#f5f0e5 68%)}
+.module-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,310px);gap:12px;margin:0 0 14px}
+.module-controls input,.module-controls select{width:100%;min-height:46px;border:1px solid #cfc2a8;border-radius:2px;padding:10px 13px;background:#fffdf7;color:var(--ink);font:inherit;font-size:13px}
+.module-groups{display:grid;gap:30px}
+.module-cluster-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 13px;padding-bottom:9px;border-bottom:1px solid #cfc2a8}
+.module-cluster-head span{font:20px/1.35 "Noto Serif SC","Noto Serif TC",Georgia,serif;color:var(--green);font-weight:700}
+.module-cluster-head small{font-size:11px;color:var(--muted)}
+.module-cluster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.module-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:10px;min-width:0;padding:19px;background:#fbf8f0;border:1px solid #d9cfbd;box-shadow:0 10px 28px rgba(51,42,36,.055);border-radius:2px}
+.module-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.075;filter:grayscale(1);background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 34%/cover no-repeat;pointer-events:none}
+.module-card>*{position:relative;z-index:1}
+.module-card.is-selected{border:2px solid #8b7045;background:#f5efdf;box-shadow:0 10px 30px rgba(99,76,39,.13)}
+.module-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.module-code{font-size:10px;letter-spacing:.08em;color:#8b7045;font-weight:800}
+.module-status{max-width:68%;font-size:9px;line-height:1.4;text-align:right;color:#655b4d;background:#eee7d8;padding:4px 7px}
+.module-card h3{font:21px/1.35 "Noto Serif SC","Noto Serif TC",Georgia,serif;color:#26372f;margin:2px 0}
+.module-overview{font-size:12px;line-height:1.8;color:#62594d;margin:0}
+.module-details{border-top:1px solid #ded4c2;padding-top:9px;margin-top:2px}
+.module-details summary{font-size:12px;color:#49624e;font-weight:700;cursor:pointer}
+.module-detail-body{display:grid;gap:8px;padding-top:12px}
+.module-detail-body>b{font-size:11px;color:#795f37;letter-spacing:.03em}
+.module-detail-body>p{font-size:11px;line-height:1.8;color:#62594d;margin:0}
+.module-tags{display:flex;flex-wrap:wrap;gap:6px}
+.module-tags span{font-size:10px;line-height:1.5;background:#eee7d8;color:#5b554a;padding:4px 8px;border-radius:1px}
+.module-select{align-self:flex-start;margin-top:auto;border:1px solid #bca77f;background:#fffdf7;color:#334b3c;border-radius:2px;padding:9px 12px;font:700 11px "Be Vietnam Pro",system-ui;cursor:pointer}
+.module-select.selected{background:#26372f;color:#fff8e9;border-color:#26372f}
+.module-selection{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:24px;padding:22px;background:#e9e0ce;border:1px solid #cfc2a8;border-left:4px solid #843e35}
+.module-selection[hidden]{display:none}
+.module-selection h3{font:22px "Noto Serif SC","Noto Serif TC",Georgia,serif;color:#26372f;margin:5px 0}
+.module-selection p{margin:0 0 7px}
+.module-selection-actions,.ai-bridge-actions{display:flex;flex-wrap:wrap;gap:8px}
+.ai-bridge{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:22px;align-items:center;margin-top:34px;padding:25px;background:linear-gradient(135deg,#e9e0ce,#f7f2e7);border:1px solid #cfc2a8;position:relative;overflow:hidden}
+.ai-bridge:after{content:"智";position:absolute;right:18px;bottom:-36px;font:150px "Noto Serif SC",serif;color:#9b8055;opacity:.08;pointer-events:none}
+.ai-bridge>*{position:relative;z-index:1}
+.ai-bridge h3{font:24px/1.35 "Noto Serif SC","Noto Serif TC",Georgia,serif;color:#26372f;margin:8px 0}
+.ai-bridge p{font-size:12px;line-height:1.8;color:#655b4d;margin:0 0 8px}
+.ai-bridge-actions{align-content:center}
+.image-credit{margin:18px 0 0;font-size:10px;color:#817765}
+.image-credit a{color:#49624e;text-decoration:underline}
+.source-space{background:linear-gradient(180deg,#eee7d8,#f5f0e5)}
+.source-panel{padding:22px;background:#fbf8f0;border:1px solid #d9cfbd}
+.tier-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tier{padding:22px}
+.tier .btn{margin-top:14px}
+.service-card button{margin-top:12px}
+@media(max-width:980px){.module-cluster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-bridge{grid-template-columns:1fr}}
+@media(max-width:680px){.module-controls{grid-template-columns:1fr}.module-cluster-grid,.tier-grid{grid-template-columns:1fr}.module-selection{align-items:stretch;flex-direction:column}.module-selection-actions .btn{width:100%}.ai-bridge{padding:18px}.ai-bridge-actions .btn{flex:1 1 100%}.module-card{padding:16px}}
+@media(prefers-reduced-motion:reduce){.module-select{transition:none}}
