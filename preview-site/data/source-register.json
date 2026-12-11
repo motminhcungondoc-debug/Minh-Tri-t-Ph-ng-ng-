@@ -290,6 +290,42 @@
       "use": "Tham chiếu thuộc tính mã CJK và âm đọc chuẩn; phải khóa phiên bản UCD/Unihan và lưu trường dữ liệu cụ thể cho từng bản ghi.",
       "access_status": "public_standard_reference",
       "rights_note": "Ghi phiên bản dữ liệu và trích dẫn; không coi Unihan là từ điển nghĩa tiếng Việt hay nguồn duy nhất để xác định nghĩa văn cảnh."
+    },
+    {
+      "id": "SRC-VASS-THUY-LUC-CATALOG-001",
+      "name": "Viện Nghiên cứu Hán Nôm — Di sản Hán Nôm, mục 3638 Thủy Lục chư khoa 水陸諸科",
+      "url": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8352",
+      "type": "institutional_catalogue_record",
+      "use": "Đối chiếu nhan đề, quy thuộc thư mục, số lượng bản in/bản viết, ký hiệu, niên đại và mô tả nội dung. Không thay thế việc xem bản chứng.",
+      "access_status": "public_catalogue_metadata",
+      "rights_note": "Trang ghi 4 bản in và 1 bản viết; bản scan AC.340 và AC.92 được phản hồi là chưa đưa lên website. Metadata công khai không đồng nghĩa quyền sao chụp/tái phân phối."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-R1371-1894",
+      "name": "Thư viện Quốc gia Việt Nam — Thủy Lục chư khoa quyển 1, R.1371, 1894",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOk1894&e=-------vi-20--1--txt-txIN%7CtxME-1%2F1%3D-----",
+      "type": "digitized_catalogue_record",
+      "use": "Đối chiếu hồ sơ quyển 1: mã số hóa nlvnpf-1348-01, ký hiệu R.1371, năm 1894, 78 trang, khổ 31 x 20 cm.",
+      "access_status": "public_catalogue_record_image_access_and_reuse_rights_unverified",
+      "rights_note": "Tra cứu metadata và đường dẫn văn bản; chưa xác minh quyền tải, tái phân phối ảnh scan hoặc đưa ảnh vào sản phẩm thương mại."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-R1373-1894",
+      "name": "Thư viện Quốc gia Việt Nam — Thủy Lục chư khoa quyển 3, R.1373, 1894",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOm&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "type": "digitized_catalogue_record",
+      "use": "Đối chiếu hồ sơ quyển 3: mã số hóa nlvnpf-1348-03, ký hiệu R.1373, 72 trang, khổ 31 x 20 cm.",
+      "access_status": "public_catalogue_record_image_access_and_reuse_rights_unverified",
+      "rights_note": "Tra cứu metadata và đường dẫn văn bản; chưa xác minh quyền tải, tái phân phối ảnh scan hoặc đưa ảnh vào sản phẩm thương mại."
+    },
+    {
+      "id": "SRC-VJOL-UNG-PHO-DU-BIEN-2022",
+      "name": "Tạp chí Hán Nôm — Nghiên cứu Ứng phó dư biên tổng tập: văn bản và tác giả",
+      "url": "https://vjol.info.vn/hannom/article/view/224271/",
+      "type": "scholarly_secondary_article",
+      "use": "Đầu mối nghiên cứu mối liên hệ giữa khoa cúng trích từ Thủy Lục chư khoa, Tạp tiếu khoa và chuyển thể chữ Nôm lục bát; dùng làm nguồn thứ cấp, không thay bản gốc.",
+      "access_status": "public_article_metadata_and_pdf_link",
+      "rights_note": "Bài nghiên cứu hiện đại; chỉ trích dẫn và liên kết, không sao chép toàn văn nếu chưa có quyền."
     }
   ]
 }
