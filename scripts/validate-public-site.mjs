@@ -7,7 +7,7 @@ const root = resolve('dist-public');
 const required = [
   'index.html','release.json','robots.txt','heritage.css','design-review/index.html',
   'minh-triet-phuong-dong/index.html','minh-triet-phuong-dong/styles.css','minh-triet-phuong-dong/heritage-app.css',
-  'minh-triet-phuong-dong/khoa-nghi-so-sach.html','minh-triet-phuong-dong/cam-nang-gia-dinh.html','research/vi-sao-co-so-sach.html',
+  'minh-triet-phuong-dong/khoa-nghi-so-sach.html','minh-triet-phuong-dong/thu-vien-so-han-nom.html','minh-triet-phuong-dong/cong-cu-tinh-toan.html','minh-triet-phuong-dong/cam-nang-gia-dinh.html','research/vi-sao-co-so-sach.html',
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
@@ -39,6 +39,9 @@ const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8'
 const thoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
 const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf8');
 const ritualAtlas = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+const hanNomLibrary = await readFile(resolve(root, 'minh-triet-phuong-dong/thu-vien-so-han-nom.html'), 'utf8');
+const calculators = await readFile(resolve(root, 'minh-triet-phuong-dong/cong-cu-tinh-toan.html'), 'utf8');
+const hanNomCatalog = JSON.parse(await readFile(resolve(root, 'data/research/han-nom-source-catalog.json'), 'utf8'));
 const familyManual = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
 const soEssay = await readFile(resolve(root, 'research/vi-sao-co-so-sach.html'), 'utf8');
 const design = await readFile(resolve(root, 'design-review/index.html'), 'utf8');
@@ -93,6 +96,11 @@ assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN M�
 assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-dinh.html') && app.includes('vi-sao-co-so-sach.html'), 'main app must link the expanded ritual atlas, family manuals and sớ essay');
 assert.ok(ritualAtlas.includes('21') && ritualAtlas.includes('13 ĐIỆP CẦU SIÊU') && ritualAtlas.includes('8 ĐIỆP CÚNG ĐÁM') && ritualAtlas.includes('10 TRẠNG'), 'ritual atlas must show documented sớ/điệp/trạng counts');
 assert.ok(ritualAtlas.includes('Thủy Lục đại đàn') && ritualAtlas.includes('55.000.000–145.000.000đ+') && ritualAtlas.includes('dự toán nội bộ'), 'ritual atlas must disclose multi-scale đàn tràng budget assumptions');
+assert.ok(hanNomLibrary.includes('Bộ sưu tập Hán-Nôm') && hanNomLibrary.includes('Việt Điển') && hanNomLibrary.includes('Bắc Bộ') && hanNomLibrary.includes('Trung Bộ') && hanNomLibrary.includes('Nam Bộ'), 'sourced Hán-Nôm library must expose public collections and regional evidence policy');
+assert.ok(calculators.includes('Tứ diệu đế') && calculators.includes('Tính cung phi') && calculators.includes('Lập Xuân') && calculators.includes('Tử Vi Đẩu Số'), 'public calculator page must expose Buddhist number lookup, Ba Zhai prototype and honest engine limits');
+assert.ok(hanNomCatalog.sources.length >= 10 && hanNomCatalog.sources.every(source => source.id && source.url && source.rights), 'Hán-Nôm source catalogue must include source identity, links and rights status');
+assert.ok(app.includes('thu-vien-so-han-nom.html') && app.includes('cong-cu-tinh-toan.html'), 'main app must link the new public research library and calculator');
+assert.ok(appSW.includes("'./thu-vien-so-han-nom.html'") && appSW.includes("'./cong-cu-tinh-toan.html'"), 'PWA shell must cache the new research pages');
 assert.ok(familyManual.includes('id="cam-nang-1"') && familyManual.includes('id="cam-nang-2"') && familyManual.includes('id="cam-nang-3"') && familyManual.includes('Lời tưởng niệm mẫu') && familyManual.includes('Lời trình bày khi gia đình chuyển đến nơi ở mới'), 'all three family manuals must contain practical steps and original sample wording');
 assert.ok(soEssay.includes('Vì sao lại có sớ sách?') && soEssay.toLocaleLowerCase('vi').includes('sớ, biểu, trạng') && soEssay.includes('23 đầu sớ'), 'research essay must explain the historical and documentary role of sớ');
 assert.ok(researchCenter.includes('vi-sao-co-so-sach.html'), 'research center must link the sớ essay');
