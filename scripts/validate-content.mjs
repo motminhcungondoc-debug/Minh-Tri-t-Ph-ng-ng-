@@ -41,3 +41,17 @@ for (const [label, sources] of [['Hán', hanSources], ['Nôm', nomSources]]) {
 }
 console.log('PASS: Hán/Nôm separation, Unicode code points, source references and text schemas validated.');
 console.log('Hán entries: ' + han.entries.length + '; Nôm entries: ' + nom.entries.length);
+
+const translationSample = await readJson('preview-site/data/translation-pipeline-sample.json');
+const ritualDossier = await readJson('preview-site/data/ritual-monograph-thuy-luc.json');
+assert.equal(translationSample.script, 'han');
+assert.ok(translationSample.source_text.text && translationSample.transcription.diplomatic);
+assert.ok(translationSample.readings.han_viet.length && translationSample.readings.mandarin_pinyin.length);
+assert.ok(translationSample.translation.literal && translationSample.translation.smooth);
+assert.ok(translationSample.glossary.length && translationSample.provenance.length);
+assert.equal(translationSample.editorial_status, 'sample_requires_human_review');
+assert.ok(!translationSample.readings.nom_readings || translationSample.readings.nom_readings === 'not_applicable');
+assert.equal(ritualDossier.status, 'source_based_research_dossier_not_completed_monograph');
+assert.ok(ritualDossier.evidence.length >= 2 && ritualDossier.source_ids.length >= 2);
+assert.ok(ritualDossier.blocked_items.length >= 1);
+console.log('PASS: end-to-end Hán translation sample and evidence-bounded ritual research dossier validated.');
