@@ -28,6 +28,8 @@ await copy('public-site/shared', 'shared');
 await copy('public-site/manifest.webmanifest', 'manifest.webmanifest');
 await copy('public-site/sw.js', 'sw.js');
 await copy('public-site/offline.html', 'offline.html');
+await copy('public-site/bien-khao', 'bien-khao');
+await copy('public-site/sitemap.xml', 'sitemap.xml');
 await copy('public-site/icon-192.svg', 'icon-192.svg');
 await copy('public-site/icon-512.svg', 'icon-512.svg');
 await copy('public-site/design-review', 'design-review');
@@ -40,6 +42,7 @@ await copy('data/catalog', 'data/catalog');
 await copy('data/questionnaires', 'data/questionnaires');
 await copy('src/calendar', 'src/calendar');
 await copy('src/human-understanding', 'src/human-understanding');
+await copy('src/phat-so-hoc', 'src/phat-so-hoc');
 
 const appIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
 let appIndex = await readFile(appIndexPath, 'utf8');
