@@ -23,7 +23,9 @@ await mkdir(out, { recursive: true });
 // docs, Git metadata, secrets and development-only files are never published.
 await copy('public-site/index.html', 'index.html');
 await copy('public-site/release.json', 'release.json');
-await copy('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
+for (const file of ['index.html','styles.css','app.js','manifest.webmanifest','sw.js','icon.svg']) {
+  await copy('minh-triet-phuong-dong/' + file, 'minh-triet-phuong-dong/' + file);
+}
 await copy('preview-site', 'preview-site');
 await copy('data/catalog', 'data/catalog');
 await copy('data/questionnaires', 'data/questionnaires');
