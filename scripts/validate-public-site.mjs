@@ -27,6 +27,7 @@ for (const path of required) await access(resolve(root, path));
 for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
+const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const appJs = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 const appCss = await readFile(resolve(root, 'minh-triet-phuong-dong/heritage-app.css'), 'utf8');
@@ -179,6 +180,7 @@ const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'),
 assert.ok(appScript.includes('Không tải, sao chép, lưu trữ lại, OCR, đăng lại') && appScript.includes('function buildAIPacket'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
 assert.ok(app.includes('cong-cu-tinh-toan.html') && app.includes('khoa-nghi-so-sach.html') && app.includes('../research/han-nom-khoa-nghi.html'), 'main app must link the calculation tool, 152-item sớ atlas and source dossier');
+assert.ok(sitemap.includes('/minh-triet-phuong-dong/cong-cu-tinh-toan.html') && sitemap.includes('/research/han-nom-khoa-nghi.html'), 'sitemap must include the new calculator and Hán-Nôm source dossier');
 assert.ok(calculators.includes('Tứ diệu đế') && calculators.includes('Tính cung phi') && calculators.includes('Lập Xuân') && calculators.includes('Tử Vi Đẩu Số'), 'calculator page must disclose Buddhist number lookup, Ba Zhai prototype and limits of unimplemented engines');
 assert.ok(appSW.includes('./cong-cu-tinh-toan.html') && appSW.includes('../data/catalog/han-nom-source-register.json') && appSW.includes('../data/catalog/so-register-extended.json'), 'PWA must cache calculation and research data');
 assert.ok(hanNomSources.sources.length >= 28 && hanNomSources.sources.some(x => x.id === 'SRC-VD-THUY-LUC-1894-001') && hanNomSources.sources.some(x => x.id === 'SRC-VD-CUNG-PHAT-134-001'), 'Hán-Nôm source register must include individually catalogued Viet Dien witnesses');
