@@ -1,0 +1,25 @@
+{
+  "name": "Minh Triết Phương Đông",
+  "short_name": "Minh Triết",
+  "description": "Hệ sinh thái tri thức, tra cứu Hán Nôm, khoa nghi và công cụ nghiên cứu.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f5ef",
+  "theme_color": "#18251f",
+  "lang": "vi",
+  "categories": [
+    "education",
+    "books",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/minh-triet-phuong-dong/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
