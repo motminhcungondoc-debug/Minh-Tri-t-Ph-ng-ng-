@@ -1,0 +1,76 @@
+/* Minh Triet Heritage Library visual system — additive overrides */
+:root{
+  --hm-ivory:#e9e0ce;--hm-paper:#f5f0e5;--hm-ink:#26372f;--hm-gold:#a7864f;
+  --hm-brown:#332a24;--hm-seal:#843e35;--hm-stone:#b7b29f;
+  --paper:var(--hm-paper);--ink:var(--hm-ink);--green:var(--hm-ink);--gold:var(--hm-gold);
+  --line:#d8cfbd;--white:#fbf8f0;--shadow:0 18px 44px rgba(51,42,36,.09)
+}
+html{scroll-padding-top:90px}
+body{background:var(--hm-paper);color:var(--hm-brown);letter-spacing:.005em}
+.top{height:82px;background:rgba(245,240,229,.94);border-bottom:1px solid rgba(167,134,79,.35)}
+.brand{gap:14px}
+.seal{width:46px;height:46px;border-radius:2px;background:var(--hm-seal);color:#f4e8cf;box-shadow:inset 0 0 0 1px #e8d6ad,inset 0 0 0 4px var(--hm-seal);font:28px "Noto Serif SC",serif}
+.brand strong{font-family:"Noto Serif",Georgia,serif;letter-spacing:.22em;font-size:13px;color:var(--hm-ink)}
+.brand small{letter-spacing:.24em;color:#786d5b}
+.lang{border-radius:2px;border-color:#cfc2a8;background:#fbf8f0}
+.hero{
+  isolation:isolate;min-height:590px;padding:112px 0 92px;
+  background:
+    radial-gradient(circle at 78% 23%,rgba(220,190,132,.2) 0 1px,transparent 2px 100%),
+    radial-gradient(ellipse at 78% 25%,rgba(196,161,99,.34) 0 10%,transparent 10.5%),
+    linear-gradient(120deg,rgba(20,35,29,.96),rgba(38,55,47,.92) 55%,rgba(49,57,48,.96));
+  border-bottom:1px solid var(--hm-gold)
+}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.8;
+  background:
+  linear-gradient(155deg,transparent 0 56%,rgba(8,21,17,.55) 56.2% 100%),
+  linear-gradient(145deg,transparent 0 62%,rgba(100,119,99,.38) 62.2% 100%),
+  linear-gradient(168deg,transparent 0 69%,rgba(12,27,23,.75) 69.2% 100%),
+  repeating-linear-gradient(90deg,transparent 0 79px,rgba(231,214,176,.035) 80px,transparent 81px)
+}
+.hero:after{content:"";position:absolute;inset:22px;pointer-events:none;border:1px solid rgba(215,183,119,.28);z-index:-1}
+.hero .wrap{position:relative;z-index:1}
+.hero .kicker{font-size:11px;letter-spacing:.24em;color:#d7bd8c}
+.hero h1{font:clamp(48px,7.2vw,88px)/1.13 "Noto Serif",Georgia,serif;letter-spacing:.015em;margin:24px 0 18px;max-width:760px}
+.hero h1 em{display:inline-block;color:#d6bd8e;font-style:normal;font-weight:400}
+.hero .han{font-size:18px;color:#e8ddc6;letter-spacing:.1em}
+.han-calligraphy{font-size:2.25em;color:#e4c98e;text-shadow:0 4px 18px #0005}
+.hero .lead{max-width:720px;font:17px/1.95 "Be Vietnam Pro",sans-serif;color:#e7e3d8;margin-top:26px}
+.hero .note{color:#c8c4b8;letter-spacing:.04em}
+.btn{border-radius:2px;letter-spacing:.035em;padding:14px 23px}
+.hero .primary{background:var(--hm-gold);color:#1e2b24;border:1px solid #d3b77e}
+.hero .secondary{background:transparent;border:1px solid rgba(228,201,142,.72);color:#f4eddd}
+.section{padding:76px 0}
+.section:nth-of-type(even){background:#eee7d8}
+.section h2{font:clamp(30px,4.2vw,46px)/1.28 "Noto Serif",Georgia,serif;color:var(--hm-ink);letter-spacing:.005em}
+.kicker{letter-spacing:.2em;color:#8d7041}
+.intro{line-height:1.9;color:#716858}
+.card,.author,.competitor,.quick-card,.price-card{
+  background:#fbf8f0;border:1px solid #dcd2bf;border-radius:2px;
+  box-shadow:0 12px 32px rgba(51,42,36,.055)
+}
+.card{padding:27px;position:relative}
+.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(var(--hm-gold),transparent)}
+.card h3,.competitor h3{font-family:"Noto Serif",Georgia,serif;color:var(--hm-ink);font-size:19px}
+.card p,.competitor p{line-height:1.85}
+.tag{border-radius:1px;background:#eee6d5;color:#665438;letter-spacing:.06em}
+.author{border-left:2px solid var(--hm-seal);padding:25px}
+.author b{font:26px "Noto Serif",Georgia,serif;color:var(--hm-ink)}
+.quick-card{padding:23px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.quick-card:hover{transform:translateY(-3px);border-color:var(--hm-gold);box-shadow:0 18px 38px rgba(51,42,36,.1)}
+.quick-card b{font:19px/1.45 "Noto Serif",Georgia,serif;color:var(--hm-ink)}
+.price-card{border-top:2px solid var(--hm-gold)}
+.price-card h3{color:var(--hm-ink)}
+.price-card strong{color:var(--hm-seal);font-family:"Noto Serif",Georgia,serif}
+.langchip{border-radius:2px;background:#fbf8f0;border-color:#d8cfbd}
+.footer{background:#e9e0ce;color:#6e6556;border-top:1px solid #cfc2a8}
+.footer strong{font-family:"Noto Serif",Georgia,serif;letter-spacing:.12em;color:var(--hm-ink)}
+:focus-visible{outline:3px solid #a7864f;outline-offset:3px}
+@media(max-width:760px){
+ .top{height:70px}.hero{min-height:0;padding:78px 0 64px}.hero:after{inset:10px}
+ .hero h1{font-size:clamp(43px,12vw,66px)}
+ .hero .lead{font-size:15px}.section{padding:54px 0}
+ .hero .han{font-size:14px}.han-calligraphy{font-size:2em}
+ .card{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){.quick-card:hover{transform:none}}
