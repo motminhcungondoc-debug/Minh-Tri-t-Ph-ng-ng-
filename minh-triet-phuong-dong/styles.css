@@ -399,3 +399,12 @@ h1,h2,h3,h4,.section-head h2,.psh-chapter h3,.psh-toolbar-title b{font-family:va
 .module-card:nth-child(3n){background:linear-gradient(145deg,#f2e8d8,#fffdf7)}
 @media(max-width:900px){.mt-translate-bar{max-width:48vw;margin:0 6px}.mt-translate-bar input{min-width:70px}}
 @media(max-width:650px){.mt-translate-bar{order:3;max-width:100%;width:100%;margin:8px 0 0}.topbar{height:auto;min-height:62px;flex-wrap:wrap;padding:8px 12px}.top-zalo{margin-left:auto}.module-cluster-grid{grid-template-columns:1fr}.module-card:nth-child(n){transform:none}}
+
+/* Focused content-space mode: a left-nav item becomes a calm, single-purpose page. */
+body.single-space #app{min-height:calc(100vh - 62px)}
+body.single-space #app>section:not([hidden]){max-width:1360px;min-height:calc(100vh - 84px);margin:0 auto;padding:34px clamp(18px,3vw,42px) 64px;background:linear-gradient(145deg,#f8f4e9,#eee9dc);border-left:1px solid #ddd1bc;border-right:1px solid #ddd1bc}
+body.single-space #app>section:not([hidden])>.section-head{max-width:980px;margin:0 auto 28px}
+body.single-space #app>section:not([hidden])>.section-head h2{font-size:clamp(28px,3.5vw,42px)}
+.space-back-link{display:inline-flex;margin:0 0 22px;padding:8px 12px;border:1px solid #cdbb98;background:#fffaf0;color:#49624e;text-decoration:none;font-size:11px;font-weight:700;border-radius:4px}
+body.single-space #app>section:not([hidden]) .module-cluster{margin-bottom:22px}
+@media(max-width:900px){body.single-space #app>section:not([hidden]){padding:25px 14px 48px;min-height:calc(100vh - 62px)}}
