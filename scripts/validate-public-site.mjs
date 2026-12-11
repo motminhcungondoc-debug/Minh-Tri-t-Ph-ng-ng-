@@ -60,7 +60,7 @@ async function walk(dir) {
       const ext = entry.name.toLowerCase().split('.').pop();
       if (['html','js','json','txt','webmanifest','svg','css'].includes(ext)) {
         const text = await readFile(path, 'utf8');
-        if (path !== resolve(root, 'minh-triet-phuong-dong/index.html')) assert.doesNotMatch(text, /0988\\s*559\\s*9920|09885599920/, 'approved contact must appear only in the app: '+path);
+        if (path !== resolve(root, 'minh-triet-phuong-dong/index.html')) assert.doesNotMatch(text, /0988\s*559\s*9920|09885599920/, 'approved contact must appear only in the app: '+path);
       }
     }
   }
@@ -68,5 +68,5 @@ async function walk(dir) {
 await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, required data, scalable icon and A/B/C design review.');
-console.log('PASS: noindex removed; only the owner-approved Zalo contact and private project folders excluded.');
+console.log('PASS: owner-approved Zalo contact appears only in the app; private project folders are excluded.');
 console.log('PASS: Vietnamese prayer lifetime package is listed at 200,000 VND with payment disabled.');
