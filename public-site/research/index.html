@@ -27,13 +27,21 @@ button,input,select,textarea{font-family:var(--mt-font-ui),Arial,sans-serif}
 @media(max-width:760px){.research-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:440px){.research-nav{grid-template-columns:1fr}}
 </style>
+<style>
+@font-face{font-family:"HM HanNom A";src:url("/preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+@font-face{font-family:"HM HanNom B";src:url("/preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+:root{--mt-font-ui:Arial,"Segoe UI",Tahoma,sans-serif;--mt-font-han:"Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho",SimSun,"HM HanNom A","HM HanNom B",serif}
+body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif!important;letter-spacing:normal}
+.han,.han-text,.glyph,.seal{font-family:var(--mt-font-han)!important}
+</style>
 </head>
 <body>
 <header><div class="wrap"><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · 東方明哲</div><h1>Trung tâm nghiên cứu & biên soạn</h1><p>Không gian công bố phương pháp nghiên cứu, chuyên khảo, thư mục nguồn, quy tắc biên tập và chính sách quyền sử dụng. Danh mục 27 lĩnh vực và sổ nguồn tham khảo là bản đồ đầu vào; từng chuyên đề chỉ được coi là hoàn thành khi có nội dung, dẫn chứng, người biên tập và trạng thái kiểm chứng.</p><p class="hero-note">Bản công bố mở đầu · 11/12/2026 · Nội dung được cập nhật theo phiên bản, không xóa dị bản hoặc thay bản gốc.</p><nav class="research-nav" aria-label="Điều hướng Minh Triết">
 <a href="/minh-triet-phuong-dong/"><b>Mở ứng dụng</b><span>Tra cứu và công cụ Minh Triết</span></a>
 <a href="/preview-site/"><b>Mở thư viện nghiên cứu Hán Nôm</b><span>Xưởng văn bản và dữ liệu nghiên cứu</span></a>
 <a href="/design-review/"><b>Xem giao diện A · B · C</b><span>Ba hướng thiết kế để duyệt</span></a>
-<a href="/research/han-nom-khoa-nghi.html"><b>Hồ sơ Hán Nôm & khoa nghi</b><span>Nguồn, truyền bản, dị bản và trạng thái kiểm chứng</span></a>
+<a href="/research/"><b>Nghiên cứu & biên khảo</b><span>Phương pháp, nguồn và quyền sử dụng</span></a>
 </nav></div></header>
 <main class="wrap">
 <section class="section"><span class="tag">00 · Hồ sơ Hán Nôm & khoa nghi</span><h2>Nghiên cứu văn bản theo từng truyền bản</h2><p>Đã bổ sung hồ sơ riêng về Thủy Lục chư khoa, Thủy Lục khoa lược giải và ba truyền bản Tạp Tiếu chư khoa. Trang hồ sơ phân biệt metadata thư mục, khảo cứu thứ cấp, bản scan có thể tra cứu, nội dung chưa phiên chép và quyền sử dụng. Không coi danh mục đề cương là mục lục bản gốc.</p><p><a href="/research/han-nom-khoa-nghi.html"><b>Mở hồ sơ Hán Nôm & khoa nghi →</b></a></p></section>
@@ -67,11 +75,4 @@ button,input,select,textarea{font-family:var(--mt-font-ui),Arial,sans-serif}
 <section class="section"><span class="tag">08 · Trạng thái công bố</span><h2>Không đánh đồng danh mục với nội dung hoàn thiện</h2><p>27 lĩnh vực tri thức và sổ đăng ký nguồn tham khảo là dữ liệu nền. Từng mục cần được phân trạng thái: <b>đã biên khảo</b>, <b>đang nghiên cứu</b>, <b>chỉ có danh mục</b>, <b>chờ xác minh nguồn</b>, <b>chờ xác minh quyền</b> hoặc <b>chờ chuyên gia hiệu đính</b>. Không hiển thị huy hiệu “đã kiểm chứng” nếu chưa có hồ sơ chứng cứ.</p><p>Ngày cập nhật, phiên bản, người biên tập và thay đổi phải được lưu lại. Bản cũ được giữ làm lịch sử; mọi sửa chữa tạo phiên bản mới. Nội dung dịch máy chỉ là bản nháp, không phải bản dịch học thuật.</p></section>
 </main><footer><div class="wrap"><b>Minh Triết Phương Đông · 東方明哲</b><p>Trung tâm nghiên cứu & biên soạn · Công bố mở đầu 11/12/2026.</p><p>© Quyền đối với phần nội dung mới do Minh Triết sáng tạo được xác định theo hồ sơ từng công trình. Tư liệu bên thứ ba tuân theo quyền và giấy phép của chủ thể tương ứng.</p><a href="/">Trang chủ</a> · <a href="/minh-triet-phuong-dong/">Ứng dụng</a></div></footer>
 </body></html>
-<style>
-@font-face{font-family:"HM HanNom A";src:url("/preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
-@font-face{font-family:"HM HanNom B";src:url("/preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
-:root{--mt-font-ui:Arial,"Segoe UI",Tahoma,sans-serif;--mt-font-han:"Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho",SimSun,"HM HanNom A","HM HanNom B",serif}
-body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
-h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif!important;letter-spacing:normal}
-.han,.han-text,.glyph,.seal{font-family:var(--mt-font-han)!important}
-</style>
+
