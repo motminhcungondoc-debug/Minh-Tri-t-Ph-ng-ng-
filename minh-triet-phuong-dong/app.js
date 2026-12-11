@@ -119,8 +119,8 @@ async function loadKnowledgeLibrary(){
   };
   const selected=sources;
   sourceList.innerHTML=selected.map(s=>{
-   const sourceUrls=String(s.url||'').split(/;\\s*/).map(u=>u.trim()).filter(u=>/^https?:\\/\\//i.test(u));
-   const noteUrls=[...(String(s.rights_note||'').matchAll(/https?:\\/\\/[^\\s)]+/g))].map(m=>m[0].replace(/[.,;]+$/,''));
+   const sourceUrls=String(s.url||'').split(/;\s*/).map(u=>u.trim()).filter(u=>/^https?:\/\//i.test(u));
+   const noteUrls=[...(String(s.rights_note||'').matchAll(/https?:\/\/[^\s)]+/g))].map(m=>m[0].replace(/[.,;]+$/,''));
    const rightsUrls=[...new Set([...noteUrls,rightsUrlByStatus[s.access_status]].filter(Boolean))];
    const sourceLinks=sourceUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(sourceUrls.length>1?(i===0?'Mở nguồn chính':'Nguồn liên quan'):'Mở nguồn tham khảo')+'</a>').join('');
    const rightsLinks=rightsUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(u.includes('creativecommons.org')?'Xem giấy phép CC BY-SA':u.includes('cbeta')?'Điều khoản CBETA':'Mở tài liệu quyền')+'</a>').join('');
