@@ -147,6 +147,10 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 <p id="status-research" class="screen-status" data-status-for="research" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">BIÊN KHẢO · LỊCH SỬ TÔN GIÁO</div><h1>Khoa nghi & truyền thống</h1><p class="lead">Không chỉ sưu tầm văn bản: phải tìm nguồn gốc, bản chứng, vùng miền, truyền thừa, chức năng nghi lễ và dị bản.</p>
 <div class="card"><div class="eyebrow">HỒ SƠ KHOA NGHI MẪU</div><h3 style="font:22px Georgia">Từ bản gốc đến biên khảo</h3><ol class="tiny" id="ritualStages" aria-live="polite"><li>Đang nạp quy trình biên khảo từ dữ liệu dự án…</li></ol><div class="notice">Hiện chưa có bản scan khoa nghi do cậu chọn hoặc được xác nhận quyền. Vì vậy đây là hồ sơ quy trình thật, chưa phải một khoa nghi đã được biên khảo xong.</div></div>
+<div class="sectionhead"><div><div class="eyebrow">HỒ SƠ NGHIÊN CỨU ĐANG MỞ</div><h2>Thủy Lục chư khoa 水陸諸科</h2></div></div>
+<div id="ritualMonograph" class="timeline" aria-live="polite"><div class="empty">Đang nạp hồ sơ nghiên cứu…</div></div>
+<div class="sectionhead"><div><div class="eyebrow">MẪU QUY TRÌNH HÁN VĂN</div><h2>千字文 · 天地玄黃</h2></div></div>
+<div id="translationPipeline" class="timeline" aria-live="polite"><div class="empty">Đang nạp hồ sơ dịch mẫu…</div></div>
 <div class="sectionhead"><div><div class="eyebrow">DÒNG LỊCH SỬ</div><h2>Phật giáo</h2></div></div><div id="buddhismTimeline" class="timeline" aria-live="polite"></div>
 <div class="sectionhead"><div><div class="eyebrow">NHÁNH ĐỘC LẬP</div><h2>Kitô giáo & Công giáo</h2></div></div><div id="christianityTimeline" class="timeline" aria-live="polite"></div>
 <div class="notice">Hai dòng lịch sử được trình bày riêng. Các mốc hiện là khung định hướng, cần mở rộng bằng nguồn sơ cấp, nghiên cứu hiện đại và phản biện của người am hiểu từng truyền thống.</div>
@@ -359,8 +363,10 @@ Promise.all([
  loadData('./data/calligraphy-collection.json'),
  loadData('./data/traditions-timeline.json'),
  loadData('./data/reading-library.json'),
- loadData('./data/ritual-research.json')
-]).then(([c,t,r,ritual])=>{
+ loadData('./data/ritual-research.json'),
+ loadData('./data/ritual-monograph-thuy-luc.json'),
+ loadData('./data/translation-pipeline-sample.json')
+]).then(([c,t,r,ritual,monograph,translation])=>{
  calligraphyData=c;traditionData=t;readingData=r;
  const styles=document.querySelector('#calligraphyStyles');
  const advancedStyles=document.querySelector('#calligraphyAdvancedStyles');
@@ -375,6 +381,8 @@ Promise.all([
  chooseStyle(coreStyles[0]?.id||c.styles[0].id);
  const renderTimeline=(id,items)=>{document.querySelector('#'+id).innerHTML=items.map(x=>'<article class="timeline-item"><b>'+safeText(x.period)+' · '+safeText(x.region)+'</b><p>'+safeText(x.event)+'</p><span class="tiny muted">Mức ghi chú: '+safeText(x.certainty)+'</span></article>').join('')};
  renderTimeline('buddhismTimeline',t.buddhism);renderTimeline('christianityTimeline',t.christianity);document.querySelector('#ritualStages').innerHTML=ritual.editorial_stages.map((stage,i)=>'<li>'+safeText(stage)+'</li>').join('');
+ document.querySelector('#ritualMonograph').innerHTML='<article class="timeline-item"><b>'+safeText(monograph.status.replaceAll('_',' '))+'</b><p>'+safeText(monograph.scope)+'</p><p><b>Phát hiện sơ bộ:</b> '+safeText(monograph.provisional_findings.join(' '))+'</p><p><b>Điểm chặn:</b> '+safeText(monograph.blocked_items.join(' · '))+'</p><p><b>Nguồn:</b> '+monograph.evidence.map(e=>'<a href="'+safeText(safeHref(e.url))+'" target="_blank" rel="noopener noreferrer">'+safeText(e.source_id)+'</a>').join(' · ')+'</p></article>';
+ document.querySelector('#translationPipeline').innerHTML='<article class="timeline-item"><b>'+safeText(translation.source_text.text)+' · '+safeText(translation.readings.han_viet.map(x=>x.reading).join(' '))+'</b><p><b>Nguyên văn:</b> '+safeText(translation.transcription.diplomatic)+'</p><p><b>Pinyin:</b> '+safeText(translation.readings.mandarin_pinyin.map(x=>x.reading).join(' '))+'</p><p><b>Dịch sát:</b> '+safeText(translation.translation.literal)+'</p><p><b>Dịch nghĩa thử:</b> '+safeText(translation.translation.smooth)+'</p><p><b>Chú giải:</b> '+safeText(translation.glossary.map(x=>x.term+' — '+x.definition).join(' · '))+'</p><p><b>Trạng thái:</b> '+safeText(translation.editorial_status.replaceAll('_',' '))+'; chưa có scan và chưa được chuyên gia duyệt.</p><p><b>Nguồn:</b> '+translation.provenance.map(x=>'<a href="'+safeText(safeHref(x.url))+'" target="_blank" rel="noopener noreferrer">'+safeText(x.source_id)+'</a>').join(' · ')+'</p></article>';
  const cat=document.querySelector('#readingCategories');
  const renderReading=(q='')=>{cat.innerHTML=r.categories.filter(x=>(x.title+' '+x.description).toLocaleLowerCase('vi').includes(q)).map(x=>'<article class="card"><div class="eyebrow">THƯ VIỆN · '+safeText(x.id)+'</div><h3>'+safeText(x.title)+'</h3><p>'+safeText(x.description)+'</p><span class="tag dev">ĐANG TUYỂN CHỌN</span></article>').join('')||'<div class="empty">Chưa có thể loại phù hợp.</div>'};renderReading();
  document.querySelector('#readingSearch').addEventListener('input',e=>renderReading(e.target.value.toLocaleLowerCase('vi')));
