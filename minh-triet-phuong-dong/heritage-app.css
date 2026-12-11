@@ -14,7 +14,7 @@ body{background:var(--hm-paper);color:var(--hm-brown);font-family:"Be Vietnam Pr
 .topbar nav a{font-size:12px;color:#665d50;border-radius:2px}
 .topbar nav a:hover,.topbar nav a.active{background:#e8dfce;color:var(--hm-ink)}
 .hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(58px,8vw,108px) clamp(18px,5vw,64px) 74px;
- background:radial-gradient(circle at 78% 24%,rgba(210,181,125,.25) 0 1px,transparent 2px 100%),radial-gradient(ellipse at 78% 24%,rgba(196,161,99,.3) 0 11%,transparent 11.5%),linear-gradient(125deg,#172820 0%,#26372f 58%,#38453a 100%);
+ background:linear-gradient(90deg,rgba(20,35,29,.94) 0%,rgba(38,55,47,.78) 56%,rgba(38,55,47,.46) 100%),url("https://images.pexels.com/photos/25525951/pexels-photo-25525951.jpeg?cs=srgb&dl=pexels-thejourneyofframes-25525951.jpg&fm=jpg") center 54%/cover no-repeat;
  border:1px solid #a7864f;margin:24px clamp(14px,3vw,32px) 0;box-shadow:0 22px 55px rgba(35,49,40,.16)
 }
 .hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.85;background:
@@ -57,3 +57,5 @@ footer .brand-mark{border-radius:2px}
  .hero h1{font-size:clamp(40px,11vw,60px)}.section{padding:42px 15px}
  .section-head h2{font-size:30px}
 }
+
+.hero-photo-credit{margin-top:16px;font-size:11px;letter-spacing:.04em;color:#d2c7b2}.hero-photo-credit a{color:#e1c995;text-decoration:underline;text-underline-offset:3px}
