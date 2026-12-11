@@ -35,11 +35,11 @@ for (const html of [landing, app, research, design]) {
   assert.match(html, /<meta name="robots" content="index,follow">/i, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
-assert.doesNotMatch(app, /0988\s*559\s*9920|09885599920|zalo\.me\/09885599920/i, 'unconfirmed private contact must not be exposed');
-assert.ok(landing.includes('199.000đ') && landing.includes('Văn khấn Việt hóa'));
+assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
+assert.ok(landing.includes('200.000đ') && landing.includes('Văn khấn Việt hóa'));
 assert.ok(landing.includes('/design-review/'));
 assert.ok(design.includes('data-mode="a"') && design.includes('data-mode="b"') && design.includes('data-mode="c"') && design.includes('data-mode="abc"'));
-assert.ok(app.includes('199.000đ') && app.toLocaleLowerCase('vi').includes('văn khấn việt hóa'));
+assert.ok(app.includes('200.000đ') && app.toLocaleLowerCase('vi').includes('văn khấn việt hóa'));
 assert.equal(prayers.product.price_vnd, 200000);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayers.prayers.length >= 3);
@@ -60,13 +60,13 @@ async function walk(dir) {
       const ext = entry.name.toLowerCase().split('.').pop();
       if (['html','js','json','txt','webmanifest','svg','css'].includes(ext)) {
         const text = await readFile(path, 'utf8');
-        assert.doesNotMatch(text, /0988\s*559\s*9920|09885599920/, 'unconfirmed phone number found in '+path);
+        if (path !== resolve(root, 'minh-triet-phuong-dong/index.html')) assert.doesNotMatch(text, /0988\\s*559\\s*9920|09885599920/, 'approved contact must appear only in the app: '+path);
       }
     }
   }
 }
 await walk(root);
-assert.equal(release.status, 'public_preview_prepared_not_deployed');
+assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, required data, scalable icon and A/B/C design review.');
-console.log('PASS: noindex removed; unconfirmed contact details and private project folders excluded.');
-console.log('PASS: Vietnamese prayer lifetime package is listed at 199,000 VND with payment disabled.');
+console.log('PASS: noindex removed; only the owner-approved Zalo contact and private project folders excluded.');
+console.log('PASS: Vietnamese prayer lifetime package is listed at 200,000 VND with payment disabled.');
