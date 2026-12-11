@@ -48,7 +48,8 @@ assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be prese
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
 assert.doesNotMatch(appJs, /500\.000|1\.000\.000|2\.000\.000/, 'service cards must not expose fixed prices');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
-assert.doesNotMatch(research, /199\.000đ|200\.000đ|1\.990\.000đ/, 'research PWA must not expose numeric prices');
+assert.ok(research.includes('id="moduleMapGrid"') && research.includes('99.000đ · ngày/giờ chuyên sâu') && research.includes('500.000–2.500.000đ · chuyên sâu'), 'module atlas must show contextual prices only in the relevant module cards');
+assert.ok(research.includes('Miễn phí · thư viện nghiên cứu') && research.includes('BÁO RIÊNG'), 'module atlas must distinguish free research, paid deep work and custom ritual/funeral quotes');
 assert.doesNotMatch(app, /200\.000đ|1\.990\.000đ|500\.000|Báo giá riêng/i, 'main app must not expose numeric pricing');
 assert.equal(Object.hasOwn(prayers.product, 'price_vnd'), false);
 assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
