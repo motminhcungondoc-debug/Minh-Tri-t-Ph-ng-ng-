@@ -1,9 +1,11 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v18",
+  "release": "public-review-2026-12-11-v19",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
+    "Removed public ritual-service price tables and large đàn-tràng budget ranges; kept only modest family offering guidance and no fixed ritual price.",
+    "Expanded the sớ register with six source-indexed Buddhist categories (123 named entries in one published contents list) and separate Daoist and Cao Dai sớ types; added notes on Mông Sơn and đàn kết evidence.",
     "Replaced the A/B/C comparison with one unified interface direction; public navigation no longer exposes internal design-room or project-management labels.",
     "Replaced the A/B/C design comparison with one unified Minh Triet visual direction; removed internal project labels from public navigation and standardized Vietnamese/Han-Nom typography.",
     "Added a privacy-conscious community panel with the approved Zalo contact and Facebook page-sharing action; refreshed public PWA cache versions.",
@@ -53,6 +55,8 @@
     "Mixed historical compendia remain bibliographic collections; individual items require separate classification. Different Buddhist, Daoist and local traditions are not merged into a new ritual.",
     "The flip reader paginates only user-entered draft fields; it does not create classical source text. Touch gestures and speech require browser/device testing.",
     "Speech synthesis uses the browser/device voice engine. Raw Hán/Nôm reading is disabled to avoid false pronunciation; users may listen to verified Hán-Việt readings or Vietnamese translations.",
-    "AI handoff is manual copy/paste only. It does not use API tokens, automatically send content, or guarantee provider free-tier availability."
+    "AI handoff is manual copy/paste only. It does not use API tokens, automatically send content, or guarantee provider free-tier availability.",
+    "The 123 sớ names are the sum of six categories in one published Chùa Long Hưng / Thích Nguyên Tâm index (16+37+12+30+11+17); categories and source variants are kept separate, not claimed as a national total.",
+    "No confirmed universal 'Sớ Đàn Kết Mông Sơn' was identified. Related documented texts include Sớ Giải Oan Bạt Độ, Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng I-II and Sớ Cầu Siêu Chẩn Tế; source evidence distinguishes đàn kết/Giải Oan Cắt Kết from a generic sớ title."
   ]
 }
