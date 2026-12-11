@@ -126,6 +126,16 @@ button,a{transition:background-color .18s ease,border-color .18s ease,transform 
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:2px}
 @media(max-width:700px){.card{padding:16px!important}.hero{padding:28px 18px!important}}
 
+
+/* Mobile research screen: keep long catalogue metadata and ritual text inside the viewport. */
+@media(max-width:412px){
+  #research{width:100%;max-width:100%;min-width:0;overflow-x:clip}
+  #research .card,#research .timeline,#research .timeline-item,#research .ritual-page-sample,#research .ritual-open-index,#research .ritual-open-index details,#research .reading-layers>div,#research .script-style{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+  #research .timeline-item,#research .ritual-open-index,#research .ritual-open-index details,#research .ritual-open-index summary,#research .ritual-page-note,#research .reading-layers p,#research a{overflow-wrap:anywhere;word-break:normal}
+  #research .script-style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #research .reading-layers{grid-template-columns:minmax(0,1fr)}
+  #research .ritual-page-heading{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+}
 </style>
 </head>
 <body><div class="shell">
