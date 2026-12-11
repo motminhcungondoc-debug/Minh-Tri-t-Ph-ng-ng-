@@ -579,4 +579,9 @@ document.querySelector('#soundToggle').addEventListener('click',()=>{
 });
 
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
-</script></body></html>
+</script><style id="research-mobile-overflow-fix">
+#research .timeline{display:block!important;min-width:0!important;width:100%!important;max-width:100%!important}
+#research .timeline-item{display:block!important;min-width:0!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+#research .timeline-item>*{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+</style>
+</body></html>
