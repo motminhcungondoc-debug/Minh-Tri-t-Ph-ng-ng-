@@ -104,3 +104,18 @@ h1,h2,h3,h4,.section-head h2,.psh-chapter h3,.psh-toolbar-title b,.module-cluste
 @media print{body *{visibility:hidden!important}.psh-reading-sheet,.psh-reading-sheet *{visibility:visible!important}.psh-reading-sheet{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none;padding:12mm}.psh-reading-actions{display:none!important}}
 
 .hero:before{opacity:.25}.hero:after{border-color:#e0c79755}
+
+.source-id{display:block;font:10px/1.4 var(--hm-font-ui);color:#8a806d;margin-top:3px}
+.source-rights{margin:9px 0 0;padding-top:7px;border-top:1px solid #ded6c7}
+.source-rights summary{font-size:11px;font-weight:700;color:#665d4e;cursor:pointer}
+.source-rights p{margin:6px 0 0;font-size:11px;line-height:1.55;color:#716858}
+.ritual-collection{padding:17px!important;border:1px solid #d9cfbd;border-radius:15px!important;background:rgba(251,248,240,.95);box-shadow:var(--hm-card-shadow)!important}
+.ritual-collection:nth-child(3n+2){background:linear-gradient(145deg,#eaf0e7,#fbfaf4)}
+.ritual-collection:nth-child(3n){background:linear-gradient(145deg,#f1e9dc,#fcfaf5)}
+.ritual-collection-top h3{font-size:19px;line-height:1.35}
+.ritual-accordion{margin:8px 0;padding:9px 11px;border:1px solid #ddd4c3;border-radius:10px;background:rgba(255,253,247,.78)}
+.ritual-accordion summary{font-size:12px;font-weight:700;cursor:pointer}
+.ritual-accordion ol{font-size:11px;line-height:1.55;padding-left:20px}
+.ritual-source-list{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px;font-size:11px}
+.ritual-source-list a{display:inline-flex;padding:5px 8px;border:1px solid #c9b991;border-radius:8px;background:#fffdf7;color:#31513e;text-decoration:none}
+.ritual-source-list a:hover{background:#e9efe6}
