@@ -1,44 +1,168 @@
 {
   "schema_version": "0.1.0",
   "record_id": "MT-RITUAL-THUY-LUC-RESEARCH-001",
-  "title": "Thủy Lục chư khoa 水陸諸科 — hồ sơ biên khảo sơ bộ",
-  "status": "source_based_research_dossier_not_completed_monograph",
-  "scope": "Khảo sát thư mục và xác lập phương pháp; chưa hiệu đính toàn văn một bản khoa nghi cụ thể.",
-  "tradition": "Phật giáo — giả thuyết phân loại thư mục cần kiểm chứng theo từng bản; không suy rộng thành thực hành thống nhất mọi địa phương.",
-  "region": "Việt Nam; địa điểm và truyền bản cụ thể chưa xác định",
-  "period": "Chưa xác định cho bản chứng cụ thể",
+  "title": "Thủy Lục chư khoa 水陸諸科 — hồ sơ biên khảo đối chiếu thư mục và bản chứng",
+  "status": "expanded_bibliographic_dossier_primary_witnesses_identified_full_text_collation_pending",
+  "scope": "Đã định danh một nhóm bản in/bản viết trong thư mục Viện Nghiên cứu Hán Nôm và hai hồ sơ số hóa NLV năm 1894. Chưa có phiên chép đối chiếu từng trang, vì vậy chưa phải ấn bản phê bình hoặc chuyên khảo hoàn chỉnh.",
+  "tradition": "Thư mục Viện Nghiên cứu Hán Nôm mô tả là các khoa cúng trong chùa và quy thuộc nguyên phái Trúc Lâm (Yên Tử) soạn. Đây là quy thuộc thư mục cần kiểm tra bằng lời tựa, bạt, lạc khoản và nội dung từng bản; không mặc nhiên khẳng định mọi thực hành địa phương đều cùng một dòng.",
+  "region": "Có dấu vết thư mục liên quan chùa Vĩnh Phúc, chùa Hồng Phúc và địa danh Bắc Ninh/Từ Sơn/Vũ Giang/Phù Lang; cần kiểm tra từng bản và không gộp địa danh vào một xuất xứ chung.",
+  "period": "Thư mục ghi bản AC.340 in năm Cảnh Thịnh 5 (1797); nhóm bản Thành Thái 6 (1894); một bản chùa Hồng Phúc chưa rõ niên đại trong mục lục; bản viết AC.92 chưa định niên đại.",
   "primary_questions": [
     "Tên gọi 水陸諸科 xuất hiện trong những bản thư mục nào và có dị danh gì?",
     "Các bản được ghi nhận có bao nhiêu quyển/khoa; cấu trúc giữa các bản có đồng nhất không?",
     "Bản nào là bản chứng sớm nhất có thể tiếp cận; ký hiệu lưu trữ, niên đại và người sao/khắc là gì?",
-    "Nội dung nào là văn bản nghi lễ, nội dung nào là lời dẫn/ghi chú của người biên tập hoặc thực hành địa phương?"
+    "Nội dung nào là văn bản nghi lễ, nội dung nào là lời dẫn/ghi chú của người biên tập hoặc thực hành địa phương?",
+    "AC.340 (1797) và các bản Thành Thái (1894) có quan hệ văn bản ra sao? Có sửa đổi, bổ sung khoa, đổi thứ tự hay chỉ khác quy cách in?",
+    "R.1371 (quyển 1) và R.1373 (quyển 3) có đối ứng chính xác với VHt.19 hay một nhánh in khác?",
+    "Quy thuộc Nguyên phái Trúc Lâm (Yên Tử) được chứng minh bằng lời tựa, bạt, lạc khoản hay chỉ là thông tin thư mục?",
+    "Những khoa cúng nào được trích/chuyển thể trong Ứng phó dư biên tổng tập; phần nào là nguyên văn Hán, phần nào là chuyển thể Nôm?"
   ],
   "evidence": [
     {
       "id": "E1",
-      "source_id": "SRC-NLV-LIST-001",
-      "type": "catalogue_finding",
-      "claim": "Danh mục Hán Nôm của Thư viện Quốc gia Việt Nam có các nhan đề liên quan như Thủy lục chư khoa và Thủy lục toàn tập.",
-      "locator": "Kết quả danh mục được ghi trong sổ nguồn dự án",
-      "strength": "catalogue_lead_not_full_text_evidence",
-      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=cl&cl=CL1&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----"
+      "source_id": "SRC-VASS-THUY-LUC-CATALOG-001",
+      "type": "institutional_catalogue",
+      "claim": "Mục 3638 ghi Thủy Lục chư khoa 水陸諸科; quy thuộc Nguyên phái Trúc Lâm (Yên Tử) soạn; ghi nhận 4 bản in và 1 bản viết.",
+      "locator": "Mục 3638; phần mô tả bản AC.340, VHt.19, VHt.12, Paris.SA.PD.2348 và AC.92",
+      "strength": "institutional_catalogue_evidence_not_direct_textual_collation",
+      "url": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8352"
     },
     {
       "id": "E2",
-      "source_id": "SRC-VASS-HANNOM-001",
-      "type": "scholarly_secondary_reference",
-      "claim": "Có nghiên cứu thứ cấp của Tạp chí Hán Nôm về Thủy Lục Chư Khoa; cần đọc toàn bài và kiểm tra các dẫn chiếu đến bản gốc trước khi kết luận về lịch sử truyền bản.",
-      "locator": "Bài nghiên cứu trực tuyến",
-      "strength": "secondary_source_lead_not_substitute_for_manuscript",
-      "url": "https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm"
+      "source_id": "SRC-NLV-THUY-LUC-R1371-1894",
+      "type": "digitized_library_catalogue",
+      "claim": "Quyển 1, mã số hóa nlvnpf-1348-01, ký hiệu R.1371, năm 1894, 78 trang, khổ 31 x 20 cm.",
+      "locator": "Hồ sơ số hóa Thủy Lục chư khoa (q.01)",
+      "strength": "catalogue_metadata_scan_reuse_rights_unverified",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOk1894&e=-------vi-20--1--txt-txIN%7CtxME-1%2F1%3D-----"
+    },
+    {
+      "id": "E3",
+      "source_id": "SRC-NLV-THUY-LUC-R1373-1894",
+      "type": "digitized_library_catalogue",
+      "claim": "Quyển 3, mã số hóa nlvnpf-1348-03, ký hiệu R.1373, năm 1894, 72 trang, khổ 31 x 20 cm.",
+      "locator": "Hồ sơ số hóa Thủy Lục chư khoa (q.03)",
+      "strength": "catalogue_metadata_scan_reuse_rights_unverified",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXXaOm&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----"
+    },
+    {
+      "id": "E4",
+      "source_id": "SRC-VJOL-UNG-PHO-DU-BIEN-2022",
+      "type": "secondary_scholarly_article",
+      "claim": "Nghiên cứu về Ứng phó dư biên tổng tập ghi nhận các khoa cúng được trích từ Thủy Lục chư khoa, Tạp tiếu khoa và những văn bản được chuyển thể từ Hán văn sang thơ Nôm lục bát; bài viết khảo sát bản đính san năm Thành Thái thứ 7 (1895).",
+      "locator": "Tóm tắt bài nghiên cứu; cần đọc toàn văn và truy vết chú dẫn về bản gốc",
+      "strength": "secondary_source_for_intertextual_research_not_primary_witness",
+      "url": "https://vjol.info.vn/hannom/article/view/224271/"
     }
   ],
   "provisional_findings": [
-    "Có cơ sở thư mục để mở một hồ sơ nghiên cứu riêng về Thủy Lục chư khoa.",
-    "Chưa đủ dữ liệu để xác định một bản văn cụ thể, niên đại, địa phương, dòng truyền thừa hoặc trình tự nghi lễ.",
-    "Không được lấy con số quyển/khoa trong một bài nghiên cứu rồi gán cho mọi truyền bản."
+    "Thư mục Viện Nghiên cứu Hán Nôm ghi nhận 4 bản in và 1 bản viết, gồm AC.340 (1797), VHt.19 (1894), VHt.12, Paris.SA.PD.2348 và AC.92.",
+    "Đã tìm được hai hồ sơ số hóa NLV năm 1894: R.1371 quyển 1 (78 trang) và R.1373 quyển 3 (72 trang). Chưa xác nhận hai hồ sơ này đồng nhất hoàn toàn với VHt.19.",
+    "Thư mục quy thuộc việc soạn cho Nguyên phái Trúc Lâm (Yên Tử); cần kiểm tra lời tựa, bạt, lạc khoản và đối chiếu văn bản trước khi kết luận tác giả/tập thể biên soạn.",
+    "Thư mục mô tả nội dung gồm các khoa thỉnh Phật, nghinh sư, chiêu hồn, tiếp vong linh, tẩy uế, tạo lỗi, sám hối; đây là mô tả tóm lược, không phải danh sách đầy đủ mọi bản.",
+    "Nghiên cứu về Ứng phó dư biên tổng tập mở ra hướng khảo sát trích dẫn và chuyển thể các khoa cúng từ Hán văn sang Nôm lục bát; cần truy vết từng đoạn về bản chứng.",
+    "Đã có đủ đầu mối để bắt đầu so sánh thư mục và xây bảng dị bản; chưa có phiên chép ngoại giao từng trang nên chưa được gọi là ấn bản phê bình."
   ],
-  "manuscript_register": [],
+  "manuscript_register": [
+    {
+      "witness_id": "WIT-AC340",
+      "shelfmark": "AC.340",
+      "form": "printed",
+      "date": "Cảnh Thịnh 5 (1797)",
+      "extent": "122 trang; 30 x 19 cm",
+      "catalogue_note": "Bản in được thư mục ghi là sớm nhất trong nhóm hiện có.",
+      "source_ids": [
+        "SRC-VASS-THUY-LUC-CATALOG-001"
+      ],
+      "image_status": "Viện Nghiên cứu Hán Nôm phản hồi chưa đưa bản scan AC.340 lên website.",
+      "rights_status": "metadata_public_scan_access_and_reproduction_unverified",
+      "editorial_priority": "Ưu tiên đối chiếu niên đại sớm."
+    },
+    {
+      "witness_id": "WIT-VHT19",
+      "shelfmark": "VHt.19",
+      "form": "printed",
+      "date": "Thành Thái 6 (1894)",
+      "extent": "150 trang; 31 x 20 cm",
+      "catalogue_note": "Bản in chùa Vĩnh Phúc; thư mục ghi có dẫn.",
+      "source_ids": [
+        "SRC-VASS-THUY-LUC-CATALOG-001"
+      ],
+      "image_status": "Chưa xác minh bản scan trực tuyến tương ứng chính xác với ký hiệu VHt.19.",
+      "rights_status": "metadata_public_scan_access_and_reproduction_unverified",
+      "editorial_priority": "Đối chiếu với hai hồ sơ NLV 1894."
+    },
+    {
+      "witness_id": "WIT-VHT12",
+      "shelfmark": "VHt.12",
+      "form": "printed",
+      "date": "Chưa định riêng; thư mục ghi cùng một lần in với VHt.19",
+      "extent": "106 trang; 30 x 18 cm",
+      "catalogue_note": "Không tự coi là bản độc lập về nội dung trước khi đối chiếu.",
+      "source_ids": [
+        "SRC-VASS-THUY-LUC-CATALOG-001"
+      ],
+      "image_status": "Chưa xác minh scan.",
+      "rights_status": "metadata_public_scan_access_and_reproduction_unverified",
+      "editorial_priority": "So sánh dị biệt số trang/khổ và cấu trúc."
+    },
+    {
+      "witness_id": "WIT-PARIS-SAPD2348",
+      "shelfmark": "Paris. SA.PD.2348",
+      "form": "printed",
+      "date": "Chưa xác định",
+      "extent": "288 trang",
+      "catalogue_note": "Thư mục ghi in tại chùa Hồng Phúc.",
+      "source_ids": [
+        "SRC-VASS-THUY-LUC-CATALOG-001"
+      ],
+      "image_status": "Chưa xác minh khả năng truy cập số.",
+      "rights_status": "metadata_public_scan_access_and_reproduction_unverified",
+      "editorial_priority": "Truy tìm catalogue lưu trữ Paris."
+    },
+    {
+      "witness_id": "WIT-AC92",
+      "shelfmark": "AC.92",
+      "form": "manuscript",
+      "date": "Chưa xác định",
+      "extent": "106 trang; 30 x 18 cm",
+      "catalogue_note": "Bản viết tay.",
+      "source_ids": [
+        "SRC-VASS-THUY-LUC-CATALOG-001"
+      ],
+      "image_status": "Viện Nghiên cứu Hán Nôm phản hồi chưa đưa bản scan AC.92 lên website.",
+      "rights_status": "metadata_public_scan_access_and_reproduction_unverified",
+      "editorial_priority": "Đối chiếu chữ viết, dị thể và dấu vết sao chép."
+    },
+    {
+      "witness_id": "WIT-NLV-R1371",
+      "shelfmark": "R.1371 / nlvnpf-1348-01",
+      "form": "digitized_print_record",
+      "date": "1894",
+      "extent": "Quyển 1; 78 trang; 31 x 20 cm",
+      "catalogue_note": "Hồ sơ số hóa NLV; chưa xác nhận quan hệ đồng nhất với VHt.19.",
+      "source_ids": [
+        "SRC-NLV-THUY-LUC-R1371-1894"
+      ],
+      "image_status": "Hồ sơ số hóa có mục văn bản hình ảnh; quyền tải và tái sử dụng chưa xác minh.",
+      "rights_status": "catalogue_access_not_republication_permission",
+      "editorial_priority": "Kiểm tra tờ đầu/cuối, lạc khoản và cấu trúc quyển."
+    },
+    {
+      "witness_id": "WIT-NLV-R1373",
+      "shelfmark": "R.1373 / nlvnpf-1348-03",
+      "form": "digitized_print_record",
+      "date": "1894",
+      "extent": "Quyển 3; 72 trang; 31 x 20 cm",
+      "catalogue_note": "Hồ sơ số hóa NLV; chưa xác nhận quan hệ đồng nhất với VHt.19.",
+      "source_ids": [
+        "SRC-NLV-THUY-LUC-R1373-1894"
+      ],
+      "image_status": "Hồ sơ số hóa có mục văn bản hình ảnh; quyền tải và tái sử dụng chưa xác minh.",
+      "rights_status": "catalogue_access_not_republication_permission",
+      "editorial_priority": "Đối chiếu cấu trúc với quyển 1 và các bản khác."
+    }
+  ],
   "textual_workflow": [
     "Thu thập bản scan có quyền và metadata đầy đủ",
     "Định danh từng bản chứng và ký hiệu lưu trữ",
@@ -54,14 +178,18 @@
   "rights_status": "no_manuscript_images_or_full_text_imported",
   "editorial_status": "preliminary_bibliographic_research",
   "blocked_items": [
-    "Chưa có bản scan/bản chụp cụ thể được phép nghiên cứu",
-    "Chưa có metadata đầy đủ cho từng bản chứng",
-    "Chưa có phiên chép ngoại giao để phân tích văn bản",
-    "Chưa có chuyên gia độc lập thẩm định"
+    "Chưa có ảnh/scan đủ các bản AC.340, VHt.19, VHt.12, Paris.SA.PD.2348 và AC.92 để đối chiếu từng tờ.",
+    "Chưa xác nhận quyền tải, lưu trữ, hiển thị hoặc tái phân phối ảnh số hóa NLV; chỉ được liên kết hồ sơ công khai ở giai đoạn này.",
+    "Chưa phiên chép ngoại giao, chưa so sánh văn bản quyển 1/quyển 3 và chưa dựng apparatus dị bản.",
+    "Chưa đọc và đối chiếu toàn văn bài nghiên cứu thứ cấp về Ứng phó dư biên tổng tập.",
+    "Chưa có chuyên gia Hán Nôm và người am hiểu thực hành nghi lễ thẩm định."
   ],
   "source_ids": [
-    "SRC-NLV-LIST-001",
-    "SRC-VASS-HANNOM-001"
+    "SRC-VASS-THUY-LUC-CATALOG-001",
+    "SRC-NLV-THUY-LUC-R1371-1894",
+    "SRC-NLV-THUY-LUC-R1373-1894",
+    "SRC-VJOL-UNG-PHO-DU-BIEN-2022"
   ],
-  "next_step": "Chủ dự án cung cấp một bản scan được phép nghiên cứu hoặc chọn một ký hiệu bản cụ thể trong danh mục NLV; sau đó mới tiến hành phiên chép và biên khảo văn bản."
+  "next_step": "Bước kế tiếp: đối chiếu metadata và ảnh xem trực tuyến của hai hồ sơ NLV R.1371/R.1373; xin phép hoặc đăng ký đọc các bản AC.340, AC.92 và các bản VHt; sau đó phiên chép từng tờ và lập bảng dị bản. Không công bố ảnh scan khi chưa xác minh quyền.",
+  "earliest_catalogued_witness": "AC.340 — thư mục ghi in năm Cảnh Thịnh 5 (1797), 122 trang; đây là bản in có niên đại sớm nhất trong nhóm hiện được ghi nhận ở mục lục, không đồng nghĩa đã xác định được nguyên bản đầu tiên."
 }
