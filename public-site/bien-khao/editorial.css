@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
+500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 :root{--ed-ink:#24372e;--ed-paper:#f4efe3;--ed-paper2:#ebe4d5;--ed-gold:#b4935c;--ed-rust:#87483d;--ed-muted:#756d60;--ed-line:#d8cebb;--ed-serif:Georgia,"Times New Roman",serif;--ed-sans:Arial,"Segoe UI",sans-serif}
 body{background:var(--ed-paper);color:#302b24;font-family:var(--ed-sans)}
 .ed-wrap{width:min(1180px,calc(100% - 42px));margin-inline:auto}
@@ -79,3 +79,10 @@ html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothin
 body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
 h1,h2,h3,h4,h5,h6,.brand strong,.quick-card b,.price-card h3,.ed-title,.ed-section-head h2,.ed-feature h3,.ed-card h3{font-family:var(--mt-font-display)!important}
 .han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.calligraphy-preview .characters,.han-nom,.han-text,.nom-text{font-family:var(--mt-font-han)!important}
+
+/* Offline-safe typography: no remote font dependency. */
+:root{--mt-font-ui:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mt-font-display:"Cambria","Noto Serif SC","Noto Serif TC",Georgia,"Times New Roman",serif;--mt-font-han:"Noto Serif SC","Noto Serif TC","Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho","SimSun","HM HanNom A","HM HanNom B",serif;--hm-ui-font:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--hm-display-font:"Cambria","Noto Serif SC","Noto Serif TC",Georgia,serif;--hm-han-font:"Noto Serif SC","Noto Serif TC","Microsoft YaHei","Microsoft JhengHei","SimSun","HM HanNom A","HM HanNom B",serif}
+html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.han-nom,.han-nom-text,.han-text,.nom-text{font-family:var(--mt-font-han)!important}

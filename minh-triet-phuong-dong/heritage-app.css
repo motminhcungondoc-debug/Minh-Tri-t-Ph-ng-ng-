@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
+500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 /* Heritage Library design layer for the main Minh Triet PWA */
 :root{
  --hm-ivory:#e9e0ce;--hm-paper:#f5f0e5;--hm-ink:#26372f;--hm-gold:#a7864f;
@@ -260,3 +260,10 @@ h1,h2,h3,h4,.section-head h2,.section-head h3,.tier h3,.content-card h4,.feature
 
 /* Shared Vietnamese and Han typography overrides */
 :root{--mt-font-ui:"Be Vietnam Pro",Arial,system-ui,sans-serif;--mt-font-display:"Noto Serif","Noto Serif SC","Noto Serif TC",Georgia,serif;--mt-font-han:"Noto Serif SC","Noto Serif TC","Noto Serif JP","HM HanNom A","HM HanNom B",serif}body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.han-nom,.han-text,.nom-text{font-family:var(--mt-font-han)!important}
+
+/* Offline-safe typography: no remote font dependency. */
+:root{--mt-font-ui:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mt-font-display:"Cambria","Noto Serif SC","Noto Serif TC",Georgia,"Times New Roman",serif;--mt-font-han:"Noto Serif SC","Noto Serif TC","Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho","SimSun","HM HanNom A","HM HanNom B",serif;--hm-ui-font:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--hm-display-font:"Cambria","Noto Serif SC","Noto Serif TC",Georgia,serif;--hm-han-font:"Noto Serif SC","Noto Serif TC","Microsoft YaHei","Microsoft JhengHei","SimSun","HM HanNom A","HM HanNom B",serif}
+html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.han-nom,.han-nom-text,.han-text,.nom-text{font-family:var(--mt-font-han)!important}
