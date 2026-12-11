@@ -1,8 +1,9 @@
-const CACHE='minh-triet-shell-v4';
+const CACHE='minh-triet-shell-v5';
 const FILES=[
   './',
   './index.html',
   './styles.css',
+  './heritage-app.css',
   './app.js',
   './manifest.webmanifest',
   './icon.svg',
