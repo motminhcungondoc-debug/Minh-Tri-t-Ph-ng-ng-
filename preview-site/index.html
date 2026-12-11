@@ -335,8 +335,52 @@ async function loadModuleRegistry(){
  const libraryGrid=document.querySelector('#libraryGrid');
  if(libraryGrid){
   libraryGrid.innerHTML=domains.domains.map(domain=>'<article class="card" data-domain="'+safeText(domain.slug)+'"><div class="eyebrow">'+safeText(domain.id)+'</div><h3>'+safeText(domain.name)+'</h3><p>'+safeText((domain.subdomains||[]).slice(0,5).join(' · '))+'</p><span class="tag dev">DANH MỤC KHỞI TẠO</span></article>').join('');
-  const q=document.querySelector('#searchModules').value.toLocaleLowerCase('vi');
+  const q=(document.querySelector('#searchModules')?.value||'').toLocaleLowerCase('vi');
   libraryGrid.querySelectorAll('.card').forEach(card=>card.hidden=!card.innerText.toLocaleLowerCase('vi').includes(q));
+ }
+ const moduleGrid=document.querySelector('#moduleMapGrid');
+ if(moduleGrid){
+  const stages={
+   growth:['tam-ly','khoa-hoc-nhan-cach','khoa-hoc-hanh-vi','tam-ly-nhan-thuc','phat-hoc','thien','phuong-phap-nghien-cuu','than-so-hoc','sinh-trac-hoc'],
+   relationship:['tam-ly','khoa-hoc-hanh-vi','nhan-hoc-xa-hoi-hoc','van-khan','phong-thuy','tu-vi','bat-tu'],
+   work:['khoa-hoc-hanh-vi','tam-ly-nhan-thuc','phong-thuy','tu-vi','bat-tu','than-so-hoc','duyen-khoi-so-hoc'],
+   family:['phat-hoc','dao-hoc','nho-hoc','van-khan','khoa-nghi','so-sach','han-nom','van-hoa-lich-su'],
+   later:['phat-hoc','thien','tam-ly','van-khan','khoa-nghi','thien-van-lich-phap','triet-hoc-dong-tay'],
+   farewell:['khoa-nghi','van-khan','so-sach','han-nom','van-hoa-lich-su']
+  };
+  const stageNames={growth:'Học tập · trưởng thành',relationship:'Tình cảm · gia đình',work:'Nghề nghiệp · lập thân',family:'Gia đình · phụng dưỡng',later:'Trung niên · tuổi già',farewell:'Tang lễ · tưởng niệm'};
+  const freeResearch=new Set(['phat-hoc','dao-hoc','nho-hoc','kinh-dich','thien','phong-thuy','tu-vi','bat-tu','than-so-hoc','phat-so-hoc','duyen-khoi-so-hoc','boi-kieu','boi-bai-tay','triet-hoc-dong-tay','nhan-hoc-xa-hoi-hoc']);
+  const funeral=new Set(['khoa-nghi','van-khan','so-sach','han-nom']);
+  const feature=new Set(['khoa-nghi','han-nom','phat-so-hoc','duyen-khoi-so-hoc']);
+  const symbolById=['禮','香','文','章','佛','道','儒','易','禪','風','斗','命','數','覺','緣','紋','心','史','詩','牌','性','行','識','哲','人','曆','研'];
+  const stageFor=slug=>Object.keys(stages).filter(key=>stages[key].includes(slug));
+  const priceFor=slug=>slug==='thien-van-lich-phap'?'99.000đ · ngày/giờ chuyên sâu':freeResearch.has(slug)?'Miễn phí · thư viện nghiên cứu':'500.000–2.500.000đ · chuyên sâu';
+  const tile=(domain,index)=>{
+   const stageIds=stageFor(domain.slug),stageLabels=stageIds.map(s=>stageNames[s]);
+   const extra=domain.slug==='khoa-nghi'?'<span>Thọ Mai Gia Lễ · tang lễ</span>':'';
+   const cls=['module-tile',index%7===0?'is-feature':'',funeral.has(domain.slug)?'is-funeral':'',index%5===2?'is-square':''].filter(Boolean).join(' ');
+   return '<article class="'+cls+'" data-domain="'+safeText(domain.slug)+'" data-stages="'+stageIds.join(' ')+'"><div class="module-tile-top"><span class="module-id">'+safeText(domain.id)+'</span><span class="module-state">DANH MỤC KHỞI TẠO</span></div><h3 class="module-title"><span aria-hidden="true">'+symbolById[index%symbolById.length]+'</span>　'+safeText(domain.name)+'</h3><p class="module-subdomains">'+safeText((domain.subdomains||[]).slice(0,6).join(' · '))+'</p><div class="module-tags">'+stageLabels.slice(0,3).map(x=>'<span>'+safeText(x)+'</span>').join('')+extra+'</div><div class="module-tile-bottom"><span class="module-price">'+priceFor(domain.slug)+'</span><span class="module-stage-label">'+(stageLabels[0]||'Tra cứu nền tảng')+'</span></div></article>';
+  };
+  moduleGrid.innerHTML=domains.domains.map(tile).join('');
+  const search=document.querySelector('#moduleMapSearch');
+  const filterButtons=[...document.querySelectorAll('[data-stage-filter]')];
+  let activeStage='all';
+  const applyModuleFilters=()=>{
+   const q=(search?.value||'').toLocaleLowerCase('vi');
+   moduleGrid.querySelectorAll('[data-domain]').forEach(card=>{
+    const matchesText=card.innerText.toLocaleLowerCase('vi').includes(q);
+    const matchesStage=activeStage==='all'||(card.dataset.stages||'').split(' ').includes(activeStage);
+    card.hidden=!(matchesText&&matchesStage);
+   });
+  };
+  search?.addEventListener('input',applyModuleFilters);
+  filterButtons.forEach(button=>button.addEventListener('click',()=>{
+   activeStage=button.dataset.stageFilter;
+   filterButtons.forEach(item=>item.classList.toggle('active',item===button));
+   applyModuleFilters();
+  }));
+  const oldSearch=document.querySelector('#searchModules');
+  oldSearch?.addEventListener('input',()=>{const q=oldSearch.value.toLocaleLowerCase('vi');libraryGrid?.querySelectorAll('.card').forEach(card=>card.hidden=!card.innerText.toLocaleLowerCase('vi').includes(q))});
  }
  const algorithms=await loadData('./data/algorithm-registry.json');
  const algorithmList=document.querySelector('#algorithmRegistry');
