@@ -542,6 +542,33 @@
       "use": "Kiểm tra giấy phép gốc và coverage cho HanaMinA/HanaMinB đang được PWA sử dụng; giữ đúng license file cùng font subset.",
       "access_status": "dual_license_hanazono_font_license_or_sil_ofl_1_1_verify_distributed_notice",
       "rights_note": "Các bản HanaMin 2017 được công bố theo Hanazono Font License và SIL OFL 1.1; khi phát hành phải giữ LICENSE/notice và Reserved Font Names theo OFL nếu dùng nhánh OFL."
+    },
+    {
+      "id": "SRC-KYOTO-CANHPHUOC-SHUI-CHAN-001",
+      "name": "Kyoto University CSEAS — 慈悲水懺法, RB00034036 (Canh Phuoc)",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00034036",
+      "type": "primary_manuscript_record_and_iiif_facsimile",
+      "use": "Bản thảo Hán–Nôm, 49 lá, tiếng Trung và Việt, mã IV WS||040; ứng viên đối chiếu văn bản sám nghi.",
+      "access_status": "digital_view_link_only_reuse_requires_cseas_permission",
+      "rights_note": "Record liên kết phương thức tái sử dụng tới CSEAS Library; CSEAS site policy yêu cầu chấp thuận trước cho sao chép, tái bản, chỉnh sửa, phân phối hoặc truyền công khai."
+    },
+    {
+      "id": "SRC-KYOTO-CANHPHUOC-SHUI-CHAN-002",
+      "name": "Kyoto University CSEAS — 慈悲水懺法, RB00034054 (Canh Phuoc)",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00034054",
+      "type": "primary_manuscript_record_and_iiif_facsimile",
+      "use": "Bản Hán–Nôm 34 lá, mã IV WS||058; bản chứng khác để so sánh dị bản với RB00034036.",
+      "access_status": "digital_view_link_only_reuse_requires_cseas_permission",
+      "rights_note": "Không tải/đưa ảnh vào sản phẩm nếu chưa có văn bản cho phép của CSEAS."
+    },
+    {
+      "id": "SRC-CSEAS-SITE-POLICY-001",
+      "name": "Kyoto University Center for Southeast Asian Studies — Site Policy",
+      "url": "https://kyoto.cseas.kyoto-u.ac.jp/en/site-policy/",
+      "type": "rights_policy",
+      "use": "Xác định quyền đối với nội dung, hình ảnh, bản đồ và tài nguyên CSEAS; hỗ trợ quyết định sử dụng bản scan Cảnh Phước.",
+      "access_status": "prior_consent_required_for_secondary_use",
+      "rights_note": "CSEAS tuyên bố nội dung thuộc sở hữu CSEAS và cấm secondary use (replication, reprint, alteration, distribution, public transmission) nếu chưa có consent."
     }
   ]
 }
