@@ -10,6 +10,7 @@ const required = [
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
+  'minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/an-sinh-tang-ni.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
@@ -59,6 +60,13 @@ assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && a
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="san-pham"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'core product, ritual, library and service sections must remain present');
 assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#san-pham"') && app.includes('mt-nav-heading'), 'left navigation must expose grouped product navigation');
+assert.ok(app.includes('khong-gian-chua.html') && app.includes('tro-ly.html') && app.includes('an-sinh-tang-ni.html'), 'left navigation must expose the online temple, welcome assistant and monastic social-protection proposal');
+const temple = await readFile(resolve(root, 'minh-triet-phuong-dong/khong-gian-chua.html'), 'utf8');
+const assistant = await readFile(resolve(root, 'minh-triet-phuong-dong/tro-ly.html'), 'utf8');
+const welfare = await readFile(resolve(root, 'minh-triet-phuong-dong/an-sinh-tang-ni.html'), 'utf8');
+assert.ok(temple.includes('Chưa mở tiếp nhận tiền') && temple.includes('10.000đ'), 'online temple must display the proposed voluntary amount and no-payment safeguard');
+assert.ok(assistant.includes('data-guide="female"') && assistant.includes('data-guide="male"') && assistant.includes('chưa kết nối mô hình AI tạo sinh'), 'welcome assistant must allow male/female guide selection and disclose its current automation limits');
+assert.ok(welfare.includes('Điều 68') && welfare.includes('BHXH tự nguyện') && welfare.includes('ba dòng tiền'), 'monastic welfare proposal must explain legal basis and separate funds');
 assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN MẪU') && app.includes('LỘ TRÌNH ĐỀ XUẤT'), 'progress report and roadmap must be present in the app');
 assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
 assert.equal((app.match(/class="package-card/g)||[]).length,4,'four ritual service package options must be present');
@@ -116,7 +124,7 @@ async function walk(dir) {
 }
 await walk(root);
 assert.equal(release.status, 'public_preview_live');
-console.log('PASS: public output contains both PWAs, all 27 knowledge domains, required data, scalable icon and A/B/C design review.');
+console.log('PASS: public output contains both PWAs, all 27 knowledge domains, online contemplative space, welcome assistant, social-protection proposal and design review.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
 console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
