@@ -101,3 +101,6 @@ body{background:var(--hm-paper);color:var(--hm-brown);letter-spacing:.005em}
 @media(max-width:760px){.ritual-group{padding:0 14px}.ritual-group summary{font-size:16px;align-items:flex-start}.ritual-group summary small{max-width:44%}.ritual-list{columns:1}.edition-grid{grid-template-columns:1fr}}
 
 .hero-photo-credit{margin:18px 0 0;font-size:11px;letter-spacing:.04em;color:#d2c7b2}.hero-photo-credit a{color:#e1c995;text-decoration:underline;text-underline-offset:3px}
+
+.top-zalo{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 15px;background:#843e35;color:#fff6e8!important;border:1px solid #b88b65;border-radius:2px;text-decoration:none!important;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap}.top-zalo:hover{background:#6f3029}
+@media(max-width:760px){.top-zalo{min-height:34px;padding:0 10px;font-size:10px}}
