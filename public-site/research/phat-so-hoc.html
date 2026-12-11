@@ -1,92 +1,82 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Phật Số Học — phương pháp nghiên cứu liên ngành do Minh Triết Phương Đông phát triển, kết nối Phật học, triết học, tâm lý học và các hệ thống biểu tượng truyền thống với nguồn tham chiếu minh bạch.">
-<meta name="robots" content="index,follow">
-<title>Phật Số Học | Minh Triết Phương Đông</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Phật Số Học — phương pháp nghiên cứu liên ngành của Minh Triết Phương Đông, kết nối Phật học, triết học, tâm lý học và các hệ thống truyền thống một cách minh bạch.">
+<meta name="robots" content="index,follow"><title>Phật Số Học | Minh Triết Phương Đông</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#29291f;--muted:#66685c;--paper:#f5f2e9;--panel:#fffdf7;--line:#d9d4c5;--gold:#9b7a3b;--green:#52634f}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#66512a;text-underline-offset:3px}.hero{min-height:440px;padding:70px 22px 58px;background:linear-gradient(120deg,rgba(24,31,25,.84),rgba(35,38,29,.64)),url('https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1800&q=80') center/cover;color:#fff}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.76rem;color:#d9c89d}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(2.6rem,7vw,5.3rem);line-height:1.05;margin:18px 0}.hero p{max-width:760px;color:#f2eee4;font-size:1.1rem}.hero .note{font-size:.9rem;color:#e3ddcf}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.actions a{display:inline-block;padding:10px 18px;border:1px solid #d8c79a;border-radius:3px;color:#fff;text-decoration:none}.actions a.primary{background:#d7c18c;color:#28271f}.section{padding:56px 0;border-bottom:1px solid var(--line)}h2{font:500 clamp(1.8rem,4vw,2.7rem)/1.2 Georgia,serif;margin:8px 0 16px}h3{font-size:1.08rem;margin:0 0 8px;color:#384635}.kicker{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.lead{font-size:1.12rem;max-width:850px;color:#48493f}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}.card{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:5px}.card p{margin:0;color:var(--muted);font-size:.94rem}.tag{display:inline-block;margin-top:12px;color:#52634f;font-size:.78rem;border-bottom:1px solid #aeb9a5}.steps{counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.step{background:var(--panel);padding:18px;border-left:3px solid var(--gold)}.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--gold);font:1.4rem Georgia,serif;margin-bottom:6px}.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.tier{padding:22px;background:var(--panel);border:1px solid var(--line)}.tier h3{font:1.3rem Georgia,serif}.tier .access{font-size:.8rem;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}.callout{background:#e9e7dc;border:1px solid #d2cbb8;padding:20px;margin:20px 0}.sources li{margin:8px 0;overflow-wrap:anywhere}.footer{padding:34px 0 50px;color:var(--muted);font-size:.9rem}.back{display:inline-block;margin:20px 0 0}.small{font-size:.88rem;color:var(--muted)}@media(max-width:600px){.hero{padding:54px 0}.section{padding:42px 0}}
+:root{--ink:#26342d;--muted:#66746b;--paper:#f6f4ec;--white:#fffefa;--green:#244b3b;--sage:#e9eee7;--gold:#b58a4d;--line:#e1dfd4;--shadow:0 14px 38px #1c30200e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.8 "Be Vietnam Pro",system-ui,sans-serif}a{color:inherit;text-underline-offset:3px}.wrap{width:min(1120px,calc(100% - 38px));margin:auto}
+.hero{min-height:500px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#142821ed 0%,#203b32d9 54%,#203b3266 100%),url('https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1900&q=85') center/cover no-repeat;padding:70px 0}.eyebrow,.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}.hero .eyebrow{color:#dfc58f}.hero h1{font:clamp(46px,8vw,86px)/1.12 "Noto Serif SC",Georgia,serif;font-weight:500;margin:16px 0}.hero p{max-width:760px;color:#f0f1e9;font-size:17px}.hero .disclaimer{font-size:12px;color:#d6dfd6;max-width:790px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.btn{padding:11px 17px;border-radius:30px;text-decoration:none;font-size:13px;font-weight:700}.primary{background:#d9c08e;color:#1c2d24}.secondary{border:1px solid #e3d8bb;color:#fff;background:#ffffff12}
+nav{background:#fffefa;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}nav .wrap{display:flex;gap:18px;overflow:auto;padding:12px 0;white-space:nowrap}nav a{font-size:12px;text-decoration:none;color:var(--muted)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}section.alt{background:#ecefe8}section.deep{background:#213e33;color:#f7f3e9}section.deep .kicker{color:#d9bd82}section.deep .muted{color:#d3ddd3}
+h2{font:clamp(27px,4vw,42px)/1.25 "Noto Serif SC",Georgia,serif;font-weight:500;margin:8px 0 14px}h3{font-size:16px;margin:0 0 8px;color:var(--green)}p{margin:0 0 12px}.lead{max-width:850px;color:#4f5c53;font-size:17px}.muted{color:var(--muted)}.callout{padding:22px;background:#f0eadb;border-left:3px solid var(--gold);margin:24px 0;color:#41463b}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(185px,auto);gap:14px;margin-top:26px}.card{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:21px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;min-height:185px}.card p{font-size:13px;color:var(--muted);line-height:1.65}.card.square{grid-column:span 1;min-height:225px}.card.wide{grid-column:span 2;background:#f8f6ee}.card.dark{background:#dfe8df}.card .num{font:26px Georgia,serif;color:var(--gold);margin-bottom:10px}.tag{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#5b745e}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.step{background:#fffefa;border:1px solid var(--line);padding:20px;border-radius:12px}.step b{display:block;font:24px Georgia,serif;color:var(--gold);margin-bottom:8px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.tier{background:#fffefa;border:1px solid var(--line);padding:23px;border-radius:14px}.tier .kind{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);font-weight:700}.tier h3{font:21px "Noto Serif SC",Georgia,serif;margin:10px 0}.tier p{font-size:13px;color:var(--muted)}
+.authorline{display:flex;align-items:center;gap:14px;border-top:1px solid #d8d5c9;padding-top:20px;margin-top:34px}.seal{width:42px;height:42px;border-radius:50%;background:var(--green);color:#f4e7c7;display:grid;place-items:center;font:22px Georgia}.authorline strong{display:block}.authorline small{display:block;color:var(--muted);font-size:11px}
+ul{padding-left:22px}li{margin:7px 0}.footer{padding:30px 0 46px;color:var(--muted);font-size:12px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.tiers{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.hero{min-height:430px;padding:55px 0}.cards,.steps,.tiers{grid-template-columns:1fr}.card.wide{grid-column:span 1}.card.square{min-height:175px}section{padding:46px 0}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="wrap">
-<div class="eyebrow">Minh Triết Phương Đông · Nghiên cứu liên ngành</div>
+<div class="eyebrow">Minh Triết Phương Đông · Nghiên cứu và biên khảo</div>
 <h1>Phật Số Học</h1>
-<p>Hiểu con người trong mạng lưới duyên khởi — đối chiếu tri thức truyền thống, triết học, tâm lý học và trải nghiệm sống bằng một phương pháp minh bạch, có giới hạn và có thể phản biện.</p>
-<p class="note">Một hướng nghiên cứu và sáng tạo phương pháp do Minh Triết Phương Đông khởi xướng. Không phải giáo lý số học được Đức Phật truyền dạy, không phải công cụ xác định số phận.</p>
-<div class="actions"><a class="primary" href="#phuong-phap">Khám phá phương pháp</a><a href="#cac-he-thong">Xem các hệ thống nghiên cứu</a><a href="https://zalo.me/09885599920">Trao đổi về tư vấn chuyên sâu</a></div>
+<p>Phương pháp luận giải con người và đời sống đa hệ — nghiên cứu các cấu trúc số, hệ biểu tượng, triết học, tâm lý học và bối cảnh văn hóa để mở ra một cách tự hiểu mình có chiều sâu, có giới hạn và có thể phản biện.</p>
+<p class="disclaimer">Đây là phương pháp nghiên cứu do Minh Triết Phương Đông định hướng và phát triển; không phải giáo lý số học do Đức Phật truyền dạy, không phải công cụ chẩn đoán hay lời khẳng định về số phận.</p>
+<div class="actions"><a class="btn primary" href="#dinh-nghia">Tìm hiểu phương pháp</a><a class="btn secondary" href="#he-thong">12 lĩnh vực nghiên cứu</a><a class="btn secondary" href="/research/tac-gia-but-danh.html">Tác giả và bút danh</a></div>
 </div></header>
+<nav><div class="wrap"><a href="#dinh-nghia">Định nghĩa</a><a href="#he-thong">Hệ thống nghiên cứu</a><a href="#quy-trinh">Quy trình</a><a href="#tu-van">Tư vấn</a><a href="#gioi-han">Nguyên tắc</a><a href="/research/tac-gia-but-danh.html">Tác giả</a></div></nav>
 <main>
-<section class="section" id="phuong-phap"><div class="wrap">
-<div class="kicker">01 · Định nghĩa</div><h2>Một phương pháp tổng hợp, không phải phép cộng cơ học</h2>
-<p class="lead">Phật Số Học là khung nghiên cứu và chiêm nghiệm liên ngành nhằm tìm hiểu con người, hoàn cảnh, mối quan hệ và lựa chọn sống. Phương pháp đặt các hệ thống cạnh nhau để đối chiếu, không ép chúng thành một công thức duy nhất.</p>
-<div class="callout"><strong>Nguyên lý trung tâm:</strong> Con người không thể được hiểu trọn vẹn chỉ bằng ngày sinh, tên gọi, dấu vân tay, lá số hay một con số. Mỗi người hình thành và thay đổi trong tương tác giữa thân thể, tâm thức, gia đình, văn hóa, môi trường và hành động.</div>
-<p>Phật học cung cấp nền tảng tư tưởng về duyên khởi, vô thường, vô ngã, nhân quả, tỉnh thức và chuyển hóa. Nho học, Lão học, triết học Đông – Tây, tâm lý học, nhân học và các hệ biểu tượng truyền thống được nghiên cứu như những nguồn đối thoại có lịch sử và phương pháp riêng.</p>
+<section id="dinh-nghia"><div class="wrap"><div class="kicker">01 · Định nghĩa chính thức</div><h2>Hiểu con người trong mạng lưới duyên khởi</h2>
+<p class="lead">Phật Số Học là khung nghiên cứu và chiêm nghiệm liên ngành, tổng hợp và đối chiếu các hệ thống tri thức truyền thống với triết học, tâm lý học, nhân học và khoa học hành vi. Mục đích là giúp con người hiểu bản thân, nhận diện khuynh hướng, hoàn cảnh, mối quan hệ, môi trường sống và cách lựa chọn hành động.</p>
+<div class="callout"><strong>Nguyên lý nền tảng:</strong> Không một con số, ngày sinh, lá số hay dấu vân tay nào có thể đại diện toàn bộ một con người. Mỗi cá nhân được hình thành trong tương tác giữa thân thể, tâm thức, gia đình, văn hóa, môi trường, điều kiện sống và hành động.</div>
+<p>Phật học giữ vai trò nền tảng tư tưởng về duyên khởi, nhân quả, vô thường, vô ngã, tỉnh thức và chuyển hóa. Nho học, Lão học, triết học Đông – Tây, huyền học, tâm lý học và nhân học là các hệ thống đối thoại riêng biệt; mỗi hệ phải được trình bày đúng nguồn gốc, trường phái và giới hạn, không trộn thành một công thức tùy tiện.</p>
 </div></section>
-<section class="section" id="cac-he-thong"><div class="wrap">
-<div class="kicker">02 · Bản đồ tri thức</div><h2>Các hệ thống được nghiên cứu và đối chiếu</h2>
-<div class="grid">
-<article class="card"><h3>Thần số học</h3><p>Nghiên cứu lịch sử các hệ số học hiện đại, quy tắc quy đổi tên và ngày sinh, biểu tượng số, dị biệt giữa trường phái. Mọi công thức phải ghi nguồn và phiên bản.</p><span class="tag">Biểu tượng · quy ước</span></article>
-<article class="card"><h3>Sinh trắc vân tay</h3><p>Phân biệt nhận dạng sinh trắc học với các tuyên bố suy luận tính cách hoặc năng lực. Chỉ dùng như dữ liệu sinh trắc khi có mục đích rõ ràng, đồng thuận và bảo vệ dữ liệu.</p><span class="tag">Không suy đoán trí tuệ/nghề nghiệp</span></article>
-<article class="card"><h3>Tử Vi</h3><p>Khảo cứu hệ thống sao, cung, cục, an sao, lịch pháp và các truyền phái. Tách phép lập lá số khỏi lớp diễn giải và ghi rõ quy ước.</p><span class="tag">Theo trường phái</span></article>
-<article class="card"><h3>Phong thủy</h3><p>Nghiên cứu hình thế, địa lý, Bát Trạch, Huyền Không và các truyền thống liên quan. Không trộn công thức khác hệ hoặc hứa hẹn kết quả tài lộc.</p><span class="tag">Môi trường · truyền thống</span></article>
-<article class="card"><h3>Bát Tự – Tứ Trụ</h3><p>Chuẩn hóa ngày giờ, tiết khí, múi giờ, Can Chi và cách lập trụ; công khai sai số và quy ước khi dữ liệu sinh không đầy đủ.</p><span class="tag">Phép tính có thể tái lập</span></article>
-<article class="card"><h3>Phật học</h3><p>Đọc kinh điển, luận giải, lịch sử truyền thống và thuật ngữ. Khảo sát Tứ diệu đế, Ngũ uẩn, Lục xứ, Thập nhị nhân duyên, Bát chánh đạo và các cấu trúc số.</p><span class="tag">Nền tảng tư tưởng và thực hành</span></article>
-<article class="card"><h3>Nho học</h3><p>Khảo cứu nhân, lễ, nghĩa, trí, tín; tu thân, gia đình, giáo dục, trách nhiệm và trật tự xã hội theo văn bản và bối cảnh lịch sử.</p><span class="tag">Đạo đức · quan hệ xã hội</span></article>
-<article class="card"><h3>Lão học và Đạo gia</h3><p>Nghiên cứu Đạo, Đức, tự nhiên, vô vi, âm dương và nghệ thuật sống thuận thời; phân biệt tư tưởng triết học với các nhánh tôn giáo – thuật số.</p><span class="tag">Tự nhiên · cân bằng</span></article>
-<article class="card"><h3>Triết học Đông – Tây</h3><p>Đặt câu hỏi về bản thể, nhận thức, tự do, đạo đức, hạnh phúc và ý nghĩa sống; so sánh khái niệm thay vì hòa trộn thuật ngữ.</p><span class="tag">Phân tích và phản biện</span></article>
-<article class="card"><h3>Huyền học và biểu tượng học</h3><p>Khảo cứu Dịch học, Âm Dương – Ngũ hành, Hà Đồ – Lạc Thư, biểu tượng và thực hành huyền học theo nguồn gốc, thời kỳ và trường phái.</p><span class="tag">Di sản biểu tượng</span></article>
-<article class="card"><h3>Tâm lý học và khoa học hành vi</h3><p>Ưu tiên nghiên cứu có phương pháp, thang đo đã kiểm định, tự quan sát cảm xúc và thói quen. Không chẩn đoán bệnh hoặc gắn nhãn người dùng.</p><span class="tag">Bằng chứng thực nghiệm</span></article>
-<article class="card"><h3>Nhân học và văn hóa học</h3><p>Đặt con người trong gia đình, cộng đồng, lịch sử, vùng miền, tín ngưỡng và điều kiện kinh tế – xã hội; tôn trọng khác biệt văn hóa.</p><span class="tag">Bối cảnh con người</span></article>
+<section class="alt" id="he-thong"><div class="wrap"><div class="kicker">02 · Bản đồ tri thức</div><h2>Mười hai lĩnh vực được nghiên cứu và đối chiếu</h2><p class="muted">Các thẻ được phân cấp theo hình khối và sắc độ; mỗi lĩnh vực có hồ sơ nghiên cứu độc lập, tránh chồng chéo công thức và kết luận.</p>
+<div class="cards">
+<article class="card wide"><div><div class="num">01</div><h3>Thần số học</h3><p>Nghiên cứu lịch sử, các trường phái, quy tắc quy đổi tên và ngày sinh, ý nghĩa biểu tượng, công thức và dị bản. Luôn ghi rõ hệ đang áp dụng.</p></div><span class="tag">Hệ biểu tượng · quy ước tính</span></article>
+<article class="card square dark"><div><div class="num">02</div><h3>Sinh trắc vân tay</h3><p>Phân biệt nhận dạng sinh trắc với các tuyên bố suy luận tính cách, trí thông minh hay nghề nghiệp. Không dùng dấu vân tay để gắn nhãn năng lực.</p></div><span class="tag">Sinh trắc học · giới hạn chứng cứ</span></article>
+<article class="card square"><div><div class="num">03</div><h3>Tử Vi</h3><p>Khảo cứu lịch pháp, cung, sao, cục, an sao và các truyền phái. Tách phép lập lá số khỏi lớp diễn giải.</p></div><span class="tag">Trường phái · phép lập</span></article>
+<article class="card wide"><div><div class="num">04</div><h3>Phong thủy</h3><p>Nghiên cứu hình thế, địa lý, Bát Trạch, Huyền Không, Dương trạch và Âm trạch. Mỗi hệ có quy tắc riêng; không trộn công thức khác trường phái hoặc hứa hẹn tài lộc.</p></div><span class="tag">Không gian · môi trường sống</span></article>
+<article class="card square"><div><div class="num">05</div><h3>Bát Tự – Tứ Trụ</h3><p>Chuẩn hóa Can Chi, tiết khí, ngày giờ, múi giờ, lịch pháp và quy tắc lập trụ; công khai giả định và sai số.</p></div><span class="tag">Lịch pháp · tính toán tái lập</span></article>
+<article class="card wide dark"><div><div class="num">06</div><h3>Phật học</h3><p>Nghiên cứu kinh điển, luận giải và lịch sử truyền thống; khảo sát Tứ diệu đế, Ngũ uẩn, Lục xứ, Thập nhị nhân duyên, Bát chánh đạo và các cấu trúc số trong văn bản. Không biến giáo pháp thành bói toán.</p></div><span class="tag">Duyên khởi · tỉnh thức · chuyển hóa</span></article>
+<article class="card square"><div><div class="num">07</div><h3>Nho học</h3><p>Nhân, lễ, nghĩa, trí, tín; tu thân, gia đình, giáo dục, trách nhiệm và trật tự xã hội trong bối cảnh lịch sử.</p></div><span class="tag">Đạo đức · quan hệ xã hội</span></article>
+<article class="card square dark"><div><div class="num">08</div><h3>Lão học và Đạo gia</h3><p>Đạo, Đức, tự nhiên, vô vi, âm dương; phân biệt tư tưởng triết học với các nhánh tôn giáo và thuật số.</p></div><span class="tag">Tự nhiên · cân bằng</span></article>
+<article class="card wide"><div><div class="num">09</div><h3>Triết học Đông – Tây</h3><p>Đặt câu hỏi về bản thể, nhận thức, tự do, đạo đức, hạnh phúc và ý nghĩa sống. So sánh khái niệm trên nền tảng lập luận, không hòa trộn thuật ngữ.</p></div><span class="tag">Tư duy · phản biện</span></article>
+<article class="card square dark"><div><div class="num">10</div><h3>Huyền học và biểu tượng học</h3><p>Dịch học, Âm Dương – Ngũ hành, Hà Đồ – Lạc Thư và các hệ biểu tượng theo nguồn gốc, thời kỳ, địa vực và trường phái.</p></div><span class="tag">Di sản biểu tượng</span></article>
+<article class="card square"><div><div class="num">11</div><h3>Tâm lý học</h3><p>Ưu tiên nghiên cứu có phương pháp và công cụ đã kiểm định; dùng câu hỏi tự phản tỉnh, không chẩn đoán hoặc gắn nhãn.</p></div><span class="tag">Bằng chứng · hành vi</span></article>
+<article class="card wide dark"><div><div class="num">12</div><h3>Nhân học và văn hóa học</h3><p>Đặt con người trong gia đình, cộng đồng, lịch sử, vùng miền, tín ngưỡng, ngôn ngữ và điều kiện kinh tế – xã hội; tôn trọng khác biệt văn hóa.</p></div><span class="tag">Con người · bối cảnh</span></article>
 </div></div></section>
-<section class="section"><div class="wrap">
-<div class="kicker">03 · Cách nghiên cứu</div><h2>Sáu bước hình thành một kết luận</h2>
-<div class="steps">
-<div class="step"><h3>Xác định câu hỏi</h3><p>Khách muốn hiểu điều gì: bản thân, công việc, quan hệ, môi trường sống hay định hướng thực hành?</p></div>
-<div class="step"><h3>Thu thập dữ liệu tối thiểu</h3><p>Chỉ hỏi thông tin cần thiết; nói rõ mục đích, quyền bỏ qua và cách bảo vệ dữ liệu.</p></div>
-<div class="step"><h3>Tính toán minh bạch</h3><p>Công bố lịch pháp, công thức, trường phái, phiên bản và các giả định đầu vào.</p></div>
-<div class="step"><h3>Đối chiếu đa hệ</h3><p>Chỉ ra điểm tương hợp, khác biệt và điều không thể kết luận; không ép mọi hệ đồng ý với nhau.</p></div>
-<div class="step"><h3>Phản biện bằng chứng</h3><p>Phân biệt dữ kiện, truyền thống, giả thuyết, biểu tượng và kết quả thực nghiệm.</p></div>
-<div class="step"><h3>Đề xuất tự phản tỉnh</h3><p>Đưa ra câu hỏi và hành động nhỏ để người dùng tự kiểm nghiệm trong đời sống.</p></div>
+<section id="quy-trinh"><div class="wrap"><div class="kicker">03 · Phương pháp nghiên cứu</div><h2>Sáu bước tạo lập một luận giải</h2><div class="steps">
+<div class="step"><b>01</b><h3>Xác định câu hỏi</h3><p class="muted">Làm rõ chủ đề: bản thân, quan hệ, công việc, gia đình hay môi trường sống.</p></div>
+<div class="step"><b>02</b><h3>Thu thập dữ liệu tối thiểu</h3><p class="muted">Chỉ sử dụng thông tin cần thiết, có đồng thuận và có quyền bỏ qua.</p></div>
+<div class="step"><b>03</b><h3>Tính toán minh bạch</h3><p class="muted">Ghi công thức, trường phái, lịch pháp, phiên bản và giả định đầu vào.</p></div>
+<div class="step"><b>04</b><h3>Đối chiếu đa hệ</h3><p class="muted">Chỉ ra tương đồng, khác biệt và điểm không thể kết luận; không ép các hệ thống phải đồng nhất.</p></div>
+<div class="step"><b>05</b><h3>Phản biện và kiểm chứng</h3><p class="muted">Phân biệt dữ kiện, văn bản truyền thống, giả thuyết, biểu tượng và kết quả thực nghiệm.</p></div>
+<div class="step"><b>06</b><h3>Đề xuất tự phản tỉnh</h3><p class="muted">Đưa ra câu hỏi và hành động nhỏ để người dùng tự kiểm nghiệm trong đời sống.</p></div>
 </div></div></section>
-<section class="section"><div class="wrap">
-<div class="kicker">04 · Trải nghiệm tư vấn</div><h2>Khách có thể chọn mức độ tìm hiểu</h2>
-<p class="lead">Nội dung nền tảng được mở để mọi người hiểu phương pháp. Phần cá nhân hóa chuyên sâu được xây dựng thành dịch vụ có phí sau khi hoàn thiện quy trình, chất lượng và điều kiện cung cấp.</p>
+<section class="alt" id="tu-van"><div class="wrap"><div class="kicker">04 · Trải nghiệm tư vấn</div><h2>Người tìm hiểu tự chọn chiều sâu</h2><p class="lead">Nội dung tri thức nền tảng được mở miễn phí. Báo cáo cá nhân hóa và đồng hành chuyên sâu được cung cấp theo phạm vi khách chọn, chỉ sau khi quy trình và chất lượng được nghiệm thu.</p>
 <div class="tiers">
-<article class="tier"><div class="access">Mở miễn phí</div><h3>Khám phá và tự tìm hiểu</h3><p>Khái niệm, lịch sử, giải thích thuật ngữ, bài viết nền tảng, ví dụ minh họa, nguồn tham khảo và câu hỏi tự phản tỉnh.</p></article>
-<article class="tier"><div class="access">Dịch vụ chuyên sâu · có phí</div><h3>Báo cáo cá nhân hóa</h3><p>Phân tích theo dữ liệu khách tự nguyện cung cấp; nêu rõ hệ thống áp dụng, phép tính, đối chiếu, điểm bất đồng, nguồn và giới hạn. Có bản tóm tắt dễ hiểu và bản luận giải chi tiết.</p></article>
-<article class="tier"><div class="access">Dịch vụ chuyên sâu · có phí</div><h3>Đồng hành theo chủ đề</h3><p>Phiên trao đổi theo câu hỏi cụ thể như định hướng cá nhân, quan hệ, gia đình, công việc hoặc không gian sống; kết quả là gợi ý để suy ngẫm, không phải mệnh lệnh hay lời tiên đoán chắc chắn.</p></article>
+<article class="tier"><div class="kind">Mở miễn phí</div><h3>Khám phá nền tảng</h3><p>Khái niệm, lịch sử, thuật ngữ, bài viết nhập môn, ví dụ minh họa, câu hỏi tự phản tỉnh và hướng dẫn đọc tiếp.</p></article>
+<article class="tier"><div class="kind">Chuyên sâu · có phí</div><h3>Báo cáo cá nhân hóa</h3><p>Phân tích theo dữ liệu khách tự nguyện cung cấp; tách từng hệ thống, công thức, đối chiếu, bất đồng, giới hạn và kết luận có điều kiện.</p></article>
+<article class="tier"><div class="kind">Đồng hành · có phí</div><h3>Trao đổi theo chủ đề</h3><p>Phiên trao đổi theo câu hỏi cụ thể; kết quả là góc nhìn và gợi ý suy ngẫm, không phải mệnh lệnh hay lời tiên đoán chắc chắn.</p></article>
 </div>
-<div class="callout"><strong>Minh bạch dịch vụ:</strong> Trang này chưa mở thanh toán trực tuyến và chưa thu tiền tự động. Phạm vi, thời lượng, người thực hiện và chi phí sẽ được thông báo trước khi khách xác nhận. Không có bảng giá cố định ở đây; khách được chọn nội dung cần tìm hiểu và nhận báo phạm vi phù hợp.</div>
+<div class="callout"><strong>Chính sách dịch vụ:</strong> Trang này chưa bật thanh toán và chưa thu tiền tự động. Phạm vi, thời lượng, người thực hiện và chi phí phải được thông báo trước; khách chọn nội dung cần tìm hiểu thay vì bị áp một gói cố định.</div>
 </div></section>
-<section class="section"><div class="wrap">
-<div class="kicker">05 · Chuẩn đạo đức và giới hạn</div><h2>Không định mệnh hóa con người</h2>
-<ul>
-<li>Không khẳng định ngày sinh, tên gọi hoặc dấu vân tay quyết định trí tuệ, tính cách, bệnh tật, hôn nhân hay nghề nghiệp.</li>
-<li>Không dùng nỗi sợ nghiệp báo, tai họa hoặc vận hạn để thúc ép mua dịch vụ, nghi lễ hay vật phẩm.</li>
+<section class="deep" id="gioi-han"><div class="wrap"><div class="kicker">05 · Đạo đức và giới hạn</div><h2>Không định mệnh hóa con người</h2><ul class="muted">
+<li>Không tuyên bố ngày sinh, tên gọi hoặc dấu vân tay quyết định trí tuệ, tính cách, bệnh tật, hôn nhân, nghề nghiệp hay tương lai.</li>
+<li>Không dùng sợ hãi về nghiệp báo, tai họa hoặc vận hạn để thúc ép mua dịch vụ, nghi lễ hay vật phẩm.</li>
 <li>Không thay thế bác sĩ, chuyên gia tâm lý lâm sàng, luật sư hoặc chuyên gia tài chính.</li>
-<li>Không công bố dữ liệu sinh trắc, ngày giờ sinh hoặc thông tin cá nhân khi chưa có đồng thuận rõ ràng.</li>
-<li>Mỗi kết luận phải cho biết đó là dữ kiện, trích dẫn kinh điển, diễn giải truyền thống, giả thuyết của nhóm biên soạn hay kết quả nghiên cứu.</li>
+<li>Không công bố dữ liệu sinh trắc, ngày giờ sinh hoặc thông tin cá nhân nếu chưa có đồng thuận rõ ràng.</li>
+<li>Mỗi kết luận phải phân biệt rõ dữ kiện, trích dẫn văn bản, diễn giải truyền thống, giả thuyết sáng tạo và kết quả nghiên cứu.</li>
 <li>Không gọi Phật Số Học là giáo lý cổ hoặc môn học đã được khoa học xác nhận.</li>
 </ul>
-</div></section>
-<section class="section"><div class="wrap">
-<div class="kicker">06 · Nguồn nghiên cứu khởi đầu</div><h2>Tham khảo và đối chiếu</h2>
-<ul class="sources">
-<li><a href="https://suttacentral.net/sn12.1/en/bodhi" target="_blank" rel="noopener">Saṃyutta Nikāya 12.1 – Paṭiccasamuppādasutta</a>: văn bản về duyên khởi.</li>
-<li><a href="https://suttacentral.net/sn12.20/en/bodhi" target="_blank" rel="noopener">Saṃyutta Nikāya 12.20 – Paccayasutta</a>: duyên khởi và các pháp do duyên sinh.</li>
-<li><a href="https://www.saet.ac.uk/Buddhism/DependentArising" target="_blank" rel="noopener">Dhivan Thomas Jones, “Dependent Arising”</a>: nghiên cứu học thuật về duyên khởi.</li>
-<li><a href="https://www.nature.com/articles/318419a0" target="_blank" rel="noopener">Shawn Carlson, “A double-blind test of astrology,” Nature (1985)</a>: nghiên cứu kiểm tra giả thuyết chiêm tinh và mô tả tính cách.</li>
-<li><a href="https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/personality-tests" target="_blank" rel="noopener">U.S. Office of Personnel Management – Personality Tests</a>: thông tin về đánh giá nhân cách, tính giá trị và giới hạn.</li>
-<li><a href="https://www.testingstandards.net/" target="_blank" rel="noopener">AERA, APA, NCME – Standards for Educational and Psychological Testing</a>: chuẩn đánh giá và kiểm định công cụ đo lường.</li>
-<li><a href="https://www.tandfonline.com/doi/full/10.1080/23311886.2026.2732524" target="_blank" rel="noopener">Nghiên cứu về dịch thuật yếu tố văn hóa Trung Hoa (2026)</a>: tham khảo cho nguyên tắc dịch và diễn giải văn hóa.</li>
-</ul>
-<p class="small">Danh mục trên là nguồn khởi đầu, không phải thư mục đã hoàn tất. Mỗi chương trình nghiên cứu chuyên sâu cần bổ sung ấn bản, trang, tác giả, giấy phép và người hiệu đính.</p>
-<a class="back" href="/">← Trở về Minh Triết Phương Đông</a>
+<p class="muted">Hồ sơ nguồn, thư mục học thuật, vị trí trích dẫn, bản quyền và nhật ký thẩm định được quản lý trong quy trình biên tập nội bộ. Chỉ nội dung đã qua kiểm tra mới được chọn để xuất bản; trang giới thiệu này không phải nơi công bố hồ sơ rà soát nguồn.</p>
 </div></section>
 </main>
-<footer class="footer"><div class="wrap">Minh Triết Phương Đông · Phật Số Học · Hồ sơ công khai nghiên cứu v0.2 · Nội dung tiếp tục được khảo cứu, phản biện và cập nhật.</div></footer>
+<footer class="footer"><div class="wrap">Minh Triết Phương Đông · Phật Số Học · Biên khảo nền tảng v0.2 · <a href="/research/tac-gia-but-danh.html">Tác giả và bút danh</a><div class="authorline"><span class="seal">遠</span><span><strong>Viễn Phương</strong><small>Bút danh biên khảo · Hiệu: Hàn Viễn</small></span></div></div></footer>
 </body></html>
