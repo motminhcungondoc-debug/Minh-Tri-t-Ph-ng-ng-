@@ -59,8 +59,8 @@ await writeFile(landingPath, landing, 'utf8');
 for (const relative of ['index.html','minh-triet-phuong-dong/index.html','preview-site/index.html']) {
   const page = resolve(out, relative);
   let html = await readFile(page, 'utf8');
-  if (!html.includes('/shared/toolbar.css')) html = html.replace('</head>', '  <link rel="stylesheet" href="/shared/toolbar.css">\\n</head>');
-  if (!html.includes('/shared/toolbar.js')) html = html.replace('</body>', '  <script defer src="/shared/toolbar.js"></script>\\n</body>');
+  if (!html.includes('/shared/toolbar.css')) html = html.replace('</head>', '  <link rel="stylesheet" href="/shared/toolbar.css">\n</head>');
+  if (!html.includes('/shared/toolbar.js')) html = html.replace('</body>', '  <script defer src="/shared/toolbar.js"></script>\n</body>');
   await writeFile(page, html, 'utf8');
 }
 
