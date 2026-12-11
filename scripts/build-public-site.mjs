@@ -1,0 +1,46 @@
+import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+
+const root = process.cwd();
+const out = resolve(root, 'dist-public');
+const copy = async (source, target) => {
+  await mkdir(resolve(target, '..'), { recursive: true });
+  await cp(resolve(root, source), resolve(out, target), { recursive: true, force: true });
+};
+
+await rm(out, { recursive: true, force: true });
+await mkdir(out, { recursive: true });
+
+// Only explicitly approved public assets are copied. Internal API, admin, backups,
+// docs, Git metadata, secrets and development-only files are never published.
+await copy('public-site/index.html', 'index.html');
+await copy('public-site/release.json', 'release.json');
+await copy('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
+await copy('preview-site', 'preview-site');
+await copy('data/catalog', 'data/catalog');
+await copy('data/questionnaires', 'data/questionnaires');
+await copy('src/calendar', 'src/calendar');
+await copy('src/human-understanding', 'src/human-understanding');
+
+const appIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
+let appIndex = await readFile(appIndexPath, 'utf8');
+appIndex = appIndex.replace(/<meta name="robots" content="[^"]+">/i, '<meta name="robots" content="index,follow">');
+const contactPattern = /<div class="contact-card">[\s\S]*?<\/section>/i;
+if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish an unreviewed contact detail.');
+appIndex = appIndex.replace(contactPattern, '<div class="contact-card"><div><div class="eyebrow">KÊNH LIÊN HỆ</div><h3>Thông tin liên hệ chính thức</h3><small>Kênh liên hệ sẽ được cập nhật sau khi chủ dự án xác nhận thông tin công khai.</small></div></div></section>');
+await writeFile(appIndexPath, appIndex, 'utf8');
+
+const researchIndexPath = resolve(out, 'preview-site/index.html');
+let researchIndex = await readFile(researchIndexPath, 'utf8');
+researchIndex = researchIndex.replace(/<meta name="robots" content="[^"]+">/i, '<meta name="robots" content="index,follow">');
+await writeFile(researchIndexPath, researchIndex, 'utf8');
+
+const landingPath = resolve(out, 'index.html');
+let landing = await readFile(landingPath, 'utf8');
+landing = landing.replace(/<meta name="robots" content="[^"]+">/i, '<meta name="robots" content="index,follow">');
+await writeFile(landingPath, landing, 'utf8');
+
+await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
+console.log('PASS: allowlisted public site assembled at dist-public/.');
+console.log('Included: public landing, main PWA, Hán-Nôm research PWA, public catalog data and required engines.');
+console.log('Excluded: api/, admin/, backups/, docs/, .github/, repository metadata and secrets.');
