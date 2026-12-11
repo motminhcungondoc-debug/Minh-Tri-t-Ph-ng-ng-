@@ -61,7 +61,7 @@ assert.ok(ritualDossier.blocked_items.length >= 1);
 assert.ok(ritualDossier.manuscript_register.length >= 7);
 assert.ok(ritualDossier.source_ids.includes('SRC-VASS-THUY-LUC-CATALOG-001'));
 const prayerLibrary = await readJson('preview-site/data/prayer-library.json');
-assert.equal(prayerLibrary.product.price_vnd, 200000);
+assert.equal(Object.hasOwn(prayerLibrary.product, 'price_vnd'), false);\nassert.equal(prayerLibrary.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.equal(prayerLibrary.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
 assert.ok(prayerLibrary.prayers.length >= 3);
 assert.ok(prayerLibrary.prayers.every(prayer => prayer.composition_status === 'original_contemporary_vietnamese_composition'));
