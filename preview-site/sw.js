@@ -1,4 +1,4 @@
-const CACHE_NAME='minh-triet-preview-v0.4.7';
+const CACHE_NAME='minh-triet-preview-v0.4.8';
 const CACHE_PREFIX='minh-triet-preview-';
 const CORE_ASSETS=['./','./index.html','./manifest.json','./icons/icon.svg','./icons/icon-192.png','./icons/icon-512.png','./data/module-registry.json','./data/snapshot-manifest.json','./data/knowledge-domains.json','./data/phat-so-hoc-research.json','./data/source-register.json','./data/algorithm-registry.json','./data/assessment-catalog.json','./data/intake-v1.json','./data/han-dictionary.json','./data/nom-dictionary.json','./fonts/HanaMinA-ProjectSubset.woff2','./fonts/HanaMinB-ProjectSubset.woff2','./fonts/font-coverage.json','./data/calligraphy-collection.json','./data/ritual-research.json','./data/traditions-timeline.json','./data/reading-library.json','./data/app-preferences.json','./data/schemas/dictionary-entry.schema.json','./data/schemas/classical-text-record.schema.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE_ASSETS)).then(()=>self.skipWaiting())));
