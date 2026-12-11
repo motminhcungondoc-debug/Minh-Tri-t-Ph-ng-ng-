@@ -227,8 +227,27 @@ function setupCanChiCalculator(){
 setupCanChiCalculator();
 
 
-/* mt-sidebar-scrollspy-v1: keep the left navigation aligned with the visible section. */
-(()=>{const links=Array.from(document.querySelectorAll('#nav a[href^="#"]'));const sections=links.map(link=>document.querySelector(link.getAttribute('href'))).filter(Boolean);if(!sections.length||!('IntersectionObserver'in window))return;const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;for(const link of links){if(link.getAttribute('href')==='#'+visible.target.id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')}},{rootMargin:'-18% 0px -68% 0px',threshold:[0,.12,.3,.55]});sections.forEach(section=>observer.observe(section));})();
+/* Each left-navigation destination opens as its own focused content space. */
+(()=>{
+ const params=new URLSearchParams(location.search),space=params.get('space');
+ const navLinks=Array.from(document.querySelectorAll('#nav a'));
+ navLinks.forEach(link=>link.removeAttribute('aria-current'));
+ if(!space){navLinks.find(link=>link.getAttribute('href')==='./')?.setAttribute('aria-current','page');return;}
+ const anchor=document.getElementById(space);
+ if(!anchor)return;
+ const page=anchor.closest('#app > section');
+ if(!page)return;
+ document.querySelectorAll('#app > section').forEach(section=>{section.hidden=section!==page;});
+ document.body.classList.add('single-space');
+ const heading=page.querySelector('h1,h2,h3');
+ const title=heading?.textContent?.trim()||'Không gian Minh Triết';
+ const back=document.createElement('a');
+ back.className='space-back-link';back.href='./';back.textContent='← Trở về tổng quan';
+ page.insertBefore(back,page.firstChild);
+ document.title=title+' | Minh Triết Phương Đông';
+ const active=navLinks.find(link=>new URL(link.href).searchParams.get('space')===space);
+ active?.setAttribute('aria-current','page');
+})();
 
 /* Inline quick translation: external machine translation, never presented as scholarly translation. */
 document.querySelector('#quickTranslate')?.addEventListener('submit',event=>{
