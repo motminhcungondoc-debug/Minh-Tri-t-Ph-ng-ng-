@@ -1,10 +1,11 @@
-const CACHE='minh-triet-shell-v3';
+const CACHE='minh-triet-shell-v4';
 const FILES=[
   './',
   './index.html',
   './styles.css',
   './app.js',
   './manifest.webmanifest',
+  './icon.svg',
   '../src/calendar/sexagenary-day-hour.js',
   '../src/human-understanding/adaptive-interview.js',
   '../src/human-understanding/preliminary-report.js',
