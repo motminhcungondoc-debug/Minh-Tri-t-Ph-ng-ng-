@@ -1,0 +1,68 @@
+import { access, readFile, readdir } from 'node:fs/promises';
+import { resolve, join } from 'node:path';
+import assert from 'node:assert/strict';
+
+const root = resolve('dist-public');
+const required = [
+  'index.html','release.json','robots.txt',
+  'minh-triet-phuong-dong/index.html',
+  'minh-triet-phuong-dong/manifest.webmanifest',
+  'minh-triet-phuong-dong/sw.js',
+  'minh-triet-phuong-dong/icon.svg',
+  'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js',
+  'preview-site/data/prayer-library.json',
+  'preview-site/data/ritual-monograph-thuy-luc.json',
+  'data/catalog/knowledge-domains.json',
+  'data/catalog/source-register.json',
+  'data/questionnaires/intake-v1.json',
+  'src/calendar/sexagenary-day-hour.js',
+  'src/human-understanding/adaptive-interview.js',
+  'src/human-understanding/preliminary-report.js'
+];
+for (const path of required) await access(resolve(root, path));
+
+const landing = await readFile(resolve(root, 'index.html'), 'utf8');
+const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
+const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
+const appSW = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
+const researchSW = await readFile(resolve(root, 'preview-site/sw.js'), 'utf8');
+const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
+const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
+
+for (const html of [landing, app, research]) {
+  assert.match(html, /<meta name="robots" content="index,follow">/i, 'public pages must be indexable');
+  assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
+}
+assert.doesNotMatch(app, /0988\s*559\s*9920|09885599920|zalo\.me\/09885599920/i, 'unconfirmed private contact must not be exposed');
+assert.ok(landing.includes('199.000đ') && landing.includes('Văn khấn Việt hóa'));
+assert.ok(app.includes('199.000đ') && app.includes('Văn khấn Việt hóa'));
+assert.equal(prayers.product.price_vnd, 199000);
+assert.equal(prayers.product.payment_status, 'Chưa mở thanh toán; chưa nhận tiền.');
+assert.ok(prayers.prayers.length >= 3);
+assert.ok(appManifest.icons.some(icon => icon.src === './icon.svg'));
+assert.ok(appSW.includes("'./icon.svg'"));
+assert.ok(researchSW.includes("'./data/prayer-library.json'"));
+assert.ok(research.includes('Sao lưu dữ liệu') && research.includes('Khôi phục từ tệp'));
+
+const forbidden = new Set(['api','admin','backups','.github','docs']);
+for (const name of await readdir(root)) assert.ok(!forbidden.has(name), 'private directory must not be published: '+name);
+async function walk(dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  for (const entry of entries) {
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) await walk(path);
+    else {
+      const ext = entry.name.toLowerCase().split('.').pop();
+      if (['html','js','json','txt','webmanifest','svg','css'].includes(ext)) {
+        const text = await readFile(path, 'utf8');
+        assert.doesNotMatch(text, /0988\s*559\s*9920|09885599920/, 'unconfirmed phone number found in '+path);
+      }
+    }
+  }
+}
+await walk(root);
+assert.equal(release.status, 'public_preview_prepared_not_deployed');
+console.log('PASS: public output contains both PWAs, required data and scalable icon.');
+console.log('PASS: noindex removed; unconfirmed contact details and private project folders excluded.');
+console.log('PASS: Vietnamese prayer lifetime package is listed at 199,000 VND with payment disabled.');
