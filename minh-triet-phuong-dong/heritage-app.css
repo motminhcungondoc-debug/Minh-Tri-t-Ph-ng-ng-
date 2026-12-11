@@ -81,3 +81,17 @@ p,li,td,th,label,input,select,button{overflow-wrap:anywhere}
 .ritual-course-outline{margin-top:16px;padding-top:14px;border-top:1px solid #d5c8ac;display:grid;grid-template-columns:190px 1fr;gap:14px;font-size:13px}
 .ritual-course-outline span{color:#716858}
 @media(max-width:680px){.ritual-research-grid,.ritual-course-outline{grid-template-columns:1fr}.ritual-research-grid .btn{width:100%}}
+
+
+/* Typography and vertical chapter rail correction — 2026-12-11 */
+:root{--hm-ui-font:"Be Vietnam Pro",Arial,"Segoe UI",Tahoma,sans-serif;--hm-display-font:"Noto Serif SC","Noto Serif TC","Noto Serif JP",Georgia,serif;--hm-han-font:"HM HanNom A","HM HanNom B","Noto Serif SC","Noto Serif TC","Noto Serif JP","Microsoft YaHei","Microsoft JhengHei",serif}
+body,button,input,select,textarea{font-family:var(--hm-ui-font)!important;font-synthesis:none}
+h1,h2,h3,h4,.section-head h2,.psh-chapter h3,.psh-toolbar-title b,.module-cluster-head span{font-family:var(--hm-display-font)!important;font-synthesis:none;letter-spacing:normal}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.han-nom,.han-nom-text,.han-text,.nom-text{font-family:var(--hm-han-font)!important;font-synthesis:none;letter-spacing:normal}
+.psh-layout{grid-template-columns:minmax(230px,270px) minmax(0,1fr);gap:24px;align-items:start}
+.psh-toolbar{position:sticky;top:94px;display:flex;flex-direction:column;min-height:0;max-height:calc(100vh - 112px);overflow:hidden;border-left:4px solid #843e35;background:linear-gradient(165deg,#f7f1e4,#eee6d6)}
+.psh-toolbar-links{display:flex;flex-direction:column;gap:4px;overflow-y:auto;max-height:none;min-height:0;padding-right:3px}
+.psh-toolbar-links a{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;min-height:42px;padding:9px 10px;border-left:3px solid transparent;background:rgba(255,253,247,.48);font-size:12px;line-height:1.5}
+.psh-toolbar-links a:hover,.psh-toolbar-links a:focus-visible,.psh-toolbar-links a[aria-current="location"]{background:#e6ddca;border-left-color:#843e35;color:#26372f}
+.psh-chapter{scroll-margin-top:108px}
+@media(max-width:760px){.psh-layout{grid-template-columns:minmax(0,1fr);gap:14px}.psh-toolbar{position:relative;top:auto;max-height:none;overflow:visible}.psh-toolbar-links{display:flex;flex-direction:column;max-height:260px;overflow-y:auto}.psh-toolbar-links a{min-height:42px}.psh-chapter{scroll-margin-top:82px}}
