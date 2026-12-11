@@ -67,6 +67,8 @@ assert.ok(app.includes('class="mt-sidebar"') && app.includes('href="#bang-gia"')
 assert.equal((app.match(/class="price-card"/g)||[]).length,8,'the agreed eight pricing cards must be restored in the app');
 for (const amount of ['200.000đ','1.990.000đ','1.000.000–2.000.000đ','2.000.000–5.000.000đ','500.000–2.000.000đ','Từ 1.000.000đ','Báo giá riêng / chưa niêm yết','0988 559 9920']) assert.ok(app.includes(amount),'missing owner-approved price or contact: '+amount);
 assert.doesNotMatch(app.replace(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/u,''),pricePattern,'app prices may appear only inside the approved pricing section');
+const approvedPriceText = landingPriceMatch[0] + app.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/u)[0];
+for (const stale of ['199.000đ','200.000đ/năm','199.000–399.000đ','500.000–2.500.000đ']) assert.ok(!approvedPriceText.includes(stale),'unapproved draft price must not be published: '+stale);
 for (const amount of ['200.000đ','1.990.000đ','1.000.000–2.000.000đ','2.000.000–5.000.000đ','500.000–2.000.000đ','Từ 1.000.000đ']) assert.ok(landingPriceMatch[0].includes(amount),'landing is missing approved price '+amount);
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
