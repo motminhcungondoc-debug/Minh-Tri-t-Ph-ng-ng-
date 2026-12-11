@@ -250,7 +250,7 @@ h1,h2,h3,h4,.section-head h2,.section-head h3,.tier h3,.content-card h4,.feature
 .han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.welcome-mark,.han-nom,.han-nom-text,.han-text,.nom-text{
  font-family:var(--mt-han-font)!important;font-synthesis:none;font-kerning:normal;letter-spacing:.02em
 }
-.han-calligraphy{font-size:clamp(42px,7vw,72px)!important;line-height:1.2!important}
+.han-calligraphy{font-family:"KaiTi","STKaiti","DFKai-SB","Yu Mincho","Noto Serif CJK SC","Noto Serif CJK TC","HM HanNom A","HM HanNom B","SimSun",serif!important;font-size:clamp(42px,7vw,72px)!important;line-height:1.2!important}
 @media(max-width:760px){
  body{font-size:15px;line-height:1.72}
  .hero h1{font-size:clamp(36px,10vw,52px)!important}
