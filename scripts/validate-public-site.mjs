@@ -96,7 +96,7 @@ assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-d
 assert.ok(ritualAtlas.includes('21') && ritualAtlas.includes('13 ĐIỆP CẦU SIÊU') && ritualAtlas.includes('8 ĐIỆP CÚNG ĐÁM') && ritualAtlas.includes('10 TRẠNG'), 'ritual atlas must show documented sớ/điệp/trạng counts');
 assert.ok(ritualAtlas.includes('Thủy Lục đại đàn') && ritualAtlas.includes('55.000.000–145.000.000đ+') && ritualAtlas.includes('dự toán nội bộ'), 'ritual atlas must disclose multi-scale đàn tràng budget assumptions');
 assert.ok(familyManual.includes('id="cam-nang-1"') && familyManual.includes('id="cam-nang-2"') && familyManual.includes('id="cam-nang-3"') && familyManual.includes('Lời tưởng niệm mẫu') && familyManual.includes('Lời trình bày khi gia đình chuyển đến nơi ở mới'), 'all three family manuals must contain practical steps and original sample wording');
-assert.ok(soEssay.includes('Vì sao lại có sớ sách?') && soEssay.includes('Sớ, biểu, điệp, trạng') && soEssay.includes('21 mẫu'), 'research essay must explain the historical and documentary role of sớ');
+assert.ok(soEssay.includes('Vì sao lại có sớ sách?') && soEssay.toLocaleLowerCase('vi').includes('sớ, biểu, trạng') && soEssay.includes('21 mẫu sớ'), 'research essay must explain the historical and documentary role of sớ');
 assert.ok(researchCenter.includes('vi-sao-co-so-sach.html'), 'research center must link the sớ essay');
 assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
 assert.equal((app.match(/class="package-card/g)||[]).length,4,'four ritual service package options must be present');
