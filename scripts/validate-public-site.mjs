@@ -48,9 +48,13 @@ assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/0988559
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
 const landingPriceMatch = landing.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/);
 assert.ok(landingPriceMatch, 'public landing must contain the approved pricing section');
-assert.doesNotMatch(landing.replace(landingPriceMatch[0], ''), /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'prices may appear only in the approved pricing section');
+const pricePattern = /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu;
+assert.doesNotMatch(landing.replace(landingPriceMatch[0], ''), pricePattern, 'landing prices may appear only in the approved pricing section');
 const appPriceMatch = app.match(/<section\b[^>]*id="bang-gia"[\s\S]*?<\/section>/);
 assert.ok(appPriceMatch, 'main app must contain the detailed pricing section');
+assert.doesNotMatch(app.replace(appPriceMatch[0], ''), pricePattern, 'app prices may appear only in the approved pricing section');
+for (const html of [research, design, thoMai, researchCenter]) assert.doesNotMatch(html, pricePattern, 'research and design pages must not display service prices');
+assert.ok(landing.includes('"zh-Hans":{') && landing.includes('"zh-Hant":{') && landing.includes('data-i18n="langLabel"') && landing.includes('data-i18n="priceAppLink"'), 'public language selector and pricing navigation must be translated in all configured languages');
 for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','Từ 1.000.000đ']) assert.ok(landingPriceMatch[0].includes(amount), 'public price overview must retain agreed amount ' + amount);
 for (const amount of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.000.000đ','500.000–2.500.000đ','1.000.000–2.000.000đ','2.000.000–5.000.000đ','Từ 1.000.000đ']) assert.ok(appPriceMatch[0].includes(amount), 'app price list must retain agreed amount ' + amount);
 assert.ok(landing.includes('/design-review/'));
@@ -79,9 +83,7 @@ assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rights
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/iu, 'public pages must not require remote Google Fonts');
   assert.doesNotMatch(html, /hero-photo-credit|Theodore Nguyen \/ Pexels|Pexels · miễn phí sử dụng|pexels\\.com/i, 'unapproved Pexels photo source must not remain');
-  assert.doesNotMatch(html, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public pages must not display prices');
 }
-assert.doesNotMatch(app, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'main app must not expose prices');
 for (const css of [appCss, landingCss]) {
   assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com|pexels\.com/iu, 'public CSS must not depend on remote Google Fonts or Pexels');
 }
@@ -115,5 +117,5 @@ await walk(root);
 assert.equal(release.status, 'public_preview_live');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, required data, scalable icon and A/B/C design review.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
-console.log('PASS: public pages contain no displayed prices, no payment flow, and no mandatory remote font dependency.');
+console.log('PASS: approved price sections, app/web separation, source rights and public build constraints validated.');
 console.log('PASS: Tho Mai dossier includes edition metadata, editorial workflow, course outline and offline cache.');
