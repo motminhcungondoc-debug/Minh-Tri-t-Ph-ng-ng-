@@ -258,3 +258,15 @@ document.querySelector('#quickTranslate')?.addEventListener('submit',event=>{
  const url='https://translate.google.com/?sl=auto&tl='+encodeURIComponent(target)+'&text='+encodeURIComponent(text)+'&op=translate';
  window.open(url,'_blank','noopener,noreferrer');
 });
+
+/* Left-column language shortcuts control the inline translation field. */
+document.querySelectorAll('[data-target-lang]').forEach(button=>{
+ button.addEventListener('click',()=>{
+  const target=document.querySelector('#translateTarget');
+  const input=document.querySelector('#translateText');
+  if(target){target.value=button.dataset.targetLang;}
+  input?.focus();
+  document.querySelectorAll('[data-target-lang]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+  if(typeof toast==='function')toast('Đã chọn ngôn ngữ dịch: '+button.textContent.trim());
+ });
+});
