@@ -1,6 +1,6 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v14",
+  "release": "public-review-2026-12-11-v15",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
@@ -21,7 +21,8 @@
     "Added the public Xưởng soạn sớ inside the existing Khoa nghi & Sớ sách atlas, with ritual-family selection, draft preview, local save/load/delete, multi-household print queue, browser print/PDF, and JSON backup/import.",
     "Added separate manual input layers for verified Hán/Nôm original text, Hán-Việt reading, Vietnamese translation/annotation, and manually verified lunar date/Can Chi; the tool does not fabricate readings or calculate unsupported calendar values.",
     "Refined the sớ editor with debounced local autosave and accurate output labels for the selected language layer.",
-    "Clarified that Hán/Nôm and bilingual modes accept manually supplied, already-collated text layers; they do not auto-generate classical text."
+    "Clarified that Hán/Nôm and bilingual modes accept manually supplied, already-collated text layers; they do not auto-generate classical text.",
+    "Added visible cautions that ritual catalogue headings remain research leads until verified against local traditions and source witnesses, and that paper sizes still need printer-specific calibration."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -43,6 +44,8 @@
     "Automatic Hán/Nôm conversion, automatic lunar/Can Chi/solar-term calculations, star/fortune calculations, exact traditional sớ layout profiles and a validated batch printer engine remain disabled pending source collation, lineage review and independent test cases.",
     "Browser print/PDF is provided as an initial batch-print workflow; exact printer-specific paper calibration and hundreds-of-households throughput have not yet been benchmarked.",
     "Local autosave is browser/device-specific; visitors should export JSON to move drafts between devices or browsers. Clearing browser site data may remove local drafts.",
-    "Hán/Nôm and bilingual options are available for manually entered source text, Hán-Việt reading and translation. Automated translation and unverified transcription remain off."
+    "Hán/Nôm and bilingual options are available for manually entered source text, Hán-Việt reading and translation. Automated translation and unverified transcription remain off.",
+    "The paper-size selector records the intended format only; the current browser print flow is not yet calibrated to specific sớ paper dimensions or printer drivers.",
+    "The expanded type selector contains research leads supplied by the project and sourced catalogues; each named sớ still requires its own edition/source record before being treated as a verified template."
   ]
 }
