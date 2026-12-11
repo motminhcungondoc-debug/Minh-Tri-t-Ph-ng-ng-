@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#14251f"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="description" content="Minh Triết Phương Đông — thư viện tri thức và tra cứu Hán văn, Hán Nôm."><link rel="manifest" href="./manifest.json"><link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><title>Minh Triết Phương Đông — Bản xem thử v0.4</title>
+<meta name="theme-color" content="#14251f"><meta name="robots" content="index,follow"><meta name="description" content="Minh Triết Phương Đông — thư viện tri thức và tra cứu Hán văn, Hán Nôm."><link rel="manifest" href="./manifest.json"><link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><title>Minh Triết Phương Đông — Thư viện nghiên cứu</title>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 @font-face{font-family:"Han-Nom A";src:url("./fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}@font-face{font-family:"Han-Nom B";src:url("./fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}@font-face{font-family:"HanaMin A Subset";src:url("./fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}@font-face{font-family:"HanaMin B Subset";src:url("./fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
@@ -39,6 +39,7 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 }
 @media(min-width:360px) and (max-width:412px){.screen h1{font-size:clamp(27px,7.2vw,36px)}.lookup-box{padding:14px}.bottom button{font-size:11px}}
 
+.prayer-text{white-space:pre-line;line-height:1.8}.price{font:28px Georgia,serif;margin:12px 0;color:var(--green)}
 </style>
 </head>
 <body><div class="shell">
@@ -149,6 +150,10 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 <div class="card"><div class="eyebrow">HỒ SƠ KHOA NGHI MẪU</div><h3 style="font:22px Georgia">Từ bản gốc đến biên khảo</h3><ol class="tiny" id="ritualStages" aria-live="polite"><li>Đang nạp quy trình biên khảo từ dữ liệu dự án…</li></ol><div class="notice">Hiện chưa có bản scan khoa nghi do cậu chọn hoặc được xác nhận quyền. Vì vậy đây là hồ sơ quy trình thật, chưa phải một khoa nghi đã được biên khảo xong.</div></div>
 <div class="sectionhead"><div><div class="eyebrow">HỒ SƠ NGHIÊN CỨU ĐANG MỞ</div><h2>Thủy Lục chư khoa 水陸諸科</h2></div></div>
 <div id="ritualMonograph" class="timeline" aria-live="polite"><div class="empty">Đang nạp hồ sơ nghiên cứu…</div></div>
+<div class="sectionhead"><div><div class="eyebrow">BIÊN SOẠN TIẾNG VIỆT · BẢN MẪU</div><h2>Văn khấn Việt hóa</h2><p class="muted">Bản biên soạn mới bằng tiếng Việt sáng rõ, trang trọng; tách biệt với bản dịch và khoa nghi cổ.</p></div></div>
+<div id="prayerProduct" class="card"><div class="eyebrow">GÓI VĂN KHẤN VIỆT HÓA</div><h3>199.000đ · sử dụng trọn đời</h3><p>Giá theo định hướng của chủ dự án. Nội dung đang được biên soạn và hiệu đính; chưa mở thanh toán.</p></div>
+<div id="prayerCards" class="grid" aria-live="polite"><div class="empty">Đang nạp các bản văn mẫu…</div></div>
+<div class="notice">Các bài mẫu dưới đây là sáng tác/biên soạn Việt ngữ hiện đại của dự án, không phải bản dịch nguyên văn từ sách cổ. Từng bài sẽ được rà soát cách xưng hô, phong tục vùng miền và giới hạn sử dụng trước khi phát hành gói.</div>
 <div class="sectionhead"><div><div class="eyebrow">MẪU QUY TRÌNH HÁN VĂN</div><h2>千字文 · 天地玄黃</h2></div></div>
 <div id="translationPipeline" class="timeline" aria-live="polite"><div class="empty">Đang nạp hồ sơ dịch mẫu…</div></div>
 <div class="sectionhead"><div><div class="eyebrow">DÒNG LỊCH SỬ</div><h2>Phật giáo</h2></div></div><div id="buddhismTimeline" class="timeline" aria-live="polite"></div>
@@ -162,7 +167,7 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 <p id="status-digitize" class="screen-status" data-status-for="digitize" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">HÁN VĂN · HÁN NÔM · KHOA NGHI</div><h1>Xưởng số hóa văn bản</h1>
 <p class="lead">Tạo hồ sơ văn bản theo từng lớp. Bản gốc, bản chép, bản chuẩn hóa, âm đọc, bản dịch và nguồn phải được lưu tách biệt.</p>
-<div class="notice">Dữ liệu lưu trên thiết bị này bằng bộ nhớ trình duyệt. Chưa đồng bộ lên máy chủ. Chỉ nhập tư liệu cậu có quyền nghiên cứu và lưu trữ; không tải lên văn bản riêng tư hoặc bản quyền chưa được phép.</div>
+<div class="notice">Dữ liệu lưu trên thiết bị này bằng bộ nhớ trình duyệt. Chưa đồng bộ lên máy chủ. Để chuyển sang điện thoại hoặc máy tính mới, hãy chọn “Sao lưu dữ liệu”, lưu tệp JSON riêng tư, rồi dùng “Khôi phục từ tệp” trên thiết bị mới. Nội dung thư viện chính thức sẽ được cập nhật theo phiên bản website; hồ sơ cá nhân do cậu nhập không tự chuyển máy.</div>
 <form id="classicalRecordForm" class="card">
 <div class="eyebrow">HỒ SƠ MỚI</div>
 <div class="form-grid">
@@ -182,7 +187,7 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 <div class="field"><label for="digitizeSourceUrl">URL nguồn (nếu có)</label><input id="digitizeSourceUrl" type="url" placeholder="https://..."></div>
 <div class="field"><label for="digitizePeriod">Niên đại / thời kỳ (nếu có)</label><input id="digitizePeriod" placeholder="Chỉ ghi khi có căn cứ"></div>
 </div>
-<div class="record-actions"><button class="btn primary" type="submit">Lưu hồ sơ trên thiết bị</button><button class="btn" type="button" id="digitizeExport">Xuất JSON</button><label class="btn" for="digitizeImportFile">Nhập JSON</label><input id="digitizeImportFile" type="file" accept="application/json,.json" hidden></div>
+<div class="record-actions"><button class="btn primary" type="submit">Lưu hồ sơ trên thiết bị</button><button class="btn" type="button" id="digitizeExport">Sao lưu dữ liệu</button><label class="btn" for="digitizeImportFile">Khôi phục từ tệp</label><input id="digitizeImportFile" type="file" accept="application/json,.json" hidden></div>
 <p id="digitizeStatus" class="tiny muted" role="status" aria-live="polite">Chưa có hồ sơ mới.</p>
 </form>
 <div class="sectionhead"><div><div class="eyebrow">KHO CỤC BỘ</div><h2>Hồ sơ đã số hóa</h2></div></div>
@@ -365,8 +370,9 @@ Promise.all([
  loadData('./data/reading-library.json'),
  loadData('./data/ritual-research.json'),
  loadData('./data/ritual-monograph-thuy-luc.json'),
- loadData('./data/translation-pipeline-sample.json')
-]).then(([c,t,r,ritual,monograph,translation])=>{
+ loadData('./data/translation-pipeline-sample.json'),
+ loadData('./data/prayer-library.json')
+]).then(([c,t,r,ritual,monograph,translation,prayerLibrary])=>{
  calligraphyData=c;traditionData=t;readingData=r;
  const styles=document.querySelector('#calligraphyStyles');
  const advancedStyles=document.querySelector('#calligraphyAdvancedStyles');
@@ -383,6 +389,8 @@ Promise.all([
  renderTimeline('buddhismTimeline',t.buddhism);renderTimeline('christianityTimeline',t.christianity);document.querySelector('#ritualStages').innerHTML=ritual.editorial_stages.map((stage,i)=>'<li>'+safeText(stage)+'</li>').join('');
  document.querySelector('#ritualMonograph').innerHTML='<article class="timeline-item"><b>'+safeText(monograph.status.replaceAll('_',' '))+'</b><p>'+safeText(monograph.scope)+'</p><p><b>Phát hiện sơ bộ:</b> '+safeText(monograph.provisional_findings.join(' '))+'</p><p><b>Điểm chặn:</b> '+safeText(monograph.blocked_items.join(' · '))+'</p><p><b>Nguồn:</b> '+monograph.evidence.map(e=>'<a href="'+safeText(safeHref(e.url))+'" target="_blank" rel="noopener noreferrer">'+safeText(e.source_id)+'</a>').join(' · ')+'</p></article>';
  document.querySelector('#translationPipeline').innerHTML='<article class="timeline-item"><b>'+safeText(translation.source_text.text)+' · '+safeText(translation.readings.han_viet.map(x=>x.reading).join(' '))+'</b><p><b>Nguyên văn:</b> '+safeText(translation.transcription.diplomatic)+'</p><p><b>Pinyin:</b> '+safeText(translation.readings.mandarin_pinyin.map(x=>x.reading).join(' '))+'</p><p><b>Dịch sát:</b> '+safeText(translation.translation.literal)+'</p><p><b>Dịch nghĩa thử:</b> '+safeText(translation.translation.smooth)+'</p><p><b>Chú giải:</b> '+safeText(translation.glossary.map(x=>x.term+' — '+x.definition).join(' · '))+'</p><p><b>Trạng thái:</b> '+safeText(translation.editorial_status.replaceAll('_',' '))+'; chưa có scan và chưa được chuyên gia duyệt.</p><p><b>Nguồn:</b> '+translation.provenance.map(x=>'<a href="'+safeText(safeHref(x.url))+'" target="_blank" rel="noopener noreferrer">'+safeText(x.source_id)+'</a>').join(' · ')+'</p></article>';
+ document.querySelector('#prayerProduct').innerHTML='<div class="eyebrow">GÓI VĂN KHẤN VIỆT HÓA</div><h3>'+safeText(prayerLibrary.product.name)+'</h3><div class="price">199.000đ <small>một lần · trọn đời theo phạm vi gói</small></div><p>'+safeText(prayerLibrary.product.proposed_entitlement)+'</p><p><b>Trạng thái:</b> '+safeText(prayerLibrary.product.payment_status)+'</p><p><b>Không bao gồm:</b> '+safeText(prayerLibrary.product.exclusions.join(' · '))+'</p>';
+ document.querySelector('#prayerCards').innerHTML=prayerLibrary.prayers.map(p=>'<article class="card"><div class="eyebrow">'+safeText(p.category.replaceAll('_',' '))+'</div><h3>'+safeText(p.title)+'</h3><p class="muted">'+safeText(p.occasion)+'</p><p class="prayer-text">'+safeText(p.text)+'</p><p class="tiny muted"><b>Biên tập:</b> '+safeText(p.source_status)+' · '+safeText(p.review_status.replaceAll('_',' '))+'</p></article>').join('');
  const cat=document.querySelector('#readingCategories');
  const renderReading=(q='')=>{cat.innerHTML=r.categories.filter(x=>(x.title+' '+x.description).toLocaleLowerCase('vi').includes(q)).map(x=>'<article class="card"><div class="eyebrow">THƯ VIỆN · '+safeText(x.id)+'</div><h3>'+safeText(x.title)+'</h3><p>'+safeText(x.description)+'</p><span class="tag dev">ĐANG TUYỂN CHỌN</span></article>').join('')||'<div class="empty">Chưa có thể loại phù hợp.</div>'};renderReading();
  document.querySelector('#readingSearch').addEventListener('input',e=>renderReading(e.target.value.toLocaleLowerCase('vi')));
