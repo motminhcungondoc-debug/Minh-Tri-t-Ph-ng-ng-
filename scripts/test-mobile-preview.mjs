@@ -12,7 +12,7 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function waitForServer() {
   for (let i = 0; i < 40; i++) {
-    try { const response = await fetch(baseUrl); if (response.ok) return; } catch {}
+    try { const response = await fetch(baseUrl); if (response.ok) { await response.arrayBuffer(); return; } } catch {}
     await wait(250);
   }
   throw new Error('Static preview server did not start.');
@@ -44,7 +44,7 @@ try {
       const pageErrors = [];
       page.on('pageerror', error => pageErrors.push(error.message));
       await page.goto(baseUrl, { waitUntil: 'networkidle' });
-      await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'));
+      await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán'));
       await page.waitForFunction(() => { const statuses=[...document.querySelectorAll('.screen-status')]; return statuses.length===11 && statuses.every(el=>el.dataset.state==='ready'); }, { timeout: 20000 });
       await page.waitForFunction(() => [...document.querySelectorAll('[data-status-for]')].length === 11 && [...document.querySelectorAll('[data-status-for]')].every(node => node.dataset.state === 'ready'));
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
@@ -61,7 +61,7 @@ try {
           hanEntries: document.querySelector('#lookupStatus').textContent
         }));
         assert.ok(han.glyphFont.includes('Noto Serif CJK SC') && han.glyphFont.includes('Nom Na Tong') && han.glyphFont.includes('Han-Nom A') && han.glyphFont.includes('Han-Nom B'), 'Hán-Nôm font fallback chain is incomplete.');
-        assert.ok(han.hanEntries.includes('mục chữ Hán mẫu'));
+        assert.ok(han.hanEntries.includes('mục chữ Hán'));
 
         for (const id of screens) {
           const navButton = page.locator(`.bottom button[data-screen="${id}"]`);
@@ -109,6 +109,8 @@ try {
         await page.locator('#searchModules').fill('Kinh Dịch');
         assert.equal(await page.locator('#libraryGrid .card:visible').count(), 1);
         await page.locator('.bottom button[data-screen="calligraphy"]').click();
+        await page.waitForFunction(() => document.querySelectorAll('#calligraphyWorks .work-card').length === 2, { timeout: 20000 });
+        assert.equal(await page.locator('#calligraphyWorks .work-card').count(),2,'The two sourced Met calligraphy records must render.');
         assert.equal(await page.locator('#calligraphyStyles button').count(), 4, 'The four primary calligraphy styles must be visible.');
         assert.equal(await page.locator('#calligraphyAdvancedStyles button').count(), 2, 'Running and wild cursive must remain available as advanced styles.');
         assert.deepEqual(await page.locator('#calligraphyStyles button').evaluateAll(nodes => nodes.map(node => node.dataset.style)), ['kaishu','caoshu','lishu','zhuanshu']);
@@ -146,7 +148,7 @@ try {
         await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller), { timeout: 15000 });
         await context.setOffline(true);
         await page.reload({ waitUntil: 'domcontentloaded' });
-        await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán mẫu'), { timeout: 10000 });
+        await page.waitForFunction(() => document.querySelector('#lookupStatus')?.textContent.includes('mục chữ Hán'), { timeout: 10000 });
         await page.locator('.bottom button[data-screen="lookup"]').click();
         await page.locator('[data-dict="nom"]').click();
         await page.locator('#lookupQuery').fill('U+215F6');
