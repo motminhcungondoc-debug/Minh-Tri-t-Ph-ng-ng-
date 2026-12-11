@@ -107,7 +107,7 @@ for(const source of registry.screens.flatMap(item=>item.data_sources))assert.ok(
 assert.ok(sw.includes('key.startsWith(CACHE_PREFIX)'));
 assert.ok(sw.includes('./tho-mai-gia-le.html'));
 assert.ok(thoMai.includes('R.1816') && thoMai.includes('Nghiệm thu chuyên môn'));
-assert.ok(sw.includes('minh-triet-preview-v0.5.3'));
+assert.ok(sw.includes('minh-triet-preview-v0.5.4'));
 assert.ok(sw.includes('./data/prayer-library.json'));
 assert.ok(html.includes('id="prayerCards"')&&html.includes('id="prayerProduct"'));
 assert.ok(html.includes('Sao lưu dữ liệu')&&html.includes('Khôi phục từ tệp'));
