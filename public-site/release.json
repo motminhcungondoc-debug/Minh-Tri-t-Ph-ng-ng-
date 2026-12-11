@@ -1,9 +1,10 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v20",
+  "release": "public-review-2026-12-11-v21",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
+    "Extended the searchable sớ register to 155 source-labelled entries, including Sớ Khai Kinh Nhập Đàn and two Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng entries.",
     "Removed public ritual-service price tables and large đàn-tràng budget ranges; kept only modest family offering guidance and no fixed ritual price.",
     "Expanded the sớ register with six source-indexed Buddhist categories (123 named entries in one published contents list) and separate Daoist and Cao Dai sớ types; added notes on Mông Sơn and đàn kết evidence.",
     "Replaced the A/B/C comparison with one unified interface direction; public navigation no longer exposes internal design-room or project-management labels.",
@@ -57,6 +58,7 @@
     "Speech synthesis uses the browser/device voice engine. Raw Hán/Nôm reading is disabled to avoid false pronunciation; users may listen to verified Hán-Việt readings or Vietnamese translations.",
     "AI handoff is manual copy/paste only. It does not use API tokens, automatically send content, or guarantee provider free-tier availability.",
     "The 123 sớ names are the sum of six categories in one published Chùa Long Hưng / Thích Nguyên Tâm index (16+37+12+30+11+17); categories and source variants are kept separate, not claimed as a national total.",
-    "No confirmed universal 'Sớ Đàn Kết Mông Sơn' was identified. Related documented texts include Sớ Giải Oan Bạt Độ, Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng I-II and Sớ Cầu Siêu Chẩn Tế; source evidence distinguishes đàn kết/Giải Oan Cắt Kết from a generic sớ title."
+    "No confirmed universal 'Sớ Đàn Kết Mông Sơn' was identified. Related documented texts include Sớ Giải Oan Bạt Độ, Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng I-II and Sớ Cầu Siêu Chẩn Tế; source evidence distinguishes đàn kết/Giải Oan Cắt Kết from a generic sớ title.",
+    "The searchable register now has 155 unique title records. The three added titles are documented in Chùa Long Hưng's Sớ Văn index; they are not asserted to be a universal Mông Sơn sớ set."
   ]
 }
