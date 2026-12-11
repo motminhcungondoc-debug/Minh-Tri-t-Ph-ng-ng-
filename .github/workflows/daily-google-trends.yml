@@ -30,7 +30,7 @@ jobs:
           payload = {"updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source":"Google Trends Việt Nam","items":items}
           with open("public-site/bien-khao/xu-huong.json","w",encoding="utf-8") as f:
               json.dump(payload,f,ensure_ascii=False,indent=2)
-              f.write("\\n")
+              f.write("\n")
           links = "".join('<li><a href="'+escape(item["url"],quote=True)+'" rel="noopener">'+escape(item["title"])+'</a></li>' for item in items)
           page = """<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chủ đề đang được quan tâm tại Việt Nam | Minh Triết</title><meta name="description" content="Danh sách chủ đề tìm kiếm nổi bật tại Việt Nam, cập nhật hằng ngày từ Google Trends."><meta name="robots" content="index,follow"><link rel="canonical" href="https://minh-triet-phuong-dong-public.onrender.com/bien-khao/xu-huong.html"></head><body><main><p><a href="/bien-khao/">Tạp chí biên khảo</a></p><h1>Chủ đề đang được quan tâm tại Việt Nam</h1><p>Danh sách được cập nhật tự động từ Google Trends. Đây là tín hiệu tìm kiếm để định hướng đề tài, không phải bài nghiên cứu đã được biên tập hoặc kiểm chứng.</p><p>Thời điểm cập nhật: """ + escape(payload["updated_at"]) + """</p><ul>""" + links + """</ul><p><a href="https://trends.google.com/trending?geo=VN">Nguồn: Google Trends Việt Nam</a></p><p><a href="/minh-triet-phuong-dong/">Mở ứng dụng Minh Triết Phương Đông</a></p></main></body></html>"""
           with open("public-site/bien-khao/xu-huong.html","w",encoding="utf-8") as f:
