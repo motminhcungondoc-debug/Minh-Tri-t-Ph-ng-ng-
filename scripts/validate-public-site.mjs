@@ -51,10 +51,10 @@ assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/0988559
 assert.ok(app.includes('Khám phá các phân hệ') && landing.includes('Chọn phân hệ'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'public landing must not expose prices');
 assert.ok(landing.includes('/design-review/'));
-assert.ok(landing.includes('Phòng xem phương án thiết kế A · B · C'), 'landing page must use the approved A/B/C design-room title.');
-assert.ok(app.includes('Phòng xem phương án thiết kế A · B · C'), 'app navigation must use the approved A/B/C design-room name.');
-assert.ok(design.includes('Phòng xem phương án thiết kế') && design.includes('ba định hướng trình bày khác nhau'), 'A/B/C room must use the approved title and explain three distinct design approaches.');
-assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('https://zalo.me/09885599920') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must provide Zalo contact and Facebook sharing actions.');
+assert.ok(landing.includes('Không gian thiết kế và trải nghiệm'), 'landing page must use the approved design-space title.');
+assert.ok(app.includes('Không gian thiết kế'), 'app navigation must use the approved design-space name.');
+assert.ok(design.includes('Không gian thiết kế và trải nghiệm') && design.includes('ba định hướng trình bày khác nhau'), 'design space must use the approved title and explain three distinct approaches.');
+assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
 
 assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
