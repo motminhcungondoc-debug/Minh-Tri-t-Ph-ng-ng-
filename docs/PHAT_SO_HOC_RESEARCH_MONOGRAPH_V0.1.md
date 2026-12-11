@@ -12,7 +12,7 @@
 
 ## Lời dẫn: một hướng nghiên cứu liên ngành
 
-Phật Số Học được Minh Triết Phương Đông định hướng như một phương pháp nghiên cứu và chiêm nghiệm mới, lấy cảm hứng từ những cấu trúc số trong Phật học, đối thoại với triết học phương Đông và phương Tây, các hệ biểu tượng số truyền thống, toán học, khoa học dữ liệu, tâm lý học, khoa học hành vi, nhân học, lịch sử và các ngành khoa học có liên quan.
+Phật Số Học được Minh Triết Phương Đông định hướng như một phương pháp nghiên cứu và chiêm nghiệm mới, được nhà sáng lập tìm ra hướng tiếp cận, khởi xướng và hệ thống hóa, lấy cảm hứng từ những cấu trúc số trong Phật học, đối thoại với triết học phương Đông và phương Tây, các hệ biểu tượng số truyền thống, toán học, khoa học dữ liệu, tâm lý học, khoa học hành vi, nhân học, lịch sử và các ngành khoa học có liên quan.
 
 Tầm nhìn của phương pháp là **kết nối tri thức khoa học, tri thức nhân văn và truyền thống tâm linh trong một khung đối thoại có phân tầng**. “Tổng hòa” ở đây là mục tiêu tích hợp và đối chiếu liên ngành, không phải tuyên bố rằng mọi ngành khoa học hay mọi truyền thống tâm linh đã được hợp nhất, hoặc rằng các giả thuyết biểu tượng đã trở thành định luật khoa học.
 
@@ -20,7 +20,7 @@ Phật Số Học không tự nhận là một môn số học cổ được Đ�
 
 ## 1. Tuyên bố sáng lập và quyền tác giả phương pháp
 
-Minh Triết Phương Đông ghi nhận **Nhà sáng lập Minh Triết Phương Đông là người khởi xướng, định hướng và phát triển phương pháp Phật Số Học trong khuôn khổ dự án**. Phương pháp được trình bày như một sáng tạo nghiên cứu hiện đại, có lịch sử phiên bản, định nghĩa, quy tắc, nguồn tham chiếu, ví dụ và cơ chế phản biện.
+Minh Triết Phương Đông ghi nhận **Nhà sáng lập Minh Triết Phương Đông là người tìm ra hướng tiếp cận Phật Số Học, đồng thời khởi xướng, định hướng và hệ thống hóa phương pháp này trong khuôn khổ dự án**. Phương pháp được trình bày như một sáng tạo nghiên cứu hiện đại, có lịch sử phiên bản, định nghĩa, quy tắc, nguồn tham chiếu, ví dụ và cơ chế phản biện.
 
 Không tuyên bố độc quyền phát hiện mọi hình thức tư duy số trong Phật giáo hoặc là người đầu tiên trong lịch sử nhân loại nghiên cứu số học Phật giáo. Nghiên cứu học thuật đã ghi nhận việc dùng các danh mục số trong văn bản Pāli và những cách ghi số đặc thù; đó là bối cảnh học thuật có trước, cần được tôn trọng và trích dẫn.
 
