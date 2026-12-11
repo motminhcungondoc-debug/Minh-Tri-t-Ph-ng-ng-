@@ -10,6 +10,14 @@ zh:{title:'知识工具',search:'检索 Minh Triết',translate:'翻译文本',q
 };
 const language=()=>{const l=(document.documentElement.lang||'vi').toLowerCase();return l.startsWith('fr')?'fr':l.startsWith('ja')?'ja':l.startsWith('zh')?'zh':l.startsWith('en')?'en':'vi'};
 const t=k=>(labels[language()]||labels.vi)[k]||labels.vi[k]||k;
+const communityText={
+vi:{title:'Cộng đồng Minh Triết',zalo:'Nhắn Zalo để nhận thông tin và lời mời nhóm',facebook:'Chia sẻ Minh Triết lên Facebook',copy:'Sao chép liên kết trang',copied:'Đã sao chép liên kết.',note:'Không tự thu thập dữ liệu cá nhân. Việc tham gia nhóm do quản trị viên gửi lời mời.'},
+en:{title:'Minh Triết community',zalo:'Message on Zalo for group information and an invitation',facebook:'Share Minh Triết on Facebook',copy:'Copy this page link',copied:'Page link copied.',note:'No personal data is collected. Group access is provided by an administrator invitation.'},
+fr:{title:'Communauté Minh Triết',zalo:'Écrire sur Zalo pour recevoir les informations et une invitation',facebook:'Partager Minh Triết sur Facebook',copy:'Copier le lien de cette page',copied:'Lien copié.',note:'Aucune donnée personnelle n’est collectée. L’accès au groupe se fait sur invitation d’un administrateur.'},
+ja:{title:'Minh Triết コミュニティ',zalo:'Zaloでグループ情報と招待について問い合わせる',facebook:'Facebookで Minh Triết を共有',copy:'このページのリンクをコピー',copied:'リンクをコピーしました。',note:'個人データは収集しません。グループ参加は管理者からの招待制です。'},
+zh:{title:'Minh Triết 社群',zalo:'通过 Zalo 联系并获取群组信息与邀请',facebook:'在 Facebook 分享 Minh Triết',copy:'复制此页面链接',copied:'链接已复制。',note:'不会自动收集个人资料。群组由管理员发送邀请。'}
+};
+const ct=k=>(communityText[language()]||communityText.vi)[k]||communityText.vi[k]||k;
 const el=(tag,attrs={},text)=>{const n=document.createElement(tag);Object.entries(attrs).forEach(([k,v])=>{if(k==='class')n.className=v;else n.setAttribute(k,v)});if(text!==undefined)n.textContent=text;return n};
 document.head.append(el('link',{rel:'stylesheet',href:'/shared/toolbar.css'}));
 const launcher=el('button',{type:'button',class:'mt-tools-launcher','aria-haspopup':'dialog','aria-expanded':'false'},'文 A');launcher.title='Dịch & tra cứu';
@@ -24,6 +32,27 @@ const translatePane=el('div',{class:'mt-tools-pane',hidden:''});const source=el(
 const textArea=el('textarea',{rows:'4',maxlength:'450',placeholder:t('text'),'aria-label':t('text')});const consentLabel=el('label',{class:'mt-tools-consent'});const consent=el('input',{type:'checkbox'});consentLabel.append(consent,document.createTextNode(' '+t('consent')));
 const translateBtn=el('button',{type:'button',class:'mt-tools-primary'},t('run'));const translateStatus=el('p',{class:'mt-tools-status','aria-live':'polite'},'');const translation=el('div',{class:'mt-tools-translation'});const warning=el('p',{class:'mt-tools-warning'},t('warning'));const limit=el('p',{class:'mt-tools-small'},t('limit')+' ');limit.append(el('a',{href:'https://mymemory.translated.net/terms-and-conditions',target:'_blank',rel:'noopener noreferrer'},'MyMemory terms'));
 translatePane.append(source,target,textArea,consentLabel,translateBtn,translateStatus,translation,warning,limit);panel.append(header,tabs,searchPane,translatePane);document.body.append(launcher,panel);if(topHost)topHost.append(topLauncher);
+const communityButton=el('button',{type:'button',class:'mt-community-launcher','aria-expanded':'false','aria-controls':'mtCommunityPanel'},'Cộng đồng');
+communityButton.title=ct('title');
+const communityPanel=el('section',{id:'mtCommunityPanel',class:'mt-community-panel',role:'dialog','aria-label':ct('title'),hidden:''});
+const communityHeader=el('div',{class:'mt-community-head'});
+communityHeader.append(el('strong',{},ct('title')));
+const communityClose=el('button',{type:'button',class:'mt-community-close','aria-label':t('close')},'×');
+communityHeader.append(communityClose);
+const communityActions=el('div',{class:'mt-community-actions'});
+const communityZalo=el('a',{href:'https://zalo.me/09885599920',target:'_blank',rel:'noopener noreferrer',class:'mt-community-action mt-community-zalo'},ct('zalo'));
+const communityFacebook=el('a',{href:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href),target:'_blank',rel:'noopener noreferrer',class:'mt-community-action'},ct('facebook'));
+const communityCopy=el('button',{type:'button',class:'mt-community-action'},ct('copy'));
+const communityStatus=el('p',{class:'mt-community-note','aria-live':'polite'},ct('note'));
+communityActions.append(communityZalo,communityFacebook,communityCopy);
+communityPanel.append(communityHeader,communityActions,communityStatus);
+document.body.append(communityPanel);
+if(hasSidebar){communityButton.classList.add('mt-community-sidebar');(document.querySelector('.mt-sidebar-bottom')||document.querySelector('.mt-sidebar')).append(communityButton)}
+else document.body.append(communityButton);
+communityButton.addEventListener('click',()=>{communityPanel.hidden=!communityPanel.hidden;communityButton.setAttribute('aria-expanded',String(!communityPanel.hidden))});
+communityClose.addEventListener('click',()=>{communityPanel.hidden=true;communityButton.setAttribute('aria-expanded','false')});
+communityCopy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(window.location.href);communityStatus.textContent=ct('copied')}catch(_){communityStatus.textContent='Hãy sao chép địa chỉ trang từ thanh trình duyệt.'}});
+
 const install=el('button',{type:'button',class:'mt-install-button'},t('install'));install.hidden=true;if(hasSidebar){install.classList.add('mt-install-button-sidebar');(document.querySelector('.mt-sidebar-bottom')||document.body).append(install)}else{document.body.append(install)}let installPrompt=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;install.hidden=false});window.addEventListener('appinstalled',()=>{install.textContent='Đã cài Minh Triết';install.disabled=true;installPrompt=null});
 install.addEventListener('click',async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;return}const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);alert(ios?'Trên iPhone/iPad: chọn Chia sẻ → Thêm vào MH chính.':'Trong trình duyệt: mở menu ⋮ hoặc nút Cài đặt trang → Cài đặt ứng dụng/Thêm vào màn hình chính. Không cần Google Play hay tài khoản Google.')});
