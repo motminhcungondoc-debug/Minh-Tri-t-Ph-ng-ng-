@@ -41,8 +41,11 @@ const appIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
 let appIndex = await readFile(appIndexPath, 'utf8');
 appIndex = makeIndexable(appIndex);
 const contactPattern = /<div class="contact-card">[\s\S]*?<\/section>/i;
-if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish an unreviewed contact detail.');
-appIndex = appIndex.replace(contactPattern, '<div class="contact-card"><div><div class="eyebrow">KÊNH LIÊN HỆ</div><h3>Thông tin liên hệ chính thức</h3><small>Kênh liên hệ sẽ được cập nhật sau khi chủ dự án xác nhận thông tin công khai.</small></div></div></section>');
+if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish without a verified contact block.');
+if (!appIndex.includes('0988 559 9920') || !appIndex.includes('https://zalo.me/09885599920')) {
+  throw new Error('Public safety check: verified Zalo contact details are missing; refusing to publish an unverified contact link.');
+}
+// The project owner previously approved this exact public Zalo number and link. Preserve the source block.
 await writeFile(appIndexPath, appIndex, 'utf8');
 
 const researchIndexPath = resolve(out, 'preview-site/index.html');
