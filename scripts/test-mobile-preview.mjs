@@ -52,7 +52,7 @@ try {
       assert.equal(await page.locator('[data-status-for]').count(), 11);
       assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
-      await page.waitForFunction(() => document.querySelectorAll('#phatResearchContent .phat-chapter').length === 9 && document.querySelectorAll('#phatSources .phat-source').length === 6, { timeout: 10000 });
+      await page.waitForFunction(() => document.querySelectorAll('#phatResearchContent .phat-chapter').length === 9 && document.querySelectorAll('#phatSources .phat-source').length === 6, undefined, { timeout: 10000 });
       assert.equal(await page.locator('#phatResearchContent .phat-chapter').count(), 9, 'Phật Số Học must render all nine research chapters.');
       assert.equal(await page.locator('#phatSources .phat-source').count(), 6, 'Phật Số Học bibliography must render all six sources.');
       assert.ok((await page.locator('#phat-founder, .phat-founder').count()) >= 1, 'Founder attribution panel must be present.');
