@@ -17,6 +17,7 @@ const FILES=[
   './cong-cu-tinh-toan.html',
   './cam-nang-gia-dinh.html',
   '../research/vi-sao-co-so-sach.html',
+  '../research/han-nom-khoa-nghi.html',
   '../src/calendar/sexagenary-day-hour.js',
   '../src/human-understanding/adaptive-interview.js',
   '../src/human-understanding/preliminary-report.js',
