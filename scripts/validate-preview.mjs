@@ -98,7 +98,7 @@ assert.ok(sw.includes('minh-triet-preview-v0.4.9'));
 assert.ok(sw.includes('./data/prayer-library.json'));
 assert.ok(html.includes('id="prayerCards"')&&html.includes('id="prayerProduct"'));
 assert.ok(html.includes('Sao lưu dữ liệu')&&html.includes('Khôi phục từ tệp'));
-assert.ok(prayerLibrary.prayers.length>=3&&prayerLibrary.product.price_vnd===200000);
+assert.ok(prayerLibrary.prayers.length>=3&&!Object.hasOwn(prayerLibrary.product,'price_vnd'));
 assert.ok(manifest.name&&manifest.start_url==='./'&&manifest.scope==='./'&&manifest.display==='standalone');
 assert.match(icon,/<svg[\s>]/);
 assert.equal(icon192.readUInt32BE(0),0x89504e47);
