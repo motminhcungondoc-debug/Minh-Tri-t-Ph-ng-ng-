@@ -22,7 +22,7 @@
     "punctuation": "天地玄黃。",
     "locator": "Mở đầu văn bản; bốn chữ đầu",
     "source_ids": [
-      "SRC-CTEXT-THOUSAND-CHARACTER-001"
+      "SRC-CTEXT-FAQ"
     ]
   },
   "transcription": {
@@ -115,7 +115,7 @@
   "variants": [],
   "provenance": [
     {
-      "source_id": "SRC-CTEXT-THOUSAND-CHARACTER-001",
+      "source_id": "SRC-CTEXT-FAQ",
       "citation": "Chinese Text Project, 千字文, phần mở đầu",
       "url": "https://ctext.org/thousand-character-classic",
       "locator": "Dòng mở đầu 天地玄黃"
