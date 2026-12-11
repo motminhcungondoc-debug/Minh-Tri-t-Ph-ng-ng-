@@ -1,6 +1,6 @@
 {
-  "schema_version": "0.2.0",
-  "status": "curation_workspace_no_verified_artwork_images_yet",
+  "schema_version": "0.3.0",
+  "status": "two_met_cursive_calligraphy_records_api_rights_checked_before_display",
   "sample_text": {
     "text": "天地玄黃",
     "han_viet": "Thiên Địa Huyền Hoàng",
@@ -106,6 +106,43 @@
       ]
     }
   ],
-  "works": [],
-  "collection_rule": "Không hiển thị ảnh giả lập như tác phẩm thư pháp. Mỗi tác phẩm chỉ được thêm khi có nghệ nhân, tên tác phẩm, niên đại, bộ sưu tập, URL catalogue, nguồn ảnh, giấy phép và ghi công."
+  "works": [
+    {
+      "id": "MET-64049",
+      "met_object_id": 64049,
+      "title": "Thousand-character Essay written in cursive script",
+      "title_vi": "Thiên Tự Văn viết bằng Thảo thư — bản thác",
+      "date": "Thế kỷ 20",
+      "culture": "China",
+      "medium": "Mực trên giấy",
+      "classification": "Rubbing",
+      "object_number": "1977.375.34a–c",
+      "script_style": "草書 · Thảo thư",
+      "note": "Bản thác (rubbing) trong bộ sưu tập The Met; không phải bút tích gốc của Hoài Tố. Hồ sơ bảo tàng ghi Public Domain; ảnh chỉ hiện khi API xác nhận isPublicDomain=true.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/64049",
+      "rights": "Public Domain / The Met Open Access; runtime API verification required.",
+      "source_ids": [
+        "SRC-MET-64049"
+      ]
+    },
+    {
+      "id": "MET-51869",
+      "met_object_id": 51869,
+      "title": "Calligraphy (Caoshu)",
+      "title_vi": "Thảo thư (Caoshu) — mô phỏng phong cách Hoài Tố",
+      "date": "Minh hoặc Thanh (theo hồ sơ The Met)",
+      "culture": "China",
+      "medium": "Thủ quyển; mực trên giấy",
+      "classification": "Calligraphy",
+      "object_number": "1989.363.1",
+      "script_style": "草書 · Thảo thư",
+      "note": "The Met ghi tác giả vô danh, theo phong cách Hoài Tố (After Huaisu); không phải bút tích của Hoài Tố và không gán tác giả cụ thể.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/51869",
+      "rights": "The Met Public Domain; runtime API verification required.",
+      "source_ids": [
+        "SRC-MET-51869"
+      ]
+    }
+  ],
+  "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ phân loại, tác giả hoặc tình trạng khuyết danh của từng tác phẩm; không nhầm bản thác với bút tích gốc hoặc gán sai tác giả."
 }
