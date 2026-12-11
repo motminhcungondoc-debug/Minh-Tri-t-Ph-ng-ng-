@@ -18,12 +18,15 @@ async function waitForServer() {
   throw new Error('Static preview server did not start.');
 }
 async function noHorizontalOverflow(page, width, screen) {
-  const metrics = await page.evaluate(() => ({
-    viewport: document.documentElement.clientWidth,
-    document: document.documentElement.scrollWidth,
-    body: document.body.scrollWidth,
-    main: document.querySelector('.main')?.scrollWidth
-  }));
+  const metrics = await page.evaluate(() => {
+    const viewport = document.documentElement.clientWidth;
+    const offenders = [...document.querySelectorAll('body *')].map(el => {
+      const r = el.getBoundingClientRect();
+      return {tag:el.tagName.toLowerCase(),id:el.id,cls:typeof el.className==='string'?el.className:'',left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scrollWidth:el.scrollWidth,clientWidth:el.clientWidth};
+    }).filter(x => x.right > viewport + 1 || x.left < -1 || x.scrollWidth > x.clientWidth + 1)
+      .sort((a,b) => b.right-a.right).slice(0,12);
+    return {viewport,document:document.documentElement.scrollWidth,body:document.body.scrollWidth,main:document.querySelector('.main')?.scrollWidth,offenders};
+  });
   assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
   assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
 }
