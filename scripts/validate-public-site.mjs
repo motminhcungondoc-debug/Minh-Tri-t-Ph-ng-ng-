@@ -10,7 +10,7 @@ const required = [
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
-  'minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/an-sinh-tang-ni.html',
+  'minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/tien-do.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
@@ -64,9 +64,11 @@ assert.ok(app.includes('khong-gian-chua.html') && app.includes('tro-ly.html') &&
 const temple = await readFile(resolve(root, 'minh-triet-phuong-dong/khong-gian-chua.html'), 'utf8');
 const assistant = await readFile(resolve(root, 'minh-triet-phuong-dong/tro-ly.html'), 'utf8');
 const welfare = await readFile(resolve(root, 'minh-triet-phuong-dong/an-sinh-tang-ni.html'), 'utf8');
+const progressReport = await readFile(resolve(root, 'minh-triet-phuong-dong/tien-do.html'), 'utf8');
 assert.ok(temple.includes('Chưa mở tiếp nhận tiền') && temple.includes('10.000đ'), 'online temple must display the proposed voluntary amount and no-payment safeguard');
 assert.ok(assistant.includes('data-guide="female"') && assistant.includes('data-guide="male"') && assistant.includes('chưa kết nối mô hình AI tạo sinh'), 'welcome assistant must allow male/female guide selection and disclose its current automation limits');
 assert.ok(welfare.includes('Điều 68') && welfare.includes('BHXH tự nguyện') && welfare.includes('ba dòng tiền'), 'monastic welfare proposal must explain legal basis and separate funds');
+assert.ok(progressReport.includes('17 CODEPOINT') && progressReport.includes('27 HM-MT') && progressReport.includes('37 HM-DOM'), 'public progress report must preserve the unresolved font and HUMAN MAP discrepancies');
 assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN MẪU') && app.includes('LỘ TRÌNH ĐỀ XUẤT'), 'progress report and roadmap must be present in the app');
 assert.equal((app.match(/class="product-card"/g)||[]).length,4,'four distinct sellable product definitions must be present');
 assert.equal((app.match(/class="package-card/g)||[]).length,4,'four ritual service package options must be present');
