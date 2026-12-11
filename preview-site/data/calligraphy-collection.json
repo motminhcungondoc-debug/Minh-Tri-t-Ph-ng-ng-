@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.2.0",
+  "schema_version": "0.3.0",
   "status": "curation_workspace_no_verified_artwork_images_yet",
   "sample_text": {
     "text": "天地玄黃",
@@ -106,6 +106,87 @@
       ]
     }
   ],
-  "works": [],
+  "works": [
+    {
+      "id": "thien-tu-van",
+      "title": "Thiên Tự Văn 千字文",
+      "tradition": "Văn học Hán cổ",
+      "script": "han",
+      "sample_text": "天地玄黃",
+      "note": "Đã có cụm mẫu bốn chữ trong bộ sưu tập. Toàn văn và bản dịch cần gắn với ấn bản cụ thể."
+    },
+    {
+      "id": "tam-kinh",
+      "title": "Tâm Kinh 般若波羅蜜多心經",
+      "tradition": "Phật giáo",
+      "script": "han",
+      "sample_text": "觀自在菩薩，行深般若波羅蜜多時。",
+      "note": "Câu mở đầu dùng làm mẫu trình bày. Khi đưa toàn văn cần ghi rõ bản dịch, truyền bản và nguồn."
+    },
+    {
+      "id": "kim-cang-kinh",
+      "title": "Kim Cang Kinh 金剛般若波羅蜜經",
+      "tradition": "Phật giáo",
+      "script": "han",
+      "sample_text": "",
+      "note": "Chưa nạp toàn văn. Cần chọn bản Hán văn/ấn bản và ghi nguồn trước khi phát hành."
+    },
+    {
+      "id": "phap-hoa-kinh",
+      "title": "Diệu Pháp Liên Hoa Kinh 妙法蓮華經",
+      "tradition": "Phật giáo",
+      "script": "han",
+      "sample_text": "",
+      "note": "Chưa nạp toàn văn. Cần phân kỳ phẩm, bản dịch và nguồn văn bản."
+    },
+    {
+      "id": "dao-duc-kinh",
+      "title": "Đạo Đức Kinh 道德經",
+      "tradition": "Đạo gia",
+      "script": "han",
+      "sample_text": "道可道，非常道。名可名，非常名。",
+      "note": "Hai câu mở đầu dùng làm mẫu giao diện; cần đối chiếu bản văn và dị bản."
+    },
+    {
+      "id": "luan-ngu",
+      "title": "Luận Ngữ 論語",
+      "tradition": "Nho học",
+      "script": "han",
+      "sample_text": "學而時習之，不亦說乎。",
+      "note": "Một câu mở đầu thiên Học Nhi làm mẫu; cần ghi rõ thiên/chương và bản văn."
+    },
+    {
+      "id": "tho-duong",
+      "title": "Thơ Đường 唐詩",
+      "tradition": "Thi ca Trung Hoa",
+      "script": "han",
+      "sample_text": "",
+      "note": "Danh mục tuyển tập; từng bài phải ghi tác giả, nhan đề, dị bản và nguồn."
+    },
+    {
+      "id": "tho-co-viet",
+      "title": "Thơ văn cổ Việt Nam",
+      "tradition": "Văn học Việt Nam",
+      "script": "han_nom",
+      "sample_text": "",
+      "note": "Danh mục tuyển tập; cần tách chữ Hán, chữ Nôm và Quốc ngữ theo từng tác phẩm."
+    },
+    {
+      "id": "truyen-kieu-nom",
+      "title": "Truyện Kiều · bản Nôm",
+      "tradition": "Văn học Việt Nam",
+      "script": "nom",
+      "sample_text": "",
+      "note": "Chưa nạp văn bản Nôm. Cần chọn bản chứng/ấn bản, giữ dị thể và số câu; chỉ thêm ảnh scan khi quyền sử dụng được xác minh."
+    },
+    {
+      "id": "bai-hoc-co-nhan",
+      "title": "Cổ huấn · gia huấn · danh ngôn",
+      "tradition": "Văn hiến Trung–Việt",
+      "script": "han_nom",
+      "sample_text": "",
+      "note": "Danh mục mở; mỗi trích đoạn cần xác định tác giả, tác phẩm, nguồn và ngữ cảnh."
+    }
+  ],
   "collection_rule": "Không hiển thị ảnh giả lập như tác phẩm thư pháp. Mỗi tác phẩm chỉ được thêm khi có nghệ nhân, tên tác phẩm, niên đại, bộ sưu tập, URL catalogue, nguồn ảnh, giấy phép và ghi công."
 }
