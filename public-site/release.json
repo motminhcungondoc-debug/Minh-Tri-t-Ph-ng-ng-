@@ -1,6 +1,6 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v12",
+  "release": "public-review-2026-12-11-v13",
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
@@ -19,7 +19,8 @@
     "Expanded the sớ catalogue to all 23 named entries in the consulted Sớ Điệp Công Văn PDF and added full lists of 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and 6 other ritual documents.",
     "Added digitized primary witnesses: 1894 woodblock Thủy Lục Chư Khoa, a 122-page handwritten Thủy Lục Chư Khoa, and Phổ Nhân temple ritual volumes with Mông Sơn and Giải Kết entries.",
     "Added the public Xưởng soạn sớ inside the existing Khoa nghi & Sớ sách atlas, with ritual-family selection, draft preview, local save/load/delete, multi-household print queue, browser print/PDF, and JSON backup/import.",
-    "Added separate manual input layers for verified Hán/Nôm original text, Hán-Việt reading, Vietnamese translation/annotation, and manually verified lunar date/Can Chi; the tool does not fabricate readings or calculate unsupported calendar values."
+    "Added separate manual input layers for verified Hán/Nôm original text, Hán-Việt reading, Vietnamese translation/annotation, and manually verified lunar date/Can Chi; the tool does not fabricate readings or calculate unsupported calendar values.",
+    "Refined the sớ editor with debounced local autosave and accurate output labels for the selected language layer."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -39,6 +40,7 @@
     "The sớ workshop is a local-first editorial MVP: drafts and print queues stay in the visitor's browser; no account, server storage, paid API or payment flow is used.",
     "The 0.1 workshop generates a clearly labeled editorial Quốc ngữ scaffold and accepts manually verified Hán/Nôm, reading and translation layers. It is not a critical edition or approved ritual form.",
     "Automatic Hán/Nôm conversion, automatic lunar/Can Chi/solar-term calculations, star/fortune calculations, exact traditional sớ layout profiles and a validated batch printer engine remain disabled pending source collation, lineage review and independent test cases.",
-    "Browser print/PDF is provided as an initial batch-print workflow; exact printer-specific paper calibration and hundreds-of-households throughput have not yet been benchmarked."
+    "Browser print/PDF is provided as an initial batch-print workflow; exact printer-specific paper calibration and hundreds-of-households throughput have not yet been benchmarked.",
+    "Local autosave is browser/device-specific; visitors should export JSON to move drafts between devices or browsers. Clearing browser site data may remove local drafts."
   ]
 }
