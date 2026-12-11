@@ -4,9 +4,8 @@
   "updated_on": "2026-12-11",
   "status": "public_preview_live",
   "highlights": [
+    "Replaced the A/B/C comparison with one unified interface direction; public navigation no longer exposes internal design-room or project-management labels.",
     "Replaced the A/B/C design comparison with one unified Minh Triet visual direction; removed internal project labels from public navigation and standardized Vietnamese/Han-Nom typography.",
-    "Unified the shared navigation across the public landing page, main app, Hán-Nôm library, research center and A/B/C design comparison area.",
-    "Renamed the A/B/C destination to 'Phòng xem phương án thiết kế A · B · C' and clarified that A, B and C are distinct presentation approaches.",
     "Added a privacy-conscious community panel with the approved Zalo contact and Facebook page-sharing action; refreshed public PWA cache versions.",
     "Added a sourced ritual atlas separating Buddhist liturgies, Daoist and folk practices, family rites, and local religious traditions.",
     "Added a documented register of 23 named sớ examples in one specific catalogue, plus 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng and other ritual documents; counts are not claimed as nationwide totals.",
