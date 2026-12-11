@@ -62,3 +62,22 @@ footer .brand-mark{border-radius:2px}
 
 .top-zalo{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 15px;background:#843e35;color:#fff6e8!important;border:1px solid #b88b65;border-radius:2px;text-decoration:none!important;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap}.top-zalo:hover{background:#6f3029}
 @media(max-width:760px){.top-zalo{min-height:34px;padding:0 10px;font-size:10px}}
+
+/* Stable multilingual typography: no mandatory remote font requests. */
+@font-face{font-family:"HM HanNom A";src:url("../preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+@font-face{font-family:"HM HanNom B";src:url("../preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+:root{--hm-ui-font:Arial,"Segoe UI",Tahoma,sans-serif;--hm-han-font:"Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho",SimSun,"HM HanNom A","HM HanNom B",serif}
+html{font-synthesis:none;text-rendering:optimizeLegibility;scroll-padding-top:92px}
+body,button,input,select,textarea{font-family:var(--hm-ui-font)!important}
+body{font-size:16px;line-height:1.72}
+h1,h2,h3,h4,.brand b,.brand small,.module-card h3,.feature-card h3,.tier h3,.domain-card h3{font-family:Georgia,"Times New Roman",serif}
+.han,.han-calligraphy,.glyph,.characters,.seal,.symbol{font-family:var(--hm-han-font)!important;font-synthesis:none;letter-spacing:normal}
+p,li,td,th,label,input,select,button{overflow-wrap:anywhere}
+.hero-photo-credit{display:none!important}
+.ritual-research-entry{margin:26px 0 10px;padding:clamp(18px,3vw,28px);border:1px solid #d5c8ac;background:linear-gradient(135deg,#fbf7ec,#eee7d7);box-shadow:0 12px 30px #2b3b2f0b}
+.ritual-research-entry h3{font:clamp(24px,3vw,32px) Georgia,serif}
+.ritual-research-grid{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px}
+.ritual-research-grid p{margin:6px 0 0;color:#716858;font-size:13px}
+.ritual-course-outline{margin-top:16px;padding-top:14px;border-top:1px solid #d5c8ac;display:grid;grid-template-columns:190px 1fr;gap:14px;font-size:13px}
+.ritual-course-outline span{color:#716858}
+@media(max-width:680px){.ritual-research-grid,.ritual-course-outline{grid-template-columns:1fr}.ritual-research-grid .btn{width:100%}}
