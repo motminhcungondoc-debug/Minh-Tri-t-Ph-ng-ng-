@@ -112,12 +112,7 @@ assert.ok(manifest.icons.some(icon=>icon.sizes==='192x192'));
 assert.ok(manifest.icons.some(icon=>icon.sizes==='512x512'));
 const markupOnly=html.replace(/<script>[\s\S]*?<\/script>/g,'');
 const localRefs=[...markupOnly.matchAll(/(?:src|href)="([^"]+)"/g)].map(m=>m[1]).filter(v=>!v.startsWith('#')&&!/^(https?:|mailto:|data:)/i.test(v));
-const sharedPublicAssets=new Set(['../shared/toolbar.css','../shared/toolbar.js']);
-for(const ref of localRefs){
- if(sharedPublicAssets.has(ref)){await access(resolve('public-site/shared',ref.split('/').pop()));continue}
- assert.ok(!ref.startsWith('../'),'asset escapes preview root: '+ref);
- const path=ref.split(/[?#]/)[0];if(path)await access(resolve('preview-site',path.replace(/^\.\//,'')));
-}
+for(const ref of localRefs){assert.ok(!ref.startsWith('../'),'asset escapes preview root: '+ref);const path=ref.split(/[?#]/)[0];if(path)await access(resolve('preview-site',path.replace(/^\.\//,'')));}
 new Function(sw);
 const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.ok(scripts.length);
