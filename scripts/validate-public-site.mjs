@@ -103,6 +103,7 @@ assert.ok(prayers.prayers.length >= 3);
 assert.ok(appManifest.icons.some(icon => icon.src === './icon.svg'));
 assert.ok(appSW.includes("'./icon.svg'"));
 assert.ok(researchSW.includes("'./data/prayer-library.json'") && researchSW.includes("'./tho-mai-gia-le.html'"));
+assert.ok(publicSW.includes('/preview-site/research/thuy-luc-chu-khoa.html'), 'public PWA must cache the Thủy Lục monograph route');
 assert.ok(research.includes('Sao lưu dữ liệu') && research.includes('Khôi phục từ tệp'));
 
 await assert.rejects(access(resolve(root, 'minh-triet-phuong-dong/payment-config.example.json')),'payment example configuration must not be published');
