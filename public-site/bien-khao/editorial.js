@@ -21,10 +21,10 @@ const printButtons=$$('[data-ed-print]');printButtons.forEach(b=>b.addEventListe
 if(!document.body.classList.contains('ed-home')&&!$('.ed-reading-cover')){
  const path=location.pathname;
  const covers=[
-  {match:'phat-so-hoc',src:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg',alt:'Tượng Phật trong không gian tĩnh lặng',credit:'Ảnh minh họa · Wikimedia Commons'},
+  {match:'phat-so-hoc',src:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/38237/1567513/main-image',alt:'Tượng Phật trong không gian tĩnh lặng',credit:'Ảnh minh họa · Wikimedia Commons'},
   {match:'triet-hoc-hien-sinh',src:'https://images.metmuseum.org/CRDImages/as/original/DP154491.jpg',alt:'Tranh sơn thủy cổ phương Đông',credit:'Tranh phong cảnh · The Metropolitan Museum of Art'},
-  {match:'tu-vi-dau-so',src:'https://ids.si.edu/ids/deliveryService?id=CHSDM-D026CD3425A82-000001',alt:'Trang thư pháp Hán tự cổ',credit:'Tư liệu thư pháp · Smithsonian Institution'},
-  {match:'bat-tu-tu-tru',src:'https://theme.npm.edu.tw/exh107/uptheriver/common/images/selection/3/3-4/205-23-min.jpg',alt:'Bút tích thư pháp Hán tự',credit:'Tư liệu thư pháp · National Palace Museum'},
+  {match:'tu-vi-dau-so',src:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/65630/171873/main-image',alt:'Trang thư pháp Hán tự cổ',credit:'Thư pháp cổ · The Metropolitan Museum of Art'},
+  {match:'bat-tu-tu-tru',src:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/51869/200741/main-image',alt:'Bút tích thư pháp Hán tự',credit:'Thư pháp cổ · The Metropolitan Museum of Art'},
   {match:'cac-truong-phai-phong-thuy',src:'https://images.metmuseum.org/CRDImages/as/original/DP165245.jpg',alt:'Tranh sơn thủy cổ với núi non và địa thế',credit:'Tranh phong cảnh · The Metropolitan Museum of Art'}
  ];
  const cover=covers.find(x=>path.includes(x.match));
