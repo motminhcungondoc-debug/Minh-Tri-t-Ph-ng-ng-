@@ -4,6 +4,7 @@
   "updated_on": "2026-12-11",
   "status": "public_preview_prepared_not_deployed",
   "highlights": [
+    "Added a live design-review page with A, B, C and combined A+B+C presentation modes.",
     "Expanded Thuy Luc catalogue research dossier",
     "Vietnamese prayer editorial samples",
     "Lifetime prayer package listed at 199000 VND; payments disabled",
@@ -14,6 +15,7 @@
   "notes": [
     "Static public site build is allowlisted; internal docs and backups are excluded.",
     "User-created digitization records remain local unless exported and imported on a new device.",
-    "No payment processing is active."
+    "No payment processing is active.",
+    "The A/B/C design review page is part of the allowlisted public build; deployment still requires confirmed Render workspace and private GitHub repository authorization."
   ]
 }
