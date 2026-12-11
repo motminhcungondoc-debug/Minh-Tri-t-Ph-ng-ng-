@@ -1,0 +1,92 @@
+{
+  "schema_version": "0.1.0",
+  "record_id": "MT-NOM-LEXEME-215F6-001",
+  "title": "Chữ Nôm 𡗶 — trời · mẫu quy trình cấp từ",
+  "record_status": "completed_lexeme_level_pipeline_sample_pending_specialist_review_not_full_text_edition",
+  "script": "nom",
+  "language": "vi",
+  "witnesses": [
+    {
+      "witness_id": "WIT-NOMFOUNDATION-001",
+      "repository_or_owner": "Hội Bảo tồn Di sản chữ Nôm",
+      "shelfmark_or_description": "Mục từ 𡗶 (U+215F6) trong Tự Điển Chữ Nôm Dẫn Giải",
+      "image_uri": null,
+      "rights_status": "third_party_dictionary_full_entry_not_reproduced",
+      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%B6&uiLang=vn"
+    }
+  ],
+  "source_text": {
+    "text": "𡗶",
+    "unicode": "U+215F6",
+    "locator": "Mục từ chữ Nôm đọc là 'trời'",
+    "source_ids": [
+      "SRC-NOMFOUNDATION-001"
+    ]
+  },
+  "transcription": {
+    "diplomatic": "𡗶",
+    "normalized": "𡗶",
+    "normalization_notes": [
+      "Mẫu cấp từ dựa trên ký tự và âm đọc được dẫn trong mục từ; không phải phiên chép ngoại giao từ ảnh scan bản khắc.",
+      "Không tự thêm Pinyin Quan thoại; giữ nguyên chữ Nôm và mã Unicode."
+    ]
+  },
+  "readings": {
+    "nom_readings": [
+      {
+        "unit": "𡗶",
+        "reading": "trời"
+      }
+    ],
+    "han_viet": "not_applicable",
+    "mandarin_pinyin": "not_applicable"
+  },
+  "segmentation": [
+    {
+      "span": "𡗶",
+      "literal_gloss": "trời",
+      "context_note": "Ghi âm đọc Nôm theo mục từ nguồn; cách dùng cần đặt trong văn bản cụ thể."
+    }
+  ],
+  "translation": {
+    "literal": "trời",
+    "smooth": "trời",
+    "alternative": null,
+    "translator_notes": [
+      "Mẫu quy trình cho một mục từ Nôm, không phải bản dịch một câu văn hoàn chỉnh.",
+      "Không đồng nhất mọi cách viết chữ trời trong các vùng, thời kỳ hoặc truyền bản."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "𡗶",
+      "reading": "trời",
+      "definition": "Âm đọc Nôm được mục từ nguồn dẫn; đối chiếu thêm chứng tích văn bản khi dùng trong biên khảo."
+    }
+  ],
+  "variants": {
+    "status": "not_collated",
+    "note": "Chưa đối chiếu ảnh bản chứng; không khẳng định không có dị thể."
+  },
+  "provenance": [
+    {
+      "source_id": "SRC-NOMFOUNDATION-001",
+      "citation": "Tự Điển Chữ Nôm Dẫn Giải, Hội Bảo tồn Di sản chữ Nôm, mục 𡗶",
+      "url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%B6&uiLang=vn",
+      "locator": "Mục từ U+215F6; dẫn chứng được ghi trong mục từ nguồn"
+    }
+  ],
+  "rights_status": "only one character, reading and minimal bibliographic citation used; full third-party dictionary entry not redistributed",
+  "editorial_status": "lexeme_level_sample_pending_human_specialist_review",
+  "pipeline_checklist": [
+    "source_metadata",
+    "unicode_identification",
+    "nom_reading",
+    "witness_locator",
+    "literal_gloss",
+    "context_note",
+    "variant_status",
+    "rights_review",
+    "human_editorial_review"
+  ]
+}
