@@ -20,11 +20,23 @@ button,input,select,textarea{font-family:var(--mt-font-ui),Arial,sans-serif}
 .card,.feature,.quick-card,.price-card,.lookup-box,.question,.entry,.record-card{border-radius:16px}
 :focus-visible{outline:3px solid #b58a4d;outline-offset:3px}
 @media(max-width:760px){h1{font-size:clamp(30px,8vw,42px)}h2{font-size:clamp(22px,5.8vw,30px)}h3{font-size:clamp(17px,4.6vw,21px)}}
+
+.research-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:24px}
+.research-nav a{display:flex;flex-direction:column;gap:5px;padding:15px;border:1px solid #ffffff35;border-radius:13px;background:#ffffff12;color:#fff8e9;text-decoration:none}
+.research-nav a b{font-size:13px}.research-nav a span{font-size:11px;color:#d8e0d8}.research-nav a:hover{background:#ffffff22;border-color:#d7b777}
+@media(max-width:760px){.research-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.research-nav{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · 東方明哲</div><h1>Trung tâm nghiên cứu & biên soạn</h1><p>Không gian công bố phương pháp nghiên cứu, chuyên khảo, thư mục nguồn, quy tắc biên tập và chính sách quyền sử dụng. Danh mục 27 lĩnh vực và sổ nguồn tham khảo là bản đồ đầu vào; từng chuyên đề chỉ được coi là hoàn thành khi có nội dung, dẫn chứng, người biên tập và trạng thái kiểm chứng.</p><p class="hero-note">Bản công bố mở đầu · 11/12/2026 · Nội dung được cập nhật theo phiên bản, không xóa dị bản hoặc thay bản gốc.</p><p><a href="/">← Trở về trang chủ Minh Triết</a> · <a href="/minh-triet-phuong-dong/">Mở ứng dụng</a></p></div></header>
+<header><div class="wrap"><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · 東方明哲</div><h1>Trung tâm nghiên cứu & biên soạn</h1><p>Không gian công bố phương pháp nghiên cứu, chuyên khảo, thư mục nguồn, quy tắc biên tập và chính sách quyền sử dụng. Danh mục 27 lĩnh vực và sổ nguồn tham khảo là bản đồ đầu vào; từng chuyên đề chỉ được coi là hoàn thành khi có nội dung, dẫn chứng, người biên tập và trạng thái kiểm chứng.</p><p class="hero-note">Bản công bố mở đầu · 11/12/2026 · Nội dung được cập nhật theo phiên bản, không xóa dị bản hoặc thay bản gốc.</p><nav class="research-nav" aria-label="Điều hướng Minh Triết">
+<a href="/minh-triet-phuong-dong/"><b>Mở ứng dụng</b><span>Tra cứu và công cụ Minh Triết</span></a>
+<a href="/preview-site/"><b>Mở thư viện nghiên cứu Hán Nôm</b><span>Xưởng văn bản và dữ liệu nghiên cứu</span></a>
+<a href="/design-review/"><b>Xem giao diện A · B · C</b><span>Ba hướng thiết kế để duyệt</span></a>
+<a href="/research/han-nom-khoa-nghi.html"><b>Hồ sơ Hán Nôm & khoa nghi</b><span>Nguồn, truyền bản, dị bản và trạng thái kiểm chứng</span></a>
+</nav></div></header>
 <main class="wrap">
+<section class="section"><span class="tag">00 · Hồ sơ Hán Nôm & khoa nghi</span><h2>Nghiên cứu văn bản theo từng truyền bản</h2><p>Đã bổ sung hồ sơ riêng về Thủy Lục chư khoa, Thủy Lục khoa lược giải và ba truyền bản Tạp Tiếu chư khoa. Trang hồ sơ phân biệt metadata thư mục, khảo cứu thứ cấp, bản scan có thể tra cứu, nội dung chưa phiên chép và quyền sử dụng. Không coi danh mục đề cương là mục lục bản gốc.</p><p><a href="/research/han-nom-khoa-nghi.html"><b>Mở hồ sơ Hán Nôm & khoa nghi →</b></a></p></section>
 <section class="section"><span class="tag">01 · Tuyên ngôn biên tập</span><h2>Tri thức có nguồn – diễn giải có giới hạn – tác giả được ghi nhận</h2>
 <p>Minh Triết Phương Đông là dự án nghiên cứu, biên khảo và phát triển công cụ học tập về triết học, tôn giáo, lịch sử tư tưởng, văn bản Hán Nôm, lịch pháp, văn hóa và hiểu biết con người. Dự án đặt các truyền thống vào đúng bối cảnh lịch sử; không trộn lẫn giáo lý, giả thuyết, kinh nghiệm dân gian và kết quả khoa học thực nghiệm thành một loại bằng chứng.</p>
 <div class="notice"><b>Quy tắc bắt buộc:</b> Không bịa nguồn, không tự tạo trích dẫn, không gán tác giả khi chưa xác định, không xóa dị bản, không biến nội dung đang nghiên cứu thành sự thật đã được chứng minh. Khi chưa đủ căn cứ, phải ghi “chưa xác minh”, “giả thuyết”, “bản mẫu” hoặc “đang biên khảo”.</div>
