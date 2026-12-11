@@ -53,7 +53,56 @@ button,input,select,textarea{font-family:var(--mt-font-ui),Arial,sans-serif}
 .card,.feature,.quick-card,.price-card,.lookup-box,.question,.entry,.record-card{border-radius:16px}
 :focus-visible{outline:3px solid #b58a4d;outline-offset:3px}
 @media(max-width:760px){h1{font-size:clamp(30px,8vw,42px)}h2{font-size:clamp(22px,5.8vw,30px)}h3{font-size:clamp(17px,4.6vw,21px)}}
-/* Clear ritual reading pages — accessible live text, not flattened images */.ritual-page-sample{padding:clamp(18px,3vw,30px);border:1px solid #ded8c7;border-radius:20px;background:radial-gradient(circle at 90% 5%,#d9c69b55,transparent 28%),linear-gradient(135deg,#fffdf6,#f3efe3);box-shadow:0 18px 42px #24392b12;margin:18px 0 34px;color:#25352b}.ritual-page-heading{display:flex;justify-content:space-between;gap:12px;padding-bottom:13px;border-bottom:1px solid #d9d0bc;font-size:10px;letter-spacing:.1em;color:#7b6844;font-weight:800}.script-style-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.script-style{padding:18px 12px;border:1px solid #e5dece;border-radius:14px;background:#fffefa;text-align:center;min-height:155px;display:flex;flex-direction:column;justify-content:center}.script-style>span{font-size:10px;letter-spacing:.1em;color:#987744;font-weight:800}.script-glyphs{font-family:"Noto Serif SC","Noto Serif TC",serif;font-size:clamp(25px,4vw,38px);line-height:1.5;color:#253b2d;margin:10px 0}.script-style.cao .script-glyphs{font-family:"Liu Jian Mao Cao","Noto Serif SC",serif;font-size:clamp(30px,5vw,45px)}.script-style.li .script-glyphs{letter-spacing:.12em;transform:scaleY(.92);font-weight:700}.script-style.zhuan .script-glyphs{letter-spacing:.18em;font-weight:600;text-shadow:1px 0 #253b2d,-1px 0 #253b2d}.script-style small{font-size:10px;color:#7a8178;line-height:1.5}.reading-layers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.reading-layers>div{padding:15px;border-radius:12px;background:#fffefa;border:1px solid #e7e2d6}.reading-layers b{font-size:11px;color:#987744;letter-spacing:.06em}.reading-layers p{margin:7px 0 0;font-size:14px;color:#35463a}.han-text{font-family:"Noto Serif SC","Noto Serif TC",serif;font-size:20px;line-height:1.9}.ritual-page-note{margin-top:14px;padding:13px 16px;border-left:3px solid #b58a4d;background:#f0eadb;font-size:11px;color:#6c624f}.ritual-open-index{display:grid;gap:12px;margin:18px 0 28px}.ritual-open-index details{padding:16px 18px;border:1px solid #e3e0d5;border-radius:14px;background:#fffefa}.ritual-open-index summary{font-weight:750;cursor:pointer;color:#284b39}.ritual-open-index p{margin:10px 0;font-size:13px;color:#5c675e}.ritual-open-index a{font-size:12px;color:#315b43}@media(max-width:760px){.script-style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reading-layers{grid-template-columns:1fr}.ritual-page-heading{flex-direction:column}}</style>
+/* Clear ritual reading pages — accessible live text, not flattened images */.ritual-page-sample{padding:clamp(18px,3vw,30px);border:1px solid #ded8c7;border-radius:20px;background:radial-gradient(circle at 90% 5%,#d9c69b55,transparent 28%),linear-gradient(135deg,#fffdf6,#f3efe3);box-shadow:0 18px 42px #24392b12;margin:18px 0 34px;color:#25352b}.ritual-page-heading{display:flex;justify-content:space-between;gap:12px;padding-bottom:13px;border-bottom:1px solid #d9d0bc;font-size:10px;letter-spacing:.1em;color:#7b6844;font-weight:800}.script-style-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.script-style{padding:18px 12px;border:1px solid #e5dece;border-radius:14px;background:#fffefa;text-align:center;min-height:155px;display:flex;flex-direction:column;justify-content:center}.script-style>span{font-size:10px;letter-spacing:.1em;color:#987744;font-weight:800}.script-glyphs{font-family:"Noto Serif SC","Noto Serif TC",serif;font-size:clamp(25px,4vw,38px);line-height:1.5;color:#253b2d;margin:10px 0}.script-style.cao .script-glyphs{font-family:"Liu Jian Mao Cao","Noto Serif SC",serif;font-size:clamp(30px,5vw,45px)}.script-style.li .script-glyphs{letter-spacing:.12em;transform:scaleY(.92);font-weight:700}.script-style.zhuan .script-glyphs{letter-spacing:.18em;font-weight:600;text-shadow:1px 0 #253b2d,-1px 0 #253b2d}.script-style small{font-size:10px;color:#7a8178;line-height:1.5}.reading-layers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.reading-layers>div{padding:15px;border-radius:12px;background:#fffefa;border:1px solid #e7e2d6}.reading-layers b{font-size:11px;color:#987744;letter-spacing:.06em}.reading-layers p{margin:7px 0 0;font-size:14px;color:#35463a}.han-text{font-family:"Noto Serif SC","Noto Serif TC",serif;font-size:20px;line-height:1.9}.ritual-page-note{margin-top:14px;padding:13px 16px;border-left:3px solid #b58a4d;background:#f0eadb;font-size:11px;color:#6c624f}.ritual-open-index{display:grid;gap:12px;margin:18px 0 28px}.ritual-open-index details{padding:16px 18px;border:1px solid #e3e0d5;border-radius:14px;background:#fffefa}.ritual-open-index summary{font-weight:750;cursor:pointer;color:#284b39}.ritual-open-index p{margin:10px 0;font-size:13px;color:#5c675e}.ritual-open-index a{font-size:12px;color:#315b43}@media(max-width:760px){.script-style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reading-layers{grid-template-columns:1fr}.ritual-page-heading{flex-direction:column}}
+/* Knowledge atlas — asymmetric editorial mosaic */
+.module-intro{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(190px,.8fr);gap:18px;padding:clamp(20px,3vw,30px);border:1px solid #d8d0bd;border-radius:20px;background:linear-gradient(120deg,#f4f0e5,#e8eee6);margin:24px 0 14px;align-items:center}
+.module-intro-kicker,.module-price-mini span{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:#927345;margin-bottom:9px}
+.module-intro strong{display:block;font-size:clamp(22px,3vw,32px);line-height:1.35;letter-spacing:-.04em;color:#203b2e}
+.module-intro p{max-width:620px;margin:10px 0 0;color:#647168;font-size:12px}
+.module-price-mini{padding:18px;border-radius:15px;background:#203b30;color:#f7f2e7}
+.module-price-mini span{color:#d8bd8b}
+.module-price-mini b{display:block;font-size:clamp(25px,3vw,34px);line-height:1.2;color:#fff7e9}
+.module-price-mini small{display:block;margin-top:7px;color:#d7dfd5;font-size:10px;line-height:1.5}
+.module-pricing-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 28px}
+.module-pricing-strip>div{padding:15px 16px;border:1px solid #e4e0d5;border-radius:13px;background:#fffefa}
+.module-pricing-strip b{display:block;font-size:12px;color:#315540;margin-bottom:5px}
+.module-pricing-strip span{display:block;font-size:10px;line-height:1.6;color:#707a72}
+.module-stage-head{margin:28px 0 10px}.module-stage-head p{font-size:12px;color:var(--muted);margin:5px 0}
+.module-stage-filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.module-stage-filters button{border:1px solid #ddd9ce;background:#fffefa;color:#43584b;border-radius:999px;padding:8px 12px;font-size:10px;font-weight:700}
+.module-stage-filters button.active{background:#254a38;color:#fff;border-color:#254a38}
+.module-search-label{display:block;font-size:10px;font-weight:800;letter-spacing:.08em;color:#627167;margin:10px 0 3px}
+.module-mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-flow:dense;gap:13px;align-items:stretch}
+.module-tile{position:relative;grid-column:span 4;min-height:205px;padding:20px;border:1px solid #e4e0d5;border-radius:17px;background:#fffefa;box-shadow:0 8px 22px #26372b0a;display:flex;flex-direction:column;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+.module-tile:hover{transform:translateY(-2px);box-shadow:0 13px 30px #26372b13}
+.module-tile:nth-child(6n+1){grid-column:span 7;min-height:225px}
+.module-tile:nth-child(6n+2){grid-column:span 5;min-height:225px}
+.module-tile:nth-child(6n+3){grid-column:span 4;min-height:190px}
+.module-tile:nth-child(6n+4){grid-column:span 4;min-height:190px}
+.module-tile:nth-child(6n+5){grid-column:span 4;min-height:190px}
+.module-tile:nth-child(6n){grid-column:span 8;min-height:190px}
+.module-tile.is-square{grid-column:span 4;min-height:230px;aspect-ratio:1.12/1}
+.module-tile.is-feature{background:linear-gradient(135deg,#203b30,#315544);color:#fffaf0;border-color:#203b30}
+.module-tile.is-feature .module-subdomains,.module-tile.is-feature .module-id{color:#e0e7df}
+.module-tile.is-feature .module-title{color:#fffaf0}
+.module-tile.is-funeral{background:linear-gradient(135deg,#f2eee5,#e9e5dc);border-color:#d8d0c1}
+.module-tile-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}
+.module-id{font-size:9px;letter-spacing:.12em;font-weight:800;color:#9a8056}
+.module-state{font-size:8px;letter-spacing:.07em;font-weight:800;padding:5px 8px;border-radius:999px;background:#f0eee7;color:#77786e}
+.module-title{font-size:clamp(17px,2vw,22px);line-height:1.35;letter-spacing:-.035em;font-weight:750;color:#263d30;margin:0 0 8px}
+.module-subdomains{font-size:11px;line-height:1.65;color:#6d786f;margin:0 0 15px}
+.module-tile-bottom{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:auto;padding-top:12px;border-top:1px solid #e8e4d9}
+.module-price{font-size:10px;font-weight:800;color:#876a39}
+.module-stage-label{font-size:9px;color:#7a847b;text-align:right}
+.module-tags{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px}
+.module-tags span{font-size:8px;border:1px solid #ded9cd;border-radius:999px;padding:4px 7px;color:#657268}
+.module-tile.is-feature .module-tags span{border-color:#6c8775;color:#e8eee7}
+.module-footnote{margin-top:20px;padding:13px 15px;border-left:3px solid #b28a4e;background:#f4f0e6;color:#746a57;font-size:10px;line-height:1.7}
+.module-tile[hidden]{display:none!important}
+@media(max-width:760px){.module-intro{grid-template-columns:1fr}.module-pricing-strip{grid-template-columns:1fr}.module-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.module-tile,.module-tile:nth-child(n),.module-tile.is-square{grid-column:span 1;min-height:205px;aspect-ratio:auto;padding:14px}.module-tile:nth-child(5n+1){grid-column:span 2;min-height:175px}.module-tile:nth-child(5n+4){min-height:165px}.module-title{font-size:16px}.module-subdomains{font-size:10px}.module-stage-filters{gap:6px}.module-stage-filters button{font-size:9px;padding:8px 10px}}
+@media(max-width:390px){.module-mosaic{grid-template-columns:1fr}.module-tile,.module-tile:nth-child(n),.module-tile.is-square,.module-tile:nth-child(5n+1){grid-column:span 1;min-height:170px}.module-intro{padding:17px}.module-price-mini{padding:15px}}
+@media(prefers-reduced-motion:reduce){.module-tile{transition:none}}
+</style>
 </head>
 <body><div class="shell">
 <header class="top"><div class="brand"><div class="seal">明</div><div><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></div></div><div class="topnote">BẢN XEM THỬ · V0.4</div></header>
@@ -141,15 +190,32 @@ button,input,select,textarea{font-family:var(--mt-font-ui),Arial,sans-serif}
 </section>
 <section id="modules" class="screen">
 <p id="status-modules" class="screen-status" data-status-for="modules" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
-<div class="eyebrow">BẢN ĐỒ MÔ-ĐUN</div><h1>Các mô-đun tri thức</h1><p class="lead">Xây theo từng mô-đun độc lập, nhưng kết nối qua cùng một chuẩn nguồn và luận giải.</p>
-<div class="grid">
-<article class="card"><div class="symbol">☯</div><h3>Tâm lý & nhân cách</h3><p>Nghiên cứu nền tảng và đối chiếu thực nghiệm.</p><span class="tag ready">ƯU TIÊN NỀN</span><p><button class="btn" data-go="understand" type="button">Mở thấu hiểu</button></p></article>
-<article class="card"><div class="symbol">曆</div><h3>Lịch pháp</h3><p>Lịch âm, tiết khí, Can Chi.</p><span class="tag dev">ĐANG TRIỂN KHAI</span><p><button class="btn" data-go="tools" type="button">Mở công cụ</button></p></article>
-<article class="card"><div class="symbol">斗</div><h3>Bát Tự & Tử Vi</h3><p>Quy tắc, trường phái và đối chiếu.</p><span class="tag">CHƯA XÂY</span><p><button class="btn" data-go="library" type="button">Xem nền tảng</button></p></article>
-<article class="card"><div class="symbol">風</div><h3>Phong thủy</h3><p>Loan đầu, Bát Trạch, Huyền Không.</p><span class="tag">CHƯA XÂY</span><p><button class="btn" data-go="research" type="button">Mở biên khảo</button></p></article>
-<article class="card"><div class="symbol">數</div><h3>Các hệ số học</h3><p>Thần số học và phương pháp dự án.</p><span class="tag">NGHIÊN CỨU</span><p><button class="btn" data-go="library" type="button">Xem danh mục</button></p></article>
-<article class="card"><div class="symbol">詩</div><h3>Bói Kiều & bài Tây</h3><p>Corpus, quy tắc rút và diễn giải.</p><span class="tag">CHỜ KIỂM CHỨNG</span><p><button class="btn" data-go="reading" type="button">Mở thư viện đọc</button></p></article>
+<div class="eyebrow">HỆ TRI THỨC · 27 PHÂN HỆ</div>
+<h1>Bản đồ tri thức & hành trình đời người</h1>
+<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi, nguồn tham khảo và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
+<div class="module-intro">
+ <div><span class="module-intro-kicker">NGUYÊN TẮC TIẾP CẬN</span><strong>Đọc nền tảng trước.<br>Chọn chiều sâu sau.</strong><p>Tri thức phổ thông và phần giới thiệu được mở miễn phí. Phí chỉ áp dụng khi chọn dịch vụ xem, phân tích hoặc biên soạn chuyên sâu có phạm vi công việc rõ ràng.</p></div>
+ <div class="module-price-mini"><span>NGÀY & GIỜ CHUYÊN SÂU</span><b>99.000đ</b><small>Tùy loại việc và dữ liệu cần đối chiếu</small></div>
 </div>
+<div class="module-pricing-strip" aria-label="Nguyên tắc giá">
+ <div><b>MIỄN PHÍ</b><span>Đọc giới thiệu, tra cứu nền tảng, triết học, nhân học, huyền học và kinh điển ở dạng thư viện nghiên cứu.</span></div>
+ <div><b>500.000–2.500.000đ</b><span>Dịch vụ phân tích chuyên sâu thuộc nhóm có thu phí; báo phạm vi và xác nhận trước khi thực hiện.</span></div>
+ <div><b>BÁO RIÊNG</b><span>Nghi lễ, tang lễ, sớ sách và công việc theo yêu cầu được xác định theo nội dung, địa phương và nhân lực thực tế.</span></div>
+</div>
+<div class="module-stage-head"><div class="eyebrow">SẮP XẾP THEO CHẶNG ĐỜI</div><p>Chọn một chặng để lọc những phân hệ có thể hỗ trợ tìm hiểu, chuẩn bị hoặc tra cứu nghi lễ liên quan.</p></div>
+<div class="module-stage-filters" role="group" aria-label="Lọc theo chặng đời">
+ <button class="active" type="button" data-stage-filter="all">Tất cả</button>
+ <button type="button" data-stage-filter="growth">Học tập · trưởng thành</button>
+ <button type="button" data-stage-filter="relationship">Tình cảm · lập gia đình</button>
+ <button type="button" data-stage-filter="work">Nghề nghiệp · lập thân</button>
+ <button type="button" data-stage-filter="family">Gia đình · phụng dưỡng</button>
+ <button type="button" data-stage-filter="later">Trung niên · tuổi già</button>
+ <button type="button" data-stage-filter="farewell">Tang lễ · tưởng niệm</button>
+</div>
+<label class="module-search-label" for="moduleMapSearch">Tìm trong 27 phân hệ</label>
+<input class="search" id="moduleMapSearch" placeholder="Nhập tên lĩnh vực, mã HM-MT hoặc chủ đề..." aria-label="Tìm trong 27 phân hệ">
+<div id="moduleMapGrid" class="module-mosaic" aria-live="polite"><div class="empty">Đang nạp bản đồ 27 phân hệ…</div></div>
+<div class="module-footnote">Lưu ý: Các chặng đời là cách tổ chức nội dung để dễ tìm, không phải dự đoán số phận hay khẳng định mọi người đều trải qua cùng một lộ trình. Phần luận giải chỉ được mở khi có phương pháp, nguồn và giới hạn diễn giải minh bạch.</div>
 </section>
 <section id="calligraphy" class="screen">
 <p id="status-calligraphy" class="screen-status" data-status-for="calligraphy" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
