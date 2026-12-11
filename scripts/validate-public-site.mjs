@@ -57,7 +57,7 @@ assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b/iu, 'publ
 assert.ok(landing.includes('/design-review/'));
 assert.ok(landing.includes('Giao diện Minh Triết'), 'landing page must link to the unified public interface direction.');
 assert.doesNotMatch(landing, /Phòng xem phương án thiết kế A · B · C|<option value="fr">Français<\/option>/u, 'public landing must not expose internal A/B/C review labels or an unsupported French language option.');
-assert.doesNotMatch(app, /Phòng xem phương án thiết kế A · B · C|QUICK TRANSLATE|<button type="button" data-target-lang="fr">/u, 'main app navigation must not expose internal design-review labels or unsupported language shortcuts.');
+assert.doesNotMatch(app, /Phòng xem phương án thiết kế A · B · C|QUICK TRANSLATE|<button type="button" data-target-lang="fr">|<option value="fr">Français<\/option>/u, 'main app navigation must not expose internal design-review labels or unsupported language shortcuts.');
 assert.ok(design.includes('Giao diện Minh Triết Phương Đông') && design.includes('Thiết kế theo nội dung'), 'design page must present one unified interface direction.');
 assert.ok(appCss.includes('Final typography system') && landingCss.includes('Final public typography system'), 'app and public landing must include the final unified typography rules.');
 assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
