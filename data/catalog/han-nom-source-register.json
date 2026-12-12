@@ -558,6 +558,67 @@
         "được phép tái phân phối ảnh hoặc toàn văn"
       ],
       "rights": "Tra cứu bản số hóa; quyền tải, OCR, trích chép và tái phân phối cần kiểm tra theo điều khoản tài nguyên."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-GONG-1040",
+      "name": "Thư viện Quốc gia — Tạp Tiếu công văn yếu tập 雜醮公文要集, R.1040",
+      "type": "digitized_catalogue_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieahdpl&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "Mã số hóa nlvnpf-1342; mã kho R.1040; 73 trang; bản khắc in",
+        "Tóm tắt thư mục ghi 503 bài mẫu thuộc các thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ để cúng Thần, Phật, cầu an, giải ác mộng, trừ bệnh, cúng Thần Nông"
+      ],
+      "does_not_prove": [
+        "503 bài đều là sớ",
+        "503 bài là danh mục đầy đủ mọi sớ ở Việt Nam",
+        "bản này đồng nhất với R.1758"
+      ],
+      "rights": "Tra cứu metadata; kiểm tra quyền từng ảnh và văn bản trước khi trích chép/tái phân phối."
+    },
+    {
+      "id": "SRC-NLV-TAU-SO-CUNG-VAN-3233",
+      "name": "Viện Nghiên cứu Hán Nôm — Tấu Sớ Cúng Văn 奏疏供文, mục 3233",
+      "type": "institutional_catalogue",
+      "url": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=7428",
+      "supports": [
+        "1 bản viết, 180 trang, 22 x 14 cm, có mục lục và chữ Nôm",
+        "Tóm tắt: tấu, sớ, văn cúng, kinh, hịch, sắc, biểu; cầu an, trừ ôn dịch, gọi oan hồn, cúng thần đất"
+      ],
+      "does_not_prove": [
+        "180 trang là 180 sớ",
+        "đã có bản scan công khai"
+      ],
+      "rights": "Viện ghi nhận thư mục; hồ sơ trả lời độc giả cho biết chưa đưa scan lên web, cần liên hệ thư viện để xem bản gốc."
+    },
+    {
+      "id": "SRC-CHUNOM-TAM-GIAO-SO-VAN-HOP-LUC",
+      "name": "Thư viện số Hán Nôm Chunom.net — Tam giáo sớ văn hợp lục, hai quyển",
+      "type": "digitized_catalogue_and_image_reference",
+      "url": "https://chunom.net/Thu-vien-so-Han-Nom/cat=953",
+      "supports": [
+        "Tam giáo sớ văn hợp lục 三教疏文合錄 q.thượng và q.hạ, Ngọc Sơn từ, Hà Thành, năm 1935",
+        "Q.thượng 48 ảnh, q.hạ 55 ảnh; mô tả các bài văn dùng trong nghi lễ và tiết lễ của Nho, Phật, Đạo"
+      ],
+      "does_not_prove": [
+        "mọi bài trong sách đều là sớ",
+        "một hệ thống nghi lễ đồng nhất của ba tôn giáo"
+      ],
+      "rights": "Tra cứu ảnh và metadata; quyền tái sử dụng cần kiểm tra."
+    },
+    {
+      "id": "SRC-HANNOM-DANG-HOANG-TRUNG-VAN-SAO",
+      "name": "Viện Nghiên cứu Hán Nôm — Đặng Hoàng Trung văn sao, mục 952",
+      "type": "institutional_catalogue",
+      "url": "https://hannom.vass.gov.vn/?cid=61496&pageid=46955&sachid=1702",
+      "supports": [
+        "2 bản in, 1 bản viết, 1 mục lục; VHv.834/1-4, VHv.250/1-4 và A.1145/1-2",
+        "266 bài văn chia 4 quyển; quyển 1 có thiếp, biển, điệp, sớ, văn tế; quyển 2 hành trạng, chúc mừng, phúng viếng; quyển 3 tán, bạt, yết báo, thư, ký, tựa; quyển 4 giải, câu đối"
+      ],
+      "does_not_prove": [
+        "266 bài đều là sớ",
+        "mọi bản đã có scan trực tuyến"
+      ],
+      "rights": "Tra cứu thư mục; Viện ghi rõ một số bản chưa được đưa scan lên web."
     }
   ],
   "unresolved": [
