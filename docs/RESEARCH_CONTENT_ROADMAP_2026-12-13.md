@@ -363,3 +363,15 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 - Đã thêm dịch vụ Hán văn–Hán Nôm (phiên chép, âm Hán-Việt, Pinyin khi có căn cứ, bộ thủ, dị thể, dịch nghĩa, chú giải) ở mức 500.000–2.500.000đ tùy phạm vi.
 - Đã chốt Khoa nghi–sớ sách ở mức 500.000–2.500.000đ tùy số trang, truyền bản, quyền sử dụng và hiệu đính.
 - Số hóa tư liệu thuần túy vẫn báo giá theo khối lượng sau khi xác định quyền cung cấp và đầu ra.
+
+
+### 18.9 Mở rộng Hán Nôm và kiểm soát giấy phép
+- Giữ riêng từ điển Hán-Việt và từ điển Hán Nôm. Từ điển Hán Nôm có 66 mục từ biên soạn theo bản chứng Truyện Kiều bản Kinh Tự Đức 1870 (Wikisource, CC BY-SA 4.0).
+- Bổ sung bảng tra nhập liệu Rime-Hannom từ dữ liệu CC BY 4.0: 45.717 dòng gốc; loại 8 dòng dùng vùng Private Use và 101 dòng trùng chính xác khi hiển thị, còn 45.608 mục tra cứu. Mã Telex là mã nhập liệu, không phải Pinyin, âm Hán-Việt hay nghĩa tiếng Việt đã hiệu đính.
+- Đã lưu file giấy phép gốc, thông tin ghi công Huang Junxin/Dĩ Thành và HannomPS (Keepout2010, 学习之云). Không sao chép dữ liệu Nôm Foundation vì điều khoản của họ yêu cầu văn bản cho phép đối với sử dụng thương mại; chỉ dùng làm nguồn tham khảo.
+- Bảng tra Rime tải theo yêu cầu để giữ trang nhẹ trên điện thoại; có tìm theo chữ, mã nhập và ghi chú gốc.
+
+### 18.10 Thư pháp và thư mục Điền Anh Chương
+- Thư viện bảo tàng có 26 hồ sơ ứng viên, phân biệt Chân/Khải, Hành, Thảo, Lệ, Triện và tác phẩm hỗn hợp. Ảnh chỉ được tải khi The Met API xác nhận `isPublicDomain=true`; bản thác được ghi rõ là bản thác, không nhầm với thủ bút.
+- Bổ sung thư mục giáo trình Điền Anh Chương theo ISBN, không sao chép scan/trang sách. Hành thư được tách riêng khỏi Thảo thư để tránh phân loại sai.
+- Browser QA mới kiểm tra đủ 26 hồ sơ, bộ lọc 6 nhóm, ít nhất một ảnh public domain, và tra cứu Rime theo mã Telex.
