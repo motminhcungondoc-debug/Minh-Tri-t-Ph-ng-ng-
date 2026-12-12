@@ -485,6 +485,56 @@
         "SRC-PHATTUVN-RITUAL-2009-003"
       ],
       "note": "Chưa tìm thấy bản văn độc lập có nhan đề chính xác Sớ Di quan trong các nguồn đã đối chiếu. Pháp Sự Khoa Nghi có Nghi Di Kim quan; nghiên cứu khác có các nghi Khiển điện/Di quan/Phát hành, nhưng không được đồng nhất các nghi lễ này với một bản sớ."
+    },
+    {
+      "id": "RIT-EV-020",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮攻文要集",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ hỗn hợp; cần phân loại theo từng văn bản",
+      "witness": "Thư viện Quốc gia, R.1758 / nlvnpf-0448, 71 trang",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "note": "Nhan đề Hán trong metadata ghi 攻文; chưa tự sửa thành 公文. Mục lục nêu nhiều thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ."
+    },
+    {
+      "id": "RIT-EV-021",
+      "title": "Nghênh sư sớ 迎師疏; Thánh tăng sớ 聖僧疏",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Văn thư nghi lễ trong Tạp Tiếu công văn yếu tập",
+      "witness": "Mục lục Thư viện Quốc gia R.1758",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ]
+    },
+    {
+      "id": "RIT-EV-022",
+      "title": "Khải phù sứ tổng trạng 啟符使總狀; Sám tạ Thành Hoàng điệp 懺謝城隍牒; Hoàng tuyền cáo 黄泉告",
+      "han_title": null,
+      "kind": "trạng/điệp/cáo",
+      "tradition": "Văn thư nghi lễ trong Tạp Tiếu công văn yếu tập",
+      "witness": "Mục lục Thư viện Quốc gia R.1758",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ]
+    },
+    {
+      "id": "RIT-EV-023",
+      "title": "Cúng Phật khoa — bản số hóa tnvnpf-134",
+      "han_title": "供佛科",
+      "kind": "thủ bản khoa nghi",
+      "tradition": "Phật giáo",
+      "witness": "Digitizing Việt Nam, 193 trang; thiếu trang 2, 4, 67; shelfmark tnvnpf-134",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-DVN-CUNG-PHAT-KHOA-001"
+      ],
+      "note": "Cùng mô tả các khoa Phát tấu, Phát đại quan đan, Tiếp linh và Triệu linh; phải giữ phần khuyết trang trong hồ sơ."
     }
   ],
   "source_statistics": {
@@ -498,7 +548,7 @@
       "trang": 10,
       "van_khac": 6
     },
-    "so_register_current_count": 160,
-    "so_register_note": "Sổ tra cứu tổng hợp nhiều mức chứng cứ; không phải số bản văn đã nghiệm thu."
+    "so_register_current_count": 162,
+    "so_register_note": "Sổ tra cứu tổng hợp nhiều mức chứng cứ; không phải số bản văn đã nghiệm thu. Danh mục 23 sớ của Sớ Điệp Công Văn là một nguồn riêng; Tạp Tiếu công văn yếu tập là một nguồn khác."
   }
 }
