@@ -1,3 +1,4 @@
+@import url('./typography.css');
 /* Minh Triet ritual library — compact reader UI */
 :root{
   --ritual-ink:#202c26;--ritual-muted:#6c756d;--ritual-paper:#f7f6f0;
