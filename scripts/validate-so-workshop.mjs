@@ -14,6 +14,16 @@ assert.match(html, /profiles:read\(profileKey,\[\]\)/, 'JSON backup must include
 assert.match(html, /function refreshProfiles\(\)/, 'Profile list must be refreshable');
 assert.match(html, /function applyProfile\(\)/, 'Saved profile must populate the form');
 assert.match(html, /function deleteProfile\(\)/, 'Profiles must be deletable by the user');
+assert.match(html, /id="soContent"/, 'The main lòng sớ content field must be visible and editable');
+assert.match(html, /function makeSowPages\(d,layer\)/, 'Sớ must be laid out as separate semantic pages');
+for (const size of ['A0', 'A1', 'A2', 'A3', 'A4', 'A5']) {
+  assert.match(html, new RegExp('<option(?: selected)?>' + size + '<\\/option>'), 'Paper size ' + size + ' must be selectable');
+}
+assert.match(html, /@page A0\\{size:A0 portrait/, 'A0 print page size must be defined');
+assert.match(html, /@page A5\\{size:A5 portrait/, 'A5 print page size must be defined');
+assert.match(html, /soContent:"content"/, 'Saved drafts must restore lòng sớ content');
+assert.match(html, /#soPrintStack,#soPrintStack \\*\\{visibility:visible!important\\}/, 'The print stack must be visible in print mode');
+assert.doesNotMatch(html, /kỳ siêu/i, 'The sớ catalogue must use cầu siêu terminology');
 
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)]
   .map(match => match[1]).filter(source => source.trim());
