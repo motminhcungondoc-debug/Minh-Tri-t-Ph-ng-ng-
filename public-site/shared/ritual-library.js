@@ -57,6 +57,10 @@
   if(mapTitle)mapTitle.textContent='Chọn nhóm nội dung';
   const mapLead=document.querySelector('.atlas-map-head p');
   if(mapLead)mapLead.textContent='Chọn nhóm để xem các khoa và hồ sơ bên trong.';
+  const top=document.querySelector('.atlas-top');
+  if(top&&!top.querySelector('[data-ritual-sources]')){
+    const link=document.createElement('a');link.href='/research/ritual-sources.html';link.textContent='Nguồn đối chiếu';link.dataset.ritualSources='true';top.insertBefore(link,top.querySelector('.so-launch')||null);
+  }
   const searchLabel=document.querySelector('.atlas-search-box label');
   if(searchLabel)searchLabel.textContent='Tìm nhanh trong thư viện';
   const searchInput=document.getElementById('atlasSearchInput');
