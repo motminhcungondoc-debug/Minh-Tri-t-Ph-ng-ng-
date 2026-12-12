@@ -2,19 +2,164 @@
   "schema_version": "1.0.0",
   "status": "initial_research_index_not_full_text",
   "collections": [
-    {"id":"RIT-THUY-LUC-001","title":"Thủy Lục Chư Khoa","han_title":"水陸諸科","aliases":["Thủy lục toàn tập"],"tradition":"Phật giáo nghi lễ; cần ghi rõ truyền bản và hệ phái","source_status":"VERIFIED_CATALOGUE","evidence":["National Library of Vietnam Hán-Nôm catalogue lists 水陸諸科 and 水陸全集 in multiple volumes","Vietnamese Hán-Nôm research article describes a six-volume, 36-khoa witness; this description must be checked against each catalogue witness"],"notes":"Không mặc định mọi bản mang tên này có cùng 6 quyển/36 khoa. Đối chiếu từng bản, số quyển, ký hiệu lưu trữ, niên đại và trang."},
-    {"id":"RIT-TAP-TIEU-001","title":"Tạp Tiếu Chư Khoa","han_title":"雜醮諸科","tradition":"Nghi lễ Đạo giáo/dân gian; cần xác minh từng truyền bản","source_status":"VERIFIED_CATALOGUE","evidence":["National Library of Vietnam Hán-Nôm catalogue lists volumes 01–05 and additional witnesses"],"notes":"Không đồng nhất Tạp Tiếu với khoa nghi Phật giáo Thủy Lục; cần phân loại theo văn bản và nội dung từng bản."},
-    {"id":"RIT-TAP-TIEU-002","title":"Tạp Tiếu Công Văn Yếu Tập","han_title":"雜醮公文要集","tradition":"Nghi lễ; phân loại sau khi xem bản scan","source_status":"VERIFIED_CATALOGUE","notes":"Có mục lục thư viện; chưa xác nhận quan hệ văn bản với Tạp Tiếu Chư Khoa."},
-    {"id":"RIT-THIEN-MON-001","title":"Thiền Môn Nhật Tụng","tradition":"Phật giáo Việt Nam","source_status":"UNVERIFIED_LEAD","notes":"Tên bộ cần xác minh theo ấn bản, chùa/hệ phái, năm in và nội dung; không gộp các bản tụng khác nhau."},
-    {"id":"RIT-SAT-THO-001","title":"Sát Thổ Tổng Hợp Chư Khoa","tradition":"Nghi lễ dân gian/Đạo giáo tùy truyền bản","source_status":"UNVERIFIED_LEAD","notes":"Giữ như đầu mối nghiên cứu từ blueprint trước; chưa xác minh được bản thư mục cụ thể."},
-    {"id":"RIT-TU-PHU-001","title":"Tứ Phủ – hệ thống văn bản nghi lễ","tradition":"Tín ngưỡng thờ Mẫu","source_status":"SECONDARY_REFERENCE","notes":"Không gộp các bản văn chầu, bản hội, vùng miền hoặc nghi thức thực hành khác nhau."},
-    {"id":"RIT-TRAN-TRIEU-001","title":"Trần Triều – văn bản nghi lễ","tradition":"Tín ngưỡng thờ Đức Thánh Trần","source_status":"VERIFIED_CATALOGUE","evidence":["National Library of Vietnam catalogue lists Trần triều hiển thánh chính kinh sơ biên, tập yếu and tán văn"],"notes":"Các văn bản thư mục là đầu mối riêng, chưa đồng nghĩa có một bộ nghi thức thống nhất."},
-    {"id":"RIT-SO-001","title":"Chư Gia Sớ Văn Toàn Tập","tradition":"Sớ văn và nghi lễ","source_status":"UNVERIFIED_LEAD","notes":"Cần kiểm kê tên dị bản, người biên tập, số quyển và quyền sử dụng."},
-    {"id":"RIT-GIA-LE-001","title":"Thọ Mai Gia Lễ","tradition":"Gia lễ Việt Nam","source_status":"UNVERIFIED_LEAD","notes":"Cần đối chiếu ấn bản, tác giả/biên soạn và dị bản; phân biệt mô tả lịch sử với tư vấn pháp lý/y tế hiện đại."},
-    {"id":"RIT-NGOC-HAP-001","title":"Ngọc Hạp Thông Thư","tradition":"Lịch pháp và thuật số truyền thống","source_status":"UNVERIFIED_LEAD","notes":"Cần xác minh bản cụ thể, bảng ngày giờ và quy tắc dị bản."},
-    {"id":"RIT-HIEP-KY-001","title":"Hiệp Kỷ Biện Phương Thư","tradition":"Lịch pháp phương vị truyền thống","source_status":"UNVERIFIED_LEAD","notes":"Cần xác minh văn bản, bản dịch, bảng dữ liệu và quy tắc tính."},
-    {"id":"RIT-MONG-SON-001","title":"Mông Sơn","tradition":"Nghi lễ Phật giáo; nhiều truyền thống và biến thể","source_status":"SECONDARY_REFERENCE","notes":"Nhóm chuyên sâu/đại đàn, báo giá riêng; chỉ biên soạn theo nguồn được kiểm chứng."},
-    {"id":"RIT-DU-GIA-001","title":"Du Già","tradition":"Nghi lễ Phật giáo Mật giáo/ứng phó tùy văn bản","source_status":"UNVERIFIED_LEAD","notes":"Cần xác định chính xác tên khoa, truyền thống, văn bản và phạm vi thực hành."},
-    {"id":"RIT-GIAI-OAN-001","title":"Dẫn đàn giải oan kết","tradition":"Nghi lễ; cần xác minh theo truyền bản","source_status":"UNVERIFIED_LEAD","notes":"Nhóm chuyên sâu/đại đàn, báo giá riêng; chưa tự tạo văn bản hoặc trình tự khi chưa có nguồn."}
+    {
+      "id": "RIT-THUY-LUC-001",
+      "title": "Thủy Lục Chư Khoa",
+      "han_title": "水陸諸科",
+      "aliases": [
+        "Thủy lục toàn tập"
+      ],
+      "tradition": "Phật giáo nghi lễ; cần ghi rõ truyền bản và hệ phái",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "National Library of Vietnam Hán-Nôm catalogue lists 水陸諸科 and 水陸全集 in multiple volumes",
+        "Vietnamese Hán-Nôm research article describes a six-volume, 36-khoa witness; this description must be checked against each catalogue witness"
+      ],
+      "notes": "Không mặc định mọi bản mang tên này có cùng 6 quyển/36 khoa. Đối chiếu từng bản, số quyển, ký hiệu lưu trữ, niên đại và trang."
+    },
+    {
+      "id": "RIT-TAP-TIEU-001",
+      "title": "Tạp Tiếu Chư Khoa",
+      "han_title": "雜醮諸科",
+      "tradition": "Nghi lễ Đạo giáo/dân gian; cần xác minh từng truyền bản",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "National Library of Vietnam Hán-Nôm catalogue lists volumes 01–05 and additional witnesses"
+      ],
+      "notes": "Không đồng nhất Tạp Tiếu với khoa nghi Phật giáo Thủy Lục; cần phân loại theo văn bản và nội dung từng bản."
+    },
+    {
+      "id": "RIT-TAP-TIEU-002",
+      "title": "Tạp Tiếu Công Văn Yếu Tập",
+      "han_title": "雜醮公文要集",
+      "tradition": "Nghi lễ; phân loại sau khi xem bản scan",
+      "source_status": "VERIFIED_CATALOGUE",
+      "notes": "Có mục lục thư viện; chưa xác nhận quan hệ văn bản với Tạp Tiếu Chư Khoa."
+    },
+    {
+      "id": "RIT-THIEN-MON-001",
+      "title": "Thiền Môn Nhật Tụng",
+      "tradition": "Phật giáo Việt Nam",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Tên bộ cần xác minh theo ấn bản, chùa/hệ phái, năm in và nội dung; không gộp các bản tụng khác nhau."
+    },
+    {
+      "id": "RIT-SAT-THO-001",
+      "title": "Sát Thổ Tổng Hợp Chư Khoa",
+      "tradition": "Nghi lễ dân gian/Đạo giáo tùy truyền bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Giữ như đầu mối nghiên cứu từ blueprint trước; chưa xác minh được bản thư mục cụ thể."
+    },
+    {
+      "id": "RIT-TU-PHU-001",
+      "title": "Tứ Phủ – hệ thống văn bản nghi lễ",
+      "tradition": "Tín ngưỡng thờ Mẫu",
+      "source_status": "SECONDARY_REFERENCE",
+      "notes": "Không gộp các bản văn chầu, bản hội, vùng miền hoặc nghi thức thực hành khác nhau."
+    },
+    {
+      "id": "RIT-TRAN-TRIEU-001",
+      "title": "Trần Triều – văn bản nghi lễ",
+      "tradition": "Tín ngưỡng thờ Đức Thánh Trần",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "National Library of Vietnam catalogue lists Trần triều hiển thánh chính kinh sơ biên, tập yếu and tán văn"
+      ],
+      "notes": "Các văn bản thư mục là đầu mối riêng, chưa đồng nghĩa có một bộ nghi thức thống nhất."
+    },
+    {
+      "id": "RIT-SO-001",
+      "title": "Chư Gia Sớ Văn Toàn Tập",
+      "tradition": "Sớ văn và nghi lễ",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần kiểm kê tên dị bản, người biên tập, số quyển và quyền sử dụng."
+    },
+    {
+      "id": "RIT-GIA-LE-001",
+      "title": "Thọ Mai Gia Lễ",
+      "tradition": "Gia lễ Việt Nam",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần đối chiếu ấn bản, tác giả/biên soạn và dị bản; phân biệt mô tả lịch sử với tư vấn pháp lý/y tế hiện đại."
+    },
+    {
+      "id": "RIT-NGOC-HAP-001",
+      "title": "Ngọc Hạp Thông Thư",
+      "tradition": "Lịch pháp và thuật số truyền thống",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần xác minh bản cụ thể, bảng ngày giờ và quy tắc dị bản."
+    },
+    {
+      "id": "RIT-HIEP-KY-001",
+      "title": "Hiệp Kỷ Biện Phương Thư",
+      "tradition": "Lịch pháp phương vị truyền thống",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần xác minh văn bản, bản dịch, bảng dữ liệu và quy tắc tính."
+    },
+    {
+      "id": "RIT-MONG-SON-001",
+      "title": "Mông Sơn",
+      "tradition": "Nghi lễ Phật giáo; nhiều truyền thống và biến thể",
+      "source_status": "SECONDARY_REFERENCE",
+      "notes": "Nhóm chuyên sâu/đại đàn, báo giá riêng; chỉ biên soạn theo nguồn được kiểm chứng."
+    },
+    {
+      "id": "RIT-DU-GIA-001",
+      "title": "Du Già",
+      "tradition": "Nghi lễ Phật giáo Mật giáo/ứng phó tùy văn bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần xác định chính xác tên khoa, truyền thống, văn bản và phạm vi thực hành."
+    },
+    {
+      "id": "RIT-GIAI-OAN-001",
+      "title": "Dẫn đàn giải oan kết",
+      "tradition": "Nghi lễ; cần xác minh theo truyền bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Nhóm chuyên sâu/đại đàn, báo giá riêng; chưa tự tạo văn bản hoặc trình tự khi chưa có nguồn."
+    },
+    {
+      "id": "RIT-CAO-LINH-TPTHN-001",
+      "title": "Trung Phong Tam Thời Hệ Niệm – tư liệu Chùa Cao Linh",
+      "han_title": "中峰三時繫念",
+      "tradition": "Phật giáo Tịnh Độ; hồ sơ thực hành/tư liệu Chùa Cao Linh, cần đối chiếu bản nghi dùng tại chùa",
+      "source_status": "PRIMARY_VIDEO_REFERENCE",
+      "evidence": [
+        "Chùa Cao Linh (Tịnh Tông Học Hội Việt Nam), video Thời 1, đăng 2019-08-28: https://www.youtube.com/watch?v=FvZRkv9nj60",
+        "Pháp Thí Hội ghi nhận hai bản lưu hành: Trung Phong Tam Thời Hệ Niệm Pháp Sự và Trung Phong Tam Thời Hệ Niệm Phật Sự Phạm Nghi: https://blog.phapthihoi.org/tu-dien-phat-giao/trung-phong-tam-thoi-he-niem/",
+        "Tịnh Tông ghi chú một nghi thức Cúng Ngọ riêng trước pháp sự: https://ph.tinhtong.vn/Home/TrungPhongTamThoiHeNiemPhapSuToanTapGiangKy?d=TrungPhongTamThoiHeNiemPhapSuToanTapGiangKy_20.html"
+      ],
+      "notes": "Đã có nguồn video Chùa Cao Linh cho Thời 1, chưa xác nhận đầy đủ cả ba thời, toàn bộ khoa nghi và bản chữ dùng tại chùa. Không chép lời/nghi văn từ video khi chưa xác minh quyền; lưu metadata, liên kết và ghi chú đối chiếu."
+    },
+    {
+      "id": "RIT-TPTHN-001",
+      "title": "Trung Phong Tam Thời Hệ Niệm Pháp Sự",
+      "han_title": "中峰三時繫念法事",
+      "tradition": "Phật giáo Tịnh Độ; pháp sự hệ niệm ba thời",
+      "source_status": "SECONDARY_REFERENCE",
+      "evidence": [
+        "Pháp Thí Hội: https://blog.phapthihoi.org/tu-dien-phat-giao/trung-phong-tam-thoi-he-niem/",
+        "Tịnh Tông – Trung Phong Tam Thời Hệ Niệm Pháp Sự Toàn Tập: https://ph.tinhtong.vn/Home/TrungPhongTamThoiHeNiemPhapSuToanTapGiangKy",
+        "Thư Viện Hoa Sen – bản giảng ký hai quyển, ghi chủ giảng Thích Tịnh Không, chuyển ngữ Bửu Quang Tự đệ tử Như Hòa: https://www.thuvienhoasen.org/p27a40525/7/trung-phong-tam-thoi-he-niem-phap-su-toan-tap-giang-ky-tron-bo-hai-quyen"
+      ],
+      "notes": "Phải tách bản Pháp Sự (thường lấy kinh A Di Đà) và bản Phật Sự Phạm Nghi (có cấu trúc tụng kinh Vô Lượng Thọ/Quán Vô Lượng Thọ và các nghi thức xen giữa). Không nhập thành một bản pha trộn."
+    },
+    {
+      "id": "RIT-CUNG-NGO-BAC-001",
+      "title": "Khoa cúng Phật – Cúng Ngọ miền Bắc",
+      "tradition": "Phật giáo Việt Nam miền Bắc; nghi thức tự viện và Ban Nghi lễ",
+      "source_status": "SECONDARY_PRACTICE_REFERENCE",
+      "evidence": [
+        "Giác Ngộ/Báo Mới: lễ cúng Ngọ và dâng Lục cúng theo nghi lễ Phật giáo miền Bắc tại Vesak 2025: https://baomoi.com/le-cung-ngo-va-dang-luc-cung-cau-sieu-chu-anh-hung-liet-si-theo-nghi-le-phat-giao-mien-bac-c52170518.epi",
+        "PDF Nghi Thức Cúng Ngọ (Việt văn), nguồn Quan Âm Nam Hải: https://quanamnamhai.org/wp-content/uploads/2016/10/Nghi-Th%E1%BB%A9c-C%C3%BAng-Ng%E1%BB%8D-Vi%E1%BB%87t-V%C4%83n.pdf"
+      ],
+      "notes": "Nguồn báo chí xác nhận thực hành miền Bắc gồm phổ cúng dường Tam Bảo, chúc thực tiến cúng và dâng Lục cúng; PDF Việt văn là một bản tham khảo riêng, chưa có căn cứ xác nhận đó là bản miền Bắc. Cần tìm bản nghi của tự viện/kinh sư miền Bắc để đối chiếu."
+    },
+    {
+      "id": "RIT-UY-NGHI-TIEN-MON-001",
+      "title": "Uy nghi Thiền môn – bản dịch/biên dịch do thầy Tiến ở Hà Đông",
+      "tradition": "Phật giáo Thiền môn; đầu mối theo chỉ dẫn chủ dự án",
+      "source_status": "OWNER_LEAD_NEEDS_IDENTIFICATION",
+      "evidence": [],
+      "notes": "Chưa xác minh được nhân thân/tên pháp danh, nhan đề sách, nhà xuất bản hoặc liên kết của vị thầy Tiến ở Hà Đông. Không gán nhầm với sách Oai Nghi của Thích Đạt Ma Khế Định hoặc sách Thiền môn khác. Cần ảnh bìa/trang tên sách hoặc tên đầy đủ để định danh chính xác."
+    }
   ]
 }
