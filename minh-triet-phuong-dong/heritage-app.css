@@ -696,3 +696,5 @@ h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
   #home.hero .social-links{display:grid;grid-template-columns:1fr;gap:8px}
   #home.hero .social-links a{justify-content:center}
 }
+
+.service-price{display:inline-block;margin:2px 0 10px;padding:5px 10px;background:#eee6d8;color:#795d35;border:1px solid #d9c8a8;font-weight:800;font-size:12px;letter-spacing:.01em;border-radius:2px}
