@@ -20,7 +20,9 @@ export function normalizeVietnameseName(value) {
     .replace(/Đ/g, 'D')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^A-Z]/g, '');
+    .replace(/[^A-Z ]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 function pythagoreanValue(letter) {
@@ -62,7 +64,7 @@ export function calculateDateNumbers(isoDate, targetYear = new Date().getFullYea
 export function calculateNameNumbers(fullName) {
   const normalizedName = normalizeVietnameseName(fullName);
   if (!normalizedName) throw new TypeError('name must contain at least one letter');
-  const letterValues = [...normalizedName].map(letter => ({ letter, value: pythagoreanValue(letter), vowel: VOWELS.has(letter) }));
+  const letterValues = [...normalizedName.replace(/\s/g, '')].map(letter => ({ letter, value: pythagoreanValue(letter), vowel: VOWELS.has(letter) }));
   const expressionRaw = letterValues.reduce((sum, item) => sum + item.value, 0);
   const soulUrgeRaw = letterValues.filter(item => item.vowel).reduce((sum, item) => sum + item.value, 0);
   const personalityRaw = letterValues.filter(item => !item.vowel).reduce((sum, item) => sum + item.value, 0);
