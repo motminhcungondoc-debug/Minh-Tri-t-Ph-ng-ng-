@@ -1,3 +1,4 @@
+@import url('/shared/typography.css');
 500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 /* Minh Triet Heritage Library visual system — additive overrides */
 :root{
@@ -126,8 +127,8 @@ button,input,select,textarea{font-family:var(--mt-font-ui),Arial,sans-serif}
 @media(max-width:760px){h1{font-size:clamp(30px,8vw,42px)}h2{font-size:clamp(22px,5.8vw,30px)}h3{font-size:clamp(17px,4.6vw,21px)}}
 
 /* Stable local/system typography for Vietnamese, Han-Nom, Chinese and Japanese. */
-@font-face{font-family:"HM HanNom A";src:url("/preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
-@font-face{font-family:"HM HanNom B";src:url("/preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+@font-face{font-family:"HM HanNom A";src:url("/preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+4EBA,U+4F5B,U+5730,U+5929,U+5C71,U+5FC3,U+660E,U+6C34,U+7384,U+7D93,U+9053,U+9EC0,U+2029B,U+204E8,U+215CB,U+215F6,U+25A9D}
+@font-face{font-family:"HM HanNom B";src:url("/preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+4EBA,U+4F5B,U+5730,U+5929,U+5C71,U+5FC3,U+660E,U+6C34,U+7384,U+7D93,U+9053,U+9EC0,U+2029B,U+204E8,U+215CB,U+215F6,U+25A9D}
 :root{--mt-font-ui:Arial,"Segoe UI",Tahoma,sans-serif;--mt-font-han:"Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho",SimSun,"HM HanNom A","HM HanNom B",serif}
 html{font-synthesis:none;text-rendering:optimizeLegibility}
 body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
