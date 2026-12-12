@@ -98,7 +98,7 @@ Mỗi chuyên đề cần có các phần sau, tùy lĩnh vực có thể bổ s
 - Mỗi đợt đều có commit/PR, checklist, test thật và báo cáo phần còn thiếu; không coi việc tạo khung trang là hoàn thành nội dung.
 
 ## 6. Những khoảng trống đã xác nhận
-- Từ điển hiện có 12 mục Hán và 5 mục Nôm mẫu; chưa đủ quy mô để gọi là từ điển hoàn chỉnh.
+- Kiểm toán ban đầu trước ngày 13/12 ghi nhận 12 mục Hán và 5 mục Nôm. Bản cập nhật hiện có 9.897 mục Thiều Chửu + 1.012 bản ghi Unihan cho Hán–Việt, 43 quan hệ chữ khởi đầu và 66 mục Nôm có bản chứng; vẫn chưa đủ để gọi là từ điển toàn diện.
 - Bộ Chân/Thảo/Lệ/Triện hiện chưa có đầy đủ ảnh bút tích được xác minh theo từng mục; font fallback không thay thế được tư liệu thư pháp.
 - Các trang chuyên đề mới có khung và nội dung mở đầu; cần biên soạn chuyên khảo, đối chiếu nguồn và hiệu đính.
 - Chưa có căn cứ định danh “Điển Anh Chương”.
@@ -273,7 +273,7 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 - Dữ liệu: 9.897 mục chữ trong bản số hóa `Hán Việt Tự Điển` Thiều Chửu, cộng 1.012 bản ghi thuộc tính chữ từ Unihan UCD 18.0.0.
 - Mỗi mục hiển thị âm Hán-Việt, Pinyin khi có dữ liệu, bộ thủ, tổng nét, nghĩa, mã Unicode, dị thể nếu đã có dữ liệu; nguồn và ngôn ngữ nghĩa được ghi rõ.
 - Dữ liệu số hóa Thiều Chửu lấy từ catusf/tudien (CC0-1.0); nguyên tác 1942 là tác phẩm thuộc phạm vi công cộng. Unihan được dẫn theo Unicode Consortium.
-- Giới hạn hiện tại: trường dị thể chưa được phủ đầy đủ cho toàn bộ mục; 1.012 bản ghi Unihan có bộ thủ/số nét, còn các mục Thiều Chửu khác chủ yếu cung cấp âm đọc và nghĩa.
+- Dị thể: đã tích hợp 43 ví dụ giản-phồn, đa nghĩa và dị thể hình thể từ bảng Unihan khởi đầu; chưa phủ toàn bộ mục và không tự động thay chữ. 1.012 bản ghi Unihan có bộ thủ/số nét; các mục Thiều Chửu khác chủ yếu cung cấp âm đọc và nghĩa.
 
 ### 16.2 Từ điển Hán Nôm riêng
 - Trang: `public-site/research/tu-dien-han-nom.html`.
