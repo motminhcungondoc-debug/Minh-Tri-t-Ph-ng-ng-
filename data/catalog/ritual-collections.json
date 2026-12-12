@@ -242,6 +242,17 @@
         "Ấn phẩm 3 tập, soạn dịch giả HT. Thích Huyền Quang, Chùa Quang Thiện, California, ấn hành 2002; bản PDF mục lục số hóa liệt kê các nghi lễ và phần văn sớ/thiếp/điệp."
       ],
       "notes": "Tập I có nghi lễ lễ tiết; Tập II có nghi giáo phẩm, gồm Nghi Di Kim quan; Tập III có nghi tang lễ và văn sớ cúng Vu Lan, kỳ siêu, cải táng, cầu an. Nghi Di Kim quan không đồng nghĩa có một Sớ Di quan."
+    },
+    {
+      "id": "RIT-SO-DI-QUAN-001",
+      "title": "Sớ Di quan",
+      "tradition": "Văn thư tang lễ; cần định danh bản văn",
+      "source_status": "UNVERIFIED_LEAD",
+      "evidence": [
+        "Đã đối chiếu mục lục Pháp Sự Khoa Nghi: có Nghi Di Kim quan ở Tập II, không phải tên sớ.",
+        "Nguồn nghiên cứu tang lễ có nhắc Khiển điện/Di quan/Phát hành như các nghi thức chuyển linh cữu; chưa chứng minh có văn bản sớ riêng mang nhan đề Sớ Di quan."
+      ],
+      "notes": "Giữ là đầu mối tìm kiếm, không tạo bản văn giả hoặc đồng nhất với Nghi Di Kim quan."
     }
   ]
 }
