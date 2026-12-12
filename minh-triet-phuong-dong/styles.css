@@ -440,3 +440,20 @@ html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothin
 body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
 h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
 .han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.han-nom,.han-nom-text,.han-text,.nom-text{font-family:var(--mt-font-han)!important}
+
+/* Compact grouped navigation and new paid-learning/live entry points — feature branch */
+.mt-sidebar{width:240px;padding:15px 12px 12px}
+.topbar{margin-left:240px}
+#app,body>footer{margin-left:240px}
+.mt-sidebar-kicker{padding:12px 9px 7px}
+.mt-sidebar nav{gap:5px}
+.mt-sidebar nav a{min-height:35px;padding:6px 8px;font-size:11px}
+.mt-nav-group{border:1px solid #b99b6238;background:#ffffff08;margin:3px 0}
+.mt-nav-group summary{list-style:none;cursor:pointer;padding:10px 9px;color:#e3c98f;font-size:9px;font-weight:800;letter-spacing:.13em}
+.mt-nav-group summary::-webkit-details-marker{display:none}
+.mt-nav-group summary:after{content:"＋";float:right;color:#d7bd88}
+.mt-nav-group[open] summary:after{content:"−"}
+.mt-nav-group a{margin:0 4px 3px}
+.mt-nav-group:not([open]){background:transparent}
+@media(max-width:1100px){.mt-sidebar{width:226px}.topbar{margin-left:226px}#app,body>footer{margin-left:226px}}
+@media(max-width:900px){.mt-sidebar{width:270px}.topbar{margin-left:0}#app,body>footer{margin-left:0}}
