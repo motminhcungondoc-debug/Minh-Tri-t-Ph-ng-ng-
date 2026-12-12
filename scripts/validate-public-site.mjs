@@ -14,7 +14,9 @@ const required = [
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'preview-site/data/prayer-library.json',
-  'preview-site/data/ritual-monograph-thuy-luc.json',\n  'shared/research-shell.css','shared/research-shell.js',\n  'research/dao-mau.html','research/thien-mon.html','research/tang-le.html','research/tin-nguong-tam-linh.html','research/khao-co.html','research/tam-ly-nhan-cach.html','research/han-nom-thu-phap.html',
+  'preview-site/data/ritual-monograph-thuy-luc.json',
+  'shared/research-shell.css','shared/research-shell.js',
+  'research/dao-mau.html','research/thien-mon.html','research/tang-le.html','research/tin-nguong-tam-linh.html','research/khao-co.html','research/tam-ly-nhan-cach.html','research/han-nom-thu-phap.html',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
   'data/catalog/knowledge-domains.json',
   'data/catalog/source-register.json','data/catalog/han-nom-source-register.json','data/catalog/so-register-extended.json','data/catalog/ritual-evidence-register.json','data/catalog/ritual-collections.json',
@@ -69,7 +71,15 @@ assert.ok(appCss.includes('Final typography system') && landingCss.includes('Fin
 assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
 assert.ok(design.includes('zalo.me/09885599920'), 'unified interface page must provide the verified Zalo contact.');
 assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
-assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');\nassert.ok(researchCenter.includes('class=\"research-layout\"') && researchCenter.includes('rs-mobilebar') && researchCenter.includes('rs-bottom-nav') && researchCenter.includes('rsSectionNav'), 'research center must provide desktop sidebar, mobile menu, mobile bottom navigation and section tabs.');\nconst researchDomainPages = ['dao-mau.html','thien-mon.html','tang-le.html','tin-nguong-tam-linh.html','khao-co.html','tam-ly-nhan-cach.html','han-nom-thu-phap.html'];\nfor (const page of researchDomainPages) {\n  const html = await readFile(resolve(root, 'research', page), 'utf8');\n  assert.ok(html.includes('/shared/research-shell.css') && html.includes('/shared/research-shell.js') && html.includes('rs-bottom-nav'), page + ' must use the shared responsive research navigation.');\n}\nfor (const url of researchDomainPages.map(page => '/research/' + page)) assert.ok(publicSW.includes(\"'\" + url + \"'\"), 'public service worker must cache ' + url);\nassert.ok(publicSW.includes('/shared/research-shell.css') && publicSW.includes('/shared/research-shell.js'), 'public service worker must cache responsive research navigation assets.');
+assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
+assert.ok(researchCenter.includes('class=\"research-layout\"') && researchCenter.includes('rs-mobilebar') && researchCenter.includes('rs-bottom-nav') && researchCenter.includes('rsSectionNav'), 'research center must provide desktop sidebar, mobile menu, mobile bottom navigation and section tabs.');
+const researchDomainPages = ['dao-mau.html','thien-mon.html','tang-le.html','tin-nguong-tam-linh.html','khao-co.html','tam-ly-nhan-cach.html','han-nom-thu-phap.html'];
+for (const page of researchDomainPages) {
+  const html = await readFile(resolve(root, 'research', page), 'utf8');
+  assert.ok(html.includes('/shared/research-shell.css') && html.includes('/shared/research-shell.js') && html.includes('rs-bottom-nav'), page + ' must use the shared responsive research navigation.');
+}
+for (const url of researchDomainPages.map(page => '/research/' + page)) assert.ok(publicSW.includes(\"'\" + url + \"'\"), 'public service worker must cache ' + url);
+assert.ok(publicSW.includes('/shared/research-shell.css') && publicSW.includes('/shared/research-shell.js'), 'public service worker must cache responsive research navigation assets.');
 
 assert.ok(app.includes('id="modules-space"') && !app.includes('class="ai-bridge"'));
 assert.ok(app.includes('href="./tro-ly.html">Trợ lý tiếp đón ↗</a>'));
