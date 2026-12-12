@@ -313,6 +313,119 @@
         "Quyển 1 có thiếp, biển, điệp, sớ, văn tế."
       ],
       "notes": "266 là tổng số bài văn đa thể loại, không phải 266 sớ."
+    },
+    {
+      "id": "RIT-CONG-VAN-TAM-NANG-75",
+      "title": "Công văn tâm nang diệu ngữ",
+      "han_title": "攻文心囊妙語",
+      "tradition": "Văn sớ cúng Phật, gia tiên và tuần thất",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Việt Điển: q.02 R.1197, 33 trang; q.03 R.2027, 61 trang; metadata dẫn 75 bài sớ.",
+        "Ví dụ: Tiến tôn sư trai tuần cúng Phật sớ, Hạ nhật tiến tôn sư cúng Phật sớ, Húy nhật tiến phụ mẫu sớ, Phụ mẫu tiến nam tử các tiết sớ, Thê tiến phu nhất thất trai tuần sớ."
+      ],
+      "notes": "75 bài theo metadata cho q.02–03; không cộng với bản q.02 TN.057 ghi 33 bài nếu chưa collation."
+    },
+    {
+      "id": "RIT-CONG-VAN-TAM-NANG-Q2-33",
+      "title": "Công văn tâm nang diệu ngữ q2",
+      "han_title": "攻文心囊妙語",
+      "tradition": "Văn sớ cầu an, giải bệnh, quy y, nhập tự",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Việt Điển TN.057, q.02, 106 trang; metadata ghi 33 bài sớ; thiếu q.01 và q.03.",
+        "Bản q.02 được ghi là trùng bản với R.1197 tại Thư viện Quốc gia."
+      ],
+      "notes": "Đối chiếu trước khi cộng với 75 bài ở hồ sơ q.02–03."
+    },
+    {
+      "id": "RIT-CONG-VAN-SO-TNVNPF140",
+      "title": "Công văn sớ",
+      "han_title": "攻文疏",
+      "tradition": "Sớ và tấu cầu an, lễ đình, lễ thiên địa",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Việt Điển, tnvnpf-140, 105 trang bộ đếm/109 trang mô tả vật lý; thủ bản chữ Hán.",
+        "Metadata liệt kê Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ."
+      ],
+      "notes": "Chữ 攻 giữ nguyên theo metadata; cần xem trang tên sách để xác định nhan đề chuẩn."
+    },
+    {
+      "id": "RIT-CONG-VAN-DO-AM-176",
+      "title": "Công văn độ âm",
+      "han_title": "攻文度音",
+      "tradition": "Văn chầu, siêu độ, sớ cúng tiên linh",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "VHb.169, Bình Dân Nguyễn Văn Khẩn soạn năm Nhâm Tuất; 1 bản viết, 176 trang, 1 mục lục, có chữ Nôm."
+      ],
+      "notes": "Metadata ghi các bài văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết."
+    },
+    {
+      "id": "RIT-CAC-KHOA-CUNG-THONG-DUNG",
+      "title": "Các khoa cúng thông dụng",
+      "han_title": "各科供通用",
+      "tradition": "Khoa cúng dân gian và Phật giáo theo thủ bản",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-092, 108 trang bộ đếm/110 trang mô tả vật lý; bản viết tay."
+      ],
+      "notes": "Có Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực."
+    },
+    {
+      "id": "RIT-CUNG-THANH-THANG-NGHIEM",
+      "title": "Cúng Thánh khoa",
+      "han_title": "供聖科",
+      "tradition": "Tín ngưỡng Đức Thánh Trần",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-139, 25 trang; thủ bản chữ Hán; lễ hội Đức Thánh Trần hàng năm."
+      ],
+      "notes": "Giữ riêng khỏi khoa cúng Phật."
+    },
+    {
+      "id": "RIT-CUNG-TON-SU-THANG-NGHIEM",
+      "title": "Cúng Tôn sư khoa",
+      "han_title": "供尊師科",
+      "tradition": "Cúng Tôn sư/gia tiên tại chùa",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "TN.119, 32 trang; thủ bản Chùa Thắng Nghiêm."
+      ],
+      "notes": "Metadata ghi cúng tôn sư (gia tiên) ngày sóc vọng; không mặc định đồng nhất mọi khoa cúng Tổ."
+    },
+    {
+      "id": "RIT-CHUC-THUC-142",
+      "title": "Chúc thực khoa",
+      "han_title": "祝食科",
+      "tradition": "Phật giáo",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-142, 15 trang; metadata nêu Quy sơn sớ."
+      ],
+      "notes": "Giữ tên Quy sơn sớ như mục lục nguồn."
+    },
+    {
+      "id": "RIT-TONG-THAN-118",
+      "title": "Tống thần khoa",
+      "han_title": "送神科",
+      "tradition": "Phật giáo nghi lễ theo bản chứng",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-118, 93 trang; metadata dẫn Giải tống hung thần, Tam xa, Chúc thực, Quy sơn sớ."
+      ],
+      "notes": "Cần đối chiếu từng khoa trong bản."
+    },
+    {
+      "id": "RIT-TAO-DONG-TO-SU-037",
+      "title": "Tào Động chính tông lịch đại Tổ sư khoa",
+      "han_title": "漕洞正宗歷代祖師科",
+      "tradition": "Thiền phái Tào Động",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Chùa Phổ Nhân, 52 trang; thủ bản; metadata dẫn sắc phong các đời Tổ."
+      ],
+      "notes": "Một bản cúng Tổ cụ thể; không thay thế sách Uy nghi Thiền môn."
     }
   ]
 }
