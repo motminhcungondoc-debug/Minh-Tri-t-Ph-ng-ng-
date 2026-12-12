@@ -77,7 +77,7 @@ assert.ok(textRecordSchema.properties.witnesses&&textRecordSchema.properties.tra
 assert.ok(han.entries.every(e=>e.script==='han'&&Array.isArray(e.source_ids)&&e.source_ids.length));
 assert.ok(nom.entries.every(e=>e.script==='nom'&&!Object.hasOwn(e,'pinyin')&&Array.isArray(e.source_ids)&&e.source_ids.length));
 assert.equal(domains.domains.length,27);
-assert.equal(sources.sources.length,31);
+assert.ok(sources.sources.length>=62,'source register must retain all 62 researched records');
 assert.equal(algorithms.algorithms.length,12);
 assert.ok(assessment.measures.length>=1&&intake.stages.length>=1);
 assert.ok(calligraphy.styles.some(s=>s.id==='kuangcao')&&calligraphy.styles.some(s=>s.id==='xingshu'));
@@ -109,6 +109,6 @@ assert.ok(scripts.length);
 for(const [,source] of scripts)new Function(source);
 console.log('PASS: 11 mobile screens, screen-to-data mapping, loading states and standalone relative paths.');
 console.log('PASS: 360–412px responsive rules, bundled HanaMin A/B subsets and explicit Unicode fallback for unsupported glyphs.');
-console.log('PASS: Hán/Nôm separation, source provenance, 27 domains, 31 sources and 12 algorithm records.');
+console.log('PASS: Hán/Nôm separation, source provenance, 27 domains, '+sources.sources.length+' sources and 12 algorithm records.');
 console.log('PASS: PWA manifest, icons, scoped service-worker cache and offline data precache.');
 console.log('LIMITATION: Browser rendering cannot guarantee glyph coverage on every physical Android font set.');
