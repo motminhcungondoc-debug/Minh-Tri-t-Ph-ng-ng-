@@ -61,6 +61,10 @@ try {
   await page.locator('[data-export-report]').click();
   const json = await jsonDownload;
   assert.match(json.suggestedFilename(), /\.json$/, 'session must export as JSON');
+  await page.locator('[data-resume-report]').click();
+  assert.equal(await page.locator('#reportBuilderForm [name="alias"]').inputValue(), 'QA hồ sơ thử nghiệm', 'resume must restore the saved alias');
+  assert.equal(await page.locator('#reportBuilderForm [name="question"]').inputValue(), 'Kiểm tra khả năng tạo hồ sơ và lưu checkpoint.', 'resume must restore the saved question');
+  await page.locator('#modalClose2').click();
 
   await page.locator('[data-select-service="Khoa nghi & sớ sách"]').click();
   const ritualForm = page.locator('#reportBuilderForm');
