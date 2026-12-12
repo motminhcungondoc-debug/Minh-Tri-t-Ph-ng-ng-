@@ -253,6 +253,18 @@
         "Nguồn nghiên cứu tang lễ có nhắc Khiển điện/Di quan/Phát hành như các nghi thức chuyển linh cữu; chưa chứng minh có văn bản sớ riêng mang nhan đề Sớ Di quan."
       ],
       "notes": "Giữ là đầu mối tìm kiếm, không tạo bản văn giả hoặc đồng nhất với Nghi Di Kim quan."
+    },
+    {
+      "id": "RIT-TAP-TIEU-CONG-VAN-001",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮攻文要集",
+      "tradition": "Văn thư nghi lễ; chưa phân loại hệ phái tổng thể",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Thư viện Quốc gia: mã số hóa nlvnpf-0448, mã kho R.1758, 71 trang.",
+        "Mục lục tóm tắt liệt kê sớ, điệp, hịch, trạng, trát, cáo, biểu, từ; có Nghênh sư sớ, Thánh tăng sớ, Khải phù sứ tổng trạng, Sám tạ Thành Hoàng điệp, Hoàng tuyền cáo."
+      ],
+      "notes": "Giữ chữ 雜醮攻文要集 theo metadata hiện có; không tự đổi 攻 thành 公 trước khi kiểm ảnh trang tên sách. Đây là bộ văn thư riêng, không nhập chung với Tạp Tiếu chư khoa."
     }
   ]
 }
