@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "source": "Unicode Unihan Database UCD 18.0.0, fields kTraditionalVariant, kSimplifiedVariant, kZVariant; illustrative editorial examples",
+  "source": "Editorially curated starter examples using Unicode Unihan kTraditionalVariant/kSimplifiedVariant/kZVariant as the data model; not a complete direct extraction.",
   "status": "curated_starter_examples_not_complete_variant_database",
-  "note": "Bảng phân biệt quan hệ giản-phồn, nhiều chữ phồn thể quy về một chữ giản thể, đa nghĩa và dị thể hình thể. Không áp dụng thay thế tự động; phải đối chiếu văn cảnh và bản chứng.",
+  "note": "43 examples are manually curated and categorized for teaching. Before treating any mapping as canonical, validate that specific code point against the matching Unihan UCD release and dictionary editions. Distinguish simplified/traditional conversion, many-to-one simplification, polysemy and graphic variants. Never normalize automatically.",
   "source_url": "https://www.unicode.org/reports/tr38/",
   "entries": [
     {
