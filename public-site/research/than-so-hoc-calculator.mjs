@@ -33,7 +33,9 @@ export function calculateDateNumbers(isoDate, targetYear = new Date().getFullYea
   const year = Number(match[1]);
   const month = Number(match[2]);
   const day = Number(match[3]);
-  const check = new Date(0);\n  check.setUTCFullYear(year, month - 1, day);\n  check.setUTCHours(0, 0, 0, 0);
+  const check = new Date(0);
+  check.setUTCFullYear(year, month - 1, day);
+  check.setUTCHours(0, 0, 0, 0);
   if (year < 1 || check.getUTCFullYear() !== year || check.getUTCMonth() !== month - 1 || check.getUTCDate() !== day) {
     throw new RangeError('invalid date: not a real Gregorian calendar date');
   }
