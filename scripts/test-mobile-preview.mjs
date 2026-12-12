@@ -181,9 +181,9 @@ try {
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
         await mainPage.locator('#menuBtn').click();
-        assert.ok((await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
-        await mainPage.locator('#nav a[href="#cong-cu-can-chi"]').click();
-        await mainPage.waitForFunction(() => location.hash === '#cong-cu-can-chi');
+        assert.ok((await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
+        await mainPage.locator('#nav a[href="./?space=cong-cu-can-chi"]').click();
+        await mainPage.waitForFunction(() => new URLSearchParams(location.search).get('space') === 'cong-cu-can-chi');
         assert.ok(!(await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
         await mainPage.locator('#canChiDate').fill('1990-01-01');
         await mainPage.locator('#canChiTime').fill('12:00');
