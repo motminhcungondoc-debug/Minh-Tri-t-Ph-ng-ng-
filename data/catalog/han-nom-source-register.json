@@ -526,6 +526,38 @@
         "tác giả soạn bộ Thủy Lục nói chung"
       ],
       "rights": "Tra cứu bản số hóa tại kho gốc; quyền sử dụng ảnh cần kiểm tra riêng."
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-CONG-VAN-1758",
+      "name": "Thư viện Quốc gia — Tạp Tiếu công văn yếu tập, R.1758",
+      "type": "digitized_catalogue_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafdEr&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "supports": [
+        "Nhan đề hiển thị 雜醮攻文要集 / Tạp tiếu công văn yếu tập; mã số hóa nlvnpf-0448; mã kho R.1758; 71 trang",
+        "Mục lục tóm tắt các thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ",
+        "Nêu Nghênh sư sớ 迎師疏, Thánh tăng sớ 聖僧疏, Khải phù sứ tổng trạng 啟符使總狀, Sám tạ Thành Hoàng điệp 懺謝城隍牒, Hoàng tuyền cáo 黄泉告"
+      ],
+      "does_not_prove": [
+        "danh sách đầy đủ mọi sớ và văn thư Việt Nam",
+        "chữ 攻 trong nhan đề đã được xác nhận là 公"
+      ],
+      "rights": "Dẫn metadata và mục lục; cần kiểm tra ảnh gốc, quyền ảnh và quyền tái sử dụng trước khi chép hoặc đăng."
+    },
+    {
+      "id": "SRC-DVN-CUNG-PHAT-KHOA-001",
+      "name": "Digitizing Việt Nam — Cúng Phật khoa, tnvnpf-134",
+      "type": "digitized_handwritten_witness",
+      "url": "https://www.digitizingvietnam.com/en/our-collections/han-nom-collection/d8-5r3j-gf17",
+      "supports": [
+        "Bản chép tay chữ Hán, 193 trang; shelfmark tnvnpf-134",
+        "Metadata liệt kê Cúng Phật khoa, Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa",
+        "Bản số hóa thiếu trang 2, 4 và 67 theo ghi chú hiện vật"
+      ],
+      "does_not_prove": [
+        "OCR hoặc metadata là bản chép chuẩn",
+        "được phép tái phân phối ảnh hoặc toàn văn"
+      ],
+      "rights": "Tra cứu bản số hóa; quyền tải, OCR, trích chép và tái phân phối cần kiểm tra theo điều khoản tài nguyên."
     }
   ],
   "unresolved": [
