@@ -1,0 +1,72 @@
+/* Minh Triet global typography system — shared by the app, previews and public research pages.
+   UI: platform-native sans; editorial headings: stable serif; Han/Nom: CJK serif with licensed local glyph subsets;
+   calligraphy: brush-specific fallback. No paid font service or required remote font request. */
+@font-face{
+  font-family:"MT HanNom A";
+  src:url("../../preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");
+  font-style:normal;font-weight:400;font-display:swap;
+  unicode-range:U+4EBA,U+4F5B,U+5730,U+5929,U+5C71,U+5FC3,U+660E,U+6C34,U+7384,U+7D93,U+9053,U+9EC0,U+2029B,U+204E8,U+215CB,U+215F6,U+25A9D;
+}
+@font-face{
+  font-family:"MT HanNom B";
+  src:url("../../preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");
+  font-style:normal;font-weight:400;font-display:swap;
+  unicode-range:U+4EBA,U+4F5B,U+5730,U+5929,U+5C71,U+5FC3,U+660E,U+6C34,U+7384,U+7D93,U+9053,U+9EC0,U+2029B,U+204E8,U+215CB,U+215F6,U+25A9D;
+}
+:root{
+  --mt-font-ui:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif!important;
+  --mt-font-display:"Noto Serif","Noto Serif SC","Noto Serif TC","Noto Serif JP",Cambria,Georgia,"Times New Roman",serif!important;
+  --mt-font-han:"MT HanNom A","MT HanNom B","Noto Serif CJK SC","Noto Serif CJK TC","Noto Serif CJK JP","Source Han Serif SC","Source Han Serif TC","Nom Na Tong","Microsoft YaHei","Microsoft JhengHei","Yu Mincho","MS Mincho","SimSun","MingLiU","PMingLiU",serif!important;
+  --mt-font-brush:"Liu Jian Mao Cao","Ma Shan Zheng","Zhi Mang Xing","STKaiti","KaiTi","DFKai-SB","Kaiti SC","Yuji Syuku",var(--mt-font-han),var(--mt-font-display)!important;
+  --font-ui:var(--mt-font-ui)!important;
+  --font-display:var(--mt-font-display)!important;
+  --font-han:var(--mt-font-han)!important;
+  --font-calligraphy:var(--mt-font-brush)!important;
+  --font-serif:var(--mt-font-display)!important;
+  --brush-stack:var(--mt-font-brush)!important;
+  --calligraphy-font:var(--mt-font-brush)!important;
+  --han-font:var(--mt-font-han)!important;
+  --mt-ui:var(--mt-font-ui)!important;
+  --mt-display:var(--mt-font-display)!important;
+  --mt-brush:var(--mt-font-brush)!important;
+  --mt-ui-font:var(--mt-font-ui)!important;
+  --mt-heading-font:var(--mt-font-display)!important;
+  --mt-han-font:var(--mt-font-han)!important;
+  --hm-ui-font:var(--mt-font-ui)!important;
+  --hm-font-ui:var(--mt-font-ui)!important;
+  --hm-display-font:var(--mt-font-display)!important;
+  --hm-font-title:var(--mt-font-display)!important;
+  --hm-han-font:var(--mt-font-han)!important;
+  --hm-font-cjk:var(--mt-font-han)!important;
+  --mt-public-ui:var(--mt-font-ui)!important;
+  --mt-public-display:var(--mt-font-display)!important;
+  --mt-public-han:var(--mt-font-han)!important;
+  --ed-sans:var(--mt-font-ui)!important;
+  --ed-serif:var(--mt-font-display)!important;
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--mt-font-ui)!important}
+button,input,select,textarea{font-family:var(--mt-font-ui)!important}
+body h1,body h2,body h3,body h4,body h5,body h6,
+body .section-head h2,body .sectionhead h2,body .reader-page h2,
+body .method h2,body .principles h2,body .member-panel h2,
+body .phat-heading h2,body .phat-cover h2{
+  font-family:var(--mt-font-display)!important;
+}
+body :lang(zh),body :lang(ja),body :lang(ko),
+body .han-nom,body .han-nom-text,body .han-text,body .nom-text,
+body .han-nom-glyph,body .glyph,body .entry h3,
+body .seal,body .symbol,body .welcome-mark,
+body .calligraphy-preview .characters{
+  font-family:var(--mt-font-han)!important;
+  font-synthesis:none;
+  font-kerning:normal;
+}
+body .phat-calligraphy,body .phat-seal,body .phat-side-note,
+body .phat-founder-mark,body .calligraphy-title,body .brush-script{
+  font-family:var(--mt-font-brush)!important;
+  font-synthesis:none;
+}
+body .reader-page p,body .editorial-quote,body blockquote{
+  font-family:var(--mt-font-display)!important;
+}
