@@ -162,7 +162,7 @@ assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
 assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
 assert.ok(hanNomSources.sources.every(source => source.id && source.name && source.url && source.supports.length && source.does_not_prove.length && source.rights), 'each Han-Nom source must state evidence scope and rights limits.');
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
-assert.doesNotMatch(appJs, /500\.000|1\.000\.000|2\.000\.000/, 'service cards must not expose fixed prices');
+assert.match(appJs, /500\.000–2\.500\.000đ/, 'service cards must display approved report price range');\nassert.match(appJs, /2\.000\.000đ/, 'in-person feng shui minimum must be visible');\nassert.doesNotMatch(appJs, /199\.000|1\.990\.000|2\.000\.000–5\.000\.000/, 'unapproved legacy service prices must not remain');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
 assert.ok(research.includes('id="moduleMapGrid"') && research.includes('./tho-mai-gia-le.html'), 'module atlas must link to the Tho Mai dossier');
 assert.doesNotMatch(research, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|module-pricing-strip/iu, 'research PWA must not display prices or pricing strips');
