@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v31';
+const CACHE='minh-triet-app-shell-v33';
 const FILES=[
   './',
   './index.html',
@@ -15,6 +15,7 @@ const FILES=[
   './bang-gia.html',
   './khoa-nghi-so-sach.html',
   './cam-nang-gia-dinh.html',
+  './thu-vien-tri-thuc.html',
   '../research/vi-sao-co-so-sach.html',
   '../src/calendar/sexagenary-day-hour.js',
   '../src/human-understanding/adaptive-interview.js',
@@ -23,6 +24,8 @@ const FILES=[
   '../data/catalog/knowledge-domains.json',
   '../data/catalog/source-register.json',
   '../data/catalog/so-register-extended.json',
+  '../data/catalog/ritual-evidence-register.json',
+  '../data/catalog/ritual-collections.json',
   '../preview-site/fonts/HanaMinA-ProjectSubset.woff2',
   '../preview-site/fonts/HanaMinB-ProjectSubset.woff2',
   '../preview-site/fonts/LICENSE-Hanazono.txt',

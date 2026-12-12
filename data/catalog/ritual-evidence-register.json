@@ -20,7 +20,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-3638"
       ],
-      "status": "catalogued"
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-VHT19",
@@ -39,7 +42,10 @@
         "vien_han_nom": 150,
         "nom_foundation": 152
       },
-      "note": "Giữ nguyên sai khác số trang giữa hai hồ sơ thư mục; không tự chọn một con số làm chuẩn."
+      "note": "Giữ nguyên sai khác số trang giữa hai hồ sơ thư mục; không tự chọn một con số làm chuẩn.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-VHT12",
@@ -52,7 +58,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-3638"
       ],
-      "status": "catalogued"
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-SAPD2348",
@@ -65,7 +74,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-3638"
       ],
-      "status": "catalogued"
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-AC92",
@@ -78,7 +90,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-3638"
       ],
-      "status": "catalogued"
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1894-Q01",
@@ -91,7 +106,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1894"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1894-Q02",
@@ -104,7 +122,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1894"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1894-Q03",
@@ -117,7 +138,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1894"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1894-Q04",
@@ -130,7 +154,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1894"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1894-Q06",
@@ -143,7 +170,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1894"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1924-Q01",
@@ -156,7 +186,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1924"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1924-Q02",
@@ -169,7 +202,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1924"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-NLV-1924-Q04",
@@ -182,7 +218,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-1924"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-TOAN-TAP-1887",
@@ -195,7 +234,10 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-TOAN-TAP-1887"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-PHONHAN-043",
@@ -210,7 +252,10 @@
         "SRC-NOMFOUNDATION-THUY-LUC-PHONHAN-043"
       ],
       "status": "digitized_catalogue",
-      "note": "Mục lục riêng gồm Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi."
+      "note": "Mục lục riêng gồm Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-MANUSCRIPT-137",
@@ -225,7 +270,10 @@
         "SRC-NOMFOUNDATION-THUY-LUC-MANUSCRIPT-137"
       ],
       "status": "digitized_catalogue",
-      "note": "Mục lục riêng gồm Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh."
+      "note": "Mục lục riêng gồm Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-TAPTU-041",
@@ -240,7 +288,10 @@
         "SRC-NOMFOUNDATION-THUY-LUC-TAPTU-041"
       ],
       "status": "digitized_catalogue",
-      "note": "Mục lục ghi Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi."
+      "note": "Mục lục ghi Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-TN032-430",
@@ -255,7 +306,10 @@
         "SRC-VIETDIEN-THUY-LUC-430"
       ],
       "status": "digitized_catalogue",
-      "note": "Các quyển ghi 152/132/148 trang, cộng 432; bộ đếm ghi 430."
+      "note": "Các quyển ghi 152/132/148 trang, cộng 432; bộ đếm ghi 430.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-PHONHAN-434",
@@ -270,7 +324,10 @@
         "SRC-VIETDIEN-THUY-LUC-434"
       ],
       "status": "digitized_catalogue",
-      "note": "Bộ đếm 434; mô tả từng quyển 136/158/148, cộng 442."
+      "note": "Bộ đếm 434; mô tả từng quyển 136/158/148, cộng 442.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-THUY-LUC-R584-74",
@@ -284,7 +341,10 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-74"
       ],
-      "status": "digitized_catalogue"
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "WIT-CUNG-PHAT-TNVNPF134",
@@ -300,7 +360,10 @@
         "SRC-VIETDIEN-CUNG-PHAT-185"
       ],
       "status": "digitized_catalogue",
-      "note": "Việt Điển đếm 185; Digitizing Việt Nam mô tả 193; thiếu trang 2, 4, 67 theo metadata."
+      "note": "Việt Điển đếm 185; Digitizing Việt Nam mô tả 193; thiếu trang 2, 4, 67 theo metadata.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     }
   ],
   "ritual_entries": [
@@ -320,7 +383,10 @@
       "status": "catalogue_attested",
       "source_refs": [
         "SRC-VNPF-CUNG-PHAT-1526"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-002",
@@ -333,7 +399,10 @@
       "source_refs": [
         "SRC-VNPF-CUNG-PHAT-1526",
         "SRC-HANNOM-JOURNAL-2004"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-003",
@@ -345,7 +414,10 @@
       "status": "catalogue_attested",
       "source_refs": [
         "SRC-VNPF-CUNG-PHAT-1526"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-004",
@@ -358,7 +430,10 @@
       "source_refs": [
         "SRC-VNPF-CUNG-PHAT-1526",
         "SRC-VNPF-THUY-LUC-1529"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-005",
@@ -371,7 +446,10 @@
       "source_refs": [
         "SRC-VNPF-CUNG-PHAT-1526",
         "SRC-VNPF-THUY-LUC-1529"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-006",
@@ -384,7 +462,10 @@
       "source_refs": [
         "SRC-HANNOM-JOURNAL-2004",
         "SRC-VNPF-THUY-LUC-1529"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-007",
@@ -396,7 +477,10 @@
       "status": "secondary_study_attested",
       "source_refs": [
         "SRC-PHATHOC-CUNGTO-001"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-008",
@@ -408,7 +492,10 @@
       "status": "secondary_study_attested",
       "source_refs": [
         "SRC-HANNOM-JOURNAL-2004"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-009",
@@ -420,7 +507,10 @@
       "status": "secondary_study_attested",
       "source_refs": [
         "SRC-HUEQUANG-TAP-TIEU-001"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-010",
@@ -432,7 +522,10 @@
       "status": "secondary_study_attested",
       "source_refs": [
         "SRC-HUEQUANG-TAP-TIEU-001"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-011",
@@ -444,7 +537,10 @@
       "status": "secondary_study_attested",
       "source_refs": [
         "SRC-HUEQUANG-TAP-TIEU-001"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-012",
@@ -456,7 +552,10 @@
       "status": "digital_text_reference",
       "source_refs": [
         "SRC-PHASU-KHOANGHI-2002"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-013",
@@ -469,7 +568,10 @@
       "source_refs": [
         "SRC-PHASU-KHOANGHI-2002"
       ],
-      "note": "Không đồng nhất với một văn bản mang tên Sớ Di quan."
+      "note": "Không đồng nhất với một văn bản mang tên Sớ Di quan.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-014",
@@ -481,7 +583,10 @@
       "status": "contents_attested",
       "source_refs": [
         "SRC-PHASU-KHOANGHI-2002"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-015",
@@ -493,7 +598,10 @@
       "status": "practice_attested",
       "source_refs": [
         "SRC-PHATTUVN-RITUAL-2009-003"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-016",
@@ -506,7 +614,10 @@
       "source_refs": [
         "SRC-HANNOM-JOURNAL-2004"
       ],
-      "note": "Không chuyển 36 khoa sang mọi truyền bản Thủy Lục."
+      "note": "Không chuyển 36 khoa sang mọi truyền bản Thủy Lục.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-017",
@@ -519,7 +630,10 @@
       "source_refs": [
         "SRC-APP-NEUNGIAN-052"
       ],
-      "note": "Đã có đầu mối số lượng 52; chưa có kiểm kê tên đủ 52 cuốn và bản chứng từng cuốn."
+      "note": "Đã có đầu mối số lượng 52; chưa có kiểm kê tên đủ 52 cuốn và bản chứng từng cuốn.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-018",
@@ -530,7 +644,10 @@
       "witness": null,
       "status": "owner_lead_unverified",
       "source_refs": [],
-      "note": "Chưa xác minh được tên đầy đủ, pháp danh, nhan đề trên trang tên sách, nhà xuất bản, năm in hoặc nơi lưu trữ. Không thay bằng sách tên gần giống."
+      "note": "Chưa xác minh được tên đầy đủ, pháp danh, nhan đề trên trang tên sách, nhà xuất bản, năm in hoặc nơi lưu trữ. Không thay bằng sách tên gần giống.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-019",
@@ -544,7 +661,10 @@
         "SRC-PHASU-KHOANGHI-2002",
         "SRC-PHATTUVN-RITUAL-2009-003"
       ],
-      "note": "Chưa tìm thấy bản văn độc lập có nhan đề chính xác Sớ Di quan trong các nguồn đã đối chiếu. Pháp Sự Khoa Nghi có Nghi Di Kim quan; nghiên cứu khác có các nghi Khiển điện/Di quan/Phát hành, nhưng không được đồng nhất các nghi lễ này với một bản sớ."
+      "note": "Chưa tìm thấy bản văn độc lập có nhan đề chính xác Sớ Di quan trong các nguồn đã đối chiếu. Pháp Sự Khoa Nghi có Nghi Di Kim quan; nghiên cứu khác có các nghi Khiển điện/Di quan/Phát hành, nhưng không được đồng nhất các nghi lễ này với một bản sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-020",
@@ -557,7 +677,10 @@
       "source_refs": [
         "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
       ],
-      "note": "Nhan đề Hán trong metadata ghi 攻文; chưa tự sửa thành 公文. Mục lục nêu nhiều thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ."
+      "note": "Nhan đề Hán trong metadata ghi 攻文; chưa tự sửa thành 公文. Mục lục nêu nhiều thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-021",
@@ -569,7 +692,10 @@
       "status": "catalogue_attested",
       "source_refs": [
         "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-022",
@@ -581,7 +707,10 @@
       "status": "catalogue_attested",
       "source_refs": [
         "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-023",
@@ -594,7 +723,10 @@
       "source_refs": [
         "SRC-DVN-CUNG-PHAT-KHOA-001"
       ],
-      "note": "Cùng shelfmark tnvnpf-134: Việt Điển đếm 185 trang; Digitizing Việt Nam mô tả 193 trang. Bản số hóa ghi thiếu trang 2, 4 và 67; giữ cả hai cách đếm, không tự bổ sung trang."
+      "note": "Cùng shelfmark tnvnpf-134: Việt Điển đếm 185 trang; Digitizing Việt Nam mô tả 193 trang. Bản số hóa ghi thiếu trang 2, 4 và 67; giữ cả hai cách đếm, không tự bổ sung trang.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-024",
@@ -607,7 +739,10 @@
       "source_refs": [
         "SRC-NLV-TAP-TIEU-GONG-1040"
       ],
-      "note": "Tóm tắt thư mục ghi 503 bài mẫu gồm sớ, điệp, hịch, trạng, trát, cáo, biểu, từ. 503 là tổng số mẫu thuộc nhiều thể, không phải 503 đầu sớ."
+      "note": "Tóm tắt thư mục ghi 503 bài mẫu gồm sớ, điệp, hịch, trạng, trát, cáo, biểu, từ. 503 là tổng số mẫu thuộc nhiều thể, không phải 503 đầu sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-025",
@@ -620,7 +755,10 @@
       "source_refs": [
         "SRC-NLV-TAU-SO-CUNG-VAN-3233"
       ],
-      "note": "Tóm tắt thư mục ghi tấu, sớ, văn cúng, kinh, hịch, sắc, biểu. Viện chưa đưa bản scan lên web."
+      "note": "Tóm tắt thư mục ghi tấu, sớ, văn cúng, kinh, hịch, sắc, biểu. Viện chưa đưa bản scan lên web.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-026",
@@ -633,7 +771,10 @@
       "source_refs": [
         "SRC-CHUNOM-TAM-GIAO-SO-VAN-HOP-LUC"
       ],
-      "note": "Mô tả có các bài: Kiến từ cáo bạch, Phổ khuyến văn, Đầu thành quy y, Khất thiết hương lư, Khất lập đường đàn, Khai quang an vị, Khánh hạ chân hương, Tạ tế văn, Xuân tế văn. Không phải mọi mục đều là sớ."
+      "note": "Mô tả có các bài: Kiến từ cáo bạch, Phổ khuyến văn, Đầu thành quy y, Khất thiết hương lư, Khất lập đường đàn, Khai quang an vị, Khánh hạ chân hương, Tạ tế văn, Xuân tế văn. Không phải mọi mục đều là sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-027",
@@ -646,7 +787,10 @@
       "source_refs": [
         "SRC-HANNOM-DANG-HOANG-TRUNG-VAN-SAO"
       ],
-      "note": "Quyển 1 có thiếp, biển, điệp, sớ, văn tế; 266 là tổng số bài thuộc nhiều thể loại."
+      "note": "Quyển 1 có thiếp, biển, điệp, sớ, văn tế; 266 là tổng số bài thuộc nhiều thể loại.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-028",
@@ -659,7 +803,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
       ],
-      "note": "Metadata nêu các sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, giỗ chạp, vợ tiến chồng. Cần đối chiếu từng mục; không coi 75 là số của mọi truyền bản."
+      "note": "Metadata nêu các sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, giỗ chạp, vợ tiến chồng. Cần đối chiếu từng mục; không coi 75 là số của mọi truyền bản.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-029",
@@ -672,7 +819,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
       ],
-      "note": "Metadata ghi bản q.02 trùng bản đã số hóa tại Thư viện Quốc gia R.1197; cần đối chiếu trước khi cộng với 75 bài của hồ sơ q.02–03."
+      "note": "Metadata ghi bản q.02 trùng bản đã số hóa tại Thư viện Quốc gia R.1197; cần đối chiếu trước khi cộng với 75 bài của hồ sơ q.02–03.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-030",
@@ -685,7 +835,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CONG-VAN-SO-105"
       ],
-      "note": "Metadata ghi Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ. Chữ 攻 trong nhan đề giữ theo bản ghi."
+      "note": "Metadata ghi Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ. Chữ 攻 trong nhan đề giữ theo bản ghi.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-031",
@@ -698,7 +851,10 @@
       "source_refs": [
         "SRC-HANNOM-CONG-VAN-DO-AM-592"
       ],
-      "note": "Gồm văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết."
+      "note": "Gồm văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-032",
@@ -711,7 +867,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CAC-KHOA-CUNG-THONG-DUNG"
       ],
-      "note": "Ghi 4 khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực."
+      "note": "Ghi 4 khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-033",
@@ -724,7 +883,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CUNG-THANH-25"
       ],
-      "note": "Metadata ghi khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm."
+      "note": "Metadata ghi khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-034",
@@ -737,7 +899,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CUNG-TON-SU-32"
       ],
-      "note": "Metadata ghi cúng tôn sư (gia tiên) vào ngày sóc vọng cho người đã mất; không đồng nhất mọi khoa cúng Tổ."
+      "note": "Metadata ghi cúng tôn sư (gia tiên) vào ngày sóc vọng cho người đã mất; không đồng nhất mọi khoa cúng Tổ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-035",
@@ -750,7 +915,10 @@
       "source_refs": [
         "SRC-VIETDIEN-CHUC-THUC-15"
       ],
-      "note": "Metadata dẫn Quy sơn sớ 皈山疏 trong nhóm khoa cúng Phật thông dụng."
+      "note": "Metadata dẫn Quy sơn sớ 皈山疏 trong nhóm khoa cúng Phật thông dụng.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-036",
@@ -763,7 +931,10 @@
       "source_refs": [
         "SRC-VIETDIEN-TONG-THAN-93"
       ],
-      "note": "Metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa và Quy sơn sớ."
+      "note": "Metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa và Quy sơn sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-037",
@@ -776,7 +947,10 @@
       "source_refs": [
         "SRC-VIETDIEN-TAO-DONG-TO-SU-52"
       ],
-      "note": "Metadata dẫn sắc phong các Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750)."
+      "note": "Metadata dẫn sắc phong các Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750).",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-038",
@@ -789,7 +963,10 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-430"
       ],
-      "note": "Bản Thắng Nghiêm 3 quyển: q1 152, q2 132, q3 148 trang; tổng bộ đếm 430, trong khi tổng từng quyển là 432. Ghi nhận chênh lệch, không tự hiệu chỉnh."
+      "note": "Bản Thắng Nghiêm 3 quyển: q1 152, q2 132, q3 148 trang; tổng bộ đếm 430, trong khi tổng từng quyển là 432. Ghi nhận chênh lệch, không tự hiệu chỉnh.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-039",
@@ -802,7 +979,10 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-74"
       ],
-      "note": "Không đồng nhất với Thủy Lục toàn tập 1887."
+      "note": "Không đồng nhất với Thủy Lục toàn tập 1887.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-040",
@@ -815,7 +995,10 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-434"
       ],
-      "note": "Bản Phổ Nhân 3 quyển: bộ đếm 434 trang, mô tả từng quyển 136/158/148 (tổng 442). Giữ riêng cả hai số liệu."
+      "note": "Bản Phổ Nhân 3 quyển: bộ đếm 434 trang, mô tả từng quyển 136/158/148 (tổng 442). Giữ riêng cả hai số liệu.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-041",
@@ -828,7 +1011,10 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-TAPTU-118"
       ],
-      "note": "Bản tập tứ Phổ Nhân: 118 trang theo bộ đếm, 122 trang theo mô tả vật lý. Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn."
+      "note": "Bản tập tứ Phổ Nhân: 118 trang theo bộ đếm, 122 trang theo mô tả vật lý. Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-042",
@@ -841,7 +1027,10 @@
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
       ],
-      "note": "Liệt kê 63 tên sớ và một danh sách riêng các thể văn khác. Trang Scribd ghi © All Rights Reserved; chỉ dùng làm đầu mối, không sao chép toàn văn."
+      "note": "Liệt kê 63 tên sớ và một danh sách riêng các thể văn khác. Trang Scribd ghi © All Rights Reserved; chỉ dùng làm đầu mối, không sao chép toàn văn.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-043",
@@ -853,7 +1042,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-044",
@@ -865,7 +1057,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-045",
@@ -877,7 +1072,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-046",
@@ -889,7 +1087,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-047",
@@ -901,7 +1102,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-048",
@@ -913,7 +1117,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-049",
@@ -925,7 +1132,10 @@
       "status": "unverified_secondary_list",
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
-      ]
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     },
     {
       "id": "RIT-EV-050",
@@ -939,7 +1149,10 @@
         "SRC-SCRIBD-SO-LEAD-63",
         "SRC-VNPF-CUNG-PHAT-1526"
       ],
-      "note": "Danh sách thứ cấp nêu Khải phù sứ quan, Phát tấu tổng quan, Phát tấu tổng điệp, Sứ giả đơn, Kì thiên quan, Đương niên/đương cảnh tráp, Thiết tướng hịch. Đây là nhiều thể văn thư, không phải bảy đầu sớ. Bản Cúng Phật khoa còn ghi Phát tấu khoa và Phát đại quan đan khoa."
+      "note": "Danh sách thứ cấp nêu Khải phù sứ quan, Phát tấu tổng quan, Phát tấu tổng điệp, Sứ giả đơn, Kì thiên quan, Đương niên/đương cảnh tráp, Thiết tướng hịch. Đây là nhiều thể văn thư, không phải bảy đầu sớ. Bản Cúng Phật khoa còn ghi Phát tấu khoa và Phát đại quan đan khoa.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
     }
   ],
   "source_statistics": {
@@ -967,5 +1180,6 @@
       "warning": "75 và 33 có thể trùng do q.02 bản trùng; không cộng trước khi đối chiếu."
     },
     "secondary_list_note": "Một tài liệu tải lên Scribd liệt kê 63 tên sớ và các thể văn khác; đây là danh sách thứ cấp, không có nguồn gốc từng bản và được trang đánh dấu © All Rights Reserved. Không dùng làm căn cứ xác nhận toàn bộ 63 bản văn."
-  }
+  },
+  "rights_policy": "Mục lục/bản chứng/ảnh số hóa/OCR/toàn văn có quyền riêng. Không suy ra quyền thương mại từ khả năng truy cập. Chỉ chuyển sang cleared khi có giấy phép hoặc điều khoản áp dụng được ghi nhận cho đúng witness và lớp dữ liệu."
 }

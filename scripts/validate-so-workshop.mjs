@@ -12,6 +12,15 @@ assert.match(html, /id="soProfileSave"/, 'Explicit save profile control must exi
 assert.match(html, /id="soProfileApply"/, 'Profile apply control must exist');
 assert.match(html, /id="soProfileDelete"/, 'Profile delete control must exist');
 assert.match(html, /minhtriet\.so\.profiles\.v1/, 'Profiles must use a separate local storage namespace');
+assert.match(html, /id="soSyncPassphrase"/, 'Encrypted cross-device vault must require a passphrase');
+assert.match(html, /id="soSyncExport"/, 'Encrypted vault export control must exist');
+assert.match(html, /id="soSyncImport"/, 'Encrypted vault import control must exist');
+assert.match(html, /AES-GCM-256/, 'Vault must use AES-GCM-256 authenticated encryption');
+assert.match(html, /PBKDF2-SHA-256/, 'Vault must derive its key with PBKDF2-SHA-256');
+assert.match(html, /iterations=250000/, 'Vault must use the declared PBKDF2 work factor');
+assert.match(html, /function mergeById\(local,incoming\)/, 'Vault import must merge by stable record ID');
+assert.match(html, /chưa phải đồng bộ đám mây tự động/, 'The UI must disclose that encrypted file transfer is not live cloud sync');
+
 assert.match(html, /profiles:read\(profileKey,\[\]\)/, 'JSON backup must include reusable profiles');
 assert.match(html, /function refreshProfiles\(\)/, 'Profile list must be refreshable');
 assert.match(html, /function applyProfile\(\)/, 'Saved profile must populate the form');
@@ -48,7 +57,33 @@ assert.deepEqual(parser.csvParse('name;household\nA;B'), [['name', 'household'],
 assert.deepEqual(parser.csvParse('name,request\nA,"Dòng 1\nDòng 2"'), [['name', 'request'], ['A', 'Dòng 1\nDòng 2']]);
 assert.equal(parser.csvHeader('Họ tên'), 'ho_ten');
 assert.throws(() => parser.csvParse('name,request\nA,"chưa đóng'), /chưa đóng/);
-console.log('PASS: sớ workshop scripts, CSV household import, and reusable household memory tests.');
+const vaultStart = source.indexOf('function bytesToBase64(bytes){');
+const vaultEnd = source.indexOf('$("soSyncExport").onclick', vaultStart);
+assert.ok(vaultStart >= 0 && vaultEnd > vaultStart, 'Encrypted vault helper functions must be extractable');
+const vaultHelpers = new Function(source.slice(vaultStart, vaultEnd) + '; return { mergeById, deriveVaultKey, bytesToBase64, base64ToBytes };')();
+const merged = vaultHelpers.mergeById(
+  [{id:'draft-1',updatedAt:'2026-12-10T00:00:00Z',content:'local'},{id:'draft-2',content:'keep'}],
+  [{id:'draft-1',updatedAt:'2026-12-11T00:00:00Z',content:'newer'},{id:'draft-2',content:'older'},{id:'draft-3',content:'new'}]
+);
+assert.equal(merged.items.length, 3);
+assert.equal(merged.items.find(x => x.id === 'draft-1').content, 'newer');
+assert.equal(merged.items.find(x => x.id === 'draft-2').content, 'keep');
+assert.equal(merged.added, 1);
+assert.equal(merged.updated, 1);
+assert.equal(merged.kept, 1);
+const vaultSalt = crypto.getRandomValues(new Uint8Array(16));
+const vaultIv = crypto.getRandomValues(new Uint8Array(12));
+const vaultKey = await vaultHelpers.deriveVaultKey('minh-triet-test-passphrase-2026', vaultSalt, 250000);
+const vaultPlain = new TextEncoder().encode('minh-triet-encrypted-vault-test');
+const vaultCipher = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: vaultIv }, vaultKey, vaultPlain));
+const vaultCipherText = vaultHelpers.bytesToBase64(vaultCipher);
+const vaultRoundTrip = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: vaultIv }, vaultKey, vaultHelpers.base64ToBytes(vaultCipherText));
+assert.equal(new TextDecoder().decode(vaultRoundTrip), 'minh-triet-encrypted-vault-test');
+await assert.rejects(
+  crypto.subtle.decrypt({ name: 'AES-GCM', iv: vaultIv }, await vaultHelpers.deriveVaultKey('wrong-passphrase-2026', vaultSalt, 250000), vaultCipher),
+  /operation|decrypt|authentication|tag/i
+);
+console.log('PASS: sớ workshop scripts, CSV household import, reusable household memory, and AES-GCM vault round-trip tests.');
 
 
 assert.match(html, /id="atlas-map-home"/, 'Khoa nghi atlas must open as a category map, not a long scrolling page');

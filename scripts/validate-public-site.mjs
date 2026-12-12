@@ -17,7 +17,7 @@ const required = [
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2','preview-site/fonts/HanaMinB-ProjectSubset.woff2','preview-site/fonts/LICENSE-Hanazono.txt',
   'data/catalog/knowledge-domains.json',
-  'data/catalog/source-register.json','data/catalog/han-nom-source-register.json','data/catalog/so-register-extended.json',
+  'data/catalog/source-register.json','data/catalog/han-nom-source-register.json','data/catalog/so-register-extended.json','data/catalog/ritual-evidence-register.json','data/catalog/ritual-collections.json',
   'data/questionnaires/intake-v1.json',
   'src/calendar/sexagenary-day-hour.js',
   'src/human-understanding/adaptive-interview.js',
@@ -48,6 +48,10 @@ const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/praye
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 const hanNomSources = JSON.parse(await readFile(resolve(root, 'data/catalog/han-nom-source-register.json'), 'utf8'));
 const soRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
+const ritualEvidence = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
+const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
+const sourceRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/source-register.json'), 'utf8'));
+await import('./validate-so-workshop.mjs');
 
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
@@ -96,8 +100,20 @@ assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN M�
 assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-dinh.html') && app.includes('vi-sao-co-so-sach.html'), 'main app must link the expanded ritual atlas, family manuals and sớ essay');
 assert.equal(soRegister.records.length,181,'extended sớ register must preserve all 181 indexed records');
 assert.equal(new Set(soRegister.records.map(record=>record.title)).size,181,'extended sớ register titles must be unique within this register');
-assert.ok(ritualAtlas.includes('so-register-extended.json') && ritualAtlas.includes('atlasRecordResults'),'the single ritual atlas must search the extended register');
+assert.ok(ritualAtlas.includes('so-register-extended.json') && ritualAtlas.includes('atlasRecordResults') && ritualAtlas.includes('atlasEvidenceResults'),'the single ritual atlas must search sớ entries, evidence, witnesses and sources');
+assert.equal(ritualEvidence.ritual_entries.length,50,'ritual evidence register must preserve 50 indexed entries');
+assert.equal(ritualEvidence.work_witnesses.length,21,'ritual evidence register must preserve 21 separate witnesses');
+assert.equal(ritualCollections.collections.length,41,'ritual collections register must preserve all 41 collections');
+assert.equal(sourceRegister.sources.length,65,'source register must preserve all 65 sources');
+assert.ok(ritualEvidence.ritual_entries.every(x=>x.rights_status==='review_required'&&x.commercial_publication==='not_cleared'),'ritual entries must not imply commercial reuse rights');
+assert.ok(ritualEvidence.work_witnesses.every(x=>x.image_rights_status==='review_required'&&x.text_rights_status==='review_required'&&x.commercial_publication==='not_cleared'),'each witness must separately track image/text rights');
+assert.ok(soRegister.records.every(x=>x.editorial_status?.full_text_status==='not_transcribed'&&x.editorial_status?.rights_status==='review_required'&&x.editorial_status?.commercial_publication==='not_cleared'),'sớ titles must not be represented as full text or commercially cleared');
+assert.ok(ritualAtlas.includes('soSyncExport')&&ritualAtlas.includes('soSyncImport')&&ritualAtlas.includes('AES-GCM-256')&&ritualAtlas.includes('PBKDF2-SHA-256')&&ritualAtlas.includes('chưa phải đồng bộ đám mây tự động'),'sớ workshop must provide encrypted portable vault and disclose its manual transfer mode');
+assert.ok(sourceRegister.sources.some(x=>x.id.startsWith('SRC-CBETA-')&&x.rights_note.includes('phi lợi nhuận')),'CBETA non-commercial license scope must be recorded');
+assert.ok(sourceRegister.sources.some(x=>x.id.startsWith('SRC-NOMFOUNDATION-')&&x.commercial_use==='permission_required'),'VNPF commercial permission requirement must be recorded');
+assert.ok(publicSW.includes('/data/catalog/ritual-evidence-register.json')&&appSW.includes('../data/catalog/ritual-evidence-register.json')&&publicSW.includes('/data/catalog/ritual-collections.json')&&appSW.includes('../data/catalog/ritual-collections.json'),'both service workers must cache all ritual evidence data');
 assert.ok(publicSW.includes('/data/catalog/so-register-extended.json') && appSW.includes('../data/catalog/so-register-extended.json'),'both public and app service workers must cache the extended sớ register');
+assert.ok(!appJs.includes('modules.map(m=>'), 'obsolete global modules renderer must not block the dynamic knowledge-domain catalogue');
 assert.ok(soRegister.records.some(record=>record.source_status==='thirdparty') && soRegister.records.some(record=>record.source_status==='source'),'extended sớ register must preserve verified and unverified provenance separately');
 assert.ok(ritualAtlas.includes('23 đầu sớ') && ritualAtlas.includes('13 ĐIỆP CẦU SIÊU') && ritualAtlas.includes('8 ĐIỆP CÚNG ĐÁM') && ritualAtlas.includes('10 TRẠNG') && ritualAtlas.includes('16 MỤC') && ritualAtlas.includes('37 MỤC') && ritualAtlas.includes('Sớ Cúng Thiên Lôi Giải Trùng Tang'), 'ritual atlas must show source-indexed sớ groups and the expanded list');
 assert.ok(ritualAtlas.includes('Chuẩn bị vừa đủ, không đặt nặng tiền lễ') && ritualAtlas.includes('không công bố bảng giá đi lễ') && !ritualAtlas.includes('55.000.000–145.000.000đ+') && !ritualAtlas.includes('16.000.000–33.000.000đ'), 'ritual atlas must keep modest family guidance and remove inflated ritual price bands');
@@ -170,7 +186,6 @@ assert.ok(soWorkshop.includes('id="soHanText"') && soWorkshop.includes('id="soTr
 assert.ok(soWorkshop.includes('id="soReaderPage"') && soWorkshop.includes('touchstart') && soWorkshop.includes('touchend'), 'sớ reader must support touch page turns');
 assert.ok(soWorkshop.includes('speechSynthesis') && soWorkshop.includes('SpeechSynthesisUtterance'), 'sớ reader must use device speech synthesis');
 assert.ok(soWorkshop.includes('Không bật giọng đọc máy cho nguyên văn Hán/Nôm'), 'reader must not claim verified pronunciation for raw Hán-Nôm');
-const sourceRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/source-register.json'), 'utf8'));
 assert.ok(sourceRegister.sources.some(s => s.id === 'SRC-VASS-THUY-LUC-001'), 'Buddhist source metadata must ship');
 assert.ok(sourceRegister.sources.some(s => s.id === 'SRC-NLV-THAN-TIEU-0479'), 'Daoist source metadata must remain separate');
 assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_link_no_scan_copy').length >= 5, 'metadata-only source links must be present');
