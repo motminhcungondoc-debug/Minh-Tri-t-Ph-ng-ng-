@@ -1,3 +1,4 @@
+@import url('../shared/typography.css');
 500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 :root{--ed-ink:#24372e;--ed-paper:#f4efe3;--ed-paper2:#ebe4d5;--ed-gold:#b4935c;--ed-rust:#87483d;--ed-muted:#756d60;--ed-line:#d8cebb;--ed-serif:Georgia,"Times New Roman",serif;--ed-sans:Arial,"Segoe UI",sans-serif}
 body{background:var(--ed-paper);color:#302b24;font-family:var(--ed-sans)}
