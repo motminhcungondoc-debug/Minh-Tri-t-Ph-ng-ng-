@@ -196,7 +196,7 @@ body{background:#f5f1e8;color:#2b342e}.atlas-wrap{max-width:1160px;margin:auto;p
 <div class="so-toolbar"><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
 <div class="so-toolbar"><label style="font-size:12px;font-weight:700">Bản đã lưu <select id="soSavedSelect"><option value="">Chọn bản nháp</option></select></label><button class="so-btn" id="soLoad" type="button">Mở</button><button class="so-btn" id="soDelete" type="button">Xóa bản nháp</button></div>
 <p class="so-status" id="soStatus" role="status" aria-live="polite">Dữ liệu chỉ lưu cục bộ trên trình duyệt hiện tại. Nguyên văn, Pinyin (nếu áp dụng), âm Hán–Việt, bản dịch và metadata bản chứng đều do người biên tập nhập; công cụ không tự sinh hoặc xác nhận quyền sử dụng.</p>
-<div class="so-no-print"><h4 style="margin:16px 0 6px;color:#31513e">Danh sách in nhiều hộ</h4><div id="soBatch" class="so-batch"><p class="so-status">Chưa có bản nào.</p></div><div class="so-toolbar"><button class="so-btn primary" id="soPrintBatch" type="button">In toàn bộ danh sách</button><button class="so-btn" id="soClearBatch" type="button">Xóa danh sách in</button><label class="so-btn">Nhập JSON<input id="soImport" type="file" accept="application/json,.json" hidden></label></div></div>
+<div class="so-no-print"><h4 style="margin:16px 0 6px;color:#31513e">Danh sách in nhiều hộ</h4><div id="soBatch" class="so-batch"><p class="so-status">Chưa có bản nào.</p></div><div class="so-toolbar"><button class="so-btn primary" id="soPrintBatch" type="button">In toàn bộ danh sách</button><button class="so-btn" id="soClearBatch" type="button">Xóa danh sách in</button><label class="so-btn">Nhập JSON<input id="soImport" type="file" accept="application/json,.json" hidden></label><button class="so-btn" id="soCsvTemplate" type="button">Tải mẫu CSV hộ</button><label class="so-btn">Nhập danh sách hộ CSV<input id="soCsvImport" type="file" accept=".csv,text/csv" hidden></label></div><p class="so-status">CSV dùng các cột: name, household, address, recipient, purpose, request, place, date. Mỗi dòng tạo một bản trong danh sách in; kiểm tra lại trước khi in.</p></div>
 </section>
 <section class="so-panel so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:0 0 12px">2. Xem trước và đọc sớ</h3><div id="soPreviewMount" class="so-paper"><h3>MINH TRIẾT PHƯƠNG ĐÔNG</h3><div class="so-kind">BẢN NHÁP SOẠN THẢO · CHƯA HIỆU ĐÍNH NGHI LỄ</div><div class="so-body">Điền thông tin rồi bấm “Tạo bản xem trước”.</div></div><div id="soReader" class="so-reader" style="display:none"><div class="so-reader-head"><b>Thư phòng lật trang</b><span id="soPageCount">Trang 1/1</span></div><div class="so-reader-tools"><label>Lớp văn bản<select id="soReaderLayer"><option value="quocngu">Bản Quốc ngữ biên tập</option><option value="reading">Âm Hán–Việt đã nhập</option><option value="pinyin">Pinyin Quan thoại đã nhập</option><option value="translation">Bản dịch nghĩa đã nhập</option><option value="han">Nguyên văn Hán/Nôm</option></select></label><label>Giọng đọc<select id="soVoice"><option value="">Giọng mặc định của thiết bị</option></select></label><button class="so-btn" id="soFontDown" type="button">A−</button><button class="so-btn" id="soFontUp" type="button">A+</button></div><div id="soReaderPage" class="so-reader-page" tabindex="0" aria-label="Trang sớ; vuốt ngang để lật"><div id="soReaderPageBody" class="so-reader-page-body">Bản xem trước sẽ xuất hiện tại đây.</div><div class="so-reader-page-foot"><span>MINH TRIẾT PHƯƠNG ĐÔNG</span><span id="soPageNumber">1</span></div></div><div class="so-reader-controls"><button class="so-btn" id="soPrevPage" type="button">← Trang trước</button><button class="so-btn primary" id="soNextPage" type="button">Trang sau →</button><button class="so-btn" id="soReadAloud" type="button">▶ Đọc thành tiếng</button><button class="so-btn" id="soPause" type="button">Ⅱ Tạm dừng</button><button class="so-btn" id="soStop" type="button">■ Dừng</button></div><p class="so-status" id="soReaderStatus" aria-live="polite">Vuốt ngang trang để lật. Giọng đọc sử dụng bộ máy có sẵn trên thiết bị.</p></div></section>
 </div>
@@ -263,6 +263,37 @@ $("soBatch").addEventListener("click",function(e){var b=e.target.closest("[data-
 $("soLoad").onclick=function(){var d=read(key,[]).find(function(x){return x.id===$("soSavedSelect").value});if(d)load(d)};
 $("soDelete").onclick=function(){var id=$("soSavedSelect").value;if(!id){say("Chọn bản nháp cần xóa.");return}localStorage.setItem(key,JSON.stringify(read(key,[]).filter(function(x){return x.id!==id})));refreshSaved();say("Đã xóa bản nháp cục bộ.")};
 $("soImport").onchange=async function(e){var file=e.target.files&&e.target.files[0];if(!file)return;try{var obj=JSON.parse(await file.text());if(obj.format!=="minhtriet-so-draft-v1")throw Error("format");if(obj.draft)load(obj.draft);if(Array.isArray(obj.batch)){queue=queue.concat(obj.batch);renderQueue()}say("Đã nhập dữ liệu sao lưu.")}catch(err){say("Không đọc được tệp JSON này.")}e.target.value=""};
+function csvParse(text){
+ var first=String(text||"").replace(/^\uFEFF/,"").split(/\r?\n/,1)[0]||"",delimiter=(first.match(/;/g)||[]).length>(first.match(/,/g)||[]).length?";":((first.match(/\t/g)||[]).length>(first.match(/,/g)||[]).length?"\t":",");
+ var rows=[],row=[],cell="",quoted=false,input=String(text||"").replace(/^\uFEFF/,"");
+ for(var i=0;i<input.length;i++){var ch=input[i],next=input[i+1];if(quoted){if(ch==='"'&&next==='"'){cell+='"';i++}else if(ch==='"'){quoted=false}else cell+=ch}else if(ch==='"'&&cell===""){quoted=true}else if(ch===delimiter){row.push(cell);cell=""}else if(ch==="\n"){row.push(cell);rows.push(row);row=[];cell=""}else if(ch!=="\r"){cell+=ch}}
+ if(quoted)throw Error("Có dấu ngoặc kép chưa đóng trong CSV.");row.push(cell);rows.push(row);
+ return rows.filter(function(r){return r.some(function(v){return String(v).trim()!==""})});
+}
+function csvHeader(value){return String(value||"").trim().toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/[\s-]+/g,"_")}
+$("soCsvTemplate").onclick=function(){
+ var csv="name,household,address,recipient,purpose,request,place,date\\r\\nNguyen Van A,Ho gia dinh A,Dia chi day du,Than linh/doi tuong tho,Le cau an,Noi dung da xac nhan,Dia diem hanh le,2026-12-12\\r\\n";
+ var blob=new Blob(["\\uFEFF",csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="mau-danh-sach-ho-minh-triet.csv";a.click();setTimeout(function(){URL.revokeObjectURL(url)},1000);say("Đã tải mẫu CSV. Thay dòng ví dụ bằng dữ liệu thật rồi nhập lại.");
+};
+$("soCsvImport").onchange=async function(e){
+ var file=e.target.files&&e.target.files[0];if(!file)return;
+ try{
+  var rows=csvParse(await file.text());if(rows.length<2)throw Error("CSV phải có dòng tiêu đề và ít nhất một dòng dữ liệu.");if(rows.length>501)throw Error("Mỗi lần chỉ nhập tối đa 500 hộ để có thể kiểm tra và in an toàn.");
+  var headers=rows[0].map(csvHeader),aliases={name:["name","ho_ten","ten_tin_chu"],household:["household","ho_gia_dinh","ten_ho"],address:["address","dia_chi"],recipient:["recipient","kinh_dang","doi_tuong"],purpose:["purpose","duyen_su","muc_dich"],request:["request","loi_trinh_bay"],place:["place","dia_diem"],date:["date","ngay_lap_so"]};
+  var indexes={};Object.keys(aliases).forEach(function(k){indexes[k]=headers.findIndex(function(h){return aliases[k].includes(h)})});
+  if(indexes.name<0&&indexes.household<0)throw Error("Cần có ít nhất một cột name hoặc household.");
+  var base=data(),added=0,skipped=0,errors=[];
+  rows.slice(1).forEach(function(cols,i){
+   var get=function(k){return indexes[k]>=0?String(cols[indexes[k]]||"").trim():""};
+   var name=get("name"),household=get("household");if(!name&&!household){skipped++;errors.push("Dòng "+(i+2)+": thiếu họ tên hoặc tên hộ.");return}
+   var d=Object.assign({},base,{id:"csv-"+Date.now()+"-"+i,name:name||household,household:household,address:get("address")||base.address,recipient:get("recipient")||base.recipient,purpose:get("purpose")||base.purpose,request:get("request")||base.request,place:get("place")||base.place,date:get("date")||base.date});
+   queue.push(d);added++;
+  });
+  if(added>0)renderQueue();
+  say("Đã nhập "+added+" hộ vào danh sách in; bỏ qua "+skipped+" dòng."+(errors.length?" "+errors.slice(0,4).join(" "):"")+" Hãy xem lại từng hộ trước khi in.");
+ }catch(err){say("Không nhập được CSV: "+err.message)}
+ e.target.value="";
+};
 
 var autoTimer=null;document.querySelectorAll("#so-workshop input:not([type=file]),#so-workshop textarea,#so-workshop select").forEach(function(el){el.addEventListener("input",function(){clearTimeout(autoTimer);autoTimer=setTimeout(function(){save(true)},650)});el.addEventListener("change",function(){clearTimeout(autoTimer);autoTimer=setTimeout(function(){save(true)},250)})});
 initSReader();refreshSaved();renderQueue();
