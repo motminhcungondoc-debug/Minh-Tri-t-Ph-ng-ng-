@@ -471,6 +471,20 @@
       "status": "owner_lead_unverified",
       "source_refs": [],
       "note": "Chưa xác minh được tên đầy đủ, pháp danh, nhan đề trên trang tên sách, nhà xuất bản, năm in hoặc nơi lưu trữ. Không thay bằng sách tên gần giống."
+    },
+    {
+      "id": "RIT-EV-019",
+      "title": "Sớ Di quan",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Tang lễ; chưa xác định truyền thống và bản chứng",
+      "witness": null,
+      "status": "unverified_search_lead",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002",
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "note": "Chưa tìm thấy bản văn độc lập có nhan đề chính xác Sớ Di quan trong các nguồn đã đối chiếu. Pháp Sự Khoa Nghi có Nghi Di Kim quan; nghiên cứu khác có các nghi Khiển điện/Di quan/Phát hành, nhưng không được đồng nhất các nghi lễ này với một bản sớ."
     }
   ],
   "source_statistics": {
