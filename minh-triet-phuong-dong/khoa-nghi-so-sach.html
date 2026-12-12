@@ -15,6 +15,21 @@ body{background:#f5f1e8;color:#2b342e}.atlas-wrap{max-width:1160px;margin:auto;p
 .atlas-map-home{margin:22px 0 30px}.atlas-map-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}.atlas-map-head h2{font:600 clamp(22px,3vw,30px)/1.2 Georgia,serif;color:#294735;margin:0}.atlas-map-head p{font-size:12px;color:#716f64;margin:5px 0 0}.atlas-map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.atlas-map-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;min-height:142px;padding:17px;border:1px solid #ddd4c3;border-radius:15px;background:linear-gradient(145deg,#fffefa,#f5f0e5);color:#26372d;cursor:pointer;transition:transform .16s,border-color .16s,box-shadow .16s}.atlas-map-card:hover{transform:translateY(-2px);border-color:#b8955b;box-shadow:0 9px 22px #233b2b12}.atlas-map-card:focus-visible,.atlas-map-back:focus-visible,.atlas-subnav button:focus-visible{outline:3px solid #b8955b;outline-offset:3px}.atlas-map-card .map-no{font:700 10px system-ui,sans-serif;letter-spacing:.13em;color:#9a7846}.atlas-map-card strong{font:600 18px/1.35 Georgia,serif;color:#284b38;margin:9px 0 6px}.atlas-map-card small{font:12px/1.55 system-ui,sans-serif;color:#716f64}.atlas-map-card .map-count{margin-top:auto;padding-top:12px;font:700 10px system-ui,sans-serif;color:#536c58}.atlas-map-back{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:9px 13px;border:1px solid #d7cbb7;border-radius:10px;background:#fffefa;color:#34543e;font:700 12px system-ui,sans-serif;cursor:pointer}.atlas-section.atlas-map-panel{margin-top:0}.atlas-subnav{margin:14px 0 20px;padding:14px;background:#eee9dc;border:1px solid #e0d6c4;border-radius:14px}.atlas-subnav h3{font:600 16px Georgia,serif;color:#284b38;margin:0 0 10px}.atlas-subnav-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.atlas-subnav button{min-height:52px;text-align:left;padding:10px 12px;border:1px solid #d8cfbf;border-radius:10px;background:#fffefa;color:#324638;font:600 12px/1.45 system-ui,sans-serif;cursor:pointer}.atlas-subnav button[aria-pressed="true"]{border-color:#9e7d4c;background:#e8eddf}.atlas-section .atlas-grid>.atlas-card.atlas-sub-hidden{display:none!important}.atlas-section .atlas-grid>.atlas-card.atlas-sub-active{grid-column:1/-1}.atlas-section .atlas-grid>.atlas-card.atlas-sub-active h3{font-size:19px}.atlas-map-home[hidden],.atlas-section[hidden]{display:none!important}
 @media(max-width:820px){.atlas-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-subnav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.atlas-map-grid,.atlas-subnav-grid{grid-template-columns:1fr}.atlas-map-card{min-height:112px}.atlas-map-card strong{font-size:17px}}
+
+/* Typography correction for Vietnamese and Han-Nom: system fonts, no remote dependency. */
+body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap input,.atlas-wrap button,.atlas-wrap select,.atlas-wrap textarea{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif!important;
+  font-synthesis:none;
+}
+.atlas-wrap h1,.atlas-wrap h2,.atlas-wrap h3,.atlas-wrap h4,.atlas-wrap summary{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif!important;
+  letter-spacing:-.015em;
+}
+.atlas-wrap .han,.atlas-wrap .han-text,.atlas-wrap .han-nom,.atlas-wrap .characters{
+  font-family:"Noto Serif CJK SC","Noto Serif CJK TC","Source Han Serif SC","SimSun","PMingLiU",serif!important;
+}
+.atlas-record-source{font-size:11px!important;color:#52665a!important;background:#edf2ed;border-left:3px solid #78947e;padding:7px 9px;border-radius:0 7px 7px 0;margin:8px 0!important}
+.atlas-record-card{overflow-wrap:anywhere}
 </style><link rel="stylesheet" href="design-system.css"></head><body><main class="atlas-wrap">
 <div class="atlas-top"><a href="./">← Trở về Minh Triết Phương Đông</a><a href="./#so-sach">📚 Về mục Sớ sách trong ứng dụng</a><a href="../research/vi-sao-co-so-sach.html">Biên khảo: Vì sao có sớ sách? ↗</a><a href="../research/khao-cuu-khoa-nghi-so-sach.html">Chuyên khảo: Khoa nghi & Sớ sách ↗</a><a class="so-launch" href="#so-workshop">Xưởng sớ · bản thử</a></div>
 <header class="atlas-hero"><div class="atlas-kicker">MINH TRIẾT PHƯƠNG ĐÔNG · THƯ VIỆN NGHI LỄ</div><h1>Bản đồ Khoa nghi<br>và Sớ sách</h1><p>Tra cứu khoa nghi, sớ điệp và văn bản theo từng truyền bản, nguồn lưu trữ và bối cảnh thực hành.</p><p class="atlas-sub" style="color:#e8dfce">Biên khảo: <b>Viễn Phương</b> · Hiệu: Hàn Viễn</p></header>
@@ -301,6 +316,18 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
 </section>
 
 <footer class="atlas-footer">Minh Triết Phương Đông · Biên khảo: Viễn Phương · Hiệu: Hàn Viễn · <a href="./">Trở về ứng dụng</a></footer>
+
+<section class="atlas-section"><span class="atlas-tag">BẢN CHỨNG · THƯ MỤC ĐÃ ĐỐI CHIẾU</span><h2>Các hồ sơ thư tịch và khoa nghi đã tìm thấy</h2><p class="atlas-lead">Những hồ sơ dưới đây là các bản chứng và nghiên cứu có thông tin cụ thể. Mỗi mục giữ đúng truyền bản, niên đại và loại tư liệu; không chuyển số khoa hoặc tên tác giả từ bản này sang bản khác.</p>
+<div class="atlas-grid">
+<article class="atlas-card"><span class="atlas-tag">THỦ BẢN HÁN VĂN</span><h3>Cúng Phật khoa · Phát tấu</h3><p>VNPF SAT ghi thủ bản Cúng Phật khoa có Cúng Phật khoa 供佛科, Phát tấu khoa 發奏科, Phát đại quan đan khoa 發大關單科, Tiếp linh khoa 接靈科 và Triệu linh khoa 召靈科.</p><p class="atlas-sub">Nguồn: VNPF SAT IIIF, item 1526. Bản viết tay; metadata ghi nhiều trang đầu/cuối bị mủn rách.</p></article>
+<article class="atlas-card"><span class="atlas-tag">THỦY LỤC</span><h3>Tam phủ · Đối khám · Tiếp linh</h3><p>VNPF SAT có hồ sơ Thủy lục chư khoa mô tả Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám và Tiếp linh. Giữ nguyên tên và dị biệt theo từng hiện vật.</p><p class="atlas-sub">Nguồn: VNPF SAT IIIF, item 1529.</p></article>
+<article class="atlas-card"><span class="atlas-tag">NGHIÊN CỨU HÁN NÔM</span><h3>Đàn Thượng và các khoa thành phần</h3><p>Bài nghiên cứu Hán Nôm số 3/2004 ghi một trình tự đàn Thượng có Nghinh sư duyệt đinh, Tịnh trù cấp thủy, Phát tấu, Tiếp linh, Thỉnh Phật, Triệu linh, Tam phủ đối khám, Cắt đoạn thông hành, Giải oan cắt kết và kỳ an/chẩn tế.</p><p class="atlas-sub">Nguồn: Tạp chí Hán Nôm, số 3/2004. Đây là mô tả của nghiên cứu, không phải trình tự mặc định cho mọi đàn.</p></article>
+<article class="atlas-card"><span class="atlas-tag">SỚ · ĐIỆP · TRẠNG</span><h3>Mục lục Sớ Điệp Công Văn</h3><p>Một bản mục lục PDF ghi 23 sớ, 13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng và 6 loại văn khác. Đây là một danh mục cụ thể, không phải thống kê toàn bộ văn thư nghi lễ Việt Nam.</p><p class="atlas-sub">Nguồn: Mục lục Sớ Điệp Công Văn, bản PDF đã tra cứu.</p></article>
+<article class="atlas-card"><span class="atlas-tag">TANG LỄ</span><h3>Pháp Sự Khoa Nghi · ba tập</h3><p>Ấn phẩm 2002 ghi các nghi lễ lễ tiết, tang chế, Di Kim quan, Phát dẫn, Hạ huyệt, Trà tỳ – hỏa táng và phần văn sớ/thiếp/điệp. Tập III có Văn sớ cúng Phật lễ cải táng (3 bản).</p><p class="atlas-sub">Nguồn: HT. Thích Huyền Quang, Chùa Quang Thiện, California, ấn hành 2002.</p></article>
+<article class="atlas-card"><span class="atlas-tag">TRUYỀN BẢN</span><h3>Tạp Tiếu chư khoa</h3><p>Khảo cứu Thư viện Huệ Quang phân biệt Liễu Chàng 1848 (37 khoa), Yên Viên 1858 và Xuân Lôi 1892 (57 khoa). Số lượng, thứ tự và một số tên khoa khác nhau giữa các bản.</p><p class="atlas-sub">Nguồn: Thích Không Hạnh, khảo cứu các truyền bản Tạp Tiếu chư khoa.</p></article>
+<article class="atlas-card"><span class="atlas-tag">PHẬT GIÁO MIỀN BẮC</span><h3>Khoa cúng Tổ</h3><p>Nghiên cứu riêng xác định khoa cúng Tổ là loại văn bản phục vụ ngày giỗ Tổ tại một số chùa miền Bắc; không thuộc hệ thống kinh điển. Cần biên mục theo từng chùa và từng bản.</p><p class="atlas-sub">Nguồn: nghiên cứu Phật học về khoa cúng Tổ tại một số ngôi chùa miền Bắc.</p></article>
+<article class="atlas-card"><span class="atlas-tag">KHẢO SÁT THỰC HÀNH</span><h3>Sớ Tiếp linh · Phật âm · Trạng mã</h3><p>Nghiên cứu về chùa Phúc Khánh năm 2009 ghi Sớ Tiếp linh, Sớ Phật âm, Sớ Trạng mã, Sớ Biểu âm và Sớ Cấp vong; cũng ghi nhận một số phần được lược bỏ hoặc đổi thứ tự trong thực hành tại chùa.</p><p class="atlas-sub">Nguồn: Phật giáo Việt Nam, “Thực trạng nghi lễ Phật giáo hiện nay – phần 3”, 12/11/2009.</p></article>
+</div></section>
 </main><script>
 (function(){
  var input=document.getElementById("atlasSearchInput"),clear=document.getElementById("atlasSearchClear"),status=document.getElementById("atlasSearchStatus"),results=document.getElementById("atlasRecordResults");
@@ -312,8 +339,8 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
   results.replaceChildren();
   if(recordLoadError){var err=document.createElement("p");err.className="atlas-record-note";err.textContent="Sổ tra cứu bổ sung chưa tải được. Danh mục và nguồn đang hiển thị trên trang vẫn dùng bình thường.";results.append(err);return 0}
   if(!recordData.length){var loading=document.createElement("p");loading.className="atlas-record-note";loading.textContent="Đang nạp sổ tra cứu bổ sung…";results.append(loading);return 0}
-  if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Sổ tra cứu bổ sung có "+recordData.length+" đầu mục tên riêng. Dùng ô tìm kiếm để tra theo tên, nhóm nghi lễ hoặc ghi chú nguồn. Mục chưa xác minh được đánh dấu riêng; không cộng gộp toàn bộ thành số mẫu sớ đã nghiệm thu.";results.append(note);return 0}
-  var found=recordData.filter(function(r){return norm([r.title,r.tradition_label,r.status_label,r.note].join(" ")).includes(q)});
+  if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Sổ tra cứu có "+recordData.length+" tên đầu mục, gồm sớ, điệp, trạng và các đầu mối theo nguồn. Tìm theo tên, nhóm nghi lễ, thể văn hoặc nguồn. Số đầu mục không đồng nghĩa số bản văn hoàn chỉnh.";results.append(note);return 0}
+  var found=recordData.filter(function(r){return norm([r.title,r.tradition_label,r.status_label,r.note,r.source_note,(r.source_refs||[]).join(" ")].join(" ")).includes(q)});
   if(!found.length){var empty=document.createElement("p");empty.className="atlas-record-note";empty.textContent="Sổ bổ sung chưa có mục phù hợp với từ khóa này.";results.append(empty);return 0}
   var heading=document.createElement("p");heading.className="atlas-record-note";heading.textContent="Sổ tra cứu bổ sung: "+found.length+" / "+recordData.length+" mục phù hợp. Trạng thái và ghi chú nguồn được giữ riêng; một số tên cần đối chiếu bản chứng.";results.append(heading);
   found.forEach(function(r){
@@ -322,7 +349,7 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
    var group=document.createElement("p");group.textContent=r.tradition_label||"Chưa phân nhóm";
    var note=document.createElement("p");note.textContent=r.note||"Chưa có ghi chú nguồn.";
    var tag=document.createElement("span");tag.className="atlas-record-status "+(r.status_class||"");tag.textContent=r.status_label||"Chưa xác định";
-   card.append(title,group,note,tag);results.append(card);
+   card.append(title,group,note,source,tag);results.append(card);
   });
   return found.length;
  }
