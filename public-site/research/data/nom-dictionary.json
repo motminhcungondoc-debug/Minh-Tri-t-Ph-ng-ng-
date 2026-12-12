@@ -2,8 +2,8 @@
   "schema_version": "0.1.0",
   "collection_id": "HAN-NOM-LOOKUP",
   "title": "Bộ tra chữ Hán Nôm – dữ liệu mẫu có dẫn chứng",
-  "status": "62_attested_entries_from_kinh-tu-duc-1870_nom_text",
-  "notice": "62 mục từ khởi đầu được biên soạn độc lập từ 10 dòng đầu của Truyện Kiều, bản Kinh Tự Đức 1870 trên Wikisource. Mỗi mục có chữ, âm đọc theo cột Quốc ngữ, nghĩa theo văn cảnh, dòng bản chứng và phân loại tự dạng. Không có Pinyin cho chữ Nôm. Đây chưa phải từ điển Hán Nôm toàn diện.",
+  "status": "66_attested_entries_from_kinh-tu-duc-1870_nom_text",
+  "notice": "66 mục từ khởi đầu được biên soạn độc lập từ 10 dòng đầu của Truyện Kiều, bản Kinh Tự Đức 1870 trên Wikisource. Mỗi mục có chữ, âm đọc theo cột Quốc ngữ, nghĩa theo văn cảnh, dòng bản chứng và phân loại tự dạng. Không có Pinyin cho chữ Nôm. Đây chưa phải từ điển Hán Nôm toàn diện.",
   "sources": [
     {
       "id": "wikisource-kinh-tu-duc-1870-cc-by-sa",
