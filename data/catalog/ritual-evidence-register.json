@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0.0",
+  "register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+  "updated_at": "2026-12-12",
+  "byline": {
+    "author": "VIỄN PHƯƠNG",
+    "role": "Tác giả – Biên khảo và nghiên cứu",
+    "honorific": "Hàn Viễn"
+  },
+  "policy": "Mỗi bản chứng được lưu riêng. Mục lục không đồng nghĩa toàn văn; bản scan công khai không đồng nghĩa quyền tái phân phối. Không chuyển khoa thành sớ hoặc gộp truyền bản khác nhau.",
+  "work_witnesses": [
+    {
+      "id": "WIT-THUY-LUC-AC340",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "AC.340",
+      "date": "Cảnh Thịnh 5 (1797)",
+      "format": "bản in",
+      "pages": 122,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "id": "WIT-THUY-LUC-VHT19",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "VHt.19",
+      "date": "Thành Thái 6 (1894)",
+      "format": "bản in",
+      "pages": 150,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "id": "WIT-THUY-LUC-VHT12",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "VHt.12",
+      "date": "cùng lần in với VHt.19",
+      "format": "bản in",
+      "pages": 106,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "id": "WIT-THUY-LUC-SAPD2348",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "Paris SA.PD.2348",
+      "date": null,
+      "format": "bản in",
+      "pages": 288,
+      "repository": "Paris",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "id": "WIT-THUY-LUC-AC92",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "AC.92",
+      "date": null,
+      "format": "bản viết",
+      "pages": 106,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q01",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1371 / nlvnpf-1348-01",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 78,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q02",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1372 / nlvnpf-1348-02",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 87,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q03",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1373 / nlvnpf-1348-03",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 72,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q04",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1374",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 60,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q06",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1376 / nlvnpf-1348-06",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 75,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1924-Q01",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1052 / nlvnpf-1347-01",
+      "date": "1924",
+      "format": "bản khắc in số hóa",
+      "pages": 54,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1924"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1924-Q02",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1053 / nlvnpf-1347-02",
+      "date": "1924",
+      "format": "bản khắc in số hóa",
+      "pages": 66,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1924"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1924-Q04",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1054 / nlvnpf-1347-04",
+      "date": "1924",
+      "format": "bản khắc in số hóa",
+      "pages": 60,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1924"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-TOAN-TAP-1887",
+      "work": "Thủy Lục toàn tập 水陸全集",
+      "edition": "Hồng Phúc Tự tàng bản, R.1067",
+      "date": "Đồng Khánh 2 (1887)",
+      "format": "bản khắc in số hóa",
+      "pages": 59,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-TOAN-TAP-1887"
+      ],
+      "status": "digitized_catalogue"
+    }
+  ],
+  "ritual_entries": [
+    {
+      "id": "RIT-EV-001",
+      "title": "Cúng Phật khoa",
+      "han_title": "供佛科",
+      "kind": "khoa",
+      "tradition": "Phật giáo",
+      "witness": "Thủ bản chữ Hán, VNPF SAT item 1526",
+      "attested_components": [
+        "Phát tấu khoa 發奏科",
+        "Phát đại quan đan khoa 發大關單科",
+        "Tiếp linh khoa 接靈科",
+        "Triệu linh khoa 召靈科"
+      ],
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ]
+    },
+    {
+      "id": "RIT-EV-002",
+      "title": "Phát tấu khoa",
+      "han_title": "發奏科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ trong thủ bản Cúng Phật khoa",
+      "witness": "VNPF SAT item 1526",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-HANNOM-JOURNAL-2004"
+      ]
+    },
+    {
+      "id": "RIT-EV-003",
+      "title": "Phát đại quan đan khoa",
+      "han_title": "發大關單科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ trong thủ bản Cúng Phật khoa",
+      "witness": "VNPF SAT item 1526",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ]
+    },
+    {
+      "id": "RIT-EV-004",
+      "title": "Tiếp linh khoa",
+      "han_title": "接靈科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ",
+      "witness": "VNPF SAT item 1526 và item 1529",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-VNPF-THUY-LUC-1529"
+      ]
+    },
+    {
+      "id": "RIT-EV-005",
+      "title": "Triệu linh khoa",
+      "han_title": "召靈科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ",
+      "witness": "VNPF SAT item 1526 và item 1529",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-VNPF-THUY-LUC-1529"
+      ]
+    },
+    {
+      "id": "RIT-EV-006",
+      "title": "Tam phủ đối khám khoa",
+      "han_title": "三府對勘科",
+      "kind": "khoa",
+      "tradition": "Khoa lễ đàn Thượng trong khảo cứu Hán Nôm",
+      "witness": "Bài nghiên cứu đăng Tạp chí Hán Nôm số 3/2004",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004",
+        "SRC-VNPF-THUY-LUC-1529"
+      ]
+    },
+    {
+      "id": "RIT-EV-007",
+      "title": "Khoa cúng Tổ",
+      "han_title": null,
+      "kind": "khoa",
+      "tradition": "Phật giáo tại một số chùa miền Bắc",
+      "witness": "Nghiên cứu về khoa cúng Tổ tại một số chùa miền Bắc",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-PHATHOC-CUNGTO-001"
+      ]
+    },
+    {
+      "id": "RIT-EV-008",
+      "title": "Mông Sơn, Du Già, Phát tấu, Phá ngục, Giải oan, Cắt kết, Thập cúng",
+      "han_title": null,
+      "kind": "nhóm khoa",
+      "tradition": "Thủy Lục chư khoa trong nghiên cứu Hán Nôm",
+      "witness": "Bài nghiên cứu Hán Nôm về khoa lễ đàn Thượng",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004"
+      ]
+    },
+    {
+      "id": "RIT-EV-009",
+      "title": "Tạp Tiếu chư khoa — Liễu Chàng",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Liễu Chàng",
+      "witness": "Bản khắc 1848, 5 tập, 37 khoa, 380 trang",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ]
+    },
+    {
+      "id": "RIT-EV-010",
+      "title": "Tạp Tiếu chư khoa — Yên Viên",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Yên Viên",
+      "witness": "Bản khắc 1858, 7 tập, 444 trang",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ]
+    },
+    {
+      "id": "RIT-EV-011",
+      "title": "Tạp Tiếu chư khoa — Xuân Lôi",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Xuân Lôi",
+      "witness": "Bản khắc 1892, 5 tập, 57 khoa",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ]
+    },
+    {
+      "id": "RIT-EV-012",
+      "title": "Pháp Sự Khoa Nghi",
+      "han_title": null,
+      "kind": "bộ sách",
+      "tradition": "Phật giáo",
+      "witness": "3 tập; Chùa Quang Thiện, California; ấn hành 2002",
+      "status": "digital_text_reference",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ]
+    },
+    {
+      "id": "RIT-EV-013",
+      "title": "Nghi Di Kim quan",
+      "han_title": null,
+      "kind": "nghi lễ tang chế",
+      "tradition": "Phật giáo; Pháp Sự Khoa Nghi, Tập II",
+      "witness": "Mục lục Tập II",
+      "status": "contents_attested",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "note": "Không đồng nhất với một văn bản mang tên Sớ Di quan."
+    },
+    {
+      "id": "RIT-EV-014",
+      "title": "Văn sớ cúng Phật lễ cải táng",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Phật giáo; Pháp Sự Khoa Nghi, Tập III",
+      "witness": "Mục lục ghi 3 bản",
+      "status": "contents_attested",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ]
+    },
+    {
+      "id": "RIT-EV-015",
+      "title": "Sớ Tiếp linh, Sớ Phật âm, Sớ Trạng mã, Sớ Biểu âm, Sớ Cấp vong",
+      "han_title": null,
+      "kind": "sớ/trạng",
+      "tradition": "Một khảo sát khóa lễ cầu siêu tại chùa Phúc Khánh, Hà Nội",
+      "witness": "Nghiên cứu thực hành năm 2009; không phải mẫu chung toàn quốc",
+      "status": "practice_attested",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ]
+    },
+    {
+      "id": "RIT-EV-016",
+      "title": "Thủy Lục chư khoa — mô tả 6 quyển/36 khoa",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo nghi lễ",
+      "witness": "Một bài nghiên cứu Hán Nôm; cần đối chiếu đúng bản được nghiên cứu",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "note": "Không chuyển 36 khoa sang mọi truyền bản Thủy Lục."
+    },
+    {
+      "id": "RIT-EV-017",
+      "title": "Khoa Cúng Phương Tiện — nhóm 52 cuốn",
+      "han_title": null,
+      "kind": "bộ sưu tập ứng dụng",
+      "tradition": "Phật giáo",
+      "witness": "Hồ sơ ứng dụng Nhân Gian Phật Giáo",
+      "status": "collection_count_attested_inventory_pending",
+      "source_refs": [
+        "SRC-APP-NEUNGIAN-052"
+      ],
+      "note": "Đã có đầu mối số lượng 52; chưa có kiểm kê tên đủ 52 cuốn và bản chứng từng cuốn."
+    },
+    {
+      "id": "RIT-EV-018",
+      "title": "Uy nghi Thiền môn — đầu mối thầy Tiến ở Hà Đông",
+      "han_title": null,
+      "kind": "sách",
+      "tradition": "Phật giáo; chưa định danh ấn bản",
+      "witness": null,
+      "status": "owner_lead_unverified",
+      "source_refs": [],
+      "note": "Chưa xác minh được tên đầy đủ, pháp danh, nhan đề trên trang tên sách, nhà xuất bản, năm in hoặc nơi lưu trữ. Không thay bằng sách tên gần giống."
+    }
+  ],
+  "source_statistics": {
+    "so_diep_cong_van_pdf": {
+      "so_cau_an": 3,
+      "so_cau_sieu": 10,
+      "so_khac": 10,
+      "total_so": 23,
+      "diep_cau_sieu": 13,
+      "diep_cung_dam": 8,
+      "trang": 10,
+      "van_khac": 6
+    },
+    "so_register_current_count": 160,
+    "so_register_note": "Sổ tra cứu tổng hợp nhiều mức chứng cứ; không phải số bản văn đã nghiệm thu."
+  }
+}
