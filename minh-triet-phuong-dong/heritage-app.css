@@ -561,3 +561,138 @@ h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
 @media(prefers-reduced-motion:reduce){
   #thau-hieu *,#phat-so-hoc *{scroll-behavior:auto!important;transition:none!important}
 }
+
+
+/* Homepage hero correction — strong contrast, compact Vietnamese typography. */
+#home.hero{
+  position:relative!important;
+  isolation:isolate;
+  overflow:hidden;
+  margin:18px 20px 0!important;
+  padding:clamp(52px,7vw,88px) clamp(24px,6vw,76px)!important;
+  min-height:460px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  gap:0;
+  color:#f8f5ec!important;
+  background:
+    radial-gradient(ellipse at 82% 16%,rgba(190,151,91,.22),transparent 31%),
+    radial-gradient(ellipse at 7% 95%,rgba(94,132,106,.25),transparent 38%),
+    linear-gradient(122deg,#14251f 0%,#203d32 56%,#263c3c 100%)!important;
+  border:1px solid #9d8150!important;
+  border-radius:20px!important;
+  box-shadow:0 18px 48px rgba(18,35,27,.16)!important;
+  text-align:left;
+  letter-spacing:normal!important;
+}
+#home.hero:before{
+  content:"";
+  position:absolute;
+  inset:18px;
+  border:1px solid rgba(220,190,132,.24);
+  border-radius:13px;
+  pointer-events:none;
+  z-index:-1;
+}
+#home.hero .eyebrow{
+  margin:0 0 16px;
+  color:#e5c98f!important;
+  font-size:11px;
+  font-weight:750;
+  letter-spacing:.16em!important;
+  line-height:1.5;
+}
+#home.hero .han-calligraphy{
+  margin:0 0 12px!important;
+  color:#f0d7a1!important;
+  font-family:"Noto Serif SC","Noto Serif TC","Microsoft JhengHei","SimSun",serif!important;
+  font-size:clamp(48px,7vw,76px)!important;
+  font-weight:500;
+  line-height:1.18!important;
+  letter-spacing:.045em!important;
+  text-shadow:0 3px 16px rgba(0,0,0,.24)!important;
+}
+#home.hero h1{
+  margin:0 0 18px!important;
+  color:#fffaf0!important;
+  font-family:"Cambria","Noto Serif SC","Noto Serif TC",Georgia,serif!important;
+  font-size:clamp(44px,6vw,72px)!important;
+  font-weight:650!important;
+  line-height:1.08!important;
+  letter-spacing:-.035em!important;
+}
+#home.hero h1 em{
+  color:#e3c68a!important;
+  font-style:normal;
+  letter-spacing:-.025em!important;
+}
+#home.hero>p{
+  max-width:760px;
+  margin:0 0 26px!important;
+  color:#f0f2eb!important;
+  font-size:clamp(15px,1.35vw,18px)!important;
+  font-weight:450;
+  line-height:1.85!important;
+  letter-spacing:0!important;
+  text-wrap:pretty;
+}
+#home.hero .hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin:0 0 12px;
+}
+#home.hero .hero-actions .btn{
+  min-height:48px;
+  padding:12px 21px;
+  border-radius:9px!important;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:0!important;
+}
+#home.hero .hero-actions .btn.primary{
+  background:#e2c58a!important;
+  border:1px solid #e2c58a!important;
+  color:#24372c!important;
+  box-shadow:0 5px 16px rgba(0,0,0,.13);
+}
+#home.hero .hero-actions .btn.ghost{
+  background:rgba(255,255,255,.08)!important;
+  border:1px solid rgba(240,218,170,.68)!important;
+  color:#fffaf0!important;
+}
+#home.hero .social-links{margin:8px 0 0;gap:9px}
+#home.hero .social-links a{
+  min-height:40px;
+  padding:9px 13px;
+  border:1px solid rgba(233,211,166,.42)!important;
+  border-radius:8px!important;
+  background:rgba(255,255,255,.075)!important;
+  color:#f7f1e4!important;
+  font-size:12px;
+  letter-spacing:0!important;
+}
+#home.hero .social-links a:hover{
+  background:rgba(255,255,255,.15)!important;
+  border-color:#e3c68a!important;
+}
+#home.hero *{word-spacing:normal}
+#app,body{letter-spacing:normal}
+#app p,#app li,#app label,#app button,#app a{letter-spacing:normal}
+.eyebrow{letter-spacing:.09em}
+@media(max-width:900px){
+  #home.hero{margin:10px 10px 0!important;min-height:0;padding:54px 24px 42px!important}
+}
+@media(max-width:600px){
+  #home.hero{border-radius:14px!important;padding:46px 20px 34px!important}
+  #home.hero:before{inset:10px}
+  #home.hero .han-calligraphy{font-size:clamp(42px,13vw,58px)!important;letter-spacing:.025em!important}
+  #home.hero h1{font-size:clamp(39px,11vw,52px)!important;line-height:1.1!important}
+  #home.hero>p{font-size:15px!important;line-height:1.75!important}
+  #home.hero .hero-actions{display:grid;grid-template-columns:1fr;width:100%}
+  #home.hero .hero-actions .btn{width:100%;justify-content:center}
+  #home.hero .social-links{display:grid;grid-template-columns:1fr;gap:8px}
+  #home.hero .social-links a{justify-content:center}
+}
