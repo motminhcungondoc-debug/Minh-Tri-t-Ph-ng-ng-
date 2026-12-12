@@ -1,9 +1,11 @@
 import { access, readFile, readdir } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
-import { resolve, join } from 'node:path';
+import { resolve, join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 
 const root = resolve('dist-public');
+const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const required = [
   'index.html','release.json','robots.txt','heritage.css','design-review/index.html',
   'minh-triet-phuong-dong/index.html','minh-triet-phuong-dong/styles.css','minh-triet-phuong-dong/heritage-app.css',
@@ -169,7 +171,7 @@ assert.match(appJs, /500\.000–2\.500\.000đ/, 'service cards must display appr
 assert.match(appJs, /2\.000\.000đ/, 'in-person feng shui minimum must be visible');
 assert.doesNotMatch(appJs, /199\.000|1\.990\.000|2\.000\.000–5\.000\.000/, 'unapproved legacy service prices must not remain');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
-execFileSync(process.execPath, [resolve('scripts/test-than-so-hoc.mjs')]);
+execFileSync(process.execPath, [resolve(repoRoot, 'scripts/test-than-so-hoc.mjs')]);
 assert.ok(research.includes('id="moduleMapGrid"') && research.includes('./tho-mai-gia-le.html'), 'module atlas must link to the Tho Mai dossier');
 assert.doesNotMatch(research, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|module-pricing-strip/iu, 'research PWA must not display prices or pricing strips');
 assert.ok(thoMai.includes('R.1816') && thoMai.includes('1897') && thoMai.includes('66 trang'));
