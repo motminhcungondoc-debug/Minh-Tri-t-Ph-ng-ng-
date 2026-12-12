@@ -44,6 +44,13 @@ await copy('src/calendar', 'src/calendar');
 await copy('src/human-understanding', 'src/human-understanding');
 await copy('src/phat-so-hoc', 'src/phat-so-hoc');
 
+// Compact, reader-first presentation for the public ritual catalogue.
+const ritualPagePath = resolve(out, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html');
+let ritualPage = await readFile(ritualPagePath, 'utf8');
+if (!ritualPage.includes('/shared/ritual-library.css')) ritualPage = ritualPage.replace('</head>', '  <link rel="stylesheet" href="/shared/ritual-library.css">\\n</head>');
+if (!ritualPage.includes('/shared/ritual-library.js')) ritualPage = ritualPage.replace('</body>', '  <script defer src="/shared/ritual-library.js"></script>\\n</body>');
+await writeFile(ritualPagePath, ritualPage, 'utf8');
+
 const appIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
 let appIndex = await readFile(appIndexPath, 'utf8');
 appIndex = makeIndexable(appIndex);
