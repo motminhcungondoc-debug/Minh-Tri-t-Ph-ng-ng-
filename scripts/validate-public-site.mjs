@@ -185,6 +185,7 @@ assert.ok(hanNomSources.sources.every(source => source.id && source.name && sour
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
 assert.match(appJs, /500\.000–2\.500\.000đ/, 'service cards must display approved report price range');
 assert.match(appJs, /2\.000\.000đ/, 'in-person feng shui minimum must be visible');
+assert.ok(appJs.includes('function reportDomainSections') && appJs.includes('Mười hai cung') && appJs.includes('Tàng Can') && appJs.includes('Mười hai chi duyên khởi') && appJs.includes('Loan Đầu'), 'exported report templates must contain domain-specific sections');
 assert.doesNotMatch(appJs, /199\.000|1\.990\.000|2\.000\.000–5\.000\.000/, 'unapproved legacy service prices must not remain');
 execFileSync(process.execPath, ['--check', resolve(root, 'minh-triet-phuong-dong/app.js')]);
 execFileSync(process.execPath, [resolve(repoRoot, 'scripts/test-than-so-hoc.mjs')]);
