@@ -96,22 +96,6 @@
       "rights": "The Met Public Domain; chỉ hiển thị ảnh khi API runtime trả isPublicDomain=true và có primaryImageSmall."
     },
     {
-      "id": "SRC-MET-64049",
-      "name": "The Metropolitan Museum of Art — Thousand-character Essay written in cursive script, 1977.375.34a–c",
-      "type": "museum_object_open_access",
-      "url": "https://www.metmuseum.org/art/collection/search/64049",
-      "supports": [
-        "hồ sơ tác phẩm, số kiểm kê, niên đại, chất liệu và phân loại Rubbing",
-        "ảnh chỉ được hiển thị khi API The Met xác nhận isPublicDomain=true và có primaryImageSmall"
-      ],
-      "does_not_prove": [
-        "đây là bút tích gốc của người viết",
-        "tác phẩm là thư pháp gốc chứ không phải bản thác",
-        "quyền dùng ảnh nếu API không xác nhận public domain"
-      ],
-      "rights": "The Met Open Access; kiểm tra quyền bằng API ở thời điểm hiển thị và giữ liên kết hồ sơ/ghi công."
-    },
-    {
       "id": "SRC-NLV-HANNOM-001",
       "name": "Thư viện Quốc gia Việt Nam — Kho tàng thư tịch Hán Nôm",
       "type": "primary_catalogue_and_digitized_facsimiles",
@@ -187,6 +171,18 @@
         "quyền dùng thương mại cho mọi bản số hóa"
       ],
       "rights": "Ghi nhận dự án và nguồn gốc số hóa; hỏi đơn vị lưu trữ trước khi tái sử dụng."
+    },
+    {
+      "id": "SRC-WIKISOURCE-KINH-TU-DUC-1870",
+      "name": "Wikisource — Truyện Kiều (bản Kinh Tự Đức 1870)",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "rights": "Bản chép số theo CC BY-SA 4.0; ghi công Wikisource contributors và chia sẻ tương tự. Nguyên tác Nguyễn Du thuộc phạm vi công cộng; mục từ được diễn giải độc lập theo văn cảnh."
+    },
+    {
+      "id": "SRC-MET-64065",
+      "name": "The Metropolitan Museum of Art — Cursive Calligraphy, 64065",
+      "url": "https://www.metmuseum.org/art/collection/search/64065",
+      "rights": "The Met Open Access; chỉ hiển thị ảnh khi API runtime trả isPublicDomain=true và có primaryImageSmall."
     }
   ],
   "unresolved": [
