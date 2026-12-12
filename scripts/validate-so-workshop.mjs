@@ -59,7 +59,7 @@ assert.match(html, /Đàn Mông Sơn · Sớ Mông Sơn · Khoa nghi liên quan/
 for (const id of ['RIT-CAO-LINH-TPTHN-001','RIT-TPTHN-001','RIT-CUNG-NGO-BAC-001','RIT-UY-NGHI-TIEN-MON-001','RIT-DAN-MONG-SON-001','RIT-SO-MONG-SON-001','RIT-CAO-LINH-KHOA-CUNG-052']) {
   assert.ok(ritualCatalogue.collections.some(item => item.id === id), 'Research catalogue must include ' + id);
 }
-assert.match(html, /Chùa Cao Linh · Thời 1/, 'Cao Linh primary video reference must be discoverable');
+assert.match(html, /Video Chùa Cao Linh · Trung Phong Thời 1/, 'Cao Linh primary video reference must be discoverable');
 assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cung Ngo research must be separately discoverable');
 assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
 
