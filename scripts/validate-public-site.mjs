@@ -138,7 +138,7 @@ assert.ok(hanVietPage.includes('Từ điển Hán–Việt') && hanVietPage.incl
 assert.ok(hanNomPage.includes('Từ điển Hán Nôm') && hanNomPage.includes('HanaMinA-ProjectSubset.woff2'),'separate Hán Nôm dictionary must use the bundled extended glyph font');
 assert.ok(calligraphyPage.includes('collectionapi.metmuseum.org') && calligraphyPage.includes('isPublicDomain'),'calligraphy gallery must check image rights at runtime');
 for (const page of [hanVietPage, hanNomPage, calligraphyPage, taaoPage, biometricsPage, tuviPage, baziPage, fengshuiPage, phatSoPage, thanSoPage]) {
-  assert.doesNotMatch(page, /<a\\b[^>]*href="https?:/i, 'research articles must name sources without external hyperlinks');
+  assert.doesNotMatch(page, /<a[^>]*href="https?:/i, 'research articles must name sources without external hyperlinks');
 }
 assert.ok(tuviPage.includes('Mười hai cung') && tuviPage.includes('Mười bốn chính tinh') && tuviPage.includes('Tứ Hóa'), 'Tử Vi research must include its core chart reference tables');
 assert.ok(baziPage.includes('Mười Thiên Can') && baziPage.includes('Tàng Can') && baziPage.includes('Thập Thần'), 'Bát Tự research must include Can Chi and Ten Gods references');
