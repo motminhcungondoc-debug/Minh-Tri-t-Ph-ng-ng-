@@ -619,6 +619,251 @@
         "mọi bản đã có scan trực tuyến"
       ],
       "rights": "Tra cứu thư mục; Viện ghi rõ một số bản chưa được đưa scan lên web."
+    },
+    {
+      "id": "SRC-VIETDIEN-CORPUS",
+      "name": "Việt Điển — Thư viện số Hán-Nôm",
+      "type": "digital_research_corpus",
+      "url": "https://viet-dien.com/collection?lang=vi",
+      "supports": [
+        "Tại thời điểm tra cứu, thư mục hiển thị 777 văn bản và 100.374 trang; có ảnh nguồn và OCR song song.",
+        "Nguồn gốc tư liệu phần lớn từ Digitizing Vietnam, Columbia University Libraries, Nôm Foundation hoặc các nguồn công khai khác."
+      ],
+      "does_not_prove": [
+        "777 văn bản đều là khoa nghi/sớ",
+        "OCR là bản phiên âm đã hiệu đính",
+        "mọi ảnh và OCR đều được phép tái phân phối"
+      ],
+      "rights": "Dùng để tìm đầu mối và đối chiếu; quyền ảnh, OCR, bản phiên âm và quyền tái phân phối cần xét theo từng văn bản."
+    },
+    {
+      "id": "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75",
+      "name": "Việt Điển — Công văn tâm nang diệu ngữ 攻文心囊妙語, q.02–03",
+      "type": "digitized_woodblock_witness",
+      "url": "https://viet-dien.com/read/76/1",
+      "supports": [
+        "Hai quyển q.02 (33 trang) và q.03 (61 trang), ký hiệu R.1197 và R.2027; metadata dẫn 75 bài sớ.",
+        "Mục lục có sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, lễ giỗ, sớ vợ tiến chồng và các sớ liên quan gia tiên."
+      ],
+      "does_not_prove": [
+        "75 là số sớ duy nhất của mọi bản Công văn tâm nang",
+        "đã đối chiếu đủ từng bài với ảnh"
+      ],
+      "rights": "Bản số hóa và OCR để tra cứu; không tái phân phối khi chưa có quyền."
+    },
+    {
+      "id": "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33",
+      "name": "Việt Điển — Công văn tâm nang diệu ngữ q2 攻文心囊妙語",
+      "type": "digitized_woodblock_witness",
+      "url": "https://viet-dien.com/read/188/1",
+      "supports": [
+        "Bản q.02, 106 trang, shelfmark TN.057; metadata ghi 33 bài sớ.",
+        "Có các sớ xuất gia quy y thế phát, thiền tăng trụ trì nhập tự, văn quan sám hối kỳ an, thứ nhân sám hối giải bệnh, phu thê xung khắc sám hối.",
+        "Metadata nói thiếu quyển 1 và 3; quyển 2 trùng bản với q.02 số hóa tại Thư viện Quốc gia R.1197."
+      ],
+      "does_not_prove": [
+        "33 bài là 33 bài không trùng với danh mục 75",
+        "đã có đủ toàn bộ bộ sách"
+      ],
+      "rights": "Bản số hóa và OCR để tra cứu; không tái phân phối khi chưa có quyền."
+    },
+    {
+      "id": "SRC-VIETDIEN-CONG-VAN-SO-105",
+      "name": "Việt Điển — Công văn sớ 攻文疏",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/667/1",
+      "supports": [
+        "Thủ bản chữ Hán, shelfmark tnvnpf-140; 105 trang theo bộ đếm trang, 109 trang theo mô tả vật lý.",
+        "Metadata liệt kê Cầu an sớ, Sớ lễ ở đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ."
+      ],
+      "does_not_prove": [
+        "105 trang tương ứng 105 sớ",
+        "chữ 攻 đã được xác nhận là 公"
+      ],
+      "rights": "Dùng làm bản chứng tra cứu; cần giữ nguyên nhan đề và kiểm tra trang tên sách."
+    },
+    {
+      "id": "SRC-HANNOM-CONG-VAN-DO-AM-592",
+      "name": "Viện Nghiên cứu Hán Nôm — Công văn độ âm 攻文度音, mục 592",
+      "type": "institutional_catalogue",
+      "url": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=1079",
+      "supports": [
+        "Bình Dân Nguyễn Văn Khẩn soạn năm Nhâm Tuất; 1 bản viết, 176 trang, 1 mục lục, có chữ Nôm; ký hiệu VHb.169.",
+        "Các bài văn chầu khi thỉnh Phật, lập đàn chay, siêu độ vong hồn; các bài sớ cúng tiên linh, phụ mẫu trong tuần tiết."
+      ],
+      "does_not_prove": [
+        "năm Nhâm Tuất cụ thể khi chưa định niên",
+        "toàn văn đã có bản scan công khai"
+      ],
+      "rights": "Hồ sơ thư mục của Viện; cần xem bản gốc theo quy định của kho."
+    },
+    {
+      "id": "SRC-VIETDIEN-CAC-KHOA-CUNG-THONG-DUNG",
+      "name": "Việt Điển — Các khoa cúng thông dụng 各科供通用",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/670/1",
+      "supports": [
+        "Thủ bản chữ Hán, shelfmark tnvnpf-092; 108 trang trên bộ đếm và 110 trang theo mô tả vật lý.",
+        "Ghi bốn khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực."
+      ],
+      "does_not_prove": [
+        "đây là danh mục toàn bộ khoa cúng thông dụng",
+        "tác giả/niên đại đã xác định"
+      ],
+      "rights": "Bản số hóa để tra cứu; quyền ảnh và OCR cần kiểm tra."
+    },
+    {
+      "id": "SRC-VIETDIEN-CUNG-PHAT-185",
+      "name": "Việt Điển — Cúng Phật khoa 供佛科",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/705/1",
+      "supports": [
+        "Shelfmark tnvnpf-134, thủ bản chữ Hán, 185 trang theo bộ đếm Việt Điển; mô tả vật lý/đối tác khác ghi 193 trang.",
+        "Metadata ghi Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa."
+      ],
+      "does_not_prove": [
+        "185 và 193 trang là hai bản khác nhau; cần đối chiếu cách đếm tờ/trang",
+        "quyền tái phân phối"
+      ],
+      "rights": "Ghi nhận sai khác số trang giữa hai nền tảng; tra cứu ảnh tại kho gốc."
+    },
+    {
+      "id": "SRC-VIETDIEN-CUNG-THANH-25",
+      "name": "Việt Điển — Cúng Thánh khoa 供聖科",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/476/1",
+      "supports": [
+        "Thủ bản chữ Hán, shelfmark tnvnpf-139, 25 trang; khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm."
+      ],
+      "does_not_prove": [
+        "nghi thức dùng chung cho mọi địa phương"
+      ],
+      "rights": "Tra cứu bản số hóa; quyền tái phân phối cần kiểm tra."
+    },
+    {
+      "id": "SRC-VIETDIEN-CUNG-TON-SU-32",
+      "name": "Việt Điển — Cúng Tôn sư khoa 供尊師科",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/155/1",
+      "supports": [
+        "Thủ bản chữ Hán, shelfmark TN.119, 32 trang; khoa cúng tôn sư/gia tiên vào ngày sóc vọng cho người đã mất."
+      ],
+      "does_not_prove": [
+        "đồng nhất với mọi khoa cúng Tổ"
+      ],
+      "rights": "Tra cứu bản số hóa; quyền tái phân phối cần kiểm tra."
+    },
+    {
+      "id": "SRC-VIETDIEN-CHUC-THUC-15",
+      "name": "Việt Điển — Chúc thực khoa 祝食科",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/463/1",
+      "supports": [
+        "Thủ bản chữ Hán, shelfmark tnvnpf-142, 15 trang; metadata dẫn các khoa cúng Phật thông dụng và có Quy sơn sớ 皈山疏."
+      ],
+      "does_not_prove": [
+        "Quy sơn sớ là bản văn độc lập đã được phiên âm"
+      ],
+      "rights": "Tra cứu bản số hóa; quyền tái phân phối cần kiểm tra."
+    },
+    {
+      "id": "SRC-VIETDIEN-TONG-THAN-93",
+      "name": "Việt Điển — Tống thần khoa 送神科",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/648/3",
+      "supports": [
+        "Thủ bản chữ Hán, shelfmark tnvnpf-118, 93 trang; metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa, Quy sơn sớ."
+      ],
+      "does_not_prove": [
+        "mọi khoa này cùng một hệ nghi thức"
+      ],
+      "rights": "Tra cứu bản số hóa; quyền tái phân phối cần kiểm tra."
+    },
+    {
+      "id": "SRC-VIETDIEN-TAO-DONG-TO-SU-52",
+      "name": "Việt Điển — Tào Động chính tông lịch đại Tổ sư khoa 漕洞正宗歷代祖師科",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/386/2",
+      "supports": [
+        "Thủ bản Chùa Phổ Nhân, shelfmark 普仁禪寺037, 52 trang; nội dung có sắc phong các vị Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750)."
+      ],
+      "does_not_prove": [
+        "đây là cùng sách với Uy nghi Thiền môn"
+      ],
+      "rights": "Tra cứu bản số hóa; quyền tái phân phối cần kiểm tra."
+    },
+    {
+      "id": "SRC-VIETDIEN-THUY-LUC-430",
+      "name": "Việt Điển — Thủy Lục chư khoa, bản Thắng Nghiêm 1894, ba quyển",
+      "type": "digitized_primary_witness",
+      "url": "https://viet-dien.com/read/124/1",
+      "supports": [
+        "Ba quyển: q.01 152 trang, q.02 132 trang, q.03 148 trang; shelfmarks TN.032, TN.033 và TN.035.",
+        "Người soạn theo metadata: Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu."
+      ],
+      "does_not_prove": [
+        "tổng 430 trang khớp tổng trang từng quyển (152+132+148=432); cần ghi nhận chênh lệch bộ đếm",
+        "đồng nhất với các bản Phổ Nhân"
+      ],
+      "rights": "Ảnh do nguồn thư viện cung cấp; quyền tái sử dụng phải xét riêng."
+    },
+    {
+      "id": "SRC-VIETDIEN-THUY-LUC-119",
+      "name": "Việt Điển — Thủy Lục chư khoa thủ bản, tnvnpf-137",
+      "type": "digitized_handwritten_witness",
+      "url": "https://viet-dien.com/read/687/1",
+      "supports": [
+        "122 trang theo mô tả vật lý, 119 trang theo bộ đếm trang; shelfmark tnvnpf-137.",
+        "Mục lục nêu Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh."
+      ],
+      "does_not_prove": [
+        "các đầu mục xuất hiện trong mọi bản Thủy Lục"
+      ],
+      "rights": "Ảnh do nguồn thư viện cung cấp; quyền tái sử dụng phải xét riêng."
+    },
+    {
+      "id": "SRC-VIETDIEN-THUY-LUC-74",
+      "name": "Việt Điển — Thủy Lục chư khoa, Hồng Phúc Tự tàng bản",
+      "type": "digitized_primary_witness",
+      "url": "https://viet-dien.com/read/25/1",
+      "supports": [
+        "R.584, bản khắc in, 74 trang theo bộ đếm; thư viện ghi Hồng Phúc Tự tàng bản.",
+        "Hồ sơ dẫn Thọ, trang 411."
+      ],
+      "does_not_prove": [
+        "đồng nhất với Thủy Lục toàn tập 1887"
+      ],
+      "rights": "Ảnh do nguồn thư viện cung cấp; quyền tái sử dụng phải xét riêng."
+    },
+    {
+      "id": "SRC-VIETDIEN-THUY-LUC-434",
+      "name": "Việt Điển — Thủy Lục chư khoa, bản Phổ Nhân ba quyển",
+      "type": "digitized_primary_witness",
+      "url": "https://viet-dien.com/read/433/2",
+      "supports": [
+        "Ba quyển, 434 trang theo bộ đếm; q.1 136, q.2 158, q.3 148 trang theo mô tả.",
+        "Mục lục nêu Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi."
+      ],
+      "does_not_prove": [
+        "cùng một bản với bản Thắng Nghiêm 1894"
+      ],
+      "rights": "Ảnh do nguồn thư viện cung cấp; quyền tái sử dụng phải xét riêng."
+    },
+    {
+      "id": "SRC-VIETDIEN-THUY-LUC-TAPTU-118",
+      "name": "Việt Điển — Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "type": "digitized_primary_witness",
+      "url": "https://viet-dien.com/read/686/1",
+      "supports": [
+        "122 trang theo mô tả vật lý, 118 trang theo bộ đếm; Chùa Phổ Nhân, shelfmark 普仁禪寺041.",
+        "Người thọ trì: Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ; niên đại ghi Quý Dậu.",
+        "Có Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi."
+      ],
+      "does_not_prove": [
+        "năm Quý Dậu cụ thể",
+        "người thọ trì là người soạn"
+      ],
+      "rights": "Ảnh do nguồn thư viện cung cấp; quyền tái sử dụng phải xét riêng."
     }
   ],
   "unresolved": [
