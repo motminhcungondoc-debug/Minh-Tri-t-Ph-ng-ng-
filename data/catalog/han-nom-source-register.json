@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "register_id": "HM-HN-SOURCE-REGISTER-2026-12-11",
-  "accessed_date": "2026-12-11",
-  "policy": "Nguồn là đầu mối tra cứu, không phải giấy phép tái phân phối. Ghi riêng nguồn sơ cấp, thứ cấp, dữ liệu tham chiếu và điều kiện quyền. Không tạo toàn văn, bản scan, phiên âm, Pinyin, dịch hoặc giáo trình nếu chưa có bản chứng và người hiệu đính.",
+  "accessed_date": "2026-12-12",
+  "policy": "Nguồn dùng để xác định metadata, bản chứng và hướng khảo cứu. Không coi khả năng xem công khai là giấy phép tái phân phối. Bản văn thuộc phạm vi công cộng hoặc có giấy phép phù hợp có thể được xử lý riêng sau khi kiểm tra quyền của tác phẩm, bản dịch, bản chụp và dữ liệu số.",
   "sources": [
     {
       "id": "SRC-NLV-HANNOM-001",
@@ -255,6 +255,203 @@
         "toàn bộ văn bản đã có bản dịch chuẩn"
       ],
       "rights": "Dẫn nguồn bài nghiên cứu; không chép lại toàn văn khi chưa kiểm tra quyền."
+    },
+    {
+      "id": "SRC-SD-CV-PDF-001",
+      "name": "Sớ Điệp Công Văn — bản mục lục PDF",
+      "type": "digitized_table_of_contents",
+      "url": "https://daitangkinh.truyenphatgiao.com/Resource/Dai-Tang-Kinh-Viet-Nam/Thich-Tin-Nghia/MucLuc-SoDiepCongVan.pdf",
+      "supports": [
+        "23 tên sớ trong riêng danh mục này: 3 sớ cầu an, 10 sớ cầu siêu, 10 sớ khác",
+        "13 điệp cầu siêu, 8 điệp cúng đám, 10 trạng và 6 loại văn khác"
+      ],
+      "does_not_prove": [
+        "đây là danh mục đầy đủ toàn quốc",
+        "các tên trong mục lục đều có bản văn toàn văn hoặc cùng truyền thống"
+      ],
+      "rights": "Chỉ dùng metadata và thông tin thư mục; không tái đăng PDF hoặc bản văn khi chưa xác minh quyền."
+    },
+    {
+      "id": "SRC-VNPF-SAT-001",
+      "name": "VNPF SAT IIIF — Bộ sưu tập hiện vật Hán Nôm",
+      "type": "digitized_manuscript_catalogue",
+      "url": "https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/vnpf-sat/item",
+      "supports": [
+        "Hiện vật Cúng Phật khoa (item 1526), Thủy lục chư khoa (item 1529), Công văn sớ (item 1532)",
+        "Metadata mô tả các khoa Phát tấu, Phát đại quan đan, Tiếp linh, Triệu linh và các sớ cầu an, sớ lễ đình, sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ"
+      ],
+      "does_not_prove": [
+        "OCR hoặc mô tả thư mục là bản chép chuẩn",
+        "quyền tái sử dụng ảnh scan hoặc toàn văn"
+      ],
+      "rights": "Dẫn hiện vật và metadata; chỉ tải, OCR, chép hoặc công bố theo điều khoản và quyền của từng hiện vật."
+    },
+    {
+      "id": "SRC-VNPF-CUNG-PHAT-1526",
+      "name": "VNPF SAT IIIF — Cúng Phật khoa, item 1526",
+      "type": "digitized_handwritten_witness",
+      "url": "https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/vnpf-sat/item/1526",
+      "supports": [
+        "Bản chép tay chữ Hán; metadata ghi Cúng Phật khoa, Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa"
+      ],
+      "does_not_prove": [
+        "đã phiên âm hoặc dịch",
+        "được phép tải lại toàn bộ ảnh"
+      ],
+      "rights": "Bản chứng để đối chiếu tại kho gốc; quyền từng ảnh chưa được xác minh."
+    },
+    {
+      "id": "SRC-VNPF-THUY-LUC-1529",
+      "name": "VNPF SAT IIIF — Thủy lục chư khoa, item 1529",
+      "type": "digitized_manuscript_witness",
+      "url": "https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/vnpf-sat/item/1529",
+      "supports": [
+        "Metadata ghi Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh"
+      ],
+      "does_not_prove": [
+        "các tên và thứ tự này áp dụng cho mọi bản Thủy Lục"
+      ],
+      "rights": "Dẫn hiện vật; không tái phân phối ảnh khi chưa có quyền."
+    },
+    {
+      "id": "SRC-VNPF-CONG-VAN-SO-1532",
+      "name": "VNPF SAT IIIF — Công văn sớ, item 1532",
+      "type": "digitized_manuscript_witness",
+      "url": "https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/vnpf-sat/item/1532",
+      "supports": [
+        "Metadata mô tả các bài sớ, tấu trình cầu an, giải bệnh/tai ương; nêu Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ"
+      ],
+      "does_not_prove": [
+        "đây là toàn bộ các sớ Việt Nam",
+        "các bản văn có thể dùng chung giữa các cộng đồng"
+      ],
+      "rights": "Dẫn metadata; cần xem từng hiện vật và quyền trước khi trích chép."
+    },
+    {
+      "id": "SRC-PHATTUVN-RITUAL-2009-003",
+      "name": "Nguyễn Hùng — Thực trạng nghi lễ Phật giáo hiện nay, phần 3",
+      "type": "secondary_fieldwork_study",
+      "url": "https://www.phattuvietnam.net/thuc-trang-nghi-le-phat-giao-hien-nay-phan-3/",
+      "supports": [
+        "Khảo sát một số khóa lễ tại chùa Phúc Khánh năm 2009",
+        "Các tên sớ Tiếp linh, Trạng mã, Biểu âm, Phật âm, Cấp vong và sự thay đổi trình tự trong thực hành"
+      ],
+      "does_not_prove": [
+        "đây là trình tự chung của mọi chùa",
+        "toàn văn các mẫu sớ"
+      ],
+      "rights": "Dẫn nghiên cứu và bối cảnh khảo sát; không biến ghi nhận địa phương thành quy phạm toàn quốc."
+    },
+    {
+      "id": "SRC-PHATHOC-CUNGTO-001",
+      "name": "Tìm hiểu Khoa cúng Tổ tại một số ngôi chùa ở miền Bắc",
+      "type": "secondary_scholarly_study",
+      "url": "https://phathoc.vn/tim-hieu-khoa-cung-to-tai-mot-so-ngoi-chua-o-mien-bac.html",
+      "supports": [
+        "Khoa cúng Tổ là văn bản phục vụ ngày giỗ Tổ tại một số chùa miền Bắc; phân biệt với kinh điển Phật giáo"
+      ],
+      "does_not_prove": [
+        "một nghi quỹ thống nhất trên toàn quốc",
+        "mục lục đầy đủ của các bản chùa"
+      ],
+      "rights": "Dẫn nghiên cứu; cần khảo sát từng bản cụ thể."
+    },
+    {
+      "id": "SRC-PHASU-KHOANGHI-2002",
+      "name": "Pháp Sự Khoa Nghi (3 tập), HT. Thích Huyền Quang",
+      "type": "digitized_book_reference",
+      "url": "https://www.niemphat.vn/downloads/thuyet-phap/nghi-thuc/phap-su-khoa-nghi-ht-huyen-quang.pdf",
+      "supports": [
+        "Mục lục ba tập, Chùa Quang Thiện, California, ấn hành 2002",
+        "Các nghi lễ Giao thừa, Niết bàn, vía Quan Âm, Phật Đản; tang lễ, di kim quan, phát dẫn, hạ huyệt, hỏa táng; văn sớ/thiếp/điệp"
+      ],
+      "does_not_prove": [
+        "quyền tái phân phối bản PDF",
+        "các bản sớ trong sách là bản dùng chung cho mọi truyền thống"
+      ],
+      "rights": "Dùng làm nguồn đối chiếu; không đăng lại toàn văn hoặc scan nếu chưa xác định quyền."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-3638",
+      "name": "Viện Nghiên cứu Hán Nôm — mục 3638 Thủy Lục chư khoa",
+      "type": "institutional_catalogue",
+      "url": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8352",
+      "supports": [
+        "4 bản in và 1 bản viết; AC.340 (1797), VHt.19 (1894), VHt.12, Paris SA.PD.2348, AC.92"
+      ],
+      "does_not_prove": [
+        "các bản có cùng số trang, cùng thứ tự khoa hoặc cùng tác giả"
+      ],
+      "rights": "Dẫn thông tin thư mục; muốn sao chụp phải tuân thủ quy định của Viện."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-1894",
+      "name": "Thư viện Quốc gia — Thủy Lục chư khoa các quyển năm 1894",
+      "type": "digitized_catalogue_witnesses",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=cl&cl=CL1&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "Hồ sơ số hóa q.01 R.1371, q.02 R.1372, q.03 R.1373, q.04 R.1374 và q.06 R.1376; số trang mỗi quyển khác nhau"
+      ],
+      "does_not_prove": [
+        "đã có đủ mọi quyển trong bộ",
+        "quyền tái phân phối ảnh"
+      ],
+      "rights": "Tra cứu và dẫn mã kho; quyền ảnh phải xét theo từng hồ sơ."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-1924",
+      "name": "Thư viện Quốc gia — Thủy Lục chư khoa, Hưng Phúc Tự 1924",
+      "type": "digitized_catalogue_witnesses",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXVXxw1924&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "q.01 R.1052, q.02 R.1053, q.04 R.1054; mục lục mô tả Nghênh sư, Thỉnh kinh, Toát linh, Cung tài, Triệu linh, Thỉnh Phật, Phóng sinh, Mông Sơn, Phóng đăng"
+      ],
+      "does_not_prove": [
+        "đây là cùng truyền bản với bản 1894"
+      ],
+      "rights": "Tra cứu và dẫn mã kho; quyền ảnh phải xét theo từng hồ sơ."
+    },
+    {
+      "id": "SRC-NLV-THUY-LUC-TOAN-TAP-1887",
+      "name": "Thư viện Quốc gia — Thủy Lục Toàn Tập, Hồng Phúc Tự 1887",
+      "type": "digitized_catalogue_witness",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=CdjlbdgGlQRXZcfY1887&e=-------vi-20--1--txt-txIN%7CtxME------",
+      "supports": [
+        "Nhan đề 水陸全集, Hồng Phúc Tự tàng bản, Đồng Khánh nhị niên 1887, R.1067; quyển 1 có 59 trang; thư mục được dẫn mô tả 29 khoa"
+      ],
+      "does_not_prove": [
+        "29 khoa là số khoa của mọi bản Thủy Lục chư khoa"
+      ],
+      "rights": "Dẫn thư mục và mã kho; quyền ảnh phải xét riêng."
+    },
+    {
+      "id": "SRC-HUEQUANG-TAP-TIEU-001",
+      "name": "Thích Không Hạnh — Các truyền bản Tạp Tiếu chư khoa",
+      "type": "secondary_textual_study",
+      "url": "https://thuvienhuequang.vn/blogs/bai-viet/cac-truyen-ban-tap-tieu-chu-khoa",
+      "supports": [
+        "Liễu Chàng 1848: 5 tập, 37 khoa, 380 trang",
+        "Yên Viên 1858: 7 tập, 444 trang",
+        "Xuân Lôi 1892: 5 tập, 57 khoa",
+        "Số lượng và thứ tự khoa khác nhau giữa các truyền bản"
+      ],
+      "does_not_prove": [
+        "mọi sai khác đã được hiệu đính theo ảnh gốc"
+      ],
+      "rights": "Dẫn khảo cứu thứ cấp; không thay cho đối chiếu ảnh từng bản."
+    },
+    {
+      "id": "SRC-APP-NEUNGIAN-052",
+      "name": "Nhân Gian Phật Giáo — hồ sơ ứng dụng",
+      "type": "app_catalogue_reference",
+      "url": "https://apps.apple.com/us/app/nh%C3%A2n-gian-ph%E1%BA%ADt-gi%C3%A1o/id1564114140",
+      "supports": [
+        "Ứng dụng giới thiệu nhóm Khoa Cúng Phương Tiện với số lượng 52 cuốn"
+      ],
+      "does_not_prove": [
+        "đã kiểm kê tên, phiên bản, bản chứng và quyền của đủ 52 cuốn"
+      ],
+      "rights": "Chỉ dùng làm đầu mối kiểm kê; không sao chép nội dung ứng dụng khi chưa có quyền."
     }
   ],
   "unresolved": [
