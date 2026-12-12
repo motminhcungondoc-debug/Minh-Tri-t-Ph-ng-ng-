@@ -67,7 +67,8 @@ try {
       const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.left+r.width/2, r.top+r.height/2);
       return hit === el || el.contains(hit);
     }), `bottom menu must receive taps: ${JSON.stringify(bottomMenuHit)}`);
-    await page.locator('.rs-bottom-nav [data-rs-menu]').tap();
+    const bottomMenuBox = await page.locator('.rs-bottom-nav [data-rs-menu]').boundingBox();
+    await page.touchscreen.tap(bottomMenuBox.x + bottomMenuBox.width / 2, bottomMenuBox.y + bottomMenuBox.height / 2);
     assert.equal(await page.locator('body').evaluate(el => el.classList.contains('rs-menu-open')), true);
     await page.locator('.rs-section-nav a[data-rs-index="1"]').tap();
     assert.equal(await page.locator('.research-layout main > .section').nth(1).isVisible(), true, 'domain page drawer tab must switch section');
