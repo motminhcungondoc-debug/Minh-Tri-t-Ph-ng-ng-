@@ -17,6 +17,7 @@ on:
       - 'scripts/validate-preview.mjs'
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
+      - 'scripts/validate-so-workshop.mjs'
       - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
 jobs:
@@ -31,6 +32,8 @@ jobs:
         run: node scripts/validate-preview.mjs
       - name: Validate source provenance and editorial content
         run: node scripts/validate-content.mjs
+      - name: Validate sớ workshop and CSV batch import
+        run: node scripts/validate-so-workshop.mjs
       - name: Assemble allowlisted public output
         run: node scripts/build-public-site.mjs
       - name: Verify public output and privacy boundary
