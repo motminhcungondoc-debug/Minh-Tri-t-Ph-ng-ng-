@@ -250,7 +250,8 @@ function makeSowPages(d,layer){
  pages.push({title:"I · ĐẦU SỚ",body:intro});
  pages.push({title:"II · LÒNG SỚ",body:d.content||"CHƯA CÓ NỘI DUNG LÒNG SỚ\n\nHãy nhập phần văn sớ đã có bản chứng và được đối chiếu vào ô “LÒNG SỚ · nội dung văn sớ”. Phần này được dành riêng thành một trang, không bị ẩn trong phần thông tin tín chủ."});
  if(layer==="quocngu"||layer==="reading"){
-  if(d.reading)pages.push({title:"III · ÂM HÁN–VIỆT",body:d.reading});
+  if(d.han)pages.push({title:"NGUYÊN VĂN HÁN / NÔM",body:d.han});
+  if(d.reading)pages.push({title:"ÂM HÁN–VIỆT",body:d.reading});
   if(d.pinyin)pages.push({title:"IV · PINYIN QUAN THOẠI",body:d.pinyin});
   if(d.translation)pages.push({title:"V · DỊCH NGHĨA & CHÚ GIẢI",body:d.translation});
  }else if(layer==="han"&&d.han)pages.push({title:"III · NGUYÊN VĂN HÁN / NÔM",body:d.han});
