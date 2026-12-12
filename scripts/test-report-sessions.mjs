@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, stat, mkdir } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
 
@@ -50,6 +50,13 @@ try {
   await page.locator('[data-export-report-template]').click();
   const template = await templateDownload;
   assert.match(template.suggestedFilename(), /\.md$/, 'report template must export as Markdown');
+  await mkdir(resolve('test-artifacts'), { recursive: true });
+  const markdownPath = resolve('test-artifacts', template.suggestedFilename());
+  await template.saveAs(markdownPath);
+  const markdown = await readFile(markdownPath, 'utf8');
+  assert.match(markdown, /Mười hai cung/);
+  assert.match(markdown, /Tứ Hóa/);
+  assert.match(markdown, /Chưa có dữ liệu/);
   const jsonDownload = page.waitForEvent('download');
   await page.locator('[data-export-report]').click();
   const json = await jsonDownload;
