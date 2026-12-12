@@ -14,7 +14,7 @@ const required = [
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/sinh-trac-hoc.html',
-  'research/data/han-dictionary.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/domain-research-sources.json',
+  'research/data/han-dictionary.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/han-nom-source-register.json','research/data/domain-research-sources.json',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'shared/research-shell.css','shared/research-shell.js',
@@ -42,6 +42,15 @@ const appSW = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf
 const research = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
 const thoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
 const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf8');
+const hanVietPage = await readFile(resolve(root, 'research/tu-dien-han-viet.html'), 'utf8');
+const hanNomPage = await readFile(resolve(root, 'research/tu-dien-han-nom.html'), 'utf8');
+const calligraphyPage = await readFile(resolve(root, 'research/thu-phap.html'), 'utf8');
+const hanVietData = JSON.parse(await readFile(resolve(root, 'research/data/han-dictionary.json'), 'utf8'));
+const hanNomData = JSON.parse(await readFile(resolve(root, 'research/data/nom-dictionary.json'), 'utf8'));
+const calligraphyData = JSON.parse(await readFile(resolve(root, 'research/data/calligraphy-collection.json'), 'utf8'));
+const domainSources = JSON.parse(await readFile(resolve(root, 'research/data/domain-research-sources.json'), 'utf8'));
+const hanNomSourcesPublic = JSON.parse(await readFile(resolve(root, 'research/data/han-nom-source-register.json'), 'utf8'));
+const thieuChuuTab = await readFile(resolve(root, 'research/data/thieu-chuu-han-viet.tab'), 'utf8');
 const ritualAtlas = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
 const familyManual = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
 const soEssay = await readFile(resolve(root, 'research/vi-sao-co-so-sach.html'), 'utf8');
@@ -108,6 +117,14 @@ assert.ok(progressReport.includes('17 CODEPOINT') && progressReport.includes('27
 assert.match(pricing, /<meta name="robots" content="index,follow">/);
 assert.ok(app.includes('id="bao-cao-cua-toi"') && app.includes('id="reportBuilder"') && appJs.includes('reportStoreKey') && appJs.includes('data-export-report-template'), 'service selection must create local report sessions with checkpoints and exportable report templates');
 assert.equal((pricing.match(/class="card"/g)||[]).length,7,'pricing page must contain seven approved digital-product categories; ritual service pricing is excluded');
+assert.equal(hanVietData.entries.length,1012,'Unihan character metadata corpus must preserve 1,012 records');
+assert.equal(thieuChuuTab.split(/\\r?\\n/).filter(Boolean).length,9897,'Thiều Chửu Hán-Việt corpus must preserve 9,897 entries');
+assert.equal(hanNomData.entries.length,66,'Hán Nôm starter corpus must preserve 66 attested entries');
+assert.equal(calligraphyData.works.length,8,'calligraphy gallery must preserve eight museum records');
+assert.ok(hanNomData.sources[0].license.includes('CC BY-SA 4.0'),'Hán Nôm source license and attribution must be recorded');
+assert.ok(hanVietPage.includes('Từ điển Hán–Việt') && hanVietPage.includes('thieu-chuu-han-viet.tab'),'separate Hán-Việt dictionary must load the Thiều Chửu corpus');
+assert.ok(hanNomPage.includes('Từ điển Hán Nôm') && hanNomPage.includes('HanaMinA-ProjectSubset.woff2'),'separate Hán Nôm dictionary must use the bundled extended glyph font');
+assert.ok(calligraphyPage.includes('collectionapi.metmuseum.org') && calligraphyPage.includes('isPublicDomain'),'calligraphy gallery must check image rights at runtime');
 for(const price of ['500.000đ','900.000–1.500.000đ','1.800.000–2.500.000đ','Từ 2.000.000đ']) assert.ok(pricing.includes(price),'missing founder-approved price band: '+price);
 for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','2.000.000–5.000.000đ']) assert.ok(!pricing.includes(oldPrice),'unapproved legacy price must not be public: '+oldPrice);
 for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','149.000–299.000đ','150.000–350.000đ','2.000.000–5.000.000đ','99.000–199.000đ']) assert.ok(!app.includes(oldPrice) && !assistant.includes(oldPrice),'unapproved legacy price must not appear in app/assistant: '+oldPrice);
