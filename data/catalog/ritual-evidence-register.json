@@ -33,7 +33,13 @@
       "source_refs": [
         "SRC-NLV-THUY-LUC-3638"
       ],
-      "status": "catalogued"
+      "status": "catalogued",
+      "creator": "Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu (theo Creator field của Nom Foundation cho bản Thắng Nghiêm 1894)",
+      "pages_by_catalogue": {
+        "vien_han_nom": 150,
+        "nom_foundation": 152
+      },
+      "note": "Giữ nguyên sai khác số trang giữa hai hồ sơ thư mục; không tự chọn một con số làm chuẩn."
     },
     {
       "id": "WIT-THUY-LUC-VHT12",
@@ -119,7 +125,7 @@
       "edition": "R.1374",
       "date": "1894",
       "format": "bản khắc in số hóa",
-      "pages": 60,
+      "pages": 78,
       "repository": "Thư viện Quốc gia Việt Nam",
       "source_refs": [
         "SRC-NLV-THUY-LUC-1894"
@@ -190,6 +196,51 @@
         "SRC-NLV-THUY-LUC-TOAN-TAP-1887"
       ],
       "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-THUY-LUC-PHONHAN-043",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "PNVNPF-031-02 / 普仁禪寺043",
+      "date": "chưa rõ",
+      "format": "bản khắc in",
+      "pages": 158,
+      "repository": "Chùa Phổ Nhân / Nom Foundation",
+      "creator": "Anonymous",
+      "source_refs": [
+        "SRC-NOMFOUNDATION-THUY-LUC-PHONHAN-043"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Mục lục riêng gồm Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi."
+    },
+    {
+      "id": "WIT-THUY-LUC-MANUSCRIPT-137",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "TNVNPF-137",
+      "date": "chưa rõ",
+      "format": "thủ bản viết tay",
+      "pages": 122,
+      "repository": "Nom Foundation / Chùa Thắng Nghiêm Shaman",
+      "creator": "Anonymous",
+      "source_refs": [
+        "SRC-NOMFOUNDATION-THUY-LUC-MANUSCRIPT-137"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Mục lục riêng gồm Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh."
+    },
+    {
+      "id": "WIT-THUY-LUC-TAPTU-041",
+      "work": "Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "edition": "PNVNPF-030 / 普仁禪寺041",
+      "date": "Quý Dậu (chưa định niên)",
+      "format": "bản khắc in",
+      "pages": 122,
+      "repository": "Chùa Phổ Nhân / Nom Foundation",
+      "creator": "Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ thọ trì (theo metadata)",
+      "source_refs": [
+        "SRC-NOMFOUNDATION-THUY-LUC-TAPTU-041"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Mục lục ghi Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi."
     }
   ],
   "ritual_entries": [
