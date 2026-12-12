@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v32';
+const CACHE='minh-triet-app-shell-v33';
 const FILES=[
   './',
   './index.html',
@@ -24,6 +24,8 @@ const FILES=[
   '../data/catalog/knowledge-domains.json',
   '../data/catalog/source-register.json',
   '../data/catalog/so-register-extended.json',
+  '../data/catalog/ritual-evidence-register.json',
+  '../data/catalog/ritual-collections.json',
   '../preview-site/fonts/HanaMinA-ProjectSubset.woff2',
   '../preview-site/fonts/HanaMinB-ProjectSubset.woff2',
   '../preview-site/fonts/LICENSE-Hanazono.txt',
