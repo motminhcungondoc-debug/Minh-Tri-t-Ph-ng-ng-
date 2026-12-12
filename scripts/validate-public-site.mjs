@@ -67,7 +67,8 @@ assert.ok(design.includes('zalo.me/09885599920'), 'unified interface page must p
 assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
 assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
 
-assert.ok(app.includes('id="modules-space"') && app.includes('data-ai-provider="gemini"'));
+assert.ok(app.includes('id="modules-space"') && !app.includes('class="ai-bridge"'));
+assert.ok(app.includes('href="./tro-ly.html">Trợ lý tiếp đón ↗</a>'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
 assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm tra quyền tại nguồn') && appJs.includes('source-rights') && appJs.includes('Điều khoản & quyền'), 'source cards must expose clickable source and rights links');
 assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('upload.wikimedia.org'), 'app must use the compact calm visual system');
