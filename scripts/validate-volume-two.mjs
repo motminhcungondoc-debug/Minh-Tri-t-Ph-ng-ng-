@@ -9,6 +9,7 @@ const buildPath = 'scripts/build-public-site.mjs';
 const page = await readFile(pagePath, 'utf8');
 const app = await readFile(appPath, 'utf8');
 const sw = await readFile(swPath, 'utf8');
+const publicSw = await readFile('public-site/sw.js', 'utf8');
 const build = await readFile(buildPath, 'utf8');
 const ritualPage = await readFile('minh-triet-phuong-dong/khoa-nghi-so-sach.html', 'utf8');
 const sRegister = JSON.parse(await readFile('data/catalog/so-register-extended.json', 'utf8'));
@@ -25,6 +26,12 @@ if (!sRegister.records.every(record => record.editorial_status?.full_text_status
 }
 if (ritualEvidence.ritual_entries.length !== 50 || ritualEvidence.work_witnesses.length !== 21 || sourceRegister.sources.length !== 65) {
   throw new Error('Ritual evidence and source-register counts have changed; review before claiming completeness.');
+}
+if (!ritualPage.includes('atlasEvidenceResults') || !ritualPage.includes('ritual-evidence-register.json') || !ritualPage.includes('source-register.json')) {
+  throw new Error('The single atlas search must include all evidence, witness and source registries.');
+}
+if (!sw.includes('../data/catalog/ritual-evidence-register.json') || !sw.includes('../data/catalog/ritual-collections.json') || !publicSw.includes('/data/catalog/ritual-evidence-register.json') || !publicSw.includes('/data/catalog/ritual-collections.json')) {
+  throw new Error('App and public service workers must cache all ritual evidence datasets.');
 }
 if (!ritualPage.includes('atlas-record-stage') || !ritualPage.includes('AES-GCM-256') || !ritualPage.includes('PBKDF2-SHA-256')) {
   throw new Error('Ritual atlas must display editorial status and encrypted portable vault controls.');
