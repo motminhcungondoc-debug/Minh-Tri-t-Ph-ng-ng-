@@ -1,6 +1,6 @@
 {
-  "schema_version": "0.3.0",
-  "status": "two_met_cursive_calligraphy_records_api_rights_checked_before_display",
+  "schema_version": "1.0.0",
+  "status": "eight_museum_records_runtime_rights_checked_before_display",
   "sample_text": {
     "text": "天地玄黃",
     "han_viet": "Thiên Địa Huyền Hoàng",
@@ -108,41 +108,157 @@
   ],
   "works": [
     {
-      "id": "MET-64049",
-      "met_object_id": 64049,
-      "title": "Thousand-character Essay written in cursive script",
-      "title_vi": "Thiên Tự Văn viết bằng Thảo thư — bản thác",
-      "date": "Thế kỷ 20",
-      "culture": "China",
-      "medium": "Mực trên giấy",
-      "classification": "Rubbing",
-      "object_number": "1977.375.34a–c",
-      "script_style": "草書 · Thảo thư",
-      "note": "Bản thác (rubbing) trong bộ sưu tập The Met; không phải bút tích gốc của Hoài Tố. Hồ sơ bảo tàng ghi Public Domain; ảnh chỉ hiện khi API xác nhận isPublicDomain=true.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/64049",
-      "rights": "Public Domain / The Met Open Access; runtime API verification required.",
+      "id": "MET-64029",
+      "met_object_id": 64029,
+      "script_style": "楷書 · Chân/Khải",
+      "artist": "Yan Zhenqing / Nhan Chân Khanh (source stele); 20th-century rubbing",
+      "title_vi": "Bia miếu họ Nhan — bản thác Khải thư",
+      "note": "Bản thác thế kỷ 20 của bia dựng năm 780; không phải thủ bút nguyên bản.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/64029",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
       "source_ids": [
-        "SRC-MET-64049"
+        "SRC-MET-64029"
+      ]
+    },
+    {
+      "id": "MET-36122",
+      "met_object_id": 36122,
+      "script_style": "楷書 · Chân/Khải",
+      "artist": "Weng Tonghe / Ông Đồng Hòa",
+      "title_vi": "Đối liễn Khải thư",
+      "note": "Tác phẩm Khải thư triều Thanh; dùng làm mẫu thư pháp độc lập.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/36122",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
+      "source_ids": [
+        "SRC-MET-36122"
       ]
     },
     {
       "id": "MET-51869",
       "met_object_id": 51869,
-      "title": "Calligraphy (Caoshu)",
-      "title_vi": "Thảo thư (Caoshu) — mô phỏng phong cách Hoài Tố",
-      "date": "Minh hoặc Thanh (theo hồ sơ The Met)",
-      "culture": "China",
-      "medium": "Thủ quyển; mực trên giấy",
-      "classification": "Calligraphy",
-      "object_number": "1989.363.1",
-      "script_style": "草書 · Thảo thư",
-      "note": "The Met ghi tác giả vô danh, theo phong cách Hoài Tố (After Huaisu); không phải bút tích của Hoài Tố và không gán tác giả cụ thể.",
+      "script_style": "草書 · Thảo",
+      "artist": "Unidentified artist, after Huaisu",
+      "title_vi": "Thảo thư theo phong cách Hoài Tố",
+      "note": "The Met ghi tác giả vô danh theo phong cách Hoài Tố; không gán bút tích cho Hoài Tố.",
       "source_url": "https://www.metmuseum.org/art/collection/search/51869",
-      "rights": "The Met Public Domain; runtime API verification required.",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
       "source_ids": [
         "SRC-MET-51869"
       ]
+    },
+    {
+      "id": "MET-64065",
+      "met_object_id": 64065,
+      "script_style": "草書 · Thảo",
+      "artist": "Unidentified / rubbing",
+      "title_vi": "Cursive Calligraphy — bản thác Thảo thư",
+      "note": "Bản thác Thảo thư thế kỷ 20; dùng đối chiếu nét và nhịp bút.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/64065",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
+      "source_ids": [
+        "SRC-MET-64065"
+      ]
+    },
+    {
+      "id": "MET-65630",
+      "met_object_id": 65630,
+      "script_style": "隸書 · Lệ",
+      "artist": "Zheng Fu / Trịnh Phủ",
+      "title_vi": "Câu đối Lệ thư",
+      "note": "Tác phẩm Lệ thư năm 1691; tác giả nổi tiếng với thư pháp Lệ thư khổ lớn.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/65630",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
+      "source_ids": [
+        "SRC-MET-65630"
+      ]
+    },
+    {
+      "id": "MET-51486",
+      "met_object_id": 51486,
+      "script_style": "隸書 · Lệ",
+      "artist": "Lianfang Songfou",
+      "title_vi": "Đôi liễn Lệ thư thể hiện bằng dệt tơ kesi",
+      "note": "Mẫu dệt tơ thế kỷ 19 mô phỏng thư pháp Lệ thư; không phải bút tích trên giấy.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/51486",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
+      "source_ids": [
+        "SRC-MET-51486"
+      ]
+    },
+    {
+      "id": "MET-64061",
+      "met_object_id": 64061,
+      "script_style": "篆書 · Triện",
+      "artist": "Anonymous rubbing",
+      "title_vi": "Thiên Tự Văn viết bằng Triện thư — bản thác",
+      "note": "Bản thác Thiên Tự Văn viết bằng Triện thư, thế kỷ 20.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/64061",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
+      "source_ids": [
+        "SRC-MET-64061"
+      ]
+    },
+    {
+      "id": "MET-64064",
+      "met_object_id": 64064,
+      "script_style": "篆書 · Triện",
+      "artist": "Anonymous rubbing",
+      "title_vi": "Bảng 18 thể Triện — bản thác",
+      "note": "Bản thác bảng 18 thể Triện; dùng so sánh cấu trúc triện thể.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/64064",
+      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
+      "source_ids": [
+        "SRC-MET-64064"
+      ]
     }
   ],
-  "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ phân loại, tác giả hoặc tình trạng khuyết danh của từng tác phẩm; không nhầm bản thác với bút tích gốc hoặc gán sai tác giả."
+  "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ tác giả, tình trạng khuyết danh, bản thác, tác phẩm dệt hoặc bút tích; không nhầm bản thác với bản gốc. Điền Anh Chương chỉ được gắn với các giáo trình Khải/Hành thư đã xác minh; không gán tác phẩm The Met cho ông.",
+  "tian_yingzhang": {
+    "name": "田英章",
+    "han_viet": "Điền Anh Chương",
+    "pinyin": "Tián Yīngzhāng",
+    "styles": [
+      "楷書 · Khải thư",
+      "行書 · Hành thư"
+    ],
+    "bibliographic_sources": [
+      {
+        "title": "当代书坛名家钢笔书法教程（第一辑）",
+        "year": 2012,
+        "isbn": "978-7-313-07899-5",
+        "publisher_url": "https://www.jiaodapress.com.cn/Data/BookContent/12495"
+      },
+      {
+        "title": "田英章硬笔书法入门教程·楷书速成练习",
+        "year": 2013,
+        "isbn": "978-7-313-10006-1",
+        "publisher_url": "https://www.jiaodapress.com.cn/Data/BookContent/12107"
+      },
+      {
+        "title": "田英章硬笔书法入门教程·行书速成练习",
+        "year": 2013,
+        "isbn": "978-7-313-10009-2",
+        "publisher_url": "https://www.jiaodapress.com.cn/Data/BookContent/12108"
+      },
+      {
+        "title": "田英章现代汉语3500字（楷书）（教学版）",
+        "year": 2013,
+        "isbn": "978-7-313-09030-0",
+        "publisher_url": "https://www.jiaodapress.com.cn/Data/BookContent/12279"
+      },
+      {
+        "title": "田英章行书入门基础训练",
+        "year": 2012,
+        "isbn": "978-7-313-07944-2",
+        "publisher_url": "https://www.jiaodapress.com.cn/Data/BookContent/12519"
+      },
+      {
+        "title": "田英章硬笔行书技法",
+        "year": 2011,
+        "isbn": "978-7-313-07273-3",
+        "publisher_url": "https://www.jiaodapress.com.cn/Data/BookContent/12641"
+      }
+    ],
+    "rights_note": "Bibliographic references only. Do not copy or display copyrighted page samples, scans, videos or book contents without permission."
+  }
 }
