@@ -133,6 +133,15 @@ body h1,body h2,body h3,body h4,body h5,body h6,body .sectionhead h2,body .reade
 body :lang(zh),body :lang(ja),body :lang(ko),body .glyph,body .entry h3,body .seal,body .symbol,body .welcome-mark,body .calligraphy-preview .characters{font-family:var(--han-font)!important;font-synthesis:none;font-kerning:normal}
 body .phat-calligraphy,body .phat-seal,body .phat-side-note,body .phat-founder-mark{font-family:var(--brush-stack)!important;font-synthesis:none}
 body .reader-page p{font-family:var(--font-display)!important}
+@media(max-width:390px){
+ #research .ritual-page-sample{padding:14px 10px}
+ #research .script-style-grid{grid-template-columns:minmax(0,1fr);gap:8px}
+ #research .script-style{min-width:0;max-width:100%;padding:12px 10px}
+ #research .script-glyphs{max-width:100%;font-size:clamp(22px,7vw,30px);letter-spacing:0;overflow-wrap:anywhere}
+ #research .script-style.cao .script-glyphs{font-size:clamp(22px,7vw,30px)}
+ #research .script-style.zhuan .script-glyphs{letter-spacing:.06em}
+ #research .ritual-page-heading{min-width:0;overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body><div class="shell">
