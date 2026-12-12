@@ -278,7 +278,7 @@ $("soCsvTemplate").onclick=function(){
 $("soCsvImport").onchange=async function(e){
  var file=e.target.files&&e.target.files[0];if(!file)return;
  try{
-  var rows=csvParse(await file.text());if(rows.length<2)throw Error("CSV phải có dòng tiêu đề và ít nhất một dòng dữ liệu.");
+  var rows=csvParse(await file.text());if(rows.length<2)throw Error("CSV phải có dòng tiêu đề và ít nhất một dòng dữ liệu.");if(rows.length>501)throw Error("Mỗi lần chỉ nhập tối đa 500 hộ để có thể kiểm tra và in an toàn.");
   var headers=rows[0].map(csvHeader),aliases={name:["name","ho_ten","ten_tin_chu"],household:["household","ho_gia_dinh","ten_ho"],address:["address","dia_chi"],recipient:["recipient","kinh_dang","doi_tuong"],purpose:["purpose","duyen_su","muc_dich"],request:["request","loi_trinh_bay"],place:["place","dia_diem"],date:["date","ngay_lap_so"]};
   var indexes={};Object.keys(aliases).forEach(function(k){indexes[k]=headers.findIndex(function(h){return aliases[k].includes(h)})});
   if(indexes.name<0&&indexes.household<0)throw Error("Cần có ít nhất một cột name hoặc household.");
