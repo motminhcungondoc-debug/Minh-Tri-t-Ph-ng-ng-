@@ -94,8 +94,8 @@ assert.equal((pricing.match(/class="card"/g)||[]).length,7,'pricing page must co
 for(const price of ['199.000đ','1.990.000đ','199.000–399.000đ','500.000–2.500.000đ','2.000.000–5.000.000đ']) assert.ok(pricing.includes(price),'missing approved price band: '+price);
 assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN MẪU') && app.includes('LỘ TRÌNH ĐỀ XUẤT'), 'progress report and roadmap must be present in the app');
 assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-dinh.html') && app.includes('vi-sao-co-so-sach.html'), 'main app must link the expanded ritual atlas, family manuals and sớ essay');
-assert.equal(soRegister.records.length,155,'extended sớ register must preserve all 152 source-labelled records');
-assert.equal(new Set(soRegister.records.map(record=>record.title)).size,155,'extended sớ register titles must be unique within this register');
+assert.equal(soRegister.records.length,181,'extended sớ register must preserve all 181 indexed records');
+assert.equal(new Set(soRegister.records.map(record=>record.title)).size,181,'extended sớ register titles must be unique within this register');
 assert.ok(ritualAtlas.includes('so-register-extended.json') && ritualAtlas.includes('atlasRecordResults'),'the single ritual atlas must search the extended register');
 assert.ok(publicSW.includes('/data/catalog/so-register-extended.json') && appSW.includes('../data/catalog/so-register-extended.json'),'both public and app service workers must cache the extended sớ register');
 assert.ok(soRegister.records.some(record=>record.source_status==='thirdparty') && soRegister.records.some(record=>record.source_status==='source'),'extended sớ register must preserve verified and unverified provenance separately');
