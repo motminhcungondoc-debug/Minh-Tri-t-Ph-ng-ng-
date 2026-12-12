@@ -109,6 +109,7 @@ assert.ok(app.includes('id="bao-cao-cua-toi"') && app.includes('id="reportBuilde
 assert.equal((pricing.match(/class="card"/g)||[]).length,7,'pricing page must contain seven approved digital-product categories; ritual service pricing is excluded');
 for(const price of ['500.000đ','900.000–1.500.000đ','1.800.000–2.500.000đ','Từ 2.000.000đ']) assert.ok(pricing.includes(price),'missing founder-approved price band: '+price);
 for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','2.000.000–5.000.000đ']) assert.ok(!pricing.includes(oldPrice),'unapproved legacy price must not be public: '+oldPrice);
+for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','149.000–299.000đ','150.000–350.000đ','2.000.000–5.000.000đ','99.000–199.000đ']) assert.ok(!app.includes(oldPrice) && !assistant.includes(oldPrice),'unapproved legacy price must not appear in app/assistant: '+oldPrice);
 assert.ok(app.includes('id="tien-do"') && app.includes('ĐANG Ở MỨC BẢN MẪU') && app.includes('LỘ TRÌNH ĐỀ XUẤT'), 'progress report and roadmap must be present in the app');
 assert.ok(app.includes('khoa-nghi-so-sach.html') && app.includes('cam-nang-gia-dinh.html') && app.includes('vi-sao-co-so-sach.html'), 'main app must link the expanded ritual atlas, family manuals and sớ essay');
 assert.equal(soRegister.records.length,181,'extended sớ register must preserve all 181 indexed records');
