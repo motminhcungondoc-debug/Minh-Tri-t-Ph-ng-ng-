@@ -126,7 +126,7 @@ async function loadKnowledgeLibrary(){
   public_with_item_level_terms:'Có điều kiện theo từng văn bản',
   link_only_bulk_download_prohibited:'Chỉ liên kết; không tải tự động hàng loạt',
   bibliographic_reference_only:'Chỉ dùng thông tin thư mục/trích dẫn',
-  not_verified_do_not_import:'Chưa xác minh; chưa nhập dữ liệu'
+  not_verified_do_not_import:'Chưa xác minh; chưa nhập dữ liệu',\n  public_catalogue_rights_check_item:'Có metadata/bản số hóa; quyền sử dụng cần kiểm tra từng mục',\n  secondary_upload_rights_reserved:'Tài liệu tải lên có bảo lưu quyền; chỉ dùng làm đầu mối, không sao chép'
  };
  try{
   const [catalogResponse,sourceResponse]=await Promise.all([fetch(catalogUrl,{cache:'no-cache'}),fetch(sourceUrl,{cache:'no-cache'})]);
