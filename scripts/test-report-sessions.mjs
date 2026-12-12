@@ -38,6 +38,7 @@ try {
   await form.locator('[name="localConsent"]').check();
   await form.locator('button[type="submit"]').click();
   await page.locator('#reportSessions').getByText('Tử Vi').waitFor();
+  await page.locator('#reportDone').click();
   assert.match(await page.locator('#reportSessions').innerText(), /Bản nháp · chưa thanh toán/);
   assert.match(await page.locator('#reportSessions').innerText(), /500\.000đ/);
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('minh-triet-report-sessions-v1') || '[]'));
