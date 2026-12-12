@@ -2,33 +2,93 @@
   "schema_version": "0.1.0",
   "collection_id": "HAN-NOM-LOOKUP",
   "title": "Bộ tra chữ Hán Nôm – dữ liệu mẫu có dẫn chứng",
-  "status": "five_cited_sample_entries_not_exhaustive",
-  "notice": "Hiện có 5 mục chữ Nôm mẫu có dẫn chứng. Đây không phải toàn bộ từ điển. Không tự gán Pinyin Quan thoại cho chữ Nôm; không sao chép nguyên kho dữ liệu của Hội Bảo tồn Di sản chữ Nôm.",
+  "status": "12_entries_independently_glossed_from_public_domain_nom_text_with_cc-by-sa-transcription",
+  "notice": "12 mục từ khởi đầu được biên soạn độc lập từ bản Truyện Kiều chữ Nôm trên Wikisource; ghi rõ dòng văn bản và phân biệt chữ Nôm với Hán tự mượn dùng trong văn bản Nôm. Đây là corpus khởi đầu có dẫn chứng, chưa phải từ điển Hán Nôm toàn diện. Pinyin không áp dụng cho chữ Nôm.",
   "sources": [
     {
-      "id": "vnpf-dan-giai",
-      "name": "Tự Điển Chữ Nôm Dẫn Giải – Hội Bảo tồn Di sản chữ Nôm",
-      "url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?uiLang=vn",
-      "use": "Đối chiếu âm đọc, nghĩa và dẫn chứng chữ Nôm."
+      "id": "wikisource-truyen-kieu-nom-cc-by-sa",
+      "name": "Wikisource — Truyện Kiều (bản chữ Nôm)",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "license": "CC BY-SA 4.0 for the digital transcription; original work by Nguyễn Du is public domain",
+      "attribution": "Wikisource contributors; adapted entries in Minh Triết Phương Đông; share-alike applies to adapted material",
+      "scope": "Textual witness for the first lines and character forms; this does not establish every character's historical structure."
     }
   ],
   "entries": [
     {
-      "char": "𡗶",
-      "unicode": "U+215F6",
+      "char": "𤾓",
+      "unicode": "U+24F93",
       "readings": [
-        "trời"
+        "trăm"
       ],
       "meanings": [
-        "bầu không gian ở phía trên mặt đất; trời"
+        "Số lượng một trăm; trong câu mở đầu dùng để gợi độ dài đời người, không phải phép đếm chính xác."
       ],
-      "han_origin": "天 (thiên) – thành tố ghi nghĩa theo từ điển",
-      "attestation": "Ngọc âm, tờ 5b; Ức Trai, tờ 68b (dẫn chứng được liệt kê trong mục từ).",
-      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%B6&uiLang=vn",
-      "note": "Âm Nôm: trời. Không có Pinyin Quan thoại được gán.",
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Phiên đọc theo câu đối chiếu; cần kiểm tra thêm dị bản và hình thể trên bản khắc.",
       "script": "nom",
       "source_ids": [
-        "vnpf-dan-giai"
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𢆥",
+      "unicode": "U+221A5",
+      "readings": [
+        "năm"
+      ],
+      "meanings": [
+        "Đơn vị thời gian năm; trong câu thơ đi với “trăm” tạo thành cụm chỉ đời người."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Giữ dạng Unicode của bản chép; đối chiếu dị thể theo từng bản.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𥪞",
+      "unicode": "U+25A9E",
+      "readings": [
+        "trong"
+      ],
+      "meanings": [
+        "Từ chỉ vị trí hoặc phạm vi ở phía bên trong; trong câu thơ thuộc cụm “trong cõi”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Nghĩa cụ thể do ngữ cảnh câu thơ quyết định.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𡎝",
+      "unicode": "U+2139D",
+      "readings": [
+        "cõi"
+      ],
+      "meanings": [
+        "Danh từ chỉ miền, phạm vi hoặc thế giới sinh tồn; trong cụm “cõi người”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Không đồng nhất với các chữ đồng âm khác nếu không có văn cảnh.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
       ]
     },
     {
@@ -38,69 +98,149 @@
         "người"
       ],
       "meanings": [
-        "người; con người"
+        "Danh từ chỉ con người; trong câu thơ nói về kiếp người ở cõi đời."
       ],
-      "han_origin": "Mục từ giải thích có liên hệ chữ 㝵 và bộ 人; xem nguyên mục nguồn để biết các phân tích.",
-      "attestation": "Truyện Kiều, câu mở đầu, tờ 1a: “Trăm năm trong cõi người ta” (dẫn chứng trong mục từ).",
-      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%8A%9B&uiLang=en",
-      "note": "Có thể có biến thể và dị đọc theo nguồn; mẫu này chỉ ghi âm đọc được dẫn.",
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Có thể có dị thể theo văn bản và thời kỳ.",
       "script": "nom",
       "source_ids": [
-        "vnpf-dan-giai"
+        "wikisource-truyen-kieu-nom-cc-by-sa"
       ]
     },
     {
-      "char": "𡗋",
-      "unicode": "U+215CB",
+      "char": "些",
+      "unicode": "U+4E9B",
       "readings": [
-        "lắm"
+        "ta"
       ],
       "meanings": [
-        "nhiều; ở mức độ cao"
+        "Đại từ ngôi thứ nhất số ít hoặc đại từ chỉ người nói trong cách dùng của câu thơ."
       ],
-      "han_origin": "Mục từ ghi thành tố liên hệ 稟; xem nguồn để đối chiếu dị thể và nghĩa chuyển dụng.",
-      "attestation": "Truyền kỳ và Truyện Kiều có dẫn chứng trong mục từ.",
-      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%8B&uiLang=vn",
-      "note": "Mục từ nguồn còn ghi một nghĩa chuyển dụng khác; cần đọc toàn bộ mục từ khi nghiên cứu.",
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Không coi mọi cách dùng chữ 些 trong Hán văn đều mang nghĩa “ta”.",
       "script": "nom",
       "source_ids": [
-        "vnpf-dan-giai"
+        "wikisource-truyen-kieu-nom-cc-by-sa"
       ]
     },
     {
-      "char": "𠓨",
-      "unicode": "U+204E8",
+      "char": "𡦂",
+      "unicode": "U+21982",
       "readings": [
-        "vào"
+        "chữ"
       ],
       "meanings": [
-        "đi vào; vào trong"
+        "Danh từ chỉ chữ viết, văn tự; trong câu thơ lặp lại ở cụm “chữ tài chữ mệnh”."
       ],
-      "han_origin": "Mục từ liên hệ chữ 入 (nhập); cần giữ nguyên ghi chú chuyển dụng của nguồn.",
-      "attestation": "Có dẫn chứng trong Cổ Châu, Hồng Đức và Truyện Kiều ở mục từ.",
-      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%93%A8&uiLang=vn",
-      "note": "Không đồng nhất chữ Nôm này với mọi cách viết chữ vào trong các văn bản.",
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Ghi theo cách dùng trong văn bản Nôm; cấu tạo tự dạng cần khảo cứu riêng.",
       "script": "nom",
       "source_ids": [
-        "vnpf-dan-giai"
+        "wikisource-truyen-kieu-nom-cc-by-sa"
       ]
     },
     {
-      "char": "𥪝",
-      "unicode": "U+25A9D",
+      "char": "才",
+      "unicode": "U+624D",
       "readings": [
-        "trong"
+        "tài"
       ],
       "meanings": [
-        "ở phía trong; phần nội tại được bao bọc"
+        "Tài năng, năng lực hoặc tài hoa; trong câu thơ đối với “mệnh”."
       ],
-      "han_origin": "Mục từ ghi quan hệ với 龍/竜 và các cách phân tích khác; cần đối chiếu bản gốc.",
-      "attestation": "Truyện Kiều, tờ 4a: “Tình trong như đã, mặt ngoài còn e” (dẫn chứng trong mục từ).",
-      "source_url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A5%AA%9D&uiLang=en",
-      "note": "Có các dạng/biến thể được liệt kê ở cuối mục từ nguồn.",
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Đây là chữ Hán được dùng trực tiếp trong văn bản Nôm; tra âm Hán-Việt ở từ điển Hán-Việt riêng.",
       "script": "nom",
       "source_ids": [
-        "vnpf-dan-giai"
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "命",
+      "unicode": "U+547D",
+      "readings": [
+        "mệnh"
+      ],
+      "meanings": [
+        "Số phận hoặc mệnh; trong câu thơ đối sánh với tài."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Phân biệt nghĩa trong Hán văn cổ với sắc thái trong câu thơ.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "窖",
+      "unicode": "U+7A96",
+      "readings": [
+        "khéo"
+      ],
+      "meanings": [
+        "Từ chỉ sự khéo léo hoặc cách thức được sắp đặt; cách đọc theo bản Quốc ngữ đối chiếu câu 2."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Cần đối chiếu tự dạng ở các bản khác trước khi kết luận cơ chế mượn âm/nghĩa.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "羅",
+      "unicode": "U+7F85",
+      "readings": [
+        "là"
+      ],
+      "meanings": [
+        "Từ nối/động từ hệ từ trong câu “khéo là ghét nhau”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Không chuyển mọi nghĩa Hán cổ của 羅 sang mục Nôm này.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𡗶",
+      "unicode": "U+215F6",
+      "readings": [
+        "trời"
+      ],
+      "meanings": [
+        "Danh từ chỉ bầu trời; trong câu thơ “Trời xanh…” là chủ thể được nhân cách hóa trong lối nói văn chương."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều chữ Nôm, câu 6; đối chiếu Quốc ngữ “Trời xanh quen thói má hồng đánh ghen”.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "note": "Cần lập thêm mục riêng cho các chữ tiếp theo trong câu khi có đối chiếu chắc chắn.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-truyen-kieu-nom-cc-by-sa"
       ]
     }
   ],
