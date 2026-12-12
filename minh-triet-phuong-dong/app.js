@@ -28,20 +28,23 @@ const rituals=[
  ],sources:[['集諸經禮懺儀 · CBETA hiệu khám','https://www.dazangjing.org/read/zh-hant/T1982_001.html'],['Thư mục Hán Nôm · đầu mối lưu trữ','https://hannom.vass.gov.vn/']]}
 ];
 const services=[
- ['Phong thủy','Khảo sát không gian, trường phái, dữ liệu đầu vào và phạm vi tư vấn được trao đổi trước.'],
- ['Tử Vi','Luận giải theo hệ phái và bộ quy tắc được công khai; không định mệnh hóa.'],
- ['Bát Tự','Đối chiếu lịch pháp, tiết khí, giờ sinh và trường phái trước khi lập luận.'],
- ['Thần số học','Chọn hệ quy đổi và phương pháp; trình bày rõ tính chất tham khảo.'],
- ['Phật Số Học','Trao đổi về phương pháp nghiên cứu riêng của dự án và mức độ hoàn thiện hiện tại.'],
- ['Duyên Khởi Số Học','Chọn phạm vi nghiên cứu, mô hình quan hệ và nội dung cần giải thích.'],
- ['Sinh trắc học','Chỉ cung cấp kiến thức giáo dục; không suy đoán tính cách hoặc trí tuệ từ vân tay.'],
- ['Nghi lễ & sớ sách','Chọn truyền thống, văn bản, vùng miền, mức độ biên khảo và yêu cầu thực tế.']
+ ['Tử Vi','Luận giải theo hệ phái và bộ quy tắc được công khai; không định mệnh hóa.','500.000–2.500.000đ'],
+ ['Bát Tự','Đối chiếu lịch pháp, tiết khí, giờ sinh và trường phái trước khi lập luận.','500.000–2.500.000đ'],
+ ['Phong thủy','Báo cáo từ xa theo hồ sơ không gian; khảo sát tại nhà từ 2.000.000đ, khách tự thanh toán taxi/di chuyển.','Từ 500.000đ · Tại nhà từ 2.000.000đ + taxi'],
+ ['Bát Trạch','Xác định quái mệnh, tọa-hướng và quy tắc trường phái; công bố cách tính và giới hạn.','500.000–2.500.000đ'],
+ ['Địa lý Tả Ao','Biên khảo hình thế, long-huyệt-sa-thủy theo văn bản và khảo sát có căn cứ.','500.000–2.500.000đ'],
+ ['Phật Số Học','Trao đổi về phương pháp nghiên cứu riêng của dự án, công thức và mức độ kiểm chứng.','500.000–2.500.000đ'],
+ ['Duyên Khởi Số Học','Chọn phạm vi nghiên cứu, mô hình quan hệ và nội dung cần giải thích.','500.000–2.500.000đ'],
+ ['Thần số học','Chọn hệ quy đổi và phương pháp; trình bày rõ tính chất tham khảo.','500.000–2.500.000đ'],
+ ['Sinh trắc học','Nội dung giáo dục về dấu vân tay; không suy đoán trí tuệ, tính cách hay nghề nghiệp từ dấu vân tay.','500.000–2.500.000đ · Báo cáo tham khảo'],
+ ['Tâm lý học','Báo cáo tự phản tư và kiến thức tâm lý có nguồn; không thay thế chẩn đoán hoặc trị liệu.','500.000–2.500.000đ'],
+ ['Khoa nghi & sớ sách','Thư viện phổ thông, biên khảo văn bản và dịch thuật theo phạm vi, bản chứng và quyền sử dụng.','1.990.000đ · Gói phổ thông trọn đời']
 ];
 
 
 // #modules is rendered from the canonical knowledge-domains.json registry below; no stale global `modules` collection.
 $('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Nguồn đối chiếu:</b> ${r.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a>`).join(' · ')}</div></article>`).join('');
-$('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
+$('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><div class="service-price">${s[2]}</div><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
 $('#year').textContent=new Date().getFullYear();
 const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;modal.hidden=false}function hideModal(){modal.hidden=true}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-locked]');if(b)showModal(b.dataset.locked);const t=e.target.closest('[data-toast]');if(t)toast(t.dataset.toast)});
