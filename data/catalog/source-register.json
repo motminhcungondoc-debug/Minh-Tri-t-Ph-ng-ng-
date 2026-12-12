@@ -617,6 +617,14 @@
       "type": "digitized_primary_witness",
       "use": "122 trang theo mô tả vật lý, 118 trang theo bộ đếm; Chùa Phổ Nhân, shelfmark 普仁禪寺041.; Người thọ trì: Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ; niên đại ghi Quý Dậu.; Có Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi.",
       "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-SCRIBD-SO-LEAD-63",
+      "name": "Duy Khán — Các loại sớ cần phải thu thập (tài liệu tải lên Scribd)",
+      "url": "https://www.scribd.com/document/824672231/cac-lo%E1%BA%A1i-s%E1%BB%9B-c%E1%BA%A7n-ph%E1%BA%A3i-thu-th%E1%BA%ADp",
+      "type": "secondary_user_uploaded_candidate_list",
+      "use": "Tài liệu 6 trang liệt kê 63 tên sớ và một danh sách riêng các thể văn/điệp/trạng/tráp/hịch/cáo.; Có các đầu mối như Di cung hoán số sớ, Chẩn tế cô hồn sớ (ghi chú sớ chúng sinh), Sám hối trung thiên sớ, Tam phủ trạng, Sớ Sơn Trang, Thổ công sớ.",
+      "access_status": "secondary_upload_rights_reserved"
     }
   ],
   "metadata_policy": "Metadata and source links only. Do not copy, download, host, OCR or republish scans. Do not fabricate archaic texts. Do not merge distinct ritual traditions.",
