@@ -169,7 +169,7 @@ try {
         const mainErrors = [];
         mainPage.on('pageerror', error => mainErrors.push(error.message));
         await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
-        await mainPage.waitForFunction(() => document.querySelector('#domainCount')?.textContent.includes('lĩnh vực'));
+        await mainPage.waitForFunction(() => document.querySelector('#moduleCount')?.textContent.includes('lĩnh vực'));
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
