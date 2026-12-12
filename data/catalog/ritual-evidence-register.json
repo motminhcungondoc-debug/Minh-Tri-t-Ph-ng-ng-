@@ -769,6 +769,103 @@
         "SRC-VIETDIEN-THUY-LUC-TAPTU-118"
       ],
       "note": "Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn."
+    },
+    {
+      "id": "RIT-EV-042",
+      "title": "Các loại sớ cần phải thu thập",
+      "han_title": null,
+      "kind": "danh sách đầu mối thứ cấp",
+      "tradition": "Chưa xác định",
+      "witness": "Tài liệu tải lên Scribd, 6 trang, người tải lên Duy Khán",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "note": "Liệt kê 63 tên sớ và một danh sách riêng các thể văn khác. Trang Scribd ghi © All Rights Reserved; chỉ dùng làm đầu mối, không sao chép toàn văn."
+    },
+    {
+      "id": "RIT-EV-043",
+      "title": "Chẩn tế cô hồn sớ (sớ chúng sinh)",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Nghi lễ chẩn tế; chưa xác định truyền bản",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
+    },
+    {
+      "id": "RIT-EV-044",
+      "title": "Sám hối trung thiên sớ",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Chưa xác định",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
+    },
+    {
+      "id": "RIT-EV-045",
+      "title": "Di cung hoán số sớ",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Chưa xác định",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
+    },
+    {
+      "id": "RIT-EV-046",
+      "title": "Sớ Sơn Trang",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Sơn Trang; cần xác định hệ thống thực hành",
+      "witness": "Danh sách thứ cấp Scribd; tài liệu có đoạn mẫu",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
+    },
+    {
+      "id": "RIT-EV-047",
+      "title": "Thổ công sớ",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Gia lễ/tín ngưỡng dân gian; chưa định danh",
+      "witness": "Danh sách thứ cấp Scribd; tài liệu có đoạn mẫu",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
+    },
+    {
+      "id": "RIT-EV-048",
+      "title": "Tam phủ trạng",
+      "han_title": null,
+      "kind": "trạng",
+      "tradition": "Văn thư nghi lễ; chưa xác định hệ phái",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
+    },
+    {
+      "id": "RIT-EV-049",
+      "title": "Lễ kỳ thiên Đế Thích biểu",
+      "han_title": null,
+      "kind": "biểu",
+      "tradition": "Văn thư nghi lễ; chưa xác định",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ]
     }
   ],
   "source_statistics": {
@@ -782,7 +879,7 @@
       "trang": 10,
       "van_khac": 6
     },
-    "so_register_current_count": 178,
+    "so_register_current_count": 181,
     "so_register_note": "Sổ tra cứu có 162 tên đầu mục hiện được lập; riêng Thư viện Quốc gia mô tả một bản Tạp Tiếu công văn yếu tập R.1040 có 503 bài mẫu thuộc nhiều thể văn, không phải 503 đầu sớ. Các nguồn khác có bộ Tấu Sớ Cúng Văn 180 trang, Tam giáo sớ văn hợp lục hai quyển và Đặng Hoàng Trung văn sao 266 bài đa thể loại.",
     "viet_dien_corpus": {
       "texts": 777,
@@ -794,6 +891,7 @@
       "cong_van_tam_nang_q2_33": 33,
       "cong_van_so_categories": 6,
       "warning": "75 và 33 có thể trùng do q.02 bản trùng; không cộng trước khi đối chiếu."
-    }
+    },
+    "secondary_list_note": "Một tài liệu tải lên Scribd liệt kê 63 tên sớ và các thể văn khác; đây là danh sách thứ cấp, không có nguồn gốc từng bản và được trang đánh dấu © All Rights Reserved. Không dùng làm căn cứ xác nhận toàn bộ 63 bản văn."
   }
 }
