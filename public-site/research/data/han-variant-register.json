@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0.0",
+  "source": "Unicode Unihan Database UCD 18.0.0, fields kTraditionalVariant, kSimplifiedVariant, kZVariant; illustrative editorial examples",
+  "status": "curated_starter_examples_not_complete_variant_database",
+  "note": "Bảng phân biệt quan hệ giản-phồn, nhiều chữ phồn thể quy về một chữ giản thể, đa nghĩa và dị thể hình thể. Không áp dụng thay thế tự động; phải đối chiếu văn cảnh và bản chứng.",
+  "source_url": "https://www.unicode.org/reports/tr38/",
+  "entries": [
+    {
+      "simplified": "汉",
+      "traditional": [
+        "漢"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Đối chiếu thông dụng; kiểm tra văn cảnh trước khi chuẩn hóa."
+    },
+    {
+      "simplified": "国",
+      "traditional": [
+        "國"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "学",
+      "traditional": [
+        "學"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "书",
+      "traditional": [
+        "書"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "门",
+      "traditional": [
+        "門"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "车",
+      "traditional": [
+        "車"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "马",
+      "traditional": [
+        "馬"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "风",
+      "traditional": [
+        "風"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "云",
+      "traditional": [
+        "雲"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Cần phân biệt nghĩa mây với các cách dùng cổ khác."
+    },
+    {
+      "simplified": "语",
+      "traditional": [
+        "語"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "爱",
+      "traditional": [
+        "愛"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "见",
+      "traditional": [
+        "見"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "时",
+      "traditional": [
+        "時"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "来",
+      "traditional": [
+        "來"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "长",
+      "traditional": [
+        "長"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Có nhiều nghĩa; cần đọc theo từ và văn cảnh."
+    },
+    {
+      "simplified": "东",
+      "traditional": [
+        "東"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "万",
+      "traditional": [
+        "萬"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "为",
+      "traditional": [
+        "為"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Có nhiều cách dùng; cần kiểm tra từ ghép."
+    },
+    {
+      "simplified": "义",
+      "traditional": [
+        "義"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "变",
+      "traditional": [
+        "變"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "这",
+      "traditional": [
+        "這"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "说",
+      "traditional": [
+        "說"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "电",
+      "traditional": [
+        "電"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "体",
+      "traditional": [
+        "體"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "头",
+      "traditional": [
+        "頭"
+      ],
+      "relation": "giản thể → phồn thể",
+      "note": "Một quan hệ quy đổi thường gặp."
+    },
+    {
+      "simplified": "发",
+      "traditional": [
+        "發",
+        "髮"
+      ],
+      "relation": "nhiều phồn thể quy về một giản thể",
+      "note": "Phải phân biệt nghĩa phát triển/ban phát (發) và tóc (髮). Không tự động thay thế."
+    },
+    {
+      "simplified": "后",
+      "traditional": [
+        "後",
+        "后"
+      ],
+      "relation": "đa nghĩa/đồng hình",
+      "note": "後 thường là sau; 后 là hoàng hậu. Không coi là một chữ duy nhất trong mọi văn cảnh."
+    },
+    {
+      "simplified": "台",
+      "traditional": [
+        "臺",
+        "檯",
+        "颱",
+        "台"
+      ],
+      "relation": "nhiều phồn thể quy về một giản thể",
+      "note": "Phải phân biệt đài/nền, bàn, bão và cách viết giản hóa."
+    },
+    {
+      "simplified": "里",
+      "traditional": [
+        "裡",
+        "裏",
+        "里"
+      ],
+      "relation": "đa nghĩa/dị thể",
+      "note": "里 có thể là đơn vị lý hoặc chữ giản hóa; 裡/裏 thường chỉ bên trong."
+    },
+    {
+      "simplified": "干",
+      "traditional": [
+        "乾",
+        "幹",
+        "干"
+      ],
+      "relation": "nhiều phồn thể quy về một giản thể",
+      "note": "Phân biệt khô (乾), thân/cán/công việc (幹) và can/gan (干) theo từ."
+    },
+    {
+      "simplified": "复",
+      "traditional": [
+        "復",
+        "複",
+        "复"
+      ],
+      "relation": "nhiều phồn thể quy về một giản thể",
+      "note": "復: trở lại; 複: phức/tái; cần xét nghĩa."
+    },
+    {
+      "simplified": "着",
+      "traditional": [
+        "著",
+        "着"
+      ],
+      "relation": "đa nghĩa/dị thể",
+      "note": "Không chuẩn hóa cơ học; phụ thuộc cách dùng và quy ước chữ."
+    },
+    {
+      "simplified": "面",
+      "traditional": [
+        "麵",
+        "面"
+      ],
+      "relation": "đa nghĩa/đồng hình",
+      "note": "麵 thường là mì; 面 là mặt/bề mặt; quy đổi giản thể có thể nhập về 面."
+    },
+    {
+      "simplified": "只",
+      "traditional": [
+        "隻",
+        "只"
+      ],
+      "relation": "đa nghĩa/đồng hình",
+      "note": "隻 là lượng từ; 只 có các cách dùng khác; phải theo ngữ cảnh."
+    },
+    {
+      "simplified": "余",
+      "traditional": [
+        "餘",
+        "余"
+      ],
+      "relation": "đa nghĩa/đồng hình",
+      "note": "餘 là dư; 余 có thể là đại từ/tên họ; không thay thế tự động."
+    },
+    {
+      "simplified": "制",
+      "traditional": [
+        "製",
+        "制"
+      ],
+      "relation": "đa nghĩa/đồng hình",
+      "note": "製 là chế tạo; 制 là chế độ/kiềm chế; giản hóa có thể nhập về 制."
+    },
+    {
+      "simplified": "系",
+      "traditional": [
+        "係",
+        "繫",
+        "系"
+      ],
+      "relation": "đa nghĩa/dị thể",
+      "note": "Quan hệ, hệ thống và buộc nối phải phân biệt theo từ."
+    },
+    {
+      "simplified": "准",
+      "traditional": [
+        "準",
+        "准"
+      ],
+      "relation": "dị thể/quy đổi",
+      "note": "Có khác biệt quy ước giữa các ấn bản và ngữ cảnh."
+    },
+    {
+      "simplified": "钟",
+      "traditional": [
+        "鐘",
+        "鍾"
+      ],
+      "relation": "nhiều phồn thể quy về một giản thể",
+      "note": "Phân biệt chuông/đồng hồ (鐘) và tên họ/chén rượu (鍾) theo nghĩa."
+    },
+    {
+      "simplified": "斗",
+      "traditional": [
+        "鬥",
+        "斗"
+      ],
+      "relation": "đa nghĩa/đồng hình",
+      "note": "鬥 là đấu tranh; 斗 là đấu đong/đơn vị; giản hóa có thể nhập về 斗."
+    },
+    {
+      "simplified": "峰",
+      "traditional": [
+        "峰",
+        "峯"
+      ],
+      "relation": "dị thể chữ",
+      "note": "峯 là dị thể của 峰 trong một số truyền thống; giữ nguyên dạng theo bản chứng."
+    },
+    {
+      "simplified": "裏",
+      "traditional": [
+        "裡",
+        "裏"
+      ],
+      "relation": "dị thể chữ",
+      "note": "Hai dạng có thể cùng chỉ phía trong; chọn dạng theo ấn bản và từ điển."
+    },
+    {
+      "simplified": "竝",
+      "traditional": [
+        "並",
+        "竝"
+      ],
+      "relation": "dị thể chữ",
+      "note": "Dị thể cần giữ theo văn bản cổ; không tự sửa khi phiên chép ngoại giao."
+    }
+  ]
+}
