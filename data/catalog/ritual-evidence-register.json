@@ -241,6 +241,66 @@
       ],
       "status": "digitized_catalogue",
       "note": "Mục lục ghi Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi."
+    },
+    {
+      "id": "WIT-THUY-LUC-TN032-430",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "TN.032/TN.033/TN.035",
+      "date": "1894",
+      "format": "bản khắc in, 3 quyển",
+      "pages": 430,
+      "repository": "Việt Điển",
+      "creator": "Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu (metadata)",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-430"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Các quyển ghi 152/132/148 trang, cộng 432; bộ đếm ghi 430."
+    },
+    {
+      "id": "WIT-THUY-LUC-PHONHAN-434",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "bản Phổ Nhân, 3 quyển",
+      "date": "chưa rõ",
+      "format": "bản khắc in",
+      "pages": 434,
+      "repository": "Việt Điển / Chùa Phổ Nhân",
+      "creator": "khuyết",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-434"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Bộ đếm 434; mô tả từng quyển 136/158/148, cộng 442."
+    },
+    {
+      "id": "WIT-THUY-LUC-R584-74",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.584",
+      "date": "chưa rõ",
+      "format": "bản khắc in",
+      "pages": 74,
+      "repository": "Hồng Phúc Tự / Việt Điển",
+      "creator": "chưa rõ",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-74"
+      ],
+      "status": "digitized_catalogue"
+    },
+    {
+      "id": "WIT-CUNG-PHAT-TNVNPF134",
+      "work": "Cúng Phật khoa 供佛科",
+      "edition": "tnvnpf-134",
+      "date": "chưa rõ",
+      "format": "thủ bản chữ Hán",
+      "pages": 193,
+      "repository": "Digitizing Việt Nam / Việt Điển",
+      "creator": "khuyết",
+      "source_refs": [
+        "SRC-DVN-CUNG-PHAT-KHOA-001",
+        "SRC-VIETDIEN-CUNG-PHAT-185"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Việt Điển đếm 185; Digitizing Việt Nam mô tả 193; thiếu trang 2, 4, 67 theo metadata."
     }
   ],
   "ritual_entries": [
@@ -534,7 +594,7 @@
       "source_refs": [
         "SRC-DVN-CUNG-PHAT-KHOA-001"
       ],
-      "note": "Cùng mô tả các khoa Phát tấu, Phát đại quan đan, Tiếp linh và Triệu linh; phải giữ phần khuyết trang trong hồ sơ."
+      "note": "Cùng shelfmark tnvnpf-134: Việt Điển đếm 185 trang; Digitizing Việt Nam mô tả 193 trang. Bản số hóa ghi thiếu trang 2, 4 và 67; giữ cả hai cách đếm, không tự bổ sung trang."
     },
     {
       "id": "RIT-EV-024",
@@ -729,7 +789,7 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-430"
       ],
-      "note": "Tổng trang bộ đếm 430 khác tổng số trang quyển 432; giữ riêng hai cách đếm."
+      "note": "Bản Thắng Nghiêm 3 quyển: q1 152, q2 132, q3 148 trang; tổng bộ đếm 430, trong khi tổng từng quyển là 432. Ghi nhận chênh lệch, không tự hiệu chỉnh."
     },
     {
       "id": "RIT-EV-039",
@@ -755,7 +815,7 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-434"
       ],
-      "note": "Giữ riêng với bản Thắng Nghiêm; tổng trang quyển và bộ đếm không khớp."
+      "note": "Bản Phổ Nhân 3 quyển: bộ đếm 434 trang, mô tả từng quyển 136/158/148 (tổng 442). Giữ riêng cả hai số liệu."
     },
     {
       "id": "RIT-EV-041",
@@ -768,7 +828,7 @@
       "source_refs": [
         "SRC-VIETDIEN-THUY-LUC-TAPTU-118"
       ],
-      "note": "Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn."
+      "note": "Bản tập tứ Phổ Nhân: 118 trang theo bộ đếm, 122 trang theo mô tả vật lý. Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn."
     },
     {
       "id": "RIT-EV-042",
