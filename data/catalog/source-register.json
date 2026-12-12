@@ -393,6 +393,46 @@
         "description": "Lê Hoàng Hải và Hoàng Văn Chung; nghiên cứu trường hợp tại TP.HCM và Hà Nội."
       },
       "rights_note": "Chỉ metadata và liên kết; không sao chép tệp PDF hoặc scan."
+    },
+    {
+      "id": "SRC-HANNOM-JOURNAL-2004",
+      "name": "Tạp chí Hán Nôm số 3/2004 — khảo cứu khoa lễ đàn Thượng và Thủy Lục",
+      "url": "https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm",
+      "type": "scholarly_article",
+      "use": "Trình tự đàn Thượng có nghinh sư duyệt đinh, tịnh trù cấp thủy, phát tấu, tiếp linh, thỉnh Phật, triệu linh, Tam phủ đối khám, cắt đoạn, giải oan cắt kết, kỳ an và chẩn tế; Bài viết dẫn mô tả Thủy Lục chư khoa sáu quyển/36 khoa; đây là nhận định trong bài nghiên cứu, phải đối chiếu đúng truyền bản",
+      "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-1894-TN032",
+      "name": "Nom Foundation — Thủy Lục chư khoa q.01, Chùa Thắng Nghiêm, TN.032",
+      "url": "https://lib.nomfoundation.org/collection/2/volume/1328/",
+      "type": "digitized_primary_witness",
+      "use": "Bản khắc năm 1894, 152 trang theo hồ sơ Nom Foundation; Creator field ghi 竹林慧燈和尙眞源妙譔 / Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu soạn; Metadata mô tả Nghinh sư, Tiếp linh, Chuyển luân, Cấp thủy, Tịnh trù, Giải uế, Phá ngục, Giải kết, Mông Sơn, Bảo đài, Tạ quá",
+      "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-PHONHAN-043",
+      "name": "Nom Foundation — Thủy Lục chư khoa, Chùa Phổ Nhân, PNVNPF-031-02",
+      "url": "https://lib.nomfoundation.org/collection/3/volume/1459/",
+      "type": "digitized_primary_witness",
+      "use": "Bản khắc, chưa rõ niên đại, khuyết tác giả, 158 trang; Metadata nêu Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi",
+      "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-MANUSCRIPT-137",
+      "name": "Nom Foundation — Thủy Lục chư khoa thủ bản, TNVNPF-137",
+      "url": "https://lib.nomfoundation.org/collection/4/volume/1536/",
+      "type": "digitized_handwritten_witness",
+      "use": "Thủ bản viết tay, khuyết tác giả, chưa rõ niên đại, 122 trang; Metadata nêu Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh",
+      "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-TAPTU-041",
+      "name": "Nom Foundation — Thủy Lục chư khoa tập tứ, Chùa Phổ Nhân, PNVNPF-030",
+      "url": "https://lib.nomfoundation.org/collection/3/volume/1457/",
+      "type": "digitized_primary_witness",
+      "use": "Bản khắc, 122 trang; metadata ghi Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ thọ trì; niên đại chỉ ghi Quý Dậu; Nêu Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi",
+      "access_status": "public_catalogue_rights_check_item"
     }
   ],
   "metadata_policy": "Metadata and source links only. Do not copy, download, host, OCR or republish scans. Do not fabricate archaic texts. Do not merge distinct ritual traditions.",
