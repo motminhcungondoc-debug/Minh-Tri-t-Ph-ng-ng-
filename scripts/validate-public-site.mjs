@@ -132,7 +132,9 @@ assert.equal(hanVariantData.entries.length,43,'Han variant starter register must
 assert.ok(hanVietPage.includes('han-variant-register.json') && hanVietPage.includes('variant_relation'),'Hán-Việt dictionary must search and display variant relations');
 assert.equal(thieuChuuTab.split(/\r?\n/).filter(Boolean).length,9897,'Thiều Chửu Hán-Việt corpus must preserve 9,897 entries');
 assert.equal(hanNomData.entries.length,66,'Hán Nôm starter corpus must preserve 66 attested entries');
-assert.equal(calligraphyData.works.length,8,'calligraphy gallery must preserve eight museum records');
+assert.equal(calligraphyData.works.length,26,'calligraphy gallery must preserve 26 sourced museum candidates');
+assert.equal(calligraphyData.styles.length,6,'calligraphy gallery must distinguish five scripts and mixed works');
+assert.ok(calligraphyPage.includes('data-style="xingshu"') && calligraphyPage.includes('data-style="mixed"') && calligraphyPage.includes('d.works'), 'calligraphy UI must load its central dataset and separate Hành/Hỗn hợp');
 assert.ok(hanNomData.sources[0].license.includes('CC BY-SA 4.0'),'Hán Nôm source license and attribution must be recorded');
 assert.ok(hanVietPage.includes('Từ điển Hán–Việt') && hanVietPage.includes('thieu-chuu-han-viet.tab'),'separate Hán-Việt dictionary must load the Thiều Chửu corpus');
 assert.ok(hanNomPage.includes('Từ điển Hán Nôm') && hanNomPage.includes('HanaMinA-ProjectSubset.woff2'),'separate Hán Nôm dictionary must use the bundled extended glyph font');
