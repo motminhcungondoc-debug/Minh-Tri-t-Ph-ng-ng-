@@ -22,8 +22,15 @@ async function noHorizontalOverflow(page, width, screen) {
     viewport: document.documentElement.clientWidth,
     document: document.documentElement.scrollWidth,
     body: document.body.scrollWidth,
-    main: document.querySelector('.main')?.scrollWidth
+    main: document.querySelector('.main')?.scrollWidth,
+    offenders: [...document.querySelectorAll('body *')].map(el => {
+      const r = el.getBoundingClientRect();
+      return {tag:el.tagName,id:el.id,cls:String(el.className||'').slice(0,90),left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scroll:el.scrollWidth,client:el.clientWidth,text:(el.textContent||'').trim().slice(0,90)};
+    }).filter(x => x.right > window.innerWidth + 1 || x.left < -1 || x.scroll > x.client + 2).slice(0,18)
   }));
+  if (metrics.document > width + 1 || metrics.body > width + 1) {
+    await page.screenshot({path:`test-artifacts/overflow-${width}-${screen}.png`,fullPage:true});
+  }
   assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
   assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
 }
