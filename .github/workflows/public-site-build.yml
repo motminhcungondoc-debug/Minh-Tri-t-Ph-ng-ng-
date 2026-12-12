@@ -1,6 +1,22 @@
 name: Build public Minh Triet site
-# Public review build: allowlisted static assets only; payment configuration is excluded
+# Pull requests assemble and validate the allowlisted public output; only release-branch pushes publish via the connected host.
 on:
+  pull_request:
+    paths:
+      - 'public-site/**'
+      - 'public-site/release.json'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'data/catalog/**'
+      - 'data/questionnaires/**'
+      - 'src/calendar/**'
+      - 'src/human-understanding/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
+      - 'scripts/validate-public-site.mjs'
+      - 'scripts/validate-so-workshop.mjs'
+      - '.github/workflows/public-site-build.yml'
   push:
     branches:
       - release/public-review-2026-12-11-v2
