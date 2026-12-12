@@ -535,6 +535,58 @@
         "SRC-DVN-CUNG-PHAT-KHOA-001"
       ],
       "note": "Cùng mô tả các khoa Phát tấu, Phát đại quan đan, Tiếp linh và Triệu linh; phải giữ phần khuyết trang trong hồ sơ."
+    },
+    {
+      "id": "RIT-EV-024",
+      "title": "Tạp Tiếu công văn yếu tập 雜醮公文要集",
+      "han_title": "雜醮公文要集",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ; văn thư nhiều thể loại",
+      "witness": "Thư viện Quốc gia, R.1040 / nlvnpf-1342, bản khắc in, 73 trang",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-GONG-1040"
+      ],
+      "note": "Tóm tắt thư mục ghi 503 bài mẫu gồm sớ, điệp, hịch, trạng, trát, cáo, biểu, từ. 503 là tổng số mẫu thuộc nhiều thể, không phải 503 đầu sớ."
+    },
+    {
+      "id": "RIT-EV-025",
+      "title": "Tấu Sớ Cúng Văn 奏疏供文",
+      "han_title": "奏疏供文",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ hỗn hợp; có chữ Nôm",
+      "witness": "Viện Nghiên cứu Hán Nôm, mục 3233; 1 bản viết, 180 trang, có mục lục",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAU-SO-CUNG-VAN-3233"
+      ],
+      "note": "Tóm tắt thư mục ghi tấu, sớ, văn cúng, kinh, hịch, sắc, biểu. Viện chưa đưa bản scan lên web."
+    },
+    {
+      "id": "RIT-EV-026",
+      "title": "Tam giáo sớ văn hợp lục 三教疏文合錄",
+      "han_title": "三教疏文合錄",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nho giáo · Phật giáo · Đạo giáo",
+      "witness": "Ngọc Sơn từ, Hà Thành, 1935; q.thượng 48 ảnh, q.hạ 55 ảnh",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-CHUNOM-TAM-GIAO-SO-VAN-HOP-LUC"
+      ],
+      "note": "Mô tả có các bài: Kiến từ cáo bạch, Phổ khuyến văn, Đầu thành quy y, Khất thiết hương lư, Khất lập đường đàn, Khai quang an vị, Khánh hạ chân hương, Tạ tế văn, Xuân tế văn. Không phải mọi mục đều là sớ."
+    },
+    {
+      "id": "RIT-EV-027",
+      "title": "Đặng Hoàng Trung văn sao 鄧黃中文抄",
+      "han_title": "鄧黃中文抄",
+      "kind": "tập văn thư nhiều thể",
+      "tradition": "Hán Nôm; văn thư và văn học nghi lễ",
+      "witness": "Viện Nghiên cứu Hán Nôm, mục 952; 2 bản in, 1 bản viết; 266 bài, 4 quyển",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-HANNOM-DANG-HOANG-TRUNG-VAN-SAO"
+      ],
+      "note": "Quyển 1 có thiếp, biển, điệp, sớ, văn tế; 266 là tổng số bài thuộc nhiều thể loại."
     }
   ],
   "source_statistics": {
@@ -549,6 +601,6 @@
       "van_khac": 6
     },
     "so_register_current_count": 162,
-    "so_register_note": "Sổ tra cứu tổng hợp nhiều mức chứng cứ; không phải số bản văn đã nghiệm thu. Danh mục 23 sớ của Sớ Điệp Công Văn là một nguồn riêng; Tạp Tiếu công văn yếu tập là một nguồn khác."
+    "so_register_note": "Sổ tra cứu có 162 tên đầu mục hiện được lập; riêng Thư viện Quốc gia mô tả một bản Tạp Tiếu công văn yếu tập R.1040 có 503 bài mẫu thuộc nhiều thể văn, không phải 503 đầu sớ. Các nguồn khác có bộ Tấu Sớ Cúng Văn 180 trang, Tam giáo sớ văn hợp lục hai quyển và Đặng Hoàng Trung văn sao 266 bài đa thể loại."
   }
 }
