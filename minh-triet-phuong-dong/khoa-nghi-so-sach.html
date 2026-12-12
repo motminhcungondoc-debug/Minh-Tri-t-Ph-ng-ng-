@@ -10,6 +10,11 @@ body{background:#f5f1e8;color:#2b342e}.atlas-wrap{max-width:1160px;margin:auto;p
 #soReaderPage[data-paper="A0"]{min-height:850px}#soReaderPage[data-paper="A1"]{min-height:760px}#soReaderPage[data-paper="A2"]{min-height:680px}#soReaderPage[data-paper="A3"]{min-height:590px}#soReaderPage[data-paper="A4"]{min-height:500px}#soReaderPage[data-paper="A5"]{min-height:420px}
 @page A0{size:A0 portrait;margin:12mm}@page A1{size:A1 portrait;margin:12mm}@page A2{size:A2 portrait;margin:12mm}@page A3{size:A3 portrait;margin:12mm}@page A4{size:A4 portrait;margin:12mm}@page A5{size:A5 portrait;margin:10mm}
 @media print{#so-workshop .so-sheet-stack{display:block}#so-workshop .so-sheet{width:auto;min-height:0;height:auto;padding:12mm 14mm;border:0;border-radius:0;box-shadow:none;break-after:page;page-break-after:always}#so-workshop .so-sheet:last-child{break-after:auto;page-break-after:auto}#so-workshop .so-sheet-body{font-size:15pt;line-height:1.9}#so-workshop .so-meta{display:none}#soPrintStack{position:absolute;left:0;top:0;width:100%;display:block!important;visibility:visible!important}#soPrintStack,#soPrintStack *{visibility:visible!important}#soPrintStack .so-sheet-stack{display:block}#soPrintStack .so-sheet{width:auto;min-height:0;height:auto;padding:12mm 14mm;border:0;border-radius:0;box-shadow:none;break-after:page;page-break-after:always;display:flex}#soPrintStack .so-sheet-body{font-size:15pt;line-height:1.9}#soPrintStack .so-meta{display:none}#soPrintStack .so-sheet:last-child{break-after:auto;page-break-after:auto}}
+
+/* Map-first navigation: categories, then subcategories, then one focused record */
+.atlas-map-home{margin:22px 0 30px}.atlas-map-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}.atlas-map-head h2{font:600 clamp(22px,3vw,30px)/1.2 Georgia,serif;color:#294735;margin:0}.atlas-map-head p{font-size:12px;color:#716f64;margin:5px 0 0}.atlas-map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.atlas-map-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;min-height:142px;padding:17px;border:1px solid #ddd4c3;border-radius:15px;background:linear-gradient(145deg,#fffefa,#f5f0e5);color:#26372d;cursor:pointer;transition:transform .16s,border-color .16s,box-shadow .16s}.atlas-map-card:hover{transform:translateY(-2px);border-color:#b8955b;box-shadow:0 9px 22px #233b2b12}.atlas-map-card:focus-visible,.atlas-map-back:focus-visible,.atlas-subnav button:focus-visible{outline:3px solid #b8955b;outline-offset:3px}.atlas-map-card .map-no{font:700 10px system-ui,sans-serif;letter-spacing:.13em;color:#9a7846}.atlas-map-card strong{font:600 18px/1.35 Georgia,serif;color:#284b38;margin:9px 0 6px}.atlas-map-card small{font:12px/1.55 system-ui,sans-serif;color:#716f64}.atlas-map-card .map-count{margin-top:auto;padding-top:12px;font:700 10px system-ui,sans-serif;color:#536c58}.atlas-map-back{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:9px 13px;border:1px solid #d7cbb7;border-radius:10px;background:#fffefa;color:#34543e;font:700 12px system-ui,sans-serif;cursor:pointer}.atlas-section.atlas-map-panel{margin-top:0}.atlas-subnav{margin:14px 0 20px;padding:14px;background:#eee9dc;border:1px solid #e0d6c4;border-radius:14px}.atlas-subnav h3{font:600 16px Georgia,serif;color:#284b38;margin:0 0 10px}.atlas-subnav-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.atlas-subnav button{min-height:52px;text-align:left;padding:10px 12px;border:1px solid #d8cfbf;border-radius:10px;background:#fffefa;color:#324638;font:600 12px/1.45 system-ui,sans-serif;cursor:pointer}.atlas-subnav button[aria-pressed="true"]{border-color:#9e7d4c;background:#e8eddf}.atlas-section .atlas-grid>.atlas-card.atlas-sub-hidden{display:none!important}.atlas-section .atlas-grid>.atlas-card.atlas-sub-active{grid-column:1/-1}.atlas-section .atlas-grid>.atlas-card.atlas-sub-active h3{font-size:19px}.atlas-map-home[hidden],.atlas-section[hidden]{display:none!important}
+@media(max-width:820px){.atlas-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-subnav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.atlas-map-grid,.atlas-subnav-grid{grid-template-columns:1fr}.atlas-map-card{min-height:112px}.atlas-map-card strong{font-size:17px}}
 </style><link rel="stylesheet" href="design-system.css"></head><body><main class="atlas-wrap">
 <div class="atlas-top"><a href="./">← Trở về Minh Triết Phương Đông</a><a href="./#so-sach">📚 Về mục Sớ sách trong ứng dụng</a><a href="../research/vi-sao-co-so-sach.html">Biên khảo: Vì sao có sớ sách? ↗</a><a class="so-launch" href="#so-workshop">✍ Mở Xưởng soạn sớ</a></div>
 <header class="atlas-hero"><div class="atlas-kicker">THƯ VIỆN NGHI LỄ · HÁN NÔM · VĂN BẢN CÔNG VĂN</div><h1>Bản đồ Khoa nghi<br>và Sớ sách</h1><p>Danh mục nghiên cứu được phân loại theo truyền thống, mục đích, văn bản và bản chứng. Đây là bản đồ thư mục mở rộng, không tự nhận là toàn bộ nghi thức đang tồn tại ở Việt Nam. Tên gọi có thể khác theo vùng, tự viện, bản hội, dòng truyền thừa và ấn bản.</p></header>
@@ -21,7 +26,10 @@ body{background:#f5f1e8;color:#2b342e}.atlas-wrap{max-width:1160px;margin:auto;p
 <div id="atlasRecordResults" class="atlas-record-results" aria-live="polite"><p class="atlas-record-note">Đang nạp sổ tra cứu bổ sung…</p></div>
 </div>
 </section>
-<section class="atlas-section"><span class="atlas-tag">PHƯƠNG PHÁP BIÊN MỤC</span><h2>Đọc danh mục như thế nào?</h2><div class="atlas-grid">
+<section class="atlas-map-home" id="atlas-map-home" aria-label="Bản đồ các bộ khoa nghi">
+<div class="atlas-map-head"><div><span class="atlas-tag">ĐIỀU HƯỚNG THEO BỘ SÁCH · KHOA NGHI · CHỦ ĐỀ</span><h2>Chọn một mục lớn để đi vào thư viện</h2><p>Không cuộn qua một danh sách dài: chọn bộ → chọn khoa/mục con → đọc hồ sơ và nguồn.</p></div></div>
+<div class="atlas-map-grid" id="atlas-map-grid"></div>
+</section><section class="atlas-section"><span class="atlas-tag">PHƯƠNG PHÁP BIÊN MỤC</span><h2>Đọc danh mục như thế nào?</h2><div class="atlas-grid">
 <article class="atlas-card"><h3>Đã có chứng cứ thư mục</h3><p>Có mục lục, bản số hóa, thư mục cơ quan lưu trữ hoặc nghiên cứu học thuật xác nhận tên sách/nhóm nghi thức. Điều này không đồng nghĩa dự án đã có toàn văn, quyền tái bản hoặc đã nghiệm thu bản dịch.</p></article>
 <article class="atlas-card"><h3>Đã ghi nhận trong thực hành</h3><p>Có tài liệu nghiên cứu hoặc nguồn thực hành ghi nhận nghi thức trong một cộng đồng cụ thể. Không được suy rộng thành quy chuẩn của mọi chùa, mọi vùng hay mọi tôn giáo.</p></article>
 <article class="atlas-card"><h3>Đầu mối cần khảo sát bản gốc</h3><p>Tên gọi có trong thư mục thứ cấp, mục lục sưu tầm hoặc truyền khẩu. Cần tìm bản chứng, xác định niên đại, nơi lưu trữ, người biên soạn và dị bản.</p></article>
@@ -386,5 +394,61 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
   if(!d||!Array.isArray(d.records))throw new Error("schema");
   recordData=d.records;apply();
  }).catch(function(){recordLoadError=true;apply()});
+})();
+</script>
+<script>
+(function(){
+ const home=document.getElementById('atlas-map-home');
+ const grid=document.getElementById('atlas-map-grid');
+ const search=document.querySelector('.atlas-search-tools');
+ if(!home||!grid)return;
+ const panels=Array.from(document.querySelectorAll('main.atlas-wrap>.atlas-section:not(.atlas-search-tools)'));
+ const back=document.createElement('button');
+ back.type='button';back.className='atlas-map-back';back.textContent='← Trở về Bản đồ Khoa nghi';
+ let activePanel=null;
+ function showHome(){
+  panels.forEach(p=>{p.hidden=true;p.classList.remove('atlas-map-panel')});
+  if(activePanel){const sub=activePanel.querySelector('.atlas-subnav');if(sub)sub.remove();activePanel.querySelectorAll('.atlas-grid>.atlas-card').forEach(c=>c.classList.remove('atlas-sub-hidden','atlas-sub-active'))}
+  activePanel=null;home.hidden=false;if(search)search.hidden=false;
+  window.scrollTo({top:home.offsetTop-16,behavior:'smooth'});
+ }
+ function openPanel(panel){
+  panels.forEach(p=>p.hidden=p!==panel);
+  home.hidden=true;if(search)search.hidden=true;
+  activePanel=panel;panel.hidden=false;panel.classList.add('atlas-map-panel');
+  if(!panel.querySelector('.atlas-map-back'))panel.insertBefore(back,panel.firstChild);
+  back.onclick=showHome;
+  const cards=Array.from(panel.querySelectorAll(':scope>.atlas-grid>.atlas-card'));
+  if(cards.length){
+   cards.forEach(c=>c.classList.add('atlas-sub-hidden'));
+   let sub=panel.querySelector(':scope>.atlas-subnav');
+   if(!sub){sub=document.createElement('div');sub.className='atlas-subnav';const h=document.createElement('h3');h.textContent='Các mục con trong nhóm này';const sg=document.createElement('div');sg.className='atlas-subnav-grid';sub.append(h,sg);panel.insertBefore(sub,cards[0].parentElement)}
+   const sg=sub.querySelector('.atlas-subnav-grid');sg.replaceChildren();
+   cards.forEach((card,i)=>{
+    const title=card.querySelector('h3')?.textContent?.trim()||('Mục '+(i+1));
+    const b=document.createElement('button');b.type='button';b.textContent=title;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{
+     cards.forEach(c=>{c.classList.add('atlas-sub-hidden');c.classList.remove('atlas-sub-active')});
+     sg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));
+     card.classList.remove('atlas-sub-hidden');card.classList.add('atlas-sub-active');b.setAttribute('aria-pressed','true');
+     card.scrollIntoView({behavior:'smooth',block:'start'});
+    });sg.append(b);
+   });
+  }
+  window.scrollTo({top:panel.offsetTop-12,behavior:'smooth'});
+ }
+ panels.forEach((panel,i)=>{
+  const h=panel.querySelector('h2');if(!h)return;
+  const title=h.textContent.trim();const lead=panel.querySelector('.atlas-lead, p');
+  const cards=panel.querySelectorAll(':scope>.atlas-grid>.atlas-card');
+  const b=document.createElement('button');b.type='button';b.className='atlas-map-card';
+  const no=document.createElement('span');no.className='map-no';no.textContent='BỘ SƯU TẬP '+String(i+1).padStart(2,'0');
+  const name=document.createElement('strong');name.textContent=title;
+  const desc=document.createElement('small');desc.textContent=(lead?.textContent||'Mở danh mục và hồ sơ nghiên cứu.').trim().slice(0,145);
+  const count=document.createElement('span');count.className='map-count';count.textContent=cards.length?cards.length+' NHÓM MỤC CON':'MỞ HỒ SƠ VÀ NGUỒN';
+  b.append(no,name,desc,count);b.addEventListener('click',()=>openPanel(panel));grid.append(b);
+  panel.hidden=true;
+ });
+ showHome();
 })();
 </script></body></html>
