@@ -264,13 +264,13 @@ $("soLoad").onclick=function(){var d=read(key,[]).find(function(x){return x.id==
 $("soDelete").onclick=function(){var id=$("soSavedSelect").value;if(!id){say("Chọn bản nháp cần xóa.");return}localStorage.setItem(key,JSON.stringify(read(key,[]).filter(function(x){return x.id!==id})));refreshSaved();say("Đã xóa bản nháp cục bộ.")};
 $("soImport").onchange=async function(e){var file=e.target.files&&e.target.files[0];if(!file)return;try{var obj=JSON.parse(await file.text());if(obj.format!=="minhtriet-so-draft-v1")throw Error("format");if(obj.draft)load(obj.draft);if(Array.isArray(obj.batch)){queue=queue.concat(obj.batch);renderQueue()}say("Đã nhập dữ liệu sao lưu.")}catch(err){say("Không đọc được tệp JSON này.")}e.target.value=""};
 function csvParse(text){
- var first=String(text||"").replace(/^\\uFEFF/,"").split(/\\r?\\n/,1)[0]||"",delimiter=(first.match(/;/g)||[]).length>(first.match(/,/g)||[]).length?";":((first.match(/\\t/g)||[]).length>(first.match(/,/g)||[]).length?"\\t":",");
- var rows=[],row=[],cell="",quoted=false,input=String(text||"").replace(/^\\uFEFF/,"");
- for(var i=0;i<input.length;i++){var ch=input[i],next=input[i+1];if(quoted){if(ch==='"'&&next==='"'){cell+='"';i++}else if(ch==='"'){quoted=false}else cell+=ch}else if(ch==='"'&&cell===""){quoted=true}else if(ch===delimiter){row.push(cell);cell=""}else if(ch==="\\n"){row.push(cell);rows.push(row);row=[];cell=""}else if(ch!=="\\r"){cell+=ch}}
+ var first=String(text||"").replace(/^\uFEFF/,"").split(/\r?\n/,1)[0]||"",delimiter=(first.match(/;/g)||[]).length>(first.match(/,/g)||[]).length?";":((first.match(/\t/g)||[]).length>(first.match(/,/g)||[]).length?"\t":",");
+ var rows=[],row=[],cell="",quoted=false,input=String(text||"").replace(/^\uFEFF/,"");
+ for(var i=0;i<input.length;i++){var ch=input[i],next=input[i+1];if(quoted){if(ch==='"'&&next==='"'){cell+='"';i++}else if(ch==='"'){quoted=false}else cell+=ch}else if(ch==='"'&&cell===""){quoted=true}else if(ch===delimiter){row.push(cell);cell=""}else if(ch==="\n"){row.push(cell);rows.push(row);row=[];cell=""}else if(ch!=="\r"){cell+=ch}}
  if(quoted)throw Error("Có dấu ngoặc kép chưa đóng trong CSV.");row.push(cell);rows.push(row);
  return rows.filter(function(r){return r.some(function(v){return String(v).trim()!==""})});
 }
-function csvHeader(value){return String(value||"").trim().toLocaleLowerCase("vi").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/đ/g,"d").replace(/[\\s-]+/g,"_")}
+function csvHeader(value){return String(value||"").trim().toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/[\s-]+/g,"_")}
 $("soCsvTemplate").onclick=function(){
  var csv="name,household,address,recipient,purpose,request,place,date\\r\\nNguyen Van A,Ho gia dinh A,Dia chi day du,Than linh/doi tuong tho,Le cau an,Noi dung da xac nhan,Dia diem hanh le,2026-12-12\\r\\n";
  var blob=new Blob(["\\uFEFF",csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="mau-danh-sach-ho-minh-triet.csv";a.click();setTimeout(function(){URL.revokeObjectURL(url)},1000);say("Đã tải mẫu CSV. Thay dòng ví dụ bằng dữ liệu thật rồi nhập lại.");
