@@ -273,19 +273,6 @@
       "rights": "The Met Open Access; chỉ dùng ảnh khi API xác nhận isPublicDomain=true."
     },
     {
-      "id": "SRC-MET-51486",
-      "name": "The Met — Calligraphy Couplet, Lianfang Songfou",
-      "url": "https://www.metmuseum.org/art/collection/search/51486",
-      "type": "museum_object_open_access_textile",
-      "supports": [
-        "Đôi liễn Lệ thư thể hiện bằng dệt tơ kesi, thế kỷ 19; đây là tác phẩm dệt mô phỏng chữ, không phải thủ bút trên giấy."
-      ],
-      "does_not_prove": [
-        "Không dùng làm mẫu nét bút trực tiếp."
-      ],
-      "rights": "The Met Open Access; chỉ dùng ảnh khi API xác nhận isPublicDomain=true."
-    },
-    {
       "id": "SRC-WIKISOURCE-KINH-TU-DUC-1870",
       "name": "Wikisource — Truyện Kiều (bản Kinh Tự Đức 1870)",
       "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
@@ -294,6 +281,266 @@
         "Bảng song song chữ Nôm và Quốc ngữ của mười dòng đầu; dùng làm bản chứng cho 66 mục từ Nôm của Minh Triết."
       ],
       "rights": "Nguyên tác Nguyễn Du thuộc phạm vi công cộng; bản chép số Wikisource theo CC BY-SA 4.0. Ghi công Wikisource contributors và chia sẻ tương tự cho phần chuyển thể."
+    },
+    {
+      "id": "SRC-MET-48928",
+      "name": "The Met — Xue Mingyi, Letter in small regular script",
+      "url": "https://www.metmuseum.org/art/collection/search/48928",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Thư tín tiểu Khải; đối chiếu cách viết chữ nhỏ."
+      ],
+      "does_not_prove": [
+        "Không khẳng định đây là mẫu giáo khoa duy nhất."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-49174",
+      "name": "The Met — Shitao, Five Poems in regular script",
+      "url": "https://www.metmuseum.org/art/collection/search/49174",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Ngũ ngôn thi được hồ sơ mô tả là Khải thư."
+      ],
+      "does_not_prove": [
+        "Không suy rộng thành chuẩn cho mọi Khải thư."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-40104",
+      "name": "The Met — Yang Meizi, Quatrain on Yellow Roses",
+      "url": "https://www.metmuseum.org/art/collection/search/40104",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Thơ tứ tuyệt viết Khải thư; ghi đúng quy thuộc theo hồ sơ."
+      ],
+      "does_not_prove": [
+        "Không tự suy diễn tiểu sử ngoài hồ sơ."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-45780",
+      "name": "The Met — Wen Zhengming, Lu Ji's Essay on Literature",
+      "url": "https://www.metmuseum.org/art/collection/search/45780",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mẫu tiểu Khải thư của Văn Trưng Minh."
+      ],
+      "does_not_prove": [
+        "Không phải bản in sách giáo khoa hiện đại."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-51900",
+      "name": "The Met — Wang Wenzhi, Running-script Calligraphy",
+      "url": "https://www.metmuseum.org/art/collection/search/51900",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mẫu Hành thư đời Thanh."
+      ],
+      "does_not_prove": [
+        "Không gọi nhầm là Thảo thư."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-737804",
+      "name": "The Met — Zhu Angzhi, Running-script Calligraphy",
+      "url": "https://www.metmuseum.org/art/collection/search/737804",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mẫu Hành thư, trích lục thư luận."
+      ],
+      "does_not_prove": [
+        "Không gán tác phẩm cho người khác."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-35997",
+      "name": "The Met — Li Qiao, Five-character poem in running script",
+      "url": "https://www.metmuseum.org/art/collection/search/35997",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Ngũ ngôn thi Hành thư."
+      ],
+      "does_not_prove": [
+        "Không đại diện toàn bộ Hành thư."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-51784",
+      "name": "The Met — Empress Dowager Cixi, Character Fu",
+      "url": "https://www.metmuseum.org/art/collection/search/51784",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Chữ Phúc viết Hành thư theo hồ sơ."
+      ],
+      "does_not_prove": [
+        "Không suy rộng phong cách từ một chữ."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-45684",
+      "name": "The Met — Shen Zhou, Poem for Hanwen",
+      "url": "https://www.metmuseum.org/art/collection/search/45684",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mẫu hành-khải theo hồ sơ hiện vật."
+      ],
+      "does_not_prove": [
+        "Không tự gán thành Thảo thư."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-40187",
+      "name": "The Met — Emperor Lizong, Quatrain on Spring Garden",
+      "url": "https://www.metmuseum.org/art/collection/search/40187",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mẫu Hành thư theo hồ sơ."
+      ],
+      "does_not_prove": [
+        "Giữ nguyên cách quy thuộc bảo tàng."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-40510",
+      "name": "The Met — A Summer Idyll, attributed to Zhao Mengfu",
+      "url": "https://www.metmuseum.org/art/collection/search/40510",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Tác phẩm có mô tả phong cách Hành/Thảo; giữ chú thích quy thuộc."
+      ],
+      "does_not_prove": [
+        "Không xác nhận thủ bút nếu hồ sơ chỉ ghi attributed."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-45786",
+      "name": "The Met — Three Poems, Wen Zhengming and associates",
+      "url": "https://www.metmuseum.org/art/collection/search/45786",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Tác phẩm hỗn hợp Hành/Khải theo hồ sơ."
+      ],
+      "does_not_prove": [
+        "Không gộp thành một thể thuần nhất."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-64045",
+      "name": "The Met — Heart Sutra in cursive script, attributed to Wang Xizhi",
+      "url": "https://www.metmuseum.org/art/collection/search/64045",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác Tâm Kinh theo quy thuộc truyền thống."
+      ],
+      "does_not_prove": [
+        "Không phải thủ bút nguyên bản của Vương Hi Chi."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-64049",
+      "name": "The Met — Thousand-character essay in cursive script",
+      "url": "https://www.metmuseum.org/art/collection/search/64049",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác Thảo thư."
+      ],
+      "does_not_prove": [
+        "Không xác định tác giả nếu hồ sơ không ghi."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-64044",
+      "name": "The Met — Fragmentary Thousand-character essay in cursive script",
+      "url": "https://www.metmuseum.org/art/collection/search/64044",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mảnh bản thác Thảo thư."
+      ],
+      "does_not_prove": [
+        "Không tự ghép phần khuyết."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-45749",
+      "name": "The Met — Zhu Yunming, Prose Poem on Fishing",
+      "url": "https://www.metmuseum.org/art/collection/search/45749",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Mẫu Thảo thư của Chúc Doãn Minh."
+      ],
+      "does_not_prove": [
+        "Không suy diễn niên đại ngoài hồ sơ."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-36445",
+      "name": "The Met — Rubbing from the Shi Chen Stele",
+      "url": "https://www.metmuseum.org/art/collection/search/36445",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác bia Thạch Thần để đối chiếu Lệ thư."
+      ],
+      "does_not_prove": [
+        "Không phải bản viết tay nguyên gốc."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-55495",
+      "name": "The Met — Zhao Zhiqian, Seal-script Couplet",
+      "url": "https://www.metmuseum.org/art/collection/search/55495",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Đối liễn Triện thư của Triệu Chi Khiêm."
+      ],
+      "does_not_prove": [
+        "Không đại diện mọi nhánh Đại/Tiểu Triện."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-39890",
+      "name": "The Met — Inscriptions on the Stone Drums",
+      "url": "https://www.metmuseum.org/art/collection/search/39890",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác văn khắc Thạch Cổ, tư liệu về Triện cổ."
+      ],
+      "does_not_prove": [
+        "Không đồng nhất toàn bộ chữ cổ với Tiểu Triện."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-64064",
+      "name": "The Met — Eighteen Styles of Seal Script",
+      "url": "https://www.metmuseum.org/art/collection/search/64064",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác bảng 18 thể Triện."
+      ],
+      "does_not_prove": [
+        "Không coi mọi thể Triện là một dạng chữ."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
     }
   ]
 }
