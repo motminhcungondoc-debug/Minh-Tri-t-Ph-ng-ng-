@@ -926,6 +926,20 @@
       "source_refs": [
         "SRC-SCRIBD-SO-LEAD-63"
       ]
+    },
+    {
+      "id": "RIT-EV-050",
+      "title": "Nhóm văn thư phát tấu",
+      "han_title": null,
+      "kind": "nhóm văn thư gồm sứ/quan/điệp/tráp/hịch",
+      "tradition": "Nghi lễ phát tấu; cần đối chiếu từng bản",
+      "witness": "Danh sách thứ cấp Scribd; đối chiếu thêm Cúng Phật khoa VNPF SAT item 1526",
+      "status": "mixed_evidence",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63",
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "note": "Danh sách thứ cấp nêu Khải phù sứ quan, Phát tấu tổng quan, Phát tấu tổng điệp, Sứ giả đơn, Kì thiên quan, Đương niên/đương cảnh tráp, Thiết tướng hịch. Đây là nhiều thể văn thư, không phải bảy đầu sớ. Bản Cúng Phật khoa còn ghi Phát tấu khoa và Phát đại quan đan khoa."
     }
   ],
   "source_statistics": {
