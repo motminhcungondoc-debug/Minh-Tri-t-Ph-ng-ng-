@@ -46,12 +46,12 @@ try {
     assert.ok(menuSize.height >= 44 && menuSize.width >= 44, 'mobile menu touch target must be at least 44px');
     const bottomButtonSize = await page.locator('.rs-bottom-nav [data-rs-next]').boundingBox();
     assert.ok(bottomButtonSize.height >= 44, 'mobile bottom controls must be at least 44px high');
-    await page.locator('.rs-mobilebar [data-rs-menu]').click();
+    await page.locator('.rs-mobilebar [data-rs-menu]').tap();
     assert.equal(await page.locator('body').evaluate(el => el.classList.contains('rs-menu-open')), true, 'menu button must open drawer');
     assert.equal(await page.locator('.rs-backdrop').isVisible(), true, 'drawer backdrop must appear');
     await page.locator('.rs-backdrop').click({ position: { x: width - 10, y: 200 } });
     assert.equal(await page.locator('body').evaluate(el => el.classList.contains('rs-menu-open')), false, 'backdrop must close drawer');
-    await page.locator('.rs-bottom-nav [data-rs-next]').click();
+    await page.locator('.rs-bottom-nav [data-rs-next]').tap();
     assert.equal(await page.locator('.research-layout main > .section').nth(1).isVisible(), true, 'mobile next control must switch section');
     const dimensions = await page.evaluate(() => ({ width: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth }));
     assert.ok(dimensions.scroll <= dimensions.width + 1, `horizontal overflow at ${width}px: ${JSON.stringify(dimensions)}`);
@@ -67,9 +67,9 @@ try {
       const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.left+r.width/2, r.top+r.height/2);
       return hit === el || el.contains(hit);
     }), `bottom menu must receive taps: ${JSON.stringify(bottomMenuHit)}`);
-    await page.locator('.rs-bottom-nav [data-rs-menu]').click();
+    await page.locator('.rs-bottom-nav [data-rs-menu]').tap();
     assert.equal(await page.locator('body').evaluate(el => el.classList.contains('rs-menu-open')), true);
-    await page.locator('.rs-section-nav a[data-rs-index="1"]').click();
+    await page.locator('.rs-section-nav a[data-rs-index="1"]').tap();
     assert.equal(await page.locator('.research-layout main > .section').nth(1).isVisible(), true, 'domain page drawer tab must switch section');
     await page.close();
   }
