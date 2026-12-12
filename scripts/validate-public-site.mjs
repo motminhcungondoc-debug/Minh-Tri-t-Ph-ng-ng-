@@ -15,7 +15,7 @@ const required = [
   'minh-triet-phuong-dong/icon.svg',
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
-  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html',
+  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html','research/dia-ly-ta-ao.html','bien-khao/tu-vi-dau-so.html','bien-khao/bat-tu-tu-tru.html','bien-khao/cac-truong-phai-phong-thuy.html','bien-khao/phat-so-hoc.html','research/sinh-trac-hoc.html',
   'research/data/han-dictionary.json','research/data/han-variant-register.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/han-nom-source-register.json','research/data/domain-research-sources.json',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
@@ -47,6 +47,13 @@ const researchCenter = await readFile(resolve(root, 'research/index.html'), 'utf
 const hanVietPage = await readFile(resolve(root, 'research/tu-dien-han-viet.html'), 'utf8');
 const hanNomPage = await readFile(resolve(root, 'research/tu-dien-han-nom.html'), 'utf8');
 const calligraphyPage = await readFile(resolve(root, 'research/thu-phap.html'), 'utf8');
+const taaoPage = await readFile(resolve(root, 'research/dia-ly-ta-ao.html'), 'utf8');
+const biometricsPage = await readFile(resolve(root, 'research/sinh-trac-hoc.html'), 'utf8');
+const tuviPage = await readFile(resolve(root, 'bien-khao/tu-vi-dau-so.html'), 'utf8');
+const baziPage = await readFile(resolve(root, 'bien-khao/bat-tu-tu-tru.html'), 'utf8');
+const fengshuiPage = await readFile(resolve(root, 'bien-khao/cac-truong-phai-phong-thuy.html'), 'utf8');
+const phatSoPage = await readFile(resolve(root, 'bien-khao/phat-so-hoc.html'), 'utf8');
+const thanSoPage = await readFile(resolve(root, 'research/than-so-hoc.html'), 'utf8');
 const hanVietData = JSON.parse(await readFile(resolve(root, 'research/data/han-dictionary.json'), 'utf8'));
 const hanVariantData = JSON.parse(await readFile(resolve(root, 'research/data/han-variant-register.json'), 'utf8'));
 const hanNomData = JSON.parse(await readFile(resolve(root, 'research/data/nom-dictionary.json'), 'utf8'));
@@ -130,6 +137,15 @@ assert.ok(hanNomData.sources[0].license.includes('CC BY-SA 4.0'),'Hán Nôm sour
 assert.ok(hanVietPage.includes('Từ điển Hán–Việt') && hanVietPage.includes('thieu-chuu-han-viet.tab'),'separate Hán-Việt dictionary must load the Thiều Chửu corpus');
 assert.ok(hanNomPage.includes('Từ điển Hán Nôm') && hanNomPage.includes('HanaMinA-ProjectSubset.woff2'),'separate Hán Nôm dictionary must use the bundled extended glyph font');
 assert.ok(calligraphyPage.includes('collectionapi.metmuseum.org') && calligraphyPage.includes('isPublicDomain'),'calligraphy gallery must check image rights at runtime');
+for (const page of [hanVietPage, hanNomPage, calligraphyPage, taaoPage, biometricsPage, tuviPage, baziPage, fengshuiPage, phatSoPage, thanSoPage]) {
+  assert.doesNotMatch(page, /<a\\b[^>]*href="https?:/i, 'research articles must name sources without external hyperlinks');
+}
+assert.ok(tuviPage.includes('Mười hai cung') && tuviPage.includes('Mười bốn chính tinh') && tuviPage.includes('Tứ Hóa'), 'Tử Vi research must include its core chart reference tables');
+assert.ok(baziPage.includes('Mười Thiên Can') && baziPage.includes('Tàng Can') && baziPage.includes('Thập Thần'), 'Bát Tự research must include Can Chi and Ten Gods references');
+assert.ok(fengshuiPage.includes('Loan Đầu') && fengshuiPage.includes('Huyền Không') && fengshuiPage.includes('2.000.000đ'), 'Feng Shui research must include school distinctions and on-site price');
+assert.ok(taaoPage.includes('R.1651') && taaoPage.includes('R.1652') && taaoPage.includes('R.1879'), 'Tả Ao research must cite the three catalogued witnesses');
+assert.ok(phatSoPage.includes('phương pháp 0.1') && phatSoPage.includes('Mười hai chi duyên khởi') && phatSoPage.includes('Ngũ uẩn'), 'Phật Số Học method must be explicit and bounded');
+assert.ok(thanSoPage.includes('numberCalcForm') && thanSoPage.includes('Pythagore'), 'Thần số học page must expose its free calculator and method');
 for(const price of ['500.000đ','900.000–1.500.000đ','1.800.000–2.500.000đ','Từ 2.000.000đ']) assert.ok(pricing.includes(price),'missing founder-approved price band: '+price);
 for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','2.000.000–5.000.000đ']) assert.ok(!pricing.includes(oldPrice),'unapproved legacy price must not be public: '+oldPrice);
 for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','149.000–299.000đ','150.000–350.000đ','2.000.000–5.000.000đ','99.000–199.000đ']) assert.ok(!app.includes(oldPrice) && !assistant.includes(oldPrice),'unapproved legacy price must not appear in app/assistant: '+oldPrice);
