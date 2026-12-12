@@ -38,7 +38,7 @@ const services=[
  ['Thần số học','Chọn hệ quy đổi và phương pháp; trình bày rõ tính chất tham khảo.','500.000–2.500.000đ'],
  ['Sinh trắc học','Báo cáo kiến thức/giáo dục về sinh trắc và bảo mật dữ liệu; không luận trí tuệ, tính cách hay nghề nghiệp từ vân tay.','500.000–2.500.000đ · Báo cáo giáo dục'],
  ['Tâm lý học','Báo cáo tự phản tư và kiến thức tâm lý có nguồn; không thay thế chẩn đoán hoặc trị liệu.','500.000–2.500.000đ'],
- ['Khoa nghi & sớ sách','Thư viện, biên khảo văn bản và dịch thuật theo truyền bản, bản chứng và quyền sử dụng.','Báo giá sau khi chốt phạm vi']
+ ['Hán văn – Hán Nôm','Phiên âm, âm Hán-Việt, Pinyin khi có căn cứ, bộ thủ, dị thể, dịch nghĩa và đối chiếu bản chứng; chỉ nhận tư liệu có quyền cung cấp.','500.000–2.500.000đ'],\n ['Khoa nghi & sớ sách','Biên khảo, phiên chép, dịch nghĩa và chú giải theo truyền bản, bản chứng và quyền sử dụng.','500.000–2.500.000đ · tùy độ dài và truyền bản']
 ];
 
 
