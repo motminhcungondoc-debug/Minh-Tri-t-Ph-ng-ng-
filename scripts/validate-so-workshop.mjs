@@ -5,6 +5,15 @@ const html = await readFile('minh-triet-phuong-dong/khoa-nghi-so-sach.html', 'ut
 assert.match(html, /id="soCsvTemplate"/, 'CSV template button must exist');
 assert.match(html, /id="soCsvImport"/, 'CSV import input must exist');
 assert.match(html, /tối đa 500 hộ/, 'CSV import must have a safe batch limit');
+assert.match(html, /id="soProfileSelect"/, 'Reusable household profile selector must exist');
+assert.match(html, /id="soProfileSave"/, 'Explicit save profile control must exist');
+assert.match(html, /id="soProfileApply"/, 'Profile apply control must exist');
+assert.match(html, /id="soProfileDelete"/, 'Profile delete control must exist');
+assert.match(html, /minhtriet\.so\.profiles\.v1/, 'Profiles must use a separate local storage namespace');
+assert.match(html, /profiles:read\(profileKey,\[\]\)/, 'JSON backup must include reusable profiles');
+assert.match(html, /function refreshProfiles\(\)/, 'Profile list must be refreshable');
+assert.match(html, /function applyProfile\(\)/, 'Saved profile must populate the form');
+assert.match(html, /function deleteProfile\(\)/, 'Profiles must be deletable by the user');
 
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)]
   .map(match => match[1]).filter(source => source.trim());
@@ -27,4 +36,4 @@ assert.deepEqual(parser.csvParse('name;household\nA;B'), [['name', 'household'],
 assert.deepEqual(parser.csvParse('name,request\nA,"Dòng 1\nDòng 2"'), [['name', 'request'], ['A', 'Dòng 1\nDòng 2']]);
 assert.equal(parser.csvHeader('Họ tên'), 'ho_ten');
 assert.throws(() => parser.csvParse('name,request\nA,"chưa đóng'), /chưa đóng/);
-console.log('PASS: sớ workshop scripts and CSV household import tests.');
+console.log('PASS: sớ workshop scripts, CSV household import, and reusable household memory tests.');
