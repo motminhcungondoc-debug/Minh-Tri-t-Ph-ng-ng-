@@ -1,3 +1,4 @@
+@import url('../public-site/shared/typography.css');
 500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 /* Heritage Library design layer for the main Minh Triet PWA */
 :root{
@@ -65,8 +66,8 @@ footer .brand-mark{border-radius:2px}
 @media(max-width:760px){.top-zalo{min-height:34px;padding:0 10px;font-size:10px}}
 
 /* Stable multilingual typography: no mandatory remote font requests. */
-@font-face{font-family:"HM HanNom A";src:url("../preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
-@font-face{font-family:"HM HanNom B";src:url("../preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20000-2A6DF,U+2A700-2B73F,U+2B740-2B81F,U+2B820-2CEAF,U+2CEB0-2EBEF,U+30000-3134F,U+31350-323AF}
+@font-face{font-family:"HM HanNom A";src:url("../preview-site/fonts/HanaMinA-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+4EBA,U+4F5B,U+5730,U+5929,U+5C71,U+5FC3,U+660E,U+6C34,U+7384,U+7D93,U+9053,U+9EC0,U+2029B,U+204E8,U+215CB,U+215F6,U+25A9D}
+@font-face{font-family:"HM HanNom B";src:url("../preview-site/fonts/HanaMinB-ProjectSubset.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+4EBA,U+4F5B,U+5730,U+5929,U+5C71,U+5FC3,U+660E,U+6C34,U+7384,U+7D93,U+9053,U+9EC0,U+2029B,U+204E8,U+215CB,U+215F6,U+25A9D}
 :root{--hm-ui-font:Arial,"Segoe UI",Tahoma,sans-serif;--hm-han-font:"Microsoft YaHei","Microsoft JhengHei","Yu Gothic","MS Mincho",SimSun,"HM HanNom A","HM HanNom B",serif}
 html{font-synthesis:none;text-rendering:optimizeLegibility;scroll-padding-top:92px}
 body,button,input,select,textarea{font-family:var(--hm-ui-font)!important}

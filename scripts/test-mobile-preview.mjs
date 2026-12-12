@@ -22,7 +22,22 @@ async function noHorizontalOverflow(page, width, screen) {
     viewport: document.documentElement.clientWidth,
     document: document.documentElement.scrollWidth,
     body: document.body.scrollWidth,
-    main: document.querySelector('.main')?.scrollWidth
+    main: document.querySelector('.main')?.scrollWidth,
+    overflowing: [...document.querySelectorAll('.main *')].map(el => {
+      const rect = el.getBoundingClientRect();
+      return {
+        tag: el.tagName,
+        id: el.id,
+        className: typeof el.className === 'string' ? el.className : '',
+        scrollWidth: el.scrollWidth,
+        clientWidth: el.clientWidth,
+        rectWidth: Math.round(rect.width),
+        right: Math.round(rect.right),
+        text: (el.innerText || '').replace(/\\s+/g, ' ').slice(0, 90)
+      };
+    }).filter(item => item.clientWidth > 0 && (item.scrollWidth > item.clientWidth + 1 || item.right > width + 1))
+      .sort((a, b) => Math.max(b.scrollWidth - b.clientWidth, b.right - width) - Math.max(a.scrollWidth - a.clientWidth, a.right - width))
+      .slice(0, 12)
   }));
   assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
   assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
@@ -50,7 +65,7 @@ try {
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
       assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
       assert.equal(await page.locator('[data-status-for]').count(), 11);
-      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Thư viện nghiên cứu');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
 
