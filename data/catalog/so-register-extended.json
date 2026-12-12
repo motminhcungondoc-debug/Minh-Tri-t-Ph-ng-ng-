@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "status": "research_register_not_full_text",
-  "record_count": 155,
-  "unique_title_count": 155,
-  "description": "Sổ tra cứu bổ sung trích từ danh mục biên tập hiện có. Mục lục nguồn, thư viện số, thuật ngữ tham chiếu, danh mục chủ dự án cung cấp, đầu mục dự án và đầu mối sưu tầm được gắn trạng thái riêng. Không phải 152 bản văn đầy đủ hoặc 152 mẫu sớ đã nghiệm thu; một số mục có thể trùng/gần nghĩa với danh mục ở phần khác.",
+  "record_count": 160,
+  "unique_title_count": 160,
+  "description": "Sổ tra cứu có 160 tên đầu mục. Gồm tên có trong mục lục cụ thể, ghi nhận trong nghiên cứu thực hành, đầu mối thư mục, danh mục do chủ dự án cung cấp và mục dự kiến của xưởng biên soạn. Đây không phải số bản văn hoàn chỉnh, số bản scan được cấp quyền hoặc số mẫu đã nghiệm thu.",
   "source_note": "Giữ nguyên tên và ghi chú như hồ sơ nguồn. Đầu mối thirdparty chưa xác minh không được trình bày như văn bản cổ đã được chứng thực.",
   "records": [
     {
@@ -14,7 +14,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục Sớ Điệp Công Văn; cần đối chiếu bản gốc."
+      "note": "Tên trong mục lục Sớ Điệp Công Văn; cần đối chiếu bản gốc.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-002",
@@ -24,7 +28,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục Sớ Điệp Công Văn."
+      "note": "Tên trong mục lục Sớ Điệp Công Văn.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-003",
@@ -34,7 +42,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục Sớ Điệp Công Văn."
+      "note": "Tên trong mục lục Sớ Điệp Công Văn.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-004",
@@ -44,7 +56,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-005",
@@ -54,7 +70,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-006",
@@ -64,7 +84,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; giữ nguyên nhan đề nguồn."
+      "note": "Tên trong mục lục; giữ nguyên nhan đề nguồn.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-007",
@@ -74,7 +98,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; giữ nguyên nhan đề nguồn."
+      "note": "Tên trong mục lục; giữ nguyên nhan đề nguồn.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-008",
@@ -84,7 +112,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-009",
@@ -94,7 +126,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-010",
@@ -104,7 +140,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-011",
@@ -114,7 +154,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-012",
@@ -124,7 +168,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-013",
@@ -134,7 +182,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; nhóm cầu siêu."
+      "note": "Tên trong mục lục; nhóm cầu siêu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-014",
@@ -144,7 +196,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục; cách ghi được giữ nguyên để đối chiếu."
+      "note": "Tên trong mục lục; cách ghi được giữ nguyên để đối chiếu.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-015",
@@ -154,7 +210,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-016",
@@ -164,7 +224,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-017",
@@ -174,7 +238,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-018",
@@ -184,7 +252,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-019",
@@ -194,7 +266,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-020",
@@ -204,7 +280,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-021",
@@ -214,7 +294,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-022",
@@ -224,7 +308,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-023",
@@ -234,7 +322,11 @@
       "source_status": "source",
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
-      "note": "Tên trong mục lục."
+      "note": "Tên trong mục lục.",
+      "source_refs": [
+        "SRC-SD-CV-PDF-001"
+      ],
+      "source_note": "Mục lục Sớ Điệp Công Văn: thuộc một danh mục cụ thể gồm 3 sớ cầu an, 10 sớ cầu siêu và 10 sớ khác; không đại diện toàn bộ sớ Việt Nam."
     },
     {
       "id": "SO-REG-024",
@@ -374,7 +466,11 @@
       "source_status": "archive",
       "status_label": "Có mô tả trong thư viện số",
       "status_class": "gold",
-      "note": "VNPF mô tả tư liệu ghi các lá sớ độ vong thân nhân."
+      "note": "VNPF mô tả tư liệu ghi các lá sớ độ vong thân nhân.",
+      "source_refs": [
+        "SRC-VNPF-SAT-001"
+      ],
+      "source_note": "Đầu mục mô tả trong thư mục tư liệu VNPF; cần mở từng hiện vật để xác định bản chứng và phạm vi quyền."
     },
     {
       "id": "SO-REG-038",
@@ -384,7 +480,11 @@
       "source_status": "archive",
       "status_label": "Có mô tả trong thư viện số",
       "status_class": "gold",
-      "note": "Tên được mô tả trong hồ sơ VNPF; cần mở từng hiện vật để xác định bản."
+      "note": "Tên được mô tả trong hồ sơ VNPF; cần mở từng hiện vật để xác định bản.",
+      "source_refs": [
+        "SRC-VNPF-SAT-001"
+      ],
+      "source_note": "Đầu mục mô tả trong thư mục tư liệu VNPF; cần mở từng hiện vật để xác định bản chứng và phạm vi quyền."
     },
     {
       "id": "SO-REG-039",
@@ -394,7 +494,11 @@
       "source_status": "archive",
       "status_label": "Có mô tả trong thư viện số",
       "status_class": "gold",
-      "note": "Tên được mô tả trong hồ sơ VNPF; phân biệt với sám kệ."
+      "note": "Tên được mô tả trong hồ sơ VNPF; phân biệt với sám kệ.",
+      "source_refs": [
+        "SRC-VNPF-SAT-001"
+      ],
+      "source_note": "Đầu mục mô tả trong thư mục tư liệu VNPF; cần mở từng hiện vật để xác định bản chứng và phạm vi quyền."
     },
     {
       "id": "SO-REG-040",
@@ -404,7 +508,11 @@
       "source_status": "archive",
       "status_label": "Có mô tả trong thư viện số",
       "status_class": "gold",
-      "note": "Tên được mô tả trong hồ sơ VNPF và Chúc thực khoa."
+      "note": "Tên được mô tả trong hồ sơ VNPF và Chúc thực khoa.",
+      "source_refs": [
+        "SRC-VNPF-SAT-001"
+      ],
+      "source_note": "Đầu mục mô tả trong thư mục tư liệu VNPF; cần mở từng hiện vật để xác định bản chứng và phạm vi quyền."
     },
     {
       "id": "SO-REG-041",
@@ -1555,6 +1663,78 @@
       "status_label": "Có tên trong mục lục nguồn",
       "status_class": "",
       "note": "Tên có trong mục lục Sớ Văn do Chùa Long Hưng công bố; là mục riêng, cần đối chiếu bản scan và dị bản."
+    },
+    {
+      "id": "SO-REG-156",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Tiếp linh",
+      "source_status": "practice_attestation",
+      "status_label": "Ghi nhận trong nghiên cứu thực hành",
+      "status_class": "partial",
+      "note": "Được nêu trong khảo sát khóa lễ cầu siêu tại chùa Phúc Khánh (Hà Nội, 2009). Bài nghiên cứu ghi việc chuẩn bị và tuyên sớ Tiếp linh; chưa cung cấp bản văn để đối chiếu.",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "source_note": "Nghiên cứu thực hành tại chùa Phúc Khánh, 2009."
+    },
+    {
+      "id": "SO-REG-157",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Phật âm (sớ cúng Phật)",
+      "source_status": "practice_attestation",
+      "status_label": "Ghi nhận trong nghiên cứu thực hành",
+      "status_class": "partial",
+      "note": "Được bài nghiên cứu năm 2009 nêu là sớ tuyên trong phần Cúng Phật của một khóa lễ cầu siêu; tại chùa Phúc Khánh, bài viết ghi nhận phần này không dùng sớ Phật âm. Không coi đây là bản văn chung cho mọi chùa.",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "source_note": "Nghiên cứu thực hành tại chùa Phúc Khánh, 2009."
+    },
+    {
+      "id": "SO-REG-158",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Biểu âm",
+      "source_status": "practice_attestation",
+      "status_label": "Ghi nhận trong nghiên cứu thực hành",
+      "status_class": "partial",
+      "note": "Được nêu trong trình tự khóa lễ cầu siêu và trong việc chuẩn bị tại chùa Phúc Khánh (2009). Chưa có bản văn riêng được đối chiếu trong hồ sơ này.",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "source_note": "Nghiên cứu thực hành tại chùa Phúc Khánh, 2009."
+    },
+    {
+      "id": "SO-REG-159",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · cầu an · cầu siêu",
+      "title": "Sớ Cấp vong",
+      "source_status": "practice_attestation",
+      "status_label": "Ghi nhận trong nghiên cứu thực hành",
+      "status_class": "partial",
+      "note": "Được nêu trong phần Cúng chúc thực của một trình tự cầu siêu theo tài liệu Khoa cúng thông dụng được bài nghiên cứu dẫn lại. Tại chùa Phúc Khánh, bài viết ghi nhận không sử dụng sớ Cấp vong trong trình tự khảo sát.",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "source_note": "Nghiên cứu thực hành tại chùa Phúc Khánh, 2009."
+    },
+    {
+      "id": "SO-REG-160",
+      "tradition": "phat",
+      "tradition_label": "Phật giáo · tang lễ · cải táng",
+      "title": "Văn sớ cúng Phật lễ cải táng",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục ấn phẩm",
+      "status_class": "",
+      "note": "Mục riêng trong phần Văn sớ, thiếp, điệp của Pháp Sự Khoa Nghi, Tập III; mục lục ghi có 3 bản. Cần đối chiếu từng bản trong ấn phẩm, không đồng nhất với nghi Di Kim quan.",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "source_note": "Pháp Sự Khoa Nghi, 3 tập, Chùa Quang Thiện, California, ấn hành 2002."
     }
-  ]
+  ],
+  "updated_at": "2026-12-12",
+  "editorial_rule": "Mỗi tên phải giữ nguồn và trạng thái riêng. Không suy rộng danh mục của một bản sách thành danh mục chung; không đổi khoa nghi thành sớ, không đổi nghi Di Kim quan thành sớ Di quan; không coi tên do người dùng cung cấp hoặc đầu mục dự án là bản văn đã xác minh."
 }
