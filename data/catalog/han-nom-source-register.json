@@ -864,6 +864,22 @@
         "người thọ trì là người soạn"
       ],
       "rights": "Ảnh do nguồn thư viện cung cấp; quyền tái sử dụng phải xét riêng."
+    },
+    {
+      "id": "SRC-SCRIBD-SO-LEAD-63",
+      "name": "Duy Khán — Các loại sớ cần phải thu thập (tài liệu tải lên Scribd)",
+      "type": "secondary_user_uploaded_candidate_list",
+      "url": "https://www.scribd.com/document/824672231/cac-lo%E1%BA%A1i-s%E1%BB%9B-c%E1%BA%A7n-ph%E1%BA%A3i-thu-th%E1%BA%ADp",
+      "supports": [
+        "Tài liệu 6 trang liệt kê 63 tên sớ và một danh sách riêng các thể văn/điệp/trạng/tráp/hịch/cáo.",
+        "Có các đầu mối như Di cung hoán số sớ, Chẩn tế cô hồn sớ (ghi chú sớ chúng sinh), Sám hối trung thiên sớ, Tam phủ trạng, Sớ Sơn Trang, Thổ công sớ."
+      ],
+      "does_not_prove": [
+        "các tên đều có bản văn cổ hoặc bản chứng",
+        "tác giả, niên đại, truyền thống hoặc tính chuẩn xác của từng tên",
+        "đây là danh mục đầy đủ của Việt Nam"
+      ],
+      "rights": "Trang Scribd ghi © All Rights Reserved; chỉ dùng như đầu mối thư mục và dẫn tên ngắn. Không sao chép toàn văn, bản PDF hoặc mẫu sớ."
     }
   ],
   "unresolved": [
