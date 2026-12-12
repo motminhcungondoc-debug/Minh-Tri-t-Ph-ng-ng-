@@ -32,6 +32,11 @@ assert.deepEqual(
   { expression: 8, soulUrge: 8, personality: 9 },
   'Pythagorean name values must be reproducible'
 );
-assert.throws(() => calculateNameNumbers(''), /at least one letter/i, 'empty names must not produce a misleading result');\nassert.deepEqual(\n  (({ expression, soulUrge, personality }) => ({ expression, soulUrge, personality }))(calculateNameNumbers('Nguyễn Thị Ánh')),\n  { expression: 11, soulUrge: 7, personality: 4 },\n  'Vietnamese names must normalize and apply the published Y-vowel convention'\n);
+assert.throws(() => calculateNameNumbers(''), /at least one letter/i, 'empty names must not produce a misleading result');
+assert.deepEqual(
+  (({ expression, soulUrge, personality }) => ({ expression, soulUrge, personality }))(calculateNameNumbers('Nguyễn Thị Ánh')),
+  { expression: 11, soulUrge: 7, personality: 4 },
+  'Vietnamese names must normalize and apply the published Y-vowel convention'
+);
 
-process.stdout.write('PASS: 8 Pythagorean numerology cases\n');
+process.stdout.write('PASS: 9 Pythagorean numerology cases\n');
