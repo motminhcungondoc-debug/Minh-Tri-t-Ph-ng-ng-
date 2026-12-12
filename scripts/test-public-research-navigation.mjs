@@ -85,6 +85,14 @@ try {
     assert.equal(await calligraphyPage.locator('#gallery .work').count(), expected, 'calligraphy filter ' + style + ' must show its curated records');
   }
   await calligraphyPage.close();
+  const hanNomPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await hanNomPage.goto(base + '/research/tu-dien-han-nom.html', { waitUntil: 'networkidle' });
+  await hanNomPage.locator('#loadRimeIndex').click();
+  await hanNomPage.locator('#rimeResults .rime-entry').first().waitFor({ timeout: 30000 });
+  assert.match(await hanNomPage.locator('#rimeStatus').innerText(), /45\.608/);
+  await hanNomPage.locator('#rimeQuery').fill('nguwowif');
+  assert.match(await hanNomPage.locator('#rimeResults').innerText(), /𠊚|𠊛/, 'Rime input index must search by Telex and display Nôm glyphs');
+  await hanNomPage.close();
   console.log('PASS: desktop sidebar, section tabs, mobile drawer, bottom controls, touch-sized controls and 360/375/390/412px overflow checks.');
 } finally {
   await browser.close();
