@@ -2,6 +2,8 @@ import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
 const html = await readFile('minh-triet-phuong-dong/khoa-nghi-so-sach.html', 'utf8');
+const ritualCatalogue = JSON.parse(await readFile('data/catalog/ritual-collections.json', 'utf8'));
+
 assert.match(html, /id="soCsvTemplate"/, 'CSV template button must exist');
 assert.match(html, /id="soCsvImport"/, 'CSV import input must exist');
 assert.match(html, /tối đa 500 hộ/, 'CSV import must have a safe batch limit');
@@ -47,3 +49,16 @@ assert.deepEqual(parser.csvParse('name,request\nA,"Dòng 1\nDòng 2"'), [['name'
 assert.equal(parser.csvHeader('Họ tên'), 'ho_ten');
 assert.throws(() => parser.csvParse('name,request\nA,"chưa đóng'), /chưa đóng/);
 console.log('PASS: sớ workshop scripts, CSV household import, and reusable household memory tests.');
+
+
+assert.match(html, /id="atlas-map-home"/, 'Khoa nghi atlas must open as a category map, not a long scrolling page');
+assert.match(html, /atlas-map-grid/, 'Top-level ritual categories must be navigable as map cards');
+assert.match(html, /function openPanel\(panel\)/, 'Selecting a top-level category must open a focused panel');
+assert.match(html, /Các mục con trong nhóm này/, 'Each category must expose its subcategory navigation');
+assert.match(html, /Đàn Mông Sơn · Sớ Mông Sơn · Khoa nghi liên quan/, 'Mong Son research must not be relabeled as Chuan Te');
+for (const id of ['RIT-CAO-LINH-TPTHN-001','RIT-TPTHN-001','RIT-CUNG-NGO-BAC-001','RIT-UY-NGHI-TIEN-MON-001','RIT-DAN-MONG-SON-001','RIT-SO-MONG-SON-001']) {
+  assert.ok(ritualCatalogue.collections.some(item => item.id === id), 'Research catalogue must include ' + id);
+}
+assert.match(html, /Chùa Cao Linh · Thời 1/, 'Cao Linh primary video reference must be discoverable');
+assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cung Ngo research must be separately discoverable');
+assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
