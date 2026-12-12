@@ -39,7 +39,9 @@
  .rs-bottom-nav button{min-height:52px;border:1px solid transparent;border-radius:10px;background:transparent;color:#3c5144;font:700 10px/1.25 system-ui,sans-serif;cursor:pointer}
  .rs-bottom-nav button span{display:block;font-size:17px;line-height:1.2;margin-bottom:2px}
  .rs-bottom-nav button:active{background:#e9efe7}
- footer{position:relative;z-index:0}\n .rs-back-top{right:12px;bottom:82px;width:44px;height:44px}
+ footer{position:relative;z-index:0;pointer-events:none}
+ .rs-bottom-nav{pointer-events:auto}
+ .rs-back-top{right:12px;bottom:82px;width:44px;height:44px}
  .rs-section-controls{position:sticky;top:61px;z-index:50}
 }
 @media(max-width:380px){.research-layout{padding-left:10px;padding-right:10px}.rs-mobilebar{padding-left:10px;padding-right:10px}.rs-section-controls button{padding:0 10px}.rs-section-count{font-size:10px}}
