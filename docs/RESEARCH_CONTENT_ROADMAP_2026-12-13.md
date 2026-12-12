@@ -357,3 +357,9 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 
 ### Chuẩn nguồn hiển thị
 - Các trang biên khảo hiển thị tên tổ chức/tạp chí/nhà xuất bản và tên tài liệu, không buộc người đọc rời ứng dụng qua hàng loạt liên kết ngoài. Liên kết nội bộ và nguồn ảnh bảo tàng được kiểm soát riêng.
+
+
+### 18.8 Cập nhật giá dịch vụ văn bản
+- Đã thêm dịch vụ Hán văn–Hán Nôm (phiên chép, âm Hán-Việt, Pinyin khi có căn cứ, bộ thủ, dị thể, dịch nghĩa, chú giải) ở mức 500.000–2.500.000đ tùy phạm vi.
+- Đã chốt Khoa nghi–sớ sách ở mức 500.000–2.500.000đ tùy số trang, truyền bản, quyền sử dụng và hiệu đính.
+- Số hóa tư liệu thuần túy vẫn báo giá theo khối lượng sau khi xác định quyền cung cấp và đầu ra.
