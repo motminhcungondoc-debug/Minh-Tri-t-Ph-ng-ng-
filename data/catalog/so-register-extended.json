@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "status": "research_register_not_full_text",
-  "record_count": 160,
-  "unique_title_count": 160,
-  "description": "Sổ tra cứu có 160 tên đầu mục. Gồm tên có trong mục lục cụ thể, ghi nhận trong nghiên cứu thực hành, đầu mối thư mục, danh mục do chủ dự án cung cấp và mục dự kiến của xưởng biên soạn. Đây không phải số bản văn hoàn chỉnh, số bản scan được cấp quyền hoặc số mẫu đã nghiệm thu.",
+  "record_count": 162,
+  "unique_title_count": 162,
+  "description": "Sổ tra cứu có 162 tên đầu mục, gồm tên từ mục lục cụ thể, ghi nhận trong nghiên cứu thực hành, đầu mối lưu trữ, danh mục chủ dự án và mục dự kiến. Đây không phải số bản văn hoàn chỉnh hoặc số mẫu đã nghiệm thu.",
   "source_note": "Giữ nguyên tên và ghi chú như hồ sơ nguồn. Đầu mối thirdparty chưa xác minh không được trình bày như văn bản cổ đã được chứng thực.",
   "records": [
     {
@@ -1733,6 +1733,34 @@
         "SRC-PHASU-KHOANGHI-2002"
       ],
       "source_note": "Pháp Sự Khoa Nghi, 3 tập, Chùa Quang Thiện, California, ấn hành 2002."
+    },
+    {
+      "id": "SO-REG-161",
+      "tradition": "unclassified",
+      "tradition_label": "Nghi lễ · văn thư hỗn hợp, cần phân loại",
+      "title": "Nghênh sư sớ 迎師疏",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục thư viện",
+      "status_class": "",
+      "note": "Được nêu trong mục lục tóm tắt của Tạp Tiếu công văn yếu tập, mã kho R.1758, 71 trang. Giữ nguyên nhan đề và chữ Hán theo metadata; cần đối chiếu ảnh gốc.",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "source_note": "Thư viện Quốc gia, Tạp Tiếu công văn yếu tập, R.1758."
+    },
+    {
+      "id": "SO-REG-162",
+      "tradition": "unclassified",
+      "tradition_label": "Nghi lễ · văn thư hỗn hợp, cần phân loại",
+      "title": "Thánh tăng sớ 聖僧疏",
+      "source_status": "source",
+      "status_label": "Có tên trong mục lục thư viện",
+      "status_class": "",
+      "note": "Được nêu trong mục lục tóm tắt của Tạp Tiếu công văn yếu tập, mã kho R.1758. Chưa có bản phiên âm/dịch được nghiệm thu.",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "source_note": "Thư viện Quốc gia, Tạp Tiếu công văn yếu tập, R.1758."
     }
   ],
   "updated_at": "2026-12-12",
