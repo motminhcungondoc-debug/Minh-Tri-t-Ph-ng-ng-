@@ -74,6 +74,17 @@ try {
     assert.equal(await page.locator('.research-layout main > .section').nth(1).isVisible(), true, 'domain page drawer tab must switch section');
     await page.close();
   }
+  const calligraphyPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await calligraphyPage.goto(base + '/research/thu-phap.html', { waitUntil: 'networkidle' });
+  await calligraphyPage.locator('#status').waitFor({ state: 'visible' });
+  await calligraphyPage.waitForFunction(() => document.querySelector('#status')?.textContent?.includes('Đã kiểm tra 26 hồ sơ'), null, { timeout: 30000 });
+  assert.equal(await calligraphyPage.locator('#gallery .work').count(), 26, 'calligraphy gallery must render all 26 curated museum records');
+  assert.ok(await calligraphyPage.locator('#gallery .work img').count() >= 1, 'at least one museum image must pass the public-domain filter');
+  for (const [style, expected] of [['kaishu',6],['xingshu',6],['caoshu',6],['lishu',2],['zhuanshu',4],['mixed',2]]) {
+    await calligraphyPage.locator('[data-style="' + style + '"]').click();
+    assert.equal(await calligraphyPage.locator('#gallery .work').count(), expected, 'calligraphy filter ' + style + ' must show its curated records');
+  }
+  await calligraphyPage.close();
   console.log('PASS: desktop sidebar, section tabs, mobile drawer, bottom controls, touch-sized controls and 360/375/390/412px overflow checks.');
 } finally {
   await browser.close();
