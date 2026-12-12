@@ -170,7 +170,7 @@ try {
         mainPage.on('pageerror', error => mainErrors.push(error.message));
         mainPage.on('console', message => { if (message.type() === 'error') mainConsoleErrors.push(message.text()); });
         mainPage.on('requestfailed', request => mainFailedRequests.push(request.url() + ' — ' + (request.failure()?.errorText || 'failed')));
-        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
+        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'domcontentloaded', timeout: 10000 });
         await mainPage.waitForFunction(() => {
           const count = document.querySelector('#moduleCount')?.textContent || '';
           return count.includes('lĩnh vực') || count.includes('Chưa nạp được kho dữ liệu');
