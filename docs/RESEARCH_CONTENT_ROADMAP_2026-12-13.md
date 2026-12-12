@@ -251,3 +251,16 @@ Không công bố chức năng tính toán là “hoàn chỉnh” chỉ vì đ�
 9. **Thành viên và thu phí:** chỉ bật sau khi entitlement, payment verification, quyền báo cáo, hoàn tiền, bảo mật và vận hành được kiểm thử.
 
 Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi có thể xác minh và phát hành phần đã đạt cổng kiểm tra. Không cam kết toàn bộ thư viện, văn bản khoa nghi, các engine và chuyên khảo đã hoàn tất trong một ngày khi chưa có nguồn, dữ liệu và hiệu đính. Phần chưa đạt phải hiện trạng thái rõ, không được giả vờ hoàn thành.
+
+
+## 15. Quyết định chi phí và từ điển thuật ngữ — 13/12/2026
+
+**Ràng buộc không được thay đổi:** toàn bộ Minh Triết Phương Đông chỉ sử dụng công cụ, dịch vụ, hạ tầng và quy trình miễn phí. Không yêu cầu chủ dự án mua gói, nạp AI credit, thuê máy chủ mới, mua API hoặc đăng ký dịch vụ trả phí. Không nâng cấp tự động và không phát sinh chi phí.
+
+**Từ điển thuật ngữ và cách đọc:** đã tạo trang nền có thể tra cứu/lọc tại `public-site/research/tu-dien-thuat-ngu.html`, liên kết từ Trung tâm nghiên cứu và trang Hán–Hán Nôm. Bản đầu bao gồm các khái niệm nhập môn và cách đọc Hán-Việt/Pinyin có phân biệt cho: Hán văn–Hán Nôm, Tử Vi, Bát Tự, Phong thủy, Bát Trạch, Địa lý Tả Ao, Phật Số Học/Duyên Khởi Số Học và Tâm lý. Đây là bản từ điển học tập nền, chưa phải từ điển đầy đủ; cần kiểm tra chuyên gia, mở rộng từ mục có nguồn và ghi rõ trường phái.
+
+**Thanh toán trong giới hạn miễn phí:** không tích hợp cổng thu phí/SaaS thu phí. Phương án không mất phí nền tảng để nghiên cứu là chuyển khoản trực tiếp/QR do chủ dự án cung cấp, đối soát thủ công, quản trị viên xác nhận rồi cấp quyền báo cáo. Chưa có thông tin nhận tiền thì không hiển thị QR, không giả lập giao dịch thành công và không bật thanh toán thật. Các trạng thái phiên, checkpoint, báo cáo và quyền xem vẫn có thể phát triển độc lập, ưu tiên lưu cục bộ/offline; không dùng dịch vụ trả phí để khóa dữ liệu.
+
+**Kiểm duyệt nội dung AI:** mọi nội dung do AI khác tạo phải qua kiểm tra nguồn, bản quyền, thuật ngữ, âm đọc, quy tắc tính, ví dụ tái lập, kiểm thử, bảo mật và văn phong trước khi nhập nhánh public. Không tự động xuất bản đầu ra AI. Chủ dự án duyệt nội dung cuối cùng.
+
+**Tệp triển khai mới:** `public-site/research/tu-dien-thuat-ngu.html`. Cần chạy build, kiểm tra trang, liên kết và truy cập di động trước khi tính là phát hành.
