@@ -39,7 +39,8 @@ try {
   await form.locator('button[type="submit"]').click();
   await page.locator('#reportSessions').getByText('Tử Vi').waitFor();
   await page.locator('#reportDone').click();
-  assert.match(await page.locator('#reportSessions').innerText(), /Đã lưu đầu vào · chờ kiểm tra quy tắc và nguồn/);\n  assert.match(await page.locator('#reportSessions').innerText(), /Thanh toán: chưa cấu hình/);
+  assert.match(await page.locator('#reportSessions').innerText(), /Đã lưu đầu vào · chờ kiểm tra quy tắc và nguồn/);
+  assert.match(await page.locator('#reportSessions').innerText(), /Thanh toán: chưa cấu hình/);
   assert.match(await page.locator('#reportSessions').innerText(), /500\.000đ/);
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('minh-triet-report-sessions-v1') || '[]'));
   assert.equal(saved.length, 1, 'one local report session must be saved');
