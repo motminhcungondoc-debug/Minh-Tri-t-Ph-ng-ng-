@@ -118,7 +118,7 @@ assert.match(pricing, /<meta name="robots" content="index,follow">/);
 assert.ok(app.includes('id="bao-cao-cua-toi"') && app.includes('id="reportBuilder"') && appJs.includes('reportStoreKey') && appJs.includes('data-export-report-template'), 'service selection must create local report sessions with checkpoints and exportable report templates');
 assert.equal((pricing.match(/class="card"/g)||[]).length,7,'pricing page must contain seven approved digital-product categories; ritual service pricing is excluded');
 assert.equal(hanVietData.entries.length,1012,'Unihan character metadata corpus must preserve 1,012 records');
-assert.equal(thieuChuuTab.split(/\\r?\\n/).filter(Boolean).length,9897,'Thiều Chửu Hán-Việt corpus must preserve 9,897 entries');
+assert.equal(thieuChuuTab.split(/\r?\n/).filter(Boolean).length,9897,'Thiều Chửu Hán-Việt corpus must preserve 9,897 entries');
 assert.equal(hanNomData.entries.length,66,'Hán Nôm starter corpus must preserve 66 attested entries');
 assert.equal(calligraphyData.works.length,8,'calligraphy gallery must preserve eight museum records');
 assert.ok(hanNomData.sources[0].license.includes('CC BY-SA 4.0'),'Hán Nôm source license and attribution must be recorded');
