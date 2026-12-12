@@ -227,16 +227,6 @@
       "rights": "Chỉ hiển thị ảnh khi API xác nhận isPublicDomain=true."
     },
     {
-      "id": "SRC-WIKISOURCE-TRUYEN-KIEU-NOM",
-      "name": "Wikisource — Truyện Kiều (bản chữ Nôm)",
-      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "type": "public_domain_primary_text_cc_by_sa_transcription",
-      "supports": [
-        "Dòng chữ Nôm và bản phiên âm đối chiếu của Truyện Kiều; nguồn bản văn cho 12 mục từ mở đầu của corpus Nôm Minh Triết."
-      ],
-      "rights": "Bản văn gốc của Nguyễn Du thuộc phạm vi công cộng; bản chép số trên Wikisource theo CC BY-SA 4.0. Ghi công Wikisource contributors và chia sẻ tương tự cho phần chuyển thể."
-    },
-    {
       "id": "SRC-VNPF-NOM-REFERENCE-ONLY",
       "name": "Vietnamese Nôm Preservation Foundation — Nôm dictionaries and lookup",
       "url": "https://www.nomfoundation.org/nom-tools/Nom-Dictionary?uiLang=en",
