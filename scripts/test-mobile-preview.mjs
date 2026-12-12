@@ -12,7 +12,7 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function waitForServer() {
   for (let i = 0; i < 40; i++) {
-    try { const response = await fetch(baseUrl); if (response.ok) return; } catch {}
+    try { const response = await fetch(baseUrl); const ready = response.ok; await response.arrayBuffer(); if (ready) return; } catch {}
     await wait(250);
   }
   throw new Error('Static preview server did not start.');
