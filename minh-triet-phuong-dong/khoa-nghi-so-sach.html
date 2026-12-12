@@ -348,6 +348,7 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
    var title=document.createElement("h4");title.textContent=r.title||"Chưa có tên";
    var group=document.createElement("p");group.textContent=r.tradition_label||"Chưa phân nhóm";
    var note=document.createElement("p");note.textContent=r.note||"Chưa có ghi chú nguồn.";
+   var source=document.createElement("p");source.className="atlas-record-source";source.textContent=r.source_note?("Nguồn đối chiếu: "+r.source_note):"Nguồn: chưa gắn bản chứng cụ thể.";
    var tag=document.createElement("span");tag.className="atlas-record-status "+(r.status_class||"");tag.textContent=r.status_label||"Chưa xác định";
    card.append(title,group,note,source,tag);results.append(card);
   });
