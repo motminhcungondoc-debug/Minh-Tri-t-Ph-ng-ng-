@@ -16,7 +16,7 @@ const required = [
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/tu-dien-thuat-ngu.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/khao-co.html','research/tam-ly-hoc.html','research/tam-ly-nhan-cach.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html','bien-khao/index.html','bien-khao/tu-vi-dau-so.html','bien-khao/bat-tu-tu-tru.html','bien-khao/cac-truong-phai-phong-thuy.html','bien-khao/phat-so-hoc.html','bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html','bien-khao/xu-huong.html',
-  'research/data/han-dictionary.json','research/data/han-variant-register.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/han-nom-source-register.json','research/data/domain-research-sources.json',
+  'research/data/han-dictionary.json','research/data/han-variant-register.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/rime-hannom.dict.yaml','research/data/rime-hannom-meta.json','research/data/RIME-HANNOM-LICENSE.txt','research/data/calligraphy-collection.json','research/data/han-nom-source-register.json','research/data/domain-research-sources.json',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'shared/research-shell.css','shared/research-shell.js',
@@ -57,6 +57,9 @@ const thanSoPage = await readFile(resolve(root, 'research/than-so-hoc.html'), 'u
 const hanVietData = JSON.parse(await readFile(resolve(root, 'research/data/han-dictionary.json'), 'utf8'));
 const hanVariantData = JSON.parse(await readFile(resolve(root, 'research/data/han-variant-register.json'), 'utf8'));
 const hanNomData = JSON.parse(await readFile(resolve(root, 'research/data/nom-dictionary.json'), 'utf8'));
+const rimeHannomMeta = JSON.parse(await readFile(resolve(root, 'research/data/rime-hannom-meta.json'), 'utf8'));
+const rimeHannomDict = await readFile(resolve(root, 'research/data/rime-hannom.dict.yaml'), 'utf8');
+const rimeHannomLicense = await readFile(resolve(root, 'research/data/RIME-HANNOM-LICENSE.txt'), 'utf8');
 const calligraphyData = JSON.parse(await readFile(resolve(root, 'research/data/calligraphy-collection.json'), 'utf8'));
 const domainSources = JSON.parse(await readFile(resolve(root, 'research/data/domain-research-sources.json'), 'utf8'));
 const hanNomSourcesPublic = JSON.parse(await readFile(resolve(root, 'research/data/han-nom-source-register.json'), 'utf8'));
@@ -132,6 +135,10 @@ assert.equal(hanVariantData.entries.length,43,'Han variant starter register must
 assert.ok(hanVietPage.includes('han-variant-register.json') && hanVietPage.includes('variant_relation'),'Hán-Việt dictionary must search and display variant relations');
 assert.equal(thieuChuuTab.split(/\r?\n/).filter(Boolean).length,9897,'Thiều Chửu Hán-Việt corpus must preserve 9,897 entries');
 assert.equal(hanNomData.entries.length,66,'Hán Nôm starter corpus must preserve 66 attested entries');
+assert.equal(rimeHannomMeta.source_stats.rows,45717,'Rime-Hannom source row count must be preserved');
+assert.match(rimeHannomMeta.license,/CC BY 4.0/,'Rime-Hannom CC BY 4.0 license must be recorded');
+assert.ok(rimeHannomDict.includes('derived from HannomPS') && rimeHannomLicense.includes('Attribution 4.0 International'),'Rime-Hannom source and original license must be included');
+assert.ok(hanNomPage.includes('rime-hannom.dict.yaml') && hanNomPage.includes('loadRimeIndex') && hanNomPage.includes('45.608'),'Hán Nôm page must expose the lazy-loaded supplementary input index');
 assert.equal(calligraphyData.works.length,26,'calligraphy gallery must preserve 26 sourced museum candidates');
 assert.equal(calligraphyData.styles.length,6,'calligraphy gallery must distinguish five scripts and mixed works');
 assert.ok(calligraphyPage.includes('data-style="xingshu"') && calligraphyPage.includes('data-style="mixed"') && calligraphyPage.includes('d.works'), 'calligraphy UI must load its central dataset and separate Hành/Hỗn hợp');
