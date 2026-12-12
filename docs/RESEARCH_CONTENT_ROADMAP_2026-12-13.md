@@ -317,3 +317,43 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 - Dữ liệu chỉ lưu trong localStorage trên thiết bị hiện tại; người dùng có thể xuất JSON để tự giữ. Không lưu dữ liệu sinh trắc, hồ sơ y tế hoặc thông tin bí mật.
 - Checkpoint tách riêng: đầu vào, engine đã kiểm định, đối chiếu nguồn, diễn giải, hiệu đính và bàn giao. Hiện chỉ checkpoint đầu vào được đánh dấu hoàn thành; các bước còn lại chưa được giả lập.
 - Thanh toán vẫn `not_configured`; không tự động cấp quyền trả phí và không có backend. Đây là bản quản lý yêu cầu/khung báo cáo, chưa phải hệ thống giao dịch hoặc hệ thống luận giải hoàn chỉnh.
+
+
+## 18. Chuyên sâu và công cụ tính — 13/12/2026
+
+### Tử Vi Đẩu Số
+- Mở rộng chuyên khảo với bảng 12 cung, danh mục 14 chính tinh, nhóm lục cát/lục sát, Tứ Hóa, tam phương tứ chính, trình tự đọc lá số, quy tắc kiểm thử giờ Tý/tháng nhuận/múi giờ và cấu trúc báo cáo.
+- Chưa tuyên bố engine an sao hoàn chỉnh; từng trường phái và bảng an sao phải được định danh, đối chiếu văn bản và kiểm thử riêng trước khi tạo kết quả trả phí.
+
+### Bát Tự Tứ Trụ
+- Mở rộng chuyên khảo với bảng 10 Thiên Can, 12 Địa Chi và Tàng Can, quan hệ Thập Thần, trụ tháng theo tiết khí, Can tháng/Can giờ, đại vận và sự khác biệt khi chọn Dụng Thần.
+- Chưa bật engine lập trụ production; cần bộ dữ liệu tiết khí, lịch pháp, múi giờ và test độc lập.
+
+### Phong thủy và Bát Trạch
+- Mở rộng ma trận trường phái Loan Đầu, Lý Khí, Tam Hợp, Tam Nguyên, Huyền Không, Bát Trạch, Dương Trạch/Âm Trạch và Địa lý Tả Ao.
+- Thêm quy trình đo tọa-hướng, phiếu khảo sát nhà, điều kiện môi trường thực tế và cấu trúc báo cáo hiện trường.
+- Bát Trạch bổ sung bảng tám quái, phương vị, Ngũ Hành; tách Mệnh Quái và Quái Trạch; không công bố bảng an vị tám khí chưa có nguồn/phiên bản được kiểm chứng.
+
+### Địa lý Tả Ao
+- Mở rộng từ thư tịch R.1651, R.1652, R.1879 sang bảng thuật ngữ, quy trình đối chiếu dị bản, hồ sơ khảo sát liên ngành và mẫu báo cáo.
+- Giữ nguyên tắc không gộp mọi văn bản mang tên Tả Ao thành một tác phẩm/tác giả duy nhất.
+
+### Phật Số Học / Duyên Khởi Số Học
+- Thêm phương pháp 0.1: căn số ngày sinh Dương lịch chỉ là chỉ số sắp xếp nội dung; 12 chi duyên khởi và Ngũ Uẩn được dùng làm khung tự quán dựa trên câu trả lời của người dùng, không tự suy ra từ ngày sinh.
+- Có công thức số học tái lập, test mẫu, bảng 12 chi, năm uẩn, cấu trúc báo cáo và ranh giới không chẩn đoán/không dự báo sinh tử, bệnh tật hay tài chính.
+- Đây là phương pháp do dự án phát triển, không được gán là giáo pháp số học cổ truyền hoặc khoa học đã xác nhận.
+
+### Thần số học
+- Thêm máy tính miễn phí theo hệ Pythagore, bảng chữ-số, quy tắc chuẩn hóa tên tiếng Việt (bỏ dấu, Đ→D, Y là nguyên âm theo phiên bản), giữ số chủ 11/22/33.
+- Máy tính chạy cục bộ, không gửi/lưu tên hoặc ngày sinh. Có 9 ca kiểm thử tự động gồm ngày thường, năm nhuận, ranh giới năm, ngày không hợp lệ, tên tiếng Việt và tên Latin.
+
+### Tâm lý học
+- Mở rộng bản đồ bảy nhánh, thuật ngữ sàng lọc/đánh giá/chẩn đoán/trị liệu/tự phản tư, hướng can thiệp có bằng chứng, cấu trúc báo cáo và quy tắc chuyển gửi.
+- Dịch vụ hiện chỉ là báo cáo giáo dục/tự phản tư; không chẩn đoán hoặc trị liệu khi chưa có chuyên gia phù hợp.
+
+### Sinh trắc học
+- Mở rộng các phương thức vân tay, khuôn mặt, mống mắt, giọng nói, tĩnh mạch và dáng đi; chỉ số FMR/FNMR/EER/FTE/FTA/PAD; bảo vệ mẫu sinh trắc.
+- Không cung cấp báo cáo luận trí tuệ, tính cách hoặc nghề nghiệp từ dấu vân tay; không thu ảnh vân tay.
+
+### Chuẩn nguồn hiển thị
+- Các trang biên khảo hiển thị tên tổ chức/tạp chí/nhà xuất bản và tên tài liệu, không buộc người đọc rời ứng dụng qua hàng loạt liên kết ngoài. Liên kết nội bộ và nguồn ảnh bảo tàng được kiểm soát riêng.
