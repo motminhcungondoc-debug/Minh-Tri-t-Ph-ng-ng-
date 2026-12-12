@@ -452,6 +452,80 @@
         "đã kiểm kê tên, phiên bản, bản chứng và quyền của đủ 52 cuốn"
       ],
       "rights": "Chỉ dùng làm đầu mối kiểm kê; không sao chép nội dung ứng dụng khi chưa có quyền."
+    },
+    {
+      "id": "SRC-HANNOM-JOURNAL-2004",
+      "name": "Tạp chí Hán Nôm số 3/2004 — khảo cứu khoa lễ đàn Thượng và Thủy Lục",
+      "type": "scholarly_article",
+      "url": "https://hannom-en.vass.gov.vn/web/tchn/data/0403v.htm",
+      "supports": [
+        "Trình tự đàn Thượng có nghinh sư duyệt đinh, tịnh trù cấp thủy, phát tấu, tiếp linh, thỉnh Phật, triệu linh, Tam phủ đối khám, cắt đoạn, giải oan cắt kết, kỳ an và chẩn tế",
+        "Bài viết dẫn mô tả Thủy Lục chư khoa sáu quyển/36 khoa; đây là nhận định trong bài nghiên cứu, phải đối chiếu đúng truyền bản"
+      ],
+      "does_not_prove": [
+        "36 khoa áp dụng cho mọi bản Thủy Lục",
+        "một trình tự chung cho mọi chùa"
+      ],
+      "rights": "Dẫn bài nghiên cứu và số tạp chí; không tái đăng toàn văn khi chưa kiểm tra quyền."
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-1894-TN032",
+      "name": "Nom Foundation — Thủy Lục chư khoa q.01, Chùa Thắng Nghiêm, TN.032",
+      "type": "digitized_primary_witness",
+      "url": "https://lib.nomfoundation.org/collection/2/volume/1328/",
+      "supports": [
+        "Bản khắc năm 1894, 152 trang theo hồ sơ Nom Foundation",
+        "Creator field ghi 竹林慧燈和尙眞源妙譔 / Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu soạn",
+        "Metadata mô tả Nghinh sư, Tiếp linh, Chuyển luân, Cấp thủy, Tịnh trù, Giải uế, Phá ngục, Giải kết, Mông Sơn, Bảo đài, Tạ quá"
+      ],
+      "does_not_prove": [
+        "dòng Creator áp dụng cho tất cả bản Thủy Lục chư khoa",
+        "quyền tái phân phối ảnh"
+      ],
+      "rights": "Tra cứu bản số hóa tại kho gốc; quyền sử dụng ảnh cần kiểm tra riêng."
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-PHONHAN-043",
+      "name": "Nom Foundation — Thủy Lục chư khoa, Chùa Phổ Nhân, PNVNPF-031-02",
+      "type": "digitized_primary_witness",
+      "url": "https://lib.nomfoundation.org/collection/3/volume/1459/",
+      "supports": [
+        "Bản khắc, chưa rõ niên đại, khuyết tác giả, 158 trang",
+        "Metadata nêu Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi"
+      ],
+      "does_not_prove": [
+        "cùng tác giả hoặc cùng mục lục với bản Thắng Nghiêm 1894"
+      ],
+      "rights": "Tra cứu bản số hóa tại kho gốc; quyền sử dụng ảnh cần kiểm tra riêng."
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-MANUSCRIPT-137",
+      "name": "Nom Foundation — Thủy Lục chư khoa thủ bản, TNVNPF-137",
+      "type": "digitized_handwritten_witness",
+      "url": "https://lib.nomfoundation.org/collection/4/volume/1536/",
+      "supports": [
+        "Thủ bản viết tay, khuyết tác giả, chưa rõ niên đại, 122 trang",
+        "Metadata nêu Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh"
+      ],
+      "does_not_prove": [
+        "danh mục này xuất hiện trong tất cả bản Thủy Lục"
+      ],
+      "rights": "Tra cứu bản số hóa tại kho gốc; quyền sử dụng ảnh cần kiểm tra riêng."
+    },
+    {
+      "id": "SRC-NOMFOUNDATION-THUY-LUC-TAPTU-041",
+      "name": "Nom Foundation — Thủy Lục chư khoa tập tứ, Chùa Phổ Nhân, PNVNPF-030",
+      "type": "digitized_primary_witness",
+      "url": "https://lib.nomfoundation.org/collection/3/volume/1457/",
+      "supports": [
+        "Bản khắc, 122 trang; metadata ghi Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ thọ trì; niên đại chỉ ghi Quý Dậu",
+        "Nêu Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi"
+      ],
+      "does_not_prove": [
+        "năm Quý Dậu cụ thể khi chưa xác định niên đại tương ứng",
+        "tác giả soạn bộ Thủy Lục nói chung"
+      ],
+      "rights": "Tra cứu bản số hóa tại kho gốc; quyền sử dụng ảnh cần kiểm tra riêng."
     }
   ],
   "unresolved": [
