@@ -541,6 +541,22 @@
         "Không coi mọi thể Triện là một dạng chữ."
       ],
       "rights": "Chỉ hiển thị ảnh khi The Met API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-RIME-HANNOM",
+      "name": "Rime-Hannom — Huang Junxin (Dĩ Thành), derived from HannomPS by Keepout2010 and 学习之云",
+      "url": "https://github.com/huangjunxin/Rime-Hannom",
+      "type": "open_input_method_dictionary",
+      "supports": [
+        "45.717 dòng từ điển nhập liệu Hán Nôm; mã Telex Rime và ghi chú gốc tùy mục.",
+        "Bản gốc CC BY 4.0; dự án giữ lại file nguồn và giấy phép, loại PUA khỏi kết quả hiển thị và khử dòng trùng khi tra cứu."
+      ],
+      "does_not_prove": [
+        "Mã Telex không phải Pinyin, âm Hán-Việt hoặc phiên âm học thuật.",
+        "Ghi chú tiếng Anh không phải định nghĩa tiếng Việt đã hiệu đính.",
+        "Không thay thế từ điển Hán Nôm có bản chứng và chú giải chuyên môn."
+      ],
+      "rights": "CC BY 4.0; ghi công Huang Junxin/Dĩ Thành và HannomPS authors Keepout2010, 学习之云; xem tệp RIME-HANNOM-LICENSE.txt."
     }
   ]
 }
