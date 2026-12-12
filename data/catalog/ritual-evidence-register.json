@@ -587,6 +587,188 @@
         "SRC-HANNOM-DANG-HOANG-TRUNG-VAN-SAO"
       ],
       "note": "Quyển 1 có thiếp, biển, điệp, sớ, văn tế; 266 là tổng số bài thuộc nhiều thể loại."
+    },
+    {
+      "id": "RIT-EV-028",
+      "title": "Công văn tâm nang diệu ngữ 攻文心囊妙語",
+      "han_title": "攻文心囊妙語",
+      "kind": "tập sớ",
+      "tradition": "Nghi lễ Phật giáo và gia tiên",
+      "witness": "q.02 R.1197, 33 trang; q.03 R.2027, 61 trang; Việt Điển ghi tổng 75 bài sớ",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "note": "Metadata nêu các sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, giỗ chạp, vợ tiến chồng. Cần đối chiếu từng mục; không coi 75 là số của mọi truyền bản."
+    },
+    {
+      "id": "RIT-EV-029",
+      "title": "Công văn tâm nang diệu ngữ q2 攻文心囊妙語",
+      "han_title": "攻文心囊妙語",
+      "kind": "tập sớ",
+      "tradition": "Văn thư nghi lễ",
+      "witness": "TN.057, q.02, 106 trang; metadata ghi 33 bài sớ; thiếu q.01 và q.03",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "note": "Metadata ghi bản q.02 trùng bản đã số hóa tại Thư viện Quốc gia R.1197; cần đối chiếu trước khi cộng với 75 bài của hồ sơ q.02–03."
+    },
+    {
+      "id": "RIT-EV-030",
+      "title": "Công văn sớ 攻文疏",
+      "han_title": "攻文疏",
+      "kind": "tập sớ và tấu",
+      "tradition": "Bạ tịch / nghi lễ dân gian theo metadata",
+      "witness": "Thủ bản tnvnpf-140, 105 trang bộ đếm / 109 trang mô tả vật lý",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "note": "Metadata ghi Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ. Chữ 攻 trong nhan đề giữ theo bản ghi."
+    },
+    {
+      "id": "RIT-EV-031",
+      "title": "Công văn độ âm 攻文度音",
+      "han_title": "攻文度音",
+      "kind": "tập văn chầu và sớ",
+      "tradition": "Nghi lễ cầu siêu và gia tiên",
+      "witness": "VHb.169; 1 bản viết, 176 trang, 1 mục lục; Bình Dân Nguyễn Văn Khẩn soạn năm Nhâm Tuất",
+      "status": "institutional_catalogue",
+      "source_refs": [
+        "SRC-HANNOM-CONG-VAN-DO-AM-592"
+      ],
+      "note": "Gồm văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết."
+    },
+    {
+      "id": "RIT-EV-032",
+      "title": "Các khoa cúng thông dụng 各科供通用",
+      "han_title": "各科供通用",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng dân gian/Phật giáo theo bản chứng",
+      "witness": "tnvnpf-092, thủ bản 108 trang bộ đếm / 110 trang mô tả vật lý",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CAC-KHOA-CUNG-THONG-DUNG"
+      ],
+      "note": "Ghi 4 khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực."
+    },
+    {
+      "id": "RIT-EV-033",
+      "title": "Cúng Thánh khoa 供聖科",
+      "han_title": "供聖科",
+      "kind": "khoa",
+      "tradition": "Tín ngưỡng Đức Thánh Trần",
+      "witness": "tnvnpf-139, thủ bản 25 trang, Chùa Thắng Nghiêm",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CUNG-THANH-25"
+      ],
+      "note": "Metadata ghi khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm."
+    },
+    {
+      "id": "RIT-EV-034",
+      "title": "Cúng Tôn sư khoa 供尊師科",
+      "han_title": "供尊師科",
+      "kind": "khoa",
+      "tradition": "Cúng tôn sư/gia tiên tại chùa",
+      "witness": "TN.119, thủ bản 32 trang, Chùa Thắng Nghiêm",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CUNG-TON-SU-32"
+      ],
+      "note": "Metadata ghi cúng tôn sư (gia tiên) vào ngày sóc vọng cho người đã mất; không đồng nhất mọi khoa cúng Tổ."
+    },
+    {
+      "id": "RIT-EV-035",
+      "title": "Chúc thực khoa 祝食科",
+      "han_title": "祝食科",
+      "kind": "khoa",
+      "tradition": "Phật giáo",
+      "witness": "tnvnpf-142, thủ bản 15 trang",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CHUC-THUC-15"
+      ],
+      "note": "Metadata dẫn Quy sơn sớ 皈山疏 trong nhóm khoa cúng Phật thông dụng."
+    },
+    {
+      "id": "RIT-EV-036",
+      "title": "Tống thần khoa 送神科",
+      "han_title": "送神科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ theo bản chứng",
+      "witness": "tnvnpf-118, thủ bản 93 trang",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-TONG-THAN-93"
+      ],
+      "note": "Metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa và Quy sơn sớ."
+    },
+    {
+      "id": "RIT-EV-037",
+      "title": "Tào Động chính tông lịch đại Tổ sư khoa 漕洞正宗歷代祖師科",
+      "han_title": "漕洞正宗歷代祖師科",
+      "kind": "khoa cúng Tổ",
+      "tradition": "Thiền phái Tào Động",
+      "witness": "Chùa Phổ Nhân, 普仁禪寺037, thủ bản 52 trang",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-TAO-DONG-TO-SU-52"
+      ],
+      "note": "Metadata dẫn sắc phong các Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750)."
+    },
+    {
+      "id": "RIT-EV-038",
+      "title": "Thủy Lục chư khoa — bản Thắng Nghiêm ba quyển",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "Việt Điển: 3 quyển 430 trang bộ đếm; q1 152, q2 132, q3 148; TN.032/033/035; năm 1894",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-430"
+      ],
+      "note": "Tổng trang bộ đếm 430 khác tổng số trang quyển 432; giữ riêng hai cách đếm."
+    },
+    {
+      "id": "RIT-EV-039",
+      "title": "Thủy Lục chư khoa — bản Hồng Phúc Tự R.584",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "Bản khắc in, 74 trang, Hồng Phúc Tự tàng bản",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-74"
+      ],
+      "note": "Không đồng nhất với Thủy Lục toàn tập 1887."
+    },
+    {
+      "id": "RIT-EV-040",
+      "title": "Thủy Lục chư khoa — bản Phổ Nhân ba quyển",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "3 quyển, 434 trang bộ đếm; mô tả từng quyển 136/158/148 trang",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-434"
+      ],
+      "note": "Giữ riêng với bản Thắng Nghiêm; tổng trang quyển và bộ đếm không khớp."
+    },
+    {
+      "id": "RIT-EV-041",
+      "title": "Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "han_title": "水陸諸科集四",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "Chùa Phổ Nhân, 普仁禪寺041; 122 trang mô tả vật lý, 118 trang bộ đếm",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-TAPTU-118"
+      ],
+      "note": "Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn."
     }
   ],
   "source_statistics": {
@@ -600,7 +782,18 @@
       "trang": 10,
       "van_khac": 6
     },
-    "so_register_current_count": 162,
-    "so_register_note": "Sổ tra cứu có 162 tên đầu mục hiện được lập; riêng Thư viện Quốc gia mô tả một bản Tạp Tiếu công văn yếu tập R.1040 có 503 bài mẫu thuộc nhiều thể văn, không phải 503 đầu sớ. Các nguồn khác có bộ Tấu Sớ Cúng Văn 180 trang, Tam giáo sớ văn hợp lục hai quyển và Đặng Hoàng Trung văn sao 266 bài đa thể loại."
+    "so_register_current_count": 178,
+    "so_register_note": "Sổ tra cứu có 162 tên đầu mục hiện được lập; riêng Thư viện Quốc gia mô tả một bản Tạp Tiếu công văn yếu tập R.1040 có 503 bài mẫu thuộc nhiều thể văn, không phải 503 đầu sớ. Các nguồn khác có bộ Tấu Sớ Cúng Văn 180 trang, Tam giáo sớ văn hợp lục hai quyển và Đặng Hoàng Trung văn sao 266 bài đa thể loại.",
+    "viet_dien_corpus": {
+      "texts": 777,
+      "pages": 100374,
+      "meaning": "Tổng thư mục Hán-Nôm của nền tảng, không phải số khoa nghi hoặc sớ."
+    },
+    "specific_so_counts": {
+      "cong_van_tam_nang_75": 75,
+      "cong_van_tam_nang_q2_33": 33,
+      "cong_van_so_categories": 6,
+      "warning": "75 và 33 có thể trùng do q.02 bản trùng; không cộng trước khi đối chiếu."
+    }
   }
 }
