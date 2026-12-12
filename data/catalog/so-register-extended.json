@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "status": "research_register_not_full_text",
-  "record_count": 162,
-  "unique_title_count": 162,
-  "description": "Sổ tra cứu có 162 tên đầu mục, gồm tên từ mục lục cụ thể, ghi nhận trong nghiên cứu thực hành, đầu mối lưu trữ, danh mục chủ dự án và mục dự kiến. Đây không phải số bản văn hoàn chỉnh hoặc số mẫu đã nghiệm thu.",
+  "record_count": 178,
+  "unique_title_count": 178,
+  "description": "Sổ tra cứu có 178 tên đầu mục sớ, từ nhiều mục lục và bản chứng. Mỗi tên phải gắn với nguồn cụ thể; số đầu mục không đồng nghĩa số bản văn đã phiên âm, dịch hoặc nghiệm thu.",
   "source_note": "Giữ nguyên tên và ghi chú như hồ sơ nguồn. Đầu mối thirdparty chưa xác minh không được trình bày như văn bản cổ đã được chứng thực.",
   "records": [
     {
@@ -1761,6 +1761,230 @@
         "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
       ],
       "source_note": "Thư viện Quốc gia, Tạp Tiếu công văn yếu tập, R.1758."
+    },
+    {
+      "id": "SO-REG-163",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Tiến tôn sư trai tuần cúng Phật sớ 薦尊師齋旬供佛疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các tên ví dụ trong metadata ghi tổng 75 bài sớ; cần đối chiếu ảnh.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ 攻文心囊妙語, q.02–03"
+    },
+    {
+      "id": "SO-REG-164",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Hạ nhật tiến tôn sư cúng Phật sớ 夏日薦尊師供佛疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các tên ví dụ trong metadata ghi tổng 75 bài sớ; cần đối chiếu ảnh.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ 攻文心囊妙語, q.02–03"
+    },
+    {
+      "id": "SO-REG-165",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Húy nhật tiến phụ mẫu sớ 諱日薦父母疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Sớ tiến phụ mẫu ngày húy; được metadata nêu làm ví dụ trong danh mục 75 bài.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ 攻文心囊妙語, q.02–03"
+    },
+    {
+      "id": "SO-REG-166",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Phụ mẫu tiến nam tử các tiết sớ 父母薦南子各節疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata nêu làm ví dụ trong danh mục 75 bài; cần đối chiếu chữ Hán và ảnh.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ 攻文心囊妙語, q.02–03"
+    },
+    {
+      "id": "SO-REG-167",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Thê tiến phu nhất thất trai tuần sớ 妻薦夫一七齋旬疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata nêu làm ví dụ trong danh mục 75 bài; cần đối chiếu ảnh.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ 攻文心囊妙語, q.02–03"
+    },
+    {
+      "id": "SO-REG-168",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Xuất gia quy y thế phát sớ 出家皈依剃髮疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các ví dụ thuộc mục lục 33 bài sớ của bản q.02 TN.057.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ q2 攻文心囊妙語"
+    },
+    {
+      "id": "SO-REG-169",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Thiền tăng trụ trì nhập tự sớ 禪僧住持入寺疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các ví dụ thuộc mục lục 33 bài sớ của bản q.02 TN.057.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ q2 攻文心囊妙語"
+    },
+    {
+      "id": "SO-REG-170",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Văn quan sám hối kỳ an sớ 文官懺悔祈安疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các ví dụ thuộc mục lục 33 bài sớ của bản q.02 TN.057.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ q2 攻文心囊妙語"
+    },
+    {
+      "id": "SO-REG-171",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Thứ nhân sám hối giải bệnh sớ 庶人懺悔解病疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các ví dụ thuộc mục lục 33 bài sớ của bản q.02 TN.057.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ q2 攻文心囊妙語"
+    },
+    {
+      "id": "SO-REG-172",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Phu thê xung khắc sám hối sớ 夫妻衝剋懺悔疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Một trong các ví dụ thuộc mục lục 33 bài sớ của bản q.02 TN.057.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "source_note": "Việt Điển — Công văn tâm nang diệu ngữ q2 攻文心囊妙語"
+    },
+    {
+      "id": "SO-REG-173",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Cầu an sớ",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata của thủ bản Công văn sớ tnvnpf-140 liệt kê.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "source_note": "Việt Điển — Công văn sớ 攻文疏"
+    },
+    {
+      "id": "SO-REG-174",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Sớ lễ ở đình",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata của thủ bản Công văn sớ tnvnpf-140 liệt kê.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "source_note": "Việt Điển — Công văn sớ 攻文疏"
+    },
+    {
+      "id": "SO-REG-175",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Sớ lễ thiên địa",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata của thủ bản Công văn sớ tnvnpf-140 liệt kê.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "source_note": "Việt Điển — Công văn sớ 攻文疏"
+    },
+    {
+      "id": "SO-REG-176",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Thiên quan sớ",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata của thủ bản Công văn sớ tnvnpf-140 liệt kê.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "source_note": "Việt Điển — Công văn sớ 攻文疏"
+    },
+    {
+      "id": "SO-REG-177",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Bảo đồng sớ",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata của thủ bản Công văn sớ tnvnpf-140 liệt kê.",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "source_note": "Việt Điển — Công văn sớ 攻文疏"
+    },
+    {
+      "id": "SO-REG-178",
+      "tradition": "unclassified",
+      "tradition_label": "Sớ nghi lễ · phân loại theo bản chứng",
+      "title": "Quy sơn sớ 皈山疏",
+      "source_status": "source",
+      "status_label": "Có tên trong metadata bản chứng",
+      "status_class": "",
+      "note": "Được metadata của Chúc thực khoa tnvnpf-142 ghi là một đầu mục trong các khoa cúng Phật thông dụng.",
+      "source_refs": [
+        "SRC-VIETDIEN-CHUC-THUC-15"
+      ],
+      "source_note": "Việt Điển — Chúc thực khoa 祝食科"
     }
   ],
   "updated_at": "2026-12-12",
