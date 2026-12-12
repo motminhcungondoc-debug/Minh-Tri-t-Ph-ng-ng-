@@ -41,7 +41,11 @@ try {
     const page = await browser.newPage({ viewport: { width, height: 844 }, isMobile: true, hasTouch: true });
     await page.goto(base + '/research/', { waitUntil: 'networkidle' });
     assert.equal(await page.locator('.rs-bottom-nav').isVisible(), true, `mobile bottom navigation must be visible at ${width}px`);
-    assert.equal(await page.locator('.rs-mobilebar [data-rs-menu]').isVisible(), true, 'mobile menu button must be visible');\n    const menuSize = await page.locator('.rs-mobilebar [data-rs-menu]').boundingBox();\n    assert.ok(menuSize.height >= 44 && menuSize.width >= 44, 'mobile menu touch target must be at least 44px');\n    const bottomButtonSize = await page.locator('.rs-bottom-nav [data-rs-next]').boundingBox();\n    assert.ok(bottomButtonSize.height >= 44, 'mobile bottom controls must be at least 44px high');
+    assert.equal(await page.locator('.rs-mobilebar [data-rs-menu]').isVisible(), true, 'mobile menu button must be visible');
+    const menuSize = await page.locator('.rs-mobilebar [data-rs-menu]').boundingBox();
+    assert.ok(menuSize.height >= 44 && menuSize.width >= 44, 'mobile menu touch target must be at least 44px');
+    const bottomButtonSize = await page.locator('.rs-bottom-nav [data-rs-next]').boundingBox();
+    assert.ok(bottomButtonSize.height >= 44, 'mobile bottom controls must be at least 44px high');
     await page.locator('.rs-mobilebar [data-rs-menu]').click();
     assert.equal(await page.locator('body').evaluate(el => el.classList.contains('rs-menu-open')), true, 'menu button must open drawer');
     assert.equal(await page.locator('.rs-backdrop').isVisible(), true, 'drawer backdrop must appear');
