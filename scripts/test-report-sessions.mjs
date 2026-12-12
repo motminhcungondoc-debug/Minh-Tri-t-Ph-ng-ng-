@@ -81,6 +81,21 @@ try {
   assert.match(await page.locator('#reportBuilder').innerText(), /2\.000\.000đ/);
   await page.locator('#modalClose2').click();
 
+  const numerology = await browser.newPage({ viewport: { width: 900, height: 800 } });
+  await numerology.goto(base + '/research/than-so-hoc.html', { waitUntil: 'networkidle' });
+  await numerology.locator('#numberCalcForm [name="fullName"]').fill('Nguyễn Thị Ánh');
+  await numerology.locator('#numberCalcForm [name="birthDate"]').fill('2000-01-01');
+  await numerology.locator('#numberCalcForm [name="targetYear"]').fill('2026');
+  await numerology.locator('#numberCalcForm button[type="submit"]').click();
+  const numberResult = numerology.locator('#numberCalcResult');
+  assert.equal(await numberResult.isVisible(), true, 'free numerology calculator must show results');
+  assert.match(await numberResult.innerText(), /Đường đời/);
+  assert.match(await numberResult.innerText(), /Biểu đạt/);
+  assert.match(await numberResult.innerText(), /11/);
+  await numerology.locator('#numberCalcForm button[type="reset"]').click();
+  assert.equal(await numberResult.isVisible(), false, 'calculator reset must clear displayed personal data');
+  await numerology.close();
+
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
   await mobile.goto(base + '/minh-triet-phuong-dong/', { waitUntil: 'networkidle' });
   await mobile.locator('[data-select-service="Bát Tự"]').tap();
