@@ -15,7 +15,7 @@ const required = [
   'minh-triet-phuong-dong/icon.svg',
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
-  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/sinh-trac-hoc.html',
+  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html',
   'research/data/han-dictionary.json','research/data/han-variant-register.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/han-nom-source-register.json','research/data/domain-research-sources.json',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
