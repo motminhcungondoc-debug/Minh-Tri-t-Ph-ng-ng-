@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Sổ nguồn chuyên khảo Minh Triết Phương Đông",
+  "status": "curated_research_entry_points_not_full_bibliography",
+  "policy": "Mỗi nguồn ghi rõ phạm vi chứng minh và giới hạn. Không coi liên kết thư mục là quyền sao chép toàn văn/ảnh. Cần đối chiếu ấn bản và trang trước khi trích dẫn chi tiết.",
+  "sources": [
+    {
+      "id": "SRC-NLV-TA-AO-1919",
+      "name": "Thư viện Quốc gia Việt Nam — Tả Ao chân truyền địa lý",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafdEl1919",
+      "type": "primary_catalogue_record",
+      "supports": [
+        "Mã số hóa nlvnpf-0442; ký hiệu R.1651; bản khắc in; Hàng Đào; năm 1919; 43 trang; mô tả 28 hình thế đất và phép tìm huyệt."
+      ],
+      "does_not_prove": [
+        "Tác giả lịch sử Tả Ao là người trực tiếp soạn bản in 1919.",
+        "Quyền tái phân phối ảnh hoặc toàn văn."
+      ],
+      "rights": "Tra cứu metadata; ảnh/bản scan phải theo điều khoản thư viện."
+    },
+    {
+      "id": "SRC-NLV-TA-1918",
+      "name": "Thư viện Quốc gia Việt Nam — Địa lý Tả Ao di thư chân truyền chính pháp",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafjgs1918",
+      "type": "primary_catalogue_record",
+      "supports": [
+        "Mã số hóa nlvnpf-0881; ký hiệu R.1652; Liễu Văn Đường; 1918; 19 trang; tám bài về địa lý."
+      ],
+      "does_not_prove": [
+        "Tác giả hoặc niên đại khởi nguyên của toàn bộ nội dung."
+      ],
+      "rights": "Tra cứu metadata; ảnh/bản scan phải theo điều khoản thư viện."
+    },
+    {
+      "id": "SRC-NLV-TA-FAMILY",
+      "name": "Thư viện Quốc gia Việt Nam — Địa lý Tả Ao gia truyền",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafeoN",
+      "type": "primary_catalogue_record",
+      "supports": [
+        "Mã số hóa nlvnpf-0570; ký hiệu R.1879; bản viết tay 49 trang; phần thơ Nôm, âm dương ngũ hành, tầm long tróc mạch và các bài luận."
+      ],
+      "does_not_prove": [
+        "Mọi nội dung đều do một tác giả duy nhất viết."
+      ],
+      "rights": "Tra cứu metadata; không tái phân phối ảnh khi chưa có quyền."
+    },
+    {
+      "id": "SRC-VASS-TA-CATALOGUE",
+      "name": "Viện Nghiên cứu Hán Nôm — Tả Ao chân truyền tập",
+      "url": "https://hannom.vass.gov.vn/?cid=61498&pageid=46955&sachid=7217",
+      "type": "institutional_catalogue_record",
+      "supports": [
+        "Năm bản in; 86 trang; 28 hình vẽ; thông tin bản VHv.1660, VHv.1661, VHv.783, VHv.483, A.1270; ghi chú một bản thiếu trang tên sách."
+      ],
+      "does_not_prove": [
+        "Đã đối chiếu toàn bộ từng chữ của các bản."
+      ],
+      "rights": "Dẫn thư mục; cần xin phép khi sao chụp hoặc tái sử dụng."
+    },
+    {
+      "id": "SRC-TA-AO-TEXTUAL-STUDY",
+      "name": "Luận án nghiên cứu văn bản Kham Dư Hán Nôm Việt Nam tại Viện Nghiên cứu Hán Nôm",
+      "url": "https://doc.edu.vn/tai-lieu/luan-an-nghien-cuu-van-ban-kham-du-han-nom-viet-nam-tai-vien-nghien-cuu-han-nom-135168/",
+      "type": "secondary_scholarly_research_lead",
+      "supports": [
+        "Đầu mối nghiên cứu đối chiếu các bản Tả Ao chân truyền địa lý và hiện tượng trùng lặp/trộn đóng tập."
+      ],
+      "does_not_prove": [
+        "Không thay thế việc đọc luận án và kiểm tra từng bản chứng."
+      ],
+      "rights": "Chỉ dùng làm đầu mối; xác minh tác giả, cơ sở đào tạo, năm và trích dẫn chính xác trước khi công bố."
+    },
+    {
+      "id": "SRC-BAZHAI-MINGJING",
+      "name": "Bát Trạch Minh Kính — hồ sơ thư viện",
+      "url": "https://lib.hpu.edu.vn/items/6761e6b9-b171-4301-9cd4-3610c7c9711b",
+      "type": "library_catalogue_record",
+      "supports": [
+        "Hồ sơ thư mục về sách Bát Trạch Minh Kính và tóm tắt chủ đề dương trạch."
+      ],
+      "does_not_prove": [
+        "Tính đúng/sai khoa học của các dự báo phong thủy."
+      ],
+      "rights": "Dẫn thư mục; kiểm tra bản quyền bản dịch/ấn bản."
+    },
+    {
+      "id": "SRC-BAZHAI-EMPIRICAL-2025",
+      "name": "Heritage knowledge meets microclimate: CFD–UTCI validation of Eight Mansions orientation",
+      "url": "https://www.nature.com/articles/s40494-025-02289-3",
+      "type": "peer_reviewed_empirical_study",
+      "supports": [
+        "Một nghiên cứu trường hợp về hướng Bát Trạch và vi khí hậu/CFD ở miền Nam Phúc Kiến."
+      ],
+      "does_not_prove": [
+        "Không xác nhận toàn bộ hệ Bát Trạch, vận mệnh hoặc các khẳng định siêu hình."
+      ],
+      "rights": "Dẫn bài báo; tuân thủ giấy phép nhà xuất bản."
+    },
+    {
+      "id": "SRC-APA-ETHICS",
+      "name": "American Psychological Association — Ethical Principles and Code of Conduct",
+      "url": "https://www.apa.org/ethics/code",
+      "type": "professional_ethics_standard",
+      "supports": [
+        "Nguyên tắc căn cứ đánh giá, sử dụng công cụ, đồng thuận, giới hạn năng lực và giải thích kết quả."
+      ],
+      "does_not_prove": [
+        "Không phải luật Việt Nam hoặc giấy phép hành nghề tại Việt Nam."
+      ],
+      "rights": "Dẫn chuẩn APA và ghi rõ phiên bản/điều khoản."
+    },
+    {
+      "id": "SRC-EBPA-2016",
+      "name": "Evidence-Based Psychological Assessment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27808560/",
+      "type": "peer_reviewed_review",
+      "supports": [
+        "Khung đánh giá tâm lý dựa trên nghiên cứu, chuyên môn lâm sàng và đặc điểm/văn hóa người được đánh giá."
+      ],
+      "does_not_prove": [
+        "Không thay thế hướng dẫn thực hành địa phương hoặc chuyên gia."
+      ],
+      "rights": "Dẫn tóm tắt PubMed; xem toàn văn và giấy phép trước khi trích dài."
+    },
+    {
+      "id": "SRC-DERMATOGLYPHICS-2026",
+      "name": "Ramos-Jiménez et al. (2026) — Fingerprint Dermatoglyphics and Objectively Measured Physical Ability",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083354/",
+      "type": "systematic_review_meta_analysis",
+      "supports": [
+        "Tổng quan hệ thống/phân tích gộp năm 2026; hiệu ứng gộp rất nhỏ và bằng chứng không ủng hộ dùng vân tay để định hướng/chọn vận động viên."
+      ],
+      "does_not_prove": [
+        "Không loại trừ mọi liên hệ sinh học nhỏ; không khảo sát mọi loại kết quả."
+      ],
+      "rights": "Dẫn bài báo; không suy rộng vượt đối tượng nghiên cứu."
+    },
+    {
+      "id": "SRC-NUMEROLOGY-HISTORY",
+      "name": "Pythagorean Knowledge from the Ancient to the Modern World",
+      "url": "https://www.jstor.org/stable/j.ctvc770xm",
+      "type": "scholarly_history",
+      "supports": [
+        "Nghiên cứu lịch sử số học Hy Lạp và sự phát triển của arithmology."
+      ],
+      "does_not_prove": [
+        "Không chứng minh các hệ thần số học hiện đại dự báo chính xác tính cách/tương lai."
+      ],
+      "rights": "Dẫn thư mục; nội dung JSTOR có thể bị giới hạn truy cập."
+    },
+    {
+      "id": "SRC-TIAN-YINGZHANG-PUBLISHER",
+      "name": "Shanghai Jiao Tong University Press — Contemporary Masters’ Pen Calligraphy Tutorials",
+      "url": "https://www.jiaodapress.com.cn/Data/BookContent/12495",
+      "type": "publisher_catalogue",
+      "supports": [
+        "Thông tin thư mục giáo trình có Điền Anh Chương và phân biệt bộ Khải thư/Hành thư; ISBN và năm xuất bản."
+      ],
+      "does_not_prove": [
+        "Không cấp quyền sao chép trang mẫu, hình ảnh hoặc nội dung sách."
+      ],
+      "rights": "Chỉ dẫn thư mục; không sao chép scan."
+    },
+    {
+      "id": "SRC-TIAN-YINGZHANG-TEACHING",
+      "name": "Thư Pháp Dụng Phẩm — Bộ giáo trình luyện viết chữ Hán Khải thư Điền Anh Chương",
+      "url": "https://www.thuphapdungpham.com/products/giao-trinh-nhap-mon-khai-thu-but-sat-tac-gia-dien-anh-chuong",
+      "type": "authorized_retailer_catalogue",
+      "supports": [
+        "Mô tả cấu phần giáo trình Khải thư và lộ trình luyện chữ theo mô tả nhà phân phối."
+      ],
+      "does_not_prove": [
+        "Không xác nhận quyền phân phối nội dung số hoặc tái sử dụng mẫu chữ trên website."
+      ],
+      "rights": "Dẫn trang giới thiệu; không nhúng trang sách hoặc scan."
+    },
+    {
+      "id": "SRC-MET-64029",
+      "name": "The Met — Yan Family Temple Stele (standard script rubbing)",
+      "url": "https://www.metmuseum.org/art/collection/search/64029",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Hiện vật/bản thác làm mẫu Khải thư; ghi rõ bản thác thế kỷ 20 và nguồn bia."
+      ],
+      "does_not_prove": [
+        "Không phải bản viết tay nguyên gốc của Nhan Chân Khanh."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-51869",
+      "name": "The Met — Calligraphy (Caoshu), after Huaisu",
+      "url": "https://www.metmuseum.org/art/collection/search/51869",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Hiện vật Thảo thư; hồ sơ ghi tác giả vô danh, theo phong cách Hoài Tố."
+      ],
+      "does_not_prove": [
+        "Không được gán Hoài Tố là tác giả trực tiếp."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-64061",
+      "name": "The Met — 1000-character Essay written in seal script",
+      "url": "https://www.metmuseum.org/art/collection/search/64061",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác Thiên Tự Văn viết bằng Triện thư; Public Domain theo hồ sơ."
+      ],
+      "does_not_prove": [
+        "Không phải bản viết tay nguyên gốc của một nhà thư pháp cổ."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-65630",
+      "name": "The Met — Zheng Fu, Poetic maxim in clerical script",
+      "url": "https://www.metmuseum.org/art/collection/search/65630",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Tác phẩm Lệ thư của Trịnh Phủ, niên đại 1691; hồ sơ Public Domain."
+      ],
+      "does_not_prove": [
+        "Không đại diện toàn bộ trường phái Lệ thư."
+      ],
+      "rights": "Chỉ hiển thị ảnh khi API xác nhận isPublicDomain=true."
+    }
+  ]
+}
