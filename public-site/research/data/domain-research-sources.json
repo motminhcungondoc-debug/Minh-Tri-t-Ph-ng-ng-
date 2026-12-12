@@ -255,6 +255,45 @@
         "9.897 mục chữ Hán, âm Hán-Việt và nghĩa tiếng Việt; được dùng trong từ điển Hán-Việt riêng."
       ],
       "rights": "Nguyên tác 1942 thuộc phạm vi công cộng; repository công bố CC0-1.0 cho bản số hóa. Ghi công Thiều Chửu và catusf/tudien."
+    },
+    {
+      "id": "SRC-MET-36122",
+      "name": "The Met — Weng Tonghe, Regular-script Calligraphic Couplet",
+      "url": "https://www.metmuseum.org/art/collection/search/36122",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Đối liễn Khải thư của Ông Đồng Hòa (1830–1904), triều Thanh; Public Domain."
+      ],
+      "does_not_prove": [
+        "Không đại diện toàn bộ phong cách Khải thư."
+      ],
+      "rights": "The Met Open Access; chỉ dùng ảnh khi API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-64065",
+      "name": "The Met — Cursive Calligraphy",
+      "url": "https://www.metmuseum.org/art/collection/search/64065",
+      "type": "museum_object_open_access",
+      "supports": [
+        "Bản thác Cursive Calligraphy thế kỷ 20, dùng đối chiếu Thảo thư."
+      ],
+      "does_not_prove": [
+        "Không xác định được tác giả từ hồ sơ hiện tại."
+      ],
+      "rights": "The Met Open Access; chỉ dùng ảnh khi API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-MET-51486",
+      "name": "The Met — Calligraphy Couplet, Lianfang Songfou",
+      "url": "https://www.metmuseum.org/art/collection/search/51486",
+      "type": "museum_object_open_access_textile",
+      "supports": [
+        "Đôi liễn Lệ thư thể hiện bằng dệt tơ kesi, thế kỷ 19; đây là tác phẩm dệt mô phỏng chữ, không phải thủ bút trên giấy."
+      ],
+      "does_not_prove": [
+        "Không dùng làm mẫu nét bút trực tiếp."
+      ],
+      "rights": "The Met Open Access; chỉ dùng ảnh khi API xác nhận isPublicDomain=true."
     }
   ]
 }
