@@ -433,6 +433,22 @@
       "type": "digitized_primary_witness",
       "use": "Bản khắc, 122 trang; metadata ghi Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ thọ trì; niên đại chỉ ghi Quý Dậu; Nêu Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi",
       "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-NLV-TAP-TIEU-CONG-VAN-1758",
+      "name": "Thư viện Quốc gia — Tạp Tiếu công văn yếu tập, R.1758",
+      "url": "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafdEr&e=-------vi-20--1--txt-txIN%7CtxME-NLVNPF%252D0108-----",
+      "type": "digitized_catalogue_witness",
+      "use": "Nhan đề hiển thị 雜醮攻文要集 / Tạp tiếu công văn yếu tập; mã số hóa nlvnpf-0448; mã kho R.1758; 71 trang; Mục lục tóm tắt các thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ; Nêu Nghênh sư sớ 迎師疏, Thánh tăng sớ 聖僧疏, Khải phù sứ tổng trạng 啟符使總狀, Sám tạ Thành Hoàng điệp 懺謝城隍牒, Hoàng tuyền cáo 黄泉告",
+      "access_status": "public_catalogue_rights_check_item"
+    },
+    {
+      "id": "SRC-DVN-CUNG-PHAT-KHOA-001",
+      "name": "Digitizing Việt Nam — Cúng Phật khoa, tnvnpf-134",
+      "url": "https://www.digitizingvietnam.com/en/our-collections/han-nom-collection/d8-5r3j-gf17",
+      "type": "digitized_handwritten_witness",
+      "use": "Bản chép tay chữ Hán, 193 trang; shelfmark tnvnpf-134; Metadata liệt kê Cúng Phật khoa, Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa; Bản số hóa thiếu trang 2, 4 và 67 theo ghi chú hiện vật",
+      "access_status": "public_catalogue_rights_check_item"
     }
   ],
   "metadata_policy": "Metadata and source links only. Do not copy, download, host, OCR or republish scans. Do not fabricate archaic texts. Do not merge distinct ritual traditions.",
