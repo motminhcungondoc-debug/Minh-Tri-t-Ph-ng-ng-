@@ -175,7 +175,7 @@ assert.ok(sourceRegister.sources.some(s => s.id === 'SRC-VASS-THUY-LUC-001'), 'B
 assert.ok(sourceRegister.sources.some(s => s.id === 'SRC-NLV-THAN-TIEU-0479'), 'Daoist source metadata must remain separate');
 assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_link_no_scan_copy').length >= 5, 'metadata-only source links must be present');
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
-assert.ok(appScript.includes('Không tải, sao chép, lưu trữ lại, OCR, đăng lại') && appScript.includes('function buildAIPacket'), 'AI handoff must include source and ritual safeguards');
+assert.ok(appScript.includes('function buildAIPacket') && appScript.includes('không tái đăng hoặc phân phối ảnh/toàn văn khi chưa có quyền') && appScript.includes('OCR luôn là bản nháp phải đối chiếu ảnh gốc'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
