@@ -294,6 +294,16 @@
         "Không dùng làm mẫu nét bút trực tiếp."
       ],
       "rights": "The Met Open Access; chỉ dùng ảnh khi API xác nhận isPublicDomain=true."
+    },
+    {
+      "id": "SRC-WIKISOURCE-KINH-TU-DUC-1870",
+      "name": "Wikisource — Truyện Kiều (bản Kinh Tự Đức 1870)",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "type": "public_domain_primary_text_cc_by_sa_transcription",
+      "supports": [
+        "Bảng song song chữ Nôm và Quốc ngữ của mười dòng đầu; dùng làm bản chứng cho 66 mục từ Nôm của Minh Triết."
+      ],
+      "rights": "Nguyên tác Nguyễn Du thuộc phạm vi công cộng; bản chép số Wikisource theo CC BY-SA 4.0. Ghi công Wikisource contributors và chia sẻ tương tự cho phần chuyển thể."
     }
   ]
 }
