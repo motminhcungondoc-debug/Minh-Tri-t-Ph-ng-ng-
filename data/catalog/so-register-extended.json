@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "status": "research_register_not_full_text",
-  "record_count": 178,
-  "unique_title_count": 178,
-  "description": "Sổ tra cứu có 178 tên đầu mục sớ, từ nhiều mục lục và bản chứng. Mỗi tên phải gắn với nguồn cụ thể; số đầu mục không đồng nghĩa số bản văn đã phiên âm, dịch hoặc nghiệm thu.",
+  "record_count": 181,
+  "unique_title_count": 181,
+  "description": "Sổ tra cứu có 181 tên đầu mục sớ, gồm tên từ mục lục thư viện, bản chứng số hóa, nghiên cứu thực hành và đầu mối thứ cấp. Các tên chưa có bản chứng độc lập được gắn trạng thái riêng; không coi toàn bộ là bản văn đã xác minh.",
   "source_note": "Giữ nguyên tên và ghi chú như hồ sơ nguồn. Đầu mối thirdparty chưa xác minh không được trình bày như văn bản cổ đã được chứng thực.",
   "records": [
     {
@@ -1985,6 +1985,48 @@
         "SRC-VIETDIEN-CHUC-THUC-15"
       ],
       "source_note": "Việt Điển — Chúc thực khoa 祝食科"
+    },
+    {
+      "id": "SO-REG-179",
+      "tradition": "unclassified",
+      "tradition_label": "Đầu mối thứ cấp · chưa phân loại truyền thống",
+      "title": "Chẩn tế cô hồn sớ (sớ chúng sinh)",
+      "source_status": "unverified_secondary_list",
+      "status_label": "Đầu mối thứ cấp; chưa có bản chứng độc lập",
+      "status_class": "partial",
+      "note": "Danh sách thứ cấp trên Scribd ghi tên và chú thích là sớ chúng sinh; cần tìm bản văn trong kho khác.",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "source_note": "Duy Khán, tài liệu tải lên Scribd, 6 trang; danh sách thứ cấp."
+    },
+    {
+      "id": "SO-REG-180",
+      "tradition": "unclassified",
+      "tradition_label": "Đầu mối thứ cấp · chưa phân loại truyền thống",
+      "title": "Thổ công sớ",
+      "source_status": "unverified_secondary_list",
+      "status_label": "Đầu mối thứ cấp; chưa có bản chứng độc lập",
+      "status_class": "partial",
+      "note": "Tên xuất hiện trong tài liệu tải lên Scribd và trong một đoạn văn mẫu; chưa xác minh truyền bản.",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "source_note": "Duy Khán, tài liệu tải lên Scribd, 6 trang; danh sách thứ cấp."
+    },
+    {
+      "id": "SO-REG-181",
+      "tradition": "unclassified",
+      "tradition_label": "Đầu mối thứ cấp · chưa phân loại truyền thống",
+      "title": "Sớ Sơn Trang",
+      "source_status": "unverified_secondary_list",
+      "status_label": "Đầu mối thứ cấp; chưa có bản chứng độc lập",
+      "status_class": "partial",
+      "note": "Tên xuất hiện trong tài liệu tải lên Scribd; cần đối chiếu với các bản Sơn Trang khoa nghi.",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "source_note": "Duy Khán, tài liệu tải lên Scribd, 6 trang; danh sách thứ cấp."
     }
   ],
   "updated_at": "2026-12-12",
