@@ -36,9 +36,9 @@ const services=[
  ['Phật Số Học','Trao đổi về phương pháp nghiên cứu riêng của dự án, công thức và mức độ kiểm chứng.','500.000–2.500.000đ'],
  ['Duyên Khởi Số Học','Chọn phạm vi nghiên cứu, mô hình quan hệ và nội dung cần giải thích.','500.000–2.500.000đ'],
  ['Thần số học','Chọn hệ quy đổi và phương pháp; trình bày rõ tính chất tham khảo.','500.000–2.500.000đ'],
- ['Sinh trắc học','Nội dung giáo dục về dấu vân tay; không suy đoán trí tuệ, tính cách hay nghề nghiệp từ dấu vân tay.','500.000–2.500.000đ · Báo cáo tham khảo'],
+ ['Sinh trắc học','Báo cáo kiến thức/giáo dục về sinh trắc và bảo mật dữ liệu; không luận trí tuệ, tính cách hay nghề nghiệp từ vân tay.','500.000–2.500.000đ · Báo cáo giáo dục'],
  ['Tâm lý học','Báo cáo tự phản tư và kiến thức tâm lý có nguồn; không thay thế chẩn đoán hoặc trị liệu.','500.000–2.500.000đ'],
- ['Khoa nghi & sớ sách','Thư viện phổ thông, biên khảo văn bản và dịch thuật theo phạm vi, bản chứng và quyền sử dụng.','1.990.000đ · Gói phổ thông trọn đời']
+ ['Khoa nghi & sớ sách','Thư viện, biên khảo văn bản và dịch thuật theo truyền bản, bản chứng và quyền sử dụng.','Báo giá sau khi chốt phạm vi']
 ];
 
 
