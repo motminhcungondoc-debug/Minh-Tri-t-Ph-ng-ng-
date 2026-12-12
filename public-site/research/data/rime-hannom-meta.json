@@ -14,11 +14,12 @@
   "source_format": "Rime YAML dictionary: Nôm/Hán-Nôm form, Telex input code, optional original comment/gloss",
   "source_stats": {
     "rows": 45717,
-    "rows_with_gloss": 27940,
     "multi_character_phrases": 4563,
     "private_use_rows": 8,
     "exact_duplicate_rows": 101,
-    "unique_glyph_or_phrase_forms": 22237
+    "unique_glyph_or_phrase_forms": 22237,
+    "rows_with_weight": 27940,
+    "rows_with_comment": 8765
   },
   "use_note": "This is an input-method lookup index, not an authoritative dictionary and not a Pinyin or Hán-Việt reading table. Telex values are Rime input codes. Original comments are retained as source comments, not verified Vietnamese definitions. Private-use characters are excluded from the in-app result list; the original source file is preserved unchanged.",
   "attribution": "Rime-Hannom by Huang Junxin, derived from HannomPS by Keepout2010 and 学习之云; CC BY 4.0. See RIME-HANNOM-LICENSE.txt."
