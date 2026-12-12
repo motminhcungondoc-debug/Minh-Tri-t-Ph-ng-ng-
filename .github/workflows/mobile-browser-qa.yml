@@ -4,7 +4,7 @@ on:
     branches:
       - feature/han-nom-research-library-v0.1
     paths:
-      - 'preview-site/**'
+      - 'public-site/research/**'\n      - 'public-site/shared/research-shell.*'\n      - 'public-site/sw.js'\n      - 'scripts/build-public-site.mjs'\n      - 'scripts/test-public-research-navigation.mjs'\n      - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'
       - 'src/**'
       - 'data/**'
