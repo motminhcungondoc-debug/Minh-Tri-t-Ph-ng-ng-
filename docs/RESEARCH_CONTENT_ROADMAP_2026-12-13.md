@@ -277,10 +277,10 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 
 ### 16.2 Từ điển Hán Nôm riêng
 - Trang: `public-site/research/tu-dien-han-nom.html`.
-- Corpus khởi đầu: 12 mục từ được biên soạn độc lập từ bản Truyện Kiều chữ Nôm trên Wikisource; ghi dòng văn bản, âm Quốc ngữ đối chiếu, loại tự dạng và nguồn.
-- Bản chép số Wikisource được ghi công và tuân theo CC BY-SA 4.0; phần chuyển thể chia sẻ tương tự.
+- Corpus khởi đầu: 66 mục từ được biên soạn độc lập từ 10 dòng đầu bản Truyện Kiều, bản Kinh Tự Đức 1870 trên Wikisource; ghi dòng văn bản, âm Quốc ngữ đối chiếu, loại tự dạng và nguồn.
+- Bản chép số Wikisource của bản Kinh Tự Đức 1870 được ghi công và tuân theo CC BY-SA 4.0; phần chuyển thể chia sẻ tương tự.
 - Không sao chép dữ liệu Tự Điển Chữ Nôm Dẫn Giải của VNPF vì điều khoản của họ yêu cầu xin phép bằng văn bản trước khi tái sử dụng cho mục đích thương mại.
-- Giới hạn: 12 mục không phải từ điển toàn diện; cần mở rộng từ nhiều văn bản Nôm có giấy phép tương thích hoặc bản chứng có quyền sử dụng.
+- Giới hạn: 66 mục khởi đầu không phải từ điển toàn diện; cần mở rộng từ nhiều văn bản Nôm có giấy phép tương thích hoặc bản chứng có quyền sử dụng.
 
 ### 16.3 Thư pháp Chân–Thảo–Lệ–Triện
 - Trang: `public-site/research/thu-phap.html`.
@@ -309,3 +309,11 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 - Không dùng dịch vụ, API, AI credit, máy chủ, cổng thanh toán hoặc gói đăng ký trả phí.
 - Không bật thanh toán trực tuyến giả. Hiện chưa có cấu hình ngân hàng và backend đối soát; giá được công bố chỉ là giá dịch vụ, không phải hệ thống checkout đã hoạt động.
 - Bất kỳ phiên báo cáo nào nếu được tạo trước khi có backend an toàn chỉ được lưu cục bộ trên thiết bị và phải có trạng thái chưa thanh toán; không được cấp quyền trả phí dựa trên dữ liệu localStorage.
+
+
+### 16.7 Xưởng tạo hồ sơ báo cáo — bản triển khai cục bộ
+- Các nút chọn dịch vụ trong ứng dụng mở form tạo hồ sơ thay vì chỉ chuyển thẳng sang Zalo.
+- Có mã hồ sơ, gói giá, dữ liệu đầu vào, câu hỏi, trạng thái bản nháp/chưa thanh toán, checkpoint, tiếp tục, xóa, xuất JSON, xuất khung báo cáo Markdown và gửi yêu cầu qua Zalo theo thao tác chủ động của người dùng.
+- Dữ liệu chỉ lưu trong localStorage trên thiết bị hiện tại; người dùng có thể xuất JSON để tự giữ. Không lưu dữ liệu sinh trắc, hồ sơ y tế hoặc thông tin bí mật.
+- Checkpoint tách riêng: đầu vào, engine đã kiểm định, đối chiếu nguồn, diễn giải, hiệu đính và bàn giao. Hiện chỉ checkpoint đầu vào được đánh dấu hoàn thành; các bước còn lại chưa được giả lập.
+- Thanh toán vẫn `not_configured`; không tự động cấp quyền trả phí và không có backend. Đây là bản quản lý yêu cầu/khung báo cáo, chưa phải hệ thống giao dịch hoặc hệ thống luận giải hoàn chỉnh.
