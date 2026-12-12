@@ -38,178 +38,223 @@
   "styles": [
     {
       "id": "kaishu",
-      "vi": "Chân thư / Khải thư",
-      "zh": "楷書",
-      "pinyin": "kǎishū",
-      "traits": "Nét rõ, kết cấu cân đối, trang nhã.",
-      "masters": [
-        "歐陽詢 – Âu Dương Tuân",
-        "顏真卿 – Nhan Chân Khanh",
-        "柳公權 – Liễu Công Quyền"
-      ]
-    },
-    {
-      "id": "lishu",
-      "vi": "Lệ thư",
-      "zh": "隸書",
-      "pinyin": "lìshū",
-      "traits": "Ngang rộng, nhịp bút rõ, trang nghiêm.",
-      "masters": [
-        "Hán bi – bia khắc thời Hán",
-        "鄧石如 – Đặng Thạch Như"
-      ]
-    },
-    {
-      "id": "zhuanshu",
-      "vi": "Triện thư",
-      "zh": "篆書",
-      "pinyin": "zhuànshū",
-      "traits": "Cổ kính, đường nét đều; phân biệt Đại Triện và Tiểu Triện.",
-      "masters": [
-        "Tiểu Triện Tần",
-        "吳讓之 – Ngô Nhượng Chi"
-      ]
-    },
-    {
-      "id": "caoshu",
-      "vi": "Thảo thư",
-      "zh": "草書",
-      "pinyin": "cǎoshū",
-      "traits": "Liên bút, nhịp điệu và cấu trúc biến hóa.",
-      "masters": [
-        "王羲之 – Vương Hi Chi",
-        "孫過庭 – Tôn Quá Đình",
-        "懷素 – Hoài Tố"
-      ]
-    },
-    {
-      "id": "kuangcao",
-      "vi": "Cuồng thảo",
-      "zh": "狂草",
-      "pinyin": "kuángcǎo",
-      "traits": "Phóng khoáng, mạnh và có tiết tấu; phải đọc/đối chiếu được, không chọn mẫu rối.",
-      "masters": [
-        "張旭 – Trương Húc",
-        "懷素 – Hoài Tố"
-      ]
+      "name": "Chân / Khải thư",
+      "han": "楷書",
+      "note": "Chữ ngay ngắn, cấu trúc rõ; Khải thư là dạng Chân thư thường dùng trong giáo trình."
     },
     {
       "id": "xingshu",
-      "vi": "Hành thư",
-      "zh": "行書",
-      "pinyin": "xíngshū",
-      "traits": "Mềm mại, lưu động, cầu nối giữa Khải và Thảo.",
-      "masters": [
-        "王羲之 – Vương Hi Chi",
-        "蘇軾 – Tô Thức",
-        "米芾 – Mễ Phất"
-      ]
+      "name": "Hành thư",
+      "han": "行書",
+      "note": "Thể hành chuyển tiếp giữa Khải và Thảo; tách riêng để không gọi nhầm là Thảo thư."
+    },
+    {
+      "id": "caoshu",
+      "name": "Thảo thư",
+      "han": "草書",
+      "note": "Nét liên kết và giản lược; cần học qua bản mẫu có định danh."
+    },
+    {
+      "id": "lishu",
+      "name": "Lệ thư",
+      "han": "隸書",
+      "note": "Thể thư pháp có cấu trúc nét ngang đặc trưng; đối chiếu bia khắc và bản thác."
+    },
+    {
+      "id": "zhuanshu",
+      "name": "Triện thư",
+      "han": "篆書",
+      "note": "Bao gồm các truyền thống Đại Triện/Tiểu Triện; không đồng nhất mọi chữ cổ thành một kiểu."
+    },
+    {
+      "id": "mixed",
+      "name": "Hỗn hợp",
+      "han": "行楷 / 行草",
+      "note": "Tác phẩm được hồ sơ bảo tàng mô tả có hơn một thể; giữ nguyên nhãn hỗn hợp."
     }
   ],
   "works": [
     {
-      "id": "MET-64029",
-      "met_object_id": 64029,
-      "script_style": "楷書 · Chân/Khải",
-      "artist": "Yan Zhenqing / Nhan Chân Khanh (source stele); 20th-century rubbing",
-      "title_vi": "Bia miếu họ Nhan — bản thác Khải thư",
+      "id": 64029,
+      "style": "kaishu",
+      "artist": "Nhan Chân Khanh / Yan Zhenqing",
       "note": "Bản thác thế kỷ 20 của bia dựng năm 780; không phải thủ bút nguyên bản.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/64029",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-64029"
-      ]
+      "source_id": "MET-64029"
     },
     {
-      "id": "MET-36122",
-      "met_object_id": 36122,
-      "script_style": "楷書 · Chân/Khải",
-      "artist": "Weng Tonghe / Ông Đồng Hòa",
-      "title_vi": "Đối liễn Khải thư",
-      "note": "Tác phẩm Khải thư triều Thanh; dùng làm mẫu thư pháp độc lập.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/36122",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-36122"
-      ]
+      "id": 36122,
+      "style": "kaishu",
+      "artist": "Ông Đồng Hòa / Weng Tonghe",
+      "note": "Đối liễn Khải thư đời Thanh; mẫu chữ của một nhà thư pháp khác Điền Anh Chương.",
+      "source_id": "MET-36122"
     },
     {
-      "id": "MET-51869",
-      "met_object_id": 51869,
-      "script_style": "草書 · Thảo",
-      "artist": "Unidentified artist, after Huaisu",
-      "title_vi": "Thảo thư theo phong cách Hoài Tố",
-      "note": "The Met ghi tác giả vô danh theo phong cách Hoài Tố; không gán bút tích cho Hoài Tố.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/51869",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-51869"
-      ]
+      "id": 48928,
+      "style": "kaishu",
+      "artist": "Tiết Minh Ích / Xue Mingyi",
+      "note": "Thư tín viết tiểu Khải; cần đối chiếu nhãn phong cách theo hồ sơ hiện vật.",
+      "source_id": "MET-48928"
     },
     {
-      "id": "MET-64065",
-      "met_object_id": 64065,
-      "script_style": "草書 · Thảo",
-      "artist": "Unidentified / rubbing",
-      "title_vi": "Cursive Calligraphy — bản thác Thảo thư",
-      "note": "Bản thác Thảo thư thế kỷ 20; dùng đối chiếu nét và nhịp bút.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/64065",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-64065"
-      ]
+      "id": 49174,
+      "style": "kaishu",
+      "artist": "Thạch Đào / Shitao",
+      "note": "Ngũ ngôn thi, hồ sơ bảo tàng mô tả Khải thư.",
+      "source_id": "MET-49174"
     },
     {
-      "id": "MET-65630",
-      "met_object_id": 65630,
-      "script_style": "隸書 · Lệ",
-      "artist": "Zheng Fu / Trịnh Phủ",
-      "title_vi": "Câu đối Lệ thư",
-      "note": "Tác phẩm Lệ thư năm 1691; tác giả nổi tiếng với thư pháp Lệ thư khổ lớn.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/65630",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-65630"
-      ]
+      "id": 40104,
+      "style": "kaishu",
+      "artist": "Dương Mỹ Tử / Empress Yang Meizi",
+      "note": "Quatrain on Yellow Roses; thư pháp Khải thư được quy thuộc cho Dương Mỹ Tử.",
+      "source_id": "MET-40104"
     },
     {
-      "id": "MET-51486",
-      "met_object_id": 51486,
-      "script_style": "隸書 · Lệ",
-      "artist": "Lianfang Songfou",
-      "title_vi": "Đôi liễn Lệ thư thể hiện bằng dệt tơ kesi",
-      "note": "Mẫu dệt tơ thế kỷ 19 mô phỏng thư pháp Lệ thư; không phải bút tích trên giấy.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/51486",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-51486"
-      ]
+      "id": 45780,
+      "style": "kaishu",
+      "artist": "Văn Trưng Minh / Wen Zhengming",
+      "note": "Lu Ji's Essay on Literature; tiểu Khải thư.",
+      "source_id": "MET-45780"
     },
     {
-      "id": "MET-64061",
-      "met_object_id": 64061,
-      "script_style": "篆書 · Triện",
-      "artist": "Anonymous rubbing",
-      "title_vi": "Thiên Tự Văn viết bằng Triện thư — bản thác",
-      "note": "Bản thác Thiên Tự Văn viết bằng Triện thư, thế kỷ 20.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/64061",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-64061"
-      ]
+      "id": 51900,
+      "style": "xingshu",
+      "artist": "Vương Văn Trị / Wang Wenzhi",
+      "note": "Tác phẩm Hành thư; không gán cho Điền Anh Chương.",
+      "source_id": "MET-51900"
     },
     {
-      "id": "MET-64064",
-      "met_object_id": 64064,
-      "script_style": "篆書 · Triện",
-      "artist": "Anonymous rubbing",
-      "title_vi": "Bảng 18 thể Triện — bản thác",
-      "note": "Bản thác bảng 18 thể Triện; dùng so sánh cấu trúc triện thể.",
-      "source_url": "https://www.metmuseum.org/art/collection/search/64064",
-      "rights": "The Met Open Access; runtime isPublicDomain verification required.",
-      "source_ids": [
-        "SRC-MET-64064"
-      ]
+      "id": 737804,
+      "style": "xingshu",
+      "artist": "Chu Áng Chi / Zhu Angzhi",
+      "note": "Trích lục thư luận, Hành thư.",
+      "source_id": "MET-737804"
+    },
+    {
+      "id": 35997,
+      "style": "xingshu",
+      "artist": "Lý Kiều / Li Qiao",
+      "note": "Ngũ ngôn thi, Hành thư.",
+      "source_id": "MET-35997"
+    },
+    {
+      "id": 51784,
+      "style": "xingshu",
+      "artist": "Từ Hi / Empress Dowager Cixi",
+      "note": "Chữ Phúc, Hành thư; ghi rõ tác giả theo hồ sơ.",
+      "source_id": "MET-51784"
+    },
+    {
+      "id": 45684,
+      "style": "xingshu",
+      "artist": "Thẩm Chu / Shen Zhou",
+      "note": "Poem for Hanwen; hành thư pha Khải theo mô tả hiện vật.",
+      "source_id": "MET-45684"
+    },
+    {
+      "id": 40187,
+      "style": "xingshu",
+      "artist": "Tống Lý Tông / Emperor Lizong",
+      "note": "Quatrain on Spring Garden; mẫu Hành thư.",
+      "source_id": "MET-40187"
+    },
+    {
+      "id": 40510,
+      "style": "mixed",
+      "artist": "Triệu Mạnh Phủ / Zhao Mengfu (attributed)",
+      "note": "A Summer Idyll; giữ nguyên quy thuộc và mô tả Hành/Thảo của hồ sơ, không xem là xác nhận thủ bút.",
+      "source_id": "MET-40510"
+    },
+    {
+      "id": 45786,
+      "style": "mixed",
+      "artist": "Văn Trưng Minh, Vương Thủ, Vương Cốc Tường",
+      "note": "Three Poems; hồ sơ mô tả phối hợp Hành thư và Khải thư.",
+      "source_id": "MET-45786"
+    },
+    {
+      "id": 64045,
+      "style": "caoshu",
+      "artist": "Vương Hi Chi / Wang Xizhi (attributed)",
+      "note": "Tâm Kinh, bản thác; quy thuộc truyền thống, không phải thủ bút nguyên bản.",
+      "source_id": "MET-64045"
+    },
+    {
+      "id": 64049,
+      "style": "caoshu",
+      "artist": "Khuyết danh · bản thác",
+      "note": "Thousand-character essay in cursive script; ghi là bản thác.",
+      "source_id": "MET-64049"
+    },
+    {
+      "id": 64044,
+      "style": "caoshu",
+      "artist": "Khuyết danh · bản thác",
+      "note": "Fragmentary Thousand-character essay in cursive script; mảnh bản thác.",
+      "source_id": "MET-64044"
+    },
+    {
+      "id": 64065,
+      "style": "caoshu",
+      "artist": "Khuyết danh · bản thác",
+      "note": "Cursive Calligraphy; bản thác thế kỷ 20.",
+      "source_id": "MET-64065"
+    },
+    {
+      "id": 45749,
+      "style": "caoshu",
+      "artist": "Chúc Doãn Minh / Zhu Yunming",
+      "note": "Prose Poem on Fishing; mẫu Thảo thư.",
+      "source_id": "MET-45749"
+    },
+    {
+      "id": 51869,
+      "style": "caoshu",
+      "artist": "Khuyết danh · theo phong cách Hoài Tố",
+      "note": "Tác phẩm theo phong cách Hoài Tố; không gán trực tiếp cho Hoài Tố.",
+      "source_id": "MET-51869"
+    },
+    {
+      "id": 65630,
+      "style": "lishu",
+      "artist": "Trịnh Phủ / Zheng Fu",
+      "note": "Tác phẩm Lệ thư năm 1691.",
+      "source_id": "MET-65630"
+    },
+    {
+      "id": 36445,
+      "style": "lishu",
+      "artist": "Khuyết danh · bản thác bia Thạch Thần",
+      "note": "Bản thác bia Shi Chen; dùng làm tư liệu đối chiếu Lệ thư.",
+      "source_id": "MET-36445"
+    },
+    {
+      "id": 64061,
+      "style": "zhuanshu",
+      "artist": "Khuyết danh · bản thác",
+      "note": "Bản thác Thiên Tự Văn theo thể Triện.",
+      "source_id": "MET-64061"
+    },
+    {
+      "id": 64064,
+      "style": "zhuanshu",
+      "artist": "Khuyết danh · bản thác",
+      "note": "Bảng 18 thể Triện, bản thác thế kỷ 20.",
+      "source_id": "MET-64064"
+    },
+    {
+      "id": 55495,
+      "style": "zhuanshu",
+      "artist": "Triệu Chi Khiêm / Zhao Zhiqian",
+      "note": "Đối liễn Triện thư của nhà thư pháp đời Thanh.",
+      "source_id": "MET-55495"
+    },
+    {
+      "id": 39890,
+      "style": "zhuanshu",
+      "artist": "Khuyết danh · bản thác Thạch Cổ",
+      "note": "Bản thác văn khắc Thạch Cổ; mẫu chữ Triện cổ.",
+      "source_id": "MET-39890"
     }
   ],
   "collection_rule": "Chỉ hiển thị ảnh khi API chính thức của The Met trả isPublicDomain=true và có primaryImageSmall. Ghi rõ tác giả, tình trạng khuyết danh, bản thác, tác phẩm dệt hoặc bút tích; không nhầm bản thác với bản gốc. Điền Anh Chương chỉ được gắn với các giáo trình Khải/Hành thư đã xác minh; không gán tác phẩm The Met cho ông.",
@@ -260,5 +305,7 @@
       }
     ],
     "rights_note": "Bibliographic references only. Do not copy or display copyrighted page samples, scans, videos or book contents without permission."
-  }
+  },
+  "source": "The Metropolitan Museum of Art Collection API (candidate object records); images are shown only when the live API confirms isPublicDomain=true. Tian Yingzhang book records are catalog metadata only.",
+  "rights": "No scans or book pages are redistributed. Museum images are loaded only from The Met when isPublicDomain=true. Rubbings and attributions are explicitly labelled; a rubbing is not an original brush manuscript."
 }
