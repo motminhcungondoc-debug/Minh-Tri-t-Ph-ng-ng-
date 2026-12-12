@@ -1,0 +1,29 @@
+name: Validate Volume II knowledge library
+on:
+  push:
+    branches:
+      - feature/second-volume-library-book-2026-12-12
+    paths:
+      - 'minh-triet-phuong-dong/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-volume-two.mjs'
+      - 'public-site/sitemap.xml'
+      - '.github/workflows/validate-volume-two.yml'
+  pull_request:
+    paths:
+      - 'minh-triet-phuong-dong/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-volume-two.mjs'
+      - 'public-site/sitemap.xml'
+      - '.github/workflows/validate-volume-two.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validate-volume-two.mjs

@@ -12,7 +12,7 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function waitForServer() {
   for (let i = 0; i < 40; i++) {
-    try { const response = await fetch(baseUrl); if (response.ok) return; } catch {}
+    try { const response = await fetch(baseUrl); const ready = response.ok; await response.arrayBuffer(); if (ready) return; } catch {}
     await wait(250);
   }
   throw new Error('Static preview server did not start.');
@@ -22,8 +22,15 @@ async function noHorizontalOverflow(page, width, screen) {
     viewport: document.documentElement.clientWidth,
     document: document.documentElement.scrollWidth,
     body: document.body.scrollWidth,
-    main: document.querySelector('.main')?.scrollWidth
+    main: document.querySelector('.main')?.scrollWidth,
+    offenders: [...document.querySelectorAll('body *')].map(el => {
+      const r = el.getBoundingClientRect();
+      return {tag:el.tagName,id:el.id,cls:String(el.className||'').slice(0,90),left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scroll:el.scrollWidth,client:el.clientWidth,text:(el.textContent||'').trim().slice(0,90)};
+    }).filter(x => x.right > window.innerWidth + 1 || x.left < -1 || x.scroll > x.client + 2).slice(0,18)
   }));
+  if (metrics.document > width + 1 || metrics.body > width + 1) {
+    await page.screenshot({path:`test-artifacts/overflow-${width}-${screen}.png`,fullPage:true});
+  }
   assert.ok(metrics.document <= width + 1, `Horizontal overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
   assert.ok(metrics.body <= width + 1, `Body overflow at ${width}px on ${screen}: ${JSON.stringify(metrics)}`);
 }
@@ -50,7 +57,7 @@ try {
       assert.equal(await page.locator('#libraryGrid .card').count(), 27, 'Library should render the 27-domain catalog.');
       assert.equal(await page.locator('#algorithmRegistry .listrow').count(), 12, 'Tools should render all 12 algorithm records.');
       assert.equal(await page.locator('[data-status-for]').count(), 11);
-      assert.equal(await page.title(), 'Minh Triết Phương Đông — Bản xem thử v0.4');
+      assert.equal(await page.title(), 'Minh Triết Phương Đông — Thư viện nghiên cứu');
       assert.equal(await page.locator('.bottom button[data-screen]').count(), 11);
       await noHorizontalOverflow(page, width, 'home');
 
@@ -159,18 +166,25 @@ try {
 
         // Also test the primary PWA shell that contains the live interview and Can Chi engine.
         const mainPage = await context.newPage();
-        const mainErrors = [];
+        const mainErrors = [], mainConsoleErrors = [], mainFailedRequests = [];
         mainPage.on('pageerror', error => mainErrors.push(error.message));
-        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'networkidle' });
-        await mainPage.waitForFunction(() => document.querySelector('#domainCount')?.textContent.includes('lĩnh vực'));
+        mainPage.on('console', message => { if (message.type() === 'error') mainConsoleErrors.push(message.text()); });
+        mainPage.on('requestfailed', request => mainFailedRequests.push(request.url() + ' — ' + (request.failure()?.errorText || 'failed')));
+        await mainPage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/`, { waitUntil: 'domcontentloaded', timeout: 10000 });
+        await mainPage.waitForFunction(() => {
+          const count = document.querySelector('#moduleCount')?.textContent || '';
+          return count.includes('lĩnh vực') || count.includes('Chưa nạp được kho dữ liệu');
+        }, { timeout: 6000 }).catch(() => {});
+        const moduleCountText = await mainPage.locator('#moduleCount').textContent().catch(() => null);
+        assert.ok(moduleCountText?.includes('lĩnh vực'), `Primary app module catalogue failed to load: ${moduleCountText}; page errors: ${mainErrors.join('; ')}; console: ${mainConsoleErrors.join('; ')}; failed requests: ${mainFailedRequests.join('; ')}`);
         await noHorizontalOverflow(mainPage, width, 'primary-app-home');
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-home.png', fullPage: true });
         assert.ok(await mainPage.locator('#modules .module-card').count() >= 9);
         await mainPage.locator('#menuBtn').click();
-        assert.ok((await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
-        await mainPage.locator('#nav a[href="#cong-cu-can-chi"]').click();
-        await mainPage.waitForFunction(() => location.hash === '#cong-cu-can-chi');
-        assert.ok(!(await mainPage.locator('#nav').getAttribute('class') || '').includes('open'));
+        assert.ok((await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
+        await mainPage.locator('#nav a[href="./?space=cong-cu-can-chi"]').click();
+        await mainPage.waitForFunction(() => new URLSearchParams(location.search).get('space') === 'cong-cu-can-chi');
+        assert.ok(!(await mainPage.locator('#mtSidebar').getAttribute('class') || '').includes('open'));
         await mainPage.locator('#canChiDate').fill('1990-01-01');
         await mainPage.locator('#canChiTime').fill('12:00');
         await mainPage.locator('#canChiForm button[type="submit"]').click();
@@ -179,7 +193,8 @@ try {
         if (width === 390) await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-calendar.png', fullPage: true });
         if (width === 390) {
           await mainPage.locator('#menuBtn').click();
-          await mainPage.locator('#nav a[href="#thau-hieu"]').click();
+          await mainPage.locator('#nav a[href="./?space=thau-hieu"]').click();
+          await mainPage.waitForFunction(() => new URLSearchParams(location.search).get('space') === 'thau-hieu');
           await mainPage.locator('#interviewConsent').check();
           await mainPage.locator('#startInterview').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
