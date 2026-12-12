@@ -13,7 +13,8 @@ const required = [
   'minh-triet-phuong-dong/icon.svg',
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
-  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/sinh-trac-hoc.html',\n  'research/data/han-dictionary.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/domain-research-sources.json',\n  'preview-site/data/prayer-library.json',
+  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/tam-ly-hoc.html','research/than-so-hoc.html','research/sinh-trac-hoc.html',
+  'research/data/han-dictionary.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/calligraphy-collection.json','research/data/domain-research-sources.json',\n  'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
   'shared/research-shell.css','shared/research-shell.js',
   'research/dao-mau.html','research/thien-mon.html','research/tang-le.html','research/tin-nguong-tam-linh.html','research/khao-co.html','research/tam-ly-nhan-cach.html','research/han-nom-thu-phap.html',
@@ -103,7 +104,8 @@ const progressReport = await readFile(resolve(root, 'minh-triet-phuong-dong/tien
 const pricing = await readFile(resolve(root, 'minh-triet-phuong-dong/bang-gia.html'), 'utf8');
 assert.ok(assistant.includes('data-guide="female"') && assistant.includes('data-guide="male"') && assistant.includes('chưa kết nối mô hình AI tạo sinh'), 'welcome assistant must allow male/female guide selection and disclose its current automation limits');
 assert.ok(progressReport.includes('17 CODEPOINT') && progressReport.includes('27 HM-MT') && progressReport.includes('37 HM-DOM'), 'public progress report must preserve the unresolved font and HUMAN MAP discrepancies');
-assert.match(pricing, /<meta name="robots" content="index,follow">/);\nassert.ok(app.includes('id="bao-cao-cua-toi"') && app.includes('id="reportBuilder"') && appJs.includes('reportStoreKey') && appJs.includes('data-export-report-template'), 'service selection must create local report sessions with checkpoints and exportable report templates');
+assert.match(pricing, /<meta name="robots" content="index,follow">/);
+assert.ok(app.includes('id="bao-cao-cua-toi"') && app.includes('id="reportBuilder"') && appJs.includes('reportStoreKey') && appJs.includes('data-export-report-template'), 'service selection must create local report sessions with checkpoints and exportable report templates');
 assert.equal((pricing.match(/class="card"/g)||[]).length,7,'pricing page must contain seven approved digital-product categories; ritual service pricing is excluded');
 for(const price of ['500.000đ','900.000–1.500.000đ','1.800.000–2.500.000đ','Từ 2.000.000đ']) assert.ok(pricing.includes(price),'missing founder-approved price band: '+price);
 for(const oldPrice of ['199.000đ','1.990.000đ','199.000–399.000đ','2.000.000–5.000.000đ']) assert.ok(!pricing.includes(oldPrice),'unapproved legacy price must not be public: '+oldPrice);
