@@ -56,9 +56,13 @@ assert.match(html, /atlas-map-grid/, 'Top-level ritual categories must be naviga
 assert.match(html, /function openPanel\(panel\)/, 'Selecting a top-level category must open a focused panel');
 assert.match(html, /Các mục con trong nhóm này/, 'Each category must expose its subcategory navigation');
 assert.match(html, /Đàn Mông Sơn · Sớ Mông Sơn · Khoa nghi liên quan/, 'Mong Son research must not be relabeled as Chuan Te');
-for (const id of ['RIT-CAO-LINH-TPTHN-001','RIT-TPTHN-001','RIT-CUNG-NGO-BAC-001','RIT-UY-NGHI-TIEN-MON-001','RIT-DAN-MONG-SON-001','RIT-SO-MONG-SON-001']) {
+for (const id of ['RIT-CAO-LINH-TPTHN-001','RIT-TPTHN-001','RIT-CUNG-NGO-BAC-001','RIT-UY-NGHI-TIEN-MON-001','RIT-DAN-MONG-SON-001','RIT-SO-MONG-SON-001','RIT-CAO-LINH-KHOA-CUNG-052']) {
   assert.ok(ritualCatalogue.collections.some(item => item.id === id), 'Research catalogue must include ' + id);
 }
 assert.match(html, /Chùa Cao Linh · Thời 1/, 'Cao Linh primary video reference must be discoverable');
 assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cung Ngo research must be separately discoverable');
 assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
+
+assert.match(html, /Khoa Cúng Phương Tiện có 52 cuốn/, 'Cao Linh 52-book Khoa Cung collection must be discoverable');
+assert.match(html, /apps\\.apple\\.com\\/us\\/app\\/nh/, 'Cao Linh collection must link to its App Store source');
+assert.match(html, /lib\\.nomfoundation\\.org\\/collection\\/2\\/volume\\/1328\\/page\\/1/, 'Primary digitized book page viewer must be linked');
