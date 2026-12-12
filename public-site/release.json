@@ -1,7 +1,7 @@
 {
   "product": "Minh Triết Phương Đông",
-  "release": "public-review-2026-12-11-v21",
-  "updated_on": "2026-12-11",
+  "release": "public-review-2026-12-12-v22",
+  "updated_on": "2026-12-12",
   "status": "public_preview_live",
   "highlights": [
     "Extended the searchable sớ register to 155 source-labelled entries, including Sớ Khai Kinh Nhập Đàn and two Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng entries.",
@@ -27,7 +27,8 @@
     "Added visible cautions that ritual catalogue headings remain research leads until verified against local traditions and source witnesses, and that paper sizes still need printer-specific calibration.",
     "Added metadata-only source records for Buddhist, Daoist, multi-genre historical and Sán Dìu ritual materials, with repository links; no scans or full texts are copied.",
     "Expanded the no-API-token AI handoff with source, rights and ritual-lineage safeguards.",
-    "Added a lightweight touch-flip reader for sớ drafts and device-native speech synthesis without third-party flipbook libraries or downloaded audio packs."
+    "Added a lightweight touch-flip reader for sớ drafts and device-native speech synthesis without third-party flipbook libraries or downloaded audio packs.",
+    "Published a separate Phật Số Học methodology specification covering source layers, deterministic report identity, self-reported reflection indicators, independent life dimensions, engine boundaries and validation gates."
   ],
   "notes": [
     "The GitHub repository remains private; the Render review website is public by URL.",
@@ -59,6 +60,7 @@
     "AI handoff is manual copy/paste only. It does not use API tokens, automatically send content, or guarantee provider free-tier availability.",
     "The 123 sớ names are the sum of six categories in one published Chùa Long Hưng / Thích Nguyên Tâm index (16+37+12+30+11+17); categories and source variants are kept separate, not claimed as a national total.",
     "No confirmed universal 'Sớ Đàn Kết Mông Sơn' was identified. Related documented texts include Sớ Giải Oan Bạt Độ, Sớ Cúng Tạ Quá Hoàn Kinh Đàn Tràng I-II and Sớ Cầu Siêu Chẩn Tế; source evidence distinguishes đàn kết/Giải Oan Cắt Kết from a generic sớ title.",
-    "The searchable register now has 155 unique title records. The three added titles are documented in Chùa Long Hưng's Sớ Văn index; they are not asserted to be a universal Mông Sơn sớ set."
+    "The searchable register now has 155 unique title records. The three added titles are documented in Chùa Long Hưng's Sớ Văn index; they are not asserted to be a universal Mông Sơn sớ set.",
+    "Phật Số Học formulas in the public methodology article are proposed research/engineering models, not validated psychological scales, medical diagnostics, financial forecasts, Buddhist canonical formulas or proven predictors."
   ]
 }
