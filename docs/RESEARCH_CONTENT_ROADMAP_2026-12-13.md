@@ -264,3 +264,48 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 **Kiểm duyệt nội dung AI:** mọi nội dung do AI khác tạo phải qua kiểm tra nguồn, bản quyền, thuật ngữ, âm đọc, quy tắc tính, ví dụ tái lập, kiểm thử, bảo mật và văn phong trước khi nhập nhánh public. Không tự động xuất bản đầu ra AI. Chủ dự án duyệt nội dung cuối cùng.
 
 **Tệp triển khai mới:** `public-site/research/tu-dien-thuat-ngu.html`. Cần chạy build, kiểm tra trang, liên kết và truy cập di động trước khi tính là phát hành.
+
+
+## 16. Bản triển khai từ điển, thư pháp, chuyên khảo và giá dịch vụ — 13/12/2026
+
+### 16.1 Từ điển Hán–Việt riêng
+- Trang: `public-site/research/tu-dien-han-viet.html`.
+- Dữ liệu: 9.897 mục chữ trong bản số hóa `Hán Việt Tự Điển` Thiều Chửu, cộng 1.012 bản ghi thuộc tính chữ từ Unihan UCD 18.0.0.
+- Mỗi mục hiển thị âm Hán-Việt, Pinyin khi có dữ liệu, bộ thủ, tổng nét, nghĩa, mã Unicode, dị thể nếu đã có dữ liệu; nguồn và ngôn ngữ nghĩa được ghi rõ.
+- Dữ liệu số hóa Thiều Chửu lấy từ catusf/tudien (CC0-1.0); nguyên tác 1942 là tác phẩm thuộc phạm vi công cộng. Unihan được dẫn theo Unicode Consortium.
+- Giới hạn hiện tại: trường dị thể chưa được phủ đầy đủ cho toàn bộ mục; 1.012 bản ghi Unihan có bộ thủ/số nét, còn các mục Thiều Chửu khác chủ yếu cung cấp âm đọc và nghĩa.
+
+### 16.2 Từ điển Hán Nôm riêng
+- Trang: `public-site/research/tu-dien-han-nom.html`.
+- Corpus khởi đầu: 12 mục từ được biên soạn độc lập từ bản Truyện Kiều chữ Nôm trên Wikisource; ghi dòng văn bản, âm Quốc ngữ đối chiếu, loại tự dạng và nguồn.
+- Bản chép số Wikisource được ghi công và tuân theo CC BY-SA 4.0; phần chuyển thể chia sẻ tương tự.
+- Không sao chép dữ liệu Tự Điển Chữ Nôm Dẫn Giải của VNPF vì điều khoản của họ yêu cầu xin phép bằng văn bản trước khi tái sử dụng cho mục đích thương mại.
+- Giới hạn: 12 mục không phải từ điển toàn diện; cần mở rộng từ nhiều văn bản Nôm có giấy phép tương thích hoặc bản chứng có quyền sử dụng.
+
+### 16.3 Thư pháp Chân–Thảo–Lệ–Triện
+- Trang: `public-site/research/thu-phap.html`.
+- Đã tuyển 8 hồ sơ mẫu The Met: 2 Khải, 2 Thảo, 2 Lệ (trong đó 1 mẫu là dệt kesi, được ghi rõ không phải bút tích trên giấy), 2 Triện.
+- Ảnh chỉ tải khi API The Met trả `isPublicDomain=true`; nếu không, trang chỉ hiện metadata và đường dẫn hồ sơ.
+- Điền Anh Chương (田英章) được xác minh là nguồn giáo trình hiện đại cho Khải thư và Hành thư. Đã thêm 6 đầu sách có ISBN/năm từ danh mục NXB Đại học Giao thông Thượng Hải. Không lấy mẫu của nghệ sĩ khác gán cho Điền Anh Chương; không tái đăng scan/trang sách còn bản quyền.
+- Chân/Khải, Hành, Thảo, Lệ, Triện phải được phân biệt; không gộp Hành vào Thảo.
+
+### 16.4 Chuyên khảo mới
+- Bát Trạch: tám quái, tám khí, dữ liệu đầu vào, quy tắc lấy hướng, test engine và điều kiện sống thực tế.
+- Địa lý Tả Ao: hồ sơ NLV R.1651 (1919), R.1652 (1918), R.1879; tách bản khắc, bản viết tay, dị bản và truyền thuyết.
+- Tâm lý học: bản đồ nhánh, đánh giá có bằng chứng, đạo đức và giới hạn không chẩn đoán.
+- Thần số học: lịch sử trường phái, quy tắc tính công khai và giới hạn bằng chứng.
+- Sinh trắc học: phân biệt nhận dạng vân tay với tuyên bố suy đoán trí tuệ/tính cách; không thu ảnh vân tay và không bán báo cáo luận tính cách từ vân tay.
+- Các chuyên khảo hiện có về Tử Vi, Bát Tự, các trường phái Phong thủy, Phật Số Học và Hán Nôm/Khoa nghi tiếp tục được liên kết từ Trung tâm nghiên cứu.
+
+### 16.5 Giá dịch vụ đã được chủ dự án chốt trong chỉ thị ngày 13/12/2026
+- Báo cáo một lĩnh vực: 500.000đ.
+- Báo cáo đối chiếu hai lĩnh vực: 900.000–1.500.000đ.
+- Báo cáo chuyên sâu nhiều hệ: 1.800.000–2.500.000đ.
+- Khảo sát phong thủy trực tiếp tại nhà: từ 2.000.000đ; khách hàng tự thanh toán taxi/chi phí di chuyển thực tế.
+- Các mức giá cũ do trợ lý từng đề xuất (199.000–399.000đ, 99.000–299.000đ, 2.000.000–5.000.000đ và gói thư viện 1.990.000đ) không có bằng chứng được chủ dự án duyệt; không hiển thị như giá đã chốt.
+- Khoa nghi/sớ sách và số hóa tư liệu: chưa niêm yết cho đến khi chốt truyền bản, quyền sử dụng, khối lượng dịch thuật và hiệu đính.
+
+### 16.6 Miễn phí tuyệt đối cho việc xây dựng dự án
+- Không dùng dịch vụ, API, AI credit, máy chủ, cổng thanh toán hoặc gói đăng ký trả phí.
+- Không bật thanh toán trực tuyến giả. Hiện chưa có cấu hình ngân hàng và backend đối soát; giá được công bố chỉ là giá dịch vụ, không phải hệ thống checkout đã hoạt động.
+- Bất kỳ phiên báo cáo nào nếu được tạo trước khi có backend an toàn chỉ được lưu cục bộ trên thiết bị và phải có trạng thái chưa thanh toán; không được cấp quyền trả phí dựa trên dữ liệu localStorage.
