@@ -57,6 +57,16 @@ try {
     assert.ok(dimensions.scroll <= dimensions.width + 1, `horizontal overflow at ${width}px: ${JSON.stringify(dimensions)}`);
     await page.goto(base + '/research/dao-mau.html', { waitUntil: 'networkidle' });
     assert.equal(await page.locator('.rs-bottom-nav').isVisible(), true, 'domain page mobile controls must be visible');
+    const bottomMenuHit = await page.locator('.rs-bottom-nav [data-rs-menu]').evaluate(el => {
+      const r = el.getBoundingClientRect();
+      const x = r.left + r.width / 2, y = r.top + r.height / 2;
+      const hit = document.elementFromPoint(x, y);
+      return { rect: { x:r.x, y:r.y, width:r.width, height:r.height }, viewport: { width:innerWidth, height:innerHeight }, scrollY, hit: hit?.outerHTML?.slice(0,240), target: el.outerHTML };
+    });
+    assert.ok(await page.locator('.rs-bottom-nav [data-rs-menu]').evaluate(el => {
+      const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.left+r.width/2, r.top+r.height/2);
+      return hit === el || el.contains(hit);
+    }), `bottom menu must receive taps: ${JSON.stringify(bottomMenuHit)}`);
     await page.locator('.rs-bottom-nav [data-rs-menu]').click();
     assert.equal(await page.locator('body').evaluate(el => el.classList.contains('rs-menu-open')), true);
     await page.locator('.rs-section-nav a[data-rs-index="1"]').click();
