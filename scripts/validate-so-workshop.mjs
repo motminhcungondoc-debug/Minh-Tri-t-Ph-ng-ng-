@@ -64,5 +64,5 @@ assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cu
 assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
 
 assert.match(html, /Khoa Cúng Phương Tiện có 52 cuốn/, 'Cao Linh 52-book Khoa Cung collection must be discoverable');
-assert.match(html, /apps\\.apple\\.com\\/us\\/app\\/nh/, 'Cao Linh collection must link to its App Store source');
-assert.match(html, /lib\\.nomfoundation\\.org\\/collection\\/2\\/volume\\/1328\\/page\\/1/, 'Primary digitized book page viewer must be linked');
+assert.ok(html.includes('https://apps.apple.com/us/app/nh'), 'Cao Linh collection must link to its App Store source');
+assert.ok(html.includes('https://lib.nomfoundation.org/collection/2/volume/1328/page/1'), 'Primary digitized book page viewer must be linked');
