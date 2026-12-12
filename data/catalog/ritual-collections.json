@@ -265,6 +265,54 @@
         "Mục lục tóm tắt liệt kê sớ, điệp, hịch, trạng, trát, cáo, biểu, từ; có Nghênh sư sớ, Thánh tăng sớ, Khải phù sứ tổng trạng, Sám tạ Thành Hoàng điệp, Hoàng tuyền cáo."
       ],
       "notes": "Giữ chữ 雜醮攻文要集 theo metadata hiện có; không tự đổi 攻 thành 公 trước khi kiểm ảnh trang tên sách. Đây là bộ văn thư riêng, không nhập chung với Tạp Tiếu chư khoa."
+    },
+    {
+      "id": "RIT-TAP-TIEU-CONG-VAN-1040",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮公文要集",
+      "tradition": "Văn thư nghi lễ nhiều thể loại",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Thư viện Quốc gia, nlvnpf-1342, R.1040, bản khắc in, 73 trang.",
+        "Tóm tắt thư mục ghi 503 bài mẫu thuộc các thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ."
+      ],
+      "notes": "Phân biệt với R.1758 雜醮攻文要集 (71 trang). Không coi 503 bài là 503 sớ; phải đối chiếu hai trang tên sách và nội dung."
+    },
+    {
+      "id": "RIT-TAU-SO-CUNG-VAN-3233",
+      "title": "Tấu Sớ Cúng Văn",
+      "han_title": "奏疏供文",
+      "tradition": "Văn thư nghi lễ; có chữ Nôm",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Viện Nghiên cứu Hán Nôm, mục 3233: 1 bản viết, 180 trang, có mục lục.",
+        "Tóm tắt gồm tấu, sớ, văn cúng, kinh, hịch, sắc, biểu; cầu an, trừ ôn dịch, gọi oan hồn, cúng thần đất."
+      ],
+      "notes": "Hồ sơ thư mục xác nhận có bản viết; Viện chưa đưa bản scan lên web. Cần xin xem tại kho, không suy từ 180 trang thành số sớ."
+    },
+    {
+      "id": "RIT-TAM-GIAO-SO-VAN-HOP-LUC-1935",
+      "title": "Tam giáo sớ văn hợp lục",
+      "han_title": "三教疏文合錄",
+      "tradition": "Nho giáo · Phật giáo · Đạo giáo",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Ngọc Sơn từ, Hà Thành, 1935; q.thượng 48 ảnh, q.hạ 55 ảnh trên thư viện số Chunom.net.",
+        "Mô tả gồm các bài văn dùng trong nghi lễ, tiết lễ của ba truyền thống."
+      ],
+      "notes": "Không gộp các thể văn khác nhau thành sớ; phân loại theo từng văn bản và từng nghi lễ."
+    },
+    {
+      "id": "RIT-DANG-HOANG-TRUNG-VAN-SAO-952",
+      "title": "Đặng Hoàng Trung văn sao",
+      "han_title": "鄧黃中文抄",
+      "tradition": "Hán Nôm; tập văn nhiều thể loại",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Viện Nghiên cứu Hán Nôm mục 952: 2 bản in, 1 bản viết, 1 mục lục; 266 bài chia 4 quyển.",
+        "Quyển 1 có thiếp, biển, điệp, sớ, văn tế."
+      ],
+      "notes": "266 là tổng số bài văn đa thể loại, không phải 266 sớ."
     }
   ]
 }
