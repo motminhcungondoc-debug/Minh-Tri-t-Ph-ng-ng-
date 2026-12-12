@@ -160,6 +160,31 @@
       "source_status": "OWNER_LEAD_NEEDS_IDENTIFICATION",
       "evidence": [],
       "notes": "Chưa xác minh được nhân thân/tên pháp danh, nhan đề sách, nhà xuất bản hoặc liên kết của vị thầy Tiến ở Hà Đông. Không gán nhầm với sách Oai Nghi của Thích Đạt Ma Khế Định hoặc sách Thiền môn khác. Cần ảnh bìa/trang tên sách hoặc tên đầy đủ để định danh chính xác."
+    },
+    {
+      "id": "RIT-DAN-MONG-SON-001",
+      "title": "Đàn Mông Sơn",
+      "han_title": "蒙山壇 / 蒙山施食 (tên gọi cần đối chiếu theo bản)",
+      "tradition": "Phật giáo Bắc truyền; đàn pháp Mông Sơn, biến thể theo truyền thống và bản nghi",
+      "source_status": "RESEARCH_COLLECTION",
+      "evidence": [
+        "Nom Foundation, Thủy lục chư khoa bản Chùa Phổ Nhân, mô tả có Mông Sơn khoa: https://lib.nomfoundation.org/collection/3/volume/1459/",
+        "Nom Foundation, Thủy lục chư khoa tập tứ, mô tả có Mông Sơn khoa: https://lib.nomfoundation.org/collection/3/volume/1457/",
+        "Mông Sơn Thí Thực Khoa Nghi, bản PDF tham khảo 155 trang: https://adidaphat.net/pdffiles/MongSonThiThucKhoaNghi_BichLien.pdf"
+      ],
+      "notes": "Đàn Mông Sơn là hồ sơ nghi lễ/đàn tràng; không đổi tên thành Chuẩn tế. Phải ghi rõ truyền bản, khoa thành phần, thứ tự và nguồn, không tự ghép các khoa từ các bản khác nhau."
+    },
+    {
+      "id": "RIT-SO-MONG-SON-001",
+      "title": "Sớ Mông Sơn",
+      "tradition": "Sớ văn gắn với nghi thức/đàn Mông Sơn; thể văn và tên đầu sớ cần xác minh theo bản chứng",
+      "source_status": "RESEARCH_LEAD_NOT_FULL_TEXT",
+      "evidence": [
+        "Nom Foundation, Thủy lục chư khoa q.01: https://lib.nomfoundation.org/collection/2/volume/1328/",
+        "Nom Foundation, bản Chùa Phổ Nhân có Mông Sơn khoa: https://lib.nomfoundation.org/collection/3/volume/1459/",
+        "Mông Sơn Thí Thực Khoa Nghi PDF tham khảo: https://adidaphat.net/pdffiles/MongSonThiThucKhoaNghi_BichLien.pdf"
+      ],
+      "notes": "Tách riêng sớ văn khỏi toàn bộ đàn pháp và khỏi Mông Sơn Thí Thực Khoa Nghi. Chưa xác định được một mẫu sớ Mông Sơn duy nhất dùng chung; cần truy vết đúng tên, bản, lá sớ và phần văn bản có trong nguồn."
     }
   ]
 }
