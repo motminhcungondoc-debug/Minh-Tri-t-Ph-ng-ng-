@@ -78,7 +78,7 @@ for (const page of researchDomainPages) {
   const html = await readFile(resolve(root, 'research', page), 'utf8');
   assert.ok(html.includes('/shared/research-shell.css') && html.includes('/shared/research-shell.js') && html.includes('rs-bottom-nav'), page + ' must use the shared responsive research navigation.');
 }
-for (const url of researchDomainPages.map(page => '/research/' + page)) assert.ok(publicSW.includes(\"'\" + url + \"'\"), 'public service worker must cache ' + url);
+for (const url of researchDomainPages.map(page => '/research/' + page)) assert.ok(publicSW.includes("'" + url + "'"), 'public service worker must cache ' + url);
 assert.ok(publicSW.includes('/shared/research-shell.css') && publicSW.includes('/shared/research-shell.js'), 'public service worker must cache responsive research navigation assets.');
 
 assert.ok(app.includes('id="modules-space"') && !app.includes('class="ai-bridge"'));
