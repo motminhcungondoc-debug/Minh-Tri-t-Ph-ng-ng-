@@ -221,6 +221,8 @@ var $=function(id){return document.getElementById(id)},key="minhtriet.so.drafts.
 var esc=function(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
 var read=function(k,fb){try{return JSON.parse(localStorage.getItem(k))||fb}catch(e){return fb}};
 $("soType").innerHTML=types.map(function(g){return '<optgroup label="'+esc(g[0])+'">'+g[1].map(function(t){return '<option>'+esc(t)+'</option>'}).join("")+'</optgroup>'}).join("");
+var requestedTemplate=new URLSearchParams(location.search).get("template");
+if(requestedTemplate){var hasTemplate=Array.from($("soType").options).some(function(option){return option.value===requestedTemplate||option.textContent===requestedTemplate});if(!hasTemplate){var extra=document.createElement("option");extra.value=requestedTemplate;extra.textContent=requestedTemplate+" · đầu mối cần đối chiếu";$("soType").append(extra)}$("soType").value=requestedTemplate}
 $("soDate").value=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
 var current=null,queue=read(batchKey,[]);
 function say(t){$("soStatus").textContent=t}
