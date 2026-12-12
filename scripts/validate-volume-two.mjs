@@ -56,6 +56,7 @@ for (const match of page.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/scri
 }
 
 await import('./build-public-site.mjs');
+await import('./validate-so-workshop.mjs');
 const builtPage = 'dist-public/minh-triet-phuong-dong/thu-vien-tri-thuc.html';
 await access(builtPage);
 const built = await readFile(builtPage, 'utf8');
