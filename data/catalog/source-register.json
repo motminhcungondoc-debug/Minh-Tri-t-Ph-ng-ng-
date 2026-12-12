@@ -31,7 +31,9 @@
       "url": "https://www.digitizingvietnam.com/vi/our-collections/han-nom-collection",
       "type": "digital_collection",
       "use": "Tìm bản scan, bản thảo, metadata và nguồn Hán Nôm; kiểm tra điều khoản quyền trước khi sao chép.",
-      "access_status": "public_catalogue"
+      "access_status": "public_catalogue",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-DVN-HUB-001",
@@ -39,7 +41,9 @@
       "url": "https://www.digitizingvietnam.com/en/research/han-nom",
       "type": "research_tools",
       "use": "Công cụ tra cứu Hán Nôm, OCR, từ điển, chuyển đổi niên đại; OCR phải được người đọc kiểm tra.",
-      "access_status": "public_tools"
+      "access_status": "public_tools",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-CBETA-001",
@@ -47,7 +51,9 @@
       "url": "https://cbeta.org/en",
       "type": "buddhist_text_corpus",
       "use": "Nguồn tra cứu kinh điển Phật giáo Hán văn; quyền sử dụng dữ liệu số phải tuân theo licence của CBETA và chủ sở hữu văn bản.",
-      "access_status": "public_with_terms"
+      "access_status": "public_with_terms",
+      "rights_note": "CBETA quy định dữ liệu mặc định dùng phi thương mại; một số tuyển tập có quyền riêng của nhà xuất bản và một số quyền số không bao gồm in ấn. Mọi khai thác thương mại phải được CBETA và chủ quyền liên quan chấp thuận.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-CBETA-RIGHTS-001",
@@ -55,7 +61,9 @@
       "url": "https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php",
       "type": "rights_policy",
       "use": "Kiểm tra điều kiện dùng dữ liệu CBETA; không mặc định được phép tái phân phối thương mại.",
-      "access_status": "terms_apply"
+      "access_status": "terms_apply",
+      "rights_note": "CBETA quy định dữ liệu mặc định dùng phi thương mại; một số tuyển tập có quyền riêng của nhà xuất bản và một số quyền số không bao gồm in ấn. Mọi khai thác thương mại phải được CBETA và chủ quyền liên quan chấp thuận.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-SEPAY-001",
@@ -98,7 +106,8 @@
       "type": "digital_primary_source_project",
       "use": "Nguồn nghiên cứu bản chữ Nôm và thông tin văn bản; dùng làm đầu mối đối chiếu, không sao chép hàng loạt trước khi xác minh quyền dữ liệu số.",
       "access_status": "public_access_rights_unknown",
-      "rights_note": "Trang giới thiệu bộ sưu tập số nhưng chưa xác định giấy phép tái phân phối dữ liệu/ảnh."
+      "rights_note": "Điều khoản VNPF nêu tài nguyên trên website của Hội thuộc quyền sở hữu của Hội; sử dụng nội bộ/cá nhân không kinh doanh được khuyến khích, còn sao chép, sửa đổi, tái xuất bản, phân phối hoặc bán phục vụ thương mại cần chấp thuận trước bằng văn bản. Trước khi dùng, xác minh điều khoản áp dụng cho đúng bản ghi và đúng máy chủ lưu trữ.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-NATIONAL-DIGITAL-CULTURE-KIEU",
@@ -116,7 +125,8 @@
       "type": "buddhist_corpus_rights_policy",
       "use": "Tra cứu kinh điển Hán văn và điều kiện sử dụng từng tài liệu; lưu ý bản quyền tuyển tập, quyền của nhà xuất bản gốc và giới hạn in ấn.",
       "access_status": "public_with_item_level_terms",
-      "rights_note": "FAQ nói quyền cấp cho một số tuyển tập chỉ bao phủ phân phối số; copyright page quy định điều kiện phi thương mại và CC BY-NC-SA 4.0 cho phần không có ngoại lệ. Không dùng cho phần thương mại nếu chưa có chấp thuận riêng."
+      "rights_note": "FAQ nói quyền cấp cho một số tuyển tập chỉ bao phủ phân phối số; copyright page quy định điều kiện phi thương mại và CC BY-NC-SA 4.0 cho phần không có ngoại lệ. Không dùng cho phần thương mại nếu chưa có chấp thuận riêng. CBETA quy định dữ liệu mặc định dùng phi thương mại; một số tuyển tập có quyền riêng của nhà xuất bản và một số quyền số không bao gồm in ấn. Mọi khai thác thương mại phải được CBETA và chủ quyền liên quan chấp thuận.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-CTEXT-FAQ",
@@ -408,7 +418,9 @@
       "url": "https://lib.nomfoundation.org/collection/2/volume/1328/",
       "type": "digitized_primary_witness",
       "use": "Bản khắc năm 1894, 152 trang theo hồ sơ Nom Foundation; Creator field ghi 竹林慧燈和尙眞源妙譔 / Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu soạn; Metadata mô tả Nghinh sư, Tiếp linh, Chuyển luân, Cấp thủy, Tịnh trù, Giải uế, Phá ngục, Giải kết, Mông Sơn, Bảo đài, Tạ quá",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Điều khoản VNPF nêu tài nguyên trên website của Hội thuộc quyền sở hữu của Hội; sử dụng nội bộ/cá nhân không kinh doanh được khuyến khích, còn sao chép, sửa đổi, tái xuất bản, phân phối hoặc bán phục vụ thương mại cần chấp thuận trước bằng văn bản. Trước khi dùng, xác minh điều khoản áp dụng cho đúng bản ghi và đúng máy chủ lưu trữ.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-NOMFOUNDATION-THUY-LUC-PHONHAN-043",
@@ -416,7 +428,9 @@
       "url": "https://lib.nomfoundation.org/collection/3/volume/1459/",
       "type": "digitized_primary_witness",
       "use": "Bản khắc, chưa rõ niên đại, khuyết tác giả, 158 trang; Metadata nêu Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Điều khoản VNPF nêu tài nguyên trên website của Hội thuộc quyền sở hữu của Hội; sử dụng nội bộ/cá nhân không kinh doanh được khuyến khích, còn sao chép, sửa đổi, tái xuất bản, phân phối hoặc bán phục vụ thương mại cần chấp thuận trước bằng văn bản. Trước khi dùng, xác minh điều khoản áp dụng cho đúng bản ghi và đúng máy chủ lưu trữ.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-NOMFOUNDATION-THUY-LUC-MANUSCRIPT-137",
@@ -424,7 +438,9 @@
       "url": "https://lib.nomfoundation.org/collection/4/volume/1536/",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản viết tay, khuyết tác giả, chưa rõ niên đại, 122 trang; Metadata nêu Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Điều khoản VNPF nêu tài nguyên trên website của Hội thuộc quyền sở hữu của Hội; sử dụng nội bộ/cá nhân không kinh doanh được khuyến khích, còn sao chép, sửa đổi, tái xuất bản, phân phối hoặc bán phục vụ thương mại cần chấp thuận trước bằng văn bản. Trước khi dùng, xác minh điều khoản áp dụng cho đúng bản ghi và đúng máy chủ lưu trữ.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-NOMFOUNDATION-THUY-LUC-TAPTU-041",
@@ -432,7 +448,9 @@
       "url": "https://lib.nomfoundation.org/collection/3/volume/1457/",
       "type": "digitized_primary_witness",
       "use": "Bản khắc, 122 trang; metadata ghi Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ thọ trì; niên đại chỉ ghi Quý Dậu; Nêu Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Điều khoản VNPF nêu tài nguyên trên website của Hội thuộc quyền sở hữu của Hội; sử dụng nội bộ/cá nhân không kinh doanh được khuyến khích, còn sao chép, sửa đổi, tái xuất bản, phân phối hoặc bán phục vụ thương mại cần chấp thuận trước bằng văn bản. Trước khi dùng, xác minh điều khoản áp dụng cho đúng bản ghi và đúng máy chủ lưu trữ.",
+      "commercial_use": "permission_required"
     },
     {
       "id": "SRC-NLV-TAP-TIEU-CONG-VAN-1758",
@@ -448,7 +466,9 @@
       "url": "https://www.digitizingvietnam.com/en/our-collections/han-nom-collection/d8-5r3j-gf17",
       "type": "digitized_handwritten_witness",
       "use": "Bản chép tay chữ Hán, 193 trang; shelfmark tnvnpf-134; Metadata liệt kê Cúng Phật khoa, Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa; Bản số hóa thiếu trang 2, 4 và 67 theo ghi chú hiện vật",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-NLV-TAP-TIEU-GONG-1040",
@@ -488,7 +508,9 @@
       "url": "https://viet-dien.com/collection?lang=vi",
       "type": "digital_research_corpus",
       "use": "Tại thời điểm tra cứu, thư mục hiển thị 777 văn bản và 100.374 trang; có ảnh nguồn và OCR song song.; Nguồn gốc tư liệu phần lớn từ Digitizing Vietnam, Columbia University Libraries, Nôm Foundation hoặc các nguồn công khai khác.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75",
@@ -496,7 +518,9 @@
       "url": "https://viet-dien.com/read/76/1",
       "type": "digitized_woodblock_witness",
       "use": "Hai quyển q.02 (33 trang) và q.03 (61 trang), ký hiệu R.1197 và R.2027; metadata dẫn 75 bài sớ.; Mục lục có sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, lễ giỗ, sớ vợ tiến chồng và các sớ liên quan gia tiên.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33",
@@ -504,7 +528,9 @@
       "url": "https://viet-dien.com/read/188/1",
       "type": "digitized_woodblock_witness",
       "use": "Bản q.02, 106 trang, shelfmark TN.057; metadata ghi 33 bài sớ.; Có các sớ xuất gia quy y thế phát, thiền tăng trụ trì nhập tự, văn quan sám hối kỳ an, thứ nhân sám hối giải bệnh, phu thê xung khắc sám hối.; Metadata nói thiếu quyển 1 và 3; quyển 2 trùng bản với q.02 số hóa tại Thư viện Quốc gia R.1197.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CONG-VAN-SO-105",
@@ -512,7 +538,9 @@
       "url": "https://viet-dien.com/read/667/1",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản chữ Hán, shelfmark tnvnpf-140; 105 trang theo bộ đếm trang, 109 trang theo mô tả vật lý.; Metadata liệt kê Cầu an sớ, Sớ lễ ở đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-HANNOM-CONG-VAN-DO-AM-592",
@@ -528,7 +556,9 @@
       "url": "https://viet-dien.com/read/670/1",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản chữ Hán, shelfmark tnvnpf-092; 108 trang trên bộ đếm và 110 trang theo mô tả vật lý.; Ghi bốn khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CUNG-PHAT-185",
@@ -536,7 +566,9 @@
       "url": "https://viet-dien.com/read/705/1",
       "type": "digitized_handwritten_witness",
       "use": "Shelfmark tnvnpf-134, thủ bản chữ Hán, 185 trang theo bộ đếm Việt Điển; mô tả vật lý/đối tác khác ghi 193 trang.; Metadata ghi Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CUNG-THANH-25",
@@ -544,7 +576,9 @@
       "url": "https://viet-dien.com/read/476/1",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản chữ Hán, shelfmark tnvnpf-139, 25 trang; khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CUNG-TON-SU-32",
@@ -552,7 +586,9 @@
       "url": "https://viet-dien.com/read/155/1",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản chữ Hán, shelfmark TN.119, 32 trang; khoa cúng tôn sư/gia tiên vào ngày sóc vọng cho người đã mất.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-CHUC-THUC-15",
@@ -560,7 +596,9 @@
       "url": "https://viet-dien.com/read/463/1",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản chữ Hán, shelfmark tnvnpf-142, 15 trang; metadata dẫn các khoa cúng Phật thông dụng và có Quy sơn sớ 皈山疏.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-TONG-THAN-93",
@@ -568,7 +606,9 @@
       "url": "https://viet-dien.com/read/648/3",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản chữ Hán, shelfmark tnvnpf-118, 93 trang; metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa, Quy sơn sớ.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-TAO-DONG-TO-SU-52",
@@ -576,7 +616,9 @@
       "url": "https://viet-dien.com/read/386/2",
       "type": "digitized_handwritten_witness",
       "use": "Thủ bản Chùa Phổ Nhân, shelfmark 普仁禪寺037, 52 trang; nội dung có sắc phong các vị Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750).",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-THUY-LUC-430",
@@ -584,7 +626,9 @@
       "url": "https://viet-dien.com/read/124/1",
       "type": "digitized_primary_witness",
       "use": "Ba quyển: q.01 152 trang, q.02 132 trang, q.03 148 trang; shelfmarks TN.032, TN.033 và TN.035.; Người soạn theo metadata: Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-THUY-LUC-119",
@@ -592,7 +636,9 @@
       "url": "https://viet-dien.com/read/687/1",
       "type": "digitized_handwritten_witness",
       "use": "122 trang theo mô tả vật lý, 119 trang theo bộ đếm trang; shelfmark tnvnpf-137.; Mục lục nêu Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-THUY-LUC-74",
@@ -600,7 +646,9 @@
       "url": "https://viet-dien.com/read/25/1",
       "type": "digitized_primary_witness",
       "use": "R.584, bản khắc in, 74 trang theo bộ đếm; thư viện ghi Hồng Phúc Tự tàng bản.; Hồ sơ dẫn Thọ, trang 411.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-THUY-LUC-434",
@@ -608,7 +656,9 @@
       "url": "https://viet-dien.com/read/433/2",
       "type": "digitized_primary_witness",
       "use": "Ba quyển, 434 trang theo bộ đếm; q.1 136, q.2 158, q.3 148 trang theo mô tả.; Mục lục nêu Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-VIETDIEN-THUY-LUC-TAPTU-118",
@@ -616,7 +666,9 @@
       "url": "https://viet-dien.com/read/686/1",
       "type": "digitized_primary_witness",
       "use": "122 trang theo mô tả vật lý, 118 trang theo bộ đếm; Chùa Phổ Nhân, shelfmark 普仁禪寺041.; Người thọ trì: Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ; niên đại ghi Quý Dậu.; Có Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi.",
-      "access_status": "public_catalogue_rights_check_item"
+      "access_status": "public_catalogue_rights_check_item",
+      "rights_note": "Nguồn số hóa/OCR có thể bắt nguồn từ thư viện hoặc đối tác khác; quyền của ảnh, OCR, bản chép và tác phẩm nền phải được xác minh riêng. Không suy ra quyền thương mại từ khả năng xem/tải công khai.",
+      "commercial_use": "review_required"
     },
     {
       "id": "SRC-SCRIBD-SO-LEAD-63",
@@ -628,5 +680,5 @@
     }
   ],
   "metadata_policy": "Metadata and source links only. Do not copy, download, host, OCR or republish scans. Do not fabricate archaic texts. Do not merge distinct ritual traditions.",
-  "updated_on": "2026-12-11"
+  "updated_on": "2026-12-12"
 }
