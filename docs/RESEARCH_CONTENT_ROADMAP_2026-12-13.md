@@ -106,3 +106,148 @@ Mỗi chuyên đề cần có các phần sau, tùy lĩnh vực có thể bổ s
 
 ## 7. Nguyên tắc vận hành
 Bản public là bản chuẩn có phiên bản, không phải nơi thử nghiệm. Phát triển tính năng/nội dung mới trên nhánh làm việc; chỉ đưa lên public sau khi kiểm thử và qua cổng phát hành. Không phát sinh chi phí, mua tài liệu, thuê dịch vụ, bật thanh toán hoặc thay đổi quyền truy cập nếu chưa được chủ dự án duyệt riêng.
+
+
+## 8. Định vị Khảo cổ học trong hệ sinh thái Minh Triết
+
+Khảo cổ học thuộc trục **Văn hóa – Lịch sử – Di sản**, là một ngành nghiên cứu độc lập có quan hệ với nhân học, lịch sử, địa lý lịch sử, bảo tàng học, bảo tồn và nghiên cứu tín ngưỡng. Không xếp khảo cổ học vào huyền học, không dùng hiện vật để “chứng minh” tử vi/phong thủy hoặc một truyền thuyết nếu không có lập luận và chứng cứ độc lập.
+
+Cấu trúc trang:
+1. Phương pháp khảo cổ: khảo sát, địa tầng, phân loại hiện vật, định niên đại, khảo cổ môi trường, khảo cổ học dưới nước.
+2. Lịch sử khảo cổ Việt Nam và các thời kỳ: tiền sử, sơ sử, Đông Sơn, Sa Huỳnh, Óc Eo, Chăm Pa, Đại Việt và các giai đoạn sau; mỗi phân kỳ cần giải thích tiêu chí và tranh luận.
+3. Hồ sơ di chỉ: vị trí, tọa độ nếu công khai, bối cảnh khai quật, tầng văn hóa, niên đại và sai số, nhóm nghiên cứu, báo cáo, hiện vật liên quan.
+4. Hồ sơ hiện vật: mã kiểm kê, chất liệu, kích thước, kỹ thuật, bối cảnh phát hiện, nơi lưu giữ, ảnh có quyền sử dụng, diễn giải và mức chắc chắn.
+5. Di sản vật thể và phi vật thể: liên hệ có kiểm soát với tín ngưỡng, nghi lễ, kiến trúc, thủ công và đời sống; phân biệt bằng chứng khảo cổ với thực hành sống và ký ức cộng đồng.
+6. Bản đồ di chỉ và bảo tàng; chỉ công bố tọa độ nhạy cảm khi được phép và không gây rủi ro di sản.
+
+Nguồn ưu tiên: Viện Khảo cổ học và Tạp chí Khảo cổ học; Bảo tàng Lịch sử Quốc gia; trường/viện có nhóm khảo cổ được công bố; tạp chí phản biện quốc tế khu vực Đông Nam Á; ICOMOS/ICAHM; hồ sơ UNESCO và cơ quan quản lý di sản. Báo chí chỉ là đầu mối phát hiện, không thay báo cáo khai quật hoặc công bố khoa học. Ghi rõ kết luận sơ bộ, báo cáo khai quật, bài phản biện và diễn giải phổ thông là các loại nguồn khác nhau.
+
+## 9. Chuẩn biên khảo — phần cốt lõi của Minh Triết
+
+Biên khảo là sản phẩm chính, không phải đoạn giới thiệu để lấp trang. Mỗi chuyên khảo phải trả lời một câu hỏi cụ thể, có luận đề, phương pháp, nguồn và phản biện.
+
+**Bố cục tối thiểu của một chuyên khảo**
+- Tóm tắt kết luận chính và mức độ chắc chắn.
+- Câu hỏi nghiên cứu, phạm vi, định nghĩa thuật ngữ.
+- Lịch sử vấn đề và tổng quan công trình trước.
+- Nguồn sơ cấp và cách đánh giá độ tin cậy.
+- Phương pháp đối chiếu, tiêu chí chọn/loại nguồn.
+- Phân tích theo luận điểm, có dẫn chứng định vị (trang, tờ, đoạn, hiện vật, mã hồ sơ).
+- Các cách giải thích cạnh tranh và phản biện.
+- Những điều chưa biết, giới hạn, câu hỏi mở.
+- Kết luận không vượt quá chứng cứ.
+- Thư mục chuẩn hóa, quyền sử dụng, nhật ký hiệu đính và phiên bản.
+
+**Thứ bậc nguồn**
+1. Văn bản gốc, bản khắc, bản thảo, hiện vật, hồ sơ khai quật, dữ liệu đo đạc và hồ sơ lưu trữ có định danh.
+2. Ấn bản phê bình, catalogue bảo tàng, báo cáo chuyên môn, bài báo khoa học phản biện và luận án có thể kiểm tra.
+3. Chuyên khảo của nhà xuất bản học thuật, sách của viện/trường, tổng quan hệ thống.
+4. Tài liệu giảng dạy và trang cơ quan chuyên ngành.
+5. Báo chí và trang phổ thông chỉ dùng để định hướng, phải truy ngược nguồn gốc.
+6. Blog, diễn đàn, video và nội dung mạng xã hội không được làm căn cứ duy nhất cho luận điểm trọng yếu.
+
+Không xếp nguồn chỉ theo danh tiếng tên miền. Đánh giá tác giả, phương pháp, dữ liệu, trích dẫn, xung đột lợi ích, ngày xuất bản và khả năng kiểm tra. Nếu học giới bất đồng, trình bày các trường phái và chứng cứ, không tự chọn một bên bằng lời khẳng định.
+
+**Quy tắc văn phong và biên tập**
+- Viết thẳng vào nội dung; loại bỏ câu quảng cáo, câu tự khen, nhắc lại khẩu hiệu, chỉ dẫn nội bộ, lời hội thoại với chủ dự án và câu giải thích về giao diện.
+- Không đưa nội dung trao đổi riêng, tên agent, log kỹ thuật, tiến độ PR, lời hứa, checklist phát triển hay ghi chú nội bộ lên trang đọc công khai.
+- Một thuật ngữ được định nghĩa một lần, sau đó dùng nhất quán; không lặp lại cùng ý ở nhiều chương.
+- Mỗi đoạn phải có chức năng: nêu dữ kiện, phân tích, đối chiếu, phản biện hoặc kết luận. Xóa đoạn không làm tăng tri thức.
+- Phân biệt rõ: sự kiện đã xác minh / giả thuyết / truyền thống diễn giải / niềm tin thực hành / mô hình do dự án đề xuất.
+- AI hỗ trợ tìm nguồn, lập bảng đối chiếu và bản nháp; không tự ký tên, tự xác nhận chuyên môn hoặc tự tạo trích dẫn.
+
+## 10. Các hệ thống luận giải và dịch vụ chuyên sâu có trả phí
+
+Không được biến các lĩnh vực thành các thư mục tĩnh. Mỗi lĩnh vực phải có **nội dung học thuật + dữ liệu đầu vào + quy tắc tính/luận giải + báo cáo đầu ra + lịch sử phiên + kiểm thử**. Phân biệt miễn phí và trả phí như sau:
+
+| Lĩnh vực | Nội dung miễn phí | Báo cáo chuyên sâu trả phí |
+|---|---|---|
+| Tử Vi Đẩu Số | Khái niệm, lịch sử, thuật ngữ, ví dụ học tập, cách đọc lá số cơ bản | Lập lá số đầy đủ; đối chiếu trường phái; luận 12 cung, sao, đại hạn/tiểu hạn/lưu niên; báo cáo chủ đề và phiên luận giải lưu/tiếp tục |
+| Bát Tự – Tứ Trụ | Can Chi, âm dương ngũ hành, lịch pháp, cách xác định trụ và giới hạn | Tính tứ trụ đã kiểm chứng; tàng can, thập thần, vượng suy, dụng thần theo trường phái được chọn; đại vận/lưu niên; giải thích bất đồng trường phái |
+| Phong thủy | Lịch sử, nguyên lý, thuật ngữ, các trường phái và kiến thức môi trường – kiến trúc | Khảo sát hướng, hình thế, bố cục, thời vận theo trường phái; báo cáo nhà/đất; giải pháp có mức ưu tiên, chi phí dự kiến do người dùng cung cấp hoặc nguồn xác thực |
+| Bát Trạch | Bản đồ khái niệm, Đông/Tây tứ mệnh, quy ước và các dị bản | Phân tích mệnh quái, hướng nhà/phòng, cửa, bếp, giường và tương tác thành viên; nêu rõ cách tính, quy ước năm sinh/giới tính theo từng truyền thống và giới hạn |
+| Địa lý phong thủy (Loan đầu/Lý khí; dương trạch/âm trạch) | Kiến thức nền, lịch sử thuật ngữ, phân biệt địa hình thực và khái niệm truyền thống | Hồ sơ thế đất, long–huyệt–sa–thủy–hướng theo hệ phái; phân tích địa hình, thủy văn, quy hoạch, rủi ro địa chất/ngập lụt và pháp lý đất đai từ nguồn thực tế; phần phong thủy truyền thống được tách khỏi đánh giá khoa học/kỹ thuật |
+| Phật Số Học – Duyên Khởi Số Học | Định nghĩa phương pháp dự án, bài viết nền, ví dụ minh họa có thể tái lập | Báo cáo theo bộ quy tắc đã công bố, bảng tính giải thích được, phân tích nhiều lớp và lịch sử phiên; luôn ghi đây là phương pháp do dự án xây dựng, không phải chẩn đoán hoặc khoa học đã được xác nhận |
+| Tâm lý – nhân cách | Giáo dục, tự phản tư, tài liệu tự trợ giúp có bằng chứng, thang đo được cấp phép phù hợp | Chỉ mở sản phẩm đánh giá/diễn giải trả phí khi thang đo có độ tin cậy/giá trị, bản dịch thích nghi, đồng thuận và chuyên gia phù hợp; không bán chẩn đoán tự động hoặc trị liệu giả danh |
+
+**Mô hình thu phí**
+- Thư viện nền tảng và bài biên khảo phổ thông: miễn phí để tạo niềm tin và khả năng kiểm tra nguồn.
+- Bản luận giải cơ bản: chỉ mở những gì engine đã đạt kiểm thử và có thể giải thích.
+- Bản chuyên sâu/cao cấp: thu phí theo từng báo cáo hoặc gói phiên; lưu hồ sơ, dữ liệu đầu vào, trạng thái thanh toán, entitlement, tiến độ, checkpoint, phiên bản engine và quyền tiếp tục.
+- Phiên tư vấn của con người là sản phẩm riêng, chỉ triển khai khi có người thực hiện đủ năng lực và quy trình trách nhiệm.
+- Không bán khi chưa có kết quả ổn định, mô tả rõ phạm vi, chính sách sửa/hoàn tiền, bảo mật, hỗ trợ và chi phí vận hành.
+- Chưa chốt giá, chưa tích hợp cổng thanh toán, chưa thu tiền ở giai đoạn này. Giá chỉ xác định sau khi đo chi phí thực tế, chất lượng và thời lượng lao động biên soạn/luận giải.
+- Không hứa dự báo chắc chắn, không đưa khuyến nghị y tế/pháp lý/tài chính từ lá số hoặc phong thủy. Đánh dấu đây là diễn giải trong khuôn khổ truyền thống, không phải kết luận khoa học về tương lai.
+
+**Kiến trúc quyền truy cập**
+- Product catalogue → plan/sku → entitlement → payment status → report/session → checkpoint → audit log.
+- Trạng thái thanh toán: pending, paid, failed, refunded, disputed; chỉ cấp quyền khi server xác minh giao dịch hợp lệ.
+- Phiên luận giải: draft, awaiting_payment, paid, in_progress, paused, completed, refunded, cancelled.
+- Người dùng chỉ xem báo cáo thuộc quyền; thanh toán lại không tạo báo cáo trùng; hoàn tiền/chargeback thu hồi quyền tương ứng theo chính sách.
+- Dữ liệu sinh cá nhân, địa chỉ nhà/đất và thông tin sức khỏe là dữ liệu nhạy cảm; thu thập tối thiểu, mã hóa khi lưu/truyền, có xóa/xuất dữ liệu và thời hạn lưu.
+- Không đưa dữ liệu riêng tư vào prompt hoặc dịch vụ bên thứ ba nếu chưa có đồng thuận rõ và cơ sở xử lý phù hợp.
+
+## 11. Engine, dữ liệu và cổng nghiệm thu theo lĩnh vực
+
+Mỗi engine phải có một bảng đặc tả ngắn, dễ đọc:
+1. Đầu vào và cách chuẩn hóa (ngày dương/âm, giờ địa phương, múi giờ, tọa độ, giới tính/quy ước trường phái nếu cần).
+2. Quy tắc và nguồn gốc quy tắc; phiên bản và các dị bản.
+3. Thuật toán xác định, không dùng mô hình ngôn ngữ để đoán kết quả tính.
+4. Bộ test vàng từ tài liệu/nguồn độc lập; test biên và trường hợp thiếu dữ liệu.
+5. Kết quả trung gian có thể xem lại; giải thích tại sao ra kết quả.
+6. Adapter diễn giải theo từng trường phái; không trộn quy tắc giữa các hệ.
+7. Báo cáo đầu ra, giới hạn, trích dẫn và cảnh báo.
+8. Versioning để phiên cũ có thể tiếp tục đúng engine đã tính.
+
+Không công bố chức năng tính toán là “hoàn chỉnh” chỉ vì đã có form nhập liệu hoặc nội dung diễn giải. Tử Vi, Bát Tự, Bát Trạch, Phong thủy và Địa lý đều phải qua bộ test độc lập trước khi mở bản chuyên sâu thu phí.
+
+## 12. Hán – Hán Nôm – Thư pháp: trải nghiệm đơn giản, nội dung chuẩn
+
+- Giữ hai từ điển riêng: **Từ điển Hán** và **Từ điển Nôm**; không gộp kết quả và không gán Pinyin cho chữ Nôm.
+- Mỗi mục từ có một màn hình gọn: chữ lớn, âm Hán-Việt, Pinyin nếu có căn cứ, nghĩa chính, nghĩa theo ngữ cảnh, từ ghép/ví dụ và nguồn.
+- Ngay trong cùng màn hình mục từ, hiển thị bốn mẫu **Chân – Thảo – Lệ – Triện**; không buộc người đọc mở website ngoài. Có nút nghe/đọc âm và hướng dẫn viết từng nét theo thứ tự nếu dữ liệu chuẩn có sẵn.
+- Mỗi mẫu chữ phải dựa trên mẫu chữ có thể xác minh về tác giả/nguồn, tác phẩm hoặc bản khắc, niên đại/trường phái và quyền dùng. Có thể dùng mẫu do dự án đặt nghệ nhân/thư pháp gia viết và được cấp quyền. Không giả lập nét bút bằng font hệ thống rồi gọi đó là mẫu chuẩn.
+- Tiêu chuẩn chữ mẫu “Điển Anh Chương/Điền Anh Chương” chưa thể xác nhận chỉ bằng tên phiên âm hiện có. Giữ đây là yêu cầu tham chiếu đang chờ định danh chính xác tên Hán tự, ấn bản/tác giả và mẫu đối chiếu. Không sao chép hoặc hotlink tài sản của website khác; mẫu hợp lệ phải được cấp phép và lưu trữ trong hệ thống Minh Triết để người dùng xem tại chỗ.
+- Bắt đầu từ 12 mục Hán và 5 mục Nôm hiện có: kiểm kê, chuẩn hóa hồ sơ, chọn mục đại diện cho đủ bốn thể, nghiệm thu mẫu, rồi mở rộng theo lô. Không tuyên bố toàn bộ từ điển có đủ bốn thể khi chỉ mới có một số mục mẫu.
+- Hướng dẫn viết chữ phải là dữ liệu nét/đường đi có căn cứ (stroke order), tách riêng khỏi ảnh thư pháp; không tự suy ra thứ tự nét chỉ từ hình ảnh.
+
+## 13. Nguồn học thuật ưu tiên đã rà soát ban đầu
+
+**Khảo cổ – văn hóa – di sản**
+- Viện Khảo cổ học, Viện Hàn lâm Khoa học xã hội Việt Nam: https://khaocohoc.vass.gov.vn/
+- Tạp chí Khảo cổ học: https://khaocohoc.vass.gov.vn/tap-chi/
+- Bảo tàng Lịch sử Quốc gia – Research and Collecting: https://vnmh.com.vn/en/Articles/3163/research-and-collecting
+- ICOMOS – Charters and Doctrinal Texts, gồm Charter for the Protection and Management of the Archaeological Heritage (1990): https://www.icomos.org/charters-and-doctrinal-texts/
+- SEAMEO SPAFA Journal – peer-reviewed archaeology of Southeast Asia: https://www.spafajournal.org/
+
+**Phong thủy – địa lý truyền thống và nghiên cứu phản biện**
+- Mak, M.Y. & Ng, S.T. (2005), “The art and science of Feng Shui—a study on architects’ perception”, Building and Environment 40(3), 427–434, DOI: 10.1016/j.buildenv.2004.07.016.
+- Han, K.T. & Lin, J.K. (2023), “Empirical and quantitative studies of Feng Shui: A systematic review”, Heliyon 9(9), e19532, DOI: 10.1016/j.heliyon.2023.e19532. Dùng để nêu đúng giới hạn bằng chứng; không tuyên bố phong thủy đã được khoa học xác nhận.
+- Huang, Y.P. & Seeumpornroj, P. (2024), “Comparative Analysis of Form and Compass Schools in Feng Shui Architecture”, Nakhara: Journal of Environmental Design and Planning 23(3), DOI: 10.54028/NJ202423420.
+- Bát Trạch Minh Kính và các thư tịch địa lý phong thủy: tra cứu qua thư viện đại học, thư mục Hán Nôm, catalogue bản in; ghi rõ bản, người biên soạn/dịch, niên đại và dị bản. Không dùng bản sao vô danh làm bản chuẩn.
+
+**Tử Vi và lịch sử thuật số**
+- Ưu tiên văn bản Tử Vi Hán Nôm có ký hiệu lưu trữ và thư mục học thuật; đối chiếu nghiên cứu lịch sử thiên văn, lịch pháp và thuật số Việt Nam.
+- Nghiên cứu của Edoardo Ciscato, Quoc-Anh Do và Kieu-Trang Nguyen về niềm tin chiêm tinh Tao giáo tại Việt Nam là đầu mối học thuật để lần theo lịch sử truyền bá; phải đọc toàn văn và kiểm tra thư mục trước khi trích dẫn.
+- Không lấy website lập lá số hoặc lời phán của người hành nghề làm chứng cứ duy nhất cho nguồn gốc hoặc quy tắc cổ.
+
+**Hán Nôm – chữ và thư pháp**
+- Thư viện Quốc gia Việt Nam – kho Hán Nôm: https://hannom.nlv.gov.vn/
+- Viện Nghiên cứu Hán Nôm: https://hannom.vass.gov.vn/
+- Digitizing Vietnam – Hán-Nôm Research Hub: https://www.digitizingvietnam.com/en/research/han-nom
+- Unicode Unihan Database: https://www.unicode.org/reports/tr38/
+- Các nguồn trên là đầu mối kiểm tra chữ và thư mục; quyền ảnh, bản chụp, bản số hóa và mẫu thư pháp phải được kiểm tra riêng.
+
+## 14. Thứ tự thi công thực tế
+
+1. **Cổng phát hành giao diện đã duyệt:** sửa dứt điểm lỗi menu mobile, chạy lại browser QA, build, kiểm tra artifact; sau đó mới merge và xác minh Render deploy thành công.
+2. **Chuẩn nội dung public:** rà tất cả trang để bỏ hội thoại, ghi chú nội bộ, câu lặp, câu quảng cáo rỗng và trạng thái kỹ thuật; không xóa nội dung học thuật có ích.
+3. **Hán – Hán Nôm – Thư pháp:** audit 12 Hán/5 Nôm, chọn mục mẫu, xác minh yêu cầu Điển/Điền Anh Chương, xây component hiển thị bốn thể ngay trong trang.
+4. **Khoa nghi:** chọn một sớ/văn bản có nguồn và quyền rõ, hoàn thành trọn quy trình biên khảo và dịch thuật trước khi nhân rộng.
+5. **Phật Số Học – Duyên Khởi Số Học:** công bố định nghĩa, tiên đề, quy tắc tính, ví dụ tái lập, trường hợp phản chứng và giới hạn; sau đó mới làm engine và báo cáo cao cấp.
+6. **Tử Vi – Bát Tự – Bát Trạch – Phong thủy – Địa lý:** mỗi hệ một đặc tả và bộ test; làm bản tính cơ bản trước, chuyên sâu trả phí sau.
+7. **Văn hóa – Đạo Mẫu – Thiền môn – Tang lễ – Khảo cổ:** mỗi trang có chuyên khảo nền, nguồn sơ cấp/thứ cấp, lịch sử vấn đề và bản đồ/hiện vật khi có quyền.
+8. **Tâm lý – nhân cách:** hoàn thiện nội dung khoa học và ranh giới an toàn; dịch vụ chuyên môn là giai đoạn riêng.
+9. **Thành viên và thu phí:** chỉ bật sau khi entitlement, payment verification, quyền báo cáo, hoàn tiền, bảo mật và vận hành được kiểm thử.
+
+Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi có thể xác minh và phát hành phần đã đạt cổng kiểm tra. Không cam kết toàn bộ thư viện, văn bản khoa nghi, các engine và chuyên khảo đã hoàn tất trong một ngày khi chưa có nguồn, dữ liệu và hiệu đính. Phần chưa đạt phải hiện trạng thái rõ, không được giả vờ hoàn thành.
