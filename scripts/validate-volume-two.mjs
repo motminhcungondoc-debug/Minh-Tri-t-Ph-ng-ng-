@@ -10,8 +10,25 @@ const page = await readFile(pagePath, 'utf8');
 const app = await readFile(appPath, 'utf8');
 const sw = await readFile(swPath, 'utf8');
 const build = await readFile(buildPath, 'utf8');
+const ritualPage = await readFile('minh-triet-phuong-dong/khoa-nghi-so-sach.html', 'utf8');
+const sRegister = JSON.parse(await readFile('data/catalog/so-register-extended.json', 'utf8'));
+const ritualEvidence = JSON.parse(await readFile('data/catalog/ritual-evidence-register.json', 'utf8'));
+const sourceRegister = JSON.parse(await readFile('data/catalog/source-register.json', 'utf8'));
+
 
 const requiredChapters = Array.from({ length: 16 }, (_, i) => `id="chuong-${String(i + 1).padStart(2, '0')}"`);
+if (sRegister.records.length !== 181 || new Set(sRegister.records.map(record => record.title)).size !== 181) {
+  throw new Error('The sớ register must retain 181 unique source-labelled titles.');
+}
+if (!sRegister.records.every(record => record.editorial_status?.full_text_status === 'not_transcribed' && record.editorial_status?.rights_status === 'review_required' && record.editorial_status?.commercial_publication === 'not_cleared')) {
+  throw new Error('Every sớ record must disclose that full text and commercial rights are not yet cleared.');
+}
+if (ritualEvidence.ritual_entries.length !== 50 || ritualEvidence.work_witnesses.length !== 21 || sourceRegister.sources.length !== 65) {
+  throw new Error('Ritual evidence and source-register counts have changed; review before claiming completeness.');
+}
+if (!ritualPage.includes('atlas-record-stage') || !ritualPage.includes('AES-GCM-256') || !ritualPage.includes('PBKDF2-SHA-256')) {
+  throw new Error('Ritual atlas must display editorial status and encrypted portable vault controls.');
+}
 for (const marker of requiredChapters) {
   if (!page.includes(marker)) throw new Error(`Missing chapter anchor: ${marker}`);
 }
