@@ -60,7 +60,7 @@ assert.throws(() => parser.csvParse('name,request\nA,"chưa đóng'), /chưa đ�
 const vaultStart = source.indexOf('function bytesToBase64(bytes){');
 const vaultEnd = source.indexOf('$("soSyncExport").onclick', vaultStart);
 assert.ok(vaultStart >= 0 && vaultEnd > vaultStart, 'Encrypted vault helper functions must be extractable');
-const vaultHelpers = new Function(source.slice(vaultStart, vaultEnd) + '; return { mergeById };')();
+const vaultHelpers = new Function(source.slice(vaultStart, vaultEnd) + '; return { mergeById, deriveVaultKey, bytesToBase64, base64ToBytes };')();
 const merged = vaultHelpers.mergeById(
   [{id:'draft-1',updatedAt:'2026-12-10T00:00:00Z',content:'local'},{id:'draft-2',content:'keep'}],
   [{id:'draft-1',updatedAt:'2026-12-11T00:00:00Z',content:'newer'},{id:'draft-2',content:'older'},{id:'draft-3',content:'new'}]
@@ -71,7 +71,19 @@ assert.equal(merged.items.find(x => x.id === 'draft-2').content, 'keep');
 assert.equal(merged.added, 1);
 assert.equal(merged.updated, 1);
 assert.equal(merged.kept, 1);
-console.log('PASS: sớ workshop scripts, CSV household import, and reusable household memory tests.');
+const vaultSalt = crypto.getRandomValues(new Uint8Array(16));
+const vaultIv = crypto.getRandomValues(new Uint8Array(12));
+const vaultKey = await vaultHelpers.deriveVaultKey('minh-triet-test-passphrase-2026', vaultSalt, 250000);
+const vaultPlain = new TextEncoder().encode('minh-triet-encrypted-vault-test');
+const vaultCipher = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: vaultIv }, vaultKey, vaultPlain));
+const vaultCipherText = vaultHelpers.bytesToBase64(vaultCipher);
+const vaultRoundTrip = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: vaultIv }, vaultKey, vaultHelpers.base64ToBytes(vaultCipherText));
+assert.equal(new TextDecoder().decode(vaultRoundTrip), 'minh-triet-encrypted-vault-test');
+await assert.rejects(
+  crypto.subtle.decrypt({ name: 'AES-GCM', iv: vaultIv }, await vaultHelpers.deriveVaultKey('wrong-passphrase-2026', vaultSalt, 250000), vaultCipher),
+  /operation|decrypt|authentication|tag/i
+);
+console.log('PASS: sớ workshop scripts, CSV household import, reusable household memory, and AES-GCM vault round-trip tests.');
 
 
 assert.match(html, /id="atlas-map-home"/, 'Khoa nghi atlas must open as a category map, not a long scrolling page');
