@@ -2,16 +2,16 @@
   "schema_version": "0.1.0",
   "collection_id": "HAN-NOM-LOOKUP",
   "title": "Bộ tra chữ Hán Nôm – dữ liệu mẫu có dẫn chứng",
-  "status": "12_entries_independently_glossed_from_public_domain_nom_text_with_cc-by-sa-transcription",
-  "notice": "12 mục từ khởi đầu được biên soạn độc lập từ bản Truyện Kiều chữ Nôm trên Wikisource; ghi rõ dòng văn bản và phân biệt chữ Nôm với Hán tự mượn dùng trong văn bản Nôm. Đây là corpus khởi đầu có dẫn chứng, chưa phải từ điển Hán Nôm toàn diện. Pinyin không áp dụng cho chữ Nôm.",
+  "status": "62_attested_entries_from_kinh-tu-duc-1870_nom_text",
+  "notice": "62 mục từ khởi đầu được biên soạn độc lập từ 10 dòng đầu của Truyện Kiều, bản Kinh Tự Đức 1870 trên Wikisource. Mỗi mục có chữ, âm đọc theo cột Quốc ngữ, nghĩa theo văn cảnh, dòng bản chứng và phân loại tự dạng. Không có Pinyin cho chữ Nôm. Đây chưa phải từ điển Hán Nôm toàn diện.",
   "sources": [
     {
-      "id": "wikisource-truyen-kieu-nom-cc-by-sa",
-      "name": "Wikisource — Truyện Kiều (bản chữ Nôm)",
-      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
+      "id": "wikisource-kinh-tu-duc-1870-cc-by-sa",
+      "name": "Wikisource — Truyện Kiều (bản Kinh Tự Đức 1870)",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
       "license": "CC BY-SA 4.0 for the digital transcription; original work by Nguyễn Du is public domain",
-      "attribution": "Wikisource contributors; adapted entries in Minh Triết Phương Đông; share-alike applies to adapted material",
-      "scope": "Textual witness for the first lines and character forms; this does not establish every character's historical structure."
+      "attribution": "Wikisource contributors; adapted and independently glossed by Minh Triết Phương Đông; share-alike applies to adapted text/data",
+      "scope": "Nôm-script and Quốc ngữ paired lines 1–10 used as the textual witness. Individual readings are contextual and require collation with other editions."
     }
   ],
   "entries": [
@@ -22,16 +22,16 @@
         "trăm"
       ],
       "meanings": [
-        "Số lượng một trăm; trong câu mở đầu dùng để gợi độ dài đời người, không phải phép đếm chính xác."
+        "Số lượng một trăm; ở câu mở đầu là thành tố chỉ độ dài đời người."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Phiên đọc theo câu đối chiếu; cần kiểm tra thêm dị bản và hình thể trên bản khắc.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 1: 𤾓𢆥𥪝𡎝𠊚些; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -41,35 +41,35 @@
         "năm"
       ],
       "meanings": [
-        "Đơn vị thời gian năm; trong câu thơ đi với “trăm” tạo thành cụm chỉ đời người."
+        "Đơn vị thời gian năm; kết hợp với “trăm” thành cụm “trăm năm”."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Giữ dạng Unicode của bản chép; đối chiếu dị thể theo từng bản.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 1: 𤾓𢆥𥪝𡎝𠊚些; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
-      "char": "𥪞",
-      "unicode": "U+25A9E",
+      "char": "𥪝",
+      "unicode": "U+25A9D",
       "readings": [
         "trong"
       ],
       "meanings": [
-        "Từ chỉ vị trí hoặc phạm vi ở phía bên trong; trong câu thơ thuộc cụm “trong cõi”."
+        "Từ chỉ vị trí/phạm vi bên trong; ở đây thuộc cụm “trong cõi”."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Nghĩa cụ thể do ngữ cảnh câu thơ quyết định.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 1: 𤾓𢆥𥪝𡎝𠊚些; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -79,35 +79,35 @@
         "cõi"
       ],
       "meanings": [
-        "Danh từ chỉ miền, phạm vi hoặc thế giới sinh tồn; trong cụm “cõi người”."
+        "Miền, phạm vi hoặc thế giới sinh tồn; ở đây là “cõi người”."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Không đồng nhất với các chữ đồng âm khác nếu không có văn cảnh.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 1: 𤾓𢆥𥪝𡎝𠊚些; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
-      "char": "𠊛",
-      "unicode": "U+2029B",
+      "char": "𠊚",
+      "unicode": "U+2029A",
       "readings": [
         "người"
       ],
       "meanings": [
-        "Danh từ chỉ con người; trong câu thơ nói về kiếp người ở cõi đời."
+        "Danh từ chỉ con người; trong cụm “người ta”."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Có thể có dị thể theo văn bản và thời kỳ.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 1: 𤾓𢆥𥪝𡎝𠊚些; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -117,16 +117,16 @@
         "ta"
       ],
       "meanings": [
-        "Đại từ ngôi thứ nhất số ít hoặc đại từ chỉ người nói trong cách dùng của câu thơ."
+        "Đại từ “ta” trong câu thơ; ghi theo cách dùng của bản Nôm."
       ],
-      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "character_type": "Hán tự dùng trong văn bản Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 1: 𤾓𢆥𥪞𡎝𠊛些; đối chiếu Quốc ngữ “Trăm năm trong cõi người ta”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Không coi mọi cách dùng chữ 些 trong Hán văn đều mang nghĩa “ta”.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 1: 𤾓𢆥𥪝𡎝𠊚些; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -136,16 +136,16 @@
         "chữ"
       ],
       "meanings": [
-        "Danh từ chỉ chữ viết, văn tự; trong câu thơ lặp lại ở cụm “chữ tài chữ mệnh”."
+        "Danh từ chỉ văn tự/chữ viết; lặp lại trong cụm “chữ tài chữ mệnh”."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Ghi theo cách dùng trong văn bản Nôm; cấu tạo tự dạng cần khảo cứu riêng.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -155,16 +155,16 @@
         "tài"
       ],
       "meanings": [
-        "Tài năng, năng lực hoặc tài hoa; trong câu thơ đối với “mệnh”."
+        "Tài năng, tài hoa; trong câu thơ đối với “mệnh”."
       ],
       "character_type": "Hán tự dùng trong văn bản Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Đây là chữ Hán được dùng trực tiếp trong văn bản Nôm; tra âm Hán-Việt ở từ điển Hán-Việt riêng.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -174,16 +174,16 @@
         "mệnh"
       ],
       "meanings": [
-        "Số phận hoặc mệnh; trong câu thơ đối sánh với tài."
+        "Mệnh, số phận; trong câu thơ đối với “tài”."
       ],
       "character_type": "Hán tự dùng trong văn bản Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Phân biệt nghĩa trong Hán văn cổ với sắc thái trong câu thơ.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -193,16 +193,16 @@
         "khéo"
       ],
       "meanings": [
-        "Từ chỉ sự khéo léo hoặc cách thức được sắp đặt; cách đọc theo bản Quốc ngữ đối chiếu câu 2."
+        "Từ chỉ sự khéo léo; đọc theo cột Quốc ngữ đối chiếu của câu thơ."
       ],
       "character_type": "Hán tự mượn dùng trong văn bản Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Cần đối chiếu tự dạng ở các bản khác trước khi kết luận cơ chế mượn âm/nghĩa.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -212,16 +212,415 @@
         "là"
       ],
       "meanings": [
-        "Từ nối/động từ hệ từ trong câu “khéo là ghét nhau”."
+        "Hệ từ “là” trong câu “khéo là ghét nhau”."
       ],
       "character_type": "Hán tự mượn dùng trong văn bản Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 2: 𡦂才𡦂命窖羅恄饒; đối chiếu Quốc ngữ “Chữ tài chữ mệnh khéo là ghét nhau”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Không chuyển mọi nghĩa Hán cổ của 羅 sang mục Nôm này.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "恄",
+      "unicode": "U+6044",
+      "readings": [
+        "ghét"
+      ],
+      "meanings": [
+        "Động từ chỉ sự ghét; theo cách đọc trong câu thơ."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "饒",
+      "unicode": "U+9952",
+      "readings": [
+        "nhau"
+      ],
+      "meanings": [
+        "Đại từ tương hỗ “nhau” trong câu thơ."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 2: 𡦂才𡦂命窖羅恄饒; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𣦰",
+      "unicode": "U+239B0",
+      "readings": [
+        "trải"
+      ],
+      "meanings": [
+        "Động từ chỉ sự trải qua; mở đầu câu “Trải qua một cuộc bể dâu”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 3: 𣦰戈󰜋局𣷭橷; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "戈",
+      "unicode": "U+6208",
+      "readings": [
+        "qua"
+      ],
+      "meanings": [
+        "Động từ chỉ sự đi qua/vượt qua; theo ngữ cảnh “trải qua”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 3: 𣦰戈󰜋局𣷭橷; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "局",
+      "unicode": "U+5C40",
+      "readings": [
+        "cuộc"
+      ],
+      "meanings": [
+        "Danh từ chỉ sự việc/biến cố; trong cụm “một cuộc bể dâu”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 3: 𣦰戈󰜋局𣷭橷; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𣷭",
+      "unicode": "U+23DED",
+      "readings": [
+        "bể"
+      ],
+      "meanings": [
+        "Danh từ chỉ biển; trong thành ngữ “bể dâu” gợi biến đổi lớn."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 3: 𣦰戈󰜋局𣷭橷; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "橷",
+      "unicode": "U+6A77",
+      "readings": [
+        "dâu"
+      ],
+      "meanings": [
+        "Cây dâu; trong thành ngữ “bể dâu”, chỉ biến thiên, đổi thay."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 3: 𣦰戈󰜋局𣷭橷; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "仍",
+      "unicode": "U+4ECD",
+      "readings": [
+        "những"
+      ],
+      "meanings": [
+        "Từ chỉ số nhiều/nhóm sự vật; trong cụm “những điều”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "調",
+      "unicode": "U+8ABF",
+      "readings": [
+        "điều"
+      ],
+      "meanings": [
+        "Sự việc, điều được nói đến; trong cụm “những điều”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𬂙",
+      "unicode": "U+2C099",
+      "readings": [
+        "trông"
+      ],
+      "meanings": [
+        "Động từ nhìn/ngắm; trong cụm “trông thấy”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𧡊",
+      "unicode": "U+2784A",
+      "readings": [
+        "thấy"
+      ],
+      "meanings": [
+        "Động từ nhận biết bằng mắt; trong cụm “trông thấy”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "麻",
+      "unicode": "U+9EBB",
+      "readings": [
+        "đã"
+      ],
+      "meanings": [
+        "Phó từ chỉ việc đã xảy ra; theo cột Quốc ngữ đối chiếu."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𤴬",
+      "unicode": "U+24D2C",
+      "readings": [
+        "đau"
+      ],
+      "meanings": [
+        "Cảm giác đau; trong cụm “đau đớn lòng”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "疸",
+      "unicode": "U+75B8",
+      "readings": [
+        "đớn"
+      ],
+      "meanings": [
+        "Thành tố trong từ ghép “đau đớn”; nghĩa theo ngữ cảnh văn bản."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𢚸",
+      "unicode": "U+226B8",
+      "readings": [
+        "lòng"
+      ],
+      "meanings": [
+        "Tâm, lòng người; trong câu chỉ nỗi đau cảm xúc."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 4: 仍調𬂙𧡊麻𤴬疸𢚸; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "邏",
+      "unicode": "U+908F",
+      "readings": [
+        "lạ"
+      ],
+      "meanings": [
+        "Từ chỉ điều khác thường; mở đầu câu “Lạ gì…”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 5: 邏之彼嗇斯豐; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "之",
+      "unicode": "U+4E4B",
+      "readings": [
+        "gì"
+      ],
+      "meanings": [
+        "Đại từ nghi vấn “gì” trong câu “Lạ gì…”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 5: 邏之彼嗇斯豐; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "彼",
+      "unicode": "U+5F7C",
+      "readings": [
+        "bỉ"
+      ],
+      "meanings": [
+        "Yếu tố Hán-Việt trong thành ngữ “bỉ sắc tư phong”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 5: 邏之彼嗇斯豐; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "嗇",
+      "unicode": "U+55C7",
+      "readings": [
+        "sắc"
+      ],
+      "meanings": [
+        "Yếu tố Hán-Việt “sắc” trong thành ngữ “bỉ sắc tư phong”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 5: 邏之彼嗇斯豐; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "斯",
+      "unicode": "U+65AF",
+      "readings": [
+        "tư"
+      ],
+      "meanings": [
+        "Yếu tố Hán-Việt “tư” trong thành ngữ “bỉ sắc tư phong”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 5: 邏之彼嗇斯豐; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "豐",
+      "unicode": "U+8C50",
+      "readings": [
+        "phong"
+      ],
+      "meanings": [
+        "Yếu tố Hán-Việt “phong” trong thành ngữ “bỉ sắc tư phong”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 5: 邏之彼嗇斯豐; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     },
     {
@@ -231,16 +630,643 @@
         "trời"
       ],
       "meanings": [
-        "Danh từ chỉ bầu trời; trong câu thơ “Trời xanh…” là chủ thể được nhân cách hóa trong lối nói văn chương."
+        "Danh từ chỉ trời; trong câu thơ “Trời xanh…”."
       ],
       "character_type": "Chữ Nôm",
       "han_origin": null,
-      "attestation": "Truyện Kiều chữ Nôm, câu 6; đối chiếu Quốc ngữ “Trời xanh quen thói má hồng đánh ghen”.",
-      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_ch%E1%BB%AF_N%C3%B4m%29",
-      "note": "Cần lập thêm mục riêng cho các chữ tiếp theo trong câu khi có đối chiếu chắc chắn.",
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
       "script": "nom",
       "source_ids": [
-        "wikisource-truyen-kieu-nom-cc-by-sa"
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "撑",
+      "unicode": "U+6491",
+      "readings": [
+        "xanh"
+      ],
+      "meanings": [
+        "Tính từ chỉ màu xanh; bổ nghĩa cho “trời”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "悁",
+      "unicode": "U+6081",
+      "readings": [
+        "quen"
+      ],
+      "meanings": [
+        "Tính từ/động từ chỉ điều đã thành thói quen; theo câu thơ."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "貝",
+      "unicode": "U+8C9D",
+      "readings": [
+        "thói"
+      ],
+      "meanings": [
+        "Danh từ chỉ thói quen/tập quán; trong cụm “quen thói”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𦟐",
+      "unicode": "U+267D0",
+      "readings": [
+        "má"
+      ],
+      "meanings": [
+        "Danh từ chỉ má; trong cụm “má hồng”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "紅",
+      "unicode": "U+7D05",
+      "readings": [
+        "hồng"
+      ],
+      "meanings": [
+        "Màu đỏ/hồng; trong cụm “má hồng”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "打",
+      "unicode": "U+6253",
+      "readings": [
+        "đánh"
+      ],
+      "meanings": [
+        "Động từ chỉ hành động đánh; trong cụm “đánh ghen”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "慳",
+      "unicode": "U+6173",
+      "readings": [
+        "ghen"
+      ],
+      "meanings": [
+        "Động từ chỉ ghen; trong cụm “đánh ghen”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 6: 𡗶撑悁貝𦟐紅打慳; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "藁",
+      "unicode": "U+85C1",
+      "readings": [
+        "cảo"
+      ],
+      "meanings": [
+        "Yếu tố trong “cảo thơm”, chỉ sách/văn bản quý."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 7: 藁𦹳吝𢷣𠓀畑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𦹳",
+      "unicode": "U+26E73",
+      "readings": [
+        "thơm"
+      ],
+      "meanings": [
+        "Tính từ chỉ hương thơm; nghĩa bóng chỉ tác phẩm có giá trị."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 7: 藁𦹳吝𢷣𠓀畑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "吝",
+      "unicode": "U+541D",
+      "readings": [
+        "lần"
+      ],
+      "meanings": [
+        "Từ chỉ lượt/thứ tự; trong cụm “lần giở”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 7: 藁𦹳吝𢷣𠓀畑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𢷣",
+      "unicode": "U+22DE3",
+      "readings": [
+        "giở"
+      ],
+      "meanings": [
+        "Động từ mở, lật từng trang; trong cụm “lần giở”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 7: 藁𦹳吝𢷣𠓀畑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𠓀",
+      "unicode": "U+204C0",
+      "readings": [
+        "trước"
+      ],
+      "meanings": [
+        "Từ chỉ vị trí phía trước; trong cụm “trước đèn”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 7: 藁𦹳吝𢷣𠓀畑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "畑",
+      "unicode": "U+7551",
+      "readings": [
+        "đèn"
+      ],
+      "meanings": [
+        "Danh từ chỉ vật phát sáng; trong cụm “trước đèn”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 7: 藁𦹳吝𢷣𠓀畑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "風",
+      "unicode": "U+98A8",
+      "readings": [
+        "phong"
+      ],
+      "meanings": [
+        "Gió; trong nhan đề/cụm “phong tình”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "情",
+      "unicode": "U+60C5",
+      "readings": [
+        "tình"
+      ],
+      "meanings": [
+        "Tình cảm, tình ý; trong cụm “phong tình”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "古",
+      "unicode": "U+53E4",
+      "readings": [
+        "cổ"
+      ],
+      "meanings": [
+        "Xưa, cũ; trong cụm “cổ lục”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "錄",
+      "unicode": "U+9304",
+      "readings": [
+        "lục"
+      ],
+      "meanings": [
+        "Sách ghi chép/tập ghi; trong cụm “cổ lục”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "群",
+      "unicode": "U+7FA4",
+      "readings": [
+        "còn"
+      ],
+      "meanings": [
+        "Phó từ “còn” theo cách đọc của câu thơ; cần đối chiếu dị bản."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "傳",
+      "unicode": "U+50B3",
+      "readings": [
+        "truyền"
+      ],
+      "meanings": [
+        "Truyền lại, lưu truyền."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "史",
+      "unicode": "U+53F2",
+      "readings": [
+        "sử"
+      ],
+      "meanings": [
+        "Sử sách, lịch sử."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 8: 風情古錄群傳史撑; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "浪",
+      "unicode": "U+6D6A",
+      "readings": [
+        "rằng"
+      ],
+      "meanings": [
+        "Từ dẫn lời/kể lại; mở đầu câu “Rằng: Năm Gia Tĩnh…”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 9: 浪𢆥嘉靖朝明; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "嘉",
+      "unicode": "U+5609",
+      "readings": [
+        "gia"
+      ],
+      "meanings": [
+        "Âm Hán-Việt trong tên niên hiệu Gia Tĩnh."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 9: 浪𢆥嘉靖朝明; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "靖",
+      "unicode": "U+9756",
+      "readings": [
+        "tĩnh"
+      ],
+      "meanings": [
+        "Âm Hán-Việt trong tên niên hiệu Gia Tĩnh."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 9: 浪𢆥嘉靖朝明; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "朝",
+      "unicode": "U+671D",
+      "readings": [
+        "triều"
+      ],
+      "meanings": [
+        "Triều đại/triều đình; trong cụm “triều Minh”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 9: 浪𢆥嘉靖朝明; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "明",
+      "unicode": "U+660E",
+      "readings": [
+        "minh"
+      ],
+      "meanings": [
+        "Tên triều Minh; ở đây là danh xưng triều đại."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 9: 浪𢆥嘉靖朝明; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𦊚",
+      "unicode": "U+2629A",
+      "readings": [
+        "bốn"
+      ],
+      "meanings": [
+        "Số từ bốn; trong cụm “bốn phương”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "方",
+      "unicode": "U+65B9",
+      "readings": [
+        "phương"
+      ],
+      "meanings": [
+        "Phương hướng/bốn phía; trong cụm “bốn phương”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "滂",
+      "unicode": "U+6EC2",
+      "readings": [
+        "phẳng"
+      ],
+      "meanings": [
+        "Bằng phẳng; trong cụm “phẳng lặng”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𣼽",
+      "unicode": "U+23F3D",
+      "readings": [
+        "lặng"
+      ],
+      "meanings": [
+        "Yên, không lay động; trong cụm “phẳng lặng”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "𠄩",
+      "unicode": "U+20129",
+      "readings": [
+        "hai"
+      ],
+      "meanings": [
+        "Số từ hai; trong cụm “hai kinh”."
+      ],
+      "character_type": "Chữ Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "京",
+      "unicode": "U+4EAC",
+      "readings": [
+        "kinh"
+      ],
+      "meanings": [
+        "Kinh đô; trong cụm “hai kinh”."
+      ],
+      "character_type": "Hán tự dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "凭",
+      "unicode": "U+51ED",
+      "readings": [
+        "vững"
+      ],
+      "meanings": [
+        "Vững vàng; theo cột Quốc ngữ đối chiếu."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
+      ]
+    },
+    {
+      "char": "鐄",
+      "unicode": "U+9404",
+      "readings": [
+        "vàng"
+      ],
+      "meanings": [
+        "Màu vàng; trong cụm “vững vàng”."
+      ],
+      "character_type": "Hán tự mượn dùng trong văn bản Nôm",
+      "han_origin": null,
+      "attestation": "Truyện Kiều, bản Kinh Tự Đức 1870, dòng 10: 𦊚方滂𣼽𠄩京凭鐄; đọc theo cột Quốc ngữ đối chiếu của cùng bản.",
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_%28b%E1%BA%A3n_Kinh_T%E1%BB%B1_%C4%90%E1%BB%A9c_1870%29",
+      "note": "Đây là âm đọc theo văn cảnh của bản Nôm, không mặc nhiên là âm Hán-Việt. Cần đối chiếu thêm các bản 1871/1872 và từ điển chuyên môn trước khi xác lập dị đọc.",
+      "script": "nom",
+      "source_ids": [
+        "wikisource-kinh-tu-duc-1870-cc-by-sa"
       ]
     }
   ],
