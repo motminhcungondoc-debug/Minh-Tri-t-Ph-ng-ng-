@@ -465,4 +465,4 @@ h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
 
 .mt-sidebar-bottom .mt-sidebar-live{background:#e9efe9;color:#203f31;border-color:#c9b78e;font-weight:800}
 
-@media(max-width:900px){html{overflow-x:hidden;max-width:100%}body{max-width:100%}}
+@media(max-width:900px){html{overflow-x:hidden;max-width:100%}body{max-width:100%}.mt-sidebar{display:none;transform:none}.mt-sidebar.open{display:flex;transform:none}}
