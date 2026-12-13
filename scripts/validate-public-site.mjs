@@ -207,7 +207,7 @@ assert.doesNotMatch(research, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|module-p
 assert.ok(thoMai.includes('R.1816') && thoMai.includes('1897') && thoMai.includes('66 trang'));
 assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.includes('Dịch sát') && thoMai.includes('Nghiệm thu chuyên môn'));
 assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng'));
-assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.gov.vn'));
+assert.ok(thoMai.includes('Thư viện Quốc gia Việt Nam') && thoMai.includes('Viện Nghiên cứu Hán Nôm') && thoMai.includes('TNVNPF-121') && !thoMai.includes('hannom.nlv.gov.vn') && !thoMai.includes('hannom.vass.gov.vn'), 'Thọ Mai bibliography must retain source names and identifiers without external URLs');
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 assert.ok(researchCenter.includes('Phương pháp nghiên cứu hiện đại cho toàn bộ Minh Triết') && researchCenter.includes('Chuẩn nội dung Livestream') && researchCenter.includes('Cổng nghiệm thu chung'), 'shared research standard must cover modern context, livestream and acceptance gates');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
