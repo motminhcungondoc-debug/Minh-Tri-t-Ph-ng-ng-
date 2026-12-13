@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
-$RepoRoot = (& git rev-parse --show-toplevel 2>$null).Trim()
-if (-not $RepoRoot) { throw 'Open PowerShell in the Minh Triết repository folder and run this script again.' }
+$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..\\..')).Path
+if (-not (Test-Path (Join-Path $RepoRoot '.git'))) { throw 'The installer must remain inside a Git clone of Minh Triết.' }
 Set-Location $RepoRoot
 
 $Node = Get-Command node -ErrorAction SilentlyContinue
