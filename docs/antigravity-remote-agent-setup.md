@@ -16,8 +16,8 @@ Set project permissions to Request Review first. Restrict file writes to researc
 ## Free-plan limits
 - Antigravity Individual is $0/month and includes a baseline quota refreshed weekly. It is not unlimited. Do not buy credits, upgrade or enable billing.
 - Remote Agents run in Google's cloud environment and can continue after the browser tab is closed.
-- Use the virtual workstreams in GEMINI.md; they are not seven human employees.
+- Use the virtual workstreams in GEMINI.md; they are not seven human employees. Remote Agent CLI sessions currently do not support @-subagent messaging; if the App does not expose parallel background agents for this workspace, process roles sequentially.
 - If the quota is exhausted, wait for the reset. No paid fallback is permitted.
 
 ## Optional local CLI fallback
-Official Windows CLI installer: `irm https://antigravity.google/cli/install.ps1 | iex`. It requires supported Windows 10 64-bit / Windows 11, a one-time Google sign-in and a powered-on, online computer. Run `agy -p` in headless mode. If the laptop is 32-bit or unavailable, use cloud Remote Agents instead.
+Official Windows CLI installer: `irm https://antigravity.google/cli/install.ps1 | iex`. It requires supported Windows 10 64-bit / Windows 11, a one-time Google sign-in and a powered-on, online computer. Run `agy -p` in headless mode. For unattended public research, configure `read_url(*)` in `~/.gemini/antigravity-cli/settings.json` and use `agentMode: accept-edits`; preserve any existing settings by backing up and merging rather than overwriting them. Deny agent commands for `git push`, `git merge`, destructive deletion, and writes to `.git`, `.github`, `.env` and private/customer-data folders. The wrapper itself performs the feature-branch push and Draft PR after validating paths. If the laptop is 32-bit or unavailable, use cloud Remote Agents instead.
