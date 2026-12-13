@@ -47,7 +47,7 @@ const services=[
 $('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Tư liệu nền:</b> ${r.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a>`).join(' · ')}</div></article>`).join('');
 $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><div class="service-price">${s[2]}</div><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
 $('#year').textContent=new Date().getFullYear();
-const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;modal.hidden=false}function hideModal(){modal.hidden=true;resetReportModal()}
+const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;$('#modalPay').hidden=false;modal.hidden=false}function hideModal(){modal.hidden=true;resetReportModal()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-locked]');if(b)showModal(b.dataset.locked);const t=e.target.closest('[data-toast]');if(t)toast(t.dataset.toast)});
 $('#closeModal').onclick=hideModal;$('#modalClose2').onclick=hideModal;$('#modalPay').onclick=hideModal;const menuButton=$('#menuBtn'),sideMenu=$('#mtSidebar');
 const menuBackdrop=document.createElement('button');menuBackdrop.type='button';menuBackdrop.className='mt-menu-backdrop';menuBackdrop.hidden=true;menuBackdrop.setAttribute('aria-label','Đóng danh mục');document.body.append(menuBackdrop);
@@ -59,6 +59,32 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')setMobileMenu(false)
 window.addEventListener('resize',()=>{if(!matchMedia('(max-width:900px)').matches)setMobileMenu(false)});
 
 function toast(s){const el=$('#toast');el.textContent=s;el.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
+let deferredInstallPrompt=null;
+const installAppButton=$('#installAppBtn');
+window.addEventListener('beforeinstallprompt',event=>{
+ event.preventDefault();
+ deferredInstallPrompt=event;
+ installAppButton?.classList.add('is-install-ready');
+});
+installAppButton?.addEventListener('click',async()=>{
+ if(deferredInstallPrompt){
+  deferredInstallPrompt.prompt();
+  const choice=await deferredInstallPrompt.userChoice;
+  toast(choice?.outcome==='accepted'?'Đã bắt đầu cài ứng dụng Minh Triết.':'Cậu có thể cài ứng dụng sau từ menu trình duyệt.');
+  deferredInstallPrompt=null;
+  return;
+ }
+ if(window.matchMedia('(display-mode: standalone)').matches){toast('Minh Triết đã được cài trên thiết bị này.');return;}
+ showModal('Cài ứng dụng Minh Triết');
+ $('#modalText').textContent='Android: mở menu ⋮ của Chrome rồi chọn “Cài đặt ứng dụng” hoặc “Thêm vào màn hình chính”. iPhone/iPad: mở nút Chia sẻ rồi chọn “Thêm vào màn hình chính”. Ứng dụng chạy như một app riêng, không cần Google Play hoặc App Store.';
+ $('#modalPay').hidden=true;
+});
+window.addEventListener('appinstalled',()=>{
+ deferredInstallPrompt=null;
+ installAppButton?.classList.remove('is-install-ready');
+ toast('Đã cài ứng dụng Minh Triết.');
+});
+
 
 
 const moduleState={domains:[],selected:new Set()};
@@ -164,6 +190,30 @@ function connectFreeAI(provider){
  try{navigator.clipboard?.writeText(packet).then(()=>toast('Đã sao chép bộ chỉ dẫn và lĩnh vực đang chọn. Hãy tự dán vào trợ lý AI.')).catch(()=>toast('Không thể tự sao chép; dùng nút Sao chép bộ chỉ dẫn.'));}catch{}
  window.open(urls[provider]||urls.gemini,'_blank','noopener');
 }
+function renderDrawerDirectory(){
+ const host=$('#mtDirectoryTree'),count=$('#mtDirectoryCount');
+ if(!host)return;
+ const domains=moduleState.domains||[];
+ if(count)count.textContent=domains.length+' lĩnh vực';
+ if(!domains.length){host.innerHTML='<p class="mt-directory-loading">Chưa nạp được danh mục. Hãy thử tải lại trang.</p>';return;}
+ host.innerHTML=groupOrder.map(group=>{
+  const rows=domains.filter(d=>d.group===group);
+  if(!rows.length)return '';
+  const label=rows[0].group_label||group;
+  return '<details class="mt-directory-group"><summary><span>'+esc(label)+'</span><small>'+rows.length+' lĩnh vực</small></summary><div class="mt-directory-group-body">'+rows.map(d=>{
+   const topics=Array.isArray(d.subdomains)?d.subdomains:[];
+   return '<details class="mt-directory-domain"><summary><span>'+esc(d.name)+'</span><small>'+topics.length+' mục</small></summary><div class="mt-directory-topics"><button type="button" data-menu-topic="'+esc(d.name)+'">Tổng quan lĩnh vực</button>'+topics.map(topic=>'<button type="button" data-menu-topic="'+esc(topic)+'">'+esc(topic)+'</button>').join('')+'</div></details>';
+  }).join('')+'</div></details>';
+ }).join('');
+}
+document.addEventListener('click',event=>{
+ const topicButton=event.target.closest('[data-menu-topic]');
+ if(!topicButton)return;
+ const target=new URL('./',location.href);
+ target.searchParams.set('space','modules-space');
+ target.searchParams.set('topic',topicButton.dataset.menuTopic||'');
+ location.assign(target.href);
+});
 async function loadKnowledgeLibrary(){
  const catalogUrl='../data/catalog/knowledge-domains.json',sourceUrl='../data/catalog/source-register.json';
  const count=$('#moduleCount'),sourceList=$('#sourceList');
@@ -186,6 +236,7 @@ async function loadKnowledgeLibrary(){
   const catalog=await catalogResponse.json(),sourceData=await sourceResponse.json();
   moduleState.domains=Array.isArray(catalog.domains)?catalog.domains:[];
   renderKnowledgeModules();
+  renderDrawerDirectory();
   const sources=Array.isArray(sourceData.sources)?sourceData.sources:[];
   const rightsUrlByStatus={
    public_domain_work_cc_by_sa_transcription:'https://creativecommons.org/licenses/by-sa/4.0/',
@@ -214,6 +265,8 @@ async function loadKnowledgeLibrary(){
 renderReportSessions();
 $('#moduleSearch')?.addEventListener('input',renderKnowledgeModules);
 $('#moduleGroupFilter')?.addEventListener('change',renderKnowledgeModules);
+const requestedTopic=new URLSearchParams(location.search).get('topic');
+if(requestedTopic&&$('#moduleSearch'))$('#moduleSearch').value=requestedTopic;
 document.addEventListener('click',async e=>{
  const moduleButton=e.target.closest('[data-select-module]');
  if(moduleButton){const id=moduleButton.dataset.selectModule;moduleState.selected.has(id)?moduleState.selected.delete(id):moduleState.selected.add(id);renderKnowledgeModules();}

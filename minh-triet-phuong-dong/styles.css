@@ -440,3 +440,25 @@ html{font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothin
 body,button,input,select,textarea{font-family:var(--mt-font-ui)!important}
 h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
 .han,.han-calligraphy,.glyph,.characters,.seal,.symbol,.han-nom,.han-nom-text,.han-text,.nom-text{font-family:var(--mt-font-han)!important}
+
+/* Founder-approved expandable directory and PWA install action */
+.mt-directory{margin:10px 0 14px;border:1px solid #d8cfbd;background:#fbf8f0}
+.mt-directory>summary,.mt-directory-group>summary,.mt-directory-domain>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none}
+.mt-directory>summary{padding:12px 13px;color:#26372f;font-weight:800;font-size:12px}
+.mt-directory summary::-webkit-details-marker{display:none}
+.mt-directory summary:after{content:'＋';font-size:16px;color:#987744}
+.mt-directory details[open]>summary:after{content:'−'}
+#mtDirectoryCount,.mt-directory summary small{font-size:10px;font-weight:700;color:#7b694b;white-space:nowrap}
+#mtDirectoryTree{padding:0 9px 10px;max-height:54vh;overflow:auto;overscroll-behavior:contain}
+.mt-directory-group{border-top:1px solid #e6dfd2}
+.mt-directory-group>summary{padding:10px 5px;font-size:11px;font-weight:800;color:#385342}
+.mt-directory-group-body{padding:0 0 7px 8px}
+.mt-directory-domain{border-left:2px solid #d8c59e;margin:2px 0 5px;padding-left:8px}
+.mt-directory-domain>summary{padding:7px 5px;font-size:11px;color:#3f4b42}
+.mt-directory-topics{display:flex;flex-wrap:wrap;gap:5px;padding:2px 4px 8px}
+.mt-directory-topics button{border:1px solid #e1d7c5;background:#fffdf8;color:#536254;border-radius:3px;padding:5px 7px;font-family:inherit;font-size:10px;line-height:1.35;cursor:pointer;text-align:left}
+.mt-directory-topics button:active{background:#e8eee5}
+.mt-directory-loading{font-size:11px;color:#746b5d;padding:8px}
+.mt-install-app{display:flex;width:100%;justify-content:center;align-items:center;min-height:42px;margin:0 0 10px;padding:9px 12px;border:1px solid #bca77f;background:#203f31;color:#fff7e8;font-family:inherit;font-size:11px;font-weight:700;cursor:pointer}
+.mt-install-app.is-install-ready{background:#8a6730;border-color:#8a6730}
+@media(max-width:900px){#mtDirectoryTree{max-height:calc(100dvh - 260px)}.mt-directory-topics button{min-height:34px;font-size:11px}}

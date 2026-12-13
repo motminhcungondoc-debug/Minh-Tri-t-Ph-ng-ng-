@@ -732,3 +732,10 @@ h1,h2,h3,h4,h5,h6{font-family:var(--mt-font-display)!important}
 @media(prefers-reduced-motion:no-preference){#app>section:not([hidden]){animation:mt-space-enter .18s ease-out}}
 @keyframes mt-space-enter{from{opacity:.78;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){#app>section{animation:none!important}}
+
+/* Keep the fixed page-flip dock from blocking buttons underneath it. */
+@media(max-width:900px){
+ .mt-mobile-dock{pointer-events:none}
+ .mt-mobile-dock-arrow{pointer-events:auto}
+ .mt-mobile-dock-current{pointer-events:none}
+}

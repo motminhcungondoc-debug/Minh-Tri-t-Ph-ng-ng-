@@ -16,6 +16,7 @@ on:
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
       - 'scripts/validate-so-workshop.mjs'
+      - 'scripts/test-main-app-navigation.mjs'
       - '.github/workflows/public-site-build.yml'
   push:
     branches:
@@ -54,3 +55,5 @@ jobs:
         run: node scripts/build-public-site.mjs
       - name: Verify public output and privacy boundary
         run: node scripts/validate-public-site.mjs
+      - name: Verify mobile directory, install path and separate research workspaces
+        run: node scripts/test-main-app-navigation.mjs
