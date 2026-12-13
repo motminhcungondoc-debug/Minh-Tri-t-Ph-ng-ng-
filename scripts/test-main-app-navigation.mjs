@@ -17,6 +17,11 @@ const manifest=JSON.parse(await read('dist-public/minh-triet-phuong-dong/manifes
 const domains=JSON.parse(await read('dist-public/data/catalog/knowledge-domains.json'));
 const uyNghi=await read('dist-public/research/uy-nghi-thien-mon.html');
 const pinyin=await read('dist-public/research/tu-dien-han-ngu-pinyin.html');
+const hanViet=await read('dist-public/research/tu-dien-han-viet.html');
+const hanVietData=JSON.parse(await read('dist-public/research/data/han-viet-core.json'));
+const pinyinData=JSON.parse(await read('dist-public/research/data/han-ngu-pinyin-dictionary.json'));
+const nomData=JSON.parse(await read('dist-public/research/data/nom-dictionary.json'));
+const dictionaryCatalog=JSON.parse(await read('dist-public/data/catalog/han-dictionaries.json'));
 const thienMon=await read('dist-public/research/thien-mon.html');
 const khoaNghi=await read('dist-public/research/khoa-nghi.html');
 const soSach=await read('dist-public/research/so-sach.html');
@@ -40,7 +45,14 @@ assert.equal(domains.domains.length,27,'The drawer must be backed by the canonic
 assert.ok(domains.domains.every(d=>d.name && Array.isArray(d.subdomains)),'Every domain must expose its subtopic list.');
 assert.ok(uyNghi.includes('Thích Minh Tiến') && uyNghi.includes('Thích Thanh Tiến'),'The uncertain author candidates must remain explicit pending verification.');
 assert.ok(uyNghi.includes('chưa có ảnh bìa') && uyNghi.includes('chưa trích nguyên văn'),'The unverified edition must not be falsely attributed or quoted.');
-assert.ok(pinyin.includes('Pinyin Quan thoại') && pinyin.includes('han-dictionary.json'),'The Mandarin/Pinyin dictionary must remain a separate view.');
+assert.ok(pinyin.includes('Pinyin Quan thoại') && pinyin.includes('han-ngu-pinyin-dictionary.json') && !pinyin.includes('e.han_viet'),'The Mandarin/Pinyin dictionary must load its separate Pinyin-only dataset.');
+assert.ok(hanViet.includes('han-viet-core.json') && !hanViet.includes('e.pinyin'),'The Hán-Việt dictionary must load its separate Hán-Việt-only dataset.');
+assert.equal(hanVietData.entries.length,1012,'The separate Hán-Việt core dataset must contain 1,012 sourced character records.');
+assert.equal(pinyinData.entries.length,1012,'The separate Pinyin core dataset must contain 1,012 sourced character records.');
+assert.equal(nomData.entries.length,66,'The separate Hán Nôm starter corpus must contain 66 attested records.');
+assert.ok(hanVietData.entries.every(e=>Array.isArray(e.han_viet)&&!('pinyin' in e)),'Hán-Việt dataset must not include Pinyin fields.');
+assert.ok(pinyinData.entries.every(e=>Array.isArray(e.pinyin)&&!('han_viet' in e)),'Pinyin dataset must not include Hán-Việt fields.');
+assert.ok(dictionaryCatalog.collections.some(c=>c.id==='HAN-VIET-LOOKUP')&&dictionaryCatalog.collections.some(c=>c.id==='HAN-NGU-PINYIN-LOOKUP')&&dictionaryCatalog.collections.some(c=>c.id==='HAN-NOM-LOOKUP'),'Dictionary catalogue must keep Hán-Việt, Hán ngữ/Pinyin and Hán Nôm as separate collections.');
 assert.ok(khoaNghi.includes('Thủy Lục chư khoa') && khoaNghi.includes('Pháp Sự Khoa Nghi') && khoaNghi.includes('Tạp Tiếu chư khoa'),'Khoa nghi must have its own dedicated research dossier.');
 assert.ok(soSach.includes('Sớ, Điệp, Trạng') && soSach.includes('23 đầu sớ') && soSach.includes('Tấu Sớ Cúng Văn'),'Sớ books and ritual documents must have a separate research dossier.');
 assert.ok(khoaNghi.includes('/research/so-sach.html') && soSach.includes('/research/khoa-nghi.html'),'The two research workspaces must cross-link without merging their content.');
