@@ -84,3 +84,20 @@ Each volume must have its own witness/page record and rights review. Do not pres
 - National Library q.01 / q.02 / q.04 catalogue records: https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom
 - Cúng Phật khoa digital witness record: https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/vnpf-sat/item/1526
 - National Library Các khoa cúng văn record: https://hannom.vass.gov.vn/
+
+
+## 7. VNPF terms-of-use — mandatory restriction
+- Official terms page (internal reference): https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn
+- The terms state that resources on the VNPF website belong to the Foundation; personal/internal non-commercial use and downloads are encouraged, with source citation and preservation of the original resource URL. Other uses — including copying, modification, republication, transmission, distribution, licensing, sale or publication for commercial purposes — require prior written approval.
+- For Minh Triết, this means: do not mirror VNPF page images in the public site, do not bulk-download them into a distributable scan collection, and do not publish OCR/transcription derivatives from those scans for commercial use unless written permission is obtained for the specific resources. Keep the existing witness metadata and private source register only.
+- Contact route shown by VNPF terms: info@nomfoundation.org. No permission request has been sent.
+- This restriction is distinct from the copyright status of the underlying 1894 work: an old/public-domain text does not automatically make the modern scan, database presentation, OCR layer or digital edition freely reusable.
+
+## 8. Hán-Nôm OCR dataset candidate — annotations and page images have separate rights
+- Dataset: Aerbote88/nom-ocr-data on Hugging Face; internal evaluation candidate only.
+- The dataset card describes high-resolution historical Hán-Nôm pages with per-character bounding boxes and corrected labels, OCR candidates, reading-order column polygons, and per-character uncertainty/IDS/labeler notes.
+- The dataset card says the annotations are CC BY 4.0. Most page images are reproductions from the Hán-Nôm Sino-Vietnamese Digital Collection at Columbia University Libraries, redistributed with permission as part of Digitizing Vietnam; a small number of pages come from other public sources.
+- Attribution requirements listed by the dataset: originating holding institution per document; VNPF as original digitizer; Columbia University Libraries as current digital steward; and the dataset for OCR annotations.
+- Rights gate: CC BY 4.0 applies to the annotations, not automatically to every underlying scan image. Preserve per-image source and permission evidence; do not republish the dataset images until their specific terms are checked.
+- Potential use: build an internal benchmark for column segmentation, reading order, per-character alignment and OCR/HTR confidence; do not label this as Minh Triết's own scan collection.
+- Internal reference: https://huggingface.co/datasets/Aerbote88/nom-ocr-data
