@@ -244,7 +244,7 @@ try {
       await livePage.locator('#streamUrl').fill('https://www.youtube.com/watch?v=abcdefghijk');
       await livePage.locator('#loadPreview').click();
       assert.ok((await livePage.locator('#previewArea iframe').getAttribute('src')).includes('youtube-nocookie.com/embed/'));
-      await livePage.locator('#preflight input').check();
+      for (let i = 0; i < 9; i++) await livePage.locator('#preflight input').nth(i).check();
       await livePage.locator('#markReady').click();
       assert.ok((await livePage.locator('#liveState').innerText()).includes('SẴN SÀNG'));
       assert.deepEqual(liveErrors, [], `Live Studio JavaScript errors at ${width}px: ${liveErrors.join('; ')}`);
