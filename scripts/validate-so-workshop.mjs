@@ -99,6 +99,6 @@ assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cu
 assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
 
 assert.match(html, /Khoa Cúng Phương Tiện có 52 cuốn/, 'Cao Linh 52-book Khoa Cung collection must be discoverable');
-assert.ok(!/<a\\b[^>]*href=["']https?:\\/\\//i.test(html), 'Public ritual library must not expose third-party outbound links');
+assert.ok(!html.includes('href="https://') && !html.includes("href='https://"), 'Public ritual library must not expose third-party outbound links');
 assert.match(html, /Xem video Chùa Cao Linh/, 'Cao Linh video reference must remain as local text without an outbound link');
 assert.match(html, /Thủy Lục chư khoa/, 'Thủy Lục research title must remain discoverable inside Minh Triết');
