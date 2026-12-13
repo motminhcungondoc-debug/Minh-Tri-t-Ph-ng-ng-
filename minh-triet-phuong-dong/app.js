@@ -5,27 +5,27 @@ const rituals=[
   {name:'Độ linh và phá ngục',items:['Tiếp linh khoa','Triệu linh khoa','Phá ngục khoa','Giải uế khoa','Giải kết khoa','Mộc dục khoa']},
   {name:'Cúng dường và thí thực',items:['Thập cúng khoa','Chúc thực khoa','Mông Sơn thí thực khoa','Du Già thí thực khoa','Thăng bảo đài khoa','Tịnh trù khoa']},
   {name:'Hoàn mãn',items:['Tạ quá khoa','Mãn tán tạ khóa nghi','Tiễn linh khoa']}
- ],sources:[['Viện Nghiên cứu Hán Nôm · mục 3638','https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=8352'],['Hồ sơ biên khảo và bản chứng R.1371/R.1373','https://hannom.nlv.gov.vn/']]},
+ ],sources:[['Viện Nghiên cứu Hán Nôm · mục 3638',''],['Hồ sơ biên khảo và bản chứng R.1371/R.1373','']]},
  {title:'Tạp Tiếu chư khoa 雜醮諸科',level:'NGHI LỄ ĐẠO GIÁO/DÂN GIAN · CẦN ĐỐI CHIẾU TRUYỀN BẢN',desc:'Các đầu mục được lưu từ đề cương nghiên cứu; chưa đối chiếu đủ bản Liễu Chàng, Yên Viên và Xuân Lôi. Không dùng như mục lục chính thức hoặc hướng dẫn hành lễ cho một hệ phái.',groups:[
   {name:'Thiên đình và tinh tú',items:['Thỉnh Phật giản khoa','Lễ Thiên đế giáng sinh khoa','Lễ Thiên thì khoa','Kỳ thiên khoa','Nhương tinh khoa','Nam Tào Bắc Đẩu khoa','Dự cáo nghi khoa']},
   {name:'Bản cảnh và gia tiên',items:['Đương niên đương cảnh khoa','Nghênh triệu Thành hoàng khoa','Sám tạ Thành hoàng khoa','Lễ sám Tiên sư khoa','Lễ sám Thổ công khoa','Tạ phần mộ khoa','Đền hoàn long mạch khoa']},
   {name:'Cầu an, giải hạn và bản mệnh',items:['Lễ giải vô thường khoa','Thỉnh Phật Quan Âm cứu bệnh khoa','Di cung hoán số khoa','An bản mệnh khoa','Lễ Tam phủ thục mệnh / đối khám khoa','Trả nợ Tào Quan khoa','Lễ giải oan thưởng mệnh','Lễ bảo đồng bảo thai khoa','Thỉnh Phật trừ ôn nghi']},
   {name:'Tứ phủ và Trần triều',items:['Cúng Tứ phủ tiến căn trình đồng khoa','Cúng Thánh Mẫu khoa','Cúng Trần Triều khoa','Cúng Sơn Trang khoa','Khao luyện Sơn Trang Ngũ Hổ']}
- ],sources:[['Thư mục Hán Nôm · cần tra cứu từng bản','https://hannom.vass.gov.vn/']]},
+ ],sources:[['Thư mục Hán Nôm · cần tra cứu từng bản','']]},
  {title:'Thiền môn nhật khóa và tang chế 禪門日課',level:'PHẬT GIÁO VIỆT NAM · PHÂN HỆ THEO CHÙA/HỆ PHÁI',desc:'Hiện chỉ truy hồi được 11 đầu mục cụ thể; 7 vị trí còn thiếu được giữ mở, không tự đặt tên. Thứ tự, bài tụng và cách hành trì thay đổi theo tự viện, tông phái và ấn bản.',groups:[
   {name:'Nhật khóa',items:['Công phu khuya','Lăng Nghiêm','Thập Chú','Công phu chiều','Di Đà','Mông Sơn','Cúng Ngọ','Quá đường','Sám hối Hồng Danh']},
   {name:'Tang chế và tưởng niệm',items:['Nhập quan','Thành phục','Triệu linh','Chúc thực','Cúng thất thất (49 ngày)','Bách nhật (100 ngày)','Tiểu tường','Đại tường','Nghi thức liên quan trùng tang']}
- ],sources:[['諸經日誦集要 · bản tra cứu văn bản','https://www.dazangjing.org/read/zh-hant/JB044_001.html'],['Chương IV · Các nghi thức khóa lễ, Chùa Điều Ngự','https://dieungu.org/p13279a32285/2/chuong-iv-cac-nghi-thuc-khoa-le']]},
+ ],sources:[['諸經日誦集要 · bản tra cứu văn bản',''],['Chương IV · Các nghi thức khóa lễ, Chùa Điều Ngự','']]},
  {title:'Pháp Sự Khoa Nghi 法事科儀',level:'PHẬT GIÁO · TƯ LIỆU ẤN HÀNH VÀ SOẠN DỊCH',desc:'Đối chiếu mục lục Pháp Sự Khoa Nghi ba tập và ấn bản được ghi nhận năm 2002. Thông tin tác giả/soạn dịch có khác biệt giữa các trang giới thiệu trực tuyến; phải kiểm tra trang tên sách và lời nói đầu bản gốc trước khi chốt thư mục.',groups:[
   {name:'Tập I · Lễ tiết và ngày vía',items:['Nghi cúng lễ Giao Thừa','Nghi cúng lễ Niết Bàn','Nghi cúng vía Đức Quan Âm','Nghi cúng lễ Phật Đản','Nghi cúng vía Phật A Di Đà','Nghi cúng lễ Phật Thành Đạo','Bài tụng lễ Khánh Đản','Bài tụng lễ Phật xuất gia','Bài tụng lễ Phật Thành Đạo','Bài tụng lễ Phật Niết Bàn','Kinh Vu Lan Bồn','Bài tụng lễ Thánh Đán Bồ-tát Địa Tạng']},
   {name:'Tập II · Nghi giáo phẩm',items:['Nghi Thiết linh sàng','Nghi Thành phục','Nghi Rước linh mô yết Phật','Nghi Triều tổ','Nghi Di Kim quan','Nghi Nhập tháp','Nghi Thượng chân dung','Nghi Thiết linh sàng (Ni)','Nghi Thành phục (Ni)']},
   {name:'Tập III · Phật tử tại gia',items:['Nghi Thiết linh sàng / Nghi Cúng Linh','Nghi Thành phục','Nghi Triều tổ','Nghi Rước linh mô lễ Phật','Nghi Phát dẫn','Nghi Hạ huyệt','Trà tỳ – hỏa táng','Nghi Phản khốc','Các lời thỉnh']},
   {name:'Văn sớ, thiếp và điệp lễ cầu siêu',items:['Sớ cúng Phật lễ Vu Lan','Thiếp thỉnh linh lễ Vu Lan','Điệp cấp linh lễ Vu Lan','Sớ cúng Phật kỳ siêu','Thiếp thỉnh linh tuần thất','Điệp cất linh tuần thất','Thiếp thỉnh linh trong lễ cải táng','Văn sớ cúng Phật lễ cải táng (3 bản)','Thiếp an linh sau cải táng','Văn sớ cầu an','Thiếp thỉnh Tiên linh','Điệp cấp Tiên linh']}
- ],sources:[['Quang Đức · Pháp Sự Khoa Nghi','https://quangduc.com/p1245a1746/2/phap-su-khoa-nghi'],['Quang Đức · Tập II','https://quangduc.com/a1804/tap-ii'],['Quang Đức · Tập III','https://quangduc.com/a1854/tap-iii']]},
+ ],sources:[['Quang Đức · Pháp Sự Khoa Nghi',''],['Quang Đức · Tập II',''],['Quang Đức · Tập III','']]},
  {title:'Nghi thức và văn bản liên quan khác',level:'DANH MỤC MỞ · KHÔNG TỰ GÁN TRUYỀN THỐNG',desc:'Các đầu mối thư mục khác được giữ riêng; chỉ đưa toàn văn vào sau khi định danh bản chứng và quyền sử dụng.',groups:[
   {name:'Kinh nhật tụng và nghi thức sám lễ',items:['諸經日誦集要 · Chư Kinh Nhật Tụng Tập Yếu','集諸經禮懺儀 · Tập Chư Kinh Lễ Sám Nghi','Nghi lễ tụng niệm tại gia','Nghi thức hồi hướng và phục nguyện']},
   {name:'Các bộ cần xác minh thêm',items:['Tạp Tiếu Công Văn Yếu Tập 雜醮公文要集','Thiền Môn Nhật Tụng 禪門日誦','Sát Thổ Tổng Hợp Chư Khoa','Văn bản Tứ Phủ theo từng bản hội/vùng miền','Văn bản Trần Triều theo từng truyền bản']}
- ],sources:[['集諸經禮懺儀 · CBETA hiệu khám','https://www.dazangjing.org/read/zh-hant/T1982_001.html'],['Thư mục Hán Nôm · đầu mối lưu trữ','https://hannom.vass.gov.vn/']]}
+ ],sources:[['集諸經禮懺儀 · CBETA hiệu khám',''],['Thư mục Hán Nôm · đầu mối lưu trữ','']]}
 ];
 const services=[
  ['Tử Vi','Luận giải theo hệ phái và bộ quy tắc được công khai; không định mệnh hóa.','500.000–2.500.000đ'],
@@ -44,7 +44,7 @@ const services=[
 
 
 // #modules is rendered from the canonical knowledge-domains.json registry below; no stale global `modules` collection.
-$('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Tư liệu nền:</b> ${r.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a>`).join(' · ')}</div></article>`).join('');
+$('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Tư liệu nền:</b> ${r.sources.map(s=>s[0]).join(' · ')}</div></article>`).join('');
 $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><div class="service-price">${s[2]}</div><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
 $('#year').textContent=new Date().getFullYear();
 const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;$('#modalPay').hidden=false;modal.hidden=false}function hideModal(){modal.hidden=true;resetReportModal()}
@@ -184,11 +184,9 @@ function buildAIPacket(){
 LĨNH VỰC ĐANG CHỌN: ${selectedDomains}
 Chờ người dùng chủ động dán câu hỏi hoặc tài liệu được phép xử lý; nêu nguồn và mức độ chắc chắn.`;
 }
-function connectFreeAI(provider){
- const urls={gemini:'https://gemini.google.com/app',chatgpt:'https://chatgpt.com/',copilot:'https://copilot.microsoft.com/'};
+function connectFreeAI(){
  const packet=buildAIPacket();
- try{navigator.clipboard?.writeText(packet).then(()=>toast('Đã sao chép bộ chỉ dẫn và lĩnh vực đang chọn. Hãy tự dán vào trợ lý AI.')).catch(()=>toast('Không thể tự sao chép; dùng nút Sao chép bộ chỉ dẫn.'));}catch{}
- window.open(urls[provider]||urls.gemini,'_blank','noopener');
+ try{navigator.clipboard?.writeText(packet).then(()=>toast('Đã sao chép bộ chỉ dẫn và lĩnh vực đang chọn. Văn bản không được gửi tới website khác.')).catch(()=>toast('Không thể tự sao chép; dùng nút Sao chép bộ chỉ dẫn.'));}catch{}
 }
 function renderDrawerDirectory(){
  const host=$('#mtDirectoryTree'),count=$('#mtDirectoryCount');
@@ -267,12 +265,12 @@ document.addEventListener('click',async e=>{
  const deleteReport=e.target.closest('[data-delete-report]');if(deleteReport){const rows=loadReportSessions().filter(x=>x.id!==deleteReport.dataset.deleteReport);storeReportSessions(rows);renderReportSessions();toast('Đã xóa hồ sơ cục bộ trên thiết bị này.');}
  const exportReport=e.target.closest('[data-export-report]');if(exportReport){const item=loadReportSessions().find(x=>x.id===exportReport.dataset.exportReport);if(item)downloadReportSession(item);}
  const exportTemplate=e.target.closest('[data-export-report-template]');if(exportTemplate){const item=loadReportSessions().find(x=>x.id===exportTemplate.dataset.exportReportTemplate);if(item)downloadReportTemplate(item);}
- const sendReportZalo=e.target.closest('[data-send-report-zalo]');if(sendReportZalo){const item=loadReportSessions().find(x=>x.id===sendReportZalo.dataset.sendReportZalo);if(item){const contactUrl=$('.top-zalo')?.href;if(contactUrl)window.open(contactUrl,'_blank','noopener');try{await navigator.clipboard.writeText(reportRequestText(item));toast('Đã mở Zalo và sao chép yêu cầu. Cậu tự kiểm tra nội dung rồi gửi.');}catch{toast('Đã mở Zalo; hãy xuất JSON hoặc sao chép nội dung từ hồ sơ.');}}}
+ const sendReportZalo=e.target.closest('[data-send-report-zalo]');if(sendReportZalo){const item=loadReportSessions().find(x=>x.id===sendReportZalo.dataset.sendReportZalo);if(item){try{await navigator.clipboard.writeText(reportRequestText(item));toast('Đã sao chép yêu cầu báo cáo. Không mở website bên ngoài.');}catch{toast('Không thể sao chép; hãy xuất JSON từ hồ sơ.');}}}
  const copyReport=e.target.closest('[data-copy-report]');if(copyReport){const item=loadReportSessions().find(x=>x.id===copyReport.dataset.copyReport);if(item){try{await navigator.clipboard.writeText(reportRequestText(item));toast('Đã sao chép yêu cầu báo cáo.');}catch{toast('Không thể sao chép trên trình duyệt này. Hãy xuất JSON.');}}}
  const refreshReports=e.target.closest('[data-refresh-report-sessions]');if(refreshReports)renderReportSessions();
  const provider=e.target.closest('[data-ai-provider]');if(provider)connectFreeAI(provider.dataset.aiProvider);
  const copyAI=e.target.closest('[data-copy-ai-packet]');if(copyAI){const packet=buildAIPacket();try{await navigator.clipboard.writeText(packet);toast('Đã sao chép bộ chỉ dẫn, quy tắc nguồn và lĩnh vực đang chọn.');}catch{toast('Trình duyệt chưa cấp quyền sao chép.');}}
- const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}const contactUrl=$('.top-zalo')?.href;if(contactUrl)window.open(contactUrl,'_blank','noopener');try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu. Dán nội dung vào cuộc trò chuyện Zalo.');}catch{toast('Đã mở Zalo. Trình duyệt chưa cấp quyền sao chép; cậu có thể tự ghi lĩnh vực đã chọn.');}}
+ const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu nghiên cứu. Không gửi dữ liệu ra ngoài.');}catch{toast('Không thể sao chép trên trình duyệt này.');}}
  const clear=e.target.closest('[data-clear-module-selection]');if(clear){moduleState.selected.clear();renderKnowledgeModules();}
 });
 loadKnowledgeLibrary();
@@ -379,15 +377,14 @@ setupCanChiCalculator();
  active?.setAttribute('aria-current','page');
 })();
 
-/* Inline quick translation: external machine translation, never presented as scholarly translation. */
+/* Inline translation stays local-only; the internal engine is not yet released. */
 document.querySelector('#quickTranslate')?.addEventListener('submit',event=>{
  event.preventDefault();
  const text=document.querySelector('#translateText')?.value.trim();
- const target=document.querySelector('#translateTarget')?.value||'en';
  if(!text){document.querySelector('#translateText')?.focus();return;}
- const url='https://translate.google.com/?sl=auto&tl='+encodeURIComponent(target)+'&text='+encodeURIComponent(text)+'&op=translate';
- window.open(url,'_blank','noopener,noreferrer');
+ toast('Bản dịch máy bên ngoài đã tắt. Công cụ dịch và phiên âm nội bộ đang được hoàn thiện; chưa tạo kết quả tự động.');
 });
+
 
 /* Left-column language shortcuts control the inline translation field. */
 document.querySelectorAll('[data-target-lang]').forEach(button=>{
