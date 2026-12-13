@@ -149,7 +149,7 @@ assert.ok(calligraphyPage.includes('data-style="xingshu"') && calligraphyPage.in
 assert.ok(hanNomData.sources[0].license.includes('CC BY-SA 4.0'),'Hán Nôm source license and attribution must be recorded');
 assert.ok(hanVietPage.includes('Từ điển Hán–Việt') && hanVietPage.includes('thieu-chuu-han-viet.tab'),'separate Hán-Việt dictionary must load the Thiều Chửu corpus');
 assert.ok(hanNomPage.includes('Từ điển Hán Nôm') && hanNomPage.includes('HanaMinA-ProjectSubset.woff2'),'separate Hán Nôm dictionary must use the bundled extended glyph font');
-assert.ok(calligraphyPage.includes('collectionapi.metmuseum.org') && calligraphyPage.includes('isPublicDomain'),'calligraphy gallery must check image rights at runtime');
+assert.ok(calligraphyPage.includes('calligraphy-collection.json') && calligraphyPage.includes('không gọi API ngoài') && calligraphyPage.includes('Chưa có ảnh mẫu được cấp quyền'),'calligraphy gallery must use local metadata and wait for rights-cleared images');
 for (const page of [hanVietPage, hanNomPage, calligraphyPage, taaoPage, biometricsPage, tuviPage, baziPage, fengshuiPage, phatSoPage, thanSoPage]) {
   assert.doesNotMatch(page, /<a[^>]*href="https?:/i, 'research articles must name sources without external hyperlinks');
 }
