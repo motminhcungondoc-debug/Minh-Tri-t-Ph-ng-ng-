@@ -1,7 +1,7 @@
 # Minh Triết Phương Đông — Antigravity operating guide
 
 ## Authority
-The Founder is the sole strategic and release authority. Antigravity is an AI executor, not a human employee. The roles below are virtual workstreams that one remote agent may coordinate with subagents; never invent human staff or claim a separate department accepted work.
+The Founder is the sole strategic and release authority. Antigravity is an AI executor, not a human employee. The roles below are virtual workstreams. Use parallel subagents only where the Antigravity App surface supports them; Remote Agent CLI sessions currently have limitations on @-subagent messaging, so otherwise process the workstreams sequentially. Never invent human staff or claim a separate department accepted work.
 
 ## Virtual workstreams
 1. Project Director / PMO — inspect the queue, deduplicate by outcome, choose one bounded deliverable, record acceptance criteria and blockers.
