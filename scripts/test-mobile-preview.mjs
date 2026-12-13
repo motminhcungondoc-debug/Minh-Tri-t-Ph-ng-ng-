@@ -240,6 +240,7 @@ try {
       await livePage.locator('#alias').fill('Khách thử nghiệm');
       await livePage.locator('#question').fill('Câu hỏi kiểm tra quyền riêng tư');
       await livePage.locator('#privateNotes').fill('GHI CHÚ NỘI BỘ KHÔNG ĐƯỢC HIỆN');
+      await livePage.locator('#dob').fill('1990-01-01');
       assert.ok((await livePage.locator('#publicQuestion').innerText()).includes('chưa đồng ý công khai'));
       await livePage.locator('#consent').check();
       assert.equal(await livePage.locator('#publicQuestion').innerText(), 'Câu hỏi kiểm tra quyền riêng tư');
@@ -253,6 +254,9 @@ try {
       await audience.close();
       await livePage.locator('#saveDraft').click();
       assert.ok(await livePage.evaluate(() => localStorage.getItem('mt-live-studio-v2')), 'Live Studio draft must save locally.');
+      const savedLiveDraft = await livePage.evaluate(() => JSON.parse(localStorage.getItem('mt-live-studio-v2')));
+      assert.equal(savedLiveDraft.privateNotes, undefined, 'Private notes must never enter local drafts.');
+      assert.equal(savedLiveDraft.dob, undefined, 'Birth dates must never enter local drafts.');
       await livePage.locator('#alias').fill('Thay đổi tạm');
       await livePage.locator('#loadDraft').click();
       assert.equal(await livePage.locator('#alias').inputValue(), 'Khách thử nghiệm');
@@ -260,6 +264,10 @@ try {
       await livePage.locator('#loadPreview').click();
       assert.ok((await livePage.locator('#previewArea iframe').getAttribute('src')).includes('youtube-nocookie.com/embed/'));
       for (let i = 0; i < 9; i++) await livePage.locator('#preflight input').nth(i).check();
+      await livePage.locator('#consent').uncheck();
+      await livePage.locator('#markReady').click();
+      assert.ok((await livePage.locator('#liveState').innerText()).includes('OFFLINE'), 'Public content must not be marked ready without consent.');
+      await livePage.locator('#consent').check();
       await livePage.locator('#markReady').click();
       assert.ok((await livePage.locator('#liveState').innerText()).includes('SẴN SÀNG'));
       assert.deepEqual(liveErrors, [], `Live Studio JavaScript errors at ${width}px: ${liveErrors.join('; ')}`);
