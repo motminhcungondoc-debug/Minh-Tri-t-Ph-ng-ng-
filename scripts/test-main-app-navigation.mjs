@@ -15,6 +15,11 @@ const uyNghi=await read('dist-public/research/uy-nghi-thien-mon.html');
 const pinyin=await read('dist-public/research/tu-dien-han-ngu-pinyin.html');
 const thienMon=await read('dist-public/research/thien-mon.html');
 const livestream=await read('dist-public/livestream/index.html');
+const geminiSettings=JSON.parse(await read('.gemini/settings.json'));
+const geminiGuide=await read('GEMINI.md');
+const agentRunner=await read('scripts/windows/Invoke-MinhTrietAgent.ps1');
+const taskInstaller=await read('scripts/windows/Install-MinhTrietAgentTasks.ps1');
+const agentIgnore=await read('.geminiignore');
 
 assert.ok(app.includes('id="menuBtn"') && app.includes('id="mtDirectoryTree"'),'Mobile hamburger and expandable directory must exist.');
 assert.ok(app.includes('id="installAppBtn"'),'PWA install action must be visible in the app drawer.');
