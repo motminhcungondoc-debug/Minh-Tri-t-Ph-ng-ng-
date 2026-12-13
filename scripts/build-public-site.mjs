@@ -57,10 +57,10 @@ let appIndex = await readFile(appIndexPath, 'utf8');
 appIndex = makeIndexable(appIndex);
 const contactPattern = /<div class="contact-card">[\s\S]*?<\/section>/i;
 if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish without a verified contact block.');
-if (!appIndex.includes('0988 559 9920') || !appIndex.includes('https://zalo.me/09885599920')) {
-  throw new Error('Public safety check: verified Zalo contact details are missing; refusing to publish an unverified contact link.');
+if (!appIndex.includes('0988 559 9920') || appIndex.includes('href="https://zalo.me/09885599920"')) {
+  throw new Error('Public safety check: verified contact number must remain visible while third-party outbound links stay disabled.');
 }
-// The project owner previously approved this exact public Zalo number and link. Preserve the source block.
+// Preserve the verified phone number as plain text; public navigation must not link out to Zalo.
 await writeFile(appIndexPath, appIndex, 'utf8');
 
 const researchIndexPath = resolve(out, 'preview-site/index.html');
