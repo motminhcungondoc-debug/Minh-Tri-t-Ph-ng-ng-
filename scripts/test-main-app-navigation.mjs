@@ -39,7 +39,7 @@ assert.ok(appJs.includes('function renderDrawerDirectory') && appJs.includes('da
 assert.ok(appJs.includes('beforeinstallprompt') && appJs.includes('appinstalled'),'PWA installation lifecycle must be wired.');
 assert.ok(appCss.includes('.mt-directory-group') && appCss.includes('.mt-install-app'),'Directory and install controls must be styled.');
 assert.ok(heritageCss.includes('.mt-mobile-dock{pointer-events:none}') && heritageCss.includes('.mt-mobile-dock-arrow{pointer-events:auto}'),'The page-flip dock must not block controls beneath its blank center area.');
-assert.ok(appSw.includes('minh-triet-app-shell-v47'),'App service-worker cache must be versioned.');
+assert.ok(appSw.includes('minh-triet-app-shell-v48'),'App service-worker cache must be versioned.');
 assert.ok(Array.isArray(manifest.icons) && manifest.icons.length>0,'Installable app must declare an icon.');
 assert.equal(domains.domains.length,27,'The drawer must be backed by the canonical 27-domain catalogue.');
 assert.ok(domains.domains.every(d=>d.name && Array.isArray(d.subdomains)),'Every domain must expose its subtopic list.');
@@ -59,7 +59,7 @@ assert.ok(khoaNghi.includes('/research/so-sach.html') && soSach.includes('/resea
 assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon+livestream+khoaNghi+soSach+masterKhoaSo),'Excluded source must not be used in these dedicated research spaces.');
 assert.equal((livestream.match(/class=\"episode\"/g)||[]).length,9,'Livestream studio must contain nine core teleprompter scripts.');
 assert.ok(livestream.includes('Tử Vi') && livestream.includes('Bát Tự') && livestream.includes('Phong thủy') && livestream.includes('Phật Số Học'),'Livestream studio must cover the core systems.');
-assert.ok(livestream.includes('phần lõi khoảng 4–7 phút'),'Livestream script duration must be accurately described.');
+assert.ok(livestream.includes('ba tập dài 10–12 phút'),'Livestream script duration must be accurately described.');
 assert.ok(antigravitySetup.includes('Remote Agents') && antigravitySetup.includes('free individual') && antigravitySetup.includes('15:00') && antigravitySetup.includes('19:00'),'Antigravity cloud automation guide must include free-tier remote jobs at both reporting windows.');
 assert.ok(geminiGuide.includes('not a human employee') && geminiGuide.includes('Never change'), 'Agent roles and release restrictions must be explicit.');
 assert.ok(agentRunner.includes('release/public-review-2026-12-11-v2') && agentRunner.includes('gh pr create --draft') && agentRunner.includes('agy --mode=accept-edits'),'Local agent must use Antigravity and create a Draft PR against the release branch.');

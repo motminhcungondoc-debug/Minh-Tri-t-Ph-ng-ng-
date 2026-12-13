@@ -33,7 +33,7 @@ Create separate, chaptered dossiers for:
 
 ## Priority 4 — livestream and brand media
 - Produce complete teleprompter scripts, not topic lists: opening, teaching points, worked example, audience interaction, Q&A, close and CTA.
-- Expand the current nine core scripts from short 4–7 minute drafts into full 15–30 minute shows with source-checked examples and audience Q&A.
+- Current status: three scripts (Sớ sách, Khoa nghi, Tì Ni Nhật Dụng) are now 10–12 minute long-form drafts; six remain 2–4 minute short cores. Expand all nine to 15–30 minute programmes with source-checked examples, demonstrations and audience Q&A before claiming the series is complete.
 - Adapt each approved long-form episode into original vertical clips, captions, thumbnail briefs and YouTube descriptions.
 - Use only official Minh Triết Phương Đông brand accounts. Do not touch any personal social account.
 - Never use copied footage, unlicensed music, another creator's scripts or unverified quotations.
