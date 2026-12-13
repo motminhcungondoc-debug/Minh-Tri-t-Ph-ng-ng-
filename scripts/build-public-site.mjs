@@ -65,9 +65,9 @@ const sanitizePublicTree = async directory => {
       // reference URLs with their descriptive names in the public copy.
       const notice = await readFile(path, 'utf8');
       const clean = notice
-        .replace(/https?:\\/\\/www\\.debian\\.org\\/doc\\/packaging-manuals\\/copyright-format\\/1\\.0\\//gi, '[Debian copyright-format 1.0 standard]')
-        .replace(/http:\\/\\/fonts\\.jp\\/hanazono\\//gi, '[Hanazono Font upstream project]')
-        .replace(/http:\\/\\/scripts\\.sil\\.org\\/OFL/gi, '[SIL Open Font License FAQ]');
+        .replaceAll('https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/', '[Debian copyright-format 1.0 standard]')
+        .replaceAll('http://fonts.jp/hanazono/', '[Hanazono Font upstream project]')
+        .replaceAll('http://scripts.sil.org/OFL', '[SIL Open Font License FAQ]');
       if (clean !== notice) await writeFile(path, clean, 'utf8');
     } else if (entry.isFile() && entry.name.endsWith('.js')) {
       const js = await readFile(path, 'utf8');
