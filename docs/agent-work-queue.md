@@ -85,8 +85,8 @@ Maintain each title as an individual record, not an undifferentiated count:
 
 
 ## Rights gate and OCR benchmark — update 2026-12-13
-- VNPF terms: personal/internal non-commercial use is encouraged; copying, modifying, republishing, transmitting, distributing, licensing, selling or publishing VNPF resources for commercial purposes requires prior written approval. Do not mirror VNPF scans or publish OCR/transcription derivatives in a commercial Minh Triết product until the specific permission is recorded.
-- The 11 VNPF-linked witness records in `data/catalog/ritual-witnesses-private.json` now carry this rights restriction; no permission request has been sent.
+- VNPF terms: personal non-commercial home use/downloads are allowed; non-commercial public use on another website requires the copyright notice and a link to VNPF; modification of materials and commercial reproduction/derivatives require prior written permission. Because the Founder prohibits external public links, VNPF scans cannot be published on Minh Triết unless written permission explicitly allows omitting the VNPF link and covers OCR/HTR, transcription/translation derivatives and any commercial scope.
+- The 11 VNPF-linked witness records in `data/catalog/ritual-witnesses-private.json` now carry this exact rights restriction; no permission request has been sent.
 - OCR benchmark candidate: Aerbote88/nom-ocr-data. Dataset card states annotations are CC BY 4.0 and describes high-resolution Hán-Nôm page images, per-character bounding boxes, corrected labels, OCR candidates, column polygons and uncertainty metadata. Image rights are separate; attribute originating holding institution, VNPF, Columbia University Libraries and dataset; check rights per image before use.
 - Use this candidate for internal benchmark design only until each underlying image's licence/permission is confirmed. Do not call these images Minh Triết's own scan corpus.
 - Public app no longer fetches third-party source/translation/AI/social/image URLs. Local dictionary/translation engines remain incomplete; UI must state that honestly and never silently send user text to an outside service.
