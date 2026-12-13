@@ -35,10 +35,11 @@
         "Tạ quá khoa"
       ],
       "source_url_internal": "https://lib.nomfoundation.org/collection/2/volume/1328/",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
       "public_display": false,
-      "notes": "Keep page sequence separate; do not merge with NLV copies."
+      "notes": "Keep page sequence separate; do not merge with NLV copies.",
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-THUY-LUC-TN-02",
@@ -56,10 +57,11 @@
       "dimensions_cm": "30 x 20",
       "page_count": 132,
       "source_url_internal": "https://lib.nomfoundation.org/collection/2/volume/1329/",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
       "public_display": false,
-      "notes": "Distinct q.02 witness; compare against other copies."
+      "notes": "Distinct q.02 witness; compare against other copies.",
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-THUY-LUC-TN-03",
@@ -77,9 +79,10 @@
       "dimensions_cm": "30 x 20",
       "page_count": 148,
       "source_url_internal": "https://lib.nomfoundation.org/collection/2/volume/1330/",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-THUY-LUC-NLV-01",
@@ -178,10 +181,11 @@
         "Triệu linh khoa"
       ],
       "source_url_internal": "https://dzkimgs.l.u-tokyo.ac.jp/omekas/s/vnpf-sat/item/1526",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
       "public_display": false,
-      "notes": "Pagination discrepancy and missing pages require image-level audit; do not reconstruct."
+      "notes": "Pagination discrepancy and missing pages require image-level audit; do not reconstruct.",
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-TAP-TIEU-01",
@@ -280,9 +284,10 @@
       "catalogue_id": "tnvnpf-133",
       "local_id": "TN 231",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-THINH-TU-PHU-TNVNPF-135",
@@ -291,9 +296,10 @@
       "catalogue_id": "tnvnpf-135",
       "local_id": "TN 233",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-THINH-THANH-TNVNPF-136",
@@ -302,9 +308,10 @@
       "catalogue_id": "tnvnpf-136",
       "local_id": "TN 234",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-THUY-LUC-TNVNPF-137",
@@ -313,10 +320,11 @@
       "catalogue_id": "tnvnpf-137",
       "local_id": "TN 235",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
       "public_display": false,
-      "notes": "Separate record; relationship to other witnesses unresolved."
+      "notes": "Separate record; relationship to other witnesses unresolved.",
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-KHOA-TU-PHU-TNVNPF-138",
@@ -325,9 +333,10 @@
       "catalogue_id": "tnvnpf-138",
       "local_id": "TN 236",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-CUNG-THANH-TNVNPF-139",
@@ -336,9 +345,10 @@
       "catalogue_id": "tnvnpf-139",
       "local_id": "TN 237",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     },
     {
       "id": "WIT-CONG-VAN-SO-TNVNPF-140",
@@ -347,9 +357,10 @@
       "catalogue_id": "tnvnpf-140",
       "local_id": "TN 217",
       "source_institution": "Nôm Foundation digital collection",
-      "rights_status": "unknown",
-      "copy_rehost_ocr_derivative_permission": "unverified",
-      "public_display": false
+      "rights_status": "VNPF terms: personal/internal non-commercial use only; public display, rehosting, derivatives or commercial use not cleared",
+      "copy_rehost_ocr_derivative_permission": "written permission required before public or commercial project reuse; exact witness rights still need confirmation",
+      "public_display": false,
+      "rights_note": "VNPF website terms encourage personal/internal non-commercial use; copying, modifying, republishing, distributing, licensing, selling or publishing resources for commercial purposes requires prior written approval. Do not assume public display/rehosting or derivative OCR rights."
     }
   ]
 }
