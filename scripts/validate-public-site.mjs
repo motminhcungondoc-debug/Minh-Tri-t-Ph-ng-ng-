@@ -272,7 +272,7 @@ const auditFiles = async directory => {
     if (entry.isDirectory()) hits.push(...await auditFiles(path));
     else if (entry.isFile() && /\.(?:html|js|mjs|css|json|webmanifest|xml|txt|svg)$/i.test(entry.name)) {
       const body = await readFile(path, 'utf8');
-      const urls = [...body.matchAll(/https?:\/\/[^\s"'<>\\])]+/gi)].map(m => m[0]);
+      const urls = [...body.matchAll(/https?:\/\/[^\s"'<>]+/gi)].map(m => m[0]);
       const external = urls.filter(url => {
         try { return new URL(url).hostname !== 'minh-triet-phuong-dong-public.onrender.com' && url !== 'http://www.w3.org/2000/svg'; }
         catch { return true; }
