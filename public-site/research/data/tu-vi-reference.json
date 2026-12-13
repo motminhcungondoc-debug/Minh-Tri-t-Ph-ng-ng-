@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "status": "research_reference_not_production_calculator",
+  "title": "Bản đồ dữ liệu Tử Vi Đẩu Số",
+  "calendar_policy": "Phải công bố lịch đầu vào, múi giờ, kinh độ nếu dùng giờ mặt trời, cách đổi ngày, giờ Tý và tháng nhuận. Không được mặc định các phái dùng cùng một quy tắc.",
+  "palaces": [
+    {
+      "id": "PAL-01",
+      "han": "命宮",
+      "vi": "Mệnh",
+      "scope": "Trục trung tâm trong cấu trúc lá số; không đồng nhất với toàn bộ nhân cách."
+    },
+    {
+      "id": "PAL-02",
+      "han": "兄弟宮",
+      "vi": "Huynh Đệ",
+      "scope": "Quan hệ anh chị em và người ngang hàng."
+    },
+    {
+      "id": "PAL-03",
+      "han": "夫妻宮",
+      "vi": "Phu Thê",
+      "scope": "Quan hệ đôi lứa/hôn phối theo cách đọc của từng phái."
+    },
+    {
+      "id": "PAL-04",
+      "han": "子女宮",
+      "vi": "Tử Tức",
+      "scope": "Con cái, thế hệ sau và quan hệ chăm sóc."
+    },
+    {
+      "id": "PAL-05",
+      "han": "財帛宮",
+      "vi": "Tài Bạch",
+      "scope": "Tài sản, nguồn lực và cách quản lý."
+    },
+    {
+      "id": "PAL-06",
+      "han": "疾厄宮",
+      "vi": "Tật Ách",
+      "scope": "Biểu tượng sức khỏe truyền thống; tuyệt đối không chẩn đoán."
+    },
+    {
+      "id": "PAL-07",
+      "han": "遷移宮",
+      "vi": "Thiên Di",
+      "scope": "Môi trường bên ngoài, di chuyển và giao tiếp."
+    },
+    {
+      "id": "PAL-08",
+      "han": "交友宮",
+      "vi": "Nô Bộc / Giao Hữu",
+      "scope": "Bạn bè, cộng sự và mạng lưới hỗ trợ."
+    },
+    {
+      "id": "PAL-09",
+      "han": "官祿宮",
+      "vi": "Quan Lộc",
+      "scope": "Nghề nghiệp và hoạt động xã hội."
+    },
+    {
+      "id": "PAL-10",
+      "han": "田宅宮",
+      "vi": "Điền Trạch",
+      "scope": "Nhà cửa, đất đai và không gian cư trú."
+    },
+    {
+      "id": "PAL-11",
+      "han": "福德宮",
+      "vi": "Phúc Đức",
+      "scope": "Đời sống tinh thần và nền tảng gia tộc trong ngôn ngữ truyền thống."
+    },
+    {
+      "id": "PAL-12",
+      "han": "父母宮",
+      "vi": "Phụ Mẫu",
+      "scope": "Cha mẹ, người nâng đỡ và quan hệ thế hệ."
+    }
+  ],
+  "main_stars": [
+    {
+      "id": "STAR-01",
+      "han": "紫微",
+      "vi": "Tử Vi",
+      "group": "Tử Vi hệ"
+    },
+    {
+      "id": "STAR-02",
+      "han": "天機",
+      "vi": "Thiên Cơ",
+      "group": "Tử Vi hệ"
+    },
+    {
+      "id": "STAR-03",
+      "han": "太陽",
+      "vi": "Thái Dương",
+      "group": "Tử Vi hệ"
+    },
+    {
+      "id": "STAR-04",
+      "han": "武曲",
+      "vi": "Vũ Khúc",
+      "group": "Tử Vi hệ"
+    },
+    {
+      "id": "STAR-05",
+      "han": "天同",
+      "vi": "Thiên Đồng",
+      "group": "Tử Vi hệ"
+    },
+    {
+      "id": "STAR-06",
+      "han": "廉貞",
+      "vi": "Liêm Trinh",
+      "group": "Tử Vi hệ"
+    },
+    {
+      "id": "STAR-07",
+      "han": "天府",
+      "vi": "Thiên Phủ",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-08",
+      "han": "太陰",
+      "vi": "Thái Âm",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-09",
+      "han": "貪狼",
+      "vi": "Tham Lang",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-10",
+      "han": "巨門",
+      "vi": "Cự Môn",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-11",
+      "han": "天相",
+      "vi": "Thiên Tướng",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-12",
+      "han": "天梁",
+      "vi": "Thiên Lương",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-13",
+      "han": "七殺",
+      "vi": "Thất Sát",
+      "group": "Thiên Phủ hệ"
+    },
+    {
+      "id": "STAR-14",
+      "han": "破軍",
+      "vi": "Phá Quân",
+      "group": "Thiên Phủ hệ"
+    }
+  ],
+  "auxiliary_groups": [
+    {
+      "id": "luc-cat",
+      "name": "Lục cát",
+      "stars": [
+        "左輔 · Tả Phù",
+        "右弼 · Hữu Bật",
+        "文昌 · Văn Xương",
+        "文曲 · Văn Khúc",
+        "天魁 · Thiên Khôi",
+        "天鉞 · Thiên Việt"
+      ],
+      "note": "Quy tắc an sao, tên gọi và cách phối hợp cần dẫn nguồn theo phái."
+    },
+    {
+      "id": "luc-sat",
+      "name": "Lục sát",
+      "stars": [
+        "擎羊 · Kình Dương",
+        "陀羅 · Đà La",
+        "火星 · Hỏa Tinh",
+        "鈴星 · Linh Tinh",
+        "地空 · Địa Không",
+        "地劫 · Địa Kiếp"
+      ],
+      "note": "Không gắn nhãn tai họa từ một sao đơn lẻ."
+    }
+  ],
+  "transformations": [
+    "化祿 · Hóa Lộc",
+    "化權 · Hóa Quyền",
+    "化科 · Hóa Khoa",
+    "化忌 · Hóa Kỵ"
+  ],
+  "reading_sequence": [
+    "Xác nhận ngày giờ, múi giờ, lịch và quy ước đổi ngày.",
+    "Kiểm tra Mệnh, Thân và thứ tự 12 cung.",
+    "An 14 chính tinh theo đúng bảng và phiên bản đã chọn.",
+    "An phụ tinh, vòng sao và trạng thái miếu/vượng/hãm theo nguồn.",
+    "Đọc tam phương tứ chính, giáp cung và hội chiếu.",
+    "An Tứ Hóa theo Thiên Can và bảng của trường phái.",
+    "Đọc đại hạn, tiểu hạn, lưu niên như các lớp thời gian riêng.",
+    "Ghi bất đồng giữa các phái; không trộn quy tắc thành một lá số giả thống nhất."
+  ],
+  "test_cases": [
+    "Giờ Tý sớm và giờ Tý muộn",
+    "Thời điểm đổi ngày tại múi giờ khác nhau",
+    "Ngày trước/sau Lập Xuân nếu quy tắc phái liên quan",
+    "Tháng nhuận âm lịch",
+    "Ngày sinh thiếu giờ hoặc giờ không chắc chắn",
+    "Đổi ngày âm-dương với phiên bản lịch pháp cố định",
+    "Đối chiếu phép an thủ công và ít nhất hai nguồn độc lập"
+  ],
+  "limitations": [
+    "Danh mục sao và cung không phải engine an sao production.",
+    "Bảng Tứ Hóa và quy tắc an sao phải lưu theo từng nguồn/phái; chưa có một bảng chung mặc định.",
+    "Không dùng Tật Ách để chẩn đoán; không bảo đảm kết quả tài chính, hôn nhân hay tuổi thọ."
+  ]
+}
