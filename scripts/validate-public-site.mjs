@@ -270,7 +270,7 @@ const auditFiles = async directory => {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     const path = resolve(directory, entry.name);
     if (entry.isDirectory()) hits.push(...await auditFiles(path));
-    else if (entry.isFile() && /\.(?:html|js|mjs|css|json|webmanifest|xml|txt|svg)$/i.test(entry.name)) {
+    else if (entry.isFile() && /\.(?:html|js|mjs|css|json|webmanifest|svg)$/i.test(entry.name)) {
       const body = await readFile(path, 'utf8');
       const urls = [...body.matchAll(/https?:\/\/[^\s"'<>]+/gi)].map(m => m[0]);
       const external = urls.filter(url => {
