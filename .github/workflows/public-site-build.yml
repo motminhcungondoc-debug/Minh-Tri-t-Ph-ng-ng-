@@ -22,6 +22,7 @@ on:
       - '.gemini/**'
       - '.geminiignore'
       - 'docs/agent-work-queue.md'
+      - 'docs/antigravity-remote-agent-setup.md'
       - 'docs/marketing/**'
       - 'docs/research/**'
       - '.github/workflows/public-site-build.yml'
