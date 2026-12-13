@@ -246,12 +246,8 @@ async function loadKnowledgeLibrary(){
   };
   const selected=sources;
   sourceList.innerHTML=selected.map(s=>{
-   const sourceUrls=String(s.url||'').split(';').map(u=>u.trim()).filter(u=>u.startsWith('https://')||u.startsWith('http://'));
-   const noteUrls=String(s.rights_note||'').replaceAll(String.fromCharCode(10),' ').split(' ').map(u=>{while(['.',',',';',')'].some(mark=>u.endsWith(mark)))u=u.slice(0,-1);return u;}).filter(u=>u.startsWith('https://')||u.startsWith('http://'));
-   const rightsUrls=[...new Set([...noteUrls,rightsUrlByStatus[s.access_status]].filter(Boolean))];
-   const sourceLinks=sourceUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(sourceUrls.length>1?(i===0?'Mở nguồn chính':'Điều khoản & quyền'):'Mở nguồn tham khảo')+'</a>').join('');
-   const rightsLinks=rightsUrls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(u.includes('creativecommons.org')?'Xem giấy phép CC BY-SA':u.includes('cbeta')?'Điều khoản CBETA':'Mở tài liệu quyền')+'</a>').join('');
-   const fallbackRight=rightsLinks|| (sourceUrls.length?'<a href="'+esc(sourceUrls[0])+'" target="_blank" rel="noopener noreferrer">Kiểm tra quyền tại nguồn</a>':'');
+   const sourceLinks='<span>Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ của Minh Triết.</span>';
+   const fallbackRight='';
    const metaLabels={tradition:'Truyền thống',catalogue_id:'Mã thư mục',call_number:'Ký hiệu kho',date:'Niên đại',extent:'Quy cách / số trang',format:'Loại hình',repository:'Nơi lưu trữ',description:'Mô tả thư mục'};
    const metadataMarkup=s.metadata?'<dl class="source-metadata">'+Object.entries(metaLabels).filter(([key])=>s.metadata[key]).map(([key,label])=>'<div><dt>'+esc(label)+'</dt><dd>'+esc(s.metadata[key])+'</dd></div>').join('')+'</dl>':'';
    return '<article class="source-item"><div class="source-item-head"><div><h4>'+esc(s.name)+'</h4><small class="source-id">'+esc(s.id||'')+'</small></div><span class="source-type">'+esc(s.type||'Tư liệu')+'</span></div><p>'+esc(s.use||'')+'</p>'+metadataMarkup+'<small class="source-access">'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.rights_note?'<details class="source-rights"><summary>Quyền sử dụng và giới hạn</summary><p>'+esc(s.rights_note)+'</p></details>':'')+'<div class="source-links">'+(sourceLinks||'<span>Chưa có liên kết nguồn</span>')+fallbackRight+'</div></article>';
