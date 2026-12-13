@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import { access, readFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+
+const root=process.cwd();
+const read=path=>readFile(resolve(root,path),'utf8');
+const app=await read('dist-public/minh-triet-phuong-dong/index.html');
+const appJs=await read('dist-public/minh-triet-phuong-dong/app.js');
+const appCss=await read('dist-public/minh-triet-phuong-dong/styles.css');
+const appSw=await read('dist-public/minh-triet-phuong-dong/sw.js');
+const manifest=JSON.parse(await read('dist-public/minh-triet-phuong-dong/manifest.webmanifest'));
+const domains=JSON.parse(await read('dist-public/data/catalog/knowledge-domains.json'));
+const uyNghi=await read('dist-public/research/uy-nghi-thien-mon.html');
+const pinyin=await read('dist-public/research/tu-dien-han-ngu-pinyin.html');
+const thienMon=await read('dist-public/research/thien-mon.html');
+
+assert.ok(app.includes('id="menuBtn"') && app.includes('id="mtDirectoryTree"'),'Mobile hamburger and expandable directory must exist.');
+assert.ok(app.includes('id="installAppBtn"'),'PWA install action must be visible in the app drawer.');
+assert.ok(appJs.includes('function renderDrawerDirectory') && appJs.includes('data-menu-topic'),'Directory must render and navigate to selected topic.');
+assert.ok(appJs.includes('beforeinstallprompt') && appJs.includes('appinstalled'),'PWA installation lifecycle must be wired.');
+assert.ok(appCss.includes('.mt-directory-group') && appCss.includes('.mt-install-app'),'Directory and install controls must be styled.');
+assert.ok(appSw.includes('minh-triet-app-shell-v46'),'App service-worker cache must be versioned.');
+assert.ok(Array.isArray(manifest.icons) && manifest.icons.length>0,'Installable app must declare an icon.');
+assert.equal(domains.domains.length,27,'The drawer must be backed by the canonical 27-domain catalogue.');
+assert.ok(domains.domains.every(d=>d.name && Array.isArray(d.subdomains)),'Every domain must expose its subtopic list.');
+assert.ok(uyNghi.includes('Thích Minh Tiến') && uyNghi.includes('Thích Thanh Tiến'),'The uncertain author candidates must remain explicit pending verification.');
+assert.ok(uyNghi.includes('chưa có ảnh bìa') && uyNghi.includes('không trích nguyên văn'),'The unverified edition must not be falsely attributed or quoted.');
+assert.ok(pinyin.includes('Pinyin Quan thoại') && pinyin.includes('han-dictionary.json'),'The Mandarin/Pinyin dictionary must remain a separate view.');
+assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon),'Excluded source must not be used in these dedicated research spaces.');
+await access(resolve(root,'dist-public/research/uy-nghi-thien-mon.html'));
+await access(resolve(root,'dist-public/research/tu-dien-han-ngu-pinyin.html'));
+console.log('PASS: 27-domain drawer, PWA install path, separate Hán ngữ/Pinyin and Uy nghi Thiền môn research pages.');
