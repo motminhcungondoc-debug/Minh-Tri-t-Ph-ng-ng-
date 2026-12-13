@@ -4,7 +4,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $BaseBranch = 'release/public-review-2026-12-11-v2'
-$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..\\..')).Path
+$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 if (-not (Test-Path (Join-Path $RepoRoot '.git'))) { throw 'The script must remain inside a Git clone of Minh Triết.' }
 Set-Location $RepoRoot
 
