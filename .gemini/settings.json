@@ -1,0 +1,15 @@
+{
+  "privacy": {
+    "usageStatisticsEnabled": false
+  },
+  "tools": {
+    "exclude": [
+      "run_shell_command"
+    ]
+  },
+  "general": {
+    "checkpointing": {
+      "enabled": true
+    }
+  }
+}
