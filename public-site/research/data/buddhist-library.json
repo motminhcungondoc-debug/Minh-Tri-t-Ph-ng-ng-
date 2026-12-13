@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Thư viện sách và văn bản Phật học Minh Triết",
+  "status": "curated_bibliographic_starter_catalogue_not_full_text_corpus",
+  "editorial_policy": "Danh mục thư mục và bản đồ đọc; không đồng nghĩa đã có toàn văn, bản dịch tiếng Việt, hoặc quyền tái phân phối. Mỗi ấn bản phải kiểm tra người dịch, nhà xuất bản, năm xuất bản và giấy phép riêng.",
+  "collections": [
+    {
+      "id": "pali",
+      "name": "Phật giáo Nam truyền · Tam Tạng Pāli",
+      "description": "Kinh, Luật, A-tỳ-đàm và các văn bản chú giải Pāli.",
+      "titles": [
+        [
+          "Trường Bộ Kinh",
+          "Dīgha Nikāya",
+          "Kinh tạng · Nikāya",
+          "Các bài kinh dài; khảo cứu bối cảnh và cấu trúc giáo lý."
+        ],
+        [
+          "Trung Bộ Kinh",
+          "Majjhima Nikāya",
+          "Kinh tạng · Nikāya",
+          "Các bài kinh trung; thực hành, thiền và giáo lý."
+        ],
+        [
+          "Tương Ưng Bộ Kinh",
+          "Saṃyutta Nikāya",
+          "Kinh tạng · Nikāya",
+          "Các nhóm kinh theo chủ đề; duyên khởi, uẩn, xứ, giới."
+        ],
+        [
+          "Tăng Chi Bộ Kinh",
+          "Aṅguttara Nikāya",
+          "Kinh tạng · Nikāya",
+          "Các nhóm pháp được sắp theo số lượng."
+        ],
+        [
+          "Tiểu Bộ Kinh",
+          "Khuddaka Nikāya",
+          "Kinh tạng · Nikāya",
+          "Tập hợp nhiều tác phẩm thi kệ, truyện và luận giải."
+        ],
+        [
+          "Pháp Cú",
+          "Dhammapada",
+          "Kinh tạng · Thi kệ",
+          "Các bài kệ đạo đức và tu tập; cần ghi rõ truyền bản và dịch giả."
+        ],
+        [
+          "Kinh Tập",
+          "Sutta Nipāta",
+          "Kinh tạng · Thi kệ",
+          "Một tập kinh cổ với thi kệ và đối thoại."
+        ],
+        [
+          "Trưởng Lão Tăng Kệ",
+          "Theragāthā",
+          "Kinh tạng · Thi kệ",
+          "Thi kệ của các vị trưởng lão Tăng."
+        ],
+        [
+          "Trưởng Lão Ni Kệ",
+          "Therīgāthā",
+          "Kinh tạng · Thi kệ",
+          "Thi kệ của các vị trưởng lão Ni."
+        ],
+        [
+          "Bổn Sanh",
+          "Jātaka",
+          "Kinh tạng · Truyện",
+          "Truyện tiền thân; phân biệt văn bản kệ và phần chú giải."
+        ],
+        [
+          "Luật Tạng Pāli",
+          "Vinaya Piṭaka",
+          "Luật tạng",
+          "Giới bổn, duyên khởi chế giới và sinh hoạt Tăng đoàn."
+        ],
+        [
+          "A-tỳ-đàm Pāli",
+          "Abhidhamma Piṭaka",
+          "Luận tạng",
+          "Bảy bộ luận; cần học với hướng dẫn chuyên môn."
+        ],
+        [
+          "Thanh Tịnh Đạo",
+          "Visuddhimagga",
+          "Chú giải · Theravāda",
+          "Tác phẩm hệ thống hóa con đường tu tập; không phải kinh Phật nguyên thủy."
+        ],
+        [
+          "Milinda Vấn Đáp",
+          "Milindapañha",
+          "Văn học Phật giáo Pāli",
+          "Đối thoại vua Milinda và Tỳ-kheo Nāgasena; phân biệt vị trí văn bản theo truyền thống."
+        ]
+      ]
+    },
+    {
+      "id": "agamas",
+      "name": "A-hàm và văn bản Phật giáo sơ kỳ Hán dịch",
+      "description": "Các bộ A-hàm Hán dịch, dùng đối chiếu với Nikāya Pāli và các bản song hành.",
+      "titles": [
+        [
+          "Trường A-hàm Kinh",
+          "長阿含經",
+          "A-hàm · Hán dịch",
+          "Đối chiếu cấu trúc với Trường Bộ; lưu mã Đại Chính tạng."
+        ],
+        [
+          "Trung A-hàm Kinh",
+          "中阿含經",
+          "A-hàm · Hán dịch",
+          "Đối chiếu với Trung Bộ; chú ý sai biệt dịch bản."
+        ],
+        [
+          "Tạp A-hàm Kinh",
+          "雜阿含經",
+          "A-hàm · Hán dịch",
+          "Nguồn trọng yếu để nghiên cứu duyên khởi, uẩn, xứ, giới."
+        ],
+        [
+          "Tăng Nhất A-hàm Kinh",
+          "增壹阿含經",
+          "A-hàm · Hán dịch",
+          "Bộ kinh phân loại theo số pháp; có vấn đề truyền bản cần khảo cứu."
+        ]
+      ]
+    },
+    {
+      "id": "mahayana",
+      "name": "Phật giáo Đại thừa · Kinh và luận",
+      "description": "Bát-nhã, Hoa nghiêm, Pháp hoa, Tịnh độ, Duy-ma-cật, Trung quán và Duy thức.",
+      "titles": [
+        [
+          "Bát-nhã Tâm Kinh",
+          "般若波羅蜜多心經",
+          "Bát-nhã · Kinh",
+          "Khảo sát các bản dịch Hán, Sanskrit và dị bản tụng đọc."
+        ],
+        [
+          "Kim Cang Bát-nhã Ba-la-mật Kinh",
+          "金剛般若波羅蜜經",
+          "Bát-nhã · Kinh",
+          "Đối chiếu các bản dịch và lịch sử tiếp nhận."
+        ],
+        [
+          "Đại Bát-nhã Ba-la-mật-đa Kinh",
+          "大般若波羅蜜多經",
+          "Bát-nhã · Kinh",
+          "Bộ kinh lớn gồm nhiều hội; cần định danh quyển và phẩm."
+        ],
+        [
+          "Diệu Pháp Liên Hoa Kinh",
+          "妙法蓮華經",
+          "Đại thừa · Kinh",
+          "Khảo cứu phẩm, truyền bản, chú giải và lịch sử tín ngưỡng."
+        ],
+        [
+          "Hoa Nghiêm Kinh",
+          "大方廣佛華嚴經",
+          "Đại thừa · Kinh",
+          "Nhiều bản dịch và hệ chú giải; ghi rõ bản 60/80 quyển."
+        ],
+        [
+          "Duy-ma-cật Sở Thuyết Kinh",
+          "維摩詰所說經",
+          "Đại thừa · Kinh",
+          "Văn bản về cư sĩ, bất nhị và phương tiện."
+        ],
+        [
+          "Vô Lượng Thọ Kinh",
+          "無量壽經",
+          "Tịnh độ · Kinh",
+          "Có nhiều bản dịch Hán; không gộp các bản thành một văn bản."
+        ],
+        [
+          "A-di-đà Kinh",
+          "阿彌陀經",
+          "Tịnh độ · Kinh",
+          "Khảo cứu bản Cưu-ma-la-thập và các bản dịch khác."
+        ],
+        [
+          "Quán Vô Lượng Thọ Phật Kinh",
+          "觀無量壽佛經",
+          "Tịnh độ · Kinh",
+          "Ghi nhận lịch sử truyền bản và các cách diễn giải."
+        ],
+        [
+          "Đại Bát Niết-bàn Kinh",
+          "大般涅槃經",
+          "Đại thừa · Kinh",
+          "Phân biệt các truyền bản và văn hệ khác nhau."
+        ],
+        [
+          "Lăng-già Kinh",
+          "楞伽經",
+          "Đại thừa · Kinh",
+          "Nguồn quan trọng trong lịch sử tư tưởng Duy thức và Thiền."
+        ],
+        [
+          "Trung Luận",
+          "中論",
+          "Trung quán · Luận",
+          "Nāgārjuna; cần đọc cùng chú giải và bối cảnh triết học."
+        ],
+        [
+          "Thập Nhị Môn Luận",
+          "十二門論",
+          "Trung quán · Luận",
+          "Văn bản luận giải về tính Không."
+        ],
+        [
+          "Đại Trí Độ Luận",
+          "大智度論",
+          "Đại thừa · Luận",
+          "Bộ luận lớn; cần xác định bản dịch và phạm vi trích dẫn."
+        ],
+        [
+          "Du-già Sư Địa Luận",
+          "瑜伽師地論",
+          "Duy thức · Luận",
+          "Tác phẩm đồ sộ; chia theo phần, quyển và chủ đề."
+        ],
+        [
+          "Thành Duy Thức Luận",
+          "成唯識論",
+          "Duy thức · Luận",
+          "Hệ thống hóa tư tưởng Duy thức qua truyền thống Huyền Trang."
+        ]
+      ]
+    },
+    {
+      "id": "chan",
+      "name": "Thiền học và văn hiến Phật giáo Đông Á",
+      "description": "Văn bản Thiền, lịch sử truyền thừa và tác phẩm có ảnh hưởng tại Trung Hoa, Việt Nam.",
+      "titles": [
+        [
+          "Lục Tổ Đại Sư Pháp Bảo Đàn Kinh",
+          "六祖大師法寶壇經",
+          "Thiền · Văn bản",
+          "Có nhiều hệ bản và dị bản; phải định danh bản dùng."
+        ],
+        [
+          "Vô Môn Quan",
+          "無門關",
+          "Thiền · Công án",
+          "48 công án trong truyền thống Lâm Tế; ghi rõ bản chú giải."
+        ],
+        [
+          "Bích Nham Lục",
+          "碧巖錄",
+          "Thiền · Công án",
+          "Công án và bình xướng; không trích bản dịch có bản quyền tùy tiện."
+        ],
+        [
+          "Tín Tâm Minh",
+          "信心銘",
+          "Thiền · Thi kệ",
+          "Văn bản quy thuộc Tam Tổ Tăng Xán trong truyền thống; chú ý vấn đề tác giả."
+        ],
+        [
+          "Chứng Đạo Ca",
+          "證道歌",
+          "Thiền · Thi kệ",
+          "Tác phẩm gắn với Vĩnh Gia Huyền Giác; khảo cứu dị bản."
+        ],
+        [
+          "Đại Thừa Khởi Tín Luận",
+          "大乘起信論",
+          "Đại thừa · Luận",
+          "Tác giả và lịch sử văn bản còn tranh luận trong nghiên cứu hiện đại."
+        ]
+      ]
+    },
+    {
+      "id": "tibetan",
+      "name": "Phật giáo Tây Tạng · Kangyur và Tengyur",
+      "description": "Kinh tạng và luận tạng Tây Tạng; ghi rõ bộ sưu tập, bản khắc và phiên bản số.",
+      "titles": [
+        [
+          "Kangyur",
+          "བཀའ་འགྱུར",
+          "Tạng Kinh",
+          "Tập hợp văn bản được xem là lời Phật trong truyền thống Tây Tạng; nhiều ấn bản."
+        ],
+        [
+          "Tengyur",
+          "བསྟན་འགྱུར",
+          "Tạng Luận",
+          "Tập hợp luận giải và luận thư Ấn Độ trong truyền thống Tây Tạng."
+        ],
+        [
+          "Bồ-tát Hạnh",
+          "Bodhicaryāvatāra",
+          "Đại thừa · Luận/thi kệ",
+          "Śāntideva; khảo cứu các bản Sanskrit, Tạng và dịch."
+        ],
+        [
+          "Nhập Trung Luận",
+          "Madhyamakāvatāra",
+          "Trung quán · Luận",
+          "Candrakīrti; dùng trong nghiên cứu Trung quán Tây Tạng."
+        ],
+        [
+          "Luận Câu-xá",
+          "Abhidharmakośa",
+          "A-tỳ-đàm · Luận",
+          "Vasubandhu; đối chiếu Sanskrit, Hán dịch và Tạng dịch."
+        ],
+        [
+          "Tử Thư Tây Tạng",
+          "Bardo Thödol",
+          "Nghi quỹ · Văn bản",
+          "Tên gọi phổ biến ở phương Tây; ghi rõ chu kỳ văn bản và truyền thống Nyingma."
+        ]
+      ]
+    },
+    {
+      "id": "vietnam",
+      "name": "Phật giáo Việt Nam · Lịch sử và văn bản",
+      "description": "Văn bản Thiền Việt, lịch sử Phật giáo, trước tác và tư liệu Hán Nôm.",
+      "titles": [
+        [
+          "Thiền Uyển Tập Anh",
+          "禪苑集英",
+          "Việt Nam · Thiền sử",
+          "Nguồn quan trọng về Thiền phái và nhân vật Phật giáo Việt Nam; cần đối chiếu bản khắc và bản phiên."
+        ],
+        [
+          "Khóa Hư Lục",
+          "課虛錄",
+          "Trần · Thiền học",
+          "Tác phẩm gắn với Trần Thái Tông; khảo cứu văn bản, chú giải và bối cảnh."
+        ],
+        [
+          "Cư Trần Lạc Đạo Phú",
+          "居塵樂道賦",
+          "Trúc Lâm · Văn học",
+          "Tác phẩm gắn với Trần Nhân Tông; phân tích văn bản và tư tưởng."
+        ],
+        [
+          "Tam Tổ Thực Lục",
+          "三祖實錄",
+          "Trúc Lâm · Thiền sử",
+          "Tư liệu về dòng Trúc Lâm; cần phân biệt lớp văn bản và truyền thuyết."
+        ],
+        [
+          "Thánh Đăng Ngữ Lục",
+          "聖燈語錄",
+          "Thiền · Ngữ lục",
+          "Cần định danh ấn bản, tác giả và truyền bản trước khi trích dẫn."
+        ],
+        [
+          "Việt Nam Phật Giáo Sử Lược",
+          "Việt Nam Phật giáo sử lược",
+          "Lịch sử hiện đại",
+          "Tác phẩm của Mật Thể; cần ghi đúng ấn bản và nhà xuất bản."
+        ],
+        [
+          "Việt Nam Phật Giáo Sử Luận",
+          "Việt Nam Phật giáo sử luận",
+          "Lịch sử hiện đại",
+          "Tác phẩm của Nguyễn Lang (Thích Nhất Hạnh); phân biệt các lần xuất bản."
+        ],
+        [
+          "Lịch Sử Phật Giáo Việt Nam",
+          "Lịch sử Phật giáo Việt Nam",
+          "Nghiên cứu hiện đại",
+          "Ghi rõ nhóm tác giả, cơ quan xuất bản và từng tập khi nhập dữ liệu."
+        ]
+      ]
+    }
+  ],
+  "source_repositories": [
+    {
+      "name": "SuttaCentral",
+      "scope": "Pāli Nikāya, văn bản song hành và bản dịch; kiểm tra giấy phép từng lớp dữ liệu."
+    },
+    {
+      "name": "CBETA · Chinese Buddhist Electronic Text Association",
+      "scope": "Đại Chính tạng, Tục tạng và văn bản Phật giáo Hán; nhiều nội dung có điều kiện giấy phép."
+    },
+    {
+      "name": "SAT Daizōkyō Text Database · Đại học Tokyo",
+      "scope": "Tra cứu văn bản Đại Chính tân tu Đại tạng kinh."
+    },
+    {
+      "name": "BDRC / BUDA · Buddhist Digital Resource Center",
+      "scope": "Thư mục và bản số hóa văn hiến Phật giáo Tây Tạng và vùng Himalaya."
+    },
+    {
+      "name": "84000: Translating the Words of the Buddha",
+      "scope": "Dịch thuật và thư viện đọc Kangyur/Tengyur."
+    },
+    {
+      "name": "Pali Text Society",
+      "scope": "Ấn bản, từ điển và nghiên cứu Pāli; nhiều ấn bản có bản quyền."
+    },
+    {
+      "name": "Thư viện Quốc gia Việt Nam · Hán Nôm",
+      "scope": "Tra cứu bản khắc, bản chép tay và thư mục Phật giáo Việt Nam."
+    },
+    {
+      "name": "Viện Nghiên cứu Hán Nôm",
+      "scope": "Tra cứu thư mục, ký hiệu và văn bản Hán Nôm."
+    },
+    {
+      "name": "Stanford Ho Center for Buddhist Studies",
+      "scope": "Danh mục thư mục, hướng dẫn nghiên cứu và cơ sở dữ liệu Phật học."
+    }
+  ],
+  "rights_policy": [
+    "Ghi thư mục không đồng nghĩa có quyền sao chép toàn văn, bản dịch, ảnh scan hoặc bản thác.",
+    "Ưu tiên bản văn public domain hoặc giấy phép mở được xác minh; giữ attribution và điều kiện giấy phép.",
+    "Bản dịch hiện đại thường có quyền riêng; không nhập vào corpus thương mại nếu chưa có phép.",
+    "Mỗi mục phải có ấn bản, dịch giả/biên tập, năm, nhà xuất bản, ngôn ngữ, mã định danh, nguồn và trạng thái quyền.",
+    "Nếu chưa xác minh được quyền hoặc truyền bản, chỉ hiển thị thư mục và mô tả, không hiển thị toàn văn."
+  ]
+}

@@ -15,7 +15,7 @@ const required = [
   'minh-triet-phuong-dong/icon.svg',
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
-  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/tu-dien-thuat-ngu.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/khao-co.html','research/tam-ly-hoc.html','research/tam-ly-nhan-cach.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html','bien-khao/index.html','bien-khao/tu-vi-dau-so.html','bien-khao/bat-tu-tu-tru.html','bien-khao/cac-truong-phai-phong-thuy.html','bien-khao/phat-so-hoc.html','bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html','bien-khao/xu-huong.html',
+  'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/tu-dien-thuat-ngu.html','research/thu-vien-phat-hoc.html','research/data/buddhist-library.json','research/data/tu-vi-reference.json','research/data/feng-shui-field-guide.json','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/khao-co.html','research/tam-ly-hoc.html','research/tam-ly-nhan-cach.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html','bien-khao/index.html','bien-khao/tu-vi-dau-so.html','bien-khao/bat-tu-tu-tru.html','bien-khao/cac-truong-phai-phong-thuy.html','bien-khao/phat-so-hoc.html','bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html','bien-khao/xu-huong.html',
   'research/data/han-dictionary.json','research/data/han-variant-register.json','research/data/thieu-chuu-han-viet.tab','research/data/nom-dictionary.json','research/data/rime-hannom.dict.yaml','research/data/rime-hannom-meta.json','research/data/RIME-HANNOM-LICENSE.txt','research/data/calligraphy-collection.json','research/data/han-nom-source-register.json','research/data/domain-research-sources.json',
   'preview-site/data/prayer-library.json',
   'preview-site/data/ritual-monograph-thuy-luc.json',
@@ -258,6 +258,22 @@ assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 assert.ok(appScript.includes('function buildAIPacket') && appScript.includes('không tái đăng hoặc phân phối ảnh/toàn văn khi chưa có quyền') && appScript.includes('OCR luôn là bản nháp phải đối chiếu ảnh gốc'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
+const buddhistLibrary = JSON.parse(await readFile(resolve(root, 'research/data/buddhist-library.json'), 'utf8'));
+const tuviReference = JSON.parse(await readFile(resolve(root, 'research/data/tu-vi-reference.json'), 'utf8'));
+const fengShuiGuide = JSON.parse(await readFile(resolve(root, 'research/data/feng-shui-field-guide.json'), 'utf8'));
+const buddhistTitles = buddhistLibrary.collections.reduce((sum, group) => sum + group.titles.length, 0);
+assert.ok(buddhistLibrary.collections.length >= 6 && buddhistTitles >= 40, 'Buddhist library must contain six traditions and at least 40 bibliographic entries');
+assert.equal(tuviReference.palaces.length, 12, 'Tử Vi reference must contain 12 palaces');
+assert.equal(tuviReference.main_stars.length, 14, 'Tử Vi reference must contain 14 main stars');
+assert.ok(fengShuiGuide.schools.length >= 8, 'Feng Shui guide must distinguish at least eight schools or practice domains');
+const buddhistPage = await readFile(resolve(root, 'research/thu-vien-phat-hoc.html'), 'utf8');
+const tuviArticle = await readFile(resolve(root, 'bien-khao/tu-vi-dau-so.html'), 'utf8');
+const fengShuiArticle = await readFile(resolve(root, 'bien-khao/cac-truong-phai-phong-thuy.html'), 'utf8');
+assert.ok(buddhistPage.includes('id="search"') && buddhistPage.includes('buddhist-library.json'), 'Buddhist library page must expose searchable data-driven catalogue');
+assert.ok(tuviArticle.includes('/research/data/tu-vi-reference.json'), 'Tử Vi article must link to structured reference data');
+assert.ok(fengShuiArticle.includes('/research/data/feng-shui-field-guide.json'), 'Feng Shui article must link to field guide data');
+const researchSitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+assert.ok(researchSitemap.includes('/research/thu-vien-phat-hoc.html'), 'Buddhist library must be included in sitemap');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
