@@ -14,7 +14,7 @@ This queue is for the Antigravity remote agent and its optional local CLI fallba
 - Hán-Việt dictionary: separate Vietnamese readings, multiple readings, meanings, compounds and examples.
 - Hán ngữ / Pinyin dictionary: separate Mandarin simplified/traditional forms, tone-marked Pinyin, pronunciation notes, meanings and usage examples.
 - Build cross-references as a separate layer; never flatten the dictionaries into one mixed entry.
-- Existing CI reported only a starter corpus of 12 Hán entries and 5 Nôm entries. Never describe these as complete dictionaries.
+- Verified data snapshot: 1,012 master Hán character records; 1,012 separate Hán-Việt core records plus a 9,897-line Thiều Chửu tab merged into about 9,913 unique Hán-Việt character entries; 1,012 separate Mandarin Pinyin records; 66 Hán Nôm records attested from the Kinh Tự Đức 1870 text. These are character-level/core corpora, not exhaustive word/compound dictionaries. Keep the four datasets separate and never describe them as complete.
 
 ## Priority 2 — Buddhist texts, ritual manuals and sớ books
 - Keep Tì Ni Nhật Dụng, Uy nghi Thiền môn, Nhật dụng Thiền môn, Thiền môn nhật tụng and other titles as separate bibliographic records until evidence establishes a relationship.
