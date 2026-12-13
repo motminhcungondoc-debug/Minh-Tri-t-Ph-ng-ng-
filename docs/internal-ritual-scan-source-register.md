@@ -87,11 +87,14 @@ Each volume must have its own witness/page record and rights review. Do not pres
 
 
 ## 7. VNPF terms-of-use — mandatory restriction
-- Official terms page (internal reference): https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=vn
-- The terms state that resources on the VNPF website belong to the Foundation; personal/internal non-commercial use and downloads are encouraged, with source citation and preservation of the original resource URL. Other uses — including copying, modification, republication, transmission, distribution, licensing, sale or publication for commercial purposes — require prior written approval.
-- For Minh Triết, this means: do not mirror VNPF page images in the public site, do not bulk-download them into a distributable scan collection, and do not publish OCR/transcription derivatives from those scans for commercial use unless written permission is obtained for the specific resources. Keep the existing witness metadata and private source register only.
+- Official terms page (internal reference): https://pilot-www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=en
+- The terms allow free downloads/copies for personal non-commercial home use.
+- Non-commercial public use on another website is allowed only if the copyright notice is preserved and a link to VNPF accompanies each use.
+- The terms state that modification of the Materials or use for other purposes can infringe VNPF rights. Commercial reproduction, derivative works, republication, posting or distribution require prior written permission.
+- Founder policy prohibits third-party outbound links on Minh Triết public pages. Therefore VNPF scans cannot be published on Minh Triết under the standard non-commercial public-use condition unless VNPF gives written permission to omit its link. OCR, transcription, translation, image alteration and commercial use must also be covered by the permission request.
 - Contact route shown by VNPF terms: info@nomfoundation.org. No permission request has been sent.
-- This restriction is distinct from the copyright status of the underlying 1894 work: an old/public-domain text does not automatically make the modern scan, database presentation, OCR layer or digital edition freely reusable.
+- An old/public-domain underlying text does not automatically make the modern scan, database presentation, OCR layer or digital edition freely reusable.
+- Required permission scope to request: internal storage; OCR/HTR and page/column/character segmentation; transcription and translation derivatives; public display on Minh Triết without external links; commercial use if the project later monetizes.
 
 ## 8. Hán-Nôm OCR dataset candidate — annotations and page images have separate rights
 - Dataset: Aerbote88/nom-ocr-data on Hugging Face; internal evaluation candidate only.
