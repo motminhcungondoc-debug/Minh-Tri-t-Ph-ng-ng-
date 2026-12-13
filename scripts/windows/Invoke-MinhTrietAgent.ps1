@@ -4,8 +4,8 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $BaseBranch = 'release/public-review-2026-12-11-v2'
-$RepoRoot = (& git rev-parse --show-toplevel 2>$null).Trim()
-if (-not $RepoRoot) { throw 'Run this script from inside the Minh Triết repository.' }
+$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..\\..')).Path
+if (-not (Test-Path (Join-Path $RepoRoot '.git'))) { throw 'The script must remain inside a Git clone of Minh Triết.' }
 Set-Location $RepoRoot
 
 $LogRoot = Join-Path $env:LOCALAPPDATA 'MinhTrietAgent\logs'
