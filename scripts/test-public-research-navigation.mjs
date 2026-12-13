@@ -77,9 +77,10 @@ try {
   const calligraphyPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   await calligraphyPage.goto(base + '/research/thu-phap.html', { waitUntil: 'networkidle' });
   await calligraphyPage.locator('#status').waitFor({ state: 'visible' });
-  await calligraphyPage.waitForFunction(() => document.querySelector('#status')?.textContent?.includes('Đã kiểm tra 26 hồ sơ'), null, { timeout: 30000 });
+  await calligraphyPage.waitForFunction(() => document.querySelector('#status')?.textContent?.includes('Đã nạp 26 hồ sơ'), null, { timeout: 30000 });
   assert.equal(await calligraphyPage.locator('#gallery .work').count(), 26, 'calligraphy gallery must render all 26 curated museum records');
-  assert.ok(await calligraphyPage.locator('#gallery .work img').count() >= 1, 'at least one museum image must pass the public-domain filter');
+  assert.equal(await calligraphyPage.locator('#gallery .work img').count(), 0, 'calligraphy gallery must not load images from third-party sites');
+  assert.ok((await calligraphyPage.locator('#status').textContent()).includes('không gọi API ngoài'), 'calligraphy gallery must use the internal metadata catalogue only');
   for (const [style, expected] of [['kaishu',6],['xingshu',6],['caoshu',6],['lishu',2],['zhuanshu',4],['mixed',2]]) {
     await calligraphyPage.locator('[data-style="' + style + '"]').click();
     assert.equal(await calligraphyPage.locator('#gallery .work').count(), expected, 'calligraphy filter ' + style + ' must show its curated records');
