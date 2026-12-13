@@ -25,8 +25,7 @@ const cleanPublicJson = value => {
   if (value && typeof value === 'object') {
     const output = {};
     for (const [key, item] of Object.entries(value)) {
-      const mediaUrl = /(?:image|thumbnail|asset)_?url$/i.test(key);
-      if (typeof item === 'string' && /^https?:\/\//i.test(item) && !isOwnUrl(item) && !mediaUrl) continue;
+      if (typeof item === 'string' && /^https?:\\/\\//i.test(item) && !isOwnUrl(item)) continue;
       output[key] = cleanPublicJson(item);
     }
     return output;
