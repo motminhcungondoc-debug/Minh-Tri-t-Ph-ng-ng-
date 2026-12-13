@@ -37,7 +37,7 @@ Theo dõi Minh Triết Phương Đông để học theo từng chuyên đề. G�
 - Reuse the same episode research across channels, but tailor titles, captions, subtitles and aspect ratio to each platform.
 - Do not publish a source-dependent ritual or book chapter until its edition and rights status are checked.
 
-## First seven livestream episodes
+## First nine livestream core scripts
 1. Hán Nôm, Hán-Việt, Hán ngữ and Pinyin: why four layers must stay separate.
 2. Sớ sách: how to identify the occasion, structure and textual provenance of a sớ.
 3. Khoa nghi: how to distinguish a ritual family, an edition and a newly written template.
@@ -45,6 +45,10 @@ Theo dõi Minh Triết Phương Đông để học theo từng chuyên đề. G�
 5. Bát Tự: four pillars, stems/branches and solar terms, with one worked calendar example.
 6. Phong thủy: distinguish Loan Đầu and Lý Khí before applying either.
 7. Phật Số Học: the project's own framework, its assumptions, limits and examples.
+8. Tì Ni Nhật Dụng A.2347: bibliographic record, missing leaves and transcription method.
+9. Uy nghi Thiền môn: identify the edition and author before quoting; Thích Minh Tiến / Thích Thanh Tiến remain unverified candidates.
+
+The public Studio Livestream currently contains nine core scripts of approximately 4–7 minutes each. They are starter scripts, not yet complete 15–30 minute programmes; expand each with verified examples, live Q&A and source notes before calling the long-form series complete.
 
 ## Revenue path
 - Stage 1: free public education and livestream audience.
