@@ -6,13 +6,13 @@ Updated: 2026-12-13
 All public media use one identity: **Minh Triết Phương Đông**. TikTok, Facebook and YouTube must have matching name, avatar, banner language, description, link hub and recurring series. The existing personal TikTok identity is excluded: do not rename it, connect it, reuse its login, or cross-post to it.
 
 ## Channel status
-- YouTube: a public channel already appears under the brand name, handle `@minhtrietphuongdongytb`. Verify ownership and current analytics in YouTube Studio before changing channel metadata.
-- Link hub: the website currently references `https://beacons.ai/minhtrietphuongdong`; verify its outgoing TikTok/Facebook destinations before treating them as official.
-- TikTok brand account: target name “Minh Triết Phương Đông”; target handle `@minhtrietphuongdong` only if available. Not created/verified by this repository.
-- Facebook Page: target name “Minh Triết Phương Đông”; vanity URL/handle only after availability and ownership are verified.
+- YouTube: a public channel appears under the brand name, handle `@minhtrietphuongdongytb` (public search snapshot: about 4.18K subscribers). Confirm account ownership in YouTube Studio before changing channel metadata. Existing videos must not be deleted without Founder approval.
+- Link hub: `https://beacons.ai/minhtrietphuongdong` is a public brand-named page. Public search currently exposes its YouTube link and older brand copy; TikTok/Facebook destinations are not verified. The website therefore labels it only as “Trang liên kết thương hiệu”, not as a TikTok/Facebook link.
+- TikTok brand account: create a separate account named “Minh Triết Phương Đông”; `@minhtrietphuongdong` is only a candidate handle and availability/ownership is unverified. Never reuse the current personal TikTok “Nhật ký của Nam”.
+- Facebook Page: several public pages use the same or similar name; a public report also documented an impersonation page. The Founder must provide or verify the exact official Page URL before the website links it. Do not assume the separate “Học viện Minh Triết Phương Đông” is this project or merge the brands.
 - No account passwords, recovery codes or private tokens belong in this repository.
 
-## Shared profile copy
+## Public identity verification notes\n\nA public search found the YouTube channel and the Beacons brand page, but did not verify a TikTok brand account. Facebook has name collisions, so the exact official Page must be confirmed by the Founder. Until then, publish only the brand link hub and YouTube link. Do not link any personal account.\n\n## Shared profile copy
 
 ### Short bio
 Minh Triết Phương Đông — nghiên cứu Kinh Dịch, Tử Vi, Bát Tự, Phong thủy, Phật học và văn hóa Hán Nôm. Biên khảo có nguồn, giải thích dễ hiểu, ứng dụng tỉnh thức vào đời sống.
