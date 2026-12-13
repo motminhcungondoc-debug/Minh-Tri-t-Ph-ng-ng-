@@ -238,12 +238,6 @@ async function loadKnowledgeLibrary(){
   renderKnowledgeModules();
   renderDrawerDirectory();
   const sources=Array.isArray(sourceData.sources)?sourceData.sources:[];
-  const rightsUrlByStatus={
-   public_domain_work_cc_by_sa_transcription:'https://creativecommons.org/licenses/by-sa/4.0/',
-   open_metadata_cc_by_sa_source_files_linked:'https://creativecommons.org/licenses/by-sa/4.0/',
-   public_with_terms:'https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php',
-   public_with_item_level_terms:'https://cbetaonline.dila.edu.tw/doc/en/06-copyright.php'
-  };
   const selected=sources;
   sourceList.innerHTML=selected.map(s=>{
    const sourceLinks='<span>Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ của Minh Triết.</span>';
