@@ -51,9 +51,20 @@ const sanitizePublicTree = async directory => {
       }
     } else if (entry.isFile() && entry.name.endsWith('.html')) {
       const html = await readFile(path, 'utf8');
-      const clean = html.replace(/<a\b(?=[^>]*href=["']https?:\/\/([^/"']+))[^>]*>([\s\S]*?)<\/a>/gi,
-        (whole, host, label) => host === ownHost ? whole : label);
+      const clean = html
+        .replace(/<a\b(?=[^>]*href=["']https?:\/\/([^/"']+))[^>]*>([\s\S]*?)<\/a>/gi,
+          (whole, host, label) => host === ownHost ? whole : label)
+        .replace(/\s+(href|src)=["']https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com)[^"']+["']/gi, '')
+        .replace(/https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com)[^\s"'<>]+/gi, '[đường dẫn lưu trong hồ sơ biên tập nội bộ]');
       if (clean !== html) await writeFile(path, clean, 'utf8');
+    } else if (entry.isFile() && entry.name.endsWith('.css')) {
+      const css = await readFile(path, 'utf8');
+      const clean = css.replace(/url\((["']?)https?:\/\/[^)"']+\1\)/gi, 'none');
+      if (clean !== css) await writeFile(path, clean, 'utf8');
+    } else if (entry.isFile() && entry.name.endsWith('.js')) {
+      const js = await readFile(path, 'utf8');
+      const external = [...js.matchAll(/https?:\/\/[^\s"'<>]+/g)].map(match => match[0]).filter(url => !isOwnUrl(url));
+      if (external.length) throw new Error('Public JavaScript contains third-party URLs: ' + path);
     }
   }
 };
