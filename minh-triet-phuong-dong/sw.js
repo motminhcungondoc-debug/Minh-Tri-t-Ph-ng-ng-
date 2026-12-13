@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v42';
+const CACHE='minh-triet-app-shell-v43';
 const FILES=[
   './',
   './index.html',
