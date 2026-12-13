@@ -48,7 +48,7 @@ Theo dõi Minh Triết Phương Đông để học theo từng chuyên đề. G�
 8. Tì Ni Nhật Dụng A.2347: bibliographic record, missing leaves and transcription method.
 9. Uy nghi Thiền môn: identify the edition and author before quoting; Thích Minh Tiến / Thích Thanh Tiến remain unverified candidates.
 
-The public Studio Livestream currently contains nine core scripts of approximately 4–7 minutes each. They are starter scripts, not yet complete 15–30 minute programmes; expand each with verified examples, live Q&A and source notes before calling the long-form series complete.
+The public Studio Livestream currently contains three long-form scripts of approximately 10–12 minutes (Sớ sách, Khoa nghi, Tì Ni Nhật Dụng) and six short core scripts of approximately 2–4 minutes. The six short scripts still need expansion; none should be marketed as a 15–30 minute programme until the full script, examples, live Q&A and source notes are complete.
 
 ## Revenue path
 - Stage 1: free public education and livestream audience.
