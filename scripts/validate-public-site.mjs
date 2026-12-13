@@ -258,6 +258,18 @@ assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 assert.ok(appScript.includes('function buildAIPacket') && appScript.includes('không tái đăng hoặc phân phối ảnh/toàn văn khi chưa có quyền') && appScript.includes('OCR luôn là bản nháp phải đối chiếu ảnh gốc'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
+const buddhistLibrary = JSON.parse(await readFile(resolve(root, 'research/data/buddhist-library.json'), 'utf8'));
+const tuviReference = JSON.parse(await readFile(resolve(root, 'research/data/tu-vi-reference.json'), 'utf8'));
+const fengShuiGuide = JSON.parse(await readFile(resolve(root, 'research/data/feng-shui-field-guide.json'), 'utf8'));
+const buddhistTitles = buddhistLibrary.collections.reduce((sum, group) => sum + group.titles.length, 0);
+assert.ok(buddhistLibrary.collections.length >= 6 && buddhistTitles >= 40, 'Buddhist library must contain six traditions and at least 40 bibliographic entries');
+assert.equal(tuviReference.palaces.length, 12, 'Tử Vi reference must contain 12 palaces');
+assert.equal(tuviReference.main_stars.length, 14, 'Tử Vi reference must contain 14 main stars');
+assert.ok(fengShuiGuide.schools.length >= 8, 'Feng Shui guide must distinguish at least eight schools or practice domains');
+const buddhistPage = await readFile(resolve(root, 'research/thu-vien-phat-hoc.html'), 'utf8');
+assert.ok(buddhistPage.includes('id="search"') && buddhistPage.includes('buddhist-library.json'), 'Buddhist library page must expose searchable data-driven catalogue');
+const researchSitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+assert.ok(researchSitemap.includes('/research/thu-vien-phat-hoc.html'), 'Buddhist library must be included in sitemap');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
