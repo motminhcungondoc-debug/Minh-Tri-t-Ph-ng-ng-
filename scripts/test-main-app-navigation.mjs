@@ -7,6 +7,7 @@ const read=path=>readFile(resolve(root,path),'utf8');
 const app=await read('dist-public/minh-triet-phuong-dong/index.html');
 const appJs=await read('dist-public/minh-triet-phuong-dong/app.js');
 const appCss=await read('dist-public/minh-triet-phuong-dong/styles.css');
+const heritageCss=await read('dist-public/minh-triet-phuong-dong/heritage-app.css');
 const appSw=await read('dist-public/minh-triet-phuong-dong/sw.js');
 const manifest=JSON.parse(await read('dist-public/minh-triet-phuong-dong/manifest.webmanifest'));
 const domains=JSON.parse(await read('dist-public/data/catalog/knowledge-domains.json'));
@@ -19,6 +20,7 @@ assert.ok(app.includes('id="installAppBtn"'),'PWA install action must be visible
 assert.ok(appJs.includes('function renderDrawerDirectory') && appJs.includes('data-menu-topic'),'Directory must render and navigate to selected topic.');
 assert.ok(appJs.includes('beforeinstallprompt') && appJs.includes('appinstalled'),'PWA installation lifecycle must be wired.');
 assert.ok(appCss.includes('.mt-directory-group') && appCss.includes('.mt-install-app'),'Directory and install controls must be styled.');
+assert.ok(heritageCss.includes('.mt-mobile-dock{pointer-events:none}') && heritageCss.includes('.mt-mobile-dock-arrow{pointer-events:auto}'),'The page-flip dock must not block controls beneath its blank center area.');
 assert.ok(appSw.includes('minh-triet-app-shell-v46'),'App service-worker cache must be versioned.');
 assert.ok(Array.isArray(manifest.icons) && manifest.icons.length>0,'Installable app must declare an icon.');
 assert.equal(domains.domains.length,27,'The drawer must be backed by the canonical 27-domain catalogue.');
