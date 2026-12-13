@@ -205,7 +205,7 @@ assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.
 assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng'));
 assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.gov.vn'));
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
-assert.ok(researchCenter.includes('Phương pháp nghiên cứu hiện đại cho toàn bộ Minh Triết') && researchCenter.includes('Chuẩn nội dung livestream') && researchCenter.includes('Cổng nghiệm thu chung'), 'shared research standard must cover modern context, livestream and acceptance gates');
+assert.ok(researchCenter.includes('Phương pháp nghiên cứu hiện đại cho toàn bộ Minh Triết') && researchCenter.includes('Chuẩn nội dung Livestream') && researchCenter.includes('Cổng nghiệm thu chung'), 'shared research standard must cover modern context, livestream and acceptance gates');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
 assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
 assert.doesNotMatch(landing, /fonts\\.googleapis\\.com|fonts\\.gstatic\\.com/iu, 'public landing must not depend on remote font requests.');
