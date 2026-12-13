@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "status": "research_field_protocol_not_universal_fengshui_engine",
+  "schools": [
+    {
+      "id": "loan-dau",
+      "name": "Loan Đầu 巒頭",
+      "focus": "Địa hình, núi đồi, dòng nước, đường, khoảng mở, vật cản, hình thế công trình.",
+      "inputs": [
+        "Bản đồ và địa hình",
+        "Độ dốc và thoát nước",
+        "Đường giao thông và công trình lân cận",
+        "Hướng nhìn, khoảng mở và vật cản"
+      ],
+      "not_equivalent_to": "Không thay thế phép tính la bàn hoặc tinh bàn."
+    },
+    {
+      "id": "ly-khi",
+      "name": "Lý Khí 理氣",
+      "focus": "Phương vị, thời gian, quái tượng, lịch và quy tắc an bàn.",
+      "inputs": [
+        "Phương pháp đo hướng",
+        "Thời điểm và lịch dùng",
+        "Trường phái và ấn bản",
+        "Bảng an bàn có nguồn"
+      ],
+      "not_equivalent_to": "Không phải một công thức duy nhất."
+    },
+    {
+      "id": "bat-trach",
+      "name": "Bát Trạch 八宅",
+      "focus": "Quái mệnh, quái trạch, tọa-hướng và bảng tám khí theo một quy ước xác định.",
+      "inputs": [
+        "Năm sinh và quy tắc đổi năm",
+        "Giới tính nếu hệ phái dùng",
+        "Hướng nhà đo lặp",
+        "Bảng an vị tám khí có nguồn"
+      ],
+      "not_equivalent_to": "Mệnh Quái không đồng nghĩa Quái Trạch; không lấy bảng không rõ nguồn làm chuẩn."
+    },
+    {
+      "id": "tam-hop",
+      "name": "Tam Hợp 三合",
+      "focus": "Địa chi, sơn hướng và thủy pháp trong các truyền thống cụ thể.",
+      "inputs": [
+        "Sơn hướng",
+        "Địa chi và thủy khẩu",
+        "Ấn bản và quy tắc phái"
+      ],
+      "not_equivalent_to": "Không đồng nhất với Tam Nguyên hoặc Huyền Không."
+    },
+    {
+      "id": "tam-nguyen",
+      "name": "Tam Nguyên 三元",
+      "focus": "Chu kỳ thời vận và hệ thống phương vị theo truyền thống.",
+      "inputs": [
+        "Mốc thời gian",
+        "Quy tắc chuyển vận",
+        "Tọa-hướng",
+        "Bảng quy ước"
+      ],
+      "not_equivalent_to": "Không phải một bảng hướng tốt/xấu bất biến."
+    },
+    {
+      "id": "huyen-khong",
+      "name": "Huyền Không Phi Tinh 玄空飛星",
+      "focus": "Vận, tọa-hướng, tinh bàn và quy tắc an phi tinh.",
+      "inputs": [
+        "Thời điểm xây/sửa hoặc nhập trạch theo quy ước",
+        "Tọa-hướng đã đo",
+        "Phái và bảng an tinh",
+        "Quy tắc chuyển vận"
+      ],
+      "not_equivalent_to": "Không thể thay thế khảo sát Loan Đầu và không trộn tùy tiện với Bát Trạch."
+    },
+    {
+      "id": "duong-trach",
+      "name": "Dương Trạch 陽宅",
+      "focus": "Nhà ở và công trình sinh hoạt.",
+      "inputs": [
+        "Mặt bằng",
+        "Công năng từng phòng",
+        "Cửa, bếp, cầu thang, vệ sinh",
+        "Ánh sáng, thông gió, tiếng ồn, an toàn"
+      ],
+      "not_equivalent_to": "Không dùng nguyên tiêu chí Âm Trạch."
+    },
+    {
+      "id": "am-trach",
+      "name": "Âm Trạch 陰宅",
+      "focus": "Địa điểm mộ táng và văn hóa tang tục.",
+      "inputs": [
+        "Địa hình và thủy văn",
+        "Tập tục vùng miền",
+        "Quy định pháp lý và môi trường",
+        "Nguồn văn bản của trường phái"
+      ],
+      "not_equivalent_to": "Không áp dụng máy móc quy tắc nhà ở."
+    },
+    {
+      "id": "ta-ao",
+      "name": "Địa lý Tả Ao",
+      "focus": "Truyền thống văn bản địa lý Việt Nam; long, huyệt, sa, thủy, hướng và dị bản.",
+      "inputs": [
+        "Bản chứng và ký hiệu thư viện",
+        "Đối chiếu dị bản",
+        "Địa hình, thủy văn và quy hoạch thực tế",
+        "Phân biệt văn bản truyền thống và đánh giá kỹ thuật"
+      ],
+      "not_equivalent_to": "Không khẳng định mọi bản mang tên Tả Ao cùng tác giả hoặc cùng niên đại."
+    }
+  ],
+  "measurement_protocol": [
+    "Xác định đang đo hướng mặt nhà, cửa, trục công trình hay hướng nhìn; ghi rõ điểm đo.",
+    "Ghi ngày giờ, tọa độ/vị trí, thiết bị và người đo.",
+    "Đo lặp lại nhiều lần, lưu từng số đo và độ phân tán.",
+    "Nêu dùng Bắc từ hay Bắc thực; ghi nguồn và cách xử lý độ lệch từ.",
+    "Tránh nhiễu từ kim loại lớn, thiết bị điện và môi trường đo.",
+    "Đối chiếu hướng đo với mặt bằng, địa hình và công năng; không suy hướng từ ảnh."
+  ],
+  "site_survey": [
+    "Vị trí, ranh giới, loại công trình và quyền tiếp cận",
+    "Địa hình, độ dốc, đường, vật cản và công trình lân cận",
+    "Dòng chảy, cống, điểm ngập, thoát nước và dấu vết ẩm",
+    "Mặt bằng, cửa, phòng, cầu thang, bếp và khu vệ sinh",
+    "Ánh sáng, thông gió, nhiệt, tiếng ồn, điện và phòng cháy",
+    "Tọa-hướng, thiết bị, thời điểm, phương pháp và sai số",
+    "Trường phái, ấn bản, bảng an bàn, giả định và dị bản"
+  ],
+  "report_sections": [
+    "Phạm vi, mục đích và dữ liệu công trình",
+    "Sơ đồ, ảnh và ngày khảo sát",
+    "Dữ liệu đo tọa-hướng và sai số",
+    "Mô tả Loan Đầu và điều kiện môi trường quan sát được",
+    "Phân tích từng trường phái Lý Khí đã chọn, tách biệt",
+    "Đối chiếu Bát Trạch/Tam Hợp/Huyền Không nếu được yêu cầu",
+    "Khuyến nghị công năng, an toàn, ánh sáng, thông gió trước; diễn giải truyền thống ở mục riêng",
+    "Nguồn, giới hạn và điểm cần chuyên gia kỹ thuật xác minh"
+  ],
+  "evidence_note": "Tổng quan hệ thống năm 2023 của Han & Lin rà soát 36 nghiên cứu định lượng; kết luận bằng chứng về tác động phong thủy lên con người còn chưa rõ và chất lượng nghiên cứu có giới hạn. Không quảng bá phong thủy như khoa học đã xác nhận.",
+  "sources": [
+    "Han, K.-T. & Lin, J.-K. (2023). Empirical and quantitative studies of Feng Shui: A systematic review. Heliyon 9(9), e19532.",
+    "Ole Bruun. Fengshui in China: Geomantic Divination between State Orthodoxy and Popular Religion.",
+    "University of Chicago Press. Chinese Cosmographical Thought.",
+    "Thư viện Quốc gia Việt Nam – các bản Tả Ao chân truyền địa lý R.1651, R.1652 và Tả Ao gia truyền R.1879."
+  ]
+}
