@@ -78,9 +78,9 @@ const ritualEvidence = JSON.parse(await readFile(resolve(root, 'data/catalog/rit
 const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
 const sourceRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/source-register.json'), 'utf8'));
 for (const [label, data] of [['source register',sourceRegister],['Hán-Nôm source register',hanNomSources],['domain sources',domainSources],['calligraphy collection',calligraphyData],['ritual collections',ritualCollections]]) {
-  assert.ok(!/https?:\\/\\//i.test(JSON.stringify(data)), label+' must not expose third-party URLs in public data');
+  assert.ok(!JSON.stringify(data).includes('https://') && !JSON.stringify(data).includes('http://'), label+' must not expose third-party URLs in public data');
 }
-assert.ok(!/https?:\\/\\//i.test(appJs) && !/https?:\\/\\//i.test(sharedToolbar), 'public app scripts must not contain third-party URLs');
+assert.ok(!appJs.includes('https://') && !appJs.includes('http://') && !sharedToolbar.includes('https://') && !sharedToolbar.includes('http://'), 'public app scripts must not contain third-party URLs');
 await import('./validate-so-workshop.mjs');
 
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
