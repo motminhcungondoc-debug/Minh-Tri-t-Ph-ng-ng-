@@ -24,7 +24,7 @@ assert.ok(Array.isArray(manifest.icons) && manifest.icons.length>0,'Installable 
 assert.equal(domains.domains.length,27,'The drawer must be backed by the canonical 27-domain catalogue.');
 assert.ok(domains.domains.every(d=>d.name && Array.isArray(d.subdomains)),'Every domain must expose its subtopic list.');
 assert.ok(uyNghi.includes('Thích Minh Tiến') && uyNghi.includes('Thích Thanh Tiến'),'The uncertain author candidates must remain explicit pending verification.');
-assert.ok(uyNghi.includes('chưa có ảnh bìa') && uyNghi.includes('không trích nguyên văn'),'The unverified edition must not be falsely attributed or quoted.');
+assert.ok(uyNghi.includes('chưa có ảnh bìa') && uyNghi.includes('chưa trích nguyên văn'),'The unverified edition must not be falsely attributed or quoted.');
 assert.ok(pinyin.includes('Pinyin Quan thoại') && pinyin.includes('han-dictionary.json'),'The Mandarin/Pinyin dictionary must remain a separate view.');
 assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon),'Excluded source must not be used in these dedicated research spaces.');
 await access(resolve(root,'dist-public/research/uy-nghi-thien-mon.html'));
