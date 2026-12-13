@@ -6,13 +6,13 @@ Updated: 2026-12-13
 All public media use one identity: **Minh Triết Phương Đông**. TikTok, Facebook and YouTube must have matching name, avatar, banner language, description, link hub and recurring series. The existing personal TikTok identity is excluded: do not rename it, connect it, reuse its login, or cross-post to it.
 
 ## Channel status
-- YouTube: a public channel already appears under the brand name, handle `@minhtrietphuongdongytb`. Verify ownership and current analytics in YouTube Studio before changing channel metadata.
-- Link hub: the website currently references `https://beacons.ai/minhtrietphuongdong`; verify its outgoing TikTok/Facebook destinations before treating them as official.
-- TikTok brand account: target name “Minh Triết Phương Đông”; target handle `@minhtrietphuongdong` only if available. Not created/verified by this repository.
-- Facebook Page: target name “Minh Triết Phương Đông”; vanity URL/handle only after availability and ownership are verified.
+- YouTube: a public channel appears under the brand name, handle `@minhtrietphuongdongytb` (public search snapshot: about 4.18K subscribers). Confirm account ownership in YouTube Studio before changing channel metadata. Existing videos must not be deleted without Founder approval.
+- Link hub: `https://beacons.ai/minhtrietphuongdong` is a public brand-named page. Public search currently exposes its YouTube link and older brand copy; TikTok/Facebook destinations are not verified. The website therefore labels it only as “Trang liên kết thương hiệu”, not as a TikTok/Facebook link.
+- TikTok brand account: create a separate account named “Minh Triết Phương Đông”; `@minhtrietphuongdong` is only a candidate handle and availability/ownership is unverified. Never reuse the current personal TikTok “Nhật ký của Nam”.
+- Facebook Page: several public pages use the same or similar name; a public report also documented an impersonation page. The Founder must provide or verify the exact official Page URL before the website links it. Do not assume the separate “Học viện Minh Triết Phương Đông” is this project or merge the brands.
 - No account passwords, recovery codes or private tokens belong in this repository.
 
-## Shared profile copy
+## Public identity verification notes\n\nA public search found the YouTube channel and the Beacons brand page, but did not verify a TikTok brand account. Facebook has name collisions, so the exact official Page must be confirmed by the Founder. Until then, publish only the brand link hub and YouTube link. Do not link any personal account.\n\n## Shared profile copy
 
 ### Short bio
 Minh Triết Phương Đông — nghiên cứu Kinh Dịch, Tử Vi, Bát Tự, Phong thủy, Phật học và văn hóa Hán Nôm. Biên khảo có nguồn, giải thích dễ hiểu, ứng dụng tỉnh thức vào đời sống.
@@ -37,7 +37,7 @@ Theo dõi Minh Triết Phương Đông để học theo từng chuyên đề. G�
 - Reuse the same episode research across channels, but tailor titles, captions, subtitles and aspect ratio to each platform.
 - Do not publish a source-dependent ritual or book chapter until its edition and rights status are checked.
 
-## First seven livestream episodes
+## First nine livestream core scripts
 1. Hán Nôm, Hán-Việt, Hán ngữ and Pinyin: why four layers must stay separate.
 2. Sớ sách: how to identify the occasion, structure and textual provenance of a sớ.
 3. Khoa nghi: how to distinguish a ritual family, an edition and a newly written template.
@@ -45,6 +45,10 @@ Theo dõi Minh Triết Phương Đông để học theo từng chuyên đề. G�
 5. Bát Tự: four pillars, stems/branches and solar terms, with one worked calendar example.
 6. Phong thủy: distinguish Loan Đầu and Lý Khí before applying either.
 7. Phật Số Học: the project's own framework, its assumptions, limits and examples.
+8. Tì Ni Nhật Dụng A.2347: bibliographic record, missing leaves and transcription method.
+9. Uy nghi Thiền môn: identify the edition and author before quoting; Thích Minh Tiến / Thích Thanh Tiến remain unverified candidates.
+
+The public Studio Livestream currently contains nine core scripts of approximately 4–7 minutes each. They are starter scripts, not yet complete 15–30 minute programmes; expand each with verified examples, live Q&A and source notes before calling the long-form series complete.
 
 ## Revenue path
 - Stage 1: free public education and livestream audience.
