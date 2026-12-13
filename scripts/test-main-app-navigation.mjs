@@ -40,7 +40,7 @@ assert.ok(pinyin.includes('Pinyin Quan thoại') && pinyin.includes('han-diction
 assert.ok(khoaNghi.includes('Thủy Lục chư khoa') && khoaNghi.includes('Pháp Sự Khoa Nghi') && khoaNghi.includes('Tạp Tiếu chư khoa'),'Khoa nghi must have its own dedicated research dossier.');
 assert.ok(soSach.includes('Sớ, Điệp, Trạng') && soSach.includes('23 đầu sớ') && soSach.includes('Tấu Sớ Cúng Văn'),'Sớ books and ritual documents must have a separate research dossier.');
 assert.ok(khoaNghi.includes('/research/so-sach.html') && soSach.includes('/research/khoa-nghi.html'),'The two research workspaces must cross-link without merging their content.');
-assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon+livestream),'Excluded source must not be used in these dedicated research spaces.');
+assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon+livestream+khoaNghi+soSach+masterKhoaSo),'Excluded source must not be used in these dedicated research spaces.');
 assert.equal((livestream.match(/class=\"episode\"/g)||[]).length,9,'Livestream studio must contain nine core teleprompter scripts.');
 assert.ok(livestream.includes('Tử Vi') && livestream.includes('Bát Tự') && livestream.includes('Phong thủy') && livestream.includes('Phật Số Học'),'Livestream studio must cover the core systems.');
 assert.ok(livestream.includes('phần lõi khoảng 4–7 phút'),'Livestream script duration must be accurately described.');
