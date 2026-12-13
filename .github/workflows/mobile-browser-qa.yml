@@ -4,6 +4,12 @@ on:
     branches:
       - feature/han-nom-research-library-v0.1
     paths:
+      - 'public-site/research/**'
+      - 'public-site/shared/research-shell.*'
+      - 'public-site/sw.js'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/test-public-research-navigation.mjs'
+      - 'scripts/test-report-sessions.mjs'
       - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'
       - 'src/**'
@@ -12,6 +18,11 @@ on:
       - '.github/workflows/mobile-browser-qa.yml'
   pull_request:
     paths:
+      - 'public-site/research/**'
+      - 'public-site/shared/research-shell.*'
+      - 'public-site/sw.js'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/test-public-research-navigation.mjs'
       - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'
       - 'src/**'
@@ -37,6 +48,12 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Install CJK fallback fonts for glyph rendering checks
         run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+      - name: Assemble public research pages
+        run: node scripts/build-public-site.mjs
+      - name: Run public research navigation browser tests
+        run: node scripts/test-public-research-navigation.mjs
+      - name: Run report-session browser tests
+        run: node scripts/test-report-sessions.mjs
       - name: Run mobile browser regression suite
         run: node scripts/test-mobile-preview.mjs
       - name: Upload mobile screenshots
