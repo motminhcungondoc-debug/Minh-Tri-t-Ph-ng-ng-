@@ -19,7 +19,7 @@ body{background:var(--hm-paper);color:var(--hm-brown);letter-spacing:.005em}
   background:
     radial-gradient(circle at 78% 23%,rgba(220,190,132,.2) 0 1px,transparent 2px 100%),
     radial-gradient(ellipse at 78% 25%,rgba(196,161,99,.34) 0 10%,transparent 10.5%),
-    linear-gradient(90deg,rgba(20,35,29,.94) 0%,rgba(38,55,47,.78) 56%,rgba(38,55,47,.46) 100%),url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 54%/cover no-repeat;
+    linear-gradient(90deg,rgba(20,35,29,.94) 0%,rgba(38,55,47,.78) 56%,rgba(38,55,47,.46) 100%);
   border-bottom:1px solid var(--hm-gold)
 }
 .hero:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.8;
@@ -109,7 +109,7 @@ body{background:var(--hm-paper);color:var(--hm-brown);letter-spacing:.005em}
 
 /* Quiet CC0 Buddha watermark for short editorial cards; long research/source panels remain plain. */
 .card,.quick-card,.author{position:relative;isolation:isolate;overflow:hidden}
-.card:after,.quick-card:after,.author:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.045;filter:grayscale(1);background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 35%/cover no-repeat;pointer-events:none}
+.card:after,.quick-card:after,.author:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.045;filter:grayscale(1);background: center 35%/cover no-repeat;pointer-events:none}
 .card>*,.quick-card>*,.author>*{position:relative;z-index:1}
 
 
@@ -153,7 +153,7 @@ h1,h2,h3,h4,.brand strong{font-family:var(--hm-font-title)!important;letter-spac
 .hero h1{font-size:clamp(38px,6vw,64px);line-height:1.16}
 .section{position:relative;isolation:isolate;padding:clamp(32px,4vw,52px) 0}
 .section[style*="background:#eeefe8"],.section#danh-muc-khoa-nghi,.ritual-offer-public{
- background-image:linear-gradient(115deg,rgba(247,244,235,.94),rgba(239,237,224,.92)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg");
+ background-image:linear-gradient(115deg,rgba(247,244,235,.94),rgba(239,237,224,.92));
  background-position:center,right 18% center;background-size:cover,340px auto;background-repeat:no-repeat
 }
 .section h2{font-size:clamp(26px,3vw,36px);line-height:1.24;margin:8px 0 12px}
