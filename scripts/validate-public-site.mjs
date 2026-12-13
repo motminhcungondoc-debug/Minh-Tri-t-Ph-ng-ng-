@@ -211,7 +211,7 @@ assert.ok(thoMai.includes('Thư viện Quốc gia Việt Nam') && thoMai.include
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 assert.ok(researchCenter.includes('Phương pháp nghiên cứu hiện đại cho toàn bộ Minh Triết') && researchCenter.includes('Chuẩn nội dung Livestream') && researchCenter.includes('Cổng nghiệm thu chung'), 'shared research standard must cover modern context, livestream and acceptance gates');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
-assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
+assert.ok(appJs.includes('Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ') && !appJs.includes('https://'), 'source provenance must be presented locally without external source links');
 assert.doesNotMatch(landing, /fonts\\.googleapis\\.com|fonts\\.gstatic\\.com/iu, 'public landing must not depend on remote font requests.');
 assert.ok(landing.includes('Noto Serif TC') || landing.includes('Georgia'), 'public landing must retain local/system serif fallbacks.');
 for (const html of [research, design, thoMai, researchCenter]) {
