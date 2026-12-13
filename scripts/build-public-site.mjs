@@ -1,4 +1,4 @@
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const root = process.cwd();
@@ -14,6 +14,48 @@ const makeIndexable = html => {
     return html.replace(/<meta name="robots" content="[^"]+">/i, tag);
   }
   return html.replace(/<meta charset="[^"]+">/i, match => match + '\n  ' + tag);
+};
+
+const ownHost = 'minh-triet-phuong-dong-public.onrender.com';
+const isOwnUrl = value => {
+  try { return new URL(value).hostname === ownHost; } catch { return false; }
+};
+const cleanPublicJson = value => {
+  if (Array.isArray(value)) return value.map(cleanPublicJson);
+  if (value && typeof value === 'object') {
+    const output = {};
+    for (const [key, item] of Object.entries(value)) {
+      const mediaUrl = /(?:image|thumbnail|asset)_?url$/i.test(key);
+      if (typeof item === 'string' && /^https?:\\/\\//i.test(item) && !isOwnUrl(item) && !mediaUrl) continue;
+      output[key] = cleanPublicJson(item);
+    }
+    return output;
+  }
+  if (typeof value === 'string') {
+    return value.replace(/https?:\\/\\/[^\\s"'<>]+/gi, url => isOwnUrl(url) ? url : '[đường dẫn lưu trong hồ sơ biên tập nội bộ]');
+  }
+  return value;
+};
+const sanitizePublicTree = async directory => {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) {
+      await sanitizePublicTree(path);
+    } else if (entry.isFile() && entry.name.endsWith('.json')) {
+      try {
+        const parsed = JSON.parse(await readFile(path, 'utf8'));
+        await writeFile(path, JSON.stringify(cleanPublicJson(parsed), null, 2) + '\\n', 'utf8');
+      } catch (error) {
+        if (error instanceof SyntaxError) throw new Error('Public JSON could not be sanitized: ' + path);
+        throw error;
+      }
+    } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      const html = await readFile(path, 'utf8');
+      const clean = html.replace(/<a\\b(?=[^>]*href=["']https?:\\/\\/([^/"']+))[^>]*>([\\s\\S]*?)<\\/a>/gi,
+        (whole, host, label) => host === ownHost ? whole : label);
+      if (clean !== html) await writeFile(path, clean, 'utf8');
+    }
+  }
 };
 
 await rm(out, { recursive: true, force: true });
@@ -44,6 +86,12 @@ await copy('data/questionnaires', 'data/questionnaires');
 await copy('src/calendar', 'src/calendar');
 await copy('src/human-understanding', 'src/human-understanding');
 await copy('src/phat-so-hoc', 'src/phat-so-hoc');
+
+// The private ritual witness register is never part of the public allowlist.
+// Strip external source/rights URLs from public JSON and outbound anchors from
+// every copied HTML page; retain source names and bibliographic metadata.
+await rm(resolve(out, 'data/catalog/ritual-witnesses-private.json'), { force: true });
+await sanitizePublicTree(out);
 
 // Compact, reader-first presentation for the public ritual catalogue.
 const ritualPagePath = resolve(out, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html');
