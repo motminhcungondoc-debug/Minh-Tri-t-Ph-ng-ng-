@@ -109,8 +109,8 @@ assert.ok(app.includes('id="modules-space"') && !app.includes('class="ai-bridge"
 assert.ok(app.includes('href="./tro-ly.html">Trợ lý tiếp đón ↗</a>'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
 assert.ok(appJs.includes('Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ') && appJs.includes('source-rights'), 'source cards must preserve provenance notes without outbound links');
-assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('upload.wikimedia.org'), 'app must use the compact calm visual system');
-assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('upload.wikimedia.org'), 'landing page must use the same visual system');
+assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('radial-gradient'), 'app must use the compact calm visual system');
+assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('radial-gradient'), 'landing page must use the same visual system');
 assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') && publicSW.includes('/preview-site/fonts/HanaMinA-ProjectSubset.woff2'), 'bundled Han-Nom font files must be cached by both app shells');
 assert.ok(app.includes('Wikimedia Commons') && app.includes('LICENSE-Hanazono.txt'), 'image attribution and local font licence file must remain visible without external source links');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
