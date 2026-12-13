@@ -98,8 +98,8 @@ assert.ok(design.includes('Giao diện Minh Triết Phương Đông') && design.
 assert.ok(appCss.includes('Final typography system') && landingCss.includes('Final public typography system'), 'app and public landing must include the final unified typography rules.');
 assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('communityCopy') && !sharedToolbar.includes('zalo.me') && !sharedToolbar.includes('facebook.com') && !sharedToolbar.includes('mymemory.translated.net'), 'shared tools must remain local-only and must not send visitors or text to third parties');
 assert.ok(design.includes('Liên hệ') && !design.includes('zalo.me/09885599920'), 'unified interface page must not expose an external contact link.');
-assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
-assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
+assert.ok(research.includes('/shared/toolbar.js') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared local navigation and tools.');
+assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared local navigation and tools.');
 assert.ok(researchCenter.includes('class=\"research-layout\"') && researchCenter.includes('rs-mobilebar') && researchCenter.includes('rs-bottom-nav') && researchCenter.includes('rsSectionNav'), 'research center must provide desktop sidebar, mobile menu, mobile bottom navigation and section tabs.');
 const researchDomainPages = ['dao-mau.html','thien-mon.html','tang-le.html','tin-nguong-tam-linh.html','khao-co.html','tam-ly-nhan-cach.html','han-nom-thu-phap.html'];
 for (const page of researchDomainPages) {
