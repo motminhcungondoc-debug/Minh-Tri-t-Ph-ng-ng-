@@ -60,6 +60,15 @@ const sanitizePublicTree = async directory => {
       const css = await readFile(path, 'utf8');
       const clean = css.replace(/url\((["']?)https?:\/\/[^)"']+\1\)/gi, 'none');
       if (clean !== css) await writeFile(path, clean, 'utf8');
+    } else if (entry.isFile() && entry.name === 'LICENSE-Hanazono.txt') {
+      // Keep the complete licence text/copyright notice, but replace outbound
+      // reference URLs with their descriptive names in the public copy.
+      const notice = await readFile(path, 'utf8');
+      const clean = notice
+        .replace(/https?:\\/\\/www\\.debian\\.org\\/doc\\/packaging-manuals\\/copyright-format\\/1\\.0\\//gi, '[Debian copyright-format 1.0 standard]')
+        .replace(/http:\\/\\/fonts\\.jp\\/hanazono\\//gi, '[Hanazono Font upstream project]')
+        .replace(/http:\\/\\/scripts\\.sil\\.org\\/OFL/gi, '[SIL Open Font License FAQ]');
+      if (clean !== notice) await writeFile(path, clean, 'utf8');
     } else if (entry.isFile() && entry.name.endsWith('.js')) {
       const js = await readFile(path, 'utf8');
       const external = [...js.matchAll(/https?:\/\/[^\s"'<>]+/g)].map(match => match[0]).filter(url => !isOwnUrl(url));
