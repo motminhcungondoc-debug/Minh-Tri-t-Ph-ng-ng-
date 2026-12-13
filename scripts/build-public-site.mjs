@@ -26,13 +26,13 @@ const cleanPublicJson = value => {
     const output = {};
     for (const [key, item] of Object.entries(value)) {
       const mediaUrl = /(?:image|thumbnail|asset)_?url$/i.test(key);
-      if (typeof item === 'string' && /^https?:\\/\\//i.test(item) && !isOwnUrl(item) && !mediaUrl) continue;
+      if (typeof item === 'string' && /^https?:\/\//i.test(item) && !isOwnUrl(item) && !mediaUrl) continue;
       output[key] = cleanPublicJson(item);
     }
     return output;
   }
   if (typeof value === 'string') {
-    return value.replace(/https?:\\/\\/[^\\s"'<>]+/gi, url => isOwnUrl(url) ? url : '[đường dẫn lưu trong hồ sơ biên tập nội bộ]');
+    return value.replace(/https?:\/\/[^\s"'<>]+/gi, url => isOwnUrl(url) ? url : '[đường dẫn lưu trong hồ sơ biên tập nội bộ]');
   }
   return value;
 };
@@ -44,20 +44,19 @@ const sanitizePublicTree = async directory => {
     } else if (entry.isFile() && entry.name.endsWith('.json')) {
       try {
         const parsed = JSON.parse(await readFile(path, 'utf8'));
-        await writeFile(path, JSON.stringify(cleanPublicJson(parsed), null, 2) + '\\n', 'utf8');
+        await writeFile(path, JSON.stringify(cleanPublicJson(parsed), null, 2) + '\n', 'utf8');
       } catch (error) {
         if (error instanceof SyntaxError) throw new Error('Public JSON could not be sanitized: ' + path);
         throw error;
       }
     } else if (entry.isFile() && entry.name.endsWith('.html')) {
       const html = await readFile(path, 'utf8');
-      const clean = html.replace(/<a\\b(?=[^>]*href=["']https?:\\/\\/([^/"']+))[^>]*>([\\s\\S]*?)<\\/a>/gi,
+      const clean = html.replace(/<a\b(?=[^>]*href=["']https?:\/\/([^/"']+))[^>]*>([\s\S]*?)<\/a>/gi,
         (whole, host, label) => host === ownHost ? whole : label);
       if (clean !== html) await writeFile(path, clean, 'utf8');
     }
   }
 };
-
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
