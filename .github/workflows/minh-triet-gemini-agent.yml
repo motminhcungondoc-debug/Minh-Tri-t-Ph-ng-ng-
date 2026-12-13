@@ -1,0 +1,154 @@
+name: Minh Triet scheduled Gemini workstream
+
+on:
+  schedule:
+    # 15:00 and 19:00 Asia/Ho_Chi_Minh (GitHub cron uses UTC).
+    - cron: '0 8 * * *'
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Workstream to run
+        type: choice
+        required: true
+        default: afternoon
+        options:
+          - afternoon
+          - evening
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: minh-triet-gemini-agent
+  cancel-in-progress: false
+
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout the public release worktree
+        uses: actions/checkout@v4
+        with:
+          ref: release/public-review-2026-12-11-v2
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Determine work slot
+        id: slot
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_SLOT: ${{ inputs.slot }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            SLOT="$INPUT_SLOT"
+          else
+            case "$SCHEDULE" in
+              "0 8 * * *") SLOT="afternoon" ;;
+              "0 12 * * *") SLOT="evening" ;;
+              *) echo "::error::Unrecognized schedule: $SCHEDULE"; exit 1 ;;
+            esac
+          fi
+          echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+
+      - name: Require the free-tier API key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::Missing repository secret GEMINI_API_KEY. Add a Google AI Studio free-tier key; do not enable billing."
+            exit 1
+          fi
+
+      - name: Install Gemini CLI
+        run: npm install --global @google/gemini-cli@latest
+
+      - name: Create isolated work branch
+        id: branch
+        env:
+          SLOT: ${{ steps.slot.outputs.slot }}
+        run: |
+          git config user.name "Minh Triet AI Workstream"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="agent/gemini-$SLOT-$(date -u +%Y%m%d-%H%M%S)"
+          git switch --create "$BRANCH"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+
+      - name: Run Gemini in restricted edit mode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SLOT: ${{ steps.slot.outputs.slot }}
+        run: |
+          set -o pipefail
+          PROMPT="$(cat <<EOF
+          Read GEMINI.md and docs/agent-work-queue.md before starting.
+          You are the Minh Triết Phương Đông AI workstream executor. This is the $SLOT work slot.
+          Complete exactly one bounded high-priority task from the work queue.
+          Inspect existing material first and avoid duplicates. Use web search for source verification and record exact URLs and bibliographic details in the artifact.
+          Only modify public-site/research, public-site/livestream, docs/research, docs/marketing, data/catalog or bien-khao.
+          Do not change application code, .github, main, release settings, accounts, access controls, payments, secrets or customer-identifying data.
+          The Gemini project settings exclude shell-command execution. Do not attempt to bypass that restriction.
+          Do not attribute Uy nghi Thiền môn to either candidate name until an actual edition verifies it. Do not use the excluded source.
+          Create a concise report of files, sources, tests, uncertainty and the next acceptance item.
+          EOF
+          )"
+          gemini --approval-mode auto_edit --output-format text --prompt "$PROMPT" | tee "$RUNNER_TEMP/minh-triet-gemini-output.log"
+
+      - name: Check allowed changed paths
+        id: changes
+        run: |
+          CHANGED="$( { git diff --name-only; git ls-files --others --exclude-standard; } | sort -u )"
+          if [ -z "$CHANGED" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "No file changes were produced."
+            exit 0
+          fi
+          while IFS= read -r FILE; do
+            case "$FILE" in
+              public-site/research/*|public-site/livestream/*|docs/research/*|docs/marketing/*|data/catalog/*|bien-khao/*) ;;
+              *) echo "::error::Disallowed changed path: $FILE"; exit 1 ;;
+            esac
+          done <<< "$CHANGED"
+          echo "has_changes=true" >> "$GITHUB_OUTPUT"
+
+      - name: Build and validate public output
+        if: steps.changes.outputs.has_changes == 'true'
+        run: |
+          node scripts/validate-preview.mjs
+          node scripts/validate-content.mjs
+          node scripts/validate-so-workshop.mjs
+          node scripts/build-public-site.mjs
+          node scripts/validate-public-site.mjs
+          node scripts/test-main-app-navigation.mjs
+
+      - name: Commit, push and open a Draft PR
+        if: steps.changes.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLOT: ${{ steps.slot.outputs.slot }}
+          BRANCH: ${{ steps.branch.outputs.branch }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No staged changes; nothing to publish."
+            exit 0
+          fi
+          git commit -m "Gemini $SLOT research/content update"
+          git push --set-upstream origin "$BRANCH"
+          gh pr create --draft             --base release/public-review-2026-12-11-v2             --head "$BRANCH"             --title "Minh Triet AI workstream - $SLOT"             --body "Automated Gemini workstream. Local/public validators passed. Draft PR only; no merge or production deployment is performed by this workflow."
+
+      - name: Preserve the agent output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: minh-triet-gemini-${{ steps.slot.outputs.slot || 'manual' }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/minh-triet-gemini-output.log
+          if-no-files-found: ignore
+          retention-days: 7
