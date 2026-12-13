@@ -24,10 +24,9 @@ jobs:
           items = []
           for node in root.findall(".//item")[:25]:
               title = (node.findtext("title") or "").strip()
-              link = (node.findtext("link") or "").strip()
-              if title and link.startswith("https://"):
-                  items.append({"title":title,"url":link})
-          payload = {"updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source":"Google Trends Việt Nam","items":items}
+              if title:
+                  items.append({"title":title})
+          payload = {"updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"items":items}
           with open("public-site/bien-khao/xu-huong.json","w",encoding="utf-8") as f:
               json.dump(payload,f,ensure_ascii=False,indent=2)
               f.write("\n")
