@@ -251,6 +251,8 @@ try {
       const audienceText = await audience.locator('body').innerText();
       assert.ok(audienceText.includes('Câu hỏi kiểm tra quyền riêng tư'));
       assert.ok(!audienceText.includes('GHI CHÚ NỘI BỘ KHÔNG ĐƯỢC HIỆN'));
+      await livePage.locator('#question').fill('Nội dung cập nhật trực tiếp sau khi mở màn hình');
+      assert.equal(await audience.locator('#publicQuestion').innerText(), 'Nội dung cập nhật trực tiếp sau khi mở màn hình');
       await audience.close();
       await livePage.locator('#saveDraft').click();
       assert.ok(await livePage.evaluate(() => localStorage.getItem('mt-live-studio-v2')), 'Live Studio draft must save locally.');
