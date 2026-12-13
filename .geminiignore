@@ -1,0 +1,24 @@
+# Never expose local credentials or private operational data to the model.
+.git/
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credential*
+*secret*
+*token*
+private/
+admin/
+api/
+backups/
+customer-data/
+node_modules/
+dist/
+dist-public/
+coverage/
+test-artifacts/
+agent-logs/

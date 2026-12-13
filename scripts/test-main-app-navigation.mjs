@@ -14,6 +14,12 @@ const domains=JSON.parse(await read('dist-public/data/catalog/knowledge-domains.
 const uyNghi=await read('dist-public/research/uy-nghi-thien-mon.html');
 const pinyin=await read('dist-public/research/tu-dien-han-ngu-pinyin.html');
 const thienMon=await read('dist-public/research/thien-mon.html');
+const livestream=await read('dist-public/livestream/index.html');
+const geminiSettings=JSON.parse(await read('.gemini/settings.json'));
+const geminiGuide=await read('GEMINI.md');
+const agentRunner=await read('scripts/windows/Invoke-MinhTrietAgent.ps1');
+const taskInstaller=await read('scripts/windows/Install-MinhTrietAgentTasks.ps1');
+const agentIgnore=await read('.geminiignore');
 
 assert.ok(app.includes('id="menuBtn"') && app.includes('id="mtDirectoryTree"'),'Mobile hamburger and expandable directory must exist.');
 assert.ok(app.includes('id="installAppBtn"'),'PWA install action must be visible in the app drawer.');
@@ -28,7 +34,17 @@ assert.ok(domains.domains.every(d=>d.name && Array.isArray(d.subdomains)),'Every
 assert.ok(uyNghi.includes('Thích Minh Tiến') && uyNghi.includes('Thích Thanh Tiến'),'The uncertain author candidates must remain explicit pending verification.');
 assert.ok(uyNghi.includes('chưa có ảnh bìa') && uyNghi.includes('chưa trích nguyên văn'),'The unverified edition must not be falsely attributed or quoted.');
 assert.ok(pinyin.includes('Pinyin Quan thoại') && pinyin.includes('han-dictionary.json'),'The Mandarin/Pinyin dictionary must remain a separate view.');
-assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon),'Excluded source must not be used in these dedicated research spaces.');
+assert.ok(!/Thích Nhất Hạnh|Nhất Hạnh/.test(uyNghi+pinyin+thienMon+livestream),'Excluded source must not be used in these dedicated research spaces.');
+assert.equal((livestream.match(/class=\"episode\"/g)||[]).length,9,'Livestream studio must contain nine core teleprompter scripts.');
+assert.ok(livestream.includes('Tử Vi') && livestream.includes('Bát Tự') && livestream.includes('Phong thủy') && livestream.includes('Phật Số Học'),'Livestream studio must cover the core systems.');
+assert.ok(livestream.includes('phần lõi khoảng 4–7 phút'),'Livestream script duration must be accurately described.');
+assert.ok(geminiSettings.tools.exclude.includes('run_shell_command'),'Gemini CLI must not have direct shell-command access.');
+assert.ok(geminiGuide.includes('not a human employee') && geminiGuide.includes('Never change'), 'Agent roles and release restrictions must be explicit.');
+assert.ok(agentRunner.includes('release/public-review-2026-12-11-v2') && agentRunner.includes('gh pr create --draft'),'Local agent must create a Draft PR against the release branch.');
+assert.ok(!agentRunner.includes('--yolo') && !agentRunner.includes('git merge'),'Local agent must not bypass approval or merge.');
+assert.ok(taskInstaller.includes('Hour = 6') && taskInstaller.includes('Hour = 15') && taskInstaller.includes('Hour = 19'),'Windows tasks must be scheduled for 06:00, 15:00 and 19:00.');
+assert.ok(agentIgnore.includes('.env') && agentIgnore.includes('*.pem'),'Gemini context must exclude local credentials.');
 await access(resolve(root,'dist-public/research/uy-nghi-thien-mon.html'));
 await access(resolve(root,'dist-public/research/tu-dien-han-ngu-pinyin.html'));
+await access(resolve(root,'dist-public/livestream/index.html'));
 console.log('PASS: 27-domain drawer, PWA install path, separate Hán ngữ/Pinyin and Uy nghi Thiền môn research pages.');

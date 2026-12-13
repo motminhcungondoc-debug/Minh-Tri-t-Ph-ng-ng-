@@ -17,6 +17,13 @@ on:
       - 'scripts/validate-public-site.mjs'
       - 'scripts/validate-so-workshop.mjs'
       - 'scripts/test-main-app-navigation.mjs'
+      - 'scripts/windows/**'
+      - 'GEMINI.md'
+      - '.gemini/**'
+      - '.geminiignore'
+      - 'docs/agent-work-queue.md'
+      - 'docs/marketing/**'
+      - 'docs/research/**'
       - '.github/workflows/public-site-build.yml'
   push:
     branches:
