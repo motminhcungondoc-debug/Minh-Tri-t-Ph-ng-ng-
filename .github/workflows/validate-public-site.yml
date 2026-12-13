@@ -1,0 +1,34 @@
+name: Validate Minh Triet public web app
+on:
+  pull_request:
+    paths:
+      - 'minh-triet-phuong-dong/**'
+      - 'scripts/build-public-site.mjs'
+      - '.github/workflows/validate-public-site.yml'
+  push:
+    branches:
+      - feature/minh-triet-live-academy-2026-12-12
+    paths:
+      - 'minh-triet-phuong-dong/**'
+      - 'scripts/build-public-site.mjs'
+      - '.github/workflows/validate-public-site.yml'
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build allowlisted public site
+        run: node scripts/build-public-site.mjs
+      - name: Verify Live and Academy pages and navigation
+        run: |
+          test -s dist-public/minh-triet-phuong-dong/live.html
+          test -s dist-public/minh-triet-phuong-dong/academy.html
+          grep -q 'MINH TRIẾT LIVE' dist-public/minh-triet-phuong-dong/live.html
+          grep -q 'HỌC VIỆN KHOA NGHI' dist-public/minh-triet-phuong-dong/academy.html
+          grep -q 'href="./live.html"' dist-public/minh-triet-phuong-dong/index.html
+          grep -q 'href="./academy.html"' dist-public/minh-triet-phuong-dong/index.html
+          grep -q 'Trợ lý tiếp đón' dist-public/minh-triet-phuong-dong/index.html
+          grep -q 'name="robots" content="index,follow"' dist-public/minh-triet-phuong-dong/index.html

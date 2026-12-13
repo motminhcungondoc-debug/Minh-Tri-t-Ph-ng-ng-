@@ -219,6 +219,63 @@ try {
       await context.close();
       console.log(`PASS mobile viewport ${width}px — 11 screens, no horizontal overflow.`);
     }
+    // MINH TRIẾT LIVE Studio regression: responsive layout, consent boundary, audience window and platform setup.
+    for (const width of [360, 390, 412]) {
+      const liveContext = await browser.newContext({
+        viewport: { width, height: width === 360 ? 800 : width === 390 ? 844 : 915 },
+        isMobile: true,
+        hasTouch: true,
+        deviceScaleFactor: 2
+      });
+      const livePage = await liveContext.newPage();
+      const liveErrors = [];
+      livePage.on('pageerror', error => liveErrors.push(error.message));
+      livePage.on('dialog', dialog => dialog.accept());
+      await livePage.goto(`http://127.0.0.1:${port}/minh-triet-phuong-dong/live.html`, { waitUntil: 'networkidle' });
+      assert.equal(await livePage.locator('#preflight input').count(), 9, 'Live Studio must expose nine pre-flight checks.');
+      await noHorizontalOverflow(livePage, width, 'minh-triet-live');
+      await livePage.locator('#platform').selectOption('tiktok');
+      assert.equal(await livePage.locator('#platformLink').getAttribute('href'), 'https://livecenter.tiktok.com/activity/obs_onboarding');
+      assert.ok((await livePage.locator('#platformGuide').innerText()).includes('LIVE Center'));
+      await livePage.locator('#alias').fill('Khách thử nghiệm');
+      await livePage.locator('#question').fill('Câu hỏi kiểm tra quyền riêng tư');
+      await livePage.locator('#privateNotes').fill('GHI CHÚ NỘI BỘ KHÔNG ĐƯỢC HIỆN');
+      await livePage.locator('#dob').fill('1990-01-01');
+      assert.ok((await livePage.locator('#publicQuestion').innerText()).includes('chưa đồng ý công khai'));
+      await livePage.locator('#consent').check();
+      assert.equal(await livePage.locator('#publicQuestion').innerText(), 'Câu hỏi kiểm tra quyền riêng tư');
+      const popupPromise = livePage.waitForEvent('popup');
+      await livePage.locator('#openAudience').click();
+      const audience = await popupPromise;
+      await audience.waitForLoadState('domcontentloaded');
+      const audienceText = await audience.locator('body').innerText();
+      assert.ok(audienceText.includes('Câu hỏi kiểm tra quyền riêng tư'));
+      assert.ok(!audienceText.includes('GHI CHÚ NỘI BỘ KHÔNG ĐƯỢC HIỆN'));
+      await livePage.locator('#question').fill('Nội dung cập nhật trực tiếp sau khi mở màn hình');
+      assert.equal(await audience.locator('#publicQuestion').innerText(), 'Nội dung cập nhật trực tiếp sau khi mở màn hình');
+      await audience.close();
+      await livePage.locator('#saveDraft').click();
+      assert.ok(await livePage.evaluate(() => localStorage.getItem('mt-live-studio-v2')), 'Live Studio draft must save locally.');
+      const savedLiveDraft = await livePage.evaluate(() => JSON.parse(localStorage.getItem('mt-live-studio-v2')));
+      assert.equal(savedLiveDraft.privateNotes, undefined, 'Private notes must never enter local drafts.');
+      assert.equal(savedLiveDraft.dob, undefined, 'Birth dates must never enter local drafts.');
+      await livePage.locator('#alias').fill('Thay đổi tạm');
+      await livePage.locator('#loadDraft').click();
+      assert.equal(await livePage.locator('#alias').inputValue(), 'Khách thử nghiệm');
+      await livePage.locator('#streamUrl').fill('https://www.youtube.com/watch?v=abcdefghijk');
+      await livePage.locator('#loadPreview').click();
+      assert.ok((await livePage.locator('#previewArea iframe').getAttribute('src')).includes('youtube-nocookie.com/embed/'));
+      for (let i = 0; i < 9; i++) await livePage.locator('#preflight input').nth(i).check();
+      await livePage.locator('#consent').uncheck();
+      await livePage.locator('#markReady').click();
+      assert.ok((await livePage.locator('#liveState').innerText()).includes('OFFLINE'), 'Public content must not be marked ready without consent.');
+      await livePage.locator('#consent').check();
+      await livePage.locator('#markReady').click();
+      assert.ok((await livePage.locator('#liveState').innerText()).includes('SẴN SÀNG'));
+      assert.deepEqual(liveErrors, [], `Live Studio JavaScript errors at ${width}px: ${liveErrors.join('; ')}`);
+      await liveContext.close();
+      console.log(`PASS MINH TRIẾT LIVE Studio at ${width}px — privacy, audience view, local draft and platform preview.`);
+    }
     console.log('PASS: mobile UI interactions, Hán/Nôm lookup, reading, calligraphy, ritual research, local digitization and JSON export.');
   } finally {
     await browser.close();
