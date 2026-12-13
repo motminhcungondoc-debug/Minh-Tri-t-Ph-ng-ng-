@@ -13,7 +13,7 @@ This is an optional no-new-cost local automation path using Gemini CLI and Windo
 1. Open PowerShell in the repository root.
 2. Install Node.js 20+ if needed.
 3. Run `npm install -g @google/gemini-cli@latest` (free open-source CLI).
-4. Run `gemini` once and choose **Sign in with Google**. This caches authentication locally in the Windows user profile; it is not written into the repository.
+4. Open the repository in PowerShell, run `gemini` once, trust the repository folder when prompted and choose **Sign in with Google**. This caches authentication locally in the Windows user profile; it is not written into the repository.
 5. If using GitHub CLI, run `gh auth login` and verify `gh auth status`.
 6. Run `powershell -ExecutionPolicy Bypass -File .\scripts\windows\Install-MinhTrietAgentTasks.ps1`.
 
