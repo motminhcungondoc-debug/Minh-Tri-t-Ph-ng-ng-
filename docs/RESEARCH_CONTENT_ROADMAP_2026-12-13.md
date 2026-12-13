@@ -375,3 +375,28 @@ Mục tiêu trong ngày là hoàn thành kế hoạch, sửa được các lỗi
 - Thư viện bảo tàng có 26 hồ sơ ứng viên, phân biệt Chân/Khải, Hành, Thảo, Lệ, Triện và tác phẩm hỗn hợp. Ảnh chỉ được tải khi The Met API xác nhận `isPublicDomain=true`; bản thác được ghi rõ là bản thác, không nhầm với thủ bút.
 - Bổ sung thư mục giáo trình Điền Anh Chương theo ISBN, không sao chép scan/trang sách. Hành thư được tách riêng khỏi Thảo thư để tránh phân loại sai.
 - Browser QA mới kiểm tra đủ 26 hồ sơ, bộ lọc 6 nhóm, ít nhất một ảnh public domain, và tra cứu Rime theo mã Telex.
+
+## 19. Bổ sung dữ liệu nghiên cứu và thư viện Phật học — 13/12/2026
+
+### 19.1. Thư viện sách và văn bản Phật học
+- Đã tạo danh mục thư mục khởi đầu gồm **54 nhan đề** thuộc 6 nhóm: Tam Tạng Pāli; A-hàm Hán dịch; Đại thừa (Bát-nhã, Pháp hoa, Hoa nghiêm, Tịnh độ, Trung quán, Duy thức); Thiền học Đông Á; Kangyur/Tengyur và Phật giáo Tây Tạng; Phật giáo Việt Nam.
+- Mỗi mục có nhan đề Việt, nhan đề gốc Pāli/Sanskrit/Hán/Tạng khi có, nhóm văn bản và ghi chú nội dung/truyền bản. Đây là danh mục thư mục, không phải 54 bản toàn văn đã số hóa.
+- Nguồn đối chiếu: SuttaCentral; CBETA; SAT Daizōkyō Text Database; BDRC/BUDA; 84000; Pali Text Society; Thư viện Quốc gia Việt Nam; Viện Nghiên cứu Hán Nôm; Stanford Ho Center for Buddhist Studies.
+- Quyền sử dụng được quản lý theo từng ấn bản/bản dịch. Không tái phân phối scan, bản dịch hiện đại hoặc ảnh khi chưa xác minh giấy phép; bản thư mục không mặc nhiên tạo quyền sao chép.
+
+### 19.2. Tử Vi Đẩu Số — dữ liệu tham chiếu
+- Đã tách dữ liệu tham chiếu có cấu trúc: 12 cung, 14 chính tinh (phân hệ Tử Vi/Thiên Phủ), lục cát, lục sát, Tứ Hóa, trình tự đọc và danh sách ca kiểm thử biên.
+- Bổ sung các tình huống cần kiểm thử: giờ Tý sớm/muộn, chuyển ngày theo múi giờ, trước/sau Lập Xuân khi hệ phái yêu cầu, tháng nhuận, dữ liệu thiếu giờ và chuyển đổi âm-dương lịch.
+- **Trạng thái:** dữ liệu tham chiếu và bài biên khảo đã có; chưa tuyên bố hoàn thành engine an sao. Bảng Tứ Hóa, an phụ tinh, miếu/vượng/hãm và các quy ước phải lưu theo từng nguồn/trường phái; không trộn thành một bảng mặc định.
+
+### 19.3. Phong thủy — bản đồ trường phái và khảo sát
+- Đã tách dữ liệu cho 9 nhóm/phạm vi: Loan Đầu, Lý Khí, Bát Trạch, Tam Hợp, Tam Nguyên, Huyền Không Phi Tinh, Dương Trạch, Âm Trạch và Địa lý Tả Ao.
+- Bổ sung quy trình đo tọa-hướng, lưu nhiều lần đo và sai số, phân biệt Bắc từ/Bắc thực; phiếu khảo sát vị trí, địa hình, nước/thoát nước, mặt bằng, môi trường, phương vị và trường phái; cấu trúc báo cáo.
+- **Trạng thái:** có bài khảo cứu và cẩm nang khảo sát; chưa tuyên bố hoàn thành engine an bàn hoặc thay thế đánh giá kỹ thuật xây dựng/pháp lý.
+- Phải nêu đúng giới hạn bằng chứng thực nghiệm; không quảng bá phong thủy như khoa học đã xác nhận khả năng dự báo vận mệnh.
+
+### 19.4. Giao diện và kiểm thử
+- Đã tạo trang Thư viện sách Phật học có tìm kiếm/lọc theo 6 nhóm, giao diện responsive và liên kết từ Trung tâm nghiên cứu; đã bổ sung sitemap.
+- Bài Tử Vi và bài các trường phái Phong thủy liên kết tới phụ lục dữ liệu JSON tương ứng.
+- Public build/validator và mobile browser QA của PR mở rộng dữ liệu đã PASS trên commit được kiểm tra.
+- Các thay đổi đang ở nhánh/PR nháp; chưa merge hoặc deploy. Không đổi Render service, không phát sinh chi phí.
