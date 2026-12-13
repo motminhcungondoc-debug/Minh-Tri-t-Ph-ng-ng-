@@ -16,6 +16,7 @@ const pinyin=await read('dist-public/research/tu-dien-han-ngu-pinyin.html');
 const thienMon=await read('dist-public/research/thien-mon.html');
 const khoaNghi=await read('dist-public/research/khoa-nghi.html');
 const soSach=await read('dist-public/research/so-sach.html');
+const masterKhoaSo=await read('dist-public/research/khao-cuu-khoa-nghi-so-sach.html');
 const livestream=await read('dist-public/livestream/index.html');
 const antigravitySetup=await read('docs/antigravity-remote-agent-setup.md');
 const geminiGuide=await read('GEMINI.md');
