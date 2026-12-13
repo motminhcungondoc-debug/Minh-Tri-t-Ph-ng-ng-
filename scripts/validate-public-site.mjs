@@ -30,7 +30,7 @@ const required = [
   'src/human-understanding/preliminary-report.js'
 ];
 for (const path of required) await access(resolve(root, path));
-for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
+for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html','data/catalog/ritual-witnesses-private.json']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
@@ -77,6 +77,10 @@ const soRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/so-regi
 const ritualEvidence = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
 const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
 const sourceRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/source-register.json'), 'utf8'));
+for (const [label, data] of [['source register',sourceRegister],['Hán-Nôm source register',hanNomSources],['domain sources',domainSources],['calligraphy collection',calligraphyData],['ritual collections',ritualCollections]]) {
+  assert.ok(!/https?:\\/\\//i.test(JSON.stringify(data)), label+' must not expose third-party URLs in public data');
+}
+assert.ok(!/https?:\\/\\//i.test(appJs) && !/https?:\\/\\//i.test(sharedToolbar), 'public app scripts must not contain third-party URLs');
 await import('./validate-so-workshop.mjs');
 
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
