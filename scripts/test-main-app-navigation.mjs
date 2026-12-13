@@ -52,7 +52,7 @@ assert.ok(antigravitySetup.includes('Remote Agents') && antigravitySetup.include
 assert.ok(geminiGuide.includes('not a human employee') && geminiGuide.includes('Never change'), 'Agent roles and release restrictions must be explicit.');
 assert.ok(agentRunner.includes('release/public-review-2026-12-11-v2') && agentRunner.includes('gh pr create --draft') && agentRunner.includes('agy --mode=accept-edits'),'Local agent must use Antigravity and create a Draft PR against the release branch.');
 assert.ok(!agentRunner.includes('--yolo') && !agentRunner.includes('git merge') && !agentRunner.includes('GEMINI_API_KEY'),'Local agent must not bypass approval, merge or require a paid API key.');
-assert.ok(taskInstaller.includes('Hour = 6') && taskInstaller.includes('Hour = 15') && taskInstaller.includes('Hour = 19'),'Windows tasks must be scheduled for 06:00, 15:00 and 19:00.');
+assert.ok(taskInstaller.includes('Hour=6') && taskInstaller.includes('Hour=15') && taskInstaller.includes('Hour=19'),'Windows tasks must be scheduled for 06:00, 15:00 and 19:00.');
 assert.ok(taskInstaller.includes('antigravity.google/cli/install.ps1'),'Local installer must use the official Antigravity CLI installer.');
 await access(resolve(root,'dist-public/research/uy-nghi-thien-mon.html'));
 await access(resolve(root,'dist-public/research/tu-dien-han-ngu-pinyin.html'));
