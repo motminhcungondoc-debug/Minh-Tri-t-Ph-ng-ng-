@@ -83,7 +83,7 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
-assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
+assert.ok(app.includes('0988 559 9920') && !app.includes('href="https://zalo.me/09885599920"'), 'verified contact number must remain visible without a third-party outbound link.');
 assert.ok(app.includes('Khám phá các lĩnh vực') && landing.includes('Chọn lĩnh vực'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|cúng dường tự nguyện|Không gian chiêm bái trực tuyến/iu, 'public landing must not expose prices or imply a temple/offering service');
 assert.ok(landing.includes('/design-review/'));
