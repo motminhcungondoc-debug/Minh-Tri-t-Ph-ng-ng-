@@ -34,6 +34,7 @@ await copy('public-site/icon-192.svg', 'icon-192.svg');
 await copy('public-site/icon-512.svg', 'icon-512.svg');
 await copy('public-site/design-review', 'design-review');
 await copy('public-site/research', 'research');
+await copy('public-site/livestream', 'livestream');
 for (const file of ['index.html','styles.css','heritage-app.css','design-system.css','app.js','manifest.webmanifest','sw.js','icon.svg','tro-ly.html','tien-do.html','bang-gia.html','khoa-nghi-so-sach.html','cam-nang-gia-dinh.html']) {
   await copy('minh-triet-phuong-dong/' + file, 'minh-triet-phuong-dong/' + file);
 }
@@ -83,5 +84,5 @@ for (const relative of ['index.html','minh-triet-phuong-dong/index.html','previe
 
 await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\n', 'utf8');
 console.log('PASS: allowlisted public site assembled at dist-public/.');
-console.log('Included: public landing, main PWA, Hán-Nôm research PWA, public catalog data and required engines.');
+console.log('Included: public landing, main PWA, Hán-Nôm research PWA, livestream studio, public catalog data and required engines.');
 console.log('Excluded: api/, admin/, backups/, docs/, .github/, repository metadata and secrets.');
