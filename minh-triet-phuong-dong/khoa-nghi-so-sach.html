@@ -176,9 +176,9 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
 <label class="wide">Địa chỉ cư trú<input id="soAddress" autocomplete="street-address" placeholder="Số nhà, thôn/xóm, xã/phường, tỉnh/thành"></label>
 <label>Ngày lập sớ<input id="soDate" type="date"></label><label>Địa điểm hành lễ<input id="soPlace" placeholder="Tên chùa, đền, phủ hoặc tại gia"></label>
 <label class="wide">Duyên sự / mục đích lập sớ<textarea id="soPurpose" placeholder="Nêu việc cầu an, cầu siêu, lễ tiết hoặc sự việc cụ thể"></textarea></label>
-<label class="wide">Lời trình bày bổ sung<textarea id="soRequest" placeholder="Chỉ ghi điều đã được xác nhận"></textarea></label>\n<label class="wide">LÒNG SỚ · nội dung văn sớ<textarea id="soContent" rows="8" placeholder="Nhập phần lòng sớ đã được đối chiếu/hiệu đính. Đây là phần nội dung chính sẽ được dàn thành trang riêng. Không tự tạo lời văn nghi lễ khi chưa có bản chứng."></textarea></label>
-<label class="wide">Nguyên văn Hán / Nôm đã đối chiếu<textarea id="soHanText" placeholder="Chỉ nhập nguyên văn đã có bản chứng; giữ nguyên dị thể và chỗ khuyết"></textarea></label><label class="wide">Pinyin Quan thoại (chỉ áp dụng cho chữ Hán phù hợp; không áp dụng cho chữ Nôm)<textarea id="soPinyin" placeholder="Nhập Pinyin có dấu thanh đã kiểm tra theo ngữ cảnh; không tự sinh"></textarea></label>
-<label class="wide">Âm Hán–Việt / phiên âm đã kiểm tra<textarea id="soReading" placeholder="Nhập âm đọc đã đối chiếu; không tự động suy đoán"></textarea></label><label class="wide">Dịch nghĩa / chú giải<textarea id="soTranslation" placeholder="Bản dịch do người biên tập kiểm tra"></textarea></label><label>Ngày âm lịch (nhập tay)<input id="soLunarDate" placeholder="Ví dụ: ngày… tháng… năm…"></label><label>Can Chi (nhập theo bản đối chiếu)<input id="soCanChi" placeholder="Can Chi ngày/giờ nếu đã xác minh"></label><label class="wide">Ấn bản / bản chứng / vị trí trang tờ<input id="soEdition" placeholder="Tên bản, niên đại, ký hiệu lưu trữ, quyển, tờ/trang, dòng"></label>
+<label class="wide">Lời trình bày bổ sung<textarea id="soRequest" placeholder="Chỉ ghi điều đã được xác nhận"></textarea></label>\n<label class="wide">LÒNG SỚ · nội dung văn sớ<textarea id="soContent" rows="8" placeholder="Nhập nội dung đã biên tập; ghi rõ đây là bản cổ hay bản soạn mới. Không gán bản soạn mới thành văn bản cổ."></textarea></label>
+<label class="wide">Nguyên văn Hán / Nôm theo bản chứng<textarea id="soHanText" placeholder="Chỉ nhập nguyên văn đã có bản chứng; giữ nguyên dị thể và chỗ khuyết"></textarea></label><label class="wide">Pinyin Quan thoại (chỉ áp dụng cho chữ Hán phù hợp; không áp dụng cho chữ Nôm)<textarea id="soPinyin" placeholder="Nhập Pinyin có dấu thanh đã kiểm tra theo ngữ cảnh; không tự sinh"></textarea></label>
+<label class="wide">Âm Hán–Việt / phiên âm đã kiểm tra<textarea id="soReading" placeholder="Nhập âm đọc đã kiểm tra; không tự động suy đoán"></textarea></label><label class="wide">Dịch nghĩa / chú giải<textarea id="soTranslation" placeholder="Bản dịch do người biên tập kiểm tra"></textarea></label><label>Ngày âm lịch (nhập tay)<input id="soLunarDate" placeholder="Ví dụ: ngày… tháng… năm…"></label><label>Can Chi (nhập theo bản đối chiếu)<input id="soCanChi" placeholder="Can Chi ngày/giờ nếu đã xác minh"></label><label class="wide">Ấn bản / bản chứng / vị trí trang tờ<input id="soEdition" placeholder="Tên bản, niên đại, ký hiệu lưu trữ, quyển, tờ/trang, dòng"></label>
 <label class="wide">Mã nguồn / liên kết thư mục<input id="soSourceId" placeholder="Mã nguồn nội bộ hoặc URL thư viện/cơ quan lưu trữ"></label>
 <label>Tình trạng quyền sử dụng<select id="soRights"><option value="unknown">Chưa xác định</option><option value="metadata_only">Chỉ metadata và liên kết nguồn</option><option value="permission_pending">Đang chờ xin phép</option><option value="licensed">Đã có giấy phép / chấp thuận</option><option value="public_domain_verified">Đã xác minh tác phẩm gốc thuộc phạm vi công cộng</option><option value="third_party_restricted">Nguồn bên thứ ba hạn chế sử dụng</option></select></label>
 <label>Người hiệu đính<input id="soEditor" placeholder="Tên người đọc và kiểm tra bản thảo"></label>
@@ -195,7 +195,7 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
  </div>
  <p id="soProfileStatus" class="so-status" role="status" aria-live="polite">Chưa có hồ sơ được lưu. Dữ liệu chỉ nằm trong trình duyệt hiện tại.</p>
 </div>
-<div class="so-toolbar"><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
+<div class="so-toolbar"><button class="so-btn" id="soLoadModernSample" type="button">Nạp bản mẫu Quốc ngữ hiện đại</button><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
 <div class="so-sync-panel">
 <h4>GÓI ĐỒNG BỘ MÃ HÓA GIỮA CÁC THIẾT BỊ</h4>
 <p>Xuất toàn bộ bản nháp, hồ sơ tín chủ và danh sách in thành một tệp AES-GCM mã hóa. Chuyển tệp sang thiết bị khác rồi nhập bằng cùng cụm mật khẩu. Dữ liệu không được gửi lên máy chủ. Đây là đồng bộ thủ công bằng tệp, chưa phải đồng bộ đám mây tự động.</p>
@@ -208,14 +208,13 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
 <p class="so-status">Không gửi cụm mật khẩu cho bất kỳ ai. Nếu mất cụm mật khẩu, không thể giải mã tệp. Khi nhập, dữ liệu được gộp theo mã bản ghi; bản cũ không tự ghi đè bản mới.</p>
 </div>
 <div class="so-toolbar"><label style="font-size:12px;font-weight:700">Bản đã lưu <select id="soSavedSelect"><option value="">Chọn bản nháp</option></select></label><button class="so-btn" id="soLoad" type="button">Mở</button><button class="so-btn" id="soDelete" type="button">Xóa bản nháp</button></div>
-<p class="so-status" id="soStatus" role="status" aria-live="polite">Bản nháp tự lưu trên thiết bị hiện tại. Có thể chuyển dữ liệu thủ công giữa thiết bị bằng gói mã hóa AES-GCM; chưa có đồng bộ đám mây tự động. Nguyên văn, âm đọc, bản dịch và metadata bản chứng phải được biên tập/đối chiếu; công cụ không tự xác nhận quyền sử dụng.</p>
+<p class="so-status" id="soStatus" role="status" aria-live="polite">Bản nháp tự lưu trên thiết bị hiện tại. Có thể chuyển dữ liệu thủ công giữa thiết bị bằng gói mã hóa AES-GCM; chưa có đồng bộ đám mây tự động. Nguyên văn, âm đọc, bản dịch và metadata bản chứng phải được biên tập và kiểm tra; công cụ không tự xác nhận quyền sử dụng.</p>
 <div class="so-no-print"><h4 style="margin:16px 0 6px;color:#31513e">Danh sách in nhiều hộ</h4><div id="soBatch" class="so-batch"><p class="so-status">Chưa có bản nào.</p></div><div class="so-toolbar"><button class="so-btn primary" id="soPrintBatch" type="button">In toàn bộ danh sách</button><button class="so-btn" id="soClearBatch" type="button">Xóa danh sách in</button><label class="so-btn">Nhập JSON<input id="soImport" type="file" accept="application/json,.json" hidden></label><button class="so-btn" id="soCsvTemplate" type="button">Tải mẫu CSV hộ</button><label class="so-btn">Nhập danh sách hộ CSV<input id="soCsvImport" type="file" accept=".csv,text/csv" hidden></label></div><p class="so-status">CSV dùng các cột: name, household, address, recipient, purpose, request, place, date. Mỗi dòng tạo một bản trong danh sách in; kiểm tra lại trước khi in.</p></div>
 </section>
 <section class="so-panel so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:0 0 12px">2. Xem trước và đọc sớ</h3><div id="soPreviewMount" class="so-paper"><h3>MINH TRIẾT PHƯƠNG ĐÔNG</h3><div class="so-kind">BẢN NHÁP SOẠN THẢO · CHƯA HIỆU ĐÍNH NGHI LỄ</div><div class="so-body">Điền thông tin rồi bấm “Tạo bản xem trước”.</div></div><div id="soReader" class="so-reader" style="display:none"><div class="so-reader-head"><b>Thư phòng lật trang</b><span id="soPageCount">Trang 1/1</span></div><div class="so-reader-tools"><label>Lớp văn bản<select id="soReaderLayer"><option value="quocngu">Bản Quốc ngữ biên tập</option><option value="reading">Âm Hán–Việt đã nhập</option><option value="pinyin">Pinyin Quan thoại đã nhập</option><option value="translation">Bản dịch nghĩa đã nhập</option><option value="han">Nguyên văn Hán/Nôm</option></select></label><label>Giọng đọc<select id="soVoice"><option value="">Giọng mặc định của thiết bị</option></select></label><button class="so-btn" id="soFontDown" type="button">A−</button><button class="so-btn" id="soFontUp" type="button">A+</button></div><div id="soReaderPage" class="so-reader-page" tabindex="0" aria-label="Trang sớ; vuốt ngang để lật"><div id="soReaderPageBody" class="so-reader-page-body">Bản xem trước sẽ xuất hiện tại đây.</div><div class="so-reader-page-foot"><span>MINH TRIẾT PHƯƠNG ĐÔNG</span><span id="soPageNumber">1</span></div></div><div class="so-reader-controls"><button class="so-btn" id="soPrevPage" type="button">← Trang trước</button><button class="so-btn primary" id="soNextPage" type="button">Trang sau →</button><button class="so-btn" id="soReadAloud" type="button">▶ Đọc thành tiếng</button><button class="so-btn" id="soPause" type="button">Ⅱ Tạm dừng</button><button class="so-btn" id="soStop" type="button">■ Dừng</button></div><p class="so-status" id="soReaderStatus" aria-live="polite">Vuốt ngang trang để lật. Giọng đọc sử dụng bộ máy có sẵn trên thiết bị.</p></div></section>
 </div>
 <div id="soPrintStack" class="so-print-stack" style="display:none"></div>
-<div class="so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:20px 0 8px">3. Nguồn biên khảo và đối chiếu</h3><div class="so-sources">
-<p><b>Việt Lạc:</b> nhà cung cấp công bố Quốc ngữ/chữ Nho/song ngữ, tra hành trì Can Chi–phát tấu kể cả tháng nhuận và in nhiều hộ trong một lệnh; đây là mô tả nhà cung cấp, chưa phải kiểm định độc lập. <a href="https://vietlac.net/phan-mem-viet-so-tu-dong-viet-lac-phien-ban-dac-biet" target="_blank" rel="noopener">Trang sản phẩm Việt Lạc</a>.</p>
+<div class="so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:20px 0 8px">3. Cơ sở văn bản và thuật ngữ nghi lễ</h3><div class="so-sources">
 <p><b>Phân loại văn thư:</b> Từ điển Phật học trực tuyến phân biệt sớ, biểu, trạng, điệp và ghi nhận nhiều loại điệp trong thực hành Phật giáo Việt Nam. <a href="https://phatgiao.org.vn/tu-dien-phat-hoc-online/so-k5136.html" target="_blank" rel="noopener">Từ điển – Sớ</a> · <a href="https://phatgiao.org.vn/tu-dien-phat-hoc-online/diep-k3895.html" target="_blank" rel="noopener">Từ điển – Điệp</a>.</p>
 <p><b>Văn bản và truyền bản:</b> Viện Nghiên cứu Hán Nôm, Thư viện Quốc gia và Hội Bảo tồn Di sản chữ Nôm là đầu mối thư mục/số hóa; quyền sao chép vẫn phải kiểm tra từng tài liệu. <a href="https://hannom.vass.gov.vn/dan-luan" target="_blank" rel="noopener">Viện Nghiên cứu Hán Nôm</a> · <a href="https://nomfoundation.org/nom-project/Digital-Library-of-Han-Nom?uiLang=vn" target="_blank" rel="noopener">Thư viện số Hán Nôm</a>.</p>
 <p><b>Khoa nghi Phật giáo:</b> nghiên cứu về lịch sử nghi lễ, Mông Sơn, Thủy Lục và Giải Oan cần được đọc theo từng bản, không ghép thành một nghi quỹ chung. <a href="https://phatgiao.org.vn/phat-huy-nhung-gia-tri-tam-linh-va-xa-hoi-trong-nghi-le-phat-giao-d53971.html" target="_blank" rel="noopener">Nghi lễ Phật giáo</a> · <a href="https://tapchinghiencuuphathoc.vn/nguon-goc-y-nghia-va-cong-duc-cua-le-mong-son-thi-thuc.html" target="_blank" rel="noopener">Nghiên cứu Mông Sơn</a>.</p>
@@ -228,7 +227,7 @@ var types=[
 ["Lễ tiết · gia tiên · dân gian",["Sớ Giao Thừa","Sớ Tân Niên","Sớ Dâng Sao Giải Hạn","Sớ Giải Tam Tai","Sớ Giải Thái Tuế","Sớ Phúc Thọ","Sớ Táo Quân","Sớ Tất Niên","Sớ Rằm và Mùng Một","Sớ Thành Hoàng Bản Thổ","Sớ Thổ Công – Táo Quân","Sớ Thần Tài – Thổ Địa","Sớ Động Thổ","Sớ Nhập Trạch","Sớ Tạ Đất – Hoàn Long Mạch","Sớ Khai Trương","Sớ Cầu Tài Lộc","Sớ Công Danh – Thi Cử","Sớ Cầu Tự","Sớ Cầu Duyên","Sớ Tạ Mộ","Sớ Thanh Minh","Sớ Cúng Giỗ","Sớ Cầu Siêu Thai Nhi","Sớ Tuần Thất 49 ngày / 100 ngày"]],
 ["Đạo giáo · khoa nghi công văn",["Sớ Nguyên Đán Khánh Hạ","Sớ Ngọc Hoàng Khánh Hạ","Sớ Thượng Nguyên Thiên Quan","Sớ Trung Nguyên Địa Quan","Sớ Hạ Nguyên Thủy Quan","Sớ Thái Tuế","Sớ Huyền Thiên Thượng Đế","Sớ An Phụng Thần Vị","Sớ Nhương Tinh","Sớ Kỳ An bản cảnh"]],
 ["Nghi lễ địa phương · cần xác minh",["Sớ cầu ngư","Sớ ngoại cảnh / ngoại càng","Sớ cúng lễ thành","Sớ cúng bà Bổn mạng","Sớ Quan Thánh","Sớ cúng vớt đất"]],
-["Đầu mối sưu tầm · cần xác minh (chỉ tạo bản nháp)",["Sớ Lễ Phật","Sớ Cầu Siêu Phả Độ Gia Tiên","Sớ Vu Lan – Xá Tội Vong Nhân","Di cung hoán số sớ","Bản mệnh sớ","Nhương tinh sớ","Tống tam tai sớ","Giải mộc ách sớ","Giải Bạch Hổ tứ cửu sớ","Giải thệ nguyện chú trớ sớ","Giải quái giải mộng sớ","Thỉnh Phật Quan Âm sớ","Thỉnh Phật trừ ôn sớ","Thỉnh Phật phần sài sớ","Tiên sư sớ","Táo quân sớ","Sám hối Thổ Công sớ","Thỉnh Phật cắt đoạn sớ","Đoạn trừ tiền kiếp luân hồi sớ","Cắt đoạn tinh tổ thần truyền sớ","Cắt đoạn trùng tang hung thần sớ","Cắt đoạn phu thê quyến luyến cập phó mã sớ","Cắt đoạn cửu tỉnh trầm phù sớ","Hoàng tuyền thục mệnh sớ","Giải lôi khí ám bệnh nhân sớ","Giải lôi công tích lịch sớ","Lễ thiên thời sớ","Cầu tự bảo thai sớ","Bảo đồng bảo thai sớ","Lễ Thần Nông sớ","Tống hoàng trùng thử tước sớ","Sám tĩnh sớ","Sám viện sớ","Thí điền dung nhan sớ","Tống hỏa bộ sớ","Chẩn tế cô hồn sớ","Sám hối trung thiên sớ","Điền hoàn thổ sớ","Giải oan thường mệnh sớ","Đối kị tổ tiên sớ","Sám hối súc sinh sớ","Thỉnh Phổ môn đảo bệnh sớ","Thỉnh thần triều thiên sớ","Đào chung sớ","Hậu Phật sớ","Hoàn thành tháp sớ","Lễ Hà Bá Thủy Cung sớ","Lễ Chúa Liễu Hạnh sớ (Phủ Giầy)","Chúc đài sớ","Tiến gia tiên các tiết thông dụng sớ"]]
+["Mục cần xác minh bản chứng (chỉ tạo bản nháp)",["Sớ Lễ Phật","Sớ Cầu Siêu Phả Độ Gia Tiên","Sớ Vu Lan – Xá Tội Vong Nhân","Di cung hoán số sớ","Bản mệnh sớ","Nhương tinh sớ","Tống tam tai sớ","Giải mộc ách sớ","Giải Bạch Hổ tứ cửu sớ","Giải thệ nguyện chú trớ sớ","Giải quái giải mộng sớ","Thỉnh Phật Quan Âm sớ","Thỉnh Phật trừ ôn sớ","Thỉnh Phật phần sài sớ","Tiên sư sớ","Táo quân sớ","Sám hối Thổ Công sớ","Thỉnh Phật cắt đoạn sớ","Đoạn trừ tiền kiếp luân hồi sớ","Cắt đoạn tinh tổ thần truyền sớ","Cắt đoạn trùng tang hung thần sớ","Cắt đoạn phu thê quyến luyến cập phó mã sớ","Cắt đoạn cửu tỉnh trầm phù sớ","Hoàng tuyền thục mệnh sớ","Giải lôi khí ám bệnh nhân sớ","Giải lôi công tích lịch sớ","Lễ thiên thời sớ","Cầu tự bảo thai sớ","Bảo đồng bảo thai sớ","Lễ Thần Nông sớ","Tống hoàng trùng thử tước sớ","Sám tĩnh sớ","Sám viện sớ","Thí điền dung nhan sớ","Tống hỏa bộ sớ","Chẩn tế cô hồn sớ","Sám hối trung thiên sớ","Điền hoàn thổ sớ","Giải oan thường mệnh sớ","Đối kị tổ tiên sớ","Sám hối súc sinh sớ","Thỉnh Phổ môn đảo bệnh sớ","Thỉnh thần triều thiên sớ","Đào chung sớ","Hậu Phật sớ","Hoàn thành tháp sớ","Lễ Hà Bá Thủy Cung sớ","Lễ Chúa Liễu Hạnh sớ (Phủ Giầy)","Chúc đài sớ","Tiến gia tiên các tiết thông dụng sớ"]]
 ];
 var $=function(id){return document.getElementById(id)},key="minhtriet.so.drafts.v1",batchKey="minhtriet.so.batch.v1",profileKey="minhtriet.so.profiles.v1";
 var esc=function(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
@@ -505,5 +504,93 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
   panel.hidden=true;
  });
  showHome();
+})();
+
+/* Original Vietnamese drafts for demonstration; never label these as historical sớ texts. */
+(function(){
+var button=document.getElementById("soLoadModernSample");
+if(!button)return;
+var samples={
+peace:{
+type:"Sớ cầu an",
+purpose:"Thành kính cầu nguyện bình an, sức khỏe và sự hòa thuận cho gia đình; nguyện thực hành điều thiện.",
+request:"Nguyện cho mỗi thành viên biết chăm sóc sức khỏe, sống chân chính, biết nhường nhịn và tìm sự trợ giúp y tế phù hợp khi cần.",
+content:[
+"Nam mô Bổn Sư Thích Ca Mâu Ni Phật. (Chỉ giữ câu niệm này nếu phù hợp pháp môn và nghi thức nơi hành lễ.)",
+"",
+"Hôm nay, ngày [ngày tháng năm], tại [địa điểm], tín chủ [họ tên], đại diện gia đình [tên hộ], thành kính dâng lời trình bạch.",
+"",
+"Vì lòng kính tin và nguyện hướng thiện, chúng con xin tưởng nhớ ân đức Tam Bảo, các bậc tiền nhân và những người đã nâng đỡ gia đình. Chúng con tự nhắc mình giữ gìn thân tâm, nói lời chân thật, làm việc ngay lành và tôn trọng mọi người.",
+"",
+"Chúng con nguyện cho các thành viên trong gia đình được bình an trong khả năng và nhân duyên của mình; người cao tuổi được chăm nom, trẻ nhỏ được dưỡng dục, người đang gặp khó khăn có thêm nghị lực và sự trợ giúp thích hợp.",
+"",
+"Nếu có người đau ốm, nguyện cho người ấy được tiếp cận thầy thuốc và phương pháp chăm sóc phù hợp; gia đình biết lắng nghe hướng dẫn chuyên môn, không mê tín, không bỏ điều trị cần thiết.",
+"",
+"Chúng con nguyện lấy việc sống thiện, giữ hòa khí, giúp đỡ người khác và sửa đổi điều chưa tốt làm nền tảng cho lời cầu nguyện hôm nay.",
+"",
+"Kính trình và hồi hướng các điều lành đã thực hành. Lời nguyện này là bản soạn mới bằng Quốc ngữ, không phải nguyên văn một bản sớ cổ."
+].join("\n")
+},
+memorial:{
+type:"Sớ cầu siêu",
+purpose:"Tưởng niệm người thân đã mất và nhắc nhở con cháu sống hiếu kính, làm điều thiện.",
+request:"Nguyện gia đình giữ sự tưởng nhớ trong sáng, chăm lo người còn sống và thực hành việc thiện phù hợp với hoàn cảnh.",
+content:[
+"Nam mô Bổn Sư Thích Ca Mâu Ni Phật. (Điều chỉnh theo pháp môn và nghi thức của nơi hành lễ.)",
+"",
+"Hôm nay, ngày [ngày tháng năm], tại [địa điểm], gia đình [tên hộ] thành kính tưởng niệm [họ tên người đã mất], pháp danh nếu có: [thông tin đã xác nhận].",
+"",
+"Chúng con tưởng nhớ công ơn, tình cảm và những điều tốt đẹp người đã để lại. Những thiếu sót trong đời sống, chúng con xin tự nhắc mình học cách cảm thông, sửa đổi và sống có trách nhiệm hơn.",
+"",
+"Nguyện đem những việc thiện lành mà gia đình đã và sẽ thực hành để hồi hướng theo niềm tin và truyền thống của gia đình. Nguyện cho người còn sống biết thương yêu, chăm sóc nhau, không vì nghi lễ mà gây tốn kém hoặc tranh chấp.",
+"",
+"Chúng con hiểu đây là lời tưởng niệm và lời nguyện theo niềm tin; không dùng bản văn này để khẳng định một kết quả siêu hình chắc chắn.",
+"",
+"Kính trình. Bản văn Quốc ngữ mới biên soạn, cần được người phụ trách nghi lễ xem xét trước khi sử dụng."
+].join("\n")
+},
+vuLan:{
+type:"Sớ Vu Lan",
+purpose:"Bày tỏ lòng hiếu kính và tri ân cha mẹ, người dưỡng dục; nhắc nhở trách nhiệm chăm sóc gia đình.",
+request:"Nguyện cho người còn cha mẹ biết quan tâm, chăm sóc thiết thực; người đã mất được con cháu tưởng niệm bằng việc thiện và nếp sống có trách nhiệm.",
+content:[
+"Nam mô Đại Hiếu Mục Kiền Liên Bồ Tát. (Chỉ sử dụng danh hiệu và lời niệm theo nghi thức được cơ sở hành lễ chấp thuận.)",
+"",
+"Hôm nay, nhân mùa Vu Lan, tại [địa điểm], tín chủ [họ tên], đại diện gia đình [tên hộ], thành kính dâng lời tưởng niệm và tri ân.",
+"",
+"Chúng con ghi nhớ công ơn sinh thành, dưỡng dục và sự nâng đỡ của cha mẹ, ông bà, thầy tổ cùng những người đã chăm nom mình. Chúng con tự nhắc phải thể hiện lòng hiếu kính bằng lời nói hòa nhã, sự chăm sóc thiết thực và trách nhiệm trong đời sống.",
+"",
+"Nguyện cho cha mẹ và người thân còn hiện tiền được quan tâm, thăm hỏi, chăm sóc sức khỏe và có đời sống an ổn trong điều kiện thực tế. Nguyện cho người đã khuất được con cháu tưởng nhớ bằng việc thiện, sự đoàn kết và nếp sống ngay lành.",
+"",
+"Chúng con không lấy lễ vật lớn nhỏ làm thước đo hiếu nghĩa; tùy khả năng mà thực hành tiết kiệm, không vay mượn hoặc gây áp lực cho gia đình.",
+"",
+"Kính trình. Bản văn Quốc ngữ mới biên soạn, không phải nguyên văn một bản sớ cổ; cần rà soát theo nghi thức địa phương trước khi dùng."
+].join("\n")
+}
+};
+button.addEventListener("click",function(){
+var existing=document.getElementById("soContent").value.trim()||document.getElementById("soPurpose").value.trim();
+if(existing&&!window.confirm("Nạp mẫu sẽ thay thế phần mục đích, lời trình bày và lòng sớ hiện tại. Tiếp tục?"))return;
+var type=document.getElementById("soType").value;
+var sample=type.indexOf("cầu siêu")>=0? samples.memorial : type.toLowerCase().indexOf("vu lan")>=0? samples.vuLan : samples.peace;
+document.getElementById("soGroup").value="Phật giáo · cầu an, cầu siêu, hiếu sự";
+document.getElementById("soType").value=sample.type;
+document.getElementById("soLanguage").value="Quốc ngữ";
+document.getElementById("soRecipient").value="Tam Bảo / đối tượng kính dâng theo nghi thức nơi hành lễ";
+document.getElementById("soPurpose").value=sample.purpose;
+document.getElementById("soRequest").value=sample.request;
+document.getElementById("soContent").value=sample.content;
+document.getElementById("soHanText").value="";
+document.getElementById("soPinyin").value="";
+document.getElementById("soReading").value="";
+document.getElementById("soTranslation").value="";
+document.getElementById("soEdition").value="Bản Quốc ngữ hiện đại · 13/12/2026 · bản nháp";
+document.getElementById("soSourceId").value="MT-DRAFT-MODERN-2026-12-13";
+document.getElementById("soRights").value="unknown";
+document.getElementById("soEditor").value="Dự thảo AI · chờ Founder duyệt";
+document.getElementById("soSource").value="Bản soạn mới cho mục đích minh họa; không trích nguyên văn từ văn bản cổ.";
+current=null;preview();
+say("Đã nạp bản mẫu Quốc ngữ hiện đại. Đây là bản soạn mới, chưa được Founder/chuyên gia duyệt và không phải nguyên văn Hán Nôm cổ.");
+});
 })();
 </script></body></html>
