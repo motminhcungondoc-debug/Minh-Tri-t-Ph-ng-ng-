@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..\\..')).Path
+$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 if (-not (Test-Path (Join-Path $RepoRoot '.git'))) { throw 'The installer must remain inside a Git clone of Minh Triết.' }
 Set-Location $RepoRoot
 
