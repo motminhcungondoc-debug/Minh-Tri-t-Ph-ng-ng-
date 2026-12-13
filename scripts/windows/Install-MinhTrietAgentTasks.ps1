@@ -1,46 +1,29 @@
-$ErrorActionPreference = 'Stop'
-$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
-if (-not (Test-Path (Join-Path $RepoRoot '.git'))) { throw 'The installer must remain inside a Git clone of Minh Triết.' }
+$ErrorActionPreference='Stop'
+$RepoRoot=(Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
+if(-not(Test-Path (Join-Path $RepoRoot '.git'))){throw 'The installer must remain inside the Minh Triết Git clone.'}
 Set-Location $RepoRoot
-
-$Node = Get-Command node -ErrorAction SilentlyContinue
-$Npm = Get-Command npm -ErrorAction SilentlyContinue
-if (-not $Node -or -not $Npm) { throw 'Install Node.js 20+ first. It includes npm.' }
-$NodeVersionText = (& node -p 'process.versions.node').Trim()
-if ([version]$NodeVersionText -lt [version]'20.0') { throw "Node.js $NodeVersionText is too old; install Node.js 20+." }
-
-if (-not (Get-Command gemini -ErrorAction SilentlyContinue)) {
-  Write-Host 'Installing the free open-source Gemini CLI…'
-  & npm install -g @google/gemini-cli@latest
-  if ($LASTEXITCODE -ne 0) { throw 'Gemini CLI installation failed.' }
+if(-not [Environment]::Is64BitOperatingSystem){throw 'Local Antigravity CLI requires supported 64-bit Windows. Use cloud Remote Agents on a 32-bit PC.'}
+if(-not(Get-Command node -ErrorAction SilentlyContinue)){throw 'Install Node.js 20+ for repository validation.'}
+$nv=(& node -p 'process.versions.node').Trim();if([version]$nv -lt [version]'20.0'){throw "Node.js $nv is too old; install Node.js 20+."}
+if(-not(Get-Command agy -ErrorAction SilentlyContinue)){
+ $yes=Read-Host 'Install the official free Antigravity CLI now? (Y/N)'
+ if($yes -notin @('Y','y')){Write-Host 'Install later from https://antigravity.google/cli/install.ps1';exit 0}
+ irm https://antigravity.google/cli/install.ps1|iex
 }
-if (-not (Get-Command gemini -ErrorAction SilentlyContinue)) { throw 'Gemini CLI is not on PATH. Restart PowerShell and try again.' }
-
-Write-Host ''
-Write-Host 'Before scheduling, run "gemini" once in this repository and complete Sign in with Google.'
-Write-Host 'If you want automatic Draft PR creation, install GitHub CLI and run "gh auth login".'
-$Confirm = Read-Host 'Have you completed Gemini Google sign-in and Git authentication? (Y/N)'
-if ($Confirm -notin @('Y','y')) { Write-Host 'Stop here. Complete sign-in, then run this installer again.'; exit 0 }
-
-$Runner = Join-Path $RepoRoot 'scripts\windows\Invoke-MinhTrietAgent.ps1'
-if (-not (Test-Path $Runner)) { throw "Runner not found: $Runner" }
-$Principal = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
-$Settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable
-
-$Slots = @(
-  @{ Name = 'morning'; Hour = 6 },
-  @{ Name = 'afternoon'; Hour = 15 },
-  @{ Name = 'evening'; Hour = 19 }
-)
-foreach ($Slot in $Slots) {
-  $At = (Get-Date).Date.AddHours($Slot.Hour)
-  $Trigger = New-ScheduledTaskTrigger -Daily -At $At
-  $Arguments = '-NoProfile -ExecutionPolicy Bypass -File "' + $Runner + '" -Slot ' + $Slot.Name
-  $Action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $Arguments
-  $TaskName = "MinhTriet-Gemini-$($Slot.Name)"
-  Register-ScheduledTask -TaskName $TaskName -Action $Action -Trigger $Trigger -Settings $Settings -Principal $Principal -Description "Minh Triet local AI workstream ($($Slot.Name)); creates Draft PR only." -Force | Out-Null
-  Write-Host "Registered $TaskName at $($At.ToString('HH:mm')) local time."
+if(-not(Get-Command agy -ErrorAction SilentlyContinue)){throw 'Antigravity CLI not on PATH. Restart PowerShell and retry.'}
+Write-Host 'Run agy once, sign in with a personal Google Account and trust this repository.'
+Write-Host 'Use the free individual plan only; do not buy credits or enable billing.'
+$ok=Read-Host 'Have you completed Google sign-in and Git authentication? (Y/N)'
+if($ok -notin @('Y','y')){Write-Host 'Complete sign-in and run this installer again.';exit 0}
+$Runner=Join-Path $RepoRoot 'scripts\windows\Invoke-MinhTrietAgent.ps1'
+$Principal=New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
+$Settings=New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable
+$Slots=@(@{Name='morning';Hour=6},@{Name='afternoon';Hour=15},@{Name='evening';Hour=19})
+foreach($slot in $Slots){
+ $At=(Get-Date).Date.AddHours($slot.Hour);$Trigger=New-ScheduledTaskTrigger -Daily -At $At
+ $Args='-NoProfile -ExecutionPolicy Bypass -File "'+$Runner+'" -Slot '+$slot.Name
+ $Action=New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $Args
+ Register-ScheduledTask -TaskName "MinhTriet-Antigravity-$($slot.Name)" -Action $Action -Trigger $Trigger -Settings $Settings -Principal $Principal -Description 'Minh Triet local Antigravity workstream; Draft PR only.' -Force|Out-Null
+ Write-Host "Registered $($slot.Name) at $($At.ToString('HH:mm')) local time."
 }
-Write-Host ''
-Write-Host 'Scheduled. The PC must be powered on and online; StartWhenAvailable may run a missed task after the next startup.'
-Write-Host 'No task merges PRs or deploys production.'
+Write-Host 'PC must be on and online. Use cloud Remote Agents if it is off or unsupported.'
