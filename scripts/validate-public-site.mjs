@@ -264,6 +264,27 @@ assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 assert.ok(appScript.includes('function buildAIPacket') && appScript.includes('không tái đăng hoặc phân phối ảnh/toàn văn khi chưa có quyền') && appScript.includes('OCR luôn là bản nháp phải đối chiếu ảnh gốc'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
+// Whole-artifact outbound URL audit: only the project's own canonical host is allowed.
+const auditFiles = async directory => {
+  const hits = [];
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) hits.push(...await auditFiles(path));
+    else if (entry.isFile() && /\\.(?:html|js|mjs|css|json|webmanifest|xml|txt|svg)$/i.test(entry.name)) {
+      const body = await readFile(path, 'utf8');
+      const urls = [...body.matchAll(/https?:\\/\\/[^\\s"'<>\\])]+/gi)].map(m => m[0]);
+      const external = urls.filter(url => {
+        try { return new URL(url).hostname !== 'minh-triet-phuong-dong-public.onrender.com' && url !== 'http://www.w3.org/2000/svg'; }
+        catch { return true; }
+      });
+      if (external.length) hits.push({ path, urls: external.slice(0, 8) });
+    }
+  }
+  return hits;
+};
+const outboundLeaks = await auditFiles(root);
+assert.deepEqual(outboundLeaks, [], 'public build contains third-party URLs: '+JSON.stringify(outboundLeaks));
+
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');
