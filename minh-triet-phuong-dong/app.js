@@ -44,7 +44,7 @@ const services=[
 
 
 // #modules is rendered from the canonical knowledge-domains.json registry below; no stale global `modules` collection.
-$('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Nguồn đối chiếu:</b> ${r.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a>`).join(' · ')}</div></article>`).join('');
+$('#rituals').innerHTML=rituals.map((r,i)=>`<article class="ritual-collection"><div class="ritual-collection-top"><span class="pill amber">${r.level}</span><h3>${r.title}</h3><p>${r.desc}</p></div>${r.groups.map(g=>`<details class="ritual-accordion" open><summary>${g.name}<span>${g.items.length} mục</span></summary><ol>${g.items.map(item=>`<li>${item}</li>`).join('')}</ol></details>`).join('')}<div class="ritual-source-list"><b>Tư liệu nền:</b> ${r.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a>`).join(' · ')}</div></article>`).join('');
 $('#services').innerHTML=services.map(s=>`<article class="service-card"><h3>${s[0]}</h3><div class="service-price">${s[2]}</div><p>${s[1]}</p><button class="btn outline" type="button" data-select-service="${s[0]}">Chọn nội dung này</button></article>`).join('');
 $('#year').textContent=new Date().getFullYear();
 const modal=$('#modal');function showModal(title){$('#modalTitle').textContent=title;modal.hidden=false}function hideModal(){modal.hidden=true;resetReportModal()}
@@ -74,7 +74,7 @@ const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt
 const reportStoreKey='minh-triet-report-sessions-v1';
 const reportPackages=[
  {id:'basic',label:'Một lĩnh vực · 500.000đ',price:'500.000đ'},
- {id:'compare',label:'Đối chiếu hai lĩnh vực · 900.000–1.500.000đ',price:'900.000–1.500.000đ'},
+ {id:'compare',label:'Phân tích kết hợp hai lĩnh vực · 900.000–1.500.000đ',price:'900.000–1.500.000đ'},
  {id:'deep',label:'Chuyên sâu nhiều hệ · 1.800.000–2.500.000đ',price:'1.800.000–2.500.000đ'}
 ];
 function loadReportSessions(){try{const x=JSON.parse(localStorage.getItem(reportStoreKey)||'[]');return Array.isArray(x)?x:[]}catch{return []}}
@@ -357,3 +357,24 @@ document.querySelectorAll('[data-target-lang]').forEach(button=>{
   if(typeof toast==='function')toast('Đã chọn ngôn ngữ dịch: '+button.textContent.trim());
  });
 });
+
+/* Mobile app navigation: page-by-page controls and horizontal swipe between focused spaces. */
+(()=>{const nav=document.querySelector('#nav'),app=document.querySelector('#app');if(!nav||!app)return;
+const entries=[...nav.querySelectorAll('a')].map(a=>{const u=new URL(a.href,location.href);return{url:u.href,path:u.pathname,space:u.searchParams.get('space'),label:a.textContent.replace(/\s+/g,' ').trim()};}).filter(x=>x.path===location.pathname&&(x.space||!new URL(x.url).search));
+if(entries.length<2)return;
+let index=entries.findIndex(x=>x.space===(new URL(location.href)).searchParams.get('space'));
+if(index<0)index=0;
+const dock=document.createElement('nav');dock.className='mt-mobile-dock';dock.setAttribute('aria-label','Lật trang ứng dụng');
+const prev=document.createElement('button');prev.type='button';prev.className='mt-mobile-dock-arrow';prev.setAttribute('aria-label','Trang trước');prev.textContent='‹';
+const current=document.createElement('div');current.className='mt-mobile-dock-current';current.setAttribute('aria-live','polite');
+const count=document.createElement('small');const label=document.createElement('strong');current.append(count,label);
+const next=document.createElement('button');next.type='button';next.className='mt-mobile-dock-arrow';next.setAttribute('aria-label','Trang tiếp');next.textContent='›';
+dock.append(prev,current,next);document.body.append(dock);
+function refresh(){count.textContent=(index+1)+' / '+entries.length;label.textContent=entries[index].label;prev.disabled=index===0;next.disabled=index===entries.length-1;}
+function go(step){const target=entries[index+step];if(target)location.assign(target.url);}
+prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));refresh();
+let start=null;
+app.addEventListener('touchstart',e=>{const t=e.changedTouches?.[0];if(!t||e.target.closest('input,textarea,select,button,a,[contenteditable="true"]')){start=null;return;}start={x:t.clientX,y:t.clientY};},{passive:true});
+app.addEventListener('touchend',e=>{if(!start||document.body.classList.contains('mt-menu-open'))return;const t=e.changedTouches?.[0],dx=t.clientX-start.x,dy=t.clientY-start.y;start=null;if(Math.abs(dx)<72||Math.abs(dx)<Math.abs(dy)*1.25)return;go(dx<0?1:-1);},{passive:true});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select,[contenteditable="true"]'))return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+})();

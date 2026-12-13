@@ -26,3 +26,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 const initial=location.hash?sections.findIndex(s=>'#'+s.id===location.hash):0;
 show(initial>=0?initial:0,false);
 })();
+
+/* Touch gestures: move between focused research pages without a long scroll. */
+(()=>{const main=document.querySelector('.research-layout main');if(!main)return;let start=null;
+main.addEventListener('touchstart',e=>{const t=e.changedTouches?.[0];if(!t||e.target.closest('input,textarea,select,button,a,[contenteditable="true"]')){start=null;return;}start={x:t.clientX,y:t.clientY};},{passive:true});
+main.addEventListener('touchend',e=>{if(!start)return;const t=e.changedTouches?.[0],dx=t.clientX-start.x,dy=t.clientY-start.y;start=null;if(Math.abs(dx)<70||Math.abs(dx)<Math.abs(dy)*1.25)return;const button=document.querySelector(dx<0?'[data-rs-next]':'[data-rs-prev]');if(button&&!button.disabled)button.click();},{passive:true});
+})();
