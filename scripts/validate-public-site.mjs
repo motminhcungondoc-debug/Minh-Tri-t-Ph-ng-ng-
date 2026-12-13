@@ -267,7 +267,11 @@ assert.equal(tuviReference.palaces.length, 12, 'Tử Vi reference must contain 1
 assert.equal(tuviReference.main_stars.length, 14, 'Tử Vi reference must contain 14 main stars');
 assert.ok(fengShuiGuide.schools.length >= 8, 'Feng Shui guide must distinguish at least eight schools or practice domains');
 const buddhistPage = await readFile(resolve(root, 'research/thu-vien-phat-hoc.html'), 'utf8');
+const tuviArticle = await readFile(resolve(root, 'bien-khao/tu-vi-dau-so.html'), 'utf8');
+const fengShuiArticle = await readFile(resolve(root, 'bien-khao/cac-truong-phai-phong-thuy.html'), 'utf8');
 assert.ok(buddhistPage.includes('id="search"') && buddhistPage.includes('buddhist-library.json'), 'Buddhist library page must expose searchable data-driven catalogue');
+assert.ok(tuviArticle.includes('/research/data/tu-vi-reference.json'), 'Tử Vi article must link to structured reference data');
+assert.ok(fengShuiArticle.includes('/research/data/feng-shui-field-guide.json'), 'Feng Shui article must link to field guide data');
 const researchSitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
 assert.ok(researchSitemap.includes('/research/thu-vien-phat-hoc.html'), 'Buddhist library must be included in sitemap');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
