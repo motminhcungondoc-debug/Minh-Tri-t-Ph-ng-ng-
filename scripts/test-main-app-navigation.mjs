@@ -5,6 +5,7 @@ import { resolve } from 'node:path';
 const root=process.cwd();
 const read=path=>readFile(resolve(root,path),'utf8');
 const app=await read('dist-public/minh-triet-phuong-dong/index.html');
+const homepage=await read('dist-public/index.html');
 const appJs=await read('dist-public/minh-triet-phuong-dong/app.js');
 const appCss=await read('dist-public/minh-triet-phuong-dong/styles.css');
 const heritageCss=await read('dist-public/minh-triet-phuong-dong/heritage-app.css');
