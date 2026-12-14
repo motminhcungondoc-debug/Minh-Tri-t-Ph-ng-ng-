@@ -40,6 +40,8 @@ on:
       - 'data/questionnaires/**'
       - 'src/calendar/**'
       - 'src/human-understanding/**'
+      - 'src/phat-so-hoc/**'
+      - 'scripts/test-phat-so-hoc.mjs'
       - 'scripts/build-public-site.mjs'
       - 'scripts/validate-preview.mjs'
       - 'scripts/validate-content.mjs'
