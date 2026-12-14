@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { calculateBirthDateNumbers, digitSum, digitalRoot } from '../src/phat-so-hoc/birth-reading-core.mjs';
+assert.equal(digitSum('20000101'), 4);
+assert.equal(digitalRoot(0), 0);
+assert.equal(digitalRoot(15), 6);
+assert.equal(digitalRoot(35), 8);
+assert.deepEqual((({S,R,D,M,Y})=>({S,R,D,M,Y}))(calculateBirthDateNumbers('2000-01-01')), {S:4,R:4,D:1,M:1,Y:2});
+assert.deepEqual((({S,R,D,M,Y})=>({S,R,D,M,Y}))(calculateBirthDateNumbers('2000-02-29')), {S:15,R:6,D:2,M:2,Y:2});
+assert.deepEqual((({S,R,D,M,Y})=>({S,R,D,M,Y}))(calculateBirthDateNumbers('1999-12-31')), {S:35,R:8,D:4,M:3,Y:1});
+assert.throws(()=>calculateBirthDateNumbers('2001-02-29'), /invalid Gregorian/i);
+assert.throws(()=>calculateBirthDateNumbers('not-a-date'), /YYYY-MM-DD/i);
+assert.equal(calculateBirthDateNumbers('2024-02-29').R, 3);
+process.stdout.write('PASS: 9 Phật Số Học birth-date calculation cases\\n');
