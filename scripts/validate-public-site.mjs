@@ -30,7 +30,7 @@ const required = [
   'src/human-understanding/preliminary-report.js'
 ];
 for (const path of required) await access(resolve(root, path));
-for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
+for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html','data/catalog/ritual-witnesses-private.json']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
@@ -77,13 +77,17 @@ const soRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/so-regi
 const ritualEvidence = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
 const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
 const sourceRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/source-register.json'), 'utf8'));
+for (const [label, data] of [['source register',sourceRegister],['Hán-Nôm source register',hanNomSources],['domain sources',domainSources],['calligraphy collection',calligraphyData],['ritual collections',ritualCollections]]) {
+  assert.ok(!JSON.stringify(data).includes('https://') && !JSON.stringify(data).includes('http://'), label+' must not expose third-party URLs in public data');
+}
+assert.ok(!appJs.includes('https://') && !appJs.includes('http://') && !sharedToolbar.includes('https://') && !sharedToolbar.includes('http://'), 'public app scripts must not contain third-party URLs');
 await import('./validate-so-workshop.mjs');
 
 for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
-assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
+assert.ok(app.includes('0988 559 9920') && !app.includes('href="https://zalo.me/09885599920"'), 'verified contact number must remain visible without a third-party outbound link.');
 assert.ok(app.includes('Khám phá các lĩnh vực') && landing.includes('Chọn lĩnh vực'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|cúng dường tự nguyện|Không gian chiêm bái trực tuyến/iu, 'public landing must not expose prices or imply a temple/offering service');
 assert.ok(landing.includes('/design-review/'));
@@ -92,10 +96,10 @@ assert.doesNotMatch(landing, /Phòng xem phương án thiết kế A · B · C|<
 assert.doesNotMatch(app, /Phòng xem phương án thiết kế A · B · C|QUICK TRANSLATE|Français|<button type="button" data-target-lang="fr">|<option value="fr">Français<\/option>/u, 'main app navigation must not expose internal design-review labels or unsupported language shortcuts.');
 assert.ok(design.includes('Giao diện Minh Triết Phương Đông') && design.includes('Thiết kế theo nội dung'), 'design page must present one unified interface direction.');
 assert.ok(appCss.includes('Final typography system') && landingCss.includes('Final public typography system'), 'app and public landing must include the final unified typography rules.');
-assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
-assert.ok(design.includes('zalo.me/09885599920'), 'unified interface page must provide the verified Zalo contact.');
-assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
-assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
+assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('communityCopy') && !sharedToolbar.includes('zalo.me') && !sharedToolbar.includes('facebook.com') && !sharedToolbar.includes('mymemory.translated.net'), 'shared tools must remain local-only and must not send visitors or text to third parties');
+assert.ok(design.includes('Liên hệ') && !design.includes('zalo.me/09885599920'), 'unified interface page must not expose an external contact link.');
+assert.ok(research.includes('/shared/toolbar.js') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared local navigation and tools.');
+assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared local navigation and tools.');
 assert.ok(researchCenter.includes('class=\"research-layout\"') && researchCenter.includes('rs-mobilebar') && researchCenter.includes('rs-bottom-nav') && researchCenter.includes('rsSectionNav'), 'research center must provide desktop sidebar, mobile menu, mobile bottom navigation and section tabs.');
 const researchDomainPages = ['dao-mau.html','thien-mon.html','tang-le.html','tin-nguong-tam-linh.html','khao-co.html','tam-ly-nhan-cach.html','han-nom-thu-phap.html'];
 for (const page of researchDomainPages) {
@@ -108,11 +112,11 @@ assert.ok(publicSW.includes('/shared/research-shell.css') && publicSW.includes('
 assert.ok(app.includes('id="modules-space"') && !app.includes('class="ai-bridge"'));
 assert.ok(app.includes('href="./tro-ly.html">Trợ lý tiếp đón ↗</a>'));
 assert.ok(appJs.includes('Chọn nội dung này') && appJs.includes('Chọn lĩnh vực này'));
-assert.ok(appJs.includes('Xem giấy phép CC BY-SA') && appJs.includes('Kiểm tra quyền tại nguồn') && appJs.includes('source-rights') && appJs.includes('Điều khoản & quyền'), 'source cards must expose clickable source and rights links');
-assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('upload.wikimedia.org'), 'app must use the compact calm visual system');
-assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('upload.wikimedia.org'), 'landing page must use the same visual system');
+assert.ok(appJs.includes('Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ') && appJs.includes('source-rights'), 'source cards must preserve provenance notes without outbound links');
+assert.ok(appCss.includes('--hm-radius:16px') && appCss.includes('repeat(4,minmax(0,1fr))') && appCss.includes('radial-gradient'), 'app must use the compact calm visual system');
+assert.ok(landingCss.includes('--hm-radius:16px') && landingCss.includes('radial-gradient'), 'landing page must use the same visual system');
 assert.ok(appSW.includes('../preview-site/fonts/HanaMinA-ProjectSubset.woff2') && publicSW.includes('/preview-site/fonts/HanaMinA-ProjectSubset.woff2'), 'bundled Han-Nom font files must be cached by both app shells');
-assert.ok(app.includes('commons.wikimedia.org/wiki/File:Buddha_statue.jpg') && app.includes('LICENSE-Hanazono.txt'), 'image and font licences must be directly linked in the app footer');
+assert.ok(app.includes('Wikimedia Commons') && app.includes('LICENSE-Hanazono.txt'), 'image attribution and local font licence file must remain visible without external source links');
 assert.doesNotMatch(app, /#thanh-vien/, 'library links must not point to removed membership section');
 assert.ok(app.includes('id="khoa-cung"') && app.includes('id="so-sach"') && app.includes('id="san-pham"') && app.includes('id="dich-vu"') && app.includes('class="section faq"'), 'core product, ritual, library and service sections must remain present');
 const mainNav = app.split('<nav id="nav"')[1]?.split('</nav>')[0] || '';
@@ -145,7 +149,7 @@ assert.ok(calligraphyPage.includes('data-style="xingshu"') && calligraphyPage.in
 assert.ok(hanNomData.sources[0].license.includes('CC BY-SA 4.0'),'Hán Nôm source license and attribution must be recorded');
 assert.ok(hanVietPage.includes('Từ điển Hán–Việt') && hanVietPage.includes('thieu-chuu-han-viet.tab'),'separate Hán-Việt dictionary must load the Thiều Chửu corpus');
 assert.ok(hanNomPage.includes('Từ điển Hán Nôm') && hanNomPage.includes('HanaMinA-ProjectSubset.woff2'),'separate Hán Nôm dictionary must use the bundled extended glyph font');
-assert.ok(calligraphyPage.includes('collectionapi.metmuseum.org') && calligraphyPage.includes('isPublicDomain'),'calligraphy gallery must check image rights at runtime');
+assert.ok(calligraphyPage.includes('calligraphy-collection.json') && calligraphyPage.includes('không gọi API ngoài') && calligraphyPage.includes('Chưa có ảnh mẫu được cấp quyền'),'calligraphy gallery must use local metadata and wait for rights-cleared images');
 for (const page of [hanVietPage, hanNomPage, calligraphyPage, taaoPage, biometricsPage, tuviPage, baziPage, fengshuiPage, phatSoPage, thanSoPage]) {
   assert.doesNotMatch(page, /<a[^>]*href="https?:/i, 'research articles must name sources without external hyperlinks');
 }
@@ -190,7 +194,7 @@ assert.doesNotMatch(app, /id="bang-gia"|href="#bang-gia"|1\.990\.000đ/, 'obsole
 assert.equal(domains.domains.length, 27, 'all 27 knowledge domains must be present');
 assert.equal(hanNomSources.register_id, 'HM-HN-SOURCE-REGISTER-2026-12-11');
 assert.ok(hanNomSources.sources.length >= 8 && hanNomSources.unresolved.length === 10, 'Han-Nom source register must preserve sourced references and all ten unresolved workstreams.');
-assert.ok(hanNomSources.sources.every(source => source.id && source.name && source.url && source.supports.length && source.does_not_prove.length && source.rights), 'each Han-Nom source must state evidence scope and rights limits.');
+assert.ok(hanNomSources.sources.every(source => source.id && source.name && source.supports.length && source.does_not_prove.length && source.rights), 'each Han-Nom source must state evidence scope and rights limits without publishing external URLs.');
 assert.ok(domains.domains.every(d => d.overview && d.approach && d.limits && d.group), 'each knowledge domain needs content, method, limits and group');
 assert.match(appJs, /500\.000–2\.500\.000đ/, 'service cards must display approved report price range');
 assert.match(appJs, /2\.000\.000đ/, 'in-person feng shui minimum must be visible');
@@ -203,11 +207,11 @@ assert.doesNotMatch(research, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|module-p
 assert.ok(thoMai.includes('R.1816') && thoMai.includes('1897') && thoMai.includes('66 trang'));
 assert.ok(thoMai.includes('Ngũ phục') && thoMai.includes('Pinyin') && thoMai.includes('Dịch sát') && thoMai.includes('Nghiệm thu chuyên môn'));
 assert.ok(thoMai.includes('Thọ Mai gia lễ') && thoMai.includes('Vũ Việt Bằng'));
-assert.ok(thoMai.includes('hannom.nlv.gov.vn') && thoMai.includes('hannom.vass.gov.vn'));
+assert.ok(thoMai.includes('Thư viện Quốc gia Việt Nam') && thoMai.includes('Viện Nghiên cứu Hán Nôm') && thoMai.includes('TNVNPF-121') && !thoMai.includes('hannom.nlv.gov.vn') && !thoMai.includes('hannom.vass.gov.vn'), 'Thọ Mai bibliography must retain source names and identifiers without external URLs');
 assert.ok(researchCenter.includes('Nghiên cứu') && !researchCenter.includes('Miễn phí và trả phí'), 'research center must not show the removed pricing policy section');
 assert.ok(researchCenter.includes('Phương pháp nghiên cứu hiện đại cho toàn bộ Minh Triết') && researchCenter.includes('Chuẩn nội dung Livestream') && researchCenter.includes('Cổng nghiệm thu chung'), 'shared research standard must cover modern context, livestream and acceptance gates');
 assert.ok(app.includes('Ảnh nền CC0') && landing.includes('Ảnh nền CC0'), 'public pages must retain compact clickable image provenance');
-assert.ok(appJs.includes('sourceLinks=sourceUrls.map') && appJs.includes('rightsUrls'), 'all source URLs and rights links must be rendered as links');
+assert.ok(appJs.includes('Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ') && !appJs.includes('https://'), 'source provenance must be presented locally without external source links');
 assert.doesNotMatch(landing, /fonts\\.googleapis\\.com|fonts\\.gstatic\\.com/iu, 'public landing must not depend on remote font requests.');
 assert.ok(landing.includes('Noto Serif TC') || landing.includes('Georgia'), 'public landing must retain local/system serif fallbacks.');
 for (const html of [research, design, thoMai, researchCenter]) {
@@ -260,6 +264,27 @@ assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
 assert.ok(appScript.includes('function buildAIPacket') && appScript.includes('không tái đăng hoặc phân phối ảnh/toàn văn khi chưa có quyền') && appScript.includes('OCR luôn là bản nháp phải đối chiếu ảnh gốc'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
+// Whole-artifact outbound URL audit: only the project's own canonical host is allowed.
+const auditFiles = async directory => {
+  const hits = [];
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) hits.push(...await auditFiles(path));
+    else if (entry.isFile() && /\.(?:html|js|mjs|css|json|webmanifest|txt|svg)$/i.test(entry.name)) {
+      const body = await readFile(path, 'utf8');
+      const urls = [...body.matchAll(/https?:\/\/[^\s"'<>]+/gi)].map(m => m[0]);
+      const external = urls.filter(url => {
+        try { return new URL(url).hostname !== 'minh-triet-phuong-dong-public.onrender.com' && url !== 'http://www.w3.org/2000/svg'; }
+        catch { return true; }
+      });
+      if (external.length) hits.push({ path, urls: external.slice(0, 8) });
+    }
+  }
+  return hits;
+};
+const outboundLeaks = await auditFiles(root);
+assert.deepEqual(outboundLeaks, [], 'public build contains third-party URLs: '+JSON.stringify(outboundLeaks));
+
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
 console.log('PASS: owner-approved Zalo contact is confined to public HTML; scripts and data files do not contain it.');
 console.log('PASS: the app shows the eight approved pricing cards; the landing and research pages do not duplicate prices; no payment flow or mandatory remote font dependency is enabled.');

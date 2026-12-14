@@ -167,7 +167,7 @@ h1,.section-head h2,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,
 
 /* Knowledge space v2 — grouped editorial cards, quiet Buddhist image treatment */
 .hero{
- background-image:linear-gradient(180deg,rgba(245,240,229,.84),rgba(245,240,229,.94)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg");
+ background-image:linear-gradient(180deg,rgba(245,240,229,.84),rgba(245,240,229,.94));
  background-position:center 38%;background-size:cover;background-repeat:no-repeat
 }
 .knowledge-space{max-width:none;padding-left:max(18px,calc((100% - 1180px)/2));padding-right:max(18px,calc((100% - 1180px)/2));background:linear-gradient(180deg,#f5f0e5f2,#f5f0e5 68%)}
@@ -179,7 +179,7 @@ h1,.section-head h2,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,
 .module-cluster-head small{font-size:11px;color:var(--muted)}
 .module-cluster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .module-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:10px;min-width:0;padding:19px;background:#fbf8f0;border:1px solid #d9cfbd;box-shadow:0 10px 28px rgba(51,42,36,.055);border-radius:2px}
-.module-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.075;filter:grayscale(1);background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 34%/cover no-repeat;pointer-events:none}
+.module-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.075;filter:grayscale(1);background: center 34%/cover no-repeat;pointer-events:none}
 .module-card>*{position:relative;z-index:1}
 .module-card.is-selected{border:2px solid #8b7045;background:#f5efdf;box-shadow:0 10px 30px rgba(99,76,39,.13)}
 .module-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
@@ -222,7 +222,7 @@ h1,.section-head h2,.tier h3,.content-card h4,.feature-card h3,.contact-card h3,
 
 /* Quiet image atmosphere on short-content spaces; text-heavy research/source areas stay paper-clean. */
 .feature-card,.tier,.service-card,.content-card{position:relative;isolation:isolate;overflow:hidden}
-.feature-card:after,.tier:after,.service-card:after,.content-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.045;filter:grayscale(1);background:url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg") center 35%/cover no-repeat;pointer-events:none}
+.feature-card:after,.tier:after,.service-card:after,.content-card:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.045;filter:grayscale(1);background: center 35%/cover no-repeat;pointer-events:none}
 .feature-card>*,.tier>*,.service-card>*,.content-card>*{position:relative;z-index:1}
 
 /* Ritual library redesign — readable, open-by-default, responsive */

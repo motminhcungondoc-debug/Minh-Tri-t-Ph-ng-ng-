@@ -18,18 +18,7 @@ async function toggleAudio(){if(audioCtx){stopAudio();return}const AC=window.Aud
 audioButtons.forEach(b=>b.addEventListener('click',toggleAudio));
 const modeSelect=$('#edAudioMode');modeSelect?.addEventListener('change',()=>{mode=modeSelect.value;if(audioCtx){stopAudio();toggleAudio()}});
 const printButtons=$$('[data-ed-print]');printButtons.forEach(b=>b.addEventListener('click',()=>window.print()));
-if(!document.body.classList.contains('ed-home')&&!$('.ed-reading-cover')){
- const path=location.pathname;
- const covers=[
-  {match:'phat-so-hoc',src:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/38237/1567513/main-image',alt:'Tượng Phật trong không gian tĩnh lặng',credit:'Ảnh minh họa · Wikimedia Commons'},
-  {match:'triet-hoc-hien-sinh',src:'https://images.metmuseum.org/CRDImages/as/original/DP154491.jpg',alt:'Tranh sơn thủy cổ phương Đông',credit:'Tranh phong cảnh · The Metropolitan Museum of Art'},
-  {match:'tu-vi-dau-so',src:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/65630/171873/main-image',alt:'Trang thư pháp Hán tự cổ',credit:'Thư pháp cổ · The Metropolitan Museum of Art'},
-  {match:'bat-tu-tu-tru',src:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/51869/200741/main-image',alt:'Bút tích thư pháp Hán tự',credit:'Thư pháp cổ · The Metropolitan Museum of Art'},
-  {match:'cac-truong-phai-phong-thuy',src:'https://images.metmuseum.org/CRDImages/as/original/DP165245.jpg',alt:'Tranh sơn thủy cổ với núi non và địa thế',credit:'Tranh phong cảnh · The Metropolitan Museum of Art'}
- ];
- const cover=covers.find(x=>path.includes(x.match));
- if(cover){const figure=document.createElement('figure');figure.className='ed-reading-cover';const img=document.createElement('img');img.src=cover.src;img.alt=cover.alt;img.loading='eager';img.decoding='async';const cap=document.createElement('figcaption');cap.textContent=cover.credit+' · Hình minh họa chủ đề, không phải chứng cứ cho nội dung bài.';figure.append(img,cap);const top=$('.top');if(top)top.insertAdjacentElement('afterend',figure)}
-}
+/* No remote cover images: public research pages use local typography and CSS composition. */
 if(!$('.ed-toolsbar')&&!document.body.classList.contains('ed-home')){const top=$('.top');if(top){const bar=document.createElement('div');bar.className='ed-toolsbar';bar.innerHTML='<span>GÓC ĐỌC NGHIÊN CỨU · CÓ THỂ IN HOẶC LƯU PDF</span><div><button type="button" data-ed-print>In / Lưu PDF</button> <button type="button" data-ed-audio aria-pressed="false">♫ Nhạc nền: Tắt</button> <select class="ed-select" id="edAudioMode" aria-label="Chọn âm thanh"><option value="piano">Piano nhẹ</option><option value="bell">Chuông thiền</option></select></div>';top.insertAdjacentElement('afterend',bar);bar.querySelector('[data-ed-print]').addEventListener('click',()=>window.print());const dynamicAudio=bar.querySelector('[data-ed-audio]');audioButtons.push(dynamicAudio);dynamicAudio.addEventListener('click',toggleAudio);bar.querySelector('#edAudioMode').addEventListener('change',e=>{mode=e.target.value;if(audioCtx){stopAudio();toggleAudio()}})}}
 window.addEventListener('pagehide',stopAudio);
 })();

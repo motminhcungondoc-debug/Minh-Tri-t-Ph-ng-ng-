@@ -11,6 +11,8 @@ on:
       - 'data/questionnaires/**'
       - 'src/calendar/**'
       - 'src/human-understanding/**'
+      - 'src/phat-so-hoc/**'
+      - 'scripts/test-phat-so-hoc.mjs'
       - 'scripts/build-public-site.mjs'
       - 'scripts/validate-preview.mjs'
       - 'scripts/validate-content.mjs'
@@ -38,6 +40,8 @@ on:
       - 'data/questionnaires/**'
       - 'src/calendar/**'
       - 'src/human-understanding/**'
+      - 'src/phat-so-hoc/**'
+      - 'scripts/test-phat-so-hoc.mjs'
       - 'scripts/build-public-site.mjs'
       - 'scripts/validate-preview.mjs'
       - 'scripts/validate-content.mjs'
@@ -53,6 +57,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Test Phật Số Học birth-date calculator
+        run: node scripts/test-phat-so-hoc.mjs
       - name: Validate Hán-Nôm research PWA
         run: node scripts/validate-preview.mjs
       - name: Validate source provenance and editorial content

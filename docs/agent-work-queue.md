@@ -48,3 +48,45 @@ Create separate, chaptered dossiers for:
 - Morning: source research and one chapter/dataset deliverable.
 - Afternoon: product/content/livestream implementation.
 - Evening: second-pass audit, tests, issue reconciliation and report.
+
+
+## Priority 0 — Founder-approved private scan vault and no-outbound public UI (2026-12-13)
+- Follow `docs/private-scan-vault-and-research-workbench.md` as the acceptance specification.
+- Public-facing Minh Triết pages must not expose clickable external research/source URLs or route visitors to third-party websites. Keep complete provenance, edition, rights and verification records in the private editorial layer; never delete provenance to achieve this.
+- Treat all third-party social accounts as unverified. The YouTube channel with about 4,180 followers is explicitly NOT owned by the Founder; do not link, edit, claim or use it. Never use the personal TikTok account “Nhật ký của Nam”.
+- Build a scan-first corpus with immutable source images, page/column/character crops, coordinate-to-text alignment, diplomatic transcription, normalized text, Hán-Việt, Mandarin Pinyin with tone marks, literal translation, meaning translation, annotations and variants.
+- Keep chân/khải, thảo, lệ and triện glyph specimens tied to actual verified exemplars and rights. Never generate a false historical specimen or misattribute all forms to Điền Anh Chương.
+- OCR/HTR output is a draft with confidence and unresolved-glyph queue; no OCR text becomes authoritative without human review. No paid OCR/API or new spend without Founder approval.
+- Preserve the Founder-specified Khoa nghi and Sớ catalogues in separate workspaces. Never merge ritual traditions or invent missing passages.
+
+## Priority 1 — Sớ sách named inventory
+Maintain each title as an individual record, not an undifferentiated count:
+- Tứ Phủ/Đạo Mẫu/Trần Triều: Sớ Công Đồng Tứ Phủ; Tam Tòa Thánh Mẫu; Ngũ Vị Tôn Ông; Tứ Phủ Chầu Bà; Tứ Phủ Thánh Hoàng; Tứ Phủ Thánh Cô; Tứ Phủ Thánh Cậu; Quan Hoàng Bảy (Bảo Hà); Quan Hoàng Mười (Nghệ An); Cô Bơ (Thoải Phủ); Cô Chín (Sòng Sơn); Chầu Lục; Bà Chúa Kho; Chúa Thác Bờ; Đức Thánh Trần (Trần Triều); Chúa Sơn Trang; Tiễn Căn–Trả Nợ Tào Quan; Bán Khoán.
+- Annual/household: Giao Thừa (Trừ Tịch); Tân Niên; Dâng Sao Giải Hạn (Cửu Diệu tinh quân); Giải Tam Tai; Giải Thái Tuế; Phúc Thọ; Táo Quân; Tất Niên; Rằm–Mùng 1 (Sóc Vọng).
+- Other separate records: cầu an/cầu giải hạn; cầu siêu; cúng cha mẹ; cúng cha mẹ–người xuất gia; tụng Dược Sư; chẩn tế; cúng ngọ; điệp cầu siêu/điệp kỵ; điệp tạ Hậu Thổ; sớ nhập tự; Vu Lan; tuần thất; bách nhật; Phật Đản; Thành Đạo; vía Phật; trai đàn; Thủy Lục; cầu tài; khai trương; nhập trạch; hỷ sự; tang sự; húy nhật; tạ lễ; cầu phúc; giải kết; tạ Thổ Công; bản mệnh; tinh tú.
+- Previously reported counts (152/181) are unverified until each item is deduplicated against a specific witness. Never claim 1,000+ distinct sớ without the underlying item-level evidence.
+
+## Priority 2 — Khoa nghi named inventory and source leads
+- Keep Buddhist, Daoist and folk/local traditions separately.
+- Buddhist leads: Thủy Lục chư khoa 水陸諸科; Pháp Sự; Tạp Tiếu chư khoa; Thiền môn; Cúng Phật khoa 供佛科; Khoa Thỉnh Phật; Tiếp Linh; Triệu Linh; Chúc Thực; Chẩn Tế; Cầu Siêu; Dược Sư; Vu Lan.
+- Daoist leads: Kỳ Thiên; giải hạn; công văn; an vị; tạ lễ; tinh tú/bản mệnh where supported by a witness.
+- Folk/local leads: Thành Hoàng; Thổ Công; Hậu Thổ; Sơn Trang; Tứ Phủ; gia tiên; local village and temple forms.
+- Named textual leads: Thủy Lục chư khoa (reported digitization 1894, three volumes); Công văn tâm nang diệu ngữ 攻文心囊妙語 (reported volumes 2–3/catalogue); Cúng Phật khoa 供佛科. These are leads, not verified complete scans or transcriptions.
+
+## Priority 3 — interactive engines and personal report journey
+- Kinh Dịch: 64-hexagram library and separate, reproducible methods (yarrow stalks, three coins, Mei Hua, Liu Yao); no mixing school rules.
+- Tử Vi, Bát Tự, Phong thủy and Phật Số Học each need independent calculation/research specs, test vectors, worked examples, clear limits and a user-facing report.
+- Keep personal intake privacy-first; no deterministic guarantees or medical/financial/legal claims.
+- Livestream scripts must be built from complete, reviewed research chapters, not merely expanded with filler.
+
+## Daily operating outputs
+- 06:00 review and select one bounded task; 15:00 deliverable report; 19:00 independent audit and next queue.
+- Every run must leave a concrete artifact and evidence. A reminder/report automation is not an autonomous coding agent.
+
+
+## Rights gate and OCR benchmark — update 2026-12-13
+- VNPF terms: personal non-commercial home use/downloads are allowed; non-commercial public use on another website requires the copyright notice and a link to VNPF; modification of materials and commercial reproduction/derivatives require prior written permission. Because the Founder prohibits external public links, VNPF scans cannot be published on Minh Triết unless written permission explicitly allows omitting the VNPF link and covers OCR/HTR, transcription/translation derivatives and any commercial scope.
+- The 11 VNPF-linked witness records in `data/catalog/ritual-witnesses-private.json` now carry this exact rights restriction; no permission request has been sent.
+- OCR benchmark candidate: Aerbote88/nom-ocr-data. Dataset card states annotations are CC BY 4.0 and describes high-resolution Hán-Nôm page images, per-character bounding boxes, corrected labels, OCR candidates, column polygons and uncertainty metadata. Image rights are separate; attribute originating holding institution, VNPF, Columbia University Libraries and dataset; check rights per image before use.
+- Use this candidate for internal benchmark design only until each underlying image's licence/permission is confirmed. Do not call these images Minh Triết's own scan corpus.
+- Public app no longer fetches third-party source/translation/AI/social/image URLs. Local dictionary/translation engines remain incomplete; UI must state that honestly and never silently send user text to an outside service.

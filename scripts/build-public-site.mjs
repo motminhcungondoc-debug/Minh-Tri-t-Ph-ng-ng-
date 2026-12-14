@@ -1,4 +1,4 @@
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const root = process.cwd();
@@ -16,6 +16,66 @@ const makeIndexable = html => {
   return html.replace(/<meta charset="[^"]+">/i, match => match + '\n  ' + tag);
 };
 
+const ownHost = 'minh-triet-phuong-dong-public.onrender.com';
+const isOwnUrl = value => {
+  try { return new URL(value).hostname === ownHost; } catch { return false; }
+};
+const cleanPublicJson = value => {
+  if (Array.isArray(value)) return value.map(cleanPublicJson);
+  if (value && typeof value === 'object') {
+    const output = {};
+    for (const [key, item] of Object.entries(value)) {
+      if (typeof item === 'string' && /^https?:\/\//i.test(item) && !isOwnUrl(item)) continue;
+      output[key] = cleanPublicJson(item);
+    }
+    return output;
+  }
+  if (typeof value === 'string') {
+    return value.replace(/https?:\/\/[^\s"'<>]+/gi, url => isOwnUrl(url) ? url : '[đường dẫn lưu trong hồ sơ biên tập nội bộ]');
+  }
+  return value;
+};
+const sanitizePublicTree = async directory => {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) {
+      await sanitizePublicTree(path);
+    } else if (entry.isFile() && entry.name.endsWith('.json')) {
+      try {
+        const parsed = JSON.parse(await readFile(path, 'utf8'));
+        await writeFile(path, JSON.stringify(cleanPublicJson(parsed), null, 2) + '\n', 'utf8');
+      } catch (error) {
+        if (error instanceof SyntaxError) throw new Error('Public JSON could not be sanitized: ' + path);
+        throw error;
+      }
+    } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      const html = await readFile(path, 'utf8');
+      const clean = html
+        .replace(/<a\b(?=[^>]*href=["']https?:\/\/([^/"']+))[^>]*>([\s\S]*?)<\/a>/gi,
+          (whole, host, label) => host === ownHost ? whole : label)
+        .replace(/\s+(href|src)=["']https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com)[^"']+["']/gi, '')
+        .replace(/https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com)[^\s"'<>]+/gi, '[đường dẫn lưu trong hồ sơ biên tập nội bộ]');
+      if (clean !== html) await writeFile(path, clean, 'utf8');
+    } else if (entry.isFile() && entry.name.endsWith('.css')) {
+      const css = await readFile(path, 'utf8');
+      const clean = css.replace(/url\((["']?)https?:\/\/[^)"']+\1\)/gi, 'none');
+      if (clean !== css) await writeFile(path, clean, 'utf8');
+    } else if (entry.isFile() && entry.name === 'LICENSE-Hanazono.txt') {
+      // Keep the complete licence text/copyright notice, but replace outbound
+      // reference URLs with their descriptive names in the public copy.
+      const notice = await readFile(path, 'utf8');
+      const clean = notice
+        .replaceAll('https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/', '[Debian copyright-format 1.0 standard]')
+        .replaceAll('http://fonts.jp/hanazono/', '[Hanazono Font upstream project]')
+        .replaceAll('http://scripts.sil.org/OFL', '[SIL Open Font License FAQ]');
+      if (clean !== notice) await writeFile(path, clean, 'utf8');
+    } else if (entry.isFile() && entry.name.endsWith('.js')) {
+      const js = await readFile(path, 'utf8');
+      const external = [...js.matchAll(/https?:\/\/[^\s"'<>]+/g)].map(match => match[0]).filter(url => !isOwnUrl(url));
+      if (external.length) throw new Error('Public JavaScript contains third-party URLs: ' + path);
+    }
+  }
+};
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
@@ -45,6 +105,12 @@ await copy('src/calendar', 'src/calendar');
 await copy('src/human-understanding', 'src/human-understanding');
 await copy('src/phat-so-hoc', 'src/phat-so-hoc');
 
+// The private ritual witness register is never part of the public allowlist.
+// Strip external source/rights URLs from public JSON and outbound anchors from
+// every copied HTML page; retain source names and bibliographic metadata.
+await rm(resolve(out, 'data/catalog/ritual-witnesses-private.json'), { force: true });
+await sanitizePublicTree(out);
+
 // Compact, reader-first presentation for the public ritual catalogue.
 const ritualPagePath = resolve(out, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html');
 let ritualPage = await readFile(ritualPagePath, 'utf8');
@@ -57,10 +123,10 @@ let appIndex = await readFile(appIndexPath, 'utf8');
 appIndex = makeIndexable(appIndex);
 const contactPattern = /<div class="contact-card">[\s\S]*?<\/section>/i;
 if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish without a verified contact block.');
-if (!appIndex.includes('0988 559 9920') || !appIndex.includes('https://zalo.me/09885599920')) {
-  throw new Error('Public safety check: verified Zalo contact details are missing; refusing to publish an unverified contact link.');
+if (!appIndex.includes('0988 559 9920') || appIndex.includes('href="https://zalo.me/09885599920"')) {
+  throw new Error('Public safety check: verified contact number must remain visible while third-party outbound links stay disabled.');
 }
-// The project owner previously approved this exact public Zalo number and link. Preserve the source block.
+// Preserve the verified phone number as plain text; public navigation must not link out to Zalo.
 await writeFile(appIndexPath, appIndex, 'utf8');
 
 const researchIndexPath = resolve(out, 'preview-site/index.html');
