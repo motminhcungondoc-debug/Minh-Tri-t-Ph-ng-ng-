@@ -10,4 +10,4 @@ assert.deepEqual((({S,R,D,M,Y})=>({S,R,D,M,Y}))(calculateBirthDateNumbers('1999-
 assert.throws(()=>calculateBirthDateNumbers('2001-02-29'), /invalid Gregorian/i);
 assert.throws(()=>calculateBirthDateNumbers('not-a-date'), /YYYY-MM-DD/i);
 assert.equal(calculateBirthDateNumbers('2024-02-29').R, 3);
-process.stdout.write('PASS: 9 Phật Số Học birth-date calculation cases\\n');
+process.stdout.write('PASS: 9 Phật Số Học birth-date calculation cases\n');
