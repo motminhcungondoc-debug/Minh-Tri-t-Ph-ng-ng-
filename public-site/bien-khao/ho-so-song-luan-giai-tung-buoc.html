@@ -81,7 +81,7 @@ function buildDeepQuestions(){
  state.questions=[...initial,...depth];
  const chosen=state.answers.domains||[];
  chosen.forEach(v=>(domainQuestions[v]||[]).forEach(q=>makeQuestion({...q,stage:"TẦNG 2 · "+(q.stage||"CHUYÊN ĐỀ")})));
- optionalQuestions.forEach(q=>makeQuestion(q));\n if(state.answers.height==="Có, tôi muốn ghi nhận") makeQuestion({id:"height_detail",stage:"TẦNG 3 · HÌNH THỂ VÀ NẾP SỐNG",title:"Chiều cao và cân nặng hiện tại của cậu là bao nhiêu?",hint:"Chỉ ghi nhận số đo tự khai, không phải chẩn đoán.",type:"pair",fields:[{id:"height_cm",label:"Chiều cao (cm)",type:"number"},{id:"weight_kg",label:"Cân nặng (kg)",type:"number"}]});\n if(state.answers.face_scope==="Tự mô tả đặc điểm để đối chiếu truyền thống") makeQuestion({id:"face_description",stage:"TẦNG 3 · NHÂN TƯỚNG HỌC",title:"Cậu muốn tự mô tả đặc điểm ngũ quan nào?",hint:"Bản thử nghiệm không nhận ảnh hay nhận dạng danh tính. Mọi diễn giải chỉ là truyền thống tham khảo.",type:"text",placeholder:"Chỉ mô tả điều cậu tự nguyện chia sẻ…"});
+ optionalQuestions.forEach(q=>makeQuestion(q));
 }
 function render(){
  const q=state.questions[state.index]; if(!q)return finish();
@@ -113,7 +113,7 @@ function capture(){
 }
 $("nextBtn").addEventListener("click",()=>{
  if(!capture())return;
- if(state.index===state.questions.length-1){if(!state.deepMode){$("wizardCard").classList.add("hidden");$("checkpointCard").classList.remove("hidden");}else finish();return;}
+ if(q.id==="height"&&state.answers.height==="Có, tôi muốn ghi nhận"){state.questions.splice(state.index+1,0,{id:"height_detail",stage:"TẦNG 3 · HÌNH THỂ VÀ NẾP SỐNG",title:"Chiều cao và cân nặng hiện tại của cậu là bao nhiêu?",hint:"Chỉ ghi nhận số đo tự khai, không phải chẩn đoán.",type:"pair",fields:[{id:"height_cm",label:"Chiều cao (cm)",type:"number"},{id:"weight_kg",label:"Cân nặng (kg)",type:"number"}]});}\n if(q.id==="face_scope"&&state.answers.face_scope==="Tự mô tả đặc điểm để đối chiếu truyền thống"){state.questions.splice(state.index+1,0,{id:"face_description",stage:"TẦNG 3 · NHÂN TƯỚNG HỌC",title:"Cậu muốn tự mô tả đặc điểm ngũ quan nào?",hint:"Bản thử nghiệm không nhận ảnh hay nhận dạng danh tính. Mọi diễn giải chỉ là truyền thống tham khảo.",type:"text",placeholder:"Chỉ mô tả điều cậu tự nguyện chia sẻ…"});}\n if(state.index===state.questions.length-1){if(!state.deepMode){$("wizardCard").classList.add("hidden");$("checkpointCard").classList.remove("hidden");}else finish();return;}
  state.index++;render();
 });
 $("backBtn").addEventListener("click",()=>{if(state.index>0){capture();state.index--;render();}});
