@@ -267,7 +267,9 @@ const pshModules = JSON.parse(await readFile(resolve(root, 'data/catalog/phat-so
 const pshModuleCount = (pshModules.groups || []).reduce((sum, group) => sum + (group.modules || []).length, 0);
 assert.ok(pshModuleCount >= 60, 'Phat So Hoc must have an open-ended library with at least 60 distinct modules');
 assert.ok(pshIndex.includes('id="psh-profile-atlas"') && pshIndex.includes('id="pshModuleLibrary"'), 'Phat So Hoc profile atlas must render in the public app');
-assert.ok(pshIndex.includes('psh-profile-map.svg') && pshIndex.includes('psh-ziwei-chart.svg') === false, 'Phat So Hoc profile atlas must include real image assets, not CSS-only backgrounds');
+assert.ok(pshIndex.includes('psh-profile-map.svg'), 'Phat So Hoc profile atlas must include a real image asset, not CSS-only backgrounds');
+for (const group of pshModules.groups || []) await access(resolve(root, 'minh-triet-phuong-dong/images/' + group.image));
+assert.ok((pshModules.groups || []).length >= 10, 'Profile library must cover multiple independent knowledge and human-context families');
 assert.ok(pshCss.includes('.psh-module-library') && pshCss.includes('.psh-toc-details>summary'), 'Profile modules and mobile collapsible table of contents must be styled');
 assert.ok(pshCss.includes('.mt-mobile-dock{position:relative!important'), 'Mobile navigation must stay in document flow and not cover content');
 assert.ok(pshSw.includes('minh-triet-app-shell-v49') && pshSw.includes('phat-so-hoc-profile-modules-v2.json'), 'PWA cache must refresh to include the new profile library');
