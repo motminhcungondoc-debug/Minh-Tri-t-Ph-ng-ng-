@@ -19,7 +19,7 @@ assert.match(home, /Mệnh Lý &amp; Thấu Hiểu Bản Thân/u);
 assert.match(home, /Kinh Dịch &amp; Biến Dịch Học/u);
 assert.match(home, /Quẻ Quan Âm/u);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
-assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 6);
+assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
   assert.ok(pricing.includes(price) && pricing.includes(pages + ' trang'));
 }
