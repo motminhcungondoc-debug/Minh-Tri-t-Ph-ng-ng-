@@ -63,5 +63,5 @@ assert.match(pricing, /199\.000đ[\s\S]*?03 đơn hàng đầu tiên/u);
 assert.match(pricing, /Bản đọc khởi điểm miễn phí/u);
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(sw, /minh-triet-approved-public-v1/u);
-assert.doesNotMatch(sw, /preview-site|\\/research\\/|livestream|design-review|source-register|tien-do/i);
+assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 console.log('PASS: exact public allowlist, internal/source leakage scan, URL allowlist, six-tier pricing and clean service-worker cache.');
