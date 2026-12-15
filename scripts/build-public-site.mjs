@@ -38,8 +38,12 @@ await copy('public-site/livestream', 'livestream');
 for (const file of ['index.html','styles.css','heritage-app.css','design-system.css','app.js','manifest.webmanifest','sw.js','icon.svg','tro-ly.html','tien-do.html','bang-gia.html','khoa-nghi-so-sach.html','cam-nang-gia-dinh.html']) {
   await copy('minh-triet-phuong-dong/' + file, 'minh-triet-phuong-dong/' + file);
 }
+await copy('minh-triet-phuong-dong/images', 'minh-triet-phuong-dong/images');
 await copy('preview-site', 'preview-site');
 await copy('data/catalog', 'data/catalog');
+const profileModules = JSON.parse(await readFile(resolve(root, 'data/catalog/phat-so-hoc-profile-modules-v2.json'), 'utf8'));
+const profileModuleCount = (profileModules.groups || []).reduce((sum, group) => sum + (group.modules || []).length, 0);
+if (profileModuleCount < 60) throw new Error('Phat So Hoc profile library must contain at least 60 independently described modules.');
 await copy('data/questionnaires', 'data/questionnaires');
 await copy('src/calendar', 'src/calendar');
 await copy('src/human-understanding', 'src/human-understanding');
