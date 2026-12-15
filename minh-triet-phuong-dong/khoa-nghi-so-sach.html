@@ -32,14 +32,14 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
 .atlas-record-card{overflow-wrap:anywhere}
 </style><link rel="stylesheet" href="design-system.css"></head><body><main class="atlas-wrap">
 <div class="atlas-top"><a href="./">← Trở về Minh Triết Phương Đông</a><a href="./#so-sach">📚 Về mục Sớ sách trong ứng dụng</a><a href="../research/vi-sao-co-so-sach.html">Biên khảo: Vì sao có sớ sách? ↗</a><a href="../research/khao-cuu-khoa-nghi-so-sach.html">Chuyên khảo: Khoa nghi & Sớ sách ↗</a><a class="so-launch" href="#so-workshop">Xưởng sớ · bản thử</a></div>
-<header class="atlas-hero"><div class="atlas-kicker">MINH TRIẾT PHƯƠNG ĐÔNG · THƯ VIỆN NGHI LỄ</div><h1>Bản đồ Khoa nghi<br>và Sớ sách</h1><p>Tra cứu khoa nghi, sớ điệp và văn bản theo từng truyền bản, nguồn lưu trữ và bối cảnh thực hành.</p><p class="atlas-sub" style="color:#e8dfce">Biên khảo: <b>Viễn Phương</b> · Hiệu: Hàn Viễn</p></header>
+<header class="atlas-hero"><div class="atlas-kicker">MINH TRIẾT PHƯƠNG ĐÔNG · THƯ VIỆN NGHI LỄ</div><h1>Bản đồ Khoa nghi<br>và Sớ sách</h1><p>Tra cứu khoa nghi, sớ điệp và văn bản theo nhóm nội dung và bối cảnh thực hành.</p><p class="atlas-sub" style="color:#e8dfce">Biên khảo: <b>Viễn Phương</b> · Hiệu: Hàn Viễn</p></header>
 <section class="atlas-section atlas-search-tools" aria-label="Tra cứu thư viện">
 <div class="atlas-search-box">
 <label for="atlasSearchInput">Tra cứu trong toàn bộ danh mục</label>
-<div class="atlas-search-row"><input id="atlasSearchInput" type="search" autocomplete="off" placeholder="Nhập tên khoa, đầu sớ, điệp, trạng, sách hoặc nguồn…"><button id="atlasSearchClear" type="button">Xóa tìm kiếm</button></div>
+<div class="atlas-search-row"><input id="atlasSearchInput" type="search" autocomplete="off" placeholder="Nhập tên khoa, đầu sớ, điệp, trạng hoặc sách…"><button id="atlasSearchClear" type="button">Xóa tìm kiếm</button></div>
 <p id="atlasSearchStatus" role="status" aria-live="polite">Tìm theo tên gọi, nhóm nghi lễ và thể văn.</p>
 <div id="atlasRecordResults" class="atlas-record-results" aria-live="polite"><p class="atlas-record-note">Đang nạp sổ tra cứu bổ sung…</p></div>
-<div id="atlasEvidenceResults" class="atlas-record-results" aria-live="polite"><p class="atlas-record-note">Đang nạp bản chứng và thư mục nguồn…</p></div>
+<div id="atlasEvidenceResults" class="atlas-record-results" aria-live="polite"><p class="atlas-record-note">Đang nạp danh mục biên soạn…</p></div>
 </div>
 </section>
 <section class="atlas-map-home" id="atlas-map-home" aria-label="Bản đồ các bộ khoa nghi">
@@ -382,7 +382,7 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
  if(!input||!clear||!status||!results)return;
  var recordData=[],evidenceData={ritual_entries:[]},recordLoadError=false;
  var norm=function(s){return String(s||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim()};
- var searchable=Array.from(document.querySelectorAll(".atlas-section:not(.atlas-search-tools) .atlas-card, .atlas-section:not(.atlas-search-tools) .source, .atlas-section:not(.atlas-search-tools) .atlas-table tr"));
+ var searchable=Array.from(document.querySelectorAll(".atlas-section:not(.atlas-search-tools) .atlas-card, .atlas-section:not(.atlas-search-tools) .atlas-table tr"));
  function renderRecordResults(q){
   results.replaceChildren();
   if(recordLoadError){var err=document.createElement("p");err.className="atlas-record-note";err.textContent="Sổ tra cứu bổ sung chưa tải được. Vui lòng thử lại sau.";results.append(err);return 0}
@@ -410,14 +410,14 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
  }
  function renderEvidenceResults(q){
   var target=document.getElementById("atlasEvidenceResults");if(!target)return 0;target.replaceChildren();
-  if(recordLoadError){var error=document.createElement("p");error.className="atlas-record-note";error.textContent="Chưa tải được sổ bản chứng/nguồn; hãy thử tải lại trang.";target.append(error);return 0}
+  if(recordLoadError){var error=document.createElement("p");error.className="atlas-record-note";error.textContent="Chưa tải được danh mục biên soạn. Vui lòng thử lại sau.";target.append(error);return 0}
   var entries=evidenceData.ritual_entries||[];
-  if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Danh mục biên soạn đang quản lý "+entries.length+" mục nghi lễ. Đây là các đầu mục nghiên cứu, không đồng nghĩa văn bản hoàn chỉnh.";target.append(note);return 0}
+  if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Danh mục biên soạn đang quản lý "+entries.length+" mục nghi lễ.";target.append(note);return 0}
   var hits=[];
-  entries.filter(function(x){return norm(JSON.stringify(x)).includes(q)}).forEach(function(x){hits.push({kind:"Mục nghi lễ",title:(x.title||"")+(x.han_title?" · "+x.han_title:""),meta:[x.kind,x.tradition,x.witness].filter(Boolean).join(" · "),note:"Trạng thái: "+(x.status||"chưa xác định")+" · Quyền văn bản: "+(x.rights_status==="cleared"?"đã xác nhận":"chưa xác nhận")+" · Thương mại: "+(x.commercial_publication==="cleared"?"được phép":"chưa được phép")+"})});
-
-
-  var heading=document.createElement("p");heading.className="atlas-record-note";heading.textContent="Nội dung biên soạn: "+hits.length+" kết quả · "+entries.length+" mục nghi lễ.";target.append(heading);
+  entries.filter(function(x){return norm([x.title,x.han_title,x.kind,x.tradition,x.status].join(" ")).includes(q)}).forEach(function(x){
+   hits.push({kind:"Mục biên soạn",title:(x.title||"")+(x.han_title?" · "+x.han_title:""),meta:[x.kind,x.tradition].filter(Boolean).join(" · "),note:"Trạng thái biên soạn: "+(x.status||"đang cập nhật")});
+  });
+  var heading=document.createElement("p");heading.className="atlas-record-note";heading.textContent="Nội dung biên soạn: "+hits.length+" kết quả.";target.append(heading);
   if(!hits.length){var empty=document.createElement("p");empty.className="atlas-record-note";empty.textContent="Không có nội dung nào khớp từ khóa.";target.append(empty);return 0}
   hits.slice(0,120).forEach(function(x){var card=document.createElement("article");card.className="atlas-record-card";var title=document.createElement("h4");title.textContent=x.title||"Chưa có tên";var group=document.createElement("p");group.textContent=x.kind+" · "+(x.meta||"");var note=document.createElement("p");note.textContent=x.note||"";card.append(title,group,note);target.append(card)});
   return hits.length;
