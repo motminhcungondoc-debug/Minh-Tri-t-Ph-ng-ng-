@@ -116,6 +116,7 @@ for (const privatePath of [
 ]) await rm(resolve(out, privatePath), { force: true });
 // Keep the public app limited to authored knowledge modules and application data.
 await rm(resolve(out, 'minh-triet-phuong-dong/thu-vien-tri-thuc.html'), { force: true });
+await rm(resolve(out, 'research/ritual-sources.html'), { force: true });
 await sanitizePublicTree(out);
 
 // Compact, reader-first presentation for the public ritual catalogue.
