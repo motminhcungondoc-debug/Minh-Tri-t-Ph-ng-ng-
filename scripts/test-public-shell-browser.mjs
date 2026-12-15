@@ -34,8 +34,8 @@ try {
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
     await page.locator('a[href="/bang-gia.html"]').click();
     await page.waitForURL('**/bang-gia.html');
-    assert.equal(await page.locator('.offer').count(),6);
-    assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),6);
+    assert.equal(await page.locator('.offer').count(),8);
+    assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Pricing horizontal overflow at '+width+': '+JSON.stringify(metrics));
     await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});
