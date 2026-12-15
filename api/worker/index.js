@@ -1,3 +1,4 @@
+import { handleAuthRequest } from "./auth-api.mjs";
 /**
  * Minh Triết API — order creation and SePay webhook verification.
  * Runtime: Cloudflare Workers + D1.
@@ -249,6 +250,8 @@ async function sepayWebhook(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const authResponse = await handleAuthRequest(request, env);
+    if (authResponse) return authResponse;
     const orderPrefix = "/api/v1/orders/";
     const orderIdPath = url.pathname.startsWith(orderPrefix) ? url.pathname.slice(orderPrefix.length) : "";
     const validOrderPath = /^[0-9a-f-]{36}$/i.test(orderIdPath);
