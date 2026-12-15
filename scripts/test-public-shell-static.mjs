@@ -24,7 +24,7 @@ for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.00
   assert.ok(pricing.includes(price) && pricing.includes(pages + ' trang'));
 }
 assert.match(pricing, /199\.000đ[\s\S]*?03 đơn hàng đầu tiên/u);
-assert.match(pricing, /Bản đọc khởi điểm miễn phí/u);
+assert.match(pricing, /Gói Sơ Tâm/u);
 assert.ok(pricing.includes('href="/dat-dich-vu/"'));
 assert.match(intake, /BƯỚC /u);
 assert.match(intake, /Sao chép đơn & mở Zalo/u);
