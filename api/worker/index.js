@@ -1,13 +1,13 @@
 import { handleAuthRequest } from "./auth-api.mjs";
 /**
- * Minh Triết API — order creation and SePay webhook verification.
+ * Minh Triết API — member authentication, order creation and SePay webhook verification.
  * Runtime: Cloudflare Workers + D1.
  *
- * IMPORTANT:
- * - Requires an already-implemented, secure login flow that creates member_sessions.
- * - This file does NOT implement registration/login/password reset.
- * - Never enable webhook without HMAC secret and receiving-account allowlist.
- * - Bank account details are intentionally not hard-coded.
+ * Authentication routes are implemented in auth-api.mjs. Apply D1 migrations 0001–0003
+ * before deployment. Email verification and password-reset delivery remain outstanding.
+ * Payment routes remain disabled unless PAYMENTS_ENABLED is exactly "true".
+ * Never enable webhook without HMAC secret and receiving-account allowlist.
+ * Bank account details are intentionally not hard-coded.
  */
 const json = (data, status = 200) => new Response(JSON.stringify(data), {
   status,
