@@ -380,7 +380,7 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
 (function(){
  var input=document.getElementById("atlasSearchInput"),clear=document.getElementById("atlasSearchClear"),status=document.getElementById("atlasSearchStatus"),results=document.getElementById("atlasRecordResults");
  if(!input||!clear||!status||!results)return;
- var recordData=[],evidenceData={ritual_entries:[],work_witnesses:[]},recordLoadError=false;
+ var recordData=[],evidenceData={ritual_entries:[]},recordLoadError=false;
  var norm=function(s){return String(s||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim()};
  var searchable=Array.from(document.querySelectorAll(".atlas-section:not(.atlas-search-tools) .atlas-card, .atlas-section:not(.atlas-search-tools) .source, .atlas-section:not(.atlas-search-tools) .atlas-table tr"));
  function renderRecordResults(q){
@@ -415,7 +415,7 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
   if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Danh mục biên soạn đang quản lý "+entries.length+" mục nghi lễ. Đây là các đầu mục nghiên cứu, không đồng nghĩa văn bản hoàn chỉnh.";target.append(note);return 0}
   var hits=[];
   entries.filter(function(x){return norm(JSON.stringify(x)).includes(q)}).forEach(function(x){hits.push({kind:"Mục nghi lễ",title:(x.title||"")+(x.han_title?" · "+x.han_title:""),meta:[x.kind,x.tradition,x.witness].filter(Boolean).join(" · "),note:"Trạng thái: "+(x.status||"chưa xác định")+" · Quyền văn bản: "+(x.rights_status==="cleared"?"đã xác nhận":"chưa xác nhận")+" · Thương mại: "+(x.commercial_publication==="cleared"?"được phép":"chưa được phép")+"})});
-  witnesses.filter(function(x){return norm(JSON.stringify(x)).includes(q)}).forEach(function(x){hits.push({kind:"Bản chứng",title:(x.work||"Tác phẩm chưa rõ")+" · "+(x.id||""),meta:[x.edition,x.date,x.format,x.pages].filter(Boolean).join(" · "),note:"Nơi lưu: "+(x.repository||"chưa rõ")+" · Trạng thái: "+(x.status||"chưa xác định")+" · Quyền ảnh: "+(x.image_rights_status==="cleared"?"đã xác nhận":"chưa xác nhận")+" · Quyền văn bản: "+(x.text_rights_status==="cleared"?"đã xác nhận":"chưa xác nhận")+" · Thương mại: "+(x.commercial_publication==="cleared"?"được phép":"chưa được phép")+"})});
+
 
   var heading=document.createElement("p");heading.className="atlas-record-note";heading.textContent="Nội dung biên soạn: "+hits.length+" kết quả · "+entries.length+" mục nghi lễ.";target.append(heading);
   if(!hits.length){var empty=document.createElement("p");empty.className="atlas-record-note";empty.textContent="Không có nội dung nào khớp từ khóa.";target.append(empty);return 0}
