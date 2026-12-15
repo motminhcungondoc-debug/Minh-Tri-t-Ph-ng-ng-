@@ -15,7 +15,7 @@ test("synthetic CRM metrics never count pending money as cash received",()=>{
 });
 
 test("contact workflow blocks non-consented lead from qualification",()=>{
- const lead=DEMO_LEADS.find(x=>x.id==="DEMO-L-002");
+ const lead={id:"DEMO-L-CONSENT-TEST",stage:"new",contactConsent:false};
  const pending=transitionLead(lead,"consent_pending");
  assert.throws(()=>transitionLead(pending,"consented"),/CONTACT_CONSENT_REQUIRED/);
 });
