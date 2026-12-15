@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#203d36"><meta name="mt-api-base" content="/api">
+<title>Tài khoản thành viên | Minh Triết Phương Đông</title>
+<style>
+:root{--ink:#21352b;--muted:#64736a;--paper:#f4f3ec;--white:#fffefa;--green:#234b39;--gold:#b58a4d;--line:#e2e0d5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 system-ui,sans-serif}.wrap{width:min(560px,calc(100% - 28px));margin:7vh auto}.brand{display:flex;align-items:center;gap:12px;margin-bottom:25px;text-decoration:none;color:inherit}.seal{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:#f5e8ca;font:25px Georgia}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.13em}.panel{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,5vw,34px);box-shadow:0 18px 50px #233c2b12}h1{font:32px/1.2 Georgia,serif;margin:0 0 8px}.muted{color:var(--muted)}.tabs{display:flex;gap:8px;margin:22px 0}.tab{flex:1;border:1px solid var(--line);background:white;border-radius:30px;padding:10px;cursor:pointer}.tab[aria-selected=true]{background:var(--green);color:white}label{display:block;font-weight:650;font-size:13px;margin:14px 0 6px}input{width:100%;padding:13px 14px;border:1px solid #d9dbd1;border-radius:10px;font:inherit;background:#fff}.check{display:flex;align-items:flex-start;gap:9px;font-weight:400}.check input{width:auto;margin-top:5px}.submit{width:100%;border:0;border-radius:30px;background:var(--green);color:white;padding:14px;font:inherit;font-weight:750;margin-top:20px;cursor:pointer}.message{margin-top:14px;padding:12px;border-radius:10px;background:#f3efe3;color:#5b4b2e;display:none}.message.error{background:#f8e9e5;color:#873c2f}.hidden{display:none!important}.foot{font-size:12px;margin-top:18px}.account{padding:18px;background:#eef2eb;border-radius:12px;margin-top:18px}.link{color:var(--green);font-weight:650}
+</style>
+</head>
+<body><main class="wrap">
+<a class="brand" href="/"><span class="seal">明</span><span><b>MINH TRIẾT PHƯƠNG ĐÔNG</b><small>THÀNH VIÊN · MEMBER ACCOUNT</small></span></a>
+<section class="panel">
+<div id="authView">
+<h1>Tài khoản thành viên</h1><p class="muted">Lưu hồ sơ, phiên luận giải và tiến độ đọc của cậu trên các thiết bị.</p>
+<div class="tabs" role="tablist"><button class="tab" id="loginTab" aria-selected="true" type="button">Đăng nhập</button><button class="tab" id="registerTab" aria-selected="false" type="button">Tạo tài khoản</button></div>
+<form id="authForm">
+<div id="nameField" class="hidden"><label for="displayName">Tên hiển thị (không bắt buộc)</label><input id="displayName" autocomplete="name" maxlength="80"></div>
+<label for="email">Email</label><input id="email" type="email" autocomplete="email" required maxlength="254">
+<label for="password">Mật khẩu</label><input id="password" type="password" autocomplete="current-password" required minlength="12" maxlength="128">
+<div id="termsField" class="hidden"><label class="check"><input id="acceptTerms" type="checkbox">Tôi đồng ý với điều khoản sử dụng và chính sách quyền riêng tư của Minh Triết.</label><p class="muted foot">Dùng mật khẩu riêng, không dùng lại mật khẩu ngân hàng hoặc email.</p></div>
+<button class="submit" id="submitButton" type="submit">Đăng nhập</button>
+</form><div class="message" id="message" role="status"></div>
+<p class="foot muted">Quên mật khẩu: chức năng gửi email đặt lại chỉ được mở sau khi cấu hình và kiểm thử dịch vụ email. Không gửi mật khẩu hoặc mã xác thực cho bất kỳ ai.</p>
+</div>
+<div id="memberView" class="hidden"><h1>Xin chào!</h1><p class="muted">Tài khoản Minh Triết của cậu đã đăng nhập.</p><div class="account" id="memberDetails"></div><button class="submit" id="logoutButton" type="button">Đăng xuất khỏi thiết bị này</button></div>
+</section><p class="foot muted"><a class="link" href="/">← Trở về Minh Triết</a> · Hồ sơ cá nhân không được công khai.</p>
+</main>
+<script type="module">
+const api=(document.querySelector('meta[name="mt-api-base"]')?.content||'/api').replace(/\/$/,'');
+const $=id=>document.getElementById(id);let mode='login';
+function message(text,error=false){const el=$('message');el.textContent=text;el.className='message'+(error?' error':'');el.style.display='block'}
+function setMode(next){mode=next;$('loginTab').setAttribute('aria-selected',String(mode==='login'));$('registerTab').setAttribute('aria-selected',String(mode==='register'));$('nameField').classList.toggle('hidden',mode!=='register');$('termsField').classList.toggle('hidden',mode!=='register');$('password').autocomplete=mode==='login'?'current-password':'new-password';$('submitButton').textContent=mode==='login'?'Đăng nhập':'Tạo tài khoản';$('message').style.display='none'}
+async function request(path,body){const response=await fetch(api+path,{method:body?'POST':'GET',credentials:'include',headers:body?{'content-type':'application/json'}:{},body:body?JSON.stringify(body):undefined});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.message||({UNAUTHENTICATED:'Cậu chưa đăng nhập.',RATE_LIMITED:'Thử quá nhiều lần. Vui lòng đợi 15 phút.',PAYLOAD_TOO_LARGE:'Dữ liệu quá dài.'}[data.error]||'Không thể thực hiện. Kiểm tra lại thông tin hoặc thử sau.'));return data}
+async function refresh(){try{const data=await request('/v1/members/me');$('authView').classList.add('hidden');$('memberView').classList.remove('hidden');$('memberDetails').textContent=data.member.displayName?data.member.displayName+' · '+data.member.email:data.member.email}catch{}}
+$('loginTab').addEventListener('click',()=>setMode('login'));$('registerTab').addEventListener('click',()=>setMode('register'));
+$('authForm').addEventListener('submit',async e=>{e.preventDefault();$('submitButton').disabled=true;try{const body={email:$('email').value,password:$('password').value};let path='/v1/auth/login';if(mode==='register'){path='/v1/auth/register';body.displayName=$('displayName').value;body.acceptTerms=$('acceptTerms').checked}await request(path,body);await refresh();if($('memberView').classList.contains('hidden'))message('Đăng nhập thành công.')}catch(err){message(err.message,true)}finally{$('submitButton').disabled=false}});
+$('logoutButton').addEventListener('click',async()=>{try{await request('/v1/auth/logout',{});$('memberView').classList.add('hidden');$('authView').classList.remove('hidden');message('Đã đăng xuất khỏi thiết bị này.')}catch(err){message(err.message,true)}});
+refresh();
+</script></body></html>
