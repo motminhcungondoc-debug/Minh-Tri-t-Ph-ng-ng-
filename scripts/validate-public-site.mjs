@@ -133,7 +133,7 @@ assert.ok(assistant.includes('data-guide="female"') && assistant.includes('data-
 assert.ok(progressReport.includes('17 CODEPOINT') && progressReport.includes('27 HM-MT') && progressReport.includes('37 HM-DOM'), 'public progress report must preserve the unresolved font and HUMAN MAP discrepancies');
 assert.match(pricing, /<meta name="robots" content="index,follow">/);
 assert.ok(app.includes('id="bao-cao-cua-toi"') && app.includes('id="reportBuilder"') && appJs.includes('reportStoreKey') && appJs.includes('data-export-report-template'), 'service selection must create local report sessions with checkpoints and exportable report templates');
-assert.equal((pricing.match(/class="card"/g)||[]).length,8,'pricing page must contain eight published pricing categories');
+assert.equal((pricing.match(/class="card"/g)||[]).length,13,'pricing page must contain thirteen published pricing categories across its three sections');
 assert.equal(hanVietData.entries.length,1012,'Unihan character metadata corpus must preserve 1,012 records');
 assert.equal(hanVariantData.entries.length,43,'Han variant starter register must preserve 43 sourced examples');
 assert.ok(hanVietPage.includes('han-variant-register.json') && hanVietPage.includes('variant_relation'),'Hán-Việt dictionary must search and display variant relations');
