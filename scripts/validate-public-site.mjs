@@ -33,7 +33,7 @@ for (const path of required) await access(resolve(root, path));
 for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html','data/catalog/ritual-witnesses-private.json']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
 const account = await readFile(resolve(root, 'account/index.html'), 'utf8');
-assert.ok(account.includes('/api/v1/auth/register') && account.includes('/api/v1/auth/login') && account.includes('/api/v1/auth/logout'), 'member account page must expose register/login/logout flows');
+assert.ok(account.includes("path='/v1/auth/register'") && account.includes("path='/v1/auth/login'") && account.includes("path='/v1/auth/logout'"), 'member account page must expose register/login/logout flows through the configured API base');
 assert.ok(account.includes('autocomplete="email"') && account.includes('minlength="12"'), 'member account form must provide browser-safe email and password hints');
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
