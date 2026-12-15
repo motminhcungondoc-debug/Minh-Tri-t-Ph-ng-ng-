@@ -90,3 +90,19 @@ await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: h
 console.log('PASS: allowlisted public site assembled at dist-public/.');
 console.log('Included: public landing, main PWA, Hán-Nôm research PWA, livestream studio, public catalog data and required engines.');
 console.log('Excluded: api/, admin/, backups/, docs/, .github/, repository metadata and secrets.');
+
+const unifiedIntakePath = resolve(out, 'bien-khao/bo-cong-cu-luan-giai.html');
+const unifiedIntake = await readFile(unifiedIntakePath, 'utf8');
+const unifiedSchema = JSON.parse(await readFile(resolve(root, 'data/questionnaires/unified-reading-form-v1.json'), 'utf8'));
+if (!unifiedIntake.includes('id="intake"') || !unifiedIntake.includes('id="outputPanel"')) {
+  throw new Error('Public build validation: unified AI intake form or output panel is missing.');
+}
+for (const domain of ['tu_vi','bat_tu','phong_thuy','sinh_trac_hoc','than_so_hoc','phat_so_hoc','quan_am_100','kinh_dich_64']) {
+  if (!unifiedSchema.domains.includes(domain) || !unifiedIntake.includes('value="' + domain + '"')) {
+    throw new Error('Public build validation: missing intake domain ' + domain);
+  }
+}
+if (!unifiedIntake.includes('browser_only_not_uploaded') || !unifiedIntake.includes('INTAKE_ONLY_ENGINE_NOT_CONNECTED')) {
+  throw new Error('Public build validation: intake privacy and engine-status labels are required.');
+}
+console.log('PASS: unified AI intake form, eight domain choices, privacy boundary and questionnaire schema.');
