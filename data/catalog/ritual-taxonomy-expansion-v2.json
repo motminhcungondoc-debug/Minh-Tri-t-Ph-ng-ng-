@@ -1,0 +1,238 @@
+{
+  "schema_version": "2.0.0",
+  "status": "research_taxonomy_not_full_text",
+  "title": "Ritual and Sớ taxonomy expansion",
+  "description": "Taxonomy and research targets. Entries are not proof that a standardized full-text sớ exists in every tradition or region.",
+  "categories": [
+    {
+      "id": "BUDDHA-NORTH",
+      "tradition": "phat_giao_bac_truyen",
+      "label": "Phật giáo Bắc truyền",
+      "groups": [
+        {
+          "id": "MONG-SON",
+          "label": "Mông Sơn thí thực",
+          "targets": [
+            "Tiểu Mông Sơn",
+            "Đại Mông Sơn (chỉ lập mục khi có bản chứng)",
+            "Mông Sơn trong trai đàn chẩn tế",
+            "Lục cúng",
+            "Văn thư/sớ dùng trong Mông Sơn theo từng witness"
+          ],
+          "evidence": [
+            "turn715541search0",
+            "turn715541search1",
+            "turn715541search62"
+          ],
+          "status": "research_required"
+        },
+        {
+          "id": "GIAI-OAN-CAT-KET",
+          "label": "Giải oan cắt kết",
+          "targets": [
+            "Khoa mục giải oan cắt kết",
+            "Sớ/điệp/trạng dùng trong tiết mục theo từng bản"
+          ],
+          "evidence": [
+            "turn949572search2"
+          ],
+          "status": "ritual_sequence_attested_document_genre_unverified"
+        },
+        {
+          "id": "THUY-LUC",
+          "label": "Thủy Lục",
+          "targets": [
+            "Thủy Lục chư khoa",
+            "Các bản/ấn bản riêng theo niên đại và cơ sở lưu trữ"
+          ],
+          "evidence": [],
+          "status": "witness_register_exists_more_collation_required"
+        },
+        {
+          "id": "DU-GIA-DIEM-KHAU",
+          "label": "Du Già / Diệm Khẩu",
+          "targets": [
+            "瑜伽焰口施食儀",
+            "瑜伽集要焰口施食儀",
+            "Các bản nghi quỹ và bản địa hóa"
+          ],
+          "evidence": [
+            "turn715541search5"
+          ],
+          "status": "witness_register_exists_rights_review_required"
+        },
+        {
+          "id": "TRAi-DAN-CHAN-TE",
+          "label": "Trai đàn chẩn tế",
+          "targets": [
+            "Sớ trai đàn",
+            "Văn thư phát tấu/tiếp linh/thỉnh Phật/triệu linh theo bản",
+            "Văn bản thí thực và hồi hướng"
+          ],
+          "evidence": [
+            "turn949572search5",
+            "turn949572search2"
+          ],
+          "status": "research_required"
+        },
+        {
+          "id": "CAU-AN-CAU-SIEU",
+          "label": "Cầu an, cầu siêu, tiến linh",
+          "targets": [
+            "Sớ cầu an",
+            "Sớ cầu siêu",
+            "Sớ tiến linh/truy tiến",
+            "Sớ Dược Sư",
+            "Sớ Vu Lan"
+          ],
+          "evidence": [],
+          "status": "catalogue_targets_not_verified_full_text"
+        }
+      ]
+    },
+    {
+      "id": "DAO-GIAO-DAN-GIAN",
+      "tradition": "dao_giao_va_tin_nguong_dan_gian",
+      "label": "Đạo giáo và tín ngưỡng dân gian",
+      "groups": [
+        {
+          "id": "NGOC-HOANG",
+          "label": "Ngọc Hoàng",
+          "targets": [
+            "Ngọc Hoàng sám khoa nghi",
+            "Sớ Ngọc Hoàng"
+          ],
+          "evidence": [
+            "turn949572search1"
+          ],
+          "status": "catalogue_record_attested"
+        },
+        {
+          "id": "CHU-THAN",
+          "label": "Chư thần và thần linh địa phương",
+          "targets": [
+            "Sớ Tam Quan",
+            "Sớ Thành Hoàng",
+            "Sớ Thổ Công",
+            "Sớ Táo quân"
+          ],
+          "evidence": [],
+          "status": "research_targets"
+        },
+        {
+          "id": "GIA-TRACH",
+          "label": "Gia trạch và kiến trúc",
+          "targets": [
+            "Sớ an gia trạch",
+            "Sớ động thổ",
+            "Sớ nhập trạch",
+            "Sớ tạ đất",
+            "Sớ thượng lương"
+          ],
+          "evidence": [
+            "turn424961view3"
+          ],
+          "status": "some_related_han_nom_titles_attested_community_specific"
+        },
+        {
+          "id": "CAU-TU-GIAI-HAN",
+          "label": "Cầu tự, hạn tinh và giải ách",
+          "targets": [
+            "Sớ cầu tự",
+            "Sớ hạn tinh",
+            "Sớ giải ách/tiêu tai"
+          ],
+          "evidence": [
+            "turn424961view3"
+          ],
+          "status": "some_related_han_nom_titles_attested_community_specific"
+        }
+      ]
+    },
+    {
+      "id": "GIA-LE-TANG-LE",
+      "tradition": "gia_le_va_tang_le",
+      "label": "Gia lễ và tang lễ",
+      "groups": [
+        {
+          "id": "GIA-TIEN",
+          "label": "Gia tiên và cáo yết",
+          "targets": [
+            "Sớ cáo gia tiên",
+            "Sớ kỵ nhật",
+            "Văn chúc/khấn cáo"
+          ],
+          "evidence": [],
+          "status": "research_targets"
+        },
+        {
+          "id": "TANG-LE",
+          "label": "Tang lễ và hậu sự",
+          "targets": [
+            "Sớ thu thất",
+            "Sớ tiểu tường",
+            "Sớ đại tường",
+            "Văn tế/điếu văn"
+          ],
+          "evidence": [
+            "turn424961view3"
+          ],
+          "status": "some_related_titles_attested_in_san_diu_corpus"
+        }
+      ]
+    },
+    {
+      "id": "VAN-THU",
+      "tradition": "cross_tradition_document_genres",
+      "label": "Thể văn và văn thư — không đồng nhất với loại đàn",
+      "groups": [
+        {
+          "id": "DOCUMENT-FORMS",
+          "label": "Các thể văn",
+          "targets": [
+            "Sớ 疏",
+            "Điệp 牒",
+            "Trạng 狀",
+            "Tấu 奏",
+            "Biểu 表",
+            "Cáo 誥",
+            "Trát 札",
+            "Hịch 檄",
+            "Chi từ",
+            "Văn tế",
+            "Chúc văn",
+            "Điếu văn"
+          ],
+          "evidence": [
+            "turn949572search6",
+            "turn424961view3"
+          ],
+          "status": "genre_families_attested_in_catalogue_and_community_inventory"
+        },
+        {
+          "id": "RITUAL-MANUALS",
+          "label": "Khoa, nghi và sám",
+          "targets": [
+            "Khoa 科",
+            "Nghi 儀",
+            "Sám 懺",
+            "Khoa sám theo từng truyền bản"
+          ],
+          "evidence": [
+            "turn715541search2",
+            "turn949572search1"
+          ],
+          "status": "genre_families_attested"
+        }
+      ]
+    }
+  ],
+  "editorial_rules": [
+    "Do not combine Buddhist, Daoist, Mother Goddess, Confucian family-ritual, and ethnic-community materials into one canon.",
+    "A ritual sequence does not prove a particular sớ text exists; identify the actual document witness.",
+    "No standardized title is asserted for 'Sớ đàn kết'; research giải oan cắt kết separately.",
+    "Keep each edition, manuscript, community and region as a separate witness.",
+    "Do not mark full_text_available or commercial_rights_cleared without evidence.",
+    "AI-generated text must be labeled newly composed and must not impersonate a historical source."
+  ]
+}
