@@ -66,24 +66,53 @@
 </div>
 <section class="psh-birth-tool" id="psh-birth-tool" aria-labelledby="pshBirthTitle">
   <div class="psh-birth-heading"><div class="eyebrow">BẢN ĐỌC KHỞI ĐIỂM</div><h3 id="pshBirthTitle">Khám phá cấu trúc ngày sinh</h3><p>Nhập ngày sinh để nhận bản đọc sơ khởi gồm phép tính minh bạch, bản đồ tần suất chữ số và câu hỏi tự quán. Bản này không khẳng định tính cách hay dự báo số phận.</p></div>
-  <form id="pshBirthForm" class="psh-birth-form"><label for="pshBirthDate">Ngày tháng năm sinh</label><div class="psh-birth-controls"><input id="pshBirthDate" name="birthDate" type="date" required max="2026-12-11"><button class="btn primary" type="submit">Lập bản đọc miễn phí</button></div><p class="tiny muted">Ngày sinh chỉ được xử lý ngay trên thiết bị trong phiên này; ứng dụng không gửi hoặc lưu ngày sinh lên máy chủ.</p></form>
+  <form id="pshBirthForm" class="psh-birth-form"><label for="pshBirthDate">Ngày tháng năm sinh</label><div class="psh-birth-controls"><input id="pshBirthDate" name="birthDate" type="date" required max="2026-12-15"><button class="btn primary" type="submit">Lập bản đọc miễn phí</button></div><p class="tiny muted">Ngày sinh chỉ được xử lý ngay trên thiết bị trong phiên này; ứng dụng không gửi hoặc lưu ngày sinh lên máy chủ.</p></form>
   <div id="pshBirthResult" class="psh-birth-result" aria-live="polite"></div>
   <div class="psh-deep-offer"><div><span class="eyebrow">HỒ SƠ LUẬN GIẢI CHUYÊN SÂU</span><h4>Đối chiếu nhiều hệ thống, không luận một chiều</h4><p>Phạm vi nghiên cứu có thể kết hợp Phật Số Học, Duyên Khởi Số Học, Tử Vi, Bát Tự, lịch pháp và các trường phái Phong thủy phù hợp với câu hỏi thực tế.</p></div><a class="btn primary" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer">Trao đổi hồ sơ</a></div>
  </section>
- <div class="psh-layout">
+<section id="psh-profile-atlas" class="section psh-profile-atlas" aria-labelledby="pshAtlasTitle">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">THƯ VIỆN HỒ SƠ MỞ · KHÔNG GIỚI HẠN SỐ LỚP</div>
+      <h2 id="pshAtlasTitle">Bản đồ hồ sơ Phật Số Học</h2>
+      <p class="muted">Hồ sơ được lắp ghép từ các mô-đun độc lập. Không có một số lớp cố định cho tất cả mọi người: mỗi người có thể chọn, bỏ qua và tiếp tục các nhánh phù hợp với câu hỏi, dữ liệu tự nguyện và hành trình của mình.</p>
+    </div>
+  </div>
+  <figure class="psh-atlas-cover">
+    <img src="./images/psh-profile-map.svg" alt="Sơ đồ hồ sơ con người gồm nền dữ liệu, mô-đun tri thức, bản đồ con người và diễn tiến theo phiên" width="960" height="520" loading="eager" decoding="async">
+    <figcaption>Hồ sơ mô-đun mở: dữ liệu nền · tri thức · con người · diễn tiến.</figcaption>
+  </figure>
+  <div class="psh-atlas-toolbar">
+    <div><strong id="pshModuleCount">Đang nạp thư viện mô-đun…</strong><p class="tiny muted">Mỗi mô-đun có phạm vi, dữ liệu cần có và đầu ra riêng.</p></div>
+    <label class="psh-atlas-search-label" for="pshModuleSearch">Tìm mô-đun</label>
+    <input id="pshModuleSearch" type="search" placeholder="Tìm Tử Vi, Bát Tự, gia đình, mục tiêu…" autocomplete="off">
+  </div>
+  <div id="pshModuleLibrary" class="psh-module-library" aria-live="polite">
+    <p class="muted">Đang tải các nhóm hồ sơ…</p>
+  </div>
+  <div class="psh-selection-bar" id="pshSelectionBar" hidden>
+    <div><strong id="pshSelectionCount">0 mô-đun đã chọn</strong><p id="pshSelectionNames" class="tiny muted">Chưa chọn mô-đun nào.</p></div>
+    <button type="button" class="btn outline" id="pshClearSelection">Bỏ chọn</button>
+  </div>
+  <p class="tiny muted psh-atlas-note">Các mô-đun là thư viện nội dung và quy trình. Kết quả tính chỉ được bật khi có quy tắc và bộ kiểm thử tương ứng; phần chưa đủ dữ liệu sẽ được ghi rõ, không tự bịa.</p>
+</section>
+<div class="psh-layout">
   <aside class="psh-toolbar" aria-label="Mục lục Phật Số Học">
     <div class="psh-toolbar-title"><span class="eyebrow">MỤC LỤC</span><b>PHẬT SỐ HỌC</b><small>佛數學 · 緣起數學</small></div>
-    <nav class="psh-toolbar-links">
-      <a href="#psh-01"><span>01</span>Tuyên ngôn và định vị</a>
-      <a href="#psh-02"><span>02</span>Nguồn gốc phương pháp</a>
-      <a href="#psh-03"><span>03</span>Cấu trúc số trong Phật học</a>
-      <a href="#psh-04"><span>04</span>Tám lớp tri thức liên ngành</a>
-      <a href="#psh-05"><span>05</span>Quy trình nghiên cứu và luận giải</a>
-      <a href="#psh-06"><span>06</span>Ví dụ tự quán và chiêm nghiệm</a>
-      <a href="#psh-07"><span>07</span>Công thức và kiểm chứng</a>
-      <a href="#psh-08"><span>08</span>Khoa học, tâm linh và đạo đức</a>
-      <a href="#psh-09"><span>09</span>Lộ trình nghiên cứu</a>
-    </nav>
+    <details class="psh-toc-details">
+      <summary>Mở mục lục 9 chương</summary>
+          <nav class="psh-toolbar-links">
+            <a href="#psh-01"><span>01</span>Tuyên ngôn và định vị</a>
+            <a href="#psh-02"><span>02</span>Nguồn gốc phương pháp</a>
+            <a href="#psh-03"><span>03</span>Cấu trúc số trong Phật học</a>
+            <a href="#psh-04"><span>04</span>Các lĩnh vực tri thức nền tảng</a>
+            <a href="#psh-05"><span>05</span>Quy trình nghiên cứu và luận giải</a>
+            <a href="#psh-06"><span>06</span>Ví dụ tự quán và chiêm nghiệm</a>
+            <a href="#psh-07"><span>07</span>Công thức và kiểm chứng</a>
+            <a href="#psh-08"><span>08</span>Khoa học, tâm linh và đạo đức</a>
+            <a href="#psh-09"><span>09</span>Lộ trình nghiên cứu</a>
+          </nav>
+    </details>
   </aside>
   <div class="psh-content">
     <article class="psh-chapter" id="psh-01">
@@ -111,8 +140,8 @@
     </article>
     <article class="psh-chapter" id="psh-04">
       <div class="psh-chapter-kicker">CHƯƠNG 04 · BẢN ĐỒ LIÊN NGÀNH</div>
-      <h3>Tám lớp tri thức liên ngành</h3>
-      <p>Khung liên ngành được tổ chức thành các nhóm nghiên cứu. Danh mục dưới đây giữ đủ 12 lĩnh vực đã xác định; việc xếp nhóm không làm mất tính độc lập hoặc khác biệt phương pháp của từng lĩnh vực.</p>
+      <h3>Các lĩnh vực tri thức nền tảng</h3>
+      <p>Mười hai lĩnh vực dưới đây là nền tảng khởi điểm, không phải giới hạn của Phật Số Học. Thư viện mô-đun phía trên mở rộng thành nhiều nhánh chuyên khảo độc lập và sẽ tiếp tục được bổ sung theo nhu cầu thực tế của từng hồ sơ.</p>
       <div class="psh-domain-grid">
         <div><b>01 · Thần số học</b><span>Các hệ quy đổi, trường phái, lịch sử và giới hạn diễn giải.</span></div>
         <div><b>02 · Sinh trắc vân tay</b><span>Khảo cứu dữ liệu sinh trắc; không suy đoán trí tuệ hay nghề nghiệp.</span></div>
@@ -162,7 +191,7 @@
       <div class="psh-chapter-kicker">CHƯƠNG 09 · PHÁT TRIỂN</div>
       <h3>Lộ trình nghiên cứu, phản biện và phát triển</h3>
       <p>Phát triển theo từng chuyên khảo và từng bộ công cụ có thể nghiệm thu. Ưu tiên hoàn thiện nền tảng văn bản, thuật ngữ, phương pháp, công thức và bộ kiểm thử trước khi mở rộng luận giải tự động hoặc dịch vụ cá nhân hóa.</p>
-      <div class="psh-status-row"><span><b>Đã có:</b> định vị phương pháp, bản đồ 12 lĩnh vực, quy trình nghiên cứu khung.</span><span><b>Còn phải làm:</b> chuyên khảo từng lĩnh vực, đặc tả công thức, kiểm thử độc lập và thẩm định chuyên môn.</span></div>
+      <div class="psh-status-row"><span><b>Đã có:</b> định vị phương pháp, bản đồ 12 lĩnh vực khởi điểm, thư viện mô-đun mở rộng và quy trình nghiên cứu khung.</span><span><b>Còn phải làm:</b> chuyên khảo từng lĩnh vực, đặc tả công thức, kiểm thử độc lập và thẩm định chuyên môn.</span></div>
     </article>
   </div>
 </div>

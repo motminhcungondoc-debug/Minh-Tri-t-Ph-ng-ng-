@@ -39,7 +39,7 @@ assert.ok(appJs.includes('function renderDrawerDirectory') && appJs.includes('da
 assert.ok(appJs.includes('beforeinstallprompt') && appJs.includes('appinstalled'),'PWA installation lifecycle must be wired.');
 assert.ok(appCss.includes('.mt-directory-group') && appCss.includes('.mt-install-app'),'Directory and install controls must be styled.');
 assert.ok(heritageCss.includes('.mt-mobile-dock{pointer-events:none}') && heritageCss.includes('.mt-mobile-dock-arrow{pointer-events:auto}'),'The page-flip dock must not block controls beneath its blank center area.');
-assert.ok(appSw.includes('minh-triet-app-shell-v48'),'App service-worker cache must be versioned.');
+assert.ok(appSw.includes('minh-triet-app-shell-v49'),'App service-worker cache must be versioned.');
 assert.ok(Array.isArray(manifest.icons) && manifest.icons.length>0,'Installable app must declare an icon.');
 assert.equal(domains.domains.length,27,'The drawer must be backed by the canonical 27-domain catalogue.');
 assert.ok(domains.domains.every(d=>d.name && Array.isArray(d.subdomains)),'Every domain must expose its subtopic list.');

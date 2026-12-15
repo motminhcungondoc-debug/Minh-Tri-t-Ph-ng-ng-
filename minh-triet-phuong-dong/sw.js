@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v48';
+const CACHE='minh-triet-app-shell-v49';
 const FILES=[
   './',
   './index.html',
@@ -26,6 +26,15 @@ const FILES=[
   '../data/catalog/so-register-extended.json',
   '../data/catalog/ritual-evidence-register.json',
   '../data/catalog/ritual-collections.json',
+  '../data/catalog/phat-so-hoc-profile-modules-v2.json',
+  './images/psh-profile-map.svg',
+  './images/psh-bazi-calendar.svg',
+  './images/psh-ziwei-chart.svg',
+  './images/psh-iching-hexagrams.svg',
+  './images/psh-five-elements.svg',
+  './images/psh-human-map.svg',
+  './images/psh-lifecycle.svg',
+  './images/psh-reflection.svg',
   '../preview-site/fonts/HanaMinA-ProjectSubset.woff2',
   '../preview-site/fonts/HanaMinB-ProjectSubset.woff2',
   '../preview-site/fonts/LICENSE-Hanazono.txt',
