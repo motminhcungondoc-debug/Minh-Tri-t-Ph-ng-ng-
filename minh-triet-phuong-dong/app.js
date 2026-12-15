@@ -428,6 +428,9 @@ function go(step){const target=entries[index+step];if(target)location.assign(tar
 prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));refresh();document.body.append(dock);
 })();
 
+/* Desktop shows the full table of contents; mobile starts with a compact closed disclosure. */
+(()=>{const toc=document.querySelector('.psh-toc-details');if(!toc)return;const media=window.matchMedia('(max-width:900px)');const sync=()=>{toc.open=!media.matches;};sync();media.addEventListener?.('change',sync);})();
+
 /* Phật Số Học: load the expandable, non-fixed profile module library. */
 (async()=>{
  const root=document.querySelector('#pshModuleLibrary');if(!root)return;
