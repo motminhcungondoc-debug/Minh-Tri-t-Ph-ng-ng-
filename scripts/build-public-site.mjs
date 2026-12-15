@@ -111,8 +111,6 @@ await copy('src/phat-so-hoc', 'src/phat-so-hoc');
 for (const privatePath of [
   'data/catalog/source-register.json',
   'data/catalog/han-nom-source-register.json',
-  'data/catalog/ritual-evidence-register.json',
-  'data/catalog/ritual-collections.json',
   'research/data/domain-research-sources.json',
   'research/data/han-nom-source-register.json'
 ]) await rm(resolve(out, privatePath), { force: true });
