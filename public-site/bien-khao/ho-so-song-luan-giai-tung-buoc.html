@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hồ sơ sống – Luận giải từng bước | Minh Triết Phương Đông</title>
+<meta name="description" content="Trải nghiệm tìm hiểu con người theo từng bước, hỏi đáp thích ứng và hồ sơ phát triển cá nhân của Minh Triết Phương Đông.">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="/heritage.css"><link rel="stylesheet" href="/bien-khao/editorial.css">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f5f0e5;color:#302b24;font:16px/1.7 Arial,sans-serif}.wrap{max-width:780px;margin:auto;padding:0 18px}.top{padding:16px 0;border-bottom:1px solid #d8cfbd}.top a{color:#49624e}.hero{padding:32px 0 18px}.eyebrow,.kicker{font-size:12px;letter-spacing:.12em;color:#92784e;text-transform:uppercase}.hero h1{font:clamp(30px,6vw,46px)/1.16 Georgia,serif;color:#27382f;margin:8px 0 12px}.lead{font-size:18px;color:#71685b}.notice{background:#f2ead9;border-left:4px solid #a58a59;padding:12px 14px;font-size:14px;border-radius:4px}.card{background:#fffdf8;border:1px solid #d9cfbd;border-radius:16px;padding:clamp(18px,4vw,28px);margin:18px 0;box-shadow:0 4px 18px #4c3b190b}.progress{height:7px;background:#e8e0d1;border-radius:99px;overflow:hidden;margin:14px 0 8px}.progress>span{display:block;height:100%;width:0;background:#536b55;transition:width .2s}.meta{display:flex;justify-content:space-between;gap:12px;color:#786f61;font-size:13px}.question{font:clamp(23px,4vw,30px)/1.3 Georgia,serif;color:#293a30;margin:12px 0}.hint{color:#746b5d;font-size:14px;margin:0 0 16px}.answer{display:grid;gap:10px}.answer input[type=text],.answer input[type=number],.answer input[type=date],.answer textarea,.answer select{width:100%;padding:13px;border:1px solid #cfc2a8;border-radius:9px;background:#fff;color:#302b24;font:inherit}.answer textarea{min-height:112px;resize:vertical}.option{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid #ded5c5;border-radius:10px;background:#fff;cursor:pointer}.option:has(input:checked){border-color:#6a8066;background:#f1f5ef}.option input{margin-top:5px;accent-color:#536b55}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:10px;padding:12px 18px;background:#293d32;color:#fff;font-weight:700;font-size:15px;cursor:pointer}.btn.secondary{background:#eee7da;color:#302b24;border:1px solid #d6c9b2}.btn:disabled{opacity:.45;cursor:not-allowed}.small{font-size:13px;color:#766d60}.pill{display:inline-block;border:1px solid #d8cfbd;border-radius:99px;padding:3px 9px;font-size:12px;color:#6b624f;margin-right:5px}.hidden{display:none!important}.summary{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f1e9;border:1px solid #d9cfbd;border-radius:10px;padding:14px;max-height:420px;overflow:auto;font:13px/1.55 ui-monospace,monospace}.footer{padding:24px 0 48px;color:#756b5b;font-size:13px}.section-title{font:24px/1.3 Georgia,serif;color:#293a30}.divider{height:1px;background:#e5ddcf;margin:18px 0}
+@media(max-width:560px){.wrap{padding:0 13px}.card{padding:17px}.actions .btn{flex:1}.meta{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a href="/bien-khao/">← Tủ sách biên khảo</a>　·　<a href="/minh-triet-phuong-dong/">Mở Minh Triết</a></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · HỒ SƠ SỐNG</div><h1>Ta bắt đầu từ chính con người</h1><p class="lead">Không cần khai hết mọi thứ ngay từ đầu. Hệ thống sẽ hỏi từng câu, lắng nghe câu trả lời rồi mới mở phần tìm hiểu tiếp theo.</p><div class="notice"><b>Nguyên tắc:</b> không kết luận một con người chỉ từ tuổi, dấu vân tay, khuôn mặt, giọng nói hay vóc dáng. Các phương pháp truyền thống là lăng kính tham khảo; định hướng thực tế phải dựa trên câu trả lời, hoàn cảnh, kỹ năng, mục tiêu và tiến trình của chính người đó. Bản thử nghiệm lưu dữ liệu trong trình duyệt, chưa gửi máy chủ và chưa gọi AI.</div></section>
+
+<section class="card" id="wizardCard">
+<div class="meta"><span id="stageLabel">TẦNG 1 · LÀM QUEN</span><span id="stepLabel">Câu 1</span></div>
+<div class="progress"><span id="progressBar"></span></div>
+<div id="questionArea"></div>
+<div class="actions"><button class="btn secondary" id="backBtn" type="button">Quay lại</button><button class="btn" id="nextBtn" type="button">Tiếp tục</button></div>
+<p class="small" id="privacyHint">Cậu có thể bỏ qua các mục không muốn chia sẻ. Không có câu trả lời nào làm giảm chất lượng phục vụ.</p>
+</section>
+
+<section class="card hidden" id="checkpointCard">
+<div class="kicker">ĐÃ HOÀN THÀNH TẦNG KHỞI ĐẦU</div><h2 class="section-title">Cậu muốn tìm hiểu sâu hơn chứ?</h2>
+<p>Hệ thống đã có vài nét đầu tiên. Nếu tiếp tục, chúng ta sẽ chọn đúng chủ đề cần tìm hiểu, rồi hỏi từng câu theo câu trả lời — không bắt cậu điền một bảng dài.</p>
+<div class="actions"><button class="btn" id="deeperBtn" type="button">Tiếp tục tìm hiểu sâu</button><button class="btn secondary" id="finishEarlyBtn" type="button">Tạo hồ sơ ban đầu</button></div>
+</section>
+
+<section class="card hidden" id="resultCard">
+<div class="kicker">HỒ SƠ KHỞI TẠO</div><h2 class="section-title">Mã hồ sơ tạm thời</h2><p id="caseCode"></p><p class="small">Mã này chỉ có hiệu lực trong gói dữ liệu tải xuống; chưa phải tài khoản, chưa đồng bộ giữa thiết bị và chưa thể khôi phục nếu mất tệp.</p>
+<h3>Thông tin đã chia sẻ</h3><pre class="summary" id="resultText"></pre>
+<div class="actions"><button class="btn" id="downloadBtn" type="button">Tải hồ sơ JSON</button><button class="btn secondary" id="restartBtn" type="button">Bắt đầu hồ sơ khác</button></div>
+</section>
+
+<footer class="footer">Minh Triết Phương Đông · Mô hình hỏi đáp thích ứng v0.3 · Dữ liệu chỉ nằm trong trình duyệt ở bản thử nghiệm. Không phải chẩn đoán y tế, đánh giá trí tuệ, xác minh danh tính hoặc bảo đảm dự báo.</footer>
+</main>
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const state = {answers:{},history:[],questions:[],index:0,packet:null};
+const initial = [
+ {id:"main_need",stage:"TẦNG 1 · LÀM QUEN",title:"Điều gì khiến cậu tìm đến Minh Triết hôm nay?",hint:"Chọn điều gần với hoàn cảnh hiện tại nhất. Có thể chọn nhiều.",type:"multi",options:["Muốn hiểu bản thân rõ hơn","Đang vướng chuyện công việc hoặc thu nhập","Muốn học tập, phát triển năng lực","Đang có chuyện tình cảm hoặc gia đình","Muốn xem vận trình, mệnh lý hoặc thời điểm","Muốn cải thiện sức khỏe và nếp sống","Đang đứng trước một quyết định lớn","Chưa rõ, chỉ muốn bắt đầu tìm hiểu"]},
+ {id:"life_stage",stage:"TẦNG 1 · LÀM QUEN",title:"Hiện tại cậu đang ở giai đoạn nào của cuộc đời?",hint:"Chọn gần đúng; không cần giải thích dài.",type:"single",options:["Đang học hoặc mới bắt đầu tự lập","Đang tìm việc hoặc xây dựng nghề nghiệp","Đang ổn định công việc, muốn tiến xa hơn","Đang đổi nghề hoặc làm lại từ đầu","Đang xây dựng gia đình/chăm sóc người thân","Đang kinh doanh hoặc tự làm chủ","Đang nghỉ ngơi, hồi phục hoặc tìm hướng mới","Giai đoạn khác / muốn tự mô tả"]},
+ {id:"age_band",stage:"TẦNG 1 · LÀM QUEN",title:"Cậu thuộc nhóm tuổi nào?",hint:"Chỉ để chọn cách đặt câu hỏi phù hợp lứa tuổi. Tuổi không cho biết trình độ tư duy hay giá trị của một người.",type:"single",options:["Dưới 18","18–24","25–34","35–44","45–54","55–64","65 trở lên","Không muốn chia sẻ"]},
+ {id:"first_goal",stage:"TẦNG 1 · LÀM QUEN",title:"Nếu chỉ cải thiện được một điều trong thời gian tới, cậu muốn thay đổi điều gì nhất?",hint:"Một câu ngắn cũng được. Đây là điểm bắt đầu cho cuộc trò chuyện.",type:"text",placeholder:"Ví dụ: tìm được công việc ổn định, bớt bế tắc, học một kỹ năng mới…"}
+];
+const depth = [
+ {id:"domains",stage:"TẦNG 2 · CHỌN LĂNG KÍNH",title:"Cậu muốn chúng ta cùng tìm hiểu bằng những phương pháp nào?",hint:"Chọn một hoặc vài hệ. Nếu chưa biết, cứ chọn “Trợ lý tìm hiểu cùng tôi”.",type:"multi",options:["Tử Vi Đẩu Số","Bát Tự Tứ Trụ","Phong thủy nhà ở / nơi làm việc","Phật Số Học","Thần số học","Sinh trắc học hai bàn tay","Nhân tướng học – ngũ quan","Kinh Dịch 64 quẻ","Quan Âm 100 thẻ","Trợ lý tìm hiểu cùng tôi"],values:["tu_vi","bat_tu","phong_thuy","phat_so_hoc","than_so_hoc","fingerprints","physiognomy","iching","guanyin","guided"]},
+ {id:"education",stage:"TẦNG 2 · TÌM HIỂU NỀN TẢNG",title:"Con đường học tập của cậu đến hiện tại như thế nào?",hint:"Trình độ học vấn chỉ là một phần của trải nghiệm; không dùng bằng cấp để xếp hạng trí tuệ.",type:"single",options:["Chưa học hết phổ thông","Trung học phổ thông","Trung cấp / học nghề","Cao đẳng","Đại học","Sau đại học","Tự học là chính / con đường khác","Không muốn chia sẻ"]},
+ {id:"learning_style",stage:"TẦNG 2 · TÌM HIỂU NỀN TẢNG",title:"Khi học một điều mới, cách nào thường giúp cậu hiểu nhanh hơn?",hint:"Không có kiểu nào tốt hơn kiểu nào. Có thể chọn nhiều.",type:"multi",options:["Đọc và tự nghiên cứu","Nghe người khác giải thích","Xem hình ảnh hoặc video minh họa","Thực hành trực tiếp","Trao đổi, đặt câu hỏi","Chia nhỏ thành từng bước","Cần thời gian suy nghĩ một mình"]},
+ {id:"thinking_reflection",stage:"TẦNG 2 · TÌM HIỂU NỀN TẢNG",title:"Khi gặp một vấn đề khó, cậu thường bắt đầu từ đâu?",hint:"Đây là tự đánh giá thói quen giải quyết vấn đề, không phải bài kiểm tra IQ.",type:"single",options:["Tìm dữ kiện rồi phân tích","Hỏi người có kinh nghiệm","Thử một cách nhỏ rồi điều chỉnh","Suy nghĩ nhiều hướng trước khi quyết định","Thường bị rối và chưa biết bắt đầu","Tùy từng tình huống"]},
+ {id:"skills",stage:"TẦNG 2 · NĂNG LỰC VÀ NGUỒN LỰC",title:"Cậu đã làm được những việc gì hoặc có kỹ năng nào?",hint:"Kinh nghiệm đời sống, chăm sóc gia đình, lao động, thủ công, bán hàng, công nghệ… đều có giá trị.",type:"text",placeholder:"Kể vài việc cậu từng làm tốt hoặc đã có kinh nghiệm…"},
+ {id:"barrier",stage:"TẦNG 2 · KHÓ KHĂN",title:"Điều gì đang cản trở cậu nhiều nhất?",hint:"Chọn tối đa 3 điều gần nhất.",type:"multi",max:3,options:["Thiếu tiền hoặc nguồn lực","Thiếu kiến thức/kỹ năng","Thiếu thời gian","Sức khỏe hoặc thể lực","Thiếu người hỗ trợ","Tự ti hoặc mất phương hướng","Trách nhiệm gia đình","Môi trường hoặc cơ hội hạn chế","Chưa xác định được nguyên nhân"]},
+ {id:"next_step",stage:"TẦNG 2 · MỤC TIÊU",title:"Bước nhỏ nào cậu muốn thực hiện trong 7 ngày tới?",hint:"Chọn việc có thể làm thật, không cần mục tiêu quá lớn.",type:"text",placeholder:"Ví dụ: học 20 phút mỗi ngày, hoàn thiện CV, hỏi thăm một cơ hội…"}
+];
+const domainQuestions = {
+ tu_vi:[{id:"birth_date",title:"Ngày sinh dương lịch của cậu là ngày nào?",type:"date",hint:"Chỉ cần khi muốn lập lá số Tử Vi."},{id:"birth_time",title:"Cậu có biết giờ sinh không?",type:"single",options:["Biết chính xác","Chỉ nhớ khoảng giờ","Không rõ giờ sinh"]},{id:"birth_place",title:"Cậu sinh ở tỉnh/thành nào?",type:"text",placeholder:"Ví dụ: Hà Nội"}],
+ bat_tu:[{id:"solar_term_note",title:"Giờ sinh và nơi sinh của cậu có chắc chắn không?",type:"single",options:["Có giấy tờ/ghi chép chính xác","Người nhà nhớ khoảng giờ","Không rõ giờ sinh hoặc nơi sinh"]}],
+ phong_thuy:[{id:"space_type",title:"Không gian cậu muốn xem là loại nào?",type:"single",options:["Nhà đang ở","Đất dự định xây","Căn hộ","Cửa hàng / nơi kinh doanh","Văn phòng / nơi làm việc","Không gian khác"]},{id:"space_issue",title:"Điều cậu muốn cải thiện trong không gian đó là gì?",type:"multi",options:["Bố trí và công năng","Ánh sáng, thông gió, nóng ẩm","Tiếng ồn và sự riêng tư","Cảm giác an toàn, thuận tiện","Theo trường phái phong thủy truyền thống","Chưa rõ, cần khảo sát từng bước"]}],
+ phat_so_hoc:[{id:"reflection_topic",title:"Cậu muốn Phật Số Học soi chiếu chủ đề nào trước?",type:"multi",options:["Hiểu bản thân","Công việc và hướng phát triển","Quan hệ và gia đình","Thói quen và chuyển hóa","Ý nghĩa, mục tiêu sống","Xem tổng quan nhiều mặt"]}],
+ than_so_hoc:[{id:"numerology_name",title:"Cậu muốn dùng tên nào trong phép tính theo trường phái đã chọn?",type:"text",placeholder:"Có thể bỏ qua nếu chưa muốn cung cấp tên."}],
+ fingerprints:[{id:"fingerprint_consent",title:"Cậu có muốn tìm hiểu phân loại hoa văn vân tay hai bàn tay không?",type:"single",options:["Có, khi có quy trình xử lý ảnh riêng và đồng ý rõ ràng","Chỉ muốn đọc kiến thức về các dạng vân tay","Không, bỏ qua phần này"]},{id:"fingerprint_limit",title:"Cậu hiểu giới hạn nào của phần vân tay?",type:"single",options:["Chỉ phân loại hình thái/hoa văn; không suy ra IQ, tính cách hay số phận","Tôi muốn đọc thêm về giới hạn trước khi quyết định"]}],
+ physiognomy:[{id:"face_scope",title:"Cậu muốn tìm hiểu nhân tướng học ở mức nào?",type:"single",options:["Lịch sử và cách các trường phái diễn giải ngũ quan","Tự mô tả đặc điểm để đối chiếu truyền thống","Chỉ muốn tìm hiểu kiến thức, không phân tích cá nhân"]},{id:"face_consent",title:"Cậu có đồng ý rằng nhân tướng học chỉ là lăng kính văn hóa tham khảo, không phải đánh giá khoa học về con người không?",type:"single",options:["Đồng ý","Muốn đọc giải thích trước","Bỏ qua"]}],
+ iching:[{id:"iching_question",title:"Cậu đang muốn hỏi điều gì qua Kinh Dịch?",type:"text",placeholder:"Nêu một vấn đề cụ thể, tránh gộp nhiều câu hỏi."}],
+ guanyin:[{id:"guanyin_question",title:"Cậu muốn xin lời gợi mở về việc gì?",type:"text",placeholder:"Một việc cụ thể hoặc một mối băn khoăn…"}],
+ guided:[{id:"guided_topic",title:"Nếu có một người đồng hành đặt câu hỏi để hiểu cậu, nên bắt đầu từ chuyện gì?",type:"text",placeholder:"Cậu cứ nói tự nhiên như đang trò chuyện…"}]
+};
+const optionalQuestions = [
+ {id:"identity_optin",stage:"TẦNG 3 · HỒ SƠ CÁ NHÂN",title:"Cậu có muốn cho biết cách xưng hô hoặc bản dạng giới để chúng tôi tôn trọng đúng cách không?",hint:"Hoàn toàn tùy chọn. Không suy đoán từ ảnh, giọng nói, cơ thể hoặc lá số.",type:"single",options:["Nam","Nữ","Phi nhị nguyên / đa dạng giới","Tự mô tả theo cách riêng","Không muốn chia sẻ"]},
+ {id:"height",stage:"TẦNG 3 · HÌNH THỂ VÀ NẾP SỐNG",title:"Cậu có muốn ghi nhận chiều cao và cân nặng hiện tại không?",hint:"Chỉ để theo dõi thay đổi cơ thể hoặc tính chỉ số mô tả phù hợp người trưởng thành; không chẩn đoán và không đánh giá con người.",type:"pair",fields:[{id:"height_cm",label:"Chiều cao (cm)",type:"number"},{id:"weight_kg",label:"Cân nặng (kg)",type:"number"}]},
+ {id:"voice",stage:"TẦNG 3 · GIAO TIẾP",title:"Cậu có muốn dùng giọng nói để nhập câu trả lời thay vì gõ không?",hint:"Nhập giọng nói thành văn bản khác với nhận diện danh tính người nói. Bản thử nghiệm hiện chưa ghi âm hay nhận diện giọng.",type:"single",options:["Có, nếu sau này có nhập giọng nói và tôi chủ động bật","Không cần","Muốn tìm hiểu thêm"]},
+ {id:"followup_goal",stage:"TẦNG 3 · ĐỐI THOẠI TIẾP NỐI",title:"Còn điều gì quan trọng mà những câu hỏi vừa rồi chưa chạm tới không?",hint:"Đây là câu mở. Ở phiên chuyên sâu, trợ lý sẽ hỏi tiếp dựa trên nội dung cậu vừa kể.",type:"text",placeholder:"Cậu có thể kể điều chưa được hỏi tới…"}
+];
+function makeQuestion(q){state.questions.push(q);}
+function buildDeepQuestions(){
+ state.questions=[...initial,...depth];
+ const chosen=state.answers.domains||[];
+ chosen.forEach(v=>(domainQuestions[v]||[]).forEach(q=>makeQuestion({...q,stage:"TẦNG 2 · "+(q.stage||"CHUYÊN ĐỀ")})));
+ optionalQuestions.forEach(q=>makeQuestion(q));
+}
+function render(){
+ const q=state.questions[state.index]; if(!q)return finish();
+ $("stageLabel").textContent=q.stage||"TẦNG 2 · TÌM HIỂU";
+ $("stepLabel").textContent="Câu "+(state.index+1)+" / "+state.questions.length;
+ $("progressBar").style.width=((state.index+1)/state.questions.length*100)+"%";
+ $("questionArea").innerHTML="";
+ const h=document.createElement("h2");h.className="question";h.textContent=q.title;$("questionArea").append(h);
+ if(q.hint){const p=document.createElement("p");p.className="hint";p.textContent=q.hint;$("questionArea").append(p);}
+ const a=document.createElement("div");a.className="answer";$("questionArea").append(a);
+ const saved=state.answers[q.id];
+ if(q.type==="single"||q.type==="multi"){
+  (q.options||[]).forEach((opt,i)=>{const lab=document.createElement("label");lab.className="option";const inp=document.createElement("input");inp.type=q.type==="single"?"radio":"checkbox";inp.name="answer";inp.value=(q.values||[])[i]||opt;inp.checked=q.type==="multi"?(saved||[]).includes(inp.value):saved===inp.value;lab.append(inp);const span=document.createElement("span");span.textContent=opt;lab.append(span);a.append(lab);});
+ } else if(q.type==="pair"){
+  q.fields.forEach(f=>{const lab=document.createElement("label");lab.textContent=f.label;const inp=document.createElement("input");inp.type=f.type;inp.id="pair_"+f.id;inp.min="0";inp.value=state.answers[f.id]||"";lab.append(inp);a.append(lab);});
+ } else {
+  const inp=document.createElement(q.type==="text"?"textarea":"input");inp.id="answerInput";if(q.type!=="text")inp.type=q.type;inp.placeholder=q.placeholder||"";inp.value=saved||"";a.append(inp);
+ }
+ $("backBtn").disabled=state.index===0;
+ $("nextBtn").textContent=state.index===state.questions.length-1?"Hoàn tất tầng này":"Tiếp tục";
+}
+function capture(){
+ const q=state.questions[state.index];
+ if(q.type==="single"){const x=document.querySelector('input[name="answer"]:checked');if(x)state.answers[q.id]=x.value;}
+ if(q.type==="multi"){state.answers[q.id]=[...document.querySelectorAll('input[name="answer"]:checked')].map(x=>x.value);if(q.max&&state.answers[q.id].length>q.max){alert("Cậu chỉ chọn tối đa "+q.max+" ý thôi nhé.");return false;}}
+ if(q.type==="text"||q.type==="date"){const x=$("answerInput");state.answers[q.id]=x.value.trim();}
+ if(q.type==="pair"){q.fields.forEach(f=>state.answers[f.id]=$("pair_"+f.id).value?Number($("pair_"+f.id).value):null);}
+ return true;
+}
+$("nextBtn").addEventListener("click",()=>{
+ if(!capture())return;
+ if(state.index===state.questions.length-1){if(state.questions===initial){$("wizardCard").classList.add("hidden");$("checkpointCard").classList.remove("hidden");}else finish();return;}
+ state.index++;render();
+});
+$("backBtn").addEventListener("click",()=>{if(state.index>0){capture();state.index--;render();}});
+$("deeperBtn").addEventListener("click",()=>{buildDeepQuestions();state.index=initial.length; $("checkpointCard").classList.add("hidden");$("wizardCard").classList.remove("hidden");render();});
+$("finishEarlyBtn").addEventListener("click",()=>{state.questions=initial;finish();});
+function finish(){
+ const code="MT-"+new Date().toISOString().slice(0,10).replaceAll("-","")+"-"+Math.random().toString(36).slice(2,7).toUpperCase();
+ state.packet={schema_version:"0.3.0",case_code_temporary:code,created_at:new Date().toISOString(),storage:"local_browser_only",profile_type:"progressive_human_profile",answers:state.answers,interpretation_boundaries:{age_is_not_a_measure_of_intelligence:true,education_is_not_a_measure_of_human_worth:true,fingerprint_pattern_not_used_for_iq_personality_or_destiny:true,face_voice_not_used_for_identity_gender_emotion_or_personality_inference:true,physiognomy_is_cultural_tradition_only:true,body_measurements_not_a_diagnosis:true,career_guidance_uses_self_reported_skills_interests_opportunities_and_constraints:true},next_session_plan:["Tóm tắt điều người dùng đã chia sẻ và xác nhận lại","Chọn một điểm còn thiếu hoặc mâu thuẫn để hỏi tiếp","Mở mô-đun chuyên sâu tương ứng, từng câu một","Tạo kế hoạch hành động 7 ngày, 30 ngày và 12 tháng","Cập nhật hồ sơ theo tuần, tháng, năm và giai đoạn cuộc đời"]};
+ $("wizardCard").classList.add("hidden");$("checkpointCard").classList.add("hidden");$("resultCard").classList.remove("hidden");$("caseCode").textContent=code;$("resultText").textContent=JSON.stringify(state.packet,null,2);window.scrollTo({top:0,behavior:"smooth"});
+}
+$("downloadBtn").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(state.packet,null,2)],{type:"application/json"});const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download="minh-triet-ho-so-song-v0.3.json";a.click();URL.revokeObjectURL(u);});
+$("restartBtn").addEventListener("click",()=>location.reload());
+state.questions=[...initial];render();
+})();
+</script>
+</body></html>
