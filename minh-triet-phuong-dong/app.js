@@ -213,41 +213,18 @@ document.addEventListener('click',event=>{
  location.assign(target.href);
 });
 async function loadKnowledgeLibrary(){
- const catalogUrl='../data/catalog/knowledge-domains.json',sourceUrl='../data/catalog/source-register.json';
- const count=$('#moduleCount'),sourceList=$('#sourceList');
- const rightsLabel={
-  public_domain_work_cc_by_sa_transcription:'Tác phẩm công cộng; bản chép cần ghi công/chia sẻ tương tự',
-  metadata_only_link_no_scan_copy:'Chỉ hiển thị metadata và liên kết nguồn; không sao chép scan',
-  public_domain_claim_rights_review:'Tác phẩm cổ; bản chép/ảnh cần rà soát riêng',
-  public_access_rights_unknown:'Có thể tra cứu; quyền tái phân phối chưa rõ',
-  open_metadata_cc_by_sa_source_files_linked:'Metadata CC BY-SA; kiểm tra quyền từng tệp',
-  public_with_item_level_terms:'Có điều kiện theo từng văn bản',
-  link_only_bulk_download_prohibited:'Chỉ liên kết; không tải tự động hàng loạt',
-  bibliographic_reference_only:'Chỉ dùng thông tin thư mục/trích dẫn',
-  not_verified_do_not_import:'Chưa xác minh; chưa nhập dữ liệu',
-  public_catalogue_rights_check_item:'Có metadata/bản số hóa; quyền sử dụng cần kiểm tra từng mục',
-  secondary_upload_rights_reserved:'Tài liệu tải lên có bảo lưu quyền; chỉ dùng làm đầu mối, không sao chép'
- };
+ const catalogUrl='../data/catalog/knowledge-domains.json';
+ const count=$('#moduleCount');
  try{
-  const [catalogResponse,sourceResponse]=await Promise.all([fetch(catalogUrl,{cache:'no-cache'}),fetch(sourceUrl,{cache:'no-cache'})]);
-  if(!catalogResponse.ok||!sourceResponse.ok)throw new Error('Không tải được dữ liệu catalog.');
-  const catalog=await catalogResponse.json(),sourceData=await sourceResponse.json();
+  const response=await fetch(catalogUrl,{cache:'no-cache'});
+  if(!response.ok)throw new Error('Không tải được danh mục lĩnh vực.');
+  const catalog=await response.json();
   moduleState.domains=Array.isArray(catalog.domains)?catalog.domains:[];
   renderKnowledgeModules();
   renderDrawerDirectory();
-  const sources=Array.isArray(sourceData.sources)?sourceData.sources:[];
-  const selected=sources;
-  sourceList.innerHTML=selected.map(s=>{
-   const sourceLinks='<span>Thông tin xuất xứ và hồ sơ quyền được lưu trong hồ sơ biên tập nội bộ của Minh Triết.</span>';
-   const fallbackRight='';
-   const metaLabels={tradition:'Truyền thống',catalogue_id:'Mã thư mục',call_number:'Ký hiệu kho',date:'Niên đại',extent:'Quy cách / số trang',format:'Loại hình',repository:'Nơi lưu trữ',description:'Mô tả thư mục'};
-   const metadataMarkup=s.metadata?'<dl class="source-metadata">'+Object.entries(metaLabels).filter(([key])=>s.metadata[key]).map(([key,label])=>'<div><dt>'+esc(label)+'</dt><dd>'+esc(s.metadata[key])+'</dd></div>').join('')+'</dl>':'';
-   return '<article class="source-item"><div class="source-item-head"><div><h4>'+esc(s.name)+'</h4><small class="source-id">'+esc(s.id||'')+'</small></div><span class="source-type">'+esc(s.type||'Tư liệu')+'</span></div><p>'+esc(s.use||'')+'</p>'+metadataMarkup+'<small class="source-access">'+esc(rightsLabel[s.access_status]||s.access_status||'Chưa phân loại quyền')+'</small>'+(s.rights_note?'<details class="source-rights"><summary>Quyền sử dụng và giới hạn</summary><p>'+esc(s.rights_note)+'</p></details>':'')+'<div class="source-links">'+(sourceLinks||'<span>Chưa có liên kết nguồn</span>')+fallbackRight+'</div></article>';
-  }).join('');
  }catch(error){
-  count.textContent='Chưa nạp được kho dữ liệu. Danh mục gốc vẫn được giữ nguyên trong data/catalog/.';
-  $('#modules').innerHTML='<p class="muted">Không gian tri thức cần kết nối tới máy chủ tĩnh để nạp danh mục chuẩn.</p>';
-  sourceList.innerHTML='<p class="muted">Chưa tải được danh mục nguồn.</p>';
+  count.textContent='Chưa nạp được danh mục lĩnh vực.';
+  $('#modules').innerHTML='<p class="muted">Không gian tri thức tạm thời chưa tải được. Vui lòng thử lại sau.</p>';
  }
 }
 renderReportSessions();
