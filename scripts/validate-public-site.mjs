@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 const root = resolve('dist-public');
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const required = [
-  'index.html','release.json','robots.txt','heritage.css','design-review/index.html',
+  'index.html','account/index.html','release.json','robots.txt','heritage.css','design-review/index.html',
   'minh-triet-phuong-dong/index.html','minh-triet-phuong-dong/styles.css','minh-triet-phuong-dong/heritage-app.css',
   'minh-triet-phuong-dong/khoa-nghi-so-sach.html','minh-triet-phuong-dong/cam-nang-gia-dinh.html','research/vi-sao-co-so-sach.html',
   'minh-triet-phuong-dong/manifest.webmanifest',
@@ -32,6 +32,9 @@ const required = [
 for (const path of required) await access(resolve(root, path));
 for (const removed of ['minh-triet-phuong-dong/khong-gian-chua.html','minh-triet-phuong-dong/an-sinh-tang-ni.html','minh-triet-phuong-dong/so-sach-thu-vien.html','data/catalog/ritual-witnesses-private.json']) await assert.rejects(access(resolve(root, removed)), 'private lay-practitioner concepts must not be published: '+removed);
 
+const account = await readFile(resolve(root, 'account/index.html'), 'utf8');
+assert.ok(account.includes('/api/v1/auth/register') && account.includes('/api/v1/auth/login') && account.includes('/api/v1/auth/logout'), 'member account page must expose register/login/logout flows');
+assert.ok(account.includes('autocomplete="email"') && account.includes('minlength="12"'), 'member account form must provide browser-safe email and password hints');
 const landing = await readFile(resolve(root, 'index.html'), 'utf8');
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const appJs = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
