@@ -12,6 +12,8 @@ on:
       - 'src/calendar/**'
       - 'src/human-understanding/**'
       - 'src/phat-so-hoc/**'
+      - 'api/**'
+      - 'tests/api/**'
       - 'scripts/test-phat-so-hoc.mjs'
       - 'scripts/build-public-site.mjs'
       - 'scripts/validate-preview.mjs'
