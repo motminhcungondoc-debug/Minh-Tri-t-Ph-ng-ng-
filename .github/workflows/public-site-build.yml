@@ -25,6 +25,8 @@ on:
       - 'docs/antigravity-remote-agent-setup.md'
       - 'docs/marketing/**'
       - 'docs/research/**'
+      - 'tools/crm-demo/**'
+      - 'tests/crm-demo.test.mjs'
       - '.github/workflows/public-site-build.yml'
   push:
     branches:
@@ -53,6 +55,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Test local-only CRM workflow and KPI rules
+        run: node --test tests/crm-demo.test.mjs
       - name: Validate Hán-Nôm research PWA
         run: node scripts/validate-preview.mjs
       - name: Validate source provenance and editorial content
