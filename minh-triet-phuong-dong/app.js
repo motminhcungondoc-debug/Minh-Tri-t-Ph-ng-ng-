@@ -454,7 +454,7 @@ prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1
   root.innerHTML=groups.map(group=>`
    <article class="psh-module-group" data-group-id="${escHtml(group.id)}">
     <header class="psh-module-group-head">
-     <img src="./images/${escHtml(group.image)}" alt="Minh họa ${escHtml(group.title)}" width="960" height="520" loading="lazy" decoding="async">
+     <img src="./images/${escHtml(group.image)}" alt="Minh họa ${escHtml(group.title)}" width="960" height="520" loading="eager" decoding="async">
      <div><h3>${escHtml(group.title)}</h3><p>${group.modules.length} mô-đun độc lập · có thể mở từng mục</p></div>
     </header>
     <div class="psh-module-list">
