@@ -439,7 +439,7 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
    section.classList.toggle("atlas-search-hidden",!!q&&units.length===0);
   });
   var recordMatches=renderRecordResults(q),evidenceMatches=renderEvidenceResults(q);
-  status.textContent=q?("Nội dung trang: "+matches+" mục/nhóm; sổ sớ: "+recordMatches+" / "+recordData.length+"; nội dung liên quan: "+evidenceMatches+" kết quả."):("Tra cứu toàn trang, "+recordData.length+" đầu mục sớ, "+(evidenceData.ritual_entries||[]).length+" mục nghi lễ, "+(evidenceData.work_witnesses||[]).length+" bản chứng và "+sourceData.length+" nguồn.");
+  status.textContent=q?("Nội dung trang: "+matches+" mục/nhóm; sổ sớ: "+recordMatches+" / "+recordData.length+"; nội dung liên quan: "+evidenceMatches+" kết quả."):("Tra cứu toàn trang, "+recordData.length+" đầu mục sớ và "+(evidenceData.ritual_entries||[]).length+" mục nghi lễ.");
  }
  input.addEventListener("input",apply);
  clear.addEventListener("click",function(){input.value="";apply();input.focus()});
