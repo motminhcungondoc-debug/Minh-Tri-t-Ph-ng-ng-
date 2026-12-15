@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, stat, mkdir } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
 
 const root = resolve('dist-public');
+await mkdir('test-artifacts', {recursive:true});
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.webmanifest':'application/manifest+json'};
 const server = createServer(async (req,res)=>{
   try {
@@ -29,17 +30,54 @@ try {
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
     assert.equal(await page.locator('.card').count(),3);
-    const metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
     await page.locator('a[href="/bang-gia.html"]').click();
     await page.waitForURL('**/bang-gia.html');
     assert.equal(await page.locator('.offer').count(),6);
-    assert.equal(await page.locator('a[href^="https://zalo.me/09885599920"]').count(),6);
-    const priceMetrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
-    assert.ok(priceMetrics.scroll<=priceMetrics.client+1,'Pricing horizontal overflow at '+width+': '+JSON.stringify(priceMetrics));
-    assert.deepEqual(errors,[]);
-    if(width===390){await page.screenshot({path:'test-artifacts/public-home-390.png',fullPage:true});await page.screenshot({path:'test-artifacts/public-pricing-390.png',fullPage:true});}
+    assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),6);
+    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(metrics.scroll<=metrics.client+1,'Pricing horizontal overflow at '+width+': '+JSON.stringify(metrics));
+    await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});
+    assert.match(await page.locator('h1').innerText(),/Bạn muốn bắt đầu ở không gian nào/u);
+    assert.equal(await page.locator('#screen .choice').count(),4);
+    await page.locator('#screen .choice').filter({hasText:'Mệnh Lý & Phật Số Học'}).click();
+    await page.locator('#next').click();
+    assert.match(await page.locator('h1').innerText(),/Bạn đang muốn soi chiếu vấn đề nào/u);
+    await page.locator('#answer').fill('Tôi muốn cân nhắc thay đổi công việc.');
+    await page.locator('#next').click();
+    await page.locator('#answer').fill('Giáo dục');
+    await page.locator('#next').click();
+    await page.locator('#screen .choice').filter({hasText:'Phân vân trước lựa chọn'}).click();
+    await page.locator('#next').click();
+    await page.locator('#answer').fill('Khách thử nghiệm');
+    await page.locator('#next').click();
+    await page.locator('#next').click();
+    await page.locator('.tier[data-value="t1"]').click();
+    await page.locator('#next').click();
+    assert.match(await page.locator('h1').innerText(),/Đơn của bạn đã sẵn sàng/u);
+    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(metrics.scroll<=metrics.client+1,'Intake horizontal overflow at '+width+': '+JSON.stringify(metrics));
+    await page.goto(base+'/xuong-so/',{waitUntil:'networkidle'});
+    await page.locator('#owner').fill('Nguyễn Văn An');
+    await page.locator('#ritualDate').fill('2026-12-20');
+    await page.locator('#ritualTime').fill('09:00');
+    await page.locator('#generate').click();
+    assert.ok(await page.locator('#doc').innerText().then(t=>t.includes('Can Chi ngày')));
+    assert.equal(await page.locator('#print').isEnabled(),true);
+    await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
+    assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
+    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+      const response = await page.goto(base + path, {waitUntil:'networkidle'});
+      assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
+    }
+    assert.equal(errors.length,0,'Browser JS errors at width '+width+': '+errors.join('; '));
+    if(width===390){
+      await page.goto(base+'/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-home-390.png',fullPage:true});
+      await page.goto(base+'/bang-gia.html',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-pricing-390.png',fullPage:true});
+      await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-intake-390.png',fullPage:true});
+    }
     await page.close();
   }
-  console.log('PASS: desktop and 360/390/412px mobile public homepage/pricing, six package links, no overflow or JS errors.');
+  console.log('PASS: desktop and 360/390/412px customer homepage, pricing, one-question intake, Sớ PDF preview and biographical essay; no overflow or JS errors.');
 } finally { await browser.close(); await new Promise(resolveClose=>server.close(resolveClose)); }
