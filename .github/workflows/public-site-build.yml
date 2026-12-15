@@ -57,6 +57,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Test member authentication crypto
+        run: node --test tests/api/auth-crypto.test.mjs
       - name: Test Phật Số Học birth-date calculator
         run: node scripts/test-phat-so-hoc.mjs
       - name: Validate Hán-Nôm research PWA
