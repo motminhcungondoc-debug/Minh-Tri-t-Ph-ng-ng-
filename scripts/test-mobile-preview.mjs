@@ -203,6 +203,33 @@ try {
           await mainPage.locator('#skipQuestion').click();
           await mainPage.locator('#questionMount .interview-question').waitFor({ state: 'visible' });
         }
+        if (width === 390) {
+          // Founder acceptance: the Phật Số Học atlas must show real images and open real modules on mobile.
+          await mainPage.locator('#menuBtn').click();
+          await mainPage.locator('#nav a[href="./?space=phat-so-hoc"]').click();
+          await mainPage.waitForFunction(() => new URLSearchParams(location.search).get('space') === 'phat-so-hoc');
+          await mainPage.waitForFunction(() => document.querySelector('#pshModuleCount')?.textContent.includes('60 mô-đun'), { timeout: 10000 });
+          assert.equal(await mainPage.locator('#pshModuleLibrary .psh-module-group').count(), 10, 'Profile atlas must render all 10 module families.');
+          assert.equal(await mainPage.locator('#pshModuleLibrary .psh-module-card').count(), 60, 'Profile atlas must render all 60 independent modules.');
+          const visualState = await mainPage.evaluate(() => ({
+            coverImageLoaded: (document.querySelector('.psh-atlas-cover img')?.naturalWidth || 0) > 0,
+            groupImagesLoaded: [...document.querySelectorAll('.psh-module-group-head img')].every(img => img.complete && img.naturalWidth > 0),
+            dockPosition: getComputedStyle(document.querySelector('.mt-mobile-dock')).position,
+            tocOpen: document.querySelector('.psh-toc-details')?.open
+          }));
+          assert.ok(visualState.coverImageLoaded && visualState.groupImagesLoaded, 'Profile illustrations must load as real image assets on mobile.');
+          assert.equal(visualState.dockPosition, 'relative', 'Mobile navigation dock must not be fixed over the content.');
+          assert.equal(visualState.tocOpen, false, 'Phật Số Học table of contents must start collapsed on mobile.');
+          const firstModule = mainPage.locator('#pshModuleLibrary .psh-module-card').first();
+          await firstModule.locator('summary').click();
+          assert.equal(await firstModule.evaluate(el => el.open), true, 'Tapping a profile module must reveal its content.');
+          await firstModule.locator('[data-module-select]').click();
+          assert.equal(await firstModule.locator('[data-module-select]').getAttribute('aria-pressed'), 'true', 'Module selection must respond to tap.');
+          await mainPage.locator('.psh-toc-details > summary').click();
+          assert.equal(await mainPage.locator('.psh-toc-details').evaluate(el => el.open), true, 'Mobile table of contents must open on tap.');
+          await noHorizontalOverflow(mainPage, width, 'primary-app-phat-so-hoc');
+          await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-phat-so-hoc.png', fullPage: true });
+        }
         assert.deepEqual(mainErrors, [], `Primary app JavaScript errors: ${mainErrors.join('; ')}`);
         await mainPage.close();
         assert.deepEqual(pageErrors, [], `Browser JavaScript errors: ${pageErrors.join('; ')}`);
