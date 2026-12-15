@@ -106,10 +106,18 @@ await copy('src/calendar', 'src/calendar');
 await copy('src/human-understanding', 'src/human-understanding');
 await copy('src/phat-so-hoc', 'src/phat-so-hoc');
 
-// The private ritual witness register is never part of the public allowlist.
-// Strip external source/rights URLs from public JSON and outbound anchors from
-// every copied HTML page; retain source names and bibliographic metadata.
-await rm(resolve(out, 'data/catalog/ritual-witnesses-private.json'), { force: true });
+// Research-source registers and source-library indexes are private editorial assets.
+// Never publish source names, URLs, bibliographic registers, rights notes or witness lists.
+for (const privatePath of [
+  'data/catalog/source-register.json',
+  'data/catalog/han-nom-source-register.json',
+  'data/catalog/ritual-evidence-register.json',
+  'data/catalog/ritual-collections.json',
+  'research/data/domain-research-sources.json',
+  'research/data/han-nom-source-register.json'
+]) await rm(resolve(out, privatePath), { force: true });
+// Keep the public app limited to authored knowledge modules and application data.
+await rm(resolve(out, 'minh-triet-phuong-dong/thu-vien-tri-thuc.html'), { force: true });
 await sanitizePublicTree(out);
 
 // Compact, reader-first presentation for the public ritual catalogue.
@@ -151,5 +159,5 @@ for (const relative of ['index.html','minh-triet-phuong-dong/index.html','previe
 
 await writeFile(resolve(out, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\n', 'utf8');
 console.log('PASS: allowlisted public site assembled at dist-public/.');
-console.log('Included: public landing, main PWA, Hán-Nôm research PWA, livestream studio, public catalog data and required engines.');
-console.log('Excluded: api/, admin/, backups/, docs/, .github/, repository metadata and secrets.');
+console.log('Included: public landing, main PWA, curated editorial pages, livestream studio and required application data.');
+console.log('Excluded: source libraries/registers/URLs, api/, admin/, backups/, docs/, .github/, repository metadata and secrets.');
