@@ -230,6 +230,48 @@ try {
           await noHorizontalOverflow(mainPage, width, 'primary-app-phat-so-hoc');
           await mainPage.screenshot({ path: 'test-artifacts/mobile-390-primary-phat-so-hoc.png', fullPage: true });
         }
+        // Unified AI intake: inclusive profile, biometrics opt-in, life guidance and export.
+        const intakePage = await context.newPage();
+        const intakeErrors = [];
+        intakePage.on('pageerror', error => intakeErrors.push(error.message));
+        await intakePage.goto(`http://127.0.0.1:${port}/dist-public/bien-khao/bo-cong-cu-luan-giai.html`, { waitUntil: 'domcontentloaded' });
+        await intakePage.locator('#question').waitFor({ state: 'visible' });
+        await intakePage.locator('[name="domain"][value="tu_vi"]').check();
+        await intakePage.locator('[name="domain"][value="sinh_trac_hoc"]').check();
+        assert.equal(await intakePage.locator('#identityPanel').isVisible(), true);
+        assert.equal(await intakePage.locator('#faceVoicePanel').isVisible(), true);
+        assert.equal(await intakePage.locator('#bodyPanel').isVisible(), true);
+        assert.equal(await intakePage.locator('#bioPanel').isVisible(), true);
+        await intakePage.locator('#genderIdentity').selectOption('trans_man');
+        await intakePage.locator('#genderExpression').selectOption('masculine');
+        await intakePage.locator('#transitionStatus').selectOption('social_transition');
+        await intakePage.locator('#relationshipRole').selectOption('top');
+        await intakePage.locator('#heightCm').fill('170');
+        await intakePage.locator('#weightKg').fill('65');
+        await intakePage.locator('#leftHand').selectOption('loop');
+        await intakePage.locator('#rightHand').selectOption('whorl');
+        await intakePage.locator('#lifeStage').fill('Đang định hướng nghề nghiệp');
+        await intakePage.locator('#goal7').fill('Hoàn thành một việc nhỏ');
+        await intakePage.locator('#readingPeriod').selectOption('month');
+        await intakePage.locator('#question').fill('Tôi muốn tìm điểm mạnh và hướng nghề nghiệp phù hợp.');
+        await intakePage.locator('#bioConsent').check();
+        await intakePage.locator('#localConsent').check();
+        await intakePage.locator('#intake button[type="submit"]').click();
+        const packetText = await intakePage.locator('#output').innerText();
+        assert.ok(packetText.includes('"gender_identity": "trans_man"'));
+        assert.ok(packetText.includes('"relationship_role": "top"'));
+        assert.ok(packetText.includes('"height_cm": 170'));
+        assert.ok(packetText.includes('"period": "month"'));
+        assert.ok(packetText.includes('NOT_IMPLEMENTED_NO_RAW_MEDIA_COLLECTED'));
+        await noHorizontalOverflow(intakePage, width, 'unified-ai-intake');
+        if (width === 390) await intakePage.screenshot({ path: 'test-artifacts/mobile-390-unified-ai-intake.png', fullPage: true });
+        const intakeDownloadPromise = intakePage.waitForEvent('download');
+        await intakePage.locator('#downloadBtn').click();
+        const intakeDownload = await intakeDownloadPromise;
+        assert.equal(intakeDownload.suggestedFilename(), 'minh-triet-reading-intake.json');
+        assert.deepEqual(intakeErrors, [], `Unified intake JavaScript errors: ${intakeErrors.join('; ')}`);
+        await intakePage.close();
+
         assert.deepEqual(mainErrors, [], `Primary app JavaScript errors: ${mainErrors.join('; ')}`);
         await mainPage.close();
         assert.deepEqual(pageErrors, [], `Browser JavaScript errors: ${pageErrors.join('; ')}`);
