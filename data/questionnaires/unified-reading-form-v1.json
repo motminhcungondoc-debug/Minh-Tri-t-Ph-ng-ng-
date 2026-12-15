@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Minh Triết unified AI reading intake",
+  "storage_policy": "browser_local_only_prototype_no_server_submission",
+  "domains": [
+    "tu_vi",
+    "bat_tu",
+    "phong_thuy",
+    "sinh_trac_hoc",
+    "than_so_hoc",
+    "phat_so_hoc",
+    "quan_am_100",
+    "kinh_dich_64"
+  ],
+  "shared_fields": [
+    {
+      "id": "selected_domains",
+      "type": "multi_select",
+      "required": true
+    },
+    {
+      "id": "customer_question",
+      "type": "long_text",
+      "required": true,
+      "max_length": 2000
+    },
+    {
+      "id": "language",
+      "type": "select",
+      "required": true,
+      "default": "vi",
+      "options": [
+        "vi",
+        "zh-Hant",
+        "zh-Hans",
+        "ja",
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "report_depth",
+      "type": "select",
+      "required": true,
+      "default": "standard",
+      "options": [
+        "preview",
+        "standard",
+        "deep"
+      ]
+    },
+    {
+      "id": "consent_local_processing",
+      "type": "checkbox",
+      "required": true
+    },
+    {
+      "id": "consent_sensitive_data",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    }
+  ],
+  "birth_fields": [
+    {
+      "id": "birth.date_gregorian",
+      "type": "date",
+      "required_for": [
+        "tu_vi",
+        "bat_tu",
+        "than_so_hoc",
+        "phat_so_hoc"
+      ]
+    },
+    {
+      "id": "birth.time",
+      "type": "time",
+      "required_for": [
+        "tu_vi",
+        "bat_tu"
+      ],
+      "allow_unknown": true
+    },
+    {
+      "id": "birth.time_confidence",
+      "type": "select",
+      "required_for": [
+        "tu_vi",
+        "bat_tu"
+      ],
+      "options": [
+        "exact",
+        "approximate",
+        "unknown"
+      ]
+    },
+    {
+      "id": "birth.time_range",
+      "type": "text",
+      "conditional": "only_if_approximate"
+    },
+    {
+      "id": "birth.birthplace_region",
+      "type": "text",
+      "required_for": [
+        "tu_vi",
+        "bat_tu"
+      ],
+      "hint": "City/region preferred; exact address not needed"
+    },
+    {
+      "id": "birth.timezone",
+      "type": "text",
+      "required_for": [
+        "tu_vi",
+        "bat_tu"
+      ],
+      "default": "Asia/Ho_Chi_Minh"
+    }
+  ],
+  "property_fields": [
+    {
+      "id": "property.type",
+      "type": "select",
+      "options": [
+        "house",
+        "apartment",
+        "land",
+        "shop",
+        "office",
+        "other"
+      ]
+    },
+    {
+      "id": "property.region",
+      "type": "text",
+      "hint": "Approximate region only"
+    },
+    {
+      "id": "property.building_year",
+      "type": "number"
+    },
+    {
+      "id": "property.orientation_degrees",
+      "type": "number",
+      "min": 0,
+      "max": 359
+    },
+    {
+      "id": "property.orientation_method",
+      "type": "select",
+      "options": [
+        "compass",
+        "site_plan",
+        "unknown"
+      ]
+    },
+    {
+      "id": "property.main_concern",
+      "type": "text"
+    }
+  ],
+  "iching_fields": [
+    {
+      "id": "iching.edition_id",
+      "type": "text"
+    },
+    {
+      "id": "iching.method_id",
+      "type": "text"
+    },
+    {
+      "id": "iching.lines_bottom_to_top",
+      "type": "array",
+      "items": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "length": 6
+    },
+    {
+      "id": "iching.question",
+      "type": "long_text"
+    }
+  ],
+  "guanyin_fields": [
+    {
+      "id": "guanyin.edition_id",
+      "type": "text"
+    },
+    {
+      "id": "guanyin.lot_number",
+      "type": "integer",
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": "guanyin.question",
+      "type": "long_text"
+    }
+  ],
+  "biometric_policy": {
+    "opt_in_required": true,
+    "purpose_must_be_explicit": true,
+    "prohibited_inferences": [
+      "personality",
+      "intelligence",
+      "aptitude",
+      "fate",
+      "health_diagnosis"
+    ],
+    "default_collection": false
+  },
+  "commercial_state": "not_for_checkout_or_real_payment"
+}
