@@ -63,5 +63,5 @@ jobs:
         run: node scripts/build-public-site.mjs
       - name: Verify public output and privacy boundary
         run: node scripts/validate-public-site.mjs
-      - name: Verify mobile directory, install path and separate research workspaces
-        run: node scripts/test-main-app-navigation.mjs
+      - name: Smoke-test approved customer pages
+        run: node scripts/test-public-shell-static.mjs
