@@ -82,6 +82,7 @@ await mkdir(out, { recursive: true });
 // Only explicitly approved public assets are copied. Internal API, admin, backups,
 // docs, Git metadata, secrets and development-only files are never published.
 await copy('public-site/index.html', 'index.html');
+await copy('public-site/account', 'account');
 await copy('public-site/heritage.css', 'heritage.css');
 await copy('public-site/release.json', 'release.json');
 await copy('public-site/shared', 'shared');
