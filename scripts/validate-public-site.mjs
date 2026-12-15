@@ -13,6 +13,8 @@ const required = [
   'minh-triet-phuong-dong/manifest.webmanifest',
   'minh-triet-phuong-dong/sw.js',
   'minh-triet-phuong-dong/icon.svg',
+  'minh-triet-phuong-dong/images/psh-profile-map.svg','minh-triet-phuong-dong/images/psh-bazi-calendar.svg','minh-triet-phuong-dong/images/psh-ziwei-chart.svg','minh-triet-phuong-dong/images/psh-iching-hexagrams.svg','minh-triet-phuong-dong/images/psh-five-elements.svg','minh-triet-phuong-dong/images/psh-human-map.svg','minh-triet-phuong-dong/images/psh-lifecycle.svg','minh-triet-phuong-dong/images/psh-reflection.svg',
+  'data/catalog/phat-so-hoc-profile-modules-v2.json',
   'minh-triet-phuong-dong/tro-ly.html','minh-triet-phuong-dong/tien-do.html','minh-triet-phuong-dong/bang-gia.html',
   'preview-site/index.html','preview-site/manifest.json','preview-site/sw.js','preview-site/tho-mai-gia-le.html','research/index.html',
   'research/tu-dien-han-viet.html','research/tu-dien-han-nom.html','research/tu-dien-han-ngu-pinyin.html','research/uy-nghi-thien-mon.html','research/khoa-nghi.html','research/so-sach.html','livestream/index.html','research/tu-dien-thuat-ngu.html','research/thu-phap.html','research/bat-trach.html','research/dia-ly-ta-ao.html','research/khao-co.html','research/tam-ly-hoc.html','research/tam-ly-nhan-cach.html','research/than-so-hoc.html','research/than-so-hoc-calculator.mjs','research/sinh-trac-hoc.html','bien-khao/index.html','bien-khao/tu-vi-dau-so.html','bien-khao/bat-tu-tu-tru.html','bien-khao/cac-truong-phai-phong-thuy.html','bien-khao/phat-so-hoc.html','bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html','bien-khao/xu-huong.html',
@@ -258,6 +260,19 @@ assert.ok(sourceRegister.sources.some(s => s.id === 'SRC-VASS-THUY-LUC-001'), 'B
 assert.ok(sourceRegister.sources.some(s => s.id === 'SRC-NLV-THAN-TIEU-0479'), 'Daoist source metadata must remain separate');
 assert.ok(sourceRegister.sources.filter(s => s.access_status === 'metadata_only_link_no_scan_copy').length >= 5, 'metadata-only source links must be present');
 const appScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
+const pshIndex = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
+const pshCss = await readFile(resolve(root, 'minh-triet-phuong-dong/heritage-app.css'), 'utf8');
+const pshSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+const pshModules = JSON.parse(await readFile(resolve(root, 'data/catalog/phat-so-hoc-profile-modules-v2.json'), 'utf8'));
+const pshModuleCount = (pshModules.groups || []).reduce((sum, group) => sum + (group.modules || []).length, 0);
+assert.ok(pshModuleCount >= 60, 'Phat So Hoc must have an open-ended library with at least 60 distinct modules');
+assert.ok(pshIndex.includes('id="psh-profile-atlas"') && pshIndex.includes('id="pshModuleLibrary"'), 'Phat So Hoc profile atlas must render in the public app');
+assert.ok(pshIndex.includes('psh-profile-map.svg') && pshIndex.includes('psh-ziwei-chart.svg') === false, 'Phat So Hoc profile atlas must include real image assets, not CSS-only backgrounds');
+assert.ok(pshCss.includes('.psh-module-library') && pshCss.includes('.psh-toc-details>summary'), 'Profile modules and mobile collapsible table of contents must be styled');
+assert.ok(pshCss.includes('.mt-mobile-dock{position:relative!important'), 'Mobile navigation must stay in document flow and not cover content');
+assert.ok(pshSw.includes('minh-triet-app-shell-v49') && pshSw.includes('phat-so-hoc-profile-modules-v2.json'), 'PWA cache must refresh to include the new profile library');
+assert.ok(appScript.includes('phat-so-hoc-profile-modules-v2.json') && appScript.includes('data-module-select'), 'Profile library must load and provide working module selection');
+
 assert.ok(appScript.includes('function buildAIPacket') && appScript.includes('không tái đăng hoặc phân phối ảnh/toàn văn khi chưa có quyền') && appScript.includes('OCR luôn là bản nháp phải đối chiếu ảnh gốc'), 'AI handoff must include source and ritual safeguards');
 assert.ok(soWorkshop.includes('localStorage') && soWorkshop.includes('minhtriet-so-draft-v1'), 'sớ workshop must support local draft storage and JSON backup');
 console.log('PASS: public output contains both PWAs, all 27 knowledge domains, welcome assistant and unified interface; private lay-practitioner ideas are excluded.');
