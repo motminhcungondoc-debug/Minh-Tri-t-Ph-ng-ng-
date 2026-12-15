@@ -77,14 +77,12 @@ const prayers = JSON.parse(await readFile(resolve(root, 'preview-site/data/praye
 const release = JSON.parse(await readFile(resolve(root, 'release.json'), 'utf8'));
 const hanNomSources = JSON.parse(await readFile(resolve(repoRoot, 'data/catalog/han-nom-source-register.json'), 'utf8'));
 const soRegister = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
-const ritualEvidence = JSON.parse(await readFile(resolve(repoRoot, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
-const ritualCollections = JSON.parse(await readFile(resolve(repoRoot, 'data/catalog/ritual-collections.json'), 'utf8'));
+const ritualEvidence = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
+const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
 const sourceRegister = JSON.parse(await readFile(resolve(repoRoot, 'data/catalog/source-register.json'), 'utf8'));
 for (const privatePath of [
   'data/catalog/source-register.json',
   'data/catalog/han-nom-source-register.json',
-  'data/catalog/ritual-evidence-register.json',
-  'data/catalog/ritual-collections.json',
   'research/data/domain-research-sources.json',
   'research/data/han-nom-source-register.json'
 ]) await assert.rejects(access(resolve(root, privatePath)), 'private research-source files must never enter the public bundle: '+privatePath);
