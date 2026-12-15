@@ -1,0 +1,559 @@
+{
+  "schema_version": "2.0.0",
+  "status": "modular_library_seed_v2",
+  "title": "Thư viện mô-đun hồ sơ Phật Số Học",
+  "module_count": 60,
+  "personalization_policy": "Không giới hạn số mô-đun; mỗi hồ sơ chọn mô-đun theo mục tiêu, dữ liệu tự nguyện và lịch sử phiên. Cùng đầu vào và cùng quy tắc phải tái lập kết quả tính. Không random hóa để tạo khác biệt giả.",
+  "groups": [
+    {
+      "id": "foundation",
+      "title": "Hồ sơ nền tảng và độ tin cậy",
+      "image": "psh-profile-map.svg",
+      "modules": [
+        {
+          "id": "foundation-01",
+          "title": "Bản đồ dữ liệu khai sinh",
+          "description": "Tập hợp ngày, giờ, nơi sinh và hệ lịch người dùng xác nhận; giữ nguyên dữ liệu gốc và bản chuẩn hóa riêng.",
+          "inputs": "Ngày sinh; giờ sinh; nơi sinh tùy chọn; nguồn xác nhận.",
+          "outputs": "Bản đồ dữ liệu, trường còn thiếu và mức chắc chắn.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "foundation-02",
+          "title": "Kiểm tra độ chắc chắn giờ sinh",
+          "description": "Đánh dấu giờ sinh chính xác, ước lượng hoặc khoảng thời gian; không tự chọn một giờ thay người dùng.",
+          "inputs": "Khoảng giờ; người cung cấp; giấy tờ hoặc ký ức.",
+          "outputs": "Các phương án giờ cần đối chiếu và tác động lên từng hệ.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "foundation-03",
+          "title": "Dòng thời gian cuộc đời",
+          "description": "Ghi lại những mốc do người dùng tự kể để đặt các câu hỏi trong bối cảnh, không dùng để khẳng định dự đoán.",
+          "inputs": "Mốc thời gian; mô tả sự kiện; mức chắc chắn; ý nghĩa tự gán.",
+          "outputs": "Dòng thời gian có thể sửa và những khoảng trống cần hỏi.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "foundation-04",
+          "title": "Bản đồ mục tiêu và ưu tiên",
+          "description": "Tách mong muốn trước mắt, mục tiêu dài hạn, điều quan trọng và điều người dùng chưa muốn chia sẻ.",
+          "inputs": "Mục tiêu 30/90/365 ngày; ưu tiên; giới hạn.",
+          "outputs": "Bản đồ mục tiêu và thứ tự câu hỏi phù hợp.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "foundation-05",
+          "title": "Hồ sơ nguồn lực và trở ngại",
+          "description": "Ghi nhận kỹ năng, hỗ trợ, thời gian, tài chính và trở ngại do người dùng tự mô tả.",
+          "inputs": "Nguồn lực; trở ngại; mức độ ảnh hưởng; điều có thể kiểm soát.",
+          "outputs": "Bản đồ nguồn lực, điểm tựa và vấn đề cần làm rõ.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "foundation-06",
+          "title": "Bản đồ câu hỏi còn mở",
+          "description": "Tổng hợp điều chưa rõ, giả định cần kiểm tra và câu hỏi người dùng muốn để lại cho phiên sau.",
+          "inputs": "Câu hỏi; trạng thái; lý do chưa trả lời.",
+          "outputs": "Danh sách câu hỏi ưu tiên, có thể tiếp tục từng phiên.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Lịch pháp, Can Chi và tiết khí",
+      "image": "psh-bazi-calendar.svg",
+      "modules": [
+        {
+          "id": "calendar-01",
+          "title": "Dương lịch và âm lịch",
+          "description": "Đối chiếu ngày dân dụng với lịch âm theo múi giờ và quy ước lịch đã chọn; hiển thị ngày chuyển đổi và trường hợp sát ranh giới.",
+          "inputs": "Ngày; múi giờ; quy ước lịch.",
+          "outputs": "Ngày tương ứng và cảnh báo khi gần thời điểm đổi ngày.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "calendar-02",
+          "title": "Can Chi năm và mốc Lập Xuân",
+          "description": "So sánh quy ước đổi năm theo Tết âm lịch và Lập Xuân; không gộp hai hệ quy ước.",
+          "inputs": "Ngày sinh; hệ quy tắc được chọn.",
+          "outputs": "Can Chi theo từng quy ước và khác biệt.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "calendar-03",
+          "title": "Tiết khí và tháng kiến",
+          "description": "Xác định thời điểm tiết khí theo lịch thiên văn được chọn và quy ước tháng của trường phái.",
+          "inputs": "Ngày giờ; múi giờ; kinh độ nếu cần.",
+          "outputs": "Tiết khí gần nhất, mốc chuyển tháng và sai số.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "calendar-04",
+          "title": "Can Chi ngày và giờ",
+          "description": "Tính trụ ngày, trụ giờ theo thuật toán có phiên bản, quy ước giờ Tý và múi giờ rõ ràng.",
+          "inputs": "Ngày giờ địa phương; múi giờ; quy ước giờ Tý.",
+          "outputs": "Kết quả tính, bước trung gian và test vector.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "calendar-05",
+          "title": "Đổi giờ địa phương và giờ mặt trời",
+          "description": "So sánh giờ đồng hồ với giờ mặt trời trung bình/thật khi trường phái yêu cầu; không tự động hiệu chỉnh khi thiếu tọa độ.",
+          "inputs": "Nơi sinh; múi giờ; thời điểm; kinh độ.",
+          "outputs": "Bảng so sánh và mức chênh lệch.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "calendar-06",
+          "title": "Kiểm tra ranh giới lịch pháp",
+          "description": "Chạy các trường hợp sát nửa đêm, giờ Tý, tiết khí và ngày nhuận để phát hiện sai lệch.",
+          "inputs": "Bộ ngày giờ kiểm thử và quy tắc.",
+          "outputs": "Báo cáo ca biên, lỗi và kết quả tái lập.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "bazi",
+      "title": "Bát Tự và Tứ Trụ",
+      "image": "psh-bazi-calendar.svg",
+      "modules": [
+        {
+          "id": "bazi-01",
+          "title": "Lập bốn trụ",
+          "description": "Lập năm, tháng, ngày, giờ theo đúng bộ lịch pháp đã chọn; lưu từng bước tính.",
+          "inputs": "Ngày giờ; địa điểm; hệ lịch; quy ước trường phái.",
+          "outputs": "Bốn trụ, bảng tính trung gian và cảnh báo dữ liệu.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "bazi-02",
+          "title": "Thiên Can và Địa Chi",
+          "description": "Giải cấu trúc Can Chi, âm dương, ngũ hành và quan hệ hợp-xung-hình-hại theo từng hệ quy tắc.",
+          "inputs": "Bốn trụ; bảng quy tắc.",
+          "outputs": "Bảng quan hệ Can Chi, không gán kết luận đời sống tự động.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "bazi-03",
+          "title": "Tàng Can và thập thần",
+          "description": "Tách tàng can theo địa chi và xác định thập thần từ Nhật Chủ theo quy tắc có thể kiểm tra.",
+          "inputs": "Nhật Chủ; địa chi; bảng tàng can.",
+          "outputs": "Bảng tàng can và thập thần kèm công thức.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "bazi-04",
+          "title": "Vượng suy theo mùa sinh",
+          "description": "Phân tích yếu tố mùa, tiết khí và quy tắc đánh giá vượng suy của trường phái được chọn.",
+          "inputs": "Bốn trụ; tiết khí; rule-set.",
+          "outputs": "Kết quả từng tiêu chí và các cách đọc khác nhau.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "bazi-05",
+          "title": "Dụng thần và các trường phái",
+          "description": "So sánh phương pháp chọn dụng thần, cách cân bằng và điểm bất đồng; không trộn thành một đáp án duy nhất.",
+          "inputs": "Bốn trụ; rule-set; trường phái.",
+          "outputs": "Bảng so sánh lập luận và điều kiện áp dụng.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "bazi-06",
+          "title": "Đại vận và lưu niên",
+          "description": "Tính chiều vận, tuổi khởi vận và chu kỳ theo quy ước trường phái; kiểm tra ca ranh giới.",
+          "inputs": "Bốn trụ; giới tính theo quy ước trường phái; tiết khí.",
+          "outputs": "Bảng đại vận/lưu niên và các giả định tính.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "ziwei",
+      "title": "Tử Vi Đẩu Số",
+      "image": "psh-ziwei-chart.svg",
+      "modules": [
+        {
+          "id": "ziwei-01",
+          "title": "An Mệnh và Thân",
+          "description": "Tính cung Mệnh, cung Thân theo tháng và giờ sinh; hiển thị quy ước an cung.",
+          "inputs": "Tháng âm lịch; giờ sinh; lịch quy đổi.",
+          "outputs": "Vị trí Mệnh/Thân và bước an cung.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "ziwei-02",
+          "title": "An 12 cung",
+          "description": "Lập 12 cung chức năng, xác định thứ tự và địa chi cung theo quy tắc của hệ được chọn.",
+          "inputs": "Cung Mệnh; địa chi; quy tắc an cung.",
+          "outputs": "Sơ đồ 12 cung tương tác được.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "ziwei-03",
+          "title": "An 14 chính tinh",
+          "description": "Tính vị trí 14 chính tinh theo bảng an sao và kiểm thử với lá số đối chiếu.",
+          "inputs": "Ngày sinh âm lịch; cục; quy tắc an sao.",
+          "outputs": "Vị trí chính tinh và trace phép tính.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "ziwei-04",
+          "title": "Phụ tinh và sát tinh",
+          "description": "Tách các nhóm phụ tinh, cát tinh, sát tinh theo từng sách/phái; không tự động gộp cách an khác nhau.",
+          "inputs": "Ngày giờ; rule-set; danh mục sao.",
+          "outputs": "Bảng sao và nguồn quy tắc nội bộ.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "ziwei-05",
+          "title": "Tứ Hóa và tam phương tứ chính",
+          "description": "Tính Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Kỵ theo thiên can và trường phái; đối chiếu tam phương.",
+          "inputs": "Thiên can; cung; bảng Tứ Hóa.",
+          "outputs": "Bảng Tứ Hóa, tam hợp và điểm khác biệt.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "ziwei-06",
+          "title": "Đại hạn, tiểu hạn và lưu niên",
+          "description": "Tách các chu kỳ thời vận, quy tắc an hạn và giới hạn diễn giải theo từng trường phái.",
+          "inputs": "Lá số đã kiểm chứng; tuổi; năm xem.",
+          "outputs": "Bảng hạn và các mốc cần người dùng tự đối chiếu.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "iching",
+      "title": "Kinh Dịch và hệ thống quẻ",
+      "image": "psh-iching-hexagrams.svg",
+      "modules": [
+        {
+          "id": "iching-01",
+          "title": "Lập quẻ và phương pháp lấy quẻ",
+          "description": "Ghi rõ cách lập quẻ: đồng tiền, cỏ thi, Mai Hoa hoặc phương pháp khác; không trộn kết quả các phương pháp.",
+          "inputs": "Câu hỏi; thời điểm; cách lập quẻ.",
+          "outputs": "Quẻ chủ, phương pháp và bước tạo quẻ.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "iching-02",
+          "title": "Quẻ chủ và quẻ hỗ",
+          "description": "Phân tích cấu trúc quẻ chủ, quẻ hỗ và quan hệ nội ngoại quái theo quy tắc đã chọn.",
+          "inputs": "Sáu hào; quy tắc lập quẻ.",
+          "outputs": "Sơ đồ quẻ và các lớp cấu trúc.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "iching-03",
+          "title": "Hào động và quẻ biến",
+          "description": "Xác định hào động, thứ tự hào và quẻ biến; cung cấp phép tính có thể làm lại.",
+          "inputs": "Sáu hào; hào động.",
+          "outputs": "Quẻ biến và trace từng hào.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "iching-04",
+          "title": "Thoán, Tượng và Hào từ",
+          "description": "Tách văn bản kinh, chú giải và lời diễn giải hiện đại; phân biệt dị bản văn bản.",
+          "inputs": "Quẻ; bản văn; lớp chú giải.",
+          "outputs": "Bài đọc văn bản và lớp diễn giải riêng.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "iching-05",
+          "title": "64 quẻ và 384 hào",
+          "description": "Xây thư viện đủ 64 quẻ và 384 hào, có cấu trúc tra cứu, không thay thế văn bản gốc bằng lời AI.",
+          "inputs": "Mã quẻ; vị trí hào; ấn bản.",
+          "outputs": "Thẻ tra cứu quẻ/hào và liên kết nội bộ.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "iching-06",
+          "title": "So sánh trường phái Dịch học",
+          "description": "Đối chiếu Tượng số, Nghĩa lý, Mai Hoa, Lục Hào và các cách đọc khác theo từng phương pháp.",
+          "inputs": "Quẻ; trường phái; câu hỏi.",
+          "outputs": "Bảng đối chiếu giả định, cách đọc và giới hạn.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Số học và biểu tượng số",
+      "image": "psh-five-elements.svg",
+      "modules": [
+        {
+          "id": "numbers-01",
+          "title": "Các hệ số học ngày sinh",
+          "description": "Tính các chỉ số theo từng trường phái, ghi bảng quy đổi và công thức riêng, không gộp thành một chỉ số tổng.",
+          "inputs": "Ngày sinh; hệ số học.",
+          "outputs": "Bảng tính riêng từng hệ và nguồn quy tắc.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "numbers-02",
+          "title": "Số học tên gọi",
+          "description": "So sánh cách quy đổi chữ cái/chữ Việt có dấu/tên Hán tự theo từng hệ; không tự chọn bảng quy đổi.",
+          "inputs": "Tên người dùng chọn; ngôn ngữ; hệ quy đổi.",
+          "outputs": "Các bảng kết quả song song và điểm khác biệt.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "numbers-03",
+          "title": "Chu kỳ cá nhân theo trường phái",
+          "description": "Tính chu kỳ năm/tháng/ngày theo một hệ đã định danh, không khẳng định sự kiện tương lai.",
+          "inputs": "Ngày sinh; năm xem; rule-set.",
+          "outputs": "Bảng phép tính và câu hỏi tự phản tư.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "numbers-04",
+          "title": "Biểu tượng số trong văn hóa",
+          "description": "Khảo cứu số trong Phật giáo, Nho giáo, Đạo giáo và văn hóa dân gian theo chức năng biểu tượng.",
+          "inputs": "Chủ đề; truyền thống; văn bản.",
+          "outputs": "Bài chuyên khảo theo bối cảnh, không biến biểu tượng thành phép đo.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "numbers-05",
+          "title": "Đối chiếu các hệ quy đổi",
+          "description": "So sánh cùng dữ liệu đầu vào trong các hệ số học, chỉ rõ khác biệt do bảng chữ và công thức.",
+          "inputs": "Tên/ngày; các rule-set.",
+          "outputs": "Bảng đối chiếu có thể tính lại.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "numbers-06",
+          "title": "Giới hạn và kiểm tra độ nhạy",
+          "description": "Thử thay đổi tên gọi, cách phiên âm hoặc dữ liệu đầu vào để xác định kết quả nào nhạy với quy ước.",
+          "inputs": "Bộ dữ liệu kiểm thử tổng hợp.",
+          "outputs": "Báo cáo độ nhạy và giới hạn diễn giải.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "fengshui",
+      "title": "Phong thủy và không gian sống",
+      "image": "psh-five-elements.svg",
+      "modules": [
+        {
+          "id": "fengshui-01",
+          "title": "Khảo sát Loan Đầu",
+          "description": "Mô tả địa hình, đường, nước, công trình lân cận và cảnh quan thực tế trước khi diễn giải truyền thống.",
+          "inputs": "Ảnh/mặt bằng do người dùng cung cấp; hướng; vị trí.",
+          "outputs": "Bản mô tả môi trường và các yếu tố quan sát được.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "fengshui-02",
+          "title": "Bát Trạch nhà ở",
+          "description": "Tính quái mệnh, tọa hướng và bảng khí theo rule-set cụ thể; đối chiếu quy ước năm sinh.",
+          "inputs": "Năm sinh; hướng nhà; phương pháp đo.",
+          "outputs": "Bảng tính và sơ đồ hướng.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "fengshui-03",
+          "title": "Huyền Không Phi Tinh",
+          "description": "Lập bàn theo vận, tọa-hướng và thời điểm xây/sửa theo trường phái; không tự điền dữ liệu thiếu.",
+          "inputs": "Vận; hướng; thời điểm; mặt bằng.",
+          "outputs": "Bàn phi tinh có trace và cảnh báo.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "fengshui-04",
+          "title": "Tam Hợp và hình thế",
+          "description": "Phân tích hệ Tam Hợp theo sách và trường phái đã chọn; giữ riêng các cách phối hợp.",
+          "inputs": "Tọa độ; địa hình; quy tắc.",
+          "outputs": "Bản đối chiếu hình thế và trường phái.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "fengshui-05",
+          "title": "Chất lượng môi trường đo được",
+          "description": "Đánh giá ánh sáng, thông gió, ồn, thoát nước, nhiệt và an toàn theo quan sát hoặc thiết bị phù hợp.",
+          "inputs": "Mặt bằng; ảnh; số đo tự nguyện.",
+          "outputs": "Danh sách cải thiện thực tế không phụ thuộc huyền học.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "fengshui-06",
+          "title": "Bố trí công năng và kế hoạch cải thiện",
+          "description": "Kết hợp nhu cầu sử dụng, ngân sách, lối đi, ánh sáng và các diễn giải truyền thống đã gắn nhãn.",
+          "inputs": "Mặt bằng; nhu cầu; ngân sách; ưu tiên.",
+          "outputs": "Phương án bố trí, chi phí ước lượng và thứ tự thực hiện.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "buddhist",
+      "title": "Phật học, duyên khởi và tự quán",
+      "image": "psh-reflection.svg",
+      "modules": [
+        {
+          "id": "buddhist-01",
+          "title": "Duyên khởi trong đời sống",
+          "description": "Dùng mô hình điều kiện tương thuộc để đặt câu hỏi về hoàn cảnh và lựa chọn, không biến thành phép dự báo.",
+          "inputs": "Một tình huống người dùng tự kể.",
+          "outputs": "Bản đồ điều kiện, yếu tố có thể tác động và câu hỏi suy ngẫm.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "buddhist-02",
+          "title": "Ngũ uẩn và kinh nghiệm",
+          "description": "Tách thân thể, cảm thọ, tri giác, hành và thức như khung quán chiếu trong truyền thống Phật học.",
+          "inputs": "Trải nghiệm tự thuật; chủ đề người dùng chọn.",
+          "outputs": "Bài tự quán, không phải đánh giá tâm lý lâm sàng.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "buddhist-03",
+          "title": "Tứ diệu đế và vấn đề hiện tại",
+          "description": "Tổ chức câu hỏi về khổ, nguyên nhân, khả năng chuyển hóa và con đường thực hành trong văn cảnh Phật học.",
+          "inputs": "Vấn đề người dùng muốn nhìn lại.",
+          "outputs": "Bản câu hỏi theo bốn phần và hành động nhỏ tự chọn.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "buddhist-04",
+          "title": "Bát chánh đạo và hành vi",
+          "description": "Đối chiếu các chi phần với lựa chọn, lời nói, nghề nghiệp và thực hành hằng ngày.",
+          "inputs": "Mục tiêu; hành vi do người dùng kể.",
+          "outputs": "Bảng tự đánh giá và thực hành do người dùng lựa chọn.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "buddhist-05",
+          "title": "Từ bi và ranh giới",
+          "description": "Phân biệt lòng từ, trách nhiệm và khả năng đặt ranh giới; tránh khuyên nhẫn chịu trong hoàn cảnh nguy hiểm.",
+          "inputs": "Tình huống quan hệ; ranh giới cá nhân.",
+          "outputs": "Câu hỏi tự bảo vệ và lựa chọn an toàn.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "buddhist-06",
+          "title": "Vô thường và biến cố",
+          "description": "Đặt biến cố trong khung thay đổi, mất mát và thích nghi, không gán nghiệp báo hay lỗi cá nhân.",
+          "inputs": "Sự kiện tự thuật; thời điểm; điều đang cần.",
+          "outputs": "Bản phản tư và nguồn hỗ trợ thực tế.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "human",
+      "title": "Tâm lý tự thuật, nhân học và quan hệ",
+      "image": "psh-human-map.svg",
+      "modules": [
+        {
+          "id": "human-01",
+          "title": "Giá trị và điều quan trọng",
+          "description": "Làm rõ điều người dùng coi trọng qua lựa chọn thực tế, không dán nhãn tính cách cố định.",
+          "inputs": "Tình huống lựa chọn; ưu tiên.",
+          "outputs": "Bản đồ giá trị và mâu thuẫn ưu tiên.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "human-02",
+          "title": "Thói quen và nhịp sinh hoạt",
+          "description": "Quan sát thói quen do người dùng tự ghi nhận, các yếu tố kích hoạt và điều kiện duy trì.",
+          "inputs": "Nhật ký tự nguyện; bối cảnh.",
+          "outputs": "Bản đồ thói quen và thử nghiệm thay đổi nhỏ.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "human-03",
+          "title": "Quan hệ gia đình và vai trò",
+          "description": "Mô tả vai trò, kỳ vọng, hỗ trợ và xung đột theo lời kể; không suy đoán động cơ người vắng mặt.",
+          "inputs": "Mối quan hệ; góc nhìn của người dùng.",
+          "outputs": "Sơ đồ quan hệ có chú thích góc nhìn và điều chưa biết.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "human-04",
+          "title": "Bối cảnh văn hóa và vùng miền",
+          "description": "Đặt kinh nghiệm cá nhân trong bối cảnh ngôn ngữ, vùng miền, thế hệ và tập quán.",
+          "inputs": "Nơi lớn lên; ngôn ngữ; bối cảnh tự kể.",
+          "outputs": "Bài bối cảnh văn hóa, không quy chụp cộng đồng.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "human-05",
+          "title": "Năng lực và nguồn lực cá nhân",
+          "description": "Tập hợp kỹ năng, kinh nghiệm, sở thích và hỗ trợ đã được người dùng xác nhận.",
+          "inputs": "Ví dụ thực tế; kỹ năng; mục tiêu.",
+          "outputs": "Bản đồ năng lực dựa trên bằng chứng tự thuật.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "human-06",
+          "title": "Câu chuyện đời sống do người dùng kể",
+          "description": "Biên tập lời tự thuật theo chủ đề, giữ giọng người kể và cho phép sửa/ẩn từng phần.",
+          "inputs": "Bản ghi hoặc câu trả lời tự nguyện.",
+          "outputs": "Hồ sơ tự thuật có lịch sử phiên bản.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    },
+    {
+      "id": "action",
+      "title": "Mục tiêu, lựa chọn và diễn tiến",
+      "image": "psh-lifecycle.svg",
+      "modules": [
+        {
+          "id": "action-01",
+          "title": "Bản đồ quyết định",
+          "description": "Tách lựa chọn, tiêu chí, lợi ích, chi phí và điều chưa biết trước một quyết định.",
+          "inputs": "Quyết định; phương án; tiêu chí.",
+          "outputs": "Bảng so sánh và câu hỏi cần xác minh.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "action-02",
+          "title": "Kế hoạch 30 ngày",
+          "description": "Chuyển mục tiêu thành các bước nhỏ, nguồn lực và dấu hiệu hoàn thành.",
+          "inputs": "Mục tiêu; thời gian; điều kiện.",
+          "outputs": "Kế hoạch 30 ngày có thể điều chỉnh.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "action-03",
+          "title": "Kế hoạch 90 ngày",
+          "description": "Xây chu kỳ thử nghiệm, đánh giá giữa kỳ và điều chỉnh ưu tiên.",
+          "inputs": "Mục tiêu; nguồn lực; mốc kiểm tra.",
+          "outputs": "Lộ trình 90 ngày và checkpoint.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "action-04",
+          "title": "Nhật ký điều đã thử",
+          "description": "Ghi hành động, kết quả quan sát được, điều bất ngờ và điều muốn thay đổi.",
+          "inputs": "Hành động; ngày; kết quả; phản hồi.",
+          "outputs": "Nhật ký tiến triển, không chấm điểm con người.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "action-05",
+          "title": "So sánh các phiên hồ sơ",
+          "description": "Đối chiếu thay đổi trong mục tiêu, câu trả lời và dữ liệu đã xác nhận; không sửa ngược phiên cũ.",
+          "inputs": "Các phiên được người dùng chọn.",
+          "outputs": "Bản thay đổi theo thời gian và phần cần xác nhận lại.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        },
+        {
+          "id": "action-06",
+          "title": "Báo cáo tổng hợp cá nhân",
+          "description": "Kết hợp các mô-đun đã chọn, thể hiện điểm đồng thuận, bất đồng, phần thiếu dữ liệu và kế hoạch tiếp theo.",
+          "inputs": "Mô-đun; dữ liệu đồng thuận; phiên bản engine.",
+          "outputs": "Báo cáo nhiều chương theo đúng hồ sơ riêng.",
+          "interaction": "Mở mô-đun để đọc phạm vi, dữ liệu cần có và đầu ra. Người dùng có thể bỏ qua hoặc quay lại ở phiên sau."
+        }
+      ]
+    }
+  ]
+}
