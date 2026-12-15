@@ -22,3 +22,20 @@
 - No member registration/login UI or API is included yet. Order creation intentionally rejects requests without an active server-side session.
 - Product prices are read from D1; do not accept price from the browser.
 - Full paid content delivery must use the same server-side entitlement check before returning any private document bytes.
+
+
+## Member authentication (draft implementation)
+- `POST /api/v1/auth/register`: email/password registration, explicit terms/privacy consent, salted PBKDF2 password hash, creates server session.
+- `POST /api/v1/auth/login`: verifies password and creates server session.
+- `POST /api/v1/auth/logout`: revokes current session and clears cookie.
+- `GET /api/v1/members/me`: returns current member profile when session is valid.
+- Password hashes: PBKDF2-HMAC-SHA256, 310,000 iterations, 16-byte random salt; session token: 32 random bytes; only token SHA-256 hash stored.
+- Cookie: HttpOnly; Secure; SameSite=Lax; 30 days. Unsafe auth routes require exact Origin match to `APP_ORIGIN` (or same-origin Worker URL).
+- Failed login attempts are rate-limited using one-way hashes of email/IP. Migration `0003_auth_hardening.sql` is required.
+- Static page: `/account/`; the API base defaults to `/api`.
+
+## Not yet accepted for production
+- Email verification and password reset delivery are not implemented because no mail provider has been configured. Do not invent verification status or send reset links without a verified delivery channel.
+- Account deletion/export and user-facing session/device management remain outstanding.
+- D1 migrations 0001–0003 have not been applied to any production database; no Worker deployment or API routing has been configured.
+- The page/API changes are a draft proposal and must pass CI, D1 integration tests, mobile QA, security review and founder release approval. Payment routes remain disabled by default.
