@@ -55,7 +55,8 @@ body{margin:0;background:var(--offer-paper);color:#302b24;font:16px/1.8 Arial,"S
 .offer-privacy h3{font:22px Georgia,serif;color:var(--offer-ink);margin:0 0 10px}
 .offer-status{margin-top:14px;padding:12px;background:#eee7d8;color:#344638;font-size:13px;overflow-wrap:anywhere}
 .offer-status:empty{display:none}
-.offer-copy-fallback{display:block;width:100%;min-height:150px;margin-top:12px;padding:12px;border:1px solid #cfc4b1;background:#fffdf7;font:13px/1.6 monospace}\n.offer-copy-fallback[hidden],#zalo-fallback[hidden]{display:none!important}
+.offer-copy-fallback{display:block;width:100%;min-height:150px;margin-top:12px;padding:12px;border:1px solid #cfc4b1;background:#fffdf7;font:13px/1.6 monospace}
+.offer-copy-fallback[hidden],#zalo-fallback[hidden]{display:none!important}
 .offer-footer{padding:28px 0 40px;color:var(--offer-muted);font-size:12px}
 .offer-footer strong{color:var(--offer-ink)}
 .offer-small{font-size:12px;color:var(--offer-muted)}
@@ -249,7 +250,7 @@ body{margin:0;background:var(--offer-paper);color:#302b24;font:16px/1.8 Arial,"S
     }
 
     if (zaloWindow) {
-      try { zaloWindow.location.href = zaloUrl; } catch { /* The fallback link remains available. */ }
+      try { zaloWindow.opener = null; zaloWindow.location.href = zaloUrl; } catch { /* The fallback link remains available. */ }
     } else {
       zaloFallback.hidden = false;
     }
