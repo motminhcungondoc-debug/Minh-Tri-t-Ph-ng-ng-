@@ -59,7 +59,7 @@ const depth = [
 ];
 const domainQuestions = {
  tu_vi:[{id:"birth_date",title:"Ngày sinh dương lịch của cậu là ngày nào?",type:"date",hint:"Chỉ cần khi muốn lập lá số Tử Vi."},{id:"birth_time",title:"Cậu có biết giờ sinh không?",type:"single",options:["Biết chính xác","Chỉ nhớ khoảng giờ","Không rõ giờ sinh"]},{id:"birth_place",title:"Cậu sinh ở tỉnh/thành nào?",type:"text",placeholder:"Ví dụ: Hà Nội"}],
- bat_tu:[{id:"solar_term_note",title:"Giờ sinh và nơi sinh của cậu có chắc chắn không?",type:"single",options:["Có giấy tờ/ghi chép chính xác","Người nhà nhớ khoảng giờ","Không rõ giờ sinh hoặc nơi sinh"]}],
+ bat_tu:[{id:"birth_date_bazi",title:"Ngày sinh dương lịch của cậu là ngày nào?",type:"date",hint:"Bát Tự cần xác định tiết khí và múi giờ theo quy tắc đã chọn."},{id:"birth_time_bazi",title:"Cậu nhớ giờ sinh ở mức nào?",type:"single",options:["Chính xác","Khoảng giờ","Không rõ"]},{id:"birth_place_bazi",title:"Cậu sinh ở tỉnh/thành nào?",type:"text",placeholder:"Ví dụ: Hà Nội"}],
  phong_thuy:[{id:"space_type",title:"Không gian cậu muốn xem là loại nào?",type:"single",options:["Nhà đang ở","Đất dự định xây","Căn hộ","Cửa hàng / nơi kinh doanh","Văn phòng / nơi làm việc","Không gian khác"]},{id:"space_issue",title:"Điều cậu muốn cải thiện trong không gian đó là gì?",type:"multi",options:["Bố trí và công năng","Ánh sáng, thông gió, nóng ẩm","Tiếng ồn và sự riêng tư","Cảm giác an toàn, thuận tiện","Theo trường phái phong thủy truyền thống","Chưa rõ, cần khảo sát từng bước"]}],
  phat_so_hoc:[{id:"reflection_topic",title:"Cậu muốn Phật Số Học soi chiếu chủ đề nào trước?",type:"multi",options:["Hiểu bản thân","Công việc và hướng phát triển","Quan hệ và gia đình","Thói quen và chuyển hóa","Ý nghĩa, mục tiêu sống","Xem tổng quan nhiều mặt"]}],
  than_so_hoc:[{id:"numerology_name",title:"Cậu muốn dùng tên nào trong phép tính theo trường phái đã chọn?",type:"text",placeholder:"Có thể bỏ qua nếu chưa muốn cung cấp tên."}],
@@ -71,7 +71,7 @@ const domainQuestions = {
 };
 const optionalQuestions = [
  {id:"identity_optin",stage:"TẦNG 3 · HỒ SƠ CÁ NHÂN",title:"Cậu có muốn cho biết cách xưng hô hoặc bản dạng giới để chúng tôi tôn trọng đúng cách không?",hint:"Hoàn toàn tùy chọn. Không suy đoán từ ảnh, giọng nói, cơ thể hoặc lá số.",type:"single",options:["Nam","Nữ","Phi nhị nguyên / đa dạng giới","Tự mô tả theo cách riêng","Không muốn chia sẻ"]},
- {id:"height",stage:"TẦNG 3 · HÌNH THỂ VÀ NẾP SỐNG",title:"Cậu có muốn ghi nhận chiều cao và cân nặng hiện tại không?",hint:"Chỉ để theo dõi thay đổi cơ thể hoặc tính chỉ số mô tả phù hợp người trưởng thành; không chẩn đoán và không đánh giá con người.",type:"pair",fields:[{id:"height_cm",label:"Chiều cao (cm)",type:"number"},{id:"weight_kg",label:"Cân nặng (kg)",type:"number"}]},
+ {id:"height",stage:"TẦNG 3 · HÌNH THỂ VÀ NẾP SỐNG",title:"Cậu có muốn ghi nhận chiều cao và cân nặng hiện tại không?",hint:"Hoàn toàn tùy chọn. Nếu chọn có, hệ thống mới hỏi số đo ở câu kế tiếp.",type:"single",options:["Có, tôi muốn ghi nhận","Không, bỏ qua"]},
  {id:"voice",stage:"TẦNG 3 · GIAO TIẾP",title:"Cậu có muốn dùng giọng nói để nhập câu trả lời thay vì gõ không?",hint:"Nhập giọng nói thành văn bản khác với nhận diện danh tính người nói. Bản thử nghiệm hiện chưa ghi âm hay nhận diện giọng.",type:"single",options:["Có, nếu sau này có nhập giọng nói và tôi chủ động bật","Không cần","Muốn tìm hiểu thêm"]},
  {id:"followup_goal",stage:"TẦNG 3 · ĐỐI THOẠI TIẾP NỐI",title:"Còn điều gì quan trọng mà những câu hỏi vừa rồi chưa chạm tới không?",hint:"Đây là câu mở. Ở phiên chuyên sâu, trợ lý sẽ hỏi tiếp dựa trên nội dung cậu vừa kể.",type:"text",placeholder:"Cậu có thể kể điều chưa được hỏi tới…"}
 ];
@@ -81,7 +81,7 @@ function buildDeepQuestions(){
  state.questions=[...initial,...depth];
  const chosen=state.answers.domains||[];
  chosen.forEach(v=>(domainQuestions[v]||[]).forEach(q=>makeQuestion({...q,stage:"TẦNG 2 · "+(q.stage||"CHUYÊN ĐỀ")})));
- optionalQuestions.forEach(q=>makeQuestion(q));
+ optionalQuestions.forEach(q=>makeQuestion(q));\n if(state.answers.height==="Có, tôi muốn ghi nhận") makeQuestion({id:"height_detail",stage:"TẦNG 3 · HÌNH THỂ VÀ NẾP SỐNG",title:"Chiều cao và cân nặng hiện tại của cậu là bao nhiêu?",hint:"Chỉ ghi nhận số đo tự khai, không phải chẩn đoán.",type:"pair",fields:[{id:"height_cm",label:"Chiều cao (cm)",type:"number"},{id:"weight_kg",label:"Cân nặng (kg)",type:"number"}]});\n if(state.answers.face_scope==="Tự mô tả đặc điểm để đối chiếu truyền thống") makeQuestion({id:"face_description",stage:"TẦNG 3 · NHÂN TƯỚNG HỌC",title:"Cậu muốn tự mô tả đặc điểm ngũ quan nào?",hint:"Bản thử nghiệm không nhận ảnh hay nhận dạng danh tính. Mọi diễn giải chỉ là truyền thống tham khảo.",type:"text",placeholder:"Chỉ mô tả điều cậu tự nguyện chia sẻ…"});
 }
 function render(){
  const q=state.questions[state.index]; if(!q)return finish();
