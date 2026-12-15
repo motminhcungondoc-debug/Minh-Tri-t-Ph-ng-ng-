@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRM & dịch vụ — bản thử nghiệm nội bộ | Minh Triết Phương Đông</title>
+<style>
+:root{color-scheme:light;--ink:#28382e;--muted:#6e756d;--paper:#f4f1e8;--card:#fffdf8;--line:#ded7c8;--green:#385744;--gold:#9b7844}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,sans-serif}.wrap{max-width:1120px;margin:auto;padding:24px 18px 56px}h1,h2{font-family:Georgia,serif;font-weight:500}h1{font-size:clamp(28px,5vw,42px);margin:6px 0}h2{font-size:23px;margin:0 0 12px}.eyebrow{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:700}.notice{padding:14px 16px;border-left:4px solid var(--gold);background:#f0e9d9;border-radius:8px;margin:18px 0}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}.metric{font-size:27px;font-weight:700}.muted,small{color:var(--muted)}.layout{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-top:14px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.pill{font-size:11px;padding:3px 8px;border-radius:20px;background:#e9eee8;color:#35533d;white-space:nowrap}.pill.warn{background:#f5ead5;color:#76551f}.pill.done{background:#e2eee4}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}select,button{font:inherit;border-radius:8px;padding:8px 10px;border:1px solid #cfc7b7;background:white;color:var(--ink)}button{background:var(--green);color:white;border-color:var(--green);cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.footer{margin-top:18px;font-size:12px;color:var(--muted)}@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}}@media(max-width:390px){.wrap{padding:16px 12px}.card{padding:12px}.metric{font-size:23px}}
+</style>
+</head>
+<body><main class="wrap">
+<div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · CRM / REVENUE OPERATIONS</div>
+<h1>Bảng vận hành khách hàng và dịch vụ</h1>
+<p class="muted">Bản demo nội bộ — chỉ dùng dữ liệu giả lập, không kết nối khách hàng, máy chủ, email, mạng xã hội hay cổng thanh toán.</p>
+<div class="notice"><b>DEMO ONLY.</b> Mọi mã khách, nhu cầu, trạng thái và số tiền dưới đây đều là dữ liệu tổng hợp để kiểm thử. Không nhập dữ liệu người thật. Không có khoản tiền nào trong bảng này là doanh thu thực tế.</div>
+<section class="grid" aria-label="Chỉ số giả lập">
+<div class="card"><small>Lead giả lập</small><div class="metric" id="leads">—</div></div>
+<div class="card"><small>Đã đồng ý liên hệ</small><div class="metric" id="consented">—</div></div>
+<div class="card"><small>Lead đủ điều kiện</small><div class="metric" id="qualified">—</div></div>
+<div class="card"><small>Đơn thắng giả lập</small><div class="metric" id="won">—</div></div>
+</section>
+<div class="layout">
+<section class="card"><h2>Pipeline lead</h2><div id="leadList"></div></section>
+<section class="card"><h2>Phiên dịch vụ</h2><div id="caseList"></div><div class="row"><span>Tiền nhận giả lập</span><b id="cash">—</b></div><div class="row"><span>Hoàn tiền giả lập</span><b id="refunds">—</b></div><div class="row"><span>Ròng sau hoàn giả lập</span><b id="net">—</b></div></section>
+</div>
+<p class="footer">Dữ liệu chỉ nằm trong bộ nhớ của tab hiện tại và mất khi tải lại trang. Mọi chuyển trạng thái đều bị kiểm tra theo quy tắc; lead chưa có consent không được chuyển sang tư vấn/báo giá/chốt đơn. Muốn dùng thật cần thiết kế xác thực, phân quyền, thông báo quyền riêng tư, consent log, retention, audit và kiểm thử bảo mật riêng.</p>
+</main>
+<script type="module">
+import {DEMO_LEADS,DEMO_CASES,calculateMetrics,transitionLead,LEAD_STAGES} from "./crm-demo.mjs";
+let leads=DEMO_LEADS.map(x=>({...x}));let cases=DEMO_CASES.map(x=>({...x}));
+const money=n=>new Intl.NumberFormat("vi-VN").format(n)+"đ";
+function render(){
+ const m=calculateMetrics(leads,cases);
+ for(const [id,v] of Object.entries({leads:m.leads,consented:m.consentedLeads,qualified:m.qualifiedLeads,won:m.wonLeads}))document.getElementById(id).textContent=v;
+ document.getElementById("cash").textContent=money(m.cashReceivedVnd);
+ document.getElementById("refunds").textContent=money(m.refundsVnd);
+ document.getElementById("net").textContent=money(m.netCashAfterRefundsVnd);
+ document.getElementById("leadList").innerHTML="";
+ for(const lead of leads){
+  const row=document.createElement("div");row.className="row";
+  const info=document.createElement("div");const title=document.createElement("b");title.textContent=lead.id+" · "+lead.need;const meta=document.createElement("div");meta.className="muted";meta.textContent=lead.source+" · "+(lead.contactConsent?"đã consent":"chưa consent");info.append(title,meta);
+  const controls=document.createElement("div");controls.className="controls";
+  const select=document.createElement("select");select.setAttribute("aria-label","Trạng thái "+lead.id);
+  for(const stage of LEAD_STAGES){const option=document.createElement("option");option.value=stage;option.textContent=stage;option.selected=stage===lead.stage;select.append(option);}
+  const save=document.createElement("button");save.textContent="Cập nhật";save.addEventListener("click",()=>{try{leads=leads.map(x=>x.id===lead.id?transitionLead(x,select.value):x);render();}catch(e){alert("Không thể chuyển trạng thái: "+e.message);select.value=lead.stage;}});
+  controls.append(select,save);row.append(info,controls);document.getElementById("leadList").append(row);
+ }
+ document.getElementById("caseList").innerHTML="";
+ for(const c of cases){const row=document.createElement("div");row.className="row";const info=document.createElement("div");const title=document.createElement("b");title.textContent=c.id;const meta=document.createElement("div");meta.className="muted";meta.textContent=c.service+" · "+c.stage;info.append(title,meta);const badge=document.createElement("span");badge.className="pill "+(c.paymentStatus==="received"?"done":c.paymentStatus==="refunded"?"warn":"");badge.textContent=c.paymentStatus==="received"?"Đã nhận (giả lập)":c.paymentStatus==="refunded"?"Đã hoàn (giả lập)":"Chưa nhận";row.append(info,badge);document.getElementById("caseList").append(row);}
+}
+render();
+</script></body></html>
