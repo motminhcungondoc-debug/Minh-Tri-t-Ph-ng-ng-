@@ -411,23 +411,90 @@ document.querySelectorAll('[data-target-lang]').forEach(button=>{
  });
 });
 
-/* Mobile app navigation: page-by-page controls and horizontal swipe between focused spaces. */
-(()=>{const nav=document.querySelector('#nav'),app=document.querySelector('#app');if(!nav||!app)return;
-const entries=[...nav.querySelectorAll('a')].map(a=>{const u=new URL(a.href,location.href);return{url:u.href,path:u.pathname,space:u.searchParams.get('space'),label:a.textContent.replace(/\s+/g,' ').trim()};}).filter(x=>x.path===location.pathname&&(x.space||!new URL(x.url).search));
+/* Mobile navigation: explicit buttons only; no swipe-driven page jumps and no fixed overlay. */
+(()=>{const nav=document.querySelector('#nav');if(!nav)return;
+const entries=[...nav.querySelectorAll('a')].map(a=>{const u=new URL(a.href,location.href);return{url:u.href,path:u.pathname,space:u.searchParams.get('space'),label:a.textContent.replace(/\\s+/g,' ').trim()};}).filter(x=>x.path===location.pathname&&(x.space||!new URL(x.url).search));
 if(entries.length<2)return;
 let index=entries.findIndex(x=>x.space===(new URL(location.href)).searchParams.get('space'));
 if(index<0)index=0;
-const dock=document.createElement('nav');dock.className='mt-mobile-dock';dock.setAttribute('aria-label','Lật trang ứng dụng');
-const prev=document.createElement('button');prev.type='button';prev.className='mt-mobile-dock-arrow';prev.setAttribute('aria-label','Trang trước');prev.textContent='‹';
+const dock=document.createElement('nav');dock.className='mt-mobile-dock';dock.setAttribute('aria-label','Điều hướng nhanh giữa các phân hệ');
+const prev=document.createElement('button');prev.type='button';prev.className='mt-mobile-dock-arrow';prev.setAttribute('aria-label','Phân hệ trước');prev.textContent='‹';
 const current=document.createElement('div');current.className='mt-mobile-dock-current';current.setAttribute('aria-live','polite');
-const count=document.createElement('small');const label=document.createElement('strong');current.append(count,label);
-const next=document.createElement('button');next.type='button';next.className='mt-mobile-dock-arrow';next.setAttribute('aria-label','Trang tiếp');next.textContent='›';
-dock.append(prev,current,next);document.body.append(dock);
+const count=document.createElement('small'),label=document.createElement('strong');current.append(count,label);
+const next=document.createElement('button');next.type='button';next.className='mt-mobile-dock-arrow';next.setAttribute('aria-label','Phân hệ tiếp');next.textContent='›';
+dock.append(prev,current,next);
 function refresh(){count.textContent=(index+1)+' / '+entries.length;label.textContent=entries[index].label;prev.disabled=index===0;next.disabled=index===entries.length-1;}
 function go(step){const target=entries[index+step];if(target)location.assign(target.url);}
-prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));refresh();
-let start=null;
-app.addEventListener('touchstart',e=>{const t=e.changedTouches?.[0];if(!t||e.target.closest('input,textarea,select,button,a,[contenteditable="true"]')){start=null;return;}start={x:t.clientX,y:t.clientY};},{passive:true});
-app.addEventListener('touchend',e=>{if(!start||document.body.classList.contains('mt-menu-open'))return;const t=e.changedTouches?.[0],dx=t.clientX-start.x,dy=t.clientY-start.y;start=null;if(Math.abs(dx)<72||Math.abs(dx)<Math.abs(dy)*1.25)return;go(dx<0?1:-1);},{passive:true});
-document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select,[contenteditable="true"]'))return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));refresh();document.body.append(dock);
+})();
+
+/* Phật Số Học: load the expandable, non-fixed profile module library. */
+(async()=>{
+ const root=document.querySelector('#pshModuleLibrary');if(!root)return;
+ const count=document.querySelector('#pshModuleCount'),search=document.querySelector('#pshModuleSearch');
+ const bar=document.querySelector('#pshSelectionBar'),selectedCount=document.querySelector('#pshSelectionCount'),selectedNames=document.querySelector('#pshSelectionNames');
+ const selected=new Map();
+ const escHtml=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ function refreshSelected(){
+  const n=selected.size;
+  if(count)count.textContent='Thư viện có '+root.querySelectorAll('.psh-module-card').length+' mô-đun · '+root.querySelectorAll('.psh-module-group').length+' nhóm';
+  if(bar)bar.hidden=n===0;
+  if(selectedCount)selectedCount.textContent=n+' mô-đun đã chọn';
+  if(selectedNames)selectedNames.textContent=[...selected.values()].join(' · ')||'Chưa chọn mô-đun nào.';
+ }
+ try{
+  const response=await fetch('../data/catalog/phat-so-hoc-profile-modules-v2.json',{cache:'no-cache'});
+  if(!response.ok)throw new Error('Không tải được thư viện mô-đun ('+response.status+').');
+  const data=await response.json();
+  const groups=Array.isArray(data.groups)?data.groups:[];
+  const total=groups.reduce((sum,g)=>sum+(Array.isArray(g.modules)?g.modules.length:0),0);
+  root.innerHTML=groups.map(group=>`
+   <article class="psh-module-group" data-group-id="${escHtml(group.id)}">
+    <header class="psh-module-group-head">
+     <img src="./images/${escHtml(group.image)}" alt="Minh họa ${escHtml(group.title)}" width="960" height="520" loading="lazy" decoding="async">
+     <div><h3>${escHtml(group.title)}</h3><p>${group.modules.length} mô-đun độc lập · có thể mở từng mục</p></div>
+    </header>
+    <div class="psh-module-list">
+     ${group.modules.map(module=>`
+      <details class="psh-module-card" data-module-id="${escHtml(module.id)}">
+       <summary>${escHtml(module.title)}</summary>
+       <div class="psh-module-body">
+        <p>${escHtml(module.description)}</p>
+        <div class="psh-module-fields">
+         <div><b>Dữ liệu cần có</b><span>${escHtml(module.inputs)}</span></div>
+         <div><b>Đầu ra</b><span>${escHtml(module.outputs)}</span></div>
+        </div>
+        <p class="tiny muted">${escHtml(module.interaction)}</p>
+        <button type="button" class="psh-module-select" data-module-select="${escHtml(module.id)}" data-module-title="${escHtml(module.title)}" aria-pressed="false">＋ Chọn mô-đun</button>
+       </div>
+      </details>`).join('')}
+    </div>
+   </article>`).join('');
+  if(count)count.textContent='Thư viện có '+total+' mô-đun · '+groups.length+' nhóm hồ sơ';
+  root.addEventListener('click',event=>{
+   const button=event.target.closest('[data-module-select]');if(!button)return;
+   const id=button.dataset.moduleSelect,title=button.dataset.moduleTitle;
+   if(selected.has(id)){selected.delete(id);button.setAttribute('aria-pressed','false');button.textContent='＋ Chọn mô-đun';}
+   else{selected.set(id,title);button.setAttribute('aria-pressed','true');button.textContent='✓ Đã chọn';}
+   refreshSelected();
+  });
+  search?.addEventListener('input',()=>{
+   const q=search.value.trim().toLocaleLowerCase('vi');
+   root.querySelectorAll('.psh-module-group').forEach(group=>{
+    let visible=0;
+    group.querySelectorAll('.psh-module-card').forEach(card=>{
+     const show=!q||card.textContent.toLocaleLowerCase('vi').includes(q);
+     card.hidden=!show;if(show)visible++;
+    });
+    group.hidden=visible===0;
+   });
+  });
+  document.querySelector('#pshClearSelection')?.addEventListener('click',()=>{
+   selected.clear();root.querySelectorAll('[data-module-select]').forEach(button=>{button.setAttribute('aria-pressed','false');button.textContent='＋ Chọn mô-đun';});refreshSelected();
+  });
+  refreshSelected();
+ }catch(error){
+  root.innerHTML='<p class="error-text">Chưa tải được thư viện hồ sơ. Hãy tải lại trang để thử lại.</p>';
+  if(count)count.textContent='Thư viện chưa tải được';
+ }
 })();
