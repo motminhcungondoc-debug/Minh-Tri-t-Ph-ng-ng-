@@ -12,9 +12,9 @@ Trạng thái: thư mục nguồn đã định danh; quyền sao chụp/tái s�
 - Record: https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=98041d7e191941d58d4d130d98fab720fDMwOTgyMg2.MltLLYjk829F8tM80NZuHa8ZQ_rXbzjLiKFVZSYL5Tg_&page=3756
 - Quyền: record thư mục không đồng nghĩa ảnh có quyền tải/tái xuất bản. Cần xác nhận có ảnh số, điều khoản sử dụng và yêu cầu xin phép.
 
-### A2. 瑜伽燄口施食起止規範 — bản thảo 1639
+### A2. 瑜伽燄口施食起止規範 — bản thảo Or 2179, niên đại cần đối chiếu
 - Cơ quan: British Library, shelfmark Or 2179, archive record 032-003463864, ARK ark:/81055/vdc_100087007335.0x000001.
-- Nội dung: bản thảo nghi thức Yoga Flame-Mouth Offering; có kinh, chân ngôn, thủ ấn và hình minh họa; lạc khoản 崇禎九年 (1636) hoặc ghi chép liên quan 1639 cần đối chiếu trực tiếp ảnh và catalogue.
+- Nội dung: bản thảo nghi thức Yoga Flame-Mouth Offering; có kinh, chân ngôn, thủ ấn và hình minh họa. Catalogue ghi lạc khoản 崇禎九年八月吉旦 và diễn giải tiếng Anh là năm 1639; quy đổi niên hiệu Sùng Trinh năm thứ 9 tương ứng 1636. Phải kiểm tra ảnh gốc/lạc khoản và trao đổi với thư viện trước khi chốt niên đại; hiện ghi DATE_DISCREPANCY, không tự chọn một năm.
 - Record: https://searcharchives.bl.uk/catalog/032-003463864
 - Quyền: catalogue không tự cấp quyền tái sử dụng ảnh; kiểm tra điều khoản British Library và trạng thái ảnh số trước khi tải.
 
