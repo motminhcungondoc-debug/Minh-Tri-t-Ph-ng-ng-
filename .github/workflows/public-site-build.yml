@@ -27,6 +27,7 @@ on:
       - 'docs/research/**'
       - 'tools/crm-demo/**'
       - 'tests/crm-demo.test.mjs'
+      - 'tests/validate-crm-demo-private.mjs'
       - '.github/workflows/public-site-build.yml'
   push:
     branches:
@@ -67,5 +68,7 @@ jobs:
         run: node scripts/build-public-site.mjs
       - name: Verify public output and privacy boundary
         run: node scripts/validate-public-site.mjs
+      - name: Verify CRM prototype is not published and has no network/storage hooks
+        run: node --test tests/validate-crm-demo-private.mjs
       - name: Verify mobile directory, install path and separate research workspaces
         run: node scripts/test-main-app-navigation.mjs
