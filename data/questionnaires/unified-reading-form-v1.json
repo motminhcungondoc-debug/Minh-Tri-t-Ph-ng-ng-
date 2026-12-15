@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "title": "Minh Triết unified AI reading intake",
   "storage_policy": "browser_local_only_prototype_no_server_submission",
   "domains": [
@@ -204,14 +204,232 @@
   "biometric_policy": {
     "opt_in_required": true,
     "purpose_must_be_explicit": true,
+    "default_collection": false,
     "prohibited_inferences": [
+      "gender_identity",
+      "sexual_orientation",
       "personality",
       "intelligence",
       "aptitude",
-      "fate",
-      "health_diagnosis"
+      "honesty",
+      "emotion",
+      "health_diagnosis",
+      "fate"
     ],
-    "default_collection": false
+    "raw_face_voice_fingerprint_media": "not_collected_in_prototype"
   },
-  "commercial_state": "not_for_checkout_or_real_payment"
+  "commercial_state": "not_for_checkout_or_real_payment",
+  "new_sections": {
+    "identity_and_gender": {
+      "optional": true,
+      "never_inferred": true,
+      "fields": [
+        {
+          "id": "identity.gender_identity",
+          "type": "select",
+          "options": [
+            "woman",
+            "man",
+            "trans_woman",
+            "trans_man",
+            "nonbinary",
+            "gender_diverse",
+            "questioning",
+            "self_described",
+            "prefer_not_to_say"
+          ]
+        },
+        {
+          "id": "identity.gender_expression",
+          "type": "select",
+          "options": [
+            "masculine",
+            "feminine",
+            "androgynous",
+            "fluid_or_variable",
+            "self_described",
+            "prefer_not_to_say"
+          ]
+        },
+        {
+          "id": "identity.transition_status",
+          "type": "select",
+          "options": [
+            "not_transitioning",
+            "social_transition",
+            "medical_transition_some_steps",
+            "medical_transition_complete_by_self_definition",
+            "not_applicable",
+            "prefer_not_to_say"
+          ]
+        },
+        {
+          "id": "identity.pronouns",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "id": "identity.relationship_role",
+          "type": "select",
+          "optional": true,
+          "only_if_relationship_module_selected": true,
+          "options": [
+            "top",
+            "bottom",
+            "versatile",
+            "not_applicable",
+            "prefer_not_to_say"
+          ],
+          "not_gender_identity": true,
+          "not_used_for_fate_or_personality": true
+        }
+      ],
+      "rule": "Ask only if relevant and freely provided. Never infer gender identity, transition status, sexual orientation or relationship role from appearance, voice, biometrics or birth chart."
+    },
+    "body_measurements": {
+      "optional": true,
+      "fields": [
+        {
+          "id": "body.height_cm",
+          "type": "number",
+          "min": 50,
+          "max": 250,
+          "optional": true
+        },
+        {
+          "id": "body.weight_kg",
+          "type": "number",
+          "min": 10,
+          "max": 400,
+          "optional": true
+        },
+        {
+          "id": "body.measurement_date",
+          "type": "date",
+          "optional": true
+        }
+      ],
+      "rule": "Self-reported or user-provided measurements only; do not diagnose health or infer character, worth, destiny or ability."
+    },
+    "two_hand_biometrics": {
+      "optional": true,
+      "opt_in_required": true,
+      "raw_fingerprint_collection": false,
+      "fields": [
+        {
+          "id": "hands.left_pattern_self_reported",
+          "type": "select",
+          "options": [
+            "loop",
+            "whorl",
+            "arch",
+            "unknown",
+            "prefer_not_to_say"
+          ]
+        },
+        {
+          "id": "hands.right_pattern_self_reported",
+          "type": "select",
+          "options": [
+            "loop",
+            "whorl",
+            "arch",
+            "unknown",
+            "prefer_not_to_say"
+          ]
+        }
+      ],
+      "rule": "Optional descriptive reference only. No intelligence, personality, aptitude, health or destiny prediction. Do not collect fingerprint images in this prototype."
+    },
+    "face_voice": {
+      "optional": true,
+      "opt_in_required": true,
+      "raw_media_collection": false,
+      "fields": [
+        {
+          "id": "face.self_description",
+          "type": "long_text",
+          "max_length": 500,
+          "optional": true
+        },
+        {
+          "id": "voice.self_description",
+          "type": "long_text",
+          "max_length": 500,
+          "optional": true
+        },
+        {
+          "id": "face_voice.future_feature_consent",
+          "type": "checkbox",
+          "default": false
+        }
+      ],
+      "rule": "Face/voice recognition is not implemented in this prototype. Never infer gender identity, personality, intelligence, emotion, honesty, health or fate from face or voice. Any future feature requires explicit purpose, separate opt-in, on-device processing where feasible, short retention, deletion controls and bias testing."
+    },
+    "life_guidance": {
+      "optional": true,
+      "fields": [
+        {
+          "id": "life.current_stage",
+          "type": "text",
+          "max_length": 300
+        },
+        {
+          "id": "life.strengths_self_reported",
+          "type": "long_text",
+          "max_length": 1000
+        },
+        {
+          "id": "life.interests",
+          "type": "long_text",
+          "max_length": 1000
+        },
+        {
+          "id": "life.skills_and_experience",
+          "type": "long_text",
+          "max_length": 1000
+        },
+        {
+          "id": "life.constraints",
+          "type": "long_text",
+          "max_length": 1000
+        },
+        {
+          "id": "life.current_blockers",
+          "type": "long_text",
+          "max_length": 1000
+        },
+        {
+          "id": "life.goals_7_days",
+          "type": "long_text",
+          "max_length": 500
+        },
+        {
+          "id": "life.goals_30_days",
+          "type": "long_text",
+          "max_length": 500
+        },
+        {
+          "id": "life.goals_12_months",
+          "type": "long_text",
+          "max_length": 500
+        },
+        {
+          "id": "life.career_questions",
+          "type": "long_text",
+          "max_length": 1000
+        }
+      ],
+      "rule": "Career guidance combines self-reported skills, interests, opportunities and constraints. Traditional systems are reflection prompts, never deterministic career assignment."
+    },
+    "timeline": {
+      "periods": [
+        "week",
+        "month",
+        "year",
+        "life_stage"
+      ],
+      "rule": "Every forecast/planning page shows the exact date range, calendar convention, data basis, uncertainty and update history. Separate traditional annual/monthly/weekly readings from practical weekly/monthly/yearly action plans. Never promise events."
+    }
+  }
 }
