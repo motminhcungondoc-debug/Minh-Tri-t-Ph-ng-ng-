@@ -41,7 +41,7 @@
 <script>
 (() => {
 const $ = id => document.getElementById(id);
-const state = {answers:{},history:[],questions:[],index:0,packet:null};
+const state = {answers:{},history:[],questions:[],index:0,packet:null,deepMode:false};
 const initial = [
  {id:"main_need",stage:"TẦNG 1 · LÀM QUEN",title:"Điều gì khiến cậu tìm đến Minh Triết hôm nay?",hint:"Chọn điều gần với hoàn cảnh hiện tại nhất. Có thể chọn nhiều.",type:"multi",options:["Muốn hiểu bản thân rõ hơn","Đang vướng chuyện công việc hoặc thu nhập","Muốn học tập, phát triển năng lực","Đang có chuyện tình cảm hoặc gia đình","Muốn xem vận trình, mệnh lý hoặc thời điểm","Muốn cải thiện sức khỏe và nếp sống","Đang đứng trước một quyết định lớn","Chưa rõ, chỉ muốn bắt đầu tìm hiểu"]},
  {id:"life_stage",stage:"TẦNG 1 · LÀM QUEN",title:"Hiện tại cậu đang ở giai đoạn nào của cuộc đời?",hint:"Chọn gần đúng; không cần giải thích dài.",type:"single",options:["Đang học hoặc mới bắt đầu tự lập","Đang tìm việc hoặc xây dựng nghề nghiệp","Đang ổn định công việc, muốn tiến xa hơn","Đang đổi nghề hoặc làm lại từ đầu","Đang xây dựng gia đình/chăm sóc người thân","Đang kinh doanh hoặc tự làm chủ","Đang nghỉ ngơi, hồi phục hoặc tìm hướng mới","Giai đoạn khác / muốn tự mô tả"]},
@@ -77,6 +77,7 @@ const optionalQuestions = [
 ];
 function makeQuestion(q){state.questions.push(q);}
 function buildDeepQuestions(){
+ state.deepMode=true;
  state.questions=[...initial,...depth];
  const chosen=state.answers.domains||[];
  chosen.forEach(v=>(domainQuestions[v]||[]).forEach(q=>makeQuestion({...q,stage:"TẦNG 2 · "+(q.stage||"CHUYÊN ĐỀ")})));
@@ -112,7 +113,7 @@ function capture(){
 }
 $("nextBtn").addEventListener("click",()=>{
  if(!capture())return;
- if(state.index===state.questions.length-1){if(state.questions===initial){$("wizardCard").classList.add("hidden");$("checkpointCard").classList.remove("hidden");}else finish();return;}
+ if(state.index===state.questions.length-1){if(!state.deepMode){$("wizardCard").classList.add("hidden");$("checkpointCard").classList.remove("hidden");}else finish();return;}
  state.index++;render();
 });
 $("backBtn").addEventListener("click",()=>{if(state.index>0){capture();state.index--;render();}});
