@@ -15,9 +15,12 @@ assert.equal(guanyinSeed.authorship, 'Biên soạn độc lập bởi Minh Tri�
 assert.ok(guanyinSeed.records.every(record => record.source_text === null && record.hanzi_original === null && record.historical_status === 'not_a_historical_lot' && record.public_allowed === false), 'original reflections must not be misrepresented as canonical ancient lots or published directly');
 assert.doesNotMatch(JSON.stringify(guanyinSeed), /ctc\.org|Hong Kong Chinese Temples Committee/iu, 'independent Quan Am seed must not reuse restricted-source witness data');
 assert.match(home, /Minh Triết Phương Đông/u);
-assert.match(home, /Mệnh Lý &amp; Thấu Hiểu Bản Thân/u);
-assert.match(home, /Kinh Dịch &amp; Biến Dịch Học/u);
-assert.match(home, /Quẻ Quan Âm/u);
+assert.match(home, /role="tablist"/u);
+assert.match(home, /Phật Số Học/u);
+assert.match(home, /Mệnh Lý &amp; Dịch Lý/u);
+assert.match(home, /Xưởng Soạn Sớ/u);
+assert.match(home, /Phiếu Tiếp Nhận/u);
+assert.match(home, /Bảng Giá/u);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
