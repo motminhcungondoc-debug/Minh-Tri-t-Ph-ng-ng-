@@ -12,7 +12,12 @@ const walk = async dir => {
 };
 const files = (await walk(root)).sort();
 const expected = [
+  'ads/ad-config.js',
+  'ads/ad-slot.js',
   'ban-doc-mau/phat-so-hoc-001.html',
+  'chinh-sach-bao-mat.html',
+  'dieu-khoan-su-dung.html',
+  'lien-he.html',
   'bang-gia.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'dat-dich-vu/index.html',
@@ -61,6 +66,11 @@ const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const sample = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-001.html'), 'utf8');
+const privacy = await readFile(resolve(root, 'chinh-sach-bao-mat.html'), 'utf8');
+const terms = await readFile(resolve(root, 'dieu-khoan-su-dung.html'), 'utf8');
+const contact = await readFile(resolve(root, 'lien-he.html'), 'utf8');
+const adConfig = await readFile(resolve(root, 'ads/ad-config.js'), 'utf8');
+const adSlot = await readFile(resolve(root, 'ads/ad-slot.js'), 'utf8');
 assert.equal(alias, home, 'The legacy /minh-triet-phuong-dong/ route must serve the exact same app shell as /.');
 assert.match(home, /role="tablist"/u);
 assert.match(home, /data-tab="psh"/u);
@@ -69,6 +79,19 @@ assert.match(home, /id="screen-psh"/u);
 assert.match(home, /PSH-SAMPLE-001/u);
 assert.match(sample, /Bản luận giải mẫu minh họa \(Dữ liệu giả lập\)/u);
 assert.doesNotMatch(sample, /DRAFT_COMPLETE_FOR_FOUNDER_REVIEW|APPROVED_PUBLIC_SAMPLE|public_allowed|commercial_allowed|Metadata nội bộ|Tự kiểm tra chất lượng/iu);
+
+assert.match(sample, /data-free-reading-page="true"/u);
+assert.equal((sample.match(/data-ad-slot=/g) || []).length, 2, 'PSH sample must have exactly two banner slots.');
+assert.match(privacy, /Chính sách bảo mật/u);
+assert.match(privacy, /web beacon/iu);
+assert.match(privacy, /địa chỉ IP/u);
+assert.match(terms, /Điều khoản sử dụng/u);
+assert.match(contact, /0988 559 9920/u);
+assert.match(adConfig, /provider: 'disabled'/u);
+assert.match(adSlot, /data-free-reading-page/u);
+assert.match(adSlot, /Quảng cáo/u);
+assert.doesNotMatch(home + pricing + intake, /data-ad-slot|adsbygoogle|ad-slot\.js/iu, 'Ads must not load on home, pricing or booking/contact pages.');
+
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'Public pricing must contain exactly eight offers.');
 
 assert.match(home, /Minh Triết Phương Đông/u);
