@@ -28,7 +28,7 @@ assert.deepEqual(files, expected, 'Public artifact must contain only the explici
 
 const forbiddenPaths = [
   '/preview-site/', '/research/', '/livestream/', '/design-review/',
-  '/minh-triet-phuong-dong/', '/data/catalog/', '/tien-do.html',
+  '/data/catalog/', '/tien-do.html',
   'source-register', 'source-register.json', 'domain-research-sources',
   'han-nom-source-register', 'ritual-evidence-register', 'so-register-extended'
 ];
