@@ -66,3 +66,6 @@ self.addEventListener('fetch', event => {
 
 console.log('PASS: public allowlist assembled with approved homepage, pricing, concierge intake, Sớ workshop and one approved essay.');
 console.log('Quarantined from dist-public: app workspaces, preview-site, research, livestream, design-review, progress pages, raw catalogues and research datasets.');
+
+// Fail closed on Render as well as GitHub Actions.
+await import('./validate-public-site.mjs');
