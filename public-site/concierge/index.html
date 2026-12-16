@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203b30"><title>Tiếp nhận yêu cầu | Minh Triết Phương Đông</title>
+<style>
+:root{--ink:#27362e;--muted:#68736a;--paper:#f5f1e8;--panel:#fffdf8;--green:#203b30;--gold:#aa8955;--line:#ded7c9}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:760px;margin:auto;padding:20px 16px 60px}.top{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0 16px}.top a{color:var(--green)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,5vw,34px);margin-top:24px}.eyebrow{font-size:11px;letter-spacing:.16em;color:var(--gold);font-weight:800}.progress{height:6px;background:#e8e1d4;border-radius:9px;margin:15px 0 26px;overflow:hidden}.progress span{display:block;height:100%;background:var(--green);width:0;transition:width .2s}h1,h2{font-family:Georgia,"Noto Serif",serif;font-weight:500;color:var(--green);line-height:1.2}h1{font-size:clamp(30px,6vw,44px);margin:12px 0}p{color:var(--muted)}.choices{display:grid;gap:10px;margin:22px 0}.choice{display:block;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:15px;color:var(--ink);font:inherit;cursor:pointer}.choice:focus,.choice:hover{border-color:var(--gold);outline:2px solid #aa895533}.field{width:100%;padding:14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:white;color:var(--ink);margin:12px 0}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:9px;padding:12px 18px;background:var(--green);color:white;font-weight:750;font:inherit;cursor:pointer;text-decoration:none}.btn.alt{background:transparent;color:var(--green);border:1px solid var(--green)}.btn:disabled{opacity:.4;cursor:not-allowed}.note{background:#eee9de;padding:15px;border-radius:12px;font-size:14px;margin-top:18px}.summary{white-space:pre-wrap;background:#f2eee5;border-radius:12px;padding:16px;font-size:14px}.tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tier{border:1px solid var(--line);background:white;padding:13px;border-radius:12px;text-align:left;cursor:pointer}.tier strong{display:block;color:var(--green)}.tier small{color:var(--muted)}.consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:14px}@media(max-width:560px){.tiers{grid-template-columns:1fr}.top{flex-wrap:wrap}}
+</style></head><body><main class="wrap">
+<header class="top"><strong>明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</strong><a href="/">Trang chủ</a></header>
+<section class="panel">
+<div class="eyebrow">PHIẾU TIẾP NHẬN TINH GỌN · MỖI MÀN HÌNH MỘT CÂU HỎI</div><div class="progress"><span id="bar"></span></div>
+<div id="screen" aria-live="polite"></div>
+<div class="actions"><button class="btn alt" id="back" type="button">Quay lại</button><button class="btn" id="next" type="button" disabled>Tiếp tục</button></div>
+<div class="note">Thông tin được xử lý ngay trong trình duyệt ở bước tạo đơn. Website không tự gửi ngày sinh, nội dung riêng tư hay dữ liệu quẻ lên máy chủ. Khi bấm nút Zalo, cậu sẽ tự kiểm tra nội dung đã sao chép và chủ động gửi.</div>
+</section>
+<section class="panel"><div class="eyebrow">SÁU CỘNG ĐỒNG ĐỒNG HÀNH</div><h2>Quyền tham gia theo cấp dịch vụ</h2>
+<div class="choices">
+<div class="choice"><b>01 · Khai Tâm</b><br><small>Trao đổi nền tảng, tài liệu nhập môn và tự quán.</small></div>
+<div class="choice"><b>02 · Định Hướng</b><br><small>Thảo luận chủ đề, phương pháp đặt câu hỏi và lựa chọn.</small></div>
+<div class="choice"><b>03 · Thấu Suốt</b><br><small>Đối chiếu đa hệ và sinh hoạt chuyên đề.</small></div>
+<div class="choice"><b>04 · Chuyển Hóa</b><br><small>Thực hành theo kế hoạch 7/30 ngày.</small></div>
+<div class="choice"><b>05 · Minh Triết</b><br><small>Chuyên đề liên ngành và trao đổi học thuật.</small></div>
+<div class="choice"><b>06 · Đồng Hành</b><br><small>Cộng đồng cấp cao, ưu tiên phiên trao đổi theo lịch.</small></div>
+</div>
+<p>Quyền truy cập cộng đồng tương ứng được cấp trọn đời sau khi đơn hàng hoàn tất. Hoạt động theo lịch công bố; không đồng nghĩa tư vấn cá nhân không giới hạn hoặc bảo đảm kết quả.</p></section>
+<footer><p>Minh Triết Phương Đông · Dịch vụ chiêm nghiệm và biên khảo; không thay thế tư vấn y khoa, pháp lý hoặc tài chính.</p></footer>
+</main>
+<script>
+const tiers=[
+{id:"free",label:"Sơ Tâm",price:0,pages:"Trao đổi khởi điểm",detail:"Trải nghiệm gieo duyên ban đầu; không bắt buộc chọn gói trả phí.",community:0},
+{id:"intro",label:"Ưu đãi Phật Số Học",price:199000,pages:"Theo phạm vi xác nhận",detail:"Chỉ 03 đơn đầu tiên; phải xác nhận còn suất qua Zalo.",community:0},
+{id:"t1",label:"Khai Tâm",price:500000,pages:"Tối thiểu 06 trang",detail:"Một vấn đề, một hệ thống; kết hợp tâm lý và triết học.",community:1},
+{id:"t2",label:"Định Hướng",price:1000000,pages:"Tối thiểu 11 trang",detail:"Đối chiếu hai hệ; triết học Đông–Tây, lịch sử và văn học.",community:2},
+{id:"t3",label:"Thấu Suốt",price:1500000,pages:"Tối thiểu 16 trang",detail:"Tổng hợp ba hệ; bản thân, tâm lý, gia đình và chu kỳ.",community:3},
+{id:"t4",label:"Chuyển Hóa Toàn Diện",price:2000000,pages:"Tối thiểu 22 trang",detail:"Đa hệ, Phong Thủy không gian sống/làm việc và chiến lược hành động.",community:4},
+{id:"t5",label:"Minh Triết Hợp Nhất",price:2500000,pages:"Tối thiểu 27 trang",detail:"Mệnh Lý, Dịch Lý, Phong Thủy, triết học Đông–Tây, tâm lý hành vi và lịch sử.",community:5},
+{id:"t6",label:"Minh Triết Độc Bản",price:3000000,pages:"Tối thiểu 32 trang",detail:"Hồ sơ nghiên cứu cá nhân và một phiên cố vấn chiến lược 1:1 chuyên sâu.",community:6}
+];
+const questions=[
+{key:"division",title:"Bạn muốn bắt đầu ở không gian nào?",type:"choice",opts:[["menh","Mệnh Lý & Phật Số Học"],["dich","Kinh Dịch & Biến Dịch Học"],["quanam","Quẻ Quan Âm"],["so","Soạn & xuất PDF Sớ lễ"]] },
+{key:"question",title:"Bạn đang muốn soi chiếu vấn đề nào?",type:"text",hint:"Viết một câu hỏi cụ thể; không cần kể thông tin quá riêng tư."},
+{key:"occupation",title:"Hiện bạn làm nghề hoặc hoạt động trong lĩnh vực nào?",type:"text",hint:"Ví dụ: kinh doanh, giáo dục, công nhân, nội trợ, sinh viên…"},
+{key:"state",title:"Trạng thái tâm lý gần đây của bạn là gì?",type:"choice",opts:[["calm","Tương đối bình ổn"],["worry","Lo lắng, áp lực"],["stuck","Bế tắc, chưa tìm ra hướng"],["uncertain","Phân vân trước lựa chọn"],["change","Đang muốn thay đổi"],["other","Khác / muốn trao đổi riêng"]]},
+{key:"name",title:"Bạn muốn chúng tôi xưng hô với bạn thế nào?",type:"text",hint:"Tên hoặc biệt danh; không bắt buộc dùng họ tên pháp lý."},
+{key:"birth",title:"Có cần cung cấp ngày giờ sinh không?",type:"birth",hint:"Chỉ nhập nếu bạn chọn hệ Mệnh Lý và muốn đối chiếu dữ liệu sinh. Có thể bỏ qua."},
+{key:"tier",title:"Bạn muốn chọn mức dịch vụ nào?",type:"tier"}
+];
+let step=0,answers={};const screen=document.getElementById("screen"),next=document.getElementById("next"),back=document.getElementById("back"),bar=document.getElementById("bar");
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function draw(){
+ const q=questions[step];bar.style.width=((step+1)/questions.length*100)+"%";back.disabled=step===0;next.textContent=step===questions.length-1?"Xem lại đơn":"Tiếp tục";
+ let h='<div class="eyebrow">BƯỚC '+(step+1)+' / '+questions.length+'</div><h1>'+q.title+'</h1><p>'+(q.hint||"")+'</p>';
+ if(q.type==="choice"){h+='<div class="choices">'+q.opts.map(([v,l])=>'<button type="button" class="choice" data-value="'+v+'">'+l+'</button>').join("")+'</div>';}
+ if(q.type==="text"){h+='<input class="field" id="answer" maxlength="500" placeholder="'+esc(q.hint)+'" value="'+esc(answers[q.key]||"")+'">';}
+ if(q.type==="birth"){h+='<label>Ngày sinh (không bắt buộc)<input class="field" id="birthdate" type="date" value="'+esc(answers.birthdate||"")+'"></label><label>Giờ sinh (không bắt buộc)<input class="field" id="birthtime" type="time" value="'+esc(answers.birthtime||"")+'"></label>';}
+ if(q.type==="tier"){h+='<div class="tiers">'+tiers.filter(t=>!(t.id==="intro"&&answers.division==="quanam")).map(t=>'<button type="button" class="tier" data-value="'+t.id+'"><strong>'+t.label+' · '+t.price.toLocaleString("vi-VN")+'đ</strong><small>'+t.pages+' · '+t.detail+'</small></button>').join("")+'</div>';}
+ screen.innerHTML=h;next.disabled=!valid(q);
+ screen.querySelectorAll("[data-value]").forEach(b=>b.addEventListener("click",()=>{answers[q.key]=b.dataset.value;draw();}));
+ const inp=screen.querySelector("#answer");if(inp)inp.addEventListener("input",()=>{answers[q.key]=inp.value;next.disabled=!valid(q);});
+ ["birthdate","birthtime"].forEach(id=>{const el=screen.querySelector("#"+id);if(el)el.addEventListener("input",()=>{answers[id]=el.value;next.disabled=false;});});
+}
+function valid(q){if(q.type==="choice"||q.type==="tier")return !!answers[q.key];if(q.type==="text")return q.key==="name"||!!String(answers[q.key]||"").trim();return true;}
+function move(n){const q=questions[step];if(q.type==="birth"&&answers.division!=="menh"){step++;if(step>=questions.length)review();else draw();return;}step=Math.max(0,Math.min(questions.length-1,step+n));draw();}
+function review(){
+ const tier=tiers.find(t=>t.id===answers.tier)||tiers[0];
+ const division={menh:"Mệnh Lý & Phật Số Học",dich:"Kinh Dịch & Biến Dịch Học",quanam:"Quẻ Quan Âm"}[answers.division]||"";
+ const state={calm:"Tương đối bình ổn",worry:"Lo lắng, áp lực",stuck:"Bế tắc",uncertain:"Phân vân",change:"Muốn thay đổi",other:"Khác"}[answers.state]||"";
+ const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
+ screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự gửi yêu cầu này qua Zalo. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép đơn & mở Zalo</button><a class="btn alt" href="/xuong-so/">Đặt dịch vụ soạn Sớ PDF</a></div>';
+ document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}window.location.href="https://zalo.me/09885599920";};
+ document.getElementById("consent").onchange=e=>document.getElementById("send").disabled=!e.target.checked;
+ bar.style.width="100%";next.disabled=true;back.disabled=false;back.onclick=()=>{step=questions.length-1;draw();};
+}
+next.onclick=()=>{if(step===questions.length-1){review();return;}if(questions[step].key==="division"&&answers.division==="so"){location.href="/xuong-so/";return;}move(1);};
+back.onclick=()=>{if(screen.querySelector("#send")){step=questions.length-1;draw();return;}move(-1);};
+draw();
+</script></body></html>

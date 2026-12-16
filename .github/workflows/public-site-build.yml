@@ -1,23 +1,48 @@
 name: Build public Minh Triet site
-# Public Cleanroom: build and validate only the six approved customer-facing artifacts.
+# Pull requests assemble and validate the allowlisted public output; only release-branch pushes publish via the connected host.
 on:
   pull_request:
     paths:
-      - 'public-site/approved-home.html'
-      - 'public-site/approved-pricing.html'
+      - 'public-site/**'
+      - 'public-site/release.json'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'data/catalog/**'
+      - 'data/questionnaires/**'
+      - 'src/calendar/**'
+      - 'src/human-understanding/**'
       - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
-      - 'scripts/test-public-shell-static.mjs'
+      - 'scripts/validate-so-workshop.mjs'
+      - 'scripts/test-main-app-navigation.mjs'
+      - 'scripts/windows/**'
+      - 'GEMINI.md'
+      - '.gemini/**'
+      - '.geminiignore'
+      - 'docs/agent-work-queue.md'
+      - 'docs/antigravity-remote-agent-setup.md'
+      - 'docs/marketing/**'
+      - 'docs/research/**'
       - '.github/workflows/public-site-build.yml'
   push:
     branches:
       - release/public-review-2026-12-11-v2
     paths:
-      - 'public-site/approved-home.html'
-      - 'public-site/approved-pricing.html'
+      - 'public-site/**'
+      - 'public-site/release.json'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'data/catalog/**'
+      - 'data/questionnaires/**'
+      - 'src/calendar/**'
+      - 'src/human-understanding/**'
       - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
-      - 'scripts/test-public-shell-static.mjs'
+      - 'scripts/validate-so-workshop.mjs'
       - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
 jobs:
@@ -28,9 +53,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Assemble six-file public allowlist
+      - name: Validate Hán-Nôm research PWA
+        run: node scripts/validate-preview.mjs
+      - name: Validate source provenance and editorial content
+        run: node scripts/validate-content.mjs
+      - name: Validate sớ workshop and CSV batch import
+        run: node scripts/validate-so-workshop.mjs
+      - name: Assemble allowlisted public output
         run: node scripts/build-public-site.mjs
-      - name: Enforce strict public privacy boundary
+      - name: Verify public output and privacy boundary
         run: node scripts/validate-public-site.mjs
       - name: Smoke-test approved customer pages
         run: node scripts/test-public-shell-static.mjs

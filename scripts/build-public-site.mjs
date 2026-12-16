@@ -14,6 +14,9 @@ await mkdir(out, { recursive: true });
 // Public release is an explicit allowlist. All original project files remain in the repository.
 await copy('public-site/approved-home.html', 'index.html');
 await copy('public-site/approved-pricing.html', 'bang-gia.html');
+await copy('public-site/concierge/index.html', 'dat-dich-vu/index.html');
+await copy('public-site/xuong-so/index.html', 'xuong-so/index.html');
+await copy('public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html');
 
 await writeFile(resolve(out, 'robots.txt'),
   'User-agent: *\nAllow: /\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\n', 'utf8');
@@ -22,6 +25,9 @@ await writeFile(resolve(out, 'sitemap.xml'),
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/bang-gia.html</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/dat-dich-vu/</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/xuong-so/</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html</loc></url>' +
   '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   name: 'Minh Triết Phương Đông',
@@ -33,7 +39,7 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   lang: 'vi'
 }, null, 2) + '\n', 'utf8');
 await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v1';
-const CORE = ['/', '/index.html', '/bang-gia.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
+const CORE = ['/', '/index.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await cache.addAll(CORE);
@@ -57,5 +63,5 @@ self.addEventListener('fetch', event => {
 });
 `, 'utf8');
 
-console.log('PASS: public allowlist assembled with approved homepage and pricing page only.');
+console.log('PASS: public allowlist assembled with approved homepage, pricing, concierge intake, Sớ workshop and one approved essay.');
 console.log('Quarantined from dist-public: app workspaces, preview-site, research, livestream, design-review, progress pages, raw catalogues and research datasets.');

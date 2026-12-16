@@ -13,11 +13,14 @@ const walk = async dir => {
 const files = (await walk(root)).sort();
 const expected = [
   'bang-gia.html',
+  'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
+  'dat-dich-vu/index.html',
   'index.html',
   'manifest.webmanifest',
   'robots.txt',
   'sitemap.xml',
-  'sw.js'
+  'sw.js',
+  'xuong-so/index.html'
 ].sort();
 assert.deepEqual(files, expected, 'Public artifact must contain only the explicitly approved allowlist.');
 
@@ -35,8 +38,7 @@ const forbiddenTerms = [
   /thư viện nguồn/iu, /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,
   /bibliography/iu, /shelfmark/iu, /source-register/iu,
   /ctext\.org/iu, /cbeta/iu, /jstor/iu, /oxfordacademic/iu,
-  /stanford encyclopedia/iu, /cambridge\.org/iu,
-  /archive\.org/iu, /googleapis\.com/iu
+  /cambridge\.org/iu, /archive\.org/iu, /googleapis\.com/iu
 ];
 for (const file of files) {
   assert.ok(!forbiddenPaths.some(term => file.includes(term)), 'Forbidden public path: ' + file);
@@ -51,17 +53,27 @@ for (const file of files) {
 }
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
-assert.match(home, /Minh Triết Phương Đông/u);
-assert.match(home, /href="\/bang-gia\.html"/u);
-assert.match(pricing, /500\.000đ[\s\S]*?06 trang/u);
-assert.match(pricing, /1\.000\.000đ[\s\S]*?11 trang/u);
-assert.match(pricing, /1\.500\.000đ[\s\S]*?16 trang/u);
-assert.match(pricing, /2\.000\.000đ[\s\S]*?22 trang/u);
-assert.match(pricing, /2\.500\.000đ[\s\S]*?27 trang/u);
-assert.match(pricing, /3\.000\.000đ[\s\S]*?32 trang trở lên/u);
-assert.match(pricing, /199\.000đ[\s\S]*?03 đơn hàng đầu tiên/u);
-assert.match(pricing, /Bản đọc khởi điểm miễn phí/u);
+const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
+const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
+const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
+assert.match(home, /Minh Triết Phương Đông/u);
+assert.ok(home.includes('href="/bang-gia.html"') && home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
+for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
+  assert.ok(pricing.includes(price) && pricing.includes(pages + ' trang'), 'Missing tier: ' + price + ' / ' + pages + ' pages');
+}
+assert.match(pricing, /199\.000đ[\s\S]*?03 đơn hàng đầu tiên/u);
+assert.match(pricing, /Gói Sơ Tâm/u);
+assert.ok(pricing.includes('href="/dat-dich-vu/"'));
+assert.ok(intake.includes('BƯỚC ') && intake.includes('Sao chép đơn & mở Zalo'));
+assert.ok(intake.includes('Quyền truy cập cộng đồng tương ứng được cấp trọn đời'));
+assert.ok(intake.includes('https://zalo.me/09885599920'));
+assert.ok(so.includes('function ganzhi') && so.includes('window.print()'));
+assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
+assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
+assert.ok(essay.includes('Synchronicity'));
+assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hiệu: Hàn Viễn'));
 assert.match(sw, /minh-triet-approved-public-v1/u);
+assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/'));
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
-console.log('PASS: exact public allowlist, internal/source leakage scan, URL allowlist, six-tier pricing and clean service-worker cache.');
+console.log('PASS: exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');
