@@ -20,7 +20,7 @@ assert.match(home, /position:fixed;top:auto;bottom:0/u, 'Mobile navigation must 
 assert.match(home, /href="https:\/\/zalo\.me\/09885599920"/u);
 assert.match(home, /id="birth-form"/u);
 assert.match(home, /id="birth-result"/u);
-assert.match(home, /Bản đọc khởi điểm/u);
+assert.match(home, /BẢN ĐỌC KHỞI ĐIỂM/iu);
 assert.match(sample, /Bản luận giải mẫu minh họa \(Dữ liệu giả lập\)/u);
 assert.match(sample, /Bản đồ tần suất chữ số 1–9/u);
 assert.match(sample, /Năm cá nhân 2026/u);
