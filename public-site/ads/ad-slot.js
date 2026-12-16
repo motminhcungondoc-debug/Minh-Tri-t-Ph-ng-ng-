@@ -3,14 +3,14 @@
   const config = window.MINH_TRIET_AD_CONFIG;
   if (!config || !Array.isArray(config.allowedPaths)) return;
 
-  const path = window.location.pathname.replace(/\\/+/g, '/');
+  const path = window.location.pathname;
   const allowed = new Set(config.allowedPaths);
   // Defense in depth: a route must be explicitly allowlisted AND mark itself as a free reading page.
   if (!allowed.has(path) || !document.querySelector('[data-free-reading-page="true"]')) return;
 
   const slots = [...document.querySelectorAll('[data-ad-slot]')];
   if (!slots.length) return;
-  const validPublisher = /^ca-pub-\\d+$/.test(config.publisherId || '');
+  const validPublisher = /^ca-pub-\d+$/.test(config.publisherId || '');
   let adsensePromise;
 
   const loadAdsense = () => {
@@ -33,7 +33,7 @@
 
   const runAdsterraBanner = (host) => {
     const code = String(config.adsterraBannerCode || '').trim();
-    if (!code || /pop.?under|social.?bar|interstitial|smart.?link|window\\.open/i.test(code)) return false;
+    if (!code || /pop.?under|social.?bar|interstitial|smart.?link|window\.open/i.test(code)) return false;
     const template = document.createElement('template');
     template.innerHTML = code;
     const fragment = template.content;
@@ -58,7 +58,7 @@
     const content = host.querySelector('.mt-ad-content');
     let active = false;
 
-    if (config.provider === 'adsense' && validPublisher && /^\\d+$/.test(config.adsenseSlots?.[position] || '')) {
+    if (config.provider === 'adsense' && validPublisher && /^\d+$/.test(config.adsenseSlots?.[position] || '')) {
       try {
         const ad = document.createElement('ins');
         ad.className = 'adsbygoogle';
