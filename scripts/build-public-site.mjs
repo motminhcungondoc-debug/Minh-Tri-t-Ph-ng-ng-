@@ -15,6 +15,11 @@ await mkdir(out, { recursive: true });
 await copy('public-site/approved-home.html', 'index.html');
 await copy('public-site/approved-home.html', 'minh-triet-phuong-dong/index.html');
 await copy('public-site/approved-samples/phat-so-hoc-001.html', 'ban-doc-mau/phat-so-hoc-001.html');
+await copy('public-site/chinh-sach-bao-mat.html', 'chinh-sach-bao-mat.html');
+await copy('public-site/dieu-khoan-su-dung.html', 'dieu-khoan-su-dung.html');
+await copy('public-site/lien-he.html', 'lien-he.html');
+await copy('public-site/ads/ad-config.js', 'ads/ad-config.js');
+await copy('public-site/ads/ad-slot.js', 'ads/ad-slot.js');
 await copy('public-site/approved-pricing.html', 'bang-gia.html');
 await copy('public-site/concierge/index.html', 'dat-dich-vu/index.html');
 await copy('public-site/xuong-so/index.html', 'xuong-so/index.html');
@@ -28,6 +33,9 @@ await writeFile(resolve(out, 'sitemap.xml'),
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/minh-triet-phuong-dong/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/ban-doc-mau/phat-so-hoc-001.html</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/chinh-sach-bao-mat.html</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/dieu-khoan-su-dung.html</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/lien-he.html</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/bang-gia.html</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/dat-dich-vu/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/xuong-so/</loc></url>' +
@@ -43,7 +51,7 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   lang: 'vi'
 }, null, 2) + '\n', 'utf8');
 await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v1';
-const CORE = ['/', '/index.html', '/minh-triet-phuong-dong/', '/ban-doc-mau/phat-so-hoc-001.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
+const CORE = ['/', '/index.html', '/minh-triet-phuong-dong/', '/ban-doc-mau/phat-so-hoc-001.html', '/chinh-sach-bao-mat.html', '/dieu-khoan-su-dung.html', '/lien-he.html', '/ads/ad-config.js', '/ads/ad-slot.js', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await cache.addAll(CORE);
