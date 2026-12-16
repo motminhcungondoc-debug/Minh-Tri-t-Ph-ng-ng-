@@ -12,10 +12,12 @@ const walk = async dir => {
 };
 const files = (await walk(root)).sort();
 const expected = [
+  'ban-doc-mau/phat-so-hoc-001.html',
   'bang-gia.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'dat-dich-vu/index.html',
   'index.html',
+  'minh-triet-phuong-dong/index.html',
   'manifest.webmanifest',
   'robots.txt',
   'sitemap.xml',
@@ -57,8 +59,21 @@ const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
+const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
+const sample = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-001.html'), 'utf8');
+assert.equal(alias, home, 'The legacy /minh-triet-phuong-dong/ route must serve the exact same app shell as /.');
+assert.match(home, /role="tablist"/u);
+assert.match(home, /data-tab="psh"/u);
+assert.match(home, /aria-selected="true"/u);
+assert.match(home, /id="screen-psh"/u);
+assert.match(home, /Bản mẫu minh họa PSH-SAMPLE-001/u);
+assert.match(sample, /Bản luận giải mẫu minh họa \(Dữ liệu giả lập\)/u);
+assert.doesNotMatch(sample, /DRAFT_COMPLETE_FOR_FOUNDER_REVIEW|APPROVED_PUBLIC_SAMPLE|public_allowed|commercial_allowed|Metadata nội bộ|Tự kiểm tra chất lượng/iu);
+assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'Public pricing must contain exactly eight offers.');
+
 assert.match(home, /Minh Triết Phương Đông/u);
 assert.ok(home.includes('href="/bang-gia.html"') && home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
+assert.ok(sw.includes('/minh-triet-phuong-dong/') && sw.includes('/ban-doc-mau/phat-so-hoc-001.html'));
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
   assert.ok(pricing.includes(price) && pricing.includes(pages + ' trang'), 'Missing tier: ' + price + ' / ' + pages + ' pages');
 }
