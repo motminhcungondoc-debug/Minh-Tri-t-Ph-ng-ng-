@@ -29,7 +29,7 @@ rights_status: ancient source text; no modern copyrighted translation copied
 
 **原文 (bản đối chiếu):**
 
-坤：元亨，利牝馬之貞。君子有攸往，先迷後得主利。西南得朋，東北喪朋。安貞吉。
+坤：元亨，利牝馬之貞。君子有攸往，先迷後得主。利西南得朋，東北喪朋，安貞吉。
 
 **Hán-Việt:**
 
@@ -39,7 +39,7 @@ Khôn: Nguyên hanh, lợi tẫn mã chi trinh. Quân tử hữu du vãng, tiên
 
 Khôn có khả năng khởi sinh và làm cho muôn vật thông đạt; sự bền chính được ví với ngựa cái — hình tượng vừa thuận vừa có sức đi xa. Người có việc phải làm, nếu đi trước khi rõ hướng có thể lạc; biết nương theo nguyên tắc/chủ đích thích hợp thì có lợi. Gặp đồng loại ở phương Tây Nam; rời nhóm quen thuộc ở phương Đông Bắc. Giữ sự yên ổn và chính đáng thì tốt.
 
-**Dị văn cần lưu:** bản 《周易正義》 đặt câu và dấu chấm theo một cách; các bản khác có thể tách “先迷，後得主。利西南得朋，東北喪朋，安貞吉” hoặc đặt “利” ở vị trí khác. Không khóa dấu câu trước khi đối chiếu bản chứng và truyền thống chú giải.
+**Dị văn cần lưu:** bản 《周易正義》 đặt câu theo cách “先迷後得主。利西南得朋，東北喪朋，安貞吉”; một số bản thông hành khác nối “先迷後得主利” rồi mới ngắt câu. Cần giữ nguyên dị văn theo từng bản chứng. Không khóa dấu câu trước khi đối chiếu bản chứng và truyền thống chú giải.
 
 ### Sáu hào và Dụng Lục
 
@@ -152,7 +152,7 @@ Tài liệu này chỉ luận giải văn bản của quẻ Khôn; chưa phải 
 
 ## 10. Nguồn và quyền — hồ sơ nội bộ
 
-1. 《周易正義/01坤》, Wikisource, văn bản và chú giải được đối chiếu tại: https://zh.wikisource.org/zh-hans/周易正义/01坤
+1. 《周易正義/01坤》, Wikisource, văn bản và chú giải được đối chiếu tại: https://zh.wikisource.org/zh-hans/周易正義/01坤
 2. 《周易卦爻經傳訓解》, bản Tứ Khố toàn thư trên Wikisource, đối chiếu Thoán/Tượng và hào: https://zh.wikisource.org/zh-hans/周易卦爻經傳訓解_(四庫全書本)/卷上
 3. Gollwitzer, P. M. (1999). *Implementation intentions: Strong effects of simple plans*. American Psychologist, 54(7), 493–503. DOI: 10.1037/0003-066X.54.7.493.
 4. Gollwitzer, P. M., & Sheeran, P. (2006). *Implementation intentions and goal achievement: A meta-analysis of effects and processes*. Advances in Experimental Social Psychology, 38, 69–119. DOI: 10.1016/S0065-2601(06)38002-1.
