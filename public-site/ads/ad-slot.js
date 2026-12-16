@@ -66,7 +66,7 @@
         ad.style.width = '100%';
         ad.dataset.adClient = config.publisherId;
         ad.dataset.adSlot = config.adsenseSlots[position];
-        ad.dataset.adFormat = 'auto';
+        ad.dataset.adFormat = 'horizontal';
         ad.dataset.fullWidthResponsive = 'true';
         content.appendChild(ad);
         await loadAdsense();
