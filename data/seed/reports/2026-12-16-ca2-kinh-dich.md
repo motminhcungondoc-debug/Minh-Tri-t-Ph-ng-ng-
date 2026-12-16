@@ -1,6 +1,6 @@
 # BÁO CÁO CA 2 — KINH DỊCH
 Ngày: 2026-12-16
-Trạng thái: DRAFT_RESEARCH_REVIEW (đã tạo vertical slice nội bộ; chưa nghiệm thu, chưa xuất bản)
+Trạng thái: DRAFT (đã tạo vertical slice nội bộ; chưa nghiệm thu, chưa xuất bản). CI run: none; workflow không theo dõi data/seed, nên CI là NOT VERIFIED, không phải PASS.
 
 ## 1. Phạm vi đã thực hiện
 Tạo hai hồ sơ nghiên cứu độc lập:
@@ -44,6 +44,7 @@ PR: chưa tạo — đây là gói nghiên cứu nội bộ, chưa qua hiệu đ
 - Hoàn thành bản nháp cho hào thường: 12/384 hào (6 hào mỗi quẻ).
 - Dụng Cửu và Dụng Lục có ghi riêng, không tính vào mẫu số 384 hào.
 - 62 quẻ còn lại: chưa làm trong ca này.
+- 372 hào thường còn lại: chưa làm trong ca này.
 - QA độc lập: chưa có.
 - CI: không có workflow run gắn với các commit seed; không coi việc không có run là PASS.
 - Public HTML: 0.
