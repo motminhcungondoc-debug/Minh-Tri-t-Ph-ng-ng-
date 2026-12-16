@@ -10,8 +10,8 @@ input_profile: "Hoàn toàn giả lập; không đại diện khách hàng thậ
 method_status: "project_defined_reflective_framework"
 rights_status: "original_project_text"
 source_status: "Không sao chép văn bản hay bản dịch bên thứ ba; bảng quy đổi chữ cái và phép rút gọn được khai báo như quy ước thao tác của mẫu, cần chuyên gia phương pháp rà soát trước khi thương mại hóa"
-editorial_status: "DRAFT_COMPLETE_FOR_FOUNDER_REVIEW"
-public_allowed: false
+editorial_status: "APPROVED_PUBLIC_SAMPLE"
+public_allowed: true
 commercial_allowed: false
 privacy: "Không chứa dữ liệu cá nhân thật"
 qa_status: "Arithmetic manually cross-checked; interpretive claims limited to reflection"
@@ -104,6 +104,24 @@ Tổng: 5 + 3 + 6 + 1 + 5 + 5 + 1 + 5 = 31; 3 + 1 = **4**.
 
 **Lưu ý phiên âm:** tên tiếng Việt khi bỏ dấu có thể có nhiều cách chuẩn hóa; chữ Y và các trường hợp tên đệm/biệt danh cần một chính sách thống nhất. Với người thật, phải cho họ xem chuỗi chữ được dùng trước khi tính. Nếu cách viết tên khác, kết quả chỉ số tên có thể thay đổi.
 
+### 3.6. Bản đồ tần suất chữ số 1–9
+
+Chuỗi chữ số ngày sinh 14/08/1992 là: 1, 4, 0, 8, 1, 9, 9, 2. Theo quy ước của bản đồ này, bỏ số 0 và đếm tần suất từng chữ số từ 1 đến 9:
+
+| Chữ số | Số lần xuất hiện |
+|---|---:|
+| 1 | 2 |
+| 2 | 1 |
+| 3 | 0 |
+| 4 | 1 |
+| 5 | 0 |
+| 6 | 0 |
+| 7 | 0 |
+| 8 | 1 |
+| 9 | 2 |
+
+Hai chữ số lặp lại là 1 và 9; các chữ số 2, 4, 8 xuất hiện một lần; 3, 5, 6, 7 không xuất hiện. Trong một sơ đồ 3×3 được dùng ở một số cách trình bày numerology, nhóm 3–5–7 tạo thành một trục không có chữ số trong hồ sơ này. Gọi đây là “trục trống 3–5–7” chỉ mô tả sơ đồ đã chọn; không có nghĩa người mang ngày sinh này thiếu trí tuệ, trực giác, tinh thần hay phẩm chất nào. Các trường phái có thể dùng sơ đồ và cách diễn giải khác nhau.
+
 ## 4. Luận giải biểu tượng — chỉ như một lăng kính tự quan sát
 
 ### 4.1. Trục 34/7: đào sâu trước khi kết luận
@@ -144,6 +162,35 @@ Câu hỏi quan trọng: “Tôi đang xây một hệ thống có thể duy tr�
 Bảng Pythagoras cho 11/2; bảng Chaldean được chọn cho 31/4. Có thể xem đây là minh họa rằng kết quả phụ thuộc hệ thống ký hiệu, chứ không phải phát hiện một bản chất ẩn giấu. Theo cách đọc biểu tượng Pythagoras thường gặp, 2 gợi chủ đề hợp tác, lắng nghe và điều hòa; 11 đôi khi được giữ như biểu tượng trực giác hoặc cảm hứng. Theo cách đọc Chaldean trong mẫu, 4 thường gợi chủ đề cấu trúc và tính thực tế.
 
 Không kết luận người tên Nguyễn An “nhạy cảm”, “có căn số lãnh đạo” hoặc “sinh ra để phụng sự”. Thay vào đó, hỏi: trong các mối quan hệ và công việc, họ muốn cải thiện điều gì — lắng nghe, nói rõ nhu cầu, phân chia trách nhiệm hay xây quy trình?
+
+### 4.5. Chỉ số Năm cá nhân 2026 — quy ước rút gọn về 5
+
+Theo cách tính minh họa giữ ngày sinh 14 và rút gọn năm 2026:
+- Ngày sinh: 14.
+- Tháng sinh: 8.
+- Năm 2026: 2 + 0 + 2 + 6 = 10 → 1.
+- Tổng: 14 + 8 + 1 = 23 → 5.
+
+Nếu rút gọn ngày sinh trước: 1 + 4 = 5; 5 + 8 + 1 = 14 → 5. Hai cách cho cùng số rút gọn 5, nhưng tổng trung gian khác nhau. Vì vậy, mẫu ghi Năm cá nhân 2026 là 23/5 theo cách giữ ngày 14; đây là quy ước của mẫu, không phải quy luật dự báo được kiểm chứng khoa học.
+
+Trong một số diễn giải biểu tượng, 5 được liên hệ với trải nghiệm, thay đổi và linh hoạt. Với mục tiêu giảm ôm đồm, câu hỏi phù hợp không phải “năm nay chắc chắn có biến động gì?” mà là: thay đổi nào thực sự cần thiết, thay đổi nào chỉ khiến mình mở thêm việc? Kế hoạch 30 ngày ở phần 7 dùng số 5 như một chủ đề tự hỏi, không phải dự báo.
+
+### 4.6. Duyên Khởi Số Học — chuỗi điều kiện quanh việc ôm đồm công việc
+
+“Duyên Khởi Số Học” trong mẫu là khung phản tư do dự án biên soạn. Không khẳng định các con số gây ra hành vi, không đồng nhất numerology với giáo lý duyên khởi. Dữ liệu giả lập đã nêu mục tiêu muốn giảm việc nhận quá nhiều đầu việc; vì vậy có thể xem xét chuỗi điều kiện sau và để người đọc tự xác nhận:
+
+1. **Nhân gần cần tự kiểm chứng:** mong muốn hoàn thành tốt, ngại từ chối, sợ bỏ lỡ cơ hội hoặc muốn làm hài lòng nhiều người.
+2. **Điều kiện hỗ trợ:** nhiều lời nhờ, thông báo liên tục, thiếu thứ tự ưu tiên, không giới hạn số việc đang mở.
+3. **Hệ quả có thể xảy ra:** chú ý bị chia nhỏ, việc dang dở, thời gian nghỉ và gia đình bị thu hẹp.
+4. **Điểm có thể chuyển hóa:** nhận diện điều kiện có thể thay đổi — tạm dừng trước khi nhận việc mới, rà soát năng lực, chia nhỏ đầu việc, trao đổi kỳ vọng và đặt giới hạn.
+
+Các biểu tượng 7 (quan sát), 5 (linh hoạt và thay đổi), 4 (cấu trúc) và 2 (hợp tác) chỉ là cách sắp xếp câu hỏi. Chúng không phải nguyên nhân của hành vi. Nếu người đọc không thấy những mô tả này đúng với mình, cần bỏ qua thay vì ép hoàn cảnh khớp với con số.
+
+**Liên hệ thực hành Chánh Niệm:** trước khi nhận thêm việc, dừng một nhịp để nhận biết động cơ, khối lượng đang có, cảm giác trong thân tâm và năng lực thực tế; phân biệt điều đã biết với điều đang suy đoán.
+
+**Liên hệ thực hành Chánh Tinh Tấn:** nỗ lực đúng hướng và có chừng mực — duy trì việc lành mạnh, ngăn thói quen gây phân tán, chọn bước phù hợp nguồn lực; không đồng nhất tinh tấn với làm việc quá sức hoặc tự trách khi cần nghỉ.
+
+Đây là gợi ý thực hành đạo đức/chiêm nghiệm phổ thông, không phải phép tính số học và không được gán thành lời Phật dạy hay nội dung kinh điển cụ thể.
 
 ## 5. Tổng hợp cho mục tiêu người dùng tự nêu
 
@@ -205,6 +252,8 @@ Nếu người đọc muốn kết nối với tinh thần thực hành Phật h
 | Có khẳng định đây là giáo lý Phật giáo không | Không |
 | Có đầu vào thật hoặc dữ liệu nhạy cảm không | Không; toàn bộ hồ sơ giả lập |
 | Có kế hoạch 7/30 ngày và câu hỏi phản tư không | Có |
+| Bản đồ tần suất 1–9 | 1 và 9 lặp hai lần; 3, 5, 6, 7 vắng mặt |
+| Năm cá nhân 2026 | 23 → 5 theo quy ước giữ ngày 14; phương pháp thay thế cho 14 → 5 |
 | Có chuyên gia độc lập nghiệm thu phương pháp không | Chưa |
 | Có được phép xuất bản/thương mại không | Chưa; chờ Founder và rà soát quyền/phương pháp |
 
@@ -228,9 +277,9 @@ Nếu người đọc muốn kết nối với tinh thần thực hành Phật h
 - **Tình trạng quyền:** `original_project_text` đối với phần văn xuôi; `review_in_progress` đối với phương pháp/bảng quy đổi.
 - **Ngày biên soạn:** 16/12/2026.
 - **Phiên bản:** 0.1.
-- **Trạng thái biên tập:** `DRAFT_COMPLETE_FOR_FOUNDER_REVIEW`.
-- **public_allowed:** `false`.
-- **commercial_allowed:** `false`.
+- **Trạng thái biên tập:** `APPROVED_PUBLIC_SAMPLE` theo phê duyệt xuất bản bản mẫu minh họa của Founder.
+- **public_allowed:** `true` cho phiên bản công khai đã làm sạch metadata; không có nghĩa file seed nội bộ được phát hành trực tiếp.
+- **commercial_allowed:** `false` cho tới khi phương pháp và quy trình giao hàng được nghiệm thu riêng.
 - **Điều kiện để chuyển READY_FOR_FOUNDER_REVIEW:** chuyên gia rà soát bảng quy đổi và cách gọi trường phái; biên tập kiểm tra ngôn ngữ không áp đặt; chạy lại phép tính bằng code/test độc lập; Founder duyệt tên tác giả, cấu trúc và mức độ công bố.
 
 ---
