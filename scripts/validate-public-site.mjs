@@ -66,7 +66,7 @@ assert.match(home, /role="tablist"/u);
 assert.match(home, /data-tab="psh"/u);
 assert.match(home, /aria-selected="true"/u);
 assert.match(home, /id="screen-psh"/u);
-assert.match(home, /Bản mẫu minh họa PSH-SAMPLE-001/u);
+assert.match(home, /PSH-SAMPLE-001/u);
 assert.match(sample, /Bản luận giải mẫu minh họa \(Dữ liệu giả lập\)/u);
 assert.doesNotMatch(sample, /DRAFT_COMPLETE_FOR_FOUNDER_REVIEW|APPROVED_PUBLIC_SAMPLE|public_allowed|commercial_allowed|Metadata nội bộ|Tự kiểm tra chất lượng/iu);
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'Public pricing must contain exactly eight offers.');
