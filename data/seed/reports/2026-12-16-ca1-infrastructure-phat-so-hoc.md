@@ -54,6 +54,6 @@ Cả ba hồ sơ có ví dụ giả lập, bản đồ tần suất chữ số, 
 - Đọc mã nguồn xác nhận hàm move(n) chỉ bỏ qua bước ngày sinh tùy chọn khi n>0; nút Quay lại không áp dụng nhánh bỏ qua.
 - Trang home chứa đủ 5 tab và tab Phật Số Học có aria-selected=true.
 - Trang bảng giá có đúng 8 thẻ offer khi đếm trực tiếp trên file nguồn.
-- Trang HTML PSH-SAMPLE-001 không chứa editorial_status, rights_status, public_allowed, commercial_allowed, APPPROVED_PUBLIC_SAMPLE, mục tự kiểm tra hoặc metadata nội bộ.
+- Trang HTML PSH-SAMPLE-001 không chứa editorial_status, rights_status, public_allowed, commercial_allowed, APPROVED_PUBLIC_SAMPLE, mục tự kiểm tra hoặc metadata nội bộ.
 - Build script có copy HTML sample đã làm sạch, không copy data/seed.
 - Đây là kiểm tra tĩnh nội dung mã nguồn; không được ghi PASS cho runtime/mobile/CI vì hai workflow PR #61 không khởi chạy step.
