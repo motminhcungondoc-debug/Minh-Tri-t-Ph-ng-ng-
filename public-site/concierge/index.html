@@ -57,7 +57,7 @@ function draw(){
  ["birthdate","birthtime"].forEach(id=>{const el=screen.querySelector("#"+id);if(el)el.addEventListener("input",()=>{answers[id]=el.value;next.disabled=false;});});
 }
 function valid(q){if(q.type==="choice"||q.type==="tier")return !!answers[q.key];if(q.type==="text")return q.key==="name"||!!String(answers[q.key]||"").trim();return true;}
-function move(n){const q=questions[step];if(q.type==="birth"&&answers.division!=="menh"){step++;if(step>=questions.length)review();else draw();return;}step=Math.max(0,Math.min(questions.length-1,step+n));draw();}
+function move(n){const q=questions[step];if(n>0&&q.type==="birth"&&answers.division!=="menh"){step=Math.min(questions.length-1,step+1);draw();return;}step=Math.max(0,Math.min(questions.length-1,step+n));draw();}
 function review(){
  const tier=tiers.find(t=>t.id===answers.tier)||tiers[0];
  const division={menh:"Mệnh Lý & Phật Số Học",dich:"Kinh Dịch & Biến Dịch Học",quanam:"Quẻ Quan Âm"}[answers.division]||"";
