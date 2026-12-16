@@ -18,6 +18,7 @@ on:
       - 'scripts/validate-so-workshop.mjs'
       - 'scripts/test-main-app-navigation.mjs'
       - 'scripts/test-public-app-shell.mjs'
+      - 'scripts/test-public-shell-static.mjs'
       - 'scripts/windows/**'
       - 'GEMINI.md'
       - '.gemini/**'
@@ -44,6 +45,8 @@ on:
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
       - 'scripts/validate-so-workshop.mjs'
+      - 'scripts/test-public-app-shell.mjs'
+      - 'scripts/test-public-shell-static.mjs'
       - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
 jobs:
