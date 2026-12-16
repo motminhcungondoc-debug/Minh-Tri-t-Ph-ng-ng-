@@ -8,7 +8,7 @@
 ## Cấu hình
 Sửa `public-site/ads/ad-config.js`:
 - `provider: 'disabled'` để tắt hoàn toàn (mặc định).
-- Google: chọn `adsense`, thay Publisher ID `ca-pub-...` và hai slot ID dạng số.
+- Google: chọn `adsense`, thay Publisher ID `ca-pub-...` và hai slot ID dạng số; định dạng hiển thị ngang responsive.
 - Adsterra: chọn `adsterra`, dán đúng mã classic Banner vào `adsterraBannerCode`.
 - Không dùng Popunder, Pop-under, Social Bar, Interstitial hoặc Smartlink. Không dán mã vào trang khác.
 
