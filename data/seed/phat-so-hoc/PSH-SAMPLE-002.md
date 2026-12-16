@@ -15,7 +15,7 @@ Chuỗi YYYYMMDD = 19880827. Tổng S = 43; căn số R = 7.
 
 ## 2. Hai hệ quy đổi tên
 
-**Pythagoras:** THU = T2? Lưu ý bảng chuẩn: T=2, H=8, U=3 → 13; HA = 8+1 = 9; tổng 22 → 22/4 nếu giữ số chủ, hoặc 4 khi rút gọn.  
+**Pythagoras:** THU = T(2)+H(8)+U(3) = 13; HA = H(8)+A(1) = 9; tổng 22 → 22/4 nếu giữ số chủ, hoặc 4 khi rút gọn.  
 **Chaldean:** T=4, H=5, U=6 → 15; HA = 5+1 = 6; tổng 21 → 3.
 
 Kết quả được giữ theo tổng trung gian: Pythagoras 22/4; Chaldean 21/3. Hai bảng quy đổi không tương đương và không phải thước đo khoa học.
