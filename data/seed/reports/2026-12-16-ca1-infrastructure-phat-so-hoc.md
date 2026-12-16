@@ -49,3 +49,11 @@ Cả ba hồ sơ có ví dụ giả lập, bản đồ tần suất chữ số, 
 - PSH-SAMPLE-003: data/seed/phat-so-hoc-complete-sample-003.md
 - Branch head: 2d618c04faf91a08fbc4d5103a5e977bc282edf3
 - PR #61 vẫn là PR giao diện/public HTML, không phải PR phát hành hai mẫu 002/003.
+
+## 5. Kiểm tra tĩnh PR #61 (không thay thế CI)
+- Đọc mã nguồn xác nhận hàm move(n) chỉ bỏ qua bước ngày sinh tùy chọn khi n>0; nút Quay lại không áp dụng nhánh bỏ qua.
+- Trang home chứa đủ 5 tab và tab Phật Số Học có aria-selected=true.
+- Trang bảng giá có đúng 8 thẻ offer khi đếm trực tiếp trên file nguồn.
+- Trang HTML PSH-SAMPLE-001 không chứa editorial_status, rights_status, public_allowed, commercial_allowed, APPPROVED_PUBLIC_SAMPLE, mục tự kiểm tra hoặc metadata nội bộ.
+- Build script có copy HTML sample đã làm sạch, không copy data/seed.
+- Đây là kiểm tra tĩnh nội dung mã nguồn; không được ghi PASS cho runtime/mobile/CI vì hai workflow PR #61 không khởi chạy step.
