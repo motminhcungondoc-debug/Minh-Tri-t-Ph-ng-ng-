@@ -3,12 +3,21 @@ on:
   push:
     branches:
       - feature/han-nom-research-library-v0.1
+      - release/public-review-2026-12-11-v2
     paths:
       - 'public-site/research/**'
+      - 'public-site/approved-app.html'
+      - 'public-site/approved-home.html'
+      - 'public-site/approved-pricing.html'
       - 'public-site/shared/research-shell.*'
       - 'public-site/sw.js'
+      - 'public-site/approved-app.html'
+      - 'public-site/approved-home.html'
+      - 'public-site/approved-pricing.html'
       - 'scripts/build-public-site.mjs'
       - 'scripts/test-public-research-navigation.mjs'
+      - 'scripts/test-public-shell-browser.mjs'
+      - 'scripts/test-public-shell-browser.mjs'
       - 'scripts/test-report-sessions.mjs'
       - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'

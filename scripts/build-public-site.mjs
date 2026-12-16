@@ -13,6 +13,7 @@ await mkdir(out, { recursive: true });
 
 // Public release is an explicit allowlist. All original project files remain in the repository.
 await copy('public-site/approved-home.html', 'index.html');
+await copy('public-site/approved-app.html', 'minh-triet-phuong-dong/index.html');
 await copy('public-site/approved-pricing.html', 'bang-gia.html');
 await copy('public-site/concierge/index.html', 'dat-dich-vu/index.html');
 await copy('public-site/xuong-so/index.html', 'xuong-so/index.html');
@@ -38,8 +39,8 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   theme_color: '#203b30',
   lang: 'vi'
 }, null, 2) + '\n', 'utf8');
-await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v1';
-const CORE = ['/', '/index.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
+await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v8';
+const CORE = ['/', '/index.html', '/bang-gia.html', '/minh-triet-phuong-dong/', '/minh-triet-phuong-dong/index.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await cache.addAll(CORE);
@@ -65,3 +66,6 @@ self.addEventListener('fetch', event => {
 
 console.log('PASS: public allowlist assembled with approved homepage, pricing, concierge intake, Sớ workshop and one approved essay.');
 console.log('Quarantined from dist-public: app workspaces, preview-site, research, livestream, design-review, progress pages, raw catalogues and research datasets.');
+
+// Fail closed on Render as well as GitHub Actions.
+await import('./validate-public-site.mjs');

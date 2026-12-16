@@ -16,6 +16,7 @@ const expected = [
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'dat-dich-vu/index.html',
   'index.html',
+  'minh-triet-phuong-dong/index.html',
   'manifest.webmanifest',
   'robots.txt',
   'sitemap.xml',
@@ -52,12 +53,20 @@ for (const file of files) {
     'Unapproved external URL detected in ' + file);
 }
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
+const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
+assert.match(app, /class="category-nav"/u);
+for (const tab of ['psh','canchi','menh','iching','ritual','library','pricing','intake']) assert.ok(app.includes('data-tab="' + tab + '"'), 'Missing app tab: ' + tab);
+assert.equal((app.match(/data-tab="/g) || []).length, 8);
+assert.match(app, /touchend/u);
+assert.match(app, /id="free-reading-form"/u);
+assert.doesNotMatch(app, /Báo cáo hiện trạng|Điểm chưa được phép tuyên bố|Lộ trình đề xuất theo cổng nghiệm thu/u);
+
 assert.ok(home.includes('href="/bang-gia.html"') && home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
   assert.ok(pricing.includes(price) && pricing.includes(pages + ' trang'), 'Missing tier: ' + price + ' / ' + pages + ' pages');
@@ -73,7 +82,7 @@ assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
 assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hiệu: Hàn Viễn'));
-assert.match(sw, /minh-triet-approved-public-v1/u);
-assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/'));
+assert.match(sw, /minh-triet-approved-public-v8/u);
+assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/') && sw.includes('/minh-triet-phuong-dong/'));
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 console.log('PASS: exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');

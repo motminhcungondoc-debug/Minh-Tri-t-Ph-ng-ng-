@@ -4,6 +4,7 @@ import { resolve } from 'node:path';
 
 const root = resolve('dist-public');
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
+const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
@@ -15,6 +16,13 @@ assert.equal(guanyinSeed.authorship, 'Biên soạn độc lập bởi Minh Tri�
 assert.ok(guanyinSeed.records.every(record => record.source_text === null && record.hanzi_original === null && record.historical_status === 'not_a_historical_lot' && record.public_allowed === false), 'original reflections must not be misrepresented as canonical ancient lots or published directly');
 assert.doesNotMatch(JSON.stringify(guanyinSeed), /ctc\.org|Hong Kong Chinese Temples Committee/iu, 'independent Quan Am seed must not reuse restricted-source witness data');
 assert.match(home, /Minh Triết Phương Đông/u);
+assert.match(app, /class="category-nav"/u);
+for (const tab of ['psh','canchi','menh','iching','ritual','library','pricing','intake']) assert.ok(app.includes('data-tab="' + tab + '"'));
+assert.equal((app.match(/data-tab="/g) || []).length, 8);
+assert.match(app, /touchend/u);
+assert.match(app, /id="free-reading-form"/u);
+assert.doesNotMatch(app, /Báo cáo hiện trạng|Điểm chưa được phép tuyên bố|Lộ trình đề xuất theo cổng nghiệm thu/u);
+
 assert.match(home, /Mệnh Lý &amp; Thấu Hiểu Bản Thân/u);
 assert.match(home, /Kinh Dịch &amp; Biến Dịch Học/u);
 assert.match(home, /Quẻ Quan Âm/u);
