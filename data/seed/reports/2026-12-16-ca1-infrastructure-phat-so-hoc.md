@@ -47,7 +47,9 @@ Cả ba hồ sơ có ví dụ giả lập, bản đồ tần suất chữ số, 
 - PSH-SAMPLE-001: data/seed/phat-so-hoc-complete-sample-001.md
 - PSH-SAMPLE-002: data/seed/phat-so-hoc-complete-sample-002.md
 - PSH-SAMPLE-003: data/seed/phat-so-hoc-complete-sample-003.md
-- Branch head: 2d618c04faf91a08fbc4d5103a5e977bc282edf3
+- Branch head sau báo cáo và sửa nhãn: 465b12aa6aeacf6aa6a54bb428c09495a4bd7be0
+- CI trên nhánh seed: không có workflow run; bộ lọc workflow không theo dõi data/seed. Đây là NOT VERIFIED, không phải PASS.
+- Link seed: [PSH-001](https://github.com/motminhcungondoc-debug/Minh-Tri-t-Ph-ng-ng-/blob/content/phat-so-hoc-samples-001-003-2026-12-16/data/seed/phat-so-hoc-complete-sample-001.md) · [PSH-002](https://github.com/motminhcungondoc-debug/Minh-Tri-t-Ph-ng-ng-/blob/content/phat-so-hoc-samples-001-003-2026-12-16/data/seed/phat-so-hoc-complete-sample-002.md) · [PSH-003](https://github.com/motminhcungdoc-debug/Minh-Tri-t-Ph-ng-ng-/blob/content/phat-so-hoc-samples-001-003-2026-12-16/data/seed/phat-so-hoc-complete-sample-003.md)
 - PR #61 vẫn là PR giao diện/public HTML, không phải PR phát hành hai mẫu 002/003.
 
 ## 5. Kiểm tra tĩnh PR #61 (không thay thế CI)
