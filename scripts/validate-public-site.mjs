@@ -55,7 +55,7 @@ for (const file of files) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
   }
-  assert.doesNotMatch(content, /https?:\\/\\/(?!zalo\\.me\\/09885599920|minh-triet-phuong-dong-public\\.onrender\\.com|www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9|policies\\.google\\.com\\/technologies\\/partner-sites|www\\.google\\.com\\/settings\\/ads|www\\.aboutads\\.info\\/choices\\/|adsterra\\.com\\/|pagead2\\.googlesyndication\\.com\\/pagead\\/js\\/adsbygoogle\\.js)/iu,
+  assert.doesNotMatch(content, /https?:\/\/(?!zalo\.me\/09885599920|minh-triet-phuong-dong-public\.onrender\.com|www\.sitemaps\.org\/schemas\/sitemap\/0\.9|policies\.google\.com\/technologies\/partner-sites|www\.google\.com\/settings\/ads|www\.aboutads\.info\/choices\/|adsterra\.com\/|pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js)/iu,
     'Unapproved external URL detected in ' + file);
 }
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
