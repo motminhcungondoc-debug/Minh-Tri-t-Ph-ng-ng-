@@ -139,7 +139,7 @@ assert.ok(so.includes('function ganzhi') && so.includes('window.print()'));
 assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
-assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
+assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
 assert.doesNotMatch(funeral, /nêu trường hợp người chết do dịch bệnh không để quá 24 giờ/u);
 assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
