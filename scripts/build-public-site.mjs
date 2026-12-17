@@ -151,6 +151,7 @@ const cache = urls.concat([
   '/data/catalog/phat-so-hoc-profile-modules-v2.json',
   '/data/questionnaires/intake-v1.json',
   '/data/catalog/source-register.json'
+  '/metadata/author-metadata.json'
 ]);
 const sw = [
   "const CACHE = 'minh-triet-approved-public-v3';",
