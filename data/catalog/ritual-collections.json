@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0.0",
+  "status": "initial_research_index_not_full_text",
+  "collections": [
+    {
+      "id": "RIT-THUY-LUC-001",
+      "title": "Thủy Lục Chư Khoa",
+      "han_title": "水陸諸科",
+      "aliases": [],
+      "tradition": "Phật giáo nghi lễ; cần ghi rõ truyền bản và hệ phái",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Viện Nghiên cứu Hán Nôm, mục 3638: 4 bản in và 1 bản viết; AC.340 (1797), VHt.19 (1894), VHt.12 (cùng lần in với VHt.19), Paris SA.PD.2348, AC.92 (bản viết).",
+        "Thư viện Quốc gia có hồ sơ số hóa các quyển riêng của những lần in 1894 và 1924; metadata từng quyển không được gộp thành một bản duy nhất.",
+        "Nom Foundation có các hồ sơ truyền bản riêng; mô tả và tên người soạn chỉ áp dụng cho đúng hồ sơ tương ứng.",
+        "Nom Foundation: bản Thắng Nghiêm q.01 năm 1894 ghi Creator 'Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu' và 152 trang; bản Phổ Nhân khuyết tác giả, chưa rõ niên đại, 158 trang; thủ bản khuyết tác giả, 122 trang; bản tập tứ ghi người thọ trì riêng."
+      ],
+      "notes": "Giữ riêng Thủy Lục chư khoa 水陸諸科 với Thủy Lục toàn tập 水陸全集. Không chuyển con số 29 khoa của Thủy Lục toàn tập (1887) hoặc con số 36 khoa trong một nghiên cứu thứ cấp sang mọi bản Thủy Lục chư khoa. Mỗi quyển/bản in/thủ bản có hồ sơ riêng. Hồ sơ VHt.19 có sai khác số trang: Viện Hán Nôm ghi 150, Nom Foundation ghi 152; giữ cả hai trường dữ liệu."
+    },
+    {
+      "id": "RIT-TAP-TIEU-001",
+      "title": "Tạp Tiếu Chư Khoa",
+      "han_title": "雜醮諸科",
+      "tradition": "Nghi lễ Đạo giáo/dân gian; cần xác minh từng truyền bản",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Thư Viện Huệ Quang, khảo cứu Thích Không Hạnh: Liễu Chàng (1848) 5 tập/37 khoa/380 trang; Yên Viên (1858) 7 tập/444 trang; Xuân Lôi (1892) 5 tập/57 khoa.",
+        "Khảo cứu nêu số lượng và thứ tự khoa giữa ba truyền bản không giống nhau; một số khoa chỉ xuất hiện ở một bản."
+      ],
+      "notes": "Ba truyền bản Liễu Chàng, Yên Viên và Xuân Lôi phải lập hồ sơ riêng; không ghép mục lục hoặc lấy số khoa của bản này gán cho bản khác. Tạp Tiếu không đồng nhất với Thủy Lục chư khoa."
+    },
+    {
+      "id": "RIT-TAP-TIEU-002",
+      "title": "Tạp Tiếu Công Văn Yếu Tập",
+      "han_title": "雜醮公文要集",
+      "tradition": "Nghi lễ; phân loại sau khi xem bản scan",
+      "source_status": "VERIFIED_CATALOGUE",
+      "notes": "Có mục lục thư viện; chưa xác nhận quan hệ văn bản với Tạp Tiếu Chư Khoa."
+    },
+    {
+      "id": "RIT-THIEN-MON-001",
+      "title": "Thiền Môn Nhật Tụng",
+      "tradition": "Phật giáo Việt Nam",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Tên bộ cần xác minh theo ấn bản, chùa/hệ phái, năm in và nội dung; không gộp các bản tụng khác nhau."
+    },
+    {
+      "id": "RIT-SAT-THO-001",
+      "title": "Sát Thổ Tổng Hợp Chư Khoa",
+      "tradition": "Nghi lễ dân gian/Đạo giáo tùy truyền bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Giữ như đầu mối nghiên cứu từ blueprint trước; chưa xác minh được bản thư mục cụ thể."
+    },
+    {
+      "id": "RIT-TU-PHU-001",
+      "title": "Tứ Phủ – hệ thống văn bản nghi lễ",
+      "tradition": "Tín ngưỡng thờ Mẫu",
+      "source_status": "SECONDARY_REFERENCE",
+      "notes": "Không gộp các bản văn chầu, bản hội, vùng miền hoặc nghi thức thực hành khác nhau."
+    },
+    {
+      "id": "RIT-TRAN-TRIEU-001",
+      "title": "Trần Triều – văn bản nghi lễ",
+      "tradition": "Tín ngưỡng thờ Đức Thánh Trần",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "National Library of Vietnam catalogue lists Trần triều hiển thánh chính kinh sơ biên, tập yếu and tán văn"
+      ],
+      "notes": "Các văn bản thư mục là đầu mối riêng, chưa đồng nghĩa có một bộ nghi thức thống nhất."
+    },
+    {
+      "id": "RIT-SO-001",
+      "title": "Chư Gia Sớ Văn Toàn Tập",
+      "tradition": "Sớ văn và nghi lễ",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần kiểm kê tên dị bản, người biên tập, số quyển và quyền sử dụng."
+    },
+    {
+      "id": "RIT-GIA-LE-001",
+      "title": "Thọ Mai Gia Lễ",
+      "tradition": "Gia lễ Việt Nam",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần đối chiếu ấn bản, tác giả/biên soạn và dị bản; phân biệt mô tả lịch sử với tư vấn pháp lý/y tế hiện đại."
+    },
+    {
+      "id": "RIT-NGOC-HAP-001",
+      "title": "Ngọc Hạp Thông Thư",
+      "tradition": "Lịch pháp và thuật số truyền thống",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần xác minh bản cụ thể, bảng ngày giờ và quy tắc dị bản."
+    },
+    {
+      "id": "RIT-HIEP-KY-001",
+      "title": "Hiệp Kỷ Biện Phương Thư",
+      "tradition": "Lịch pháp phương vị truyền thống",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần xác minh văn bản, bản dịch, bảng dữ liệu và quy tắc tính."
+    },
+    {
+      "id": "RIT-MONG-SON-001",
+      "title": "Mông Sơn",
+      "tradition": "Nghi lễ Phật giáo; nhiều truyền thống và biến thể",
+      "source_status": "SECONDARY_REFERENCE",
+      "notes": "Nhóm chuyên sâu/đại đàn, báo giá riêng; chỉ biên soạn theo nguồn được kiểm chứng."
+    },
+    {
+      "id": "RIT-DU-GIA-001",
+      "title": "Du Già",
+      "tradition": "Nghi lễ Phật giáo Mật giáo/ứng phó tùy văn bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Cần xác định chính xác tên khoa, truyền thống, văn bản và phạm vi thực hành."
+    },
+    {
+      "id": "RIT-GIAI-OAN-001",
+      "title": "Dẫn đàn giải oan kết",
+      "tradition": "Nghi lễ; cần xác minh theo truyền bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "notes": "Nhóm chuyên sâu/đại đàn, báo giá riêng; chưa tự tạo văn bản hoặc trình tự khi chưa có nguồn."
+    },
+    {
+      "id": "RIT-CAO-LINH-TPTHN-001",
+      "title": "Trung Phong Tam Thời Hệ Niệm – tư liệu Chùa Cao Linh",
+      "han_title": "中峰三時繫念",
+      "tradition": "Phật giáo Tịnh Độ; hồ sơ thực hành/tư liệu Chùa Cao Linh, cần đối chiếu bản nghi dùng tại chùa",
+      "source_status": "PRIMARY_VIDEO_REFERENCE",
+      "evidence": [
+        "Chùa Cao Linh (Tịnh Tông Học Hội Việt Nam), video Thời 1, đăng 2019-08-28: https://www.youtube.com/watch?v=FvZRkv9nj60",
+        "Pháp Thí Hội ghi nhận hai bản lưu hành: Trung Phong Tam Thời Hệ Niệm Pháp Sự và Trung Phong Tam Thời Hệ Niệm Phật Sự Phạm Nghi: https://blog.phapthihoi.org/tu-dien-phat-giao/trung-phong-tam-thoi-he-niem/",
+        "Tịnh Tông ghi chú một nghi thức Cúng Ngọ riêng trước pháp sự: https://ph.tinhtong.vn/Home/TrungPhongTamThoiHeNiemPhapSuToanTapGiangKy?d=TrungPhongTamThoiHeNiemPhapSuToanTapGiangKy_20.html"
+      ],
+      "notes": "Đã có nguồn video Chùa Cao Linh cho Thời 1, chưa xác nhận đầy đủ cả ba thời, toàn bộ khoa nghi và bản chữ dùng tại chùa. Không chép lời/nghi văn từ video khi chưa xác minh quyền; lưu metadata, liên kết và ghi chú đối chiếu."
+    },
+    {
+      "id": "RIT-TPTHN-001",
+      "title": "Trung Phong Tam Thời Hệ Niệm Pháp Sự",
+      "han_title": "中峰三時繫念法事",
+      "tradition": "Phật giáo Tịnh Độ; pháp sự hệ niệm ba thời",
+      "source_status": "SECONDARY_REFERENCE",
+      "evidence": [
+        "Pháp Thí Hội: https://blog.phapthihoi.org/tu-dien-phat-giao/trung-phong-tam-thoi-he-niem/",
+        "Tịnh Tông – Trung Phong Tam Thời Hệ Niệm Pháp Sự Toàn Tập: https://ph.tinhtong.vn/Home/TrungPhongTamThoiHeNiemPhapSuToanTapGiangKy",
+        "Thư Viện Hoa Sen – bản giảng ký hai quyển, ghi chủ giảng Thích Tịnh Không, chuyển ngữ Bửu Quang Tự đệ tử Như Hòa: https://www.thuvienhoasen.org/p27a40525/7/trung-phong-tam-thoi-he-niem-phap-su-toan-tap-giang-ky-tron-bo-hai-quyen"
+      ],
+      "notes": "Phải tách bản Pháp Sự (thường lấy kinh A Di Đà) và bản Phật Sự Phạm Nghi (có cấu trúc tụng kinh Vô Lượng Thọ/Quán Vô Lượng Thọ và các nghi thức xen giữa). Không nhập thành một bản pha trộn."
+    },
+    {
+      "id": "RIT-CUNG-NGO-BAC-001",
+      "title": "Khoa cúng Phật – Cúng Ngọ miền Bắc",
+      "tradition": "Phật giáo Việt Nam miền Bắc; nghi thức tự viện và Ban Nghi lễ",
+      "source_status": "SECONDARY_PRACTICE_REFERENCE",
+      "evidence": [
+        "Giác Ngộ/Báo Mới: lễ cúng Ngọ và dâng Lục cúng theo nghi lễ Phật giáo miền Bắc tại Vesak 2025: https://baomoi.com/le-cung-ngo-va-dang-luc-cung-cau-sieu-chu-anh-hung-liet-si-theo-nghi-le-phat-giao-mien-bac-c52170518.epi",
+        "PDF Nghi Thức Cúng Ngọ (Việt văn), nguồn Quan Âm Nam Hải: https://quanamnamhai.org/wp-content/uploads/2016/10/Nghi-Th%E1%BB%A9c-C%C3%BAng-Ng%E1%BB%8D-Vi%E1%BB%87t-V%C4%83n.pdf"
+      ],
+      "notes": "Nguồn báo chí xác nhận thực hành miền Bắc gồm phổ cúng dường Tam Bảo, chúc thực tiến cúng và dâng Lục cúng; PDF Việt văn là một bản tham khảo riêng, chưa có căn cứ xác nhận đó là bản miền Bắc. Cần tìm bản nghi của tự viện/kinh sư miền Bắc để đối chiếu."
+    },
+    {
+      "id": "RIT-UY-NGHI-TIEN-MON-001",
+      "title": "Uy nghi Thiền môn – bản dịch/biên dịch do thầy Tiến ở Hà Đông",
+      "tradition": "Phật giáo Thiền môn; đầu mối theo chỉ dẫn chủ dự án",
+      "source_status": "OWNER_LEAD_NEEDS_IDENTIFICATION",
+      "evidence": [],
+      "notes": "Chưa xác minh được nhân thân/tên pháp danh, nhan đề sách, nhà xuất bản hoặc liên kết của vị thầy Tiến ở Hà Đông. Không gán nhầm với sách Oai Nghi của Thích Đạt Ma Khế Định hoặc sách Thiền môn khác. Cần ảnh bìa/trang tên sách hoặc tên đầy đủ để định danh chính xác."
+    },
+    {
+      "id": "RIT-DAN-MONG-SON-001",
+      "title": "Đàn Mông Sơn",
+      "han_title": "蒙山壇 / 蒙山施食 (tên gọi cần đối chiếu theo bản)",
+      "tradition": "Phật giáo Bắc truyền; đàn pháp Mông Sơn, biến thể theo truyền thống và bản nghi",
+      "source_status": "RESEARCH_COLLECTION",
+      "evidence": [
+        "Nom Foundation, Thủy lục chư khoa bản Chùa Phổ Nhân, mô tả có Mông Sơn khoa: https://lib.nomfoundation.org/collection/3/volume/1459/",
+        "Nom Foundation, Thủy lục chư khoa tập tứ, mô tả có Mông Sơn khoa: https://lib.nomfoundation.org/collection/3/volume/1457/",
+        "Mông Sơn Thí Thực Khoa Nghi, bản PDF tham khảo 155 trang: https://adidaphat.net/pdffiles/MongSonThiThucKhoaNghi_BichLien.pdf"
+      ],
+      "notes": "Đàn Mông Sơn là hồ sơ nghi lễ/đàn tràng; không đổi tên thành Chuẩn tế. Phải ghi rõ truyền bản, khoa thành phần, thứ tự và nguồn, không tự ghép các khoa từ các bản khác nhau."
+    },
+    {
+      "id": "RIT-SO-MONG-SON-001",
+      "title": "Sớ Mông Sơn",
+      "tradition": "Sớ văn gắn với nghi thức/đàn Mông Sơn; thể văn và tên đầu sớ cần xác minh theo bản chứng",
+      "source_status": "RESEARCH_LEAD_NOT_FULL_TEXT",
+      "evidence": [
+        "Nom Foundation, Thủy lục chư khoa q.01: https://lib.nomfoundation.org/collection/2/volume/1328/",
+        "Nom Foundation, bản Chùa Phổ Nhân có Mông Sơn khoa: https://lib.nomfoundation.org/collection/3/volume/1459/",
+        "Mông Sơn Thí Thực Khoa Nghi PDF tham khảo: https://adidaphat.net/pdffiles/MongSonThiThucKhoaNghi_BichLien.pdf"
+      ],
+      "notes": "Tách riêng sớ văn khỏi toàn bộ đàn pháp và khỏi Mông Sơn Thí Thực Khoa Nghi. Chưa xác định được một mẫu sớ Mông Sơn duy nhất dùng chung; cần truy vết đúng tên, bản, lá sớ và phần văn bản có trong nguồn."
+    },
+    {
+      "id": "RIT-CAO-LINH-KHOA-CUNG-052",
+      "title": "Khoa Cúng Phương Tiện – Nhân Gian Phật Giáo (Tổ in kinh Vĩnh Hoằng, Chùa Cao Linh)",
+      "tradition": "Phật giáo Việt Nam; sưu tầm/biên soạn theo mô tả của ứng dụng, cần định danh từng ấn bản",
+      "source_status": "PUBLISHED_COLLECTION_CATALOGUE",
+      "evidence": [
+        "App Store listing: Nhân Gian Phật Giáo, developer Hong Nhi Tran; mô tả sách do Tổ in kinh Vĩnh Hoằng, Chùa Cao Linh – Bắc Sơn – An Dương – Hải Phòng sưu tầm và biên soạn; công bố mục Khoa Cúng Phương Tiện gồm 52 cuốn: https://apps.apple.com/us/app/nh%C3%A2n-gian-ph%E1%BA%ADt-gi%C3%A1o/id1564114140",
+        "Facebook profile được App Store listing liên kết: https://www.facebook.com/profile.php?id=100063906902251",
+        "Video Chùa Cao Linh – Trung Phong Tam Thời Hệ Niệm, Thời 1: https://www.youtube.com/watch?v=FvZRkv9nj60"
+      ],
+      "notes": "Đã xác minh được một bộ sưu tập công khai được mô tả gồm 52 cuốn trong danh mục Khoa Cúng Phương Tiện. Chưa kiểm kê đủ tên 52 cuốn, phiên bản, toàn văn, bản chứng và quyền tái sử dụng. Dùng làm danh mục đầu mối để tra cứu; không sao chép nội dung trong app sang Minh Triết khi chưa có giấy phép."
+    },
+    {
+      "id": "RIT-THUY-LUC-TOAN-TAP-1887",
+      "title": "Thủy Lục Toàn Tập",
+      "han_title": "水陸全集",
+      "tradition": "Phật giáo nghi lễ; bản Hồng Phúc Tự tàng bản",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Thư viện Quốc gia Việt Nam: Hồng Phúc Tự tàng bản, Đồng Khánh nhị niên (1887), mã số hóa nlvnpf-1349-01, mã kho R.1067, quyển 1 có 59 trang; thư mục đề yếu được hồ sơ dẫn mô tả 29 khoa cúng."
+      ],
+      "notes": "Nhan đề riêng, không phải bí danh của Thủy Lục chư khoa. Con số 29 chỉ gắn với hồ sơ Thủy Lục Toàn Tập được dẫn, không suy rộng."
+    },
+    {
+      "id": "RIT-CUNG-PHAT-KHOA-VNPF-001",
+      "title": "Cúng Phật Khoa",
+      "han_title": "供佛科",
+      "tradition": "Khoa cúng Phật; thủ bản Hán văn",
+      "source_status": "DIGITIZED_MANUSCRIPT_METADATA",
+      "evidence": [
+        "VNPF SAT IIIF, hiện vật Cúng Phật khoa, item 1526: bản chép tay chữ Hán; metadata ghi Phát tấu khoa, Phát đại quan đan khoa, Tiếp linh khoa, Triệu linh khoa; mô tả nhiều trang đầu/cuối bị mủn rách."
+      ],
+      "notes": "Đây là hồ sơ hiện vật cụ thể. Phát tấu khoa và Phát đại quan đan khoa được ghi như các đầu mục trong thủ bản này; không suy rộng sang mọi bản Cúng Phật khoa."
+    },
+    {
+      "id": "RIT-CUNG-TO-001",
+      "title": "Khoa Cúng Tổ",
+      "han_title": null,
+      "tradition": "Văn bản nghi lễ Phật giáo tại một số chùa miền Bắc; cúng Tổ sư",
+      "source_status": "SECONDARY_SCHOLARLY_STUDY",
+      "evidence": [
+        "Bài nghiên cứu Phật học về khoa cúng Tổ tại một số ngôi chùa miền Bắc; xác định đây là loại văn bản phục vụ ngày giỗ Tổ, không thuộc hệ thống kinh điển Phật giáo."
+      ],
+      "notes": "Tách thành nhóm thư tịch riêng; không tự đổi tên thành kinh, sớ hay nghi thức toàn quốc. Cần kiểm tra từng bản chùa, ngày giỗ Tổ và người biên soạn."
+    },
+    {
+      "id": "RIT-PHASU-KHOANGHI-2002",
+      "title": "Pháp Sự Khoa Nghi",
+      "han_title": null,
+      "tradition": "Phật giáo; nghi lễ lễ tiết, tang chế và văn thư cầu siêu",
+      "source_status": "DIGITAL_TEXT_REFERENCE",
+      "evidence": [
+        "Ấn phẩm 3 tập, soạn dịch giả HT. Thích Huyền Quang, Chùa Quang Thiện, California, ấn hành 2002; bản PDF mục lục số hóa liệt kê các nghi lễ và phần văn sớ/thiếp/điệp."
+      ],
+      "notes": "Tập I có nghi lễ lễ tiết; Tập II có nghi giáo phẩm, gồm Nghi Di Kim quan; Tập III có nghi tang lễ và văn sớ cúng Vu Lan, kỳ siêu, cải táng, cầu an. Nghi Di Kim quan không đồng nghĩa có một Sớ Di quan."
+    },
+    {
+      "id": "RIT-SO-DI-QUAN-001",
+      "title": "Sớ Di quan",
+      "tradition": "Văn thư tang lễ; cần định danh bản văn",
+      "source_status": "UNVERIFIED_LEAD",
+      "evidence": [
+        "Đã đối chiếu mục lục Pháp Sự Khoa Nghi: có Nghi Di Kim quan ở Tập II, không phải tên sớ.",
+        "Nguồn nghiên cứu tang lễ có nhắc Khiển điện/Di quan/Phát hành như các nghi thức chuyển linh cữu; chưa chứng minh có văn bản sớ riêng mang nhan đề Sớ Di quan."
+      ],
+      "notes": "Giữ là đầu mối tìm kiếm, không tạo bản văn giả hoặc đồng nhất với Nghi Di Kim quan."
+    },
+    {
+      "id": "RIT-TAP-TIEU-CONG-VAN-001",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮攻文要集",
+      "tradition": "Văn thư nghi lễ; chưa phân loại hệ phái tổng thể",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Thư viện Quốc gia: mã số hóa nlvnpf-0448, mã kho R.1758, 71 trang.",
+        "Mục lục tóm tắt liệt kê sớ, điệp, hịch, trạng, trát, cáo, biểu, từ; có Nghênh sư sớ, Thánh tăng sớ, Khải phù sứ tổng trạng, Sám tạ Thành Hoàng điệp, Hoàng tuyền cáo."
+      ],
+      "notes": "Giữ chữ 雜醮攻文要集 theo metadata hiện có; không tự đổi 攻 thành 公 trước khi kiểm ảnh trang tên sách. Đây là bộ văn thư riêng, không nhập chung với Tạp Tiếu chư khoa."
+    },
+    {
+      "id": "RIT-TAP-TIEU-CONG-VAN-1040",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮公文要集",
+      "tradition": "Văn thư nghi lễ nhiều thể loại",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Thư viện Quốc gia, nlvnpf-1342, R.1040, bản khắc in, 73 trang.",
+        "Tóm tắt thư mục ghi 503 bài mẫu thuộc các thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ."
+      ],
+      "notes": "Phân biệt với R.1758 雜醮攻文要集 (71 trang). Không coi 503 bài là 503 sớ; phải đối chiếu hai trang tên sách và nội dung."
+    },
+    {
+      "id": "RIT-TAU-SO-CUNG-VAN-3233",
+      "title": "Tấu Sớ Cúng Văn",
+      "han_title": "奏疏供文",
+      "tradition": "Văn thư nghi lễ; có chữ Nôm",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Viện Nghiên cứu Hán Nôm, mục 3233: 1 bản viết, 180 trang, có mục lục.",
+        "Tóm tắt gồm tấu, sớ, văn cúng, kinh, hịch, sắc, biểu; cầu an, trừ ôn dịch, gọi oan hồn, cúng thần đất."
+      ],
+      "notes": "Hồ sơ thư mục xác nhận có bản viết; Viện chưa đưa bản scan lên web. Cần xin xem tại kho, không suy từ 180 trang thành số sớ."
+    },
+    {
+      "id": "RIT-TAM-GIAO-SO-VAN-HOP-LUC-1935",
+      "title": "Tam giáo sớ văn hợp lục",
+      "han_title": "三教疏文合錄",
+      "tradition": "Nho giáo · Phật giáo · Đạo giáo",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Ngọc Sơn từ, Hà Thành, 1935; q.thượng 48 ảnh, q.hạ 55 ảnh trên thư viện số Chunom.net.",
+        "Mô tả gồm các bài văn dùng trong nghi lễ, tiết lễ của ba truyền thống."
+      ],
+      "notes": "Không gộp các thể văn khác nhau thành sớ; phân loại theo từng văn bản và từng nghi lễ."
+    },
+    {
+      "id": "RIT-DANG-HOANG-TRUNG-VAN-SAO-952",
+      "title": "Đặng Hoàng Trung văn sao",
+      "han_title": "鄧黃中文抄",
+      "tradition": "Hán Nôm; tập văn nhiều thể loại",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "Viện Nghiên cứu Hán Nôm mục 952: 2 bản in, 1 bản viết, 1 mục lục; 266 bài chia 4 quyển.",
+        "Quyển 1 có thiếp, biển, điệp, sớ, văn tế."
+      ],
+      "notes": "266 là tổng số bài văn đa thể loại, không phải 266 sớ."
+    },
+    {
+      "id": "RIT-CONG-VAN-TAM-NANG-75",
+      "title": "Công văn tâm nang diệu ngữ",
+      "han_title": "攻文心囊妙語",
+      "tradition": "Văn sớ cúng Phật, gia tiên và tuần thất",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Việt Điển: q.02 R.1197, 33 trang; q.03 R.2027, 61 trang; metadata dẫn 75 bài sớ.",
+        "Ví dụ: Tiến tôn sư trai tuần cúng Phật sớ, Hạ nhật tiến tôn sư cúng Phật sớ, Húy nhật tiến phụ mẫu sớ, Phụ mẫu tiến nam tử các tiết sớ, Thê tiến phu nhất thất trai tuần sớ."
+      ],
+      "notes": "75 bài theo metadata cho q.02–03; không cộng với bản q.02 TN.057 ghi 33 bài nếu chưa collation."
+    },
+    {
+      "id": "RIT-CONG-VAN-TAM-NANG-Q2-33",
+      "title": "Công văn tâm nang diệu ngữ q2",
+      "han_title": "攻文心囊妙語",
+      "tradition": "Văn sớ cầu an, giải bệnh, quy y, nhập tự",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Việt Điển TN.057, q.02, 106 trang; metadata ghi 33 bài sớ; thiếu q.01 và q.03.",
+        "Bản q.02 được ghi là trùng bản với R.1197 tại Thư viện Quốc gia."
+      ],
+      "notes": "Đối chiếu trước khi cộng với 75 bài ở hồ sơ q.02–03."
+    },
+    {
+      "id": "RIT-CONG-VAN-SO-TNVNPF140",
+      "title": "Công văn sớ",
+      "han_title": "攻文疏",
+      "tradition": "Sớ và tấu cầu an, lễ đình, lễ thiên địa",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Việt Điển, tnvnpf-140, 105 trang bộ đếm/109 trang mô tả vật lý; thủ bản chữ Hán.",
+        "Metadata liệt kê Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ."
+      ],
+      "notes": "Chữ 攻 giữ nguyên theo metadata; cần xem trang tên sách để xác định nhan đề chuẩn."
+    },
+    {
+      "id": "RIT-CONG-VAN-DO-AM-176",
+      "title": "Công văn độ âm",
+      "han_title": "攻文度音",
+      "tradition": "Văn chầu, siêu độ, sớ cúng tiên linh",
+      "source_status": "VERIFIED_CATALOGUE",
+      "evidence": [
+        "VHb.169, Bình Dân Nguyễn Văn Khẩn soạn năm Nhâm Tuất; 1 bản viết, 176 trang, 1 mục lục, có chữ Nôm."
+      ],
+      "notes": "Metadata ghi các bài văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết."
+    },
+    {
+      "id": "RIT-CAC-KHOA-CUNG-THONG-DUNG",
+      "title": "Các khoa cúng thông dụng",
+      "han_title": "各科供通用",
+      "tradition": "Khoa cúng dân gian và Phật giáo theo thủ bản",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-092, 108 trang bộ đếm/110 trang mô tả vật lý; bản viết tay."
+      ],
+      "notes": "Có Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực."
+    },
+    {
+      "id": "RIT-CUNG-THANH-THANG-NGHIEM",
+      "title": "Cúng Thánh khoa",
+      "han_title": "供聖科",
+      "tradition": "Tín ngưỡng Đức Thánh Trần",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-139, 25 trang; thủ bản chữ Hán; lễ hội Đức Thánh Trần hàng năm."
+      ],
+      "notes": "Giữ riêng khỏi khoa cúng Phật."
+    },
+    {
+      "id": "RIT-CUNG-TON-SU-THANG-NGHIEM",
+      "title": "Cúng Tôn sư khoa",
+      "han_title": "供尊師科",
+      "tradition": "Cúng Tôn sư/gia tiên tại chùa",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "TN.119, 32 trang; thủ bản Chùa Thắng Nghiêm."
+      ],
+      "notes": "Metadata ghi cúng tôn sư (gia tiên) ngày sóc vọng; không mặc định đồng nhất mọi khoa cúng Tổ."
+    },
+    {
+      "id": "RIT-CHUC-THUC-142",
+      "title": "Chúc thực khoa",
+      "han_title": "祝食科",
+      "tradition": "Phật giáo",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-142, 15 trang; metadata nêu Quy sơn sớ."
+      ],
+      "notes": "Giữ tên Quy sơn sớ như mục lục nguồn."
+    },
+    {
+      "id": "RIT-TONG-THAN-118",
+      "title": "Tống thần khoa",
+      "han_title": "送神科",
+      "tradition": "Phật giáo nghi lễ theo bản chứng",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "tnvnpf-118, 93 trang; metadata dẫn Giải tống hung thần, Tam xa, Chúc thực, Quy sơn sớ."
+      ],
+      "notes": "Cần đối chiếu từng khoa trong bản."
+    },
+    {
+      "id": "RIT-TAO-DONG-TO-SU-037",
+      "title": "Tào Động chính tông lịch đại Tổ sư khoa",
+      "han_title": "漕洞正宗歷代祖師科",
+      "tradition": "Thiền phái Tào Động",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "evidence": [
+        "Chùa Phổ Nhân, 52 trang; thủ bản; metadata dẫn sắc phong các đời Tổ."
+      ],
+      "notes": "Một bản cúng Tổ cụ thể; không thay thế sách Uy nghi Thiền môn."
+    }
+  ]
+}

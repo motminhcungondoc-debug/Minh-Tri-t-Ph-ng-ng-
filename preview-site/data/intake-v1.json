@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0.0",
+  "questionnaire_id": "HUC-INTAKE-001",
+  "title": "Tìm hiểu bối cảnh ban đầu",
+  "status": "draft_for_local_prototype",
+  "principles": {
+    "adaptive": true,
+    "all_questions_optional": true,
+    "ask_sensitive_topics_only_with_opt_in": true,
+    "no_final_conclusion_at_intake": true
+  },
+  "stages": [
+    {
+      "id": "purpose",
+      "title": "Mục đích",
+      "questions": [
+        {
+          "id": "PUR-01",
+          "type": "multi_select",
+          "prompt": "Bạn muốn tìm hiểu điều gì ở giai đoạn này?",
+          "required": false,
+          "options": [
+            "Tính cách và cách ứng xử",
+            "Công việc và định hướng",
+            "Gia đình và các mối quan hệ",
+            "Sự ổn định trong cuộc sống",
+            "Tìm hiểu một hệ thống tri thức truyền thống",
+            "Phát triển bản thân"
+          ],
+          "next": "personality"
+        }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": "Tính cách và cách ứng xử",
+      "questions": [
+        {
+          "id": "PER-01",
+          "type": "single_select",
+          "prompt": "Khi cần đưa ra quyết định quan trọng, bạn thường làm gì trước?",
+          "required": false,
+          "options": [
+            "Phân tích thông tin rồi quyết định",
+            "Trao đổi với người tin cậy",
+            "Dựa nhiều vào kinh nghiệm và trực giác",
+            "Thường cần thời gian cân nhắc",
+            "Tùy hoàn cảnh"
+          ]
+        },
+        {
+          "id": "PER-02",
+          "type": "single_select",
+          "prompt": "Khi gặp áp lực, phản ứng nào thường giống bạn nhất?",
+          "required": false,
+          "options": [
+            "Tập trung xử lý ngay",
+            "Tạm lùi lại để bình tĩnh",
+            "Tìm người trao đổi",
+            "Dễ bị quá tải hoặc trì hoãn",
+            "Khác hoặc tùy tình huống"
+          ],
+          "follow_up_if": [
+            "Dễ bị quá tải hoặc trì hoãn"
+          ],
+          "follow_up": "PER-03"
+        },
+        {
+          "id": "PER-03",
+          "type": "free_text",
+          "prompt": "Điều gì thường giúp bạn lấy lại cân bằng khi áp lực?",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Công việc",
+      "questions": [
+        {
+          "id": "WRK-01",
+          "type": "single_select",
+          "prompt": "Tình trạng công việc hiện tại của bạn là gì?",
+          "required": false,
+          "options": [
+            "Làm công ăn lương",
+            "Tự kinh doanh/làm tự do",
+            "Đang học hoặc đào tạo",
+            "Đang tìm việc/chuyển việc",
+            "Tạm nghỉ",
+            "Khác",
+            "Không muốn trả lời"
+          ],
+          "follow_up_if": [
+            "Đang tìm việc/chuyển việc",
+            "Tạm nghỉ"
+          ],
+          "follow_up": "WRK-04"
+        },
+        {
+          "id": "WRK-02",
+          "type": "free_text",
+          "prompt": "Điều gì đang tạo áp lực hoặc khiến bạn chưa hài lòng nhất trong công việc?",
+          "required": false
+        },
+        {
+          "id": "WRK-03",
+          "type": "free_text",
+          "prompt": "Trong thời gian tới, bạn mong muốn thay đổi điều gì trong công việc?",
+          "required": false
+        },
+        {
+          "id": "WRK-04",
+          "type": "free_text",
+          "prompt": "Điều gì sẽ giúp bạn ổn định hoặc chuyển hướng công việc trong giai đoạn này?",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "stability",
+      "title": "Sự ổn định cuộc sống",
+      "questions": [
+        {
+          "id": "STB-01",
+          "type": "scale",
+          "prompt": "Nếu tự đánh giá, mức độ ổn định cuộc sống hiện tại của bạn ở mức nào?",
+          "required": false,
+          "min": 1,
+          "max": 5,
+          "labels": {
+            "1": "Rất thiếu ổn định",
+            "5": "Rất ổn định"
+          },
+          "follow_up_if": [
+            1,
+            2
+          ],
+          "follow_up": "STB-03"
+        },
+        {
+          "id": "STB-02",
+          "type": "free_text",
+          "prompt": "Yếu tố nào khiến bạn cảm thấy bất an hoặc cần được củng cố nhất?",
+          "required": false,
+          "sensitive": true,
+          "requires_opt_in": true
+        },
+        {
+          "id": "STB-03",
+          "type": "free_text",
+          "prompt": "Yếu tố nào đang ảnh hưởng nhiều nhất đến cảm giác ổn định của bạn?",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Gia đình và quan hệ",
+      "questions": [
+        {
+          "id": "FAM-01",
+          "type": "free_text",
+          "prompt": "Trong gia đình hoặc các mối quan hệ gần gũi, bạn đang đảm nhận trách nhiệm nào mà bạn muốn chia sẻ?",
+          "required": false,
+          "sensitive": true,
+          "requires_opt_in": true
+        },
+        {
+          "id": "FAM-02",
+          "type": "free_text",
+          "prompt": "Bạn mong muốn điều gì được cải thiện trong các mối quan hệ quan trọng?",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Xác nhận trước nhận định sơ bộ",
+      "questions": [
+        {
+          "id": "END-01",
+          "type": "single_select",
+          "prompt": "Bạn muốn hệ thống làm gì tiếp theo?",
+          "required": false,
+          "options": [
+            "Tóm tắt điều tôi vừa chia sẻ, chưa luận giải",
+            "Đưa ra vài nhận định sơ bộ và hỏi tiếp",
+            "Chỉ phân tích một lĩnh vực tôi chọn",
+            "Dừng tại đây"
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptive_rules": [
+    {
+      "when": "user_skips_sensitive_question",
+      "then": "do_not_repeat_or_infer"
+    },
+    {
+      "when": "answer_is_unclear",
+      "then": "ask_one_neutral_clarifying_question"
+    },
+    {
+      "when": "user_disagrees_with_preliminary_claim",
+      "then": "mark_claim_disputed_and_revise_context"
+    },
+    {
+      "when": "insufficient_context",
+      "then": "state_unknown_and_ask_before_interpreting"
+    },
+    {
+      "when": "intake_complete",
+      "then": "generate_stage_1_summary_not_final_report"
+    }
+  ],
+  "privacy": {
+    "store_only_after_consent": true,
+    "never_store_raw_fingerprint_images": true,
+    "never_store_real_profiles_in_repository": true
+  }
+}

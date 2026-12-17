@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "defaults": {
+    "meditation_sound": "off",
+    "sound_type": "soft_bell_synth",
+    "volume": 0.25,
+    "autoplay": false
+  },
+  "privacy": "Không phát âm thanh khi chưa có thao tác chủ động của người dùng; không gửi dữ liệu âm thanh ra máy chủ.",
+  "offline": "Tùy chọn được lưu trên thiết bị khi người dùng bật; dữ liệu cục bộ có thể bị xóa bởi trình duyệt."
+}

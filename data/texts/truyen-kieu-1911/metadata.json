@@ -1,0 +1,27 @@
+{
+  "id": "WORK-KIEU-1911-TVK",
+  "title": "Truyện Kiều — bản Trương Vĩnh Ký 1911",
+  "status": "metadata_seed_full_text_not_yet_imported",
+  "edition": {
+    "year": 1911,
+    "number": 3,
+    "place": "Sài Gòn",
+    "publisher": "F.-H. Schneider"
+  },
+  "creator": "Nguyễn Du",
+  "editor_transcriber": "Trương Vĩnh Ký",
+  "illustrator": "Nguyễn Hữu Nhiêu",
+  "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_(b%E1%BA%A3n_Tr%C6%B0%C6%A1ng_V%C4%A9nh_K%C3%BD_1911)",
+  "source_page_license": "CC-BY-SA-4.0 for Wikisource contributions; verify exact page revision and attribution",
+  "underlying_work_rights": "Wikisource marks underlying work and the 1911 transcription/translation as public domain; record this as source claim pending independent rights review",
+  "expected_verse_count": 3254,
+  "required_validation": [
+    "retain edition identity",
+    "verify all verse numbers against scan",
+    "record textual variants",
+    "keep original text separate from modern commentary",
+    "record source revision and access date"
+  ],
+  "access_date": "2026-12-10",
+  "text_imported": false
+}

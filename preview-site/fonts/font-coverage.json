@@ -1,0 +1,26 @@
+{
+  "source": "Hanazono Mincho (HanaMinA + HanaMinB)",
+  "license": "SIL Open Font License 1.1",
+  "characters": 17,
+  "covered_by_hanamina": 12,
+  "covered_by_hanaminb": 6,
+  "codepoints": [
+    "U+4EBA",
+    "U+4F5B",
+    "U+5730",
+    "U+5929",
+    "U+5C71",
+    "U+5FC3",
+    "U+660E",
+    "U+6C34",
+    "U+7384",
+    "U+7D93",
+    "U+9053",
+    "U+9EC3",
+    "U+2029B",
+    "U+204E8",
+    "U+215CB",
+    "U+215F6",
+    "U+25A9D"
+  ]
+}

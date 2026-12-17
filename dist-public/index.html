@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#203b30">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="description" content="Minh Triết Phương Đông — không gian chiêm nghiệm, nghiên cứu văn hóa và tư vấn ứng dụng tri thức Đông phương.">
+<title>Minh Triết Phương Đông</title>
+<style>
+:root{--ink:#27362e;--muted:#69746c;--paper:#f5f1e8;--panel:#fffdf8;--green:#203b30;--gold:#aa8955;--line:#ded7c9;--shadow:0 8px 24px rgba(32,59,48,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}.topbar{position:sticky;top:0;z-index:20;background:rgba(245,241,232,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topinner{max-width:1120px;margin:auto;min-height:64px;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font:700 12px Georgia,serif;letter-spacing:.16em;color:var(--green);white-space:nowrap}.nav{display:flex;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;text-decoration:none;font-size:13px;font-weight:700;padding:9px 12px;border-radius:999px}.nav a:hover,.nav a:focus-visible{background:#e9e4d8;outline:2px solid var(--gold);outline-offset:1px}
+.wrap{max-width:1120px;margin:auto;padding:18px 18px 42px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch;margin:12px 0 18px}.hero-main,.hero-side,.card,.section-head{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.hero-main{padding:clamp(20px,4vw,34px);background:linear-gradient(135deg,#fffdf8,#eee8d9)}.eyebrow{font-size:10px;letter-spacing:.18em;font-weight:800;color:var(--gold)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;color:var(--green);line-height:1.2;font-weight:500}h1{font-size:clamp(32px,5vw,54px);margin:10px 0}h2{font-size:25px;margin:0}h3{font-size:18px;margin:0 0 6px}.lead{max-width:650px;color:#59645b;margin:8px 0 16px}.hero-side{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:center}.quick{display:flex;align-items:center;gap:9px;min-height:66px;border:1px solid var(--line);border-radius:12px;padding:11px;text-decoration:none;font-weight:750;font-size:13px;background:#fff}.quick span{font-size:20px}.quick.primary{background:var(--green);color:#fff;border-color:var(--green)}.quick:hover,.card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(32,59,48,.11)}.quick,.card{transition:transform .16s ease,box-shadow .16s ease}
+.section{margin:18px 0}.section-head{display:flex;justify-content:space-between;align-items:end;padding:13px 16px;margin-bottom:10px}.section-head p{margin:0;color:var(--muted);font-size:12px}.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.card{padding:15px;text-decoration:none;min-height:112px;display:flex;flex-direction:column;justify-content:space-between}.card p{margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.45}.card .arrow{font-size:11px;color:var(--gold);font-weight:800;margin-top:9px}.card.feature{background:#e9e4d8}.card.wide{grid-column:span 2}.card .tag{font-size:10px;letter-spacing:.1em;color:var(--gold);font-weight:800;margin-bottom:6px}
+.foot{border-top:1px solid var(--line);margin-top:22px;padding:15px 4px;color:var(--muted);font-size:12px}
+.intake-modal{width:min(920px,96vw);height:min(88vh,900px);max-width:96vw;max-height:88vh;padding:0;border:0;border-radius:20px;background:var(--panel);color:var(--ink);box-shadow:0 24px 80px rgba(20,32,25,.25)}.intake-modal::backdrop{background:rgba(20,32,25,.52);backdrop-filter:blur(4px)}.intake-shell{height:100%;display:flex;flex-direction:column}.intake-head{height:52px;flex:0 0 52px;display:flex;align-items:center;justify-content:space-between;padding:8px 14px;border-bottom:1px solid var(--line)}.intake-close{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;min-height:40px;font-weight:700;color:var(--green)}.intake-modal iframe{width:100%;height:calc(100% - 52px);border:0;background:var(--paper);border-radius:0 0 20px 20px}
+.mobilebar{display:none}
+@media(max-width:760px){.intake-modal{position:fixed;inset:auto 0 0;width:100%;max-width:none;height:90vh;max-height:90vh;margin:auto 0 0;border-radius:20px 20px 0 0}.intake-modal iframe{border-radius:0}.topinner{min-height:54px;padding:8px 12px}.nav{max-width:64vw}.nav a{padding:8px 10px;font-size:12px}.wrap{padding:10px 12px 94px}.hero{grid-template-columns:1fr;gap:10px;margin:8px 0 12px}.hero-main{padding:20px}.hero-side{padding:10px;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.quick{min-height:68px;flex-direction:column;justify-content:center;text-align:center;gap:3px;padding:7px 3px;font-size:10px}.quick span{font-size:18px}.bento{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{min-height:100px;padding:12px}.card.wide{grid-column:span 2}.section-head{padding:11px 13px}.section-head p{display:none}.mobilebar{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;align-items:stretch;gap:4px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:7px 8px calc(7px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--line);backdrop-filter:blur(16px)}.mobilebar::-webkit-scrollbar{display:none}.mobilebar a{flex:0 0 72px;text-decoration:none;text-align:center;font-size:10px;font-weight:750;color:var(--green);padding:5px 2px;border-radius:9px;white-space:nowrap;touch-action:pan-x}.mobilebar span{display:block;font-size:18px;line-height:1.2;margin-bottom:2px}.foot{padding-bottom:12px}}
+@media(min-width:761px){.mobilebar{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Livestream 50-50 — stage-only presenter workspace */
+.mobilebar .live-nav-button{flex:0 0 82px;min-height:48px;padding:5px 3px;font-size:10px;border-radius:9px}
+.live-nav-button{border:1px solid var(--gold);background:var(--green);color:#fffdf8;border-radius:999px;padding:9px 13px;font:700 12px system-ui;white-space:nowrap;cursor:pointer}
+.live-nav-button:hover,.live-nav-button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.live-dialog{width:min(1180px,98vw);height:min(94vh,980px);max-width:98vw;max-height:94vh;padding:0;border:1px solid var(--line);border-radius:20px;background:var(--paper);color:var(--ink);box-shadow:0 24px 90px rgba(20,32,25,.35)}
+.live-dialog::backdrop{background:rgba(16,28,21,.76);backdrop-filter:blur(5px)}
+.live-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.live-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--panel)}
+.live-head strong{color:var(--green);font-size:13px;letter-spacing:.04em}
+.live-tools,.live-controls,.live-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.live-tools button,.live-tools select,.live-controls button,.live-links a{border:1px solid var(--line);border-radius:999px;background:#fffdf8;color:var(--green);padding:8px 11px;font:650 12px system-ui;text-decoration:none;cursor:pointer}
+.live-close{background:var(--green)!important;color:#fff!important}
+.live-content{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:12px;padding:12px;overflow:auto}
+.live-stage-wrap{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px}
+.live-stage{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;width:100%;max-height:68vh;min-height:300px;aspect-ratio:9/16;max-width:min(100%,390px);border:1px solid #cfc5b1;border-radius:18px;background:radial-gradient(circle at 50% 0%,#fffdf8,#e9e2d4);box-shadow:0 12px 36px rgba(32,59,48,.12)}
+.live-stage[data-orientation="landscape"]{aspect-ratio:16/9;max-width:100%;max-height:62vh}
+.live-stage-inner{position:relative;z-index:1;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:clamp(20px,4vw,48px);padding-bottom:calc(clamp(20px,4vw,48px) + 18px)}
+.live-slide-kicker{font-size:clamp(10px,1.3vw,13px);font-weight:800;letter-spacing:.16em;color:var(--gold)}
+.live-slide-title{font:500 clamp(25px,4vw,46px)/1.15 Georgia,serif;color:var(--green);margin:12px 0}
+.live-slide-copy{font-size:clamp(16px,2vw,23px);line-height:1.65;color:var(--ink);max-width:760px;margin:auto}
+.live-slide-foot{font-size:12px;color:var(--muted);margin-top:18px}
+.live-comment-zone{position:absolute;z-index:2;border:1px dashed rgba(170,137,85,.48);background:rgba(255,253,248,.24);display:flex;align-items:center;justify-content:center;color:rgba(75,85,75,.55);font-size:10px;letter-spacing:.12em;writing-mode:vertical-rl}
+.live-stage[data-safe="right"] .live-comment-zone{right:0;top:0;bottom:0;width:19%}
+.live-stage[data-safe="bottom"] .live-comment-zone{left:0;right:0;bottom:0;height:15%;writing-mode:horizontal-tb}
+.live-stage[data-safe="right"] .live-stage-inner{padding-right:23%}
+.live-stage[data-safe="bottom"] .live-stage-inner{padding-bottom:23%}
+.live-controls{justify-content:center}
+.live-countdown{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:800;font-size:13px;min-width:95px;text-align:center}
+.live-note{font-size:11px;color:var(--muted);text-align:center;max-width:720px}
+.live-links{justify-content:center;padding:10px 12px 14px;border-top:1px solid var(--line);background:var(--panel)}
+.live-links .live-soft{background:var(--green);color:white}
+@media(max-width:760px){.live-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border-radius:0}.live-head{align-items:flex-start;flex-direction:column}.live-content{grid-template-columns:1fr;padding:8px;gap:8px}.live-stage{max-height:54vh;min-height:260px}.live-stage[data-orientation="landscape"]{max-height:42vh}.live-links{padding-bottom:calc(12px + env(safe-area-inset-bottom))}.live-nav-button{font-size:11px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.live-dialog[open]{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topinner"><div class="brand">明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</div><nav class="nav" aria-label="Điều hướng chính"><a href="/all-in-one-offline.html#bud">Phật Số Học</a><a href="/all-in-one-offline.html#ich">Kinh Dịch · Gieo quẻ</a><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html">Tử Vi</a><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html">Bát Tự</a><a href="#essays">7 biên khảo</a><a href="/dat-dich-vu/" data-modal-open="intakeModal">Phiếu tiếp nhận</a><a href="/xuong-so/">Xưởng Soạn Sớ · V2</a><a href="/hieu-dao-tang-le/">Hiếu Đạo &amp; Tang Lễ</a><a href="/bang-gia.html">Bảng giá</a><button type="button" class="live-nav-button" data-live-open="home">Phòng Live 50-50</button></nav></div></header>
+<main class="wrap">
+<section class="hero" id="home">
+<div class="hero-main"><div class="eyebrow">TRI THỨC · CHIÊM NGHIỆM · ỨNG DỤNG</div><h1>Hiểu mình.<br>Hiểu thời thế.<br>Sống sáng suốt.</h1><p class="lead">Không gian tìm hiểu tư tưởng Á Đông và các phương pháp chiêm nghiệm về con người, thời thế, đời sống — bằng tiếng Việt rõ ràng, tôn trọng bối cảnh văn hóa và đối thoại với tri thức hiện đại.</p><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · ỨNG DỤNG TRÊN ĐIỆN THOẠI VÀ MÁY TÍNH</div></div>
+<div class="hero-side" id="tools" aria-label="Lối vào chức năng chính">
+<a class="quick primary" href="/dat-dich-vu/" data-modal-open="intakeModal"><span>✦</span>Phiếu tiếp nhận</a>
+<a class="quick" href="/all-in-one-offline.html#ich"><span>☯</span>Gieo quẻ</a>
+<a class="quick" href="/xuong-so/"><span>文</span>Xưởng Soạn Sớ · V2</a>
+<a class="quick" href="/bang-gia.html"><span>◇</span>Bảng giá · 199.000đ</a>
+<a class="quick" href="/all-in-one-offline.html"><span>▦</span>All-in-One</a>
+<a class="quick" href="https://zalo.me/0988559920" target="_blank" rel="noopener noreferrer"><span>↗</span>Zalo tư vấn 0đ</a>
+</div></section>
+<section class="section" id="essays"><div class="section-head"><div><div class="eyebrow">THƯ VIỆN MINH TRIẾT</div><h2>Bảy chuyên khảo dẫn nhập</h2></div><p>Chạm để đọc từng lĩnh vực</p></div><div class="bento">
+<a class="card" href="/bien-khao/bat-tu-tu-tru-dan-nhap.html"><div><div class="tag">MỆNH HỌC</div><h3>Bát Tự – Tứ Trụ</h3><p>Can Chi, tiết khí, lịch pháp và quy tắc lập trụ.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card" href="/bien-khao/tu-vi-dau-so-dan-nhap.html"><div><div class="tag">MỆNH HỌC</div><h3>Tử Vi Đẩu Số</h3><p>Lịch sử văn bản, cung vị, sao và trường phái.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card" href="/bien-khao/phat-so-hoc-dan-nhap.html"><div><div class="tag">TỰ QUÁN</div><h3>Phật Số Học</h3><p>Pháp số, biểu tượng văn hóa và phương pháp tự quán.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card" href="/bien-khao/kinh-dich-ung-dung-dan-nhap.html"><div><div class="tag">DỊCH HỌC</div><h3>Kinh Dịch Ứng Dụng</h3><p>Chu Dịch, Thập Dực, cấu trúc quẻ hào và biến dịch.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card" href="/bien-khao/phong-thuy-dan-nhap.html"><div><div class="tag">KHÔNG GIAN</div><h3>Phong Thủy</h3><p>Trường phái truyền thống và môi trường sống.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card" href="/bien-khao/than-so-hoc-pythagoras-dan-nhap.html"><div><div class="tag">SỐ HỌC</div><h3>Thần Số Học Pythagoras</h3><p>Phép quy đổi và giới hạn của diễn giải tính cách.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card wide" href="/bien-khao/sinh-trac-van-tay-dan-nhap.html"><div><div class="tag">SINH TRẮC</div><h3>Sinh Trắc Vân Tay</h3><p>Nhận dạng pháp y, quyền riêng tư và giới hạn suy luận năng lực.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
+<a class="card" href="/hieu-dao-tang-le/"><div><div class="tag">HIẾU ĐẠO · HẢI PHÒNG</div><h3>Hiếu Đạo &amp; Nghi Lễ Tang Chế Văn Minh</h3><p>Cẩm nang nếp sống văn minh, checklist 24 giờ đầu, tuần tiết và trợ lý đồng hành cùng tang quyến.</p></div><div class="arrow">MỞ CẨM NANG →</div></a>
+<a class="card wide" href="/all-in-one-offline.html"><div><div class="tag">CÔNG CỤ THỰC HÀNH</div><h3>Phiếu Thấu Hiểu · All-in-One</h3><p>Thần Số Học, Phật Số Học tự quán và công cụ lập quẻ Kinh Dịch.</p></div><div class="arrow">MỞ ỨNG DỤNG →</div></a>
+</div></section>
+<section class="section"><div class="section-head"><div><div class="eyebrow">TÌM HIỂU VÀ THỰC HÀNH</div><h2>Ba không gian tri thức</h2></div></div><div class="bento">
+<article class="card"><div><h3>Mệnh Lý &amp; Thấu Hiểu Bản Thân</h3><p>Phật Số Học, Tử Vi, Bát Tự và Phong Thủy — trình bày riêng biệt, có giới hạn và quy ước rõ ràng.</p></div></article>
+<article class="card"><div><h3>Kinh Dịch &amp; Biến Dịch Học</h3><p>Chiêm nghiệm sự biến đổi, hoàn cảnh và lựa chọn; không thay thế quyết định của mỗi người.</p></div></article>
+<article class="card"><div><h3>Quẻ Quan Âm</h3><p>Không gian tĩnh tâm và chiêm nghiệm dân gian, lấy bình an, thiện lành và tự xét mình làm trọng.</p></div></article>
+</div></section>
+<section class="section" id="markets"><div class="section-head"><div><div class="eyebrow">ỨNG DỤNG MỞ RỘNG</div><h2>Ba thị trường ứng dụng mới</h2></div><p>Giải pháp theo phạm vi công việc và bằng chứng thực tế</p></div><div class="bento">
+<article class="card"><div><div class="tag">DOANH NGHIỆP</div><h3>Minh Triết Quản Trị &amp; Nhân Sự</h3><p>Phỏng vấn hành vi, làm rõ vai trò, điểm mạnh qua bằng chứng công việc, điểm nghẽn phối hợp và thực hành cải thiện đội nhóm. Không dùng huyền học hoặc vân tay để tuyển chọn, chẩn đoán hay xếp hạng nhân sự.</p><p><b>Phạm vi báo giá tham khảo: 5–20 triệu đồng.</b></p></div></article>
+<article class="card"><div><div class="tag">GIA ĐÌNH · CỘNG ĐỒNG</div><h3>Chuẩn Hóa Nghi Lễ &amp; Gia Phả Số</h3><p>Biên tập văn tưởng niệm, chuẩn hóa hồ sơ nghi lễ, phiên âm – dịch nghĩa Hán Nôm và tổ chức dữ liệu gia phả theo tư liệu được gia đình cung cấp.</p><p><b>Báo giá theo tư liệu, quyền sử dụng và khối lượng.</b></p></div></article>
+<article class="card"><div><div class="tag">VIỆT KIỀU · QUỐC TẾ</div><h3>Cố Vấn Văn Hóa &amp; Tâm Thức Song Ngữ</h3><p>Diễn giải Việt – Anh, giải thích bối cảnh văn hóa và phân biệt niềm tin truyền thống với bằng chứng hiện đại cho cộng đồng Việt kiều và khách hàng quốc tế.</p><p><b>Phạm vi báo giá tham khảo: 50–200 USD/bản.</b></p></div></article>
+</div></section>
+<section class="section" id="b2b-license"><div class="section-head"><div><div class="eyebrow">BẢN QUYỀN PHẦN MỀM B2B</div><h2>Ba cấp độ cấp phép</h2></div><p>Quyền sử dụng theo hợp đồng và danh mục tư liệu được cấp</p></div><div class="bento">
+<article class="card"><div><div class="tag">TIER 1</div><h3>Thực hành lẻ</h3><p>Tra cứu bảy bộ môn, sử dụng cá nhân và các công cụ tương tác đã được nghiệm thu.</p><p><b>3.000.000đ · Trọn đời</b></p></div></article>
+<article class="card"><div><div class="tag">TIER 2</div><h3>Chuyên gia nghiên cứu</h3><p>Xuất báo cáo PDF theo điều khoản cấp phép; quyền truy cập kho khảo cứu chỉ gồm tài liệu có quyền phân phối.</p><p><b>12.000.000–15.000.000đ/năm</b></p></div></article>
+<article class="card"><div><div class="tag">TIER 3 · WHITE-LABEL</div><h3>Đối tác thương hiệu riêng</h3><p>Nhập tên thương hiệu và số liên hệ riêng để in ở đầu phiếu PDF; quyền phân phối lại bản Tier 1 chỉ theo hợp đồng.</p><p><b>20.000.000đ · Trọn đời</b></p></div></article>
+</div><p class="lead">Private Key chỉ do chủ sở hữu giữ ngoại tuyến; không đưa vào GitHub, website hoặc phần mềm phát cho khách. Giá và quyền lợi cần được xác nhận trong hợp đồng trước khi bán.</p></section>
+<footer class="foot"><strong>Tác giả / Chủ biên Khảo cứu &amp; Học thuật:</strong> Viễn Phương · Hiệu: Hàn Viễn<br><strong>Bút danh Văn học &amp; Triết luận Tâm thức:</strong> Lâm Mộc Lan<br>© 2026 Minh Triết Phương Đông. Nội dung mang tính văn hóa, giáo dục và chiêm nghiệm; không phải chẩn đoán y khoa, tư vấn pháp lý, khuyến nghị tài chính hay lời bảo đảm về tương lai.</footer>
+</main>
+<dialog id="intakeModal" class="intake-modal" aria-labelledby="intakeTitle"><div class="intake-shell"><div class="intake-head"><strong id="intakeTitle">Phiếu tiếp nhận dịch vụ</strong><button type="button" class="intake-close" data-modal-close>Đóng ×</button></div><iframe src="/dat-dich-vu/" title="Phiếu tiếp nhận Minh Triết Phương Đông" loading="lazy"></iframe></div></dialog>
+<nav class="mobilebar" aria-label="Điều hướng nhanh"><a href="/dat-dich-vu/" data-modal-open="intakeModal"><span>✦</span>Phiếu</a><a href="/all-in-one-offline.html#bud"><span>◉</span>Phật Số</a><a href="/all-in-one-offline.html#ich"><span>☯</span>Gieo quẻ</a><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html"><span>✧</span>Tử Vi</a><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html"><span>☷</span>Bát Tự</a><a href="#essays"><span>▦</span>7 bài</a><a href="/xuong-so/"><span>文</span>Soạn Sớ · V2</a><a href="/hieu-dao-tang-le/"><span>✿</span>Tang lễ</a><a href="/bang-gia.html"><span>◇</span>Giá</a><button type="button" class="live-nav-button" data-live-open="home">Live 50-50</button></nav>
+<script>
+const intakeModal=document.getElementById("intakeModal");
+document.querySelectorAll('[data-modal-open="intakeModal"]').forEach(link=>link.addEventListener("click",event=>{event.preventDefault();if(intakeModal&&!intakeModal.open)intakeModal.showModal()}));
+document.querySelectorAll("[data-modal-close]").forEach(button=>button.addEventListener("click",()=>intakeModal?.close()));
+intakeModal?.addEventListener("click",event=>{if(event.target===intakeModal)intakeModal.close()});
+const intakeFrame=intakeModal?.querySelector("iframe");
+window.addEventListener("message",event=>{
+ if(event.origin!==window.location.origin||event.source!==intakeFrame?.contentWindow)return;
+ if(event.data?.type==="MTPD_CLOSE_INTAKE")intakeModal?.close();
+});
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}</script>
+
+<dialog id="liveRoomDialog" class="live-dialog" aria-labelledby="liveRoomTitle">
+ <div class="live-shell">
+  <header class="live-head"><strong id="liveRoomTitle">明哲 · PHÒNG LIVE 50-50</strong><div class="live-tools"><label class="hint" for="homeLiveOrientation">Khung hình</label><select id="homeLiveOrientation"><option value="portrait">Dọc 9:16</option><option value="landscape">Ngang 16:9</option></select><label class="hint" for="homeLiveSafe">Vùng bình luận</label><select id="homeLiveSafe"><option value="bottom">Chừa phía dưới</option><option value="right">Chừa bên phải</option></select><button type="button" class="live-close" id="homeLiveClose">Đóng ×</button></div></header>
+  <div class="live-content" style="grid-template-columns:1fr">
+   <section class="live-stage-wrap" aria-label="Vùng trình chiếu dành cho khán giả">
+    <div class="live-stage" id="homeLiveStage" data-orientation="portrait" data-safe="bottom"><div class="live-stage-inner" id="homeLiveSlide" aria-live="polite"></div><div class="live-comment-zone" aria-hidden="true">VÙNG BÌNH LUẬN</div></div>
+    <div class="live-controls"><button type="button" id="homeLivePrev">← Trước</button><button type="button" id="homeLivePause">Tạm dừng</button><button type="button" id="homeLiveNext">Tiếp →</button><span class="live-countdown" id="homeLiveCountdown">60 giây</span></div>
+    <p class="live-note">Chỉ chia sẻ vùng sân khấu với phần mềm livestream; cậu vẫn trực tiếp dẫn bằng giọng nói thật. Vùng nét đứt là khoảng trống dự phòng cho bình luận/nút nền tảng.</p>
+   </section>
+  </div>
+  <footer class="live-links"><a href="/dat-dich-vu/" data-modal-open="intakeModal">Phiếu tiếp nhận 0đ</a><a href="/xuong-so/">Xưởng Soạn Sớ · V2 PDF</a><a class="live-soft" href="https://zalo.me/0988559920" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn</a></footer>
+ </div>
+</dialog>
+<script>
+(()=>{
+ const dlg=document.getElementById("liveRoomDialog");if(!dlg)return;
+ const slides=[
+  {k:"KINH DỊCH · TỰ QUÁN",t:"Quẻ Kinh Dịch hôm nay",c:"Trước khi quyết định, hãy tách điều mình biết chắc khỏi điều mình đang phỏng đoán. Một bước nhỏ có thể kiểm chứng thường hữu ích hơn một kết luận vội vàng.",f:"Gợi ý chiêm nghiệm văn hóa · không phải lời tiên đoán."},
+  {k:"ĐỒNG HÀNH 5 TRỤC",t:"Góc nhìn giải tỏa Stress",c:"Dừng lại một nhịp. Gọi tên một điều đang gây áp lực, một nguồn lực mình đang có và một việc nhỏ có thể làm trong hôm nay.",f:"Khung tự phản tư · không phải đánh giá hay chẩn đoán tâm lý."},
+  {k:"HIẾU ĐẠO · HẢI PHÒNG",t:"Hiếu đạo & Văn hóa Hải Phòng",c:"Khi gia đình có việc, hãy chia nhỏ trách nhiệm: một người điều phối, một người lo giấy tờ, một người kết nối thân nhân. Tôn trọng nguyện vọng và hoàn cảnh của tang quyến.",f:"Tham khảo văn hóa và thực hành văn minh; mỗi gia đình có lựa chọn riêng."}
+ ];
+ let index=0,remaining=60,timer=null,paused=false;
+ const stage=document.getElementById("homeLiveStage"),slide=document.getElementById("homeLiveSlide"),count=document.getElementById("homeLiveCountdown"),pause=document.getElementById("homeLivePause");
+ function draw(){const s=slides[index];slide.innerHTML='<div><div class="live-slide-kicker">'+s.k+'</div><h2 class="live-slide-title">'+s.t+'</h2><p class="live-slide-copy">'+s.c+'</p><div class="live-slide-foot">'+s.f+'</div></div>';}
+ function reset(){remaining=60;count.textContent=remaining+" giây";}
+ function next(){index=(index+1)%slides.length;draw();reset();}
+ function tick(){if(paused)return;remaining--;if(remaining<=0){next();return;}count.textContent=remaining+" giây";}
+ function start(){if(timer)clearInterval(timer);timer=setInterval(tick,1000);}
+ function open(){dlg.showModal();draw();reset();paused=false;pause.textContent="Tạm dừng";start();}
+ function close(){dlg.close();if(timer){clearInterval(timer);timer=null;}}
+ document.querySelectorAll('[data-live-open="home"]').forEach(b=>b.addEventListener("click",open));
+ document.getElementById("homeLiveClose").addEventListener("click",close);
+ document.getElementById("homeLiveNext").addEventListener("click",next);
+ document.getElementById("homeLivePrev").addEventListener("click",()=>{index=(index+slides.length-1)%slides.length;draw();reset();});
+ pause.addEventListener("click",()=>{paused=!paused;pause.textContent=paused?"Tiếp tục":"Tạm dừng";});
+ document.getElementById("homeLiveOrientation").addEventListener("change",e=>stage.dataset.orientation=e.target.value);
+ document.getElementById("homeLiveSafe").addEventListener("change",e=>stage.dataset.safe=e.target.value);
+ dlg.addEventListener("click",e=>{if(e.target===dlg)close();});
+ dlg.addEventListener("close",()=>{if(timer){clearInterval(timer);timer=null;}});
+})();
+</script></body></html>

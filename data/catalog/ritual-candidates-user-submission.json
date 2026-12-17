@@ -1,0 +1,30 @@
+{
+  "schema_version":"1.0.0",
+  "record_type":"candidate_index_from_owner_submission",
+  "status":"unverified_outline_not_ritual_text",
+  "warning":"Danh sách là khung phân loại do chủ dự án cung cấp, không phải mục lục đã đối chiếu đầy đủ với bản gốc. Tên gọi, thứ tự, chức năng và nghi trình có thể khác theo truyền bản, vùng miền, chùa, hệ phái hoặc người hành trì.",
+  "collections":[
+    {"id":"CAND-THUY-LUC","title":"Thủy Lục Chư Khoa","han_title":"水陸諸科","tradition":"Phật giáo nghi lễ; phải ghi rõ truyền bản","groups":[
+      {"name":"Khai đàn và thỉnh mời","items":["Nghinh sư duyệt định khoa","Phát tấu nghi","Thỉnh Phật khoa","Thỉnh Mục Liên khoa","Thỉnh Địa Tạng khoa","Thỉnh Thánh khoa","Thụ phướn khoa"]},
+      {"name":"Độ linh và phá ngục","items":["Tiếp linh khoa","Triệu linh khoa","Phá ngục khoa","Giải uế khoa","Giải kết khoa","Mộc dục khoa"]},
+      {"name":"Cúng dường và thí thực","items":["Thập cúng khoa","Chúc thực khoa","Mông Sơn thí thực khoa","Du Già thí thực khoa","Thăng bảo đài khoa","Tịnh trù khoa"]},
+      {"name":"Hoàn mãn","items":["Tạ quá khoa","Mãn tán tạ khóa nghi","Tiễn linh khoa"]}
+    ]},
+    {"id":"CAND-TAP-TIEU","title":"Tạp Tiếu Chư Khoa","han_title":"雜醮諸科","tradition":"Nghi lễ hỗn hợp theo truyền bản; cần phân loại từng khoa","groups":[
+      {"name":"Thiên đình và tinh tú","items":["Thỉnh Phật giản khoa","Lễ Thiên đế giáng sinh khoa","Lễ Thiên thì khoa","Kỳ thiên khoa","Nhương tinh khoa","Nam Tào Bắc Đẩu khoa","Dự cáo nghi khoa"]},
+      {"name":"Bản cảnh và gia tiên","items":["Đương niên đương cảnh khoa","Nghênh triệu Thành hoàng khoa","Sám tạ Thành hoàng khoa","Lễ sám Tiên sư khoa","Lễ sám Thổ công khoa","Tạ phần mộ khoa","Đền hoàn long mạch khoa"]},
+      {"name":"Cầu an, giải hạn và bản mệnh","items":["Lễ giải vô thường khoa","Thỉnh Phật Quan Âm cứu bệnh khoa","Di cung hoán số khoa","An bản mệnh khoa","Lễ Tam phủ thục mệnh / đối khám khoa","Trả nợ Tào Quan khoa","Lễ giải oan thưởng mệnh","Lễ bảo đồng bảo thai khoa","Thỉnh Phật trừ ôn nghi"]},
+      {"name":"Tứ phủ và Trần triều","items":["Cúng Tứ phủ tiến căn trình đồng khoa","Cúng Thánh Mẫu khoa","Cúng Trần Triều khoa","Cúng Sơn Trang khoa","Khao luyện Sơn Trang Ngũ Hổ"]}
+    ]},
+    {"id":"CAND-THIEN-MON-TANG","title":"Thiền môn nhật khóa và tang chế","tradition":"Phật giáo Việt Nam; tùy chùa/hệ phái","groups":[
+      {"name":"Nhật khóa","items":["Công phu khuya","Lăng Nghiêm","Thập Chú","Công phu chiều","Di Đà","Mông Sơn","Cúng Ngọ","Quá đường","Sám hối Hồng Danh"]},
+      {"name":"Tang chế","items":["Nhập quan","Thành phục","Triệu linh","Chúc thực","Cúng thất thất 49 ngày","Bách nhật 100 ngày","Tiểu tường","Đại tường","Nghi thức liên quan trùng tang"]}
+    ]}
+  ],
+  "verification_plan":[
+    "Tách từng mục thành record riêng; không coi nhóm phân loại hiện tại là một trình tự hành lễ chuẩn.",
+    "Đối chiếu bản Xuân Lôi, Liễu Chàng, Yên Viên của Tạp Tiếu; lưu số quyển, số trang, nguyên văn và dị bản.",
+    "Đối chiếu Thủy Lục với từng bản Hán Nôm cụ thể; không mặc định danh sách khoa trong bản này xuất hiện trong bản khác.",
+    "Chỉ nhập văn sớ/nghi trình toàn văn khi xác định nguồn và quyền sử dụng."
+  ]
+}

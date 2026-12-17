@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhtriet.local/schemas/knowledge-source.schema.json",
+  "title": "Knowledge Source Register Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "type",
+    "url",
+    "access_status",
+    "rights_status",
+    "verification_status",
+    "last_checked"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_or_organization": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "editor_translator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publication_year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "edition": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "isbn_doi_or_catalogue_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "empirical_research",
+        "professional_standard",
+        "primary_text",
+        "scholarly_secondary",
+        "historical_cultural",
+        "technical_reference",
+        "rights_policy",
+        "catalogue",
+        "other"
+      ]
+    },
+    "language": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "citation_locator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "use": {
+      "type": "string"
+    },
+    "access_status": {
+      "type": "string"
+    },
+    "rights_status": {
+      "enum": [
+        "not_reviewed",
+        "public_domain_verified",
+        "open_license_verified",
+        "permission_required",
+        "noncommercial_only",
+        "link_only",
+        "restricted",
+        "unknown"
+      ]
+    },
+    "rights_note": {
+      "type": "string"
+    },
+    "verification_status": {
+      "enum": [
+        "unverified",
+        "metadata_checked",
+        "content_checked",
+        "independently_verified",
+        "blocked"
+      ]
+    },
+    "last_checked": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "conflicts_and_limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

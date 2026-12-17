@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.1.0",
+  "status": "collection_map_not_full_text",
+  "collections": [
+    {
+      "id": "TEXT-CLASSICAL-HAN",
+      "name": "Văn bản Hán văn cổ",
+      "description": "Kinh, luận, sách, văn bia, thư từ, văn bản hành chính và văn bản cổ theo ấn bản.",
+      "required_metadata": ["work_id", "title", "author_or_compiler", "date", "edition_id", "repository", "shelfmark", "page_folio", "language_script", "source_url", "rights_status"],
+      "workflow": "scan -> transcription -> collation -> reading -> translation -> commentary -> review"
+    },
+    {
+      "id": "TEXT-RITUAL-LITURGY",
+      "name": "Khoa nghi, hoa cúng và sớ sách",
+      "description": "Khoa nghi Phật giáo/Đạo giáo và các truyền thống địa phương; phân loại rõ hệ phái, thời kỳ và vùng miền.",
+      "required_metadata": ["ritual_id", "tradition", "region", "text_witnesses", "earliest_attestation", "ritual_context", "lineage_claims", "evidence_level", "variants", "rights_status"],
+      "workflow": "identify -> source genealogy -> historical context -> ritual sequence -> variant collation -> scholarly review"
+    },
+    {
+      "id": "TEXT-BUDDHIST-HISTORY",
+      "name": "Lịch sử Phật giáo",
+      "description": "Lịch sử Phật giáo Ấn Độ, Trung Hoa, Việt Nam và các tuyến truyền bá; tách nguồn sơ cấp và nghiên cứu hiện đại.",
+      "required_metadata": ["period_id", "region", "date_range", "events", "institutions", "schools", "primary_sources", "secondary_research", "uncertainties"],
+      "workflow": "timeline -> source review -> historiography -> regional comparison -> editor review"
+    },
+    {
+      "id": "TEXT-CHRISTIAN-CATHOLIC",
+      "name": "Lịch sử và văn bản Kitô giáo/Công giáo",
+      "description": "Nhánh riêng, triển khai sau khi có cố vấn chuyên môn; không nhập chung hệ nghi lễ Phật giáo.",
+      "required_metadata": ["tradition", "denomination", "region", "period", "source_text", "translation", "liturgical_context", "reviewer", "rights_status"],
+      "workflow": "consult community experts -> source selection -> translation -> doctrinal/editorial review -> publish"
+    },
+    {
+      "id": "TEXT-EASY-READING",
+      "name": "Sách dịch đọc nhẹ nhàng",
+      "description": "Thư từ, đoản văn, tản văn, sách triết lý đời sống và tuyển tập như nhóm tác phẩm kiểu “99 bức thư”.",
+      "required_metadata": ["work_id", "title", "author", "original_language", "translator", "edition", "genre", "reading_level", "translation_type", "rights_status"],
+      "workflow": "rights check -> bibliographic record -> translation -> light annotation -> copyedit"
+    }
+  ],
+  "rights_status_values": [
+    "public_domain_verified",
+    "open_license",
+    "permission_granted",
+    "metadata_link_only",
+    "restricted_noncommercial",
+    "unknown_do_not_import"
+  ],
+  "translation_types": ["full_translation", "permitted_excerpt", "summary", "interpretive_adaptation"],
+  "editorial_rules": [
+    "Không gộp bản dịch toàn văn với bản tóm lược hoặc diễn giải.",
+    "Không tải toàn văn nếu chưa xác định quyền.",
+    "Mọi tuyên bố về nguồn gốc nghi lễ/tông phái phải gắn mức độ chứng cứ.",
+    "Nhánh Thiên Chúa giáo/Công giáo có người phản biện chuyên môn riêng."
+  ]
+}

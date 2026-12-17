@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhtriet.local/schemas/interpretation-claim.schema.json",
+  "title": "Interpretation Claim and Evidence Ledger",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claim_id",
+    "claim_type",
+    "statement",
+    "method_ref",
+    "limitations",
+    "status"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "claim_type": {
+      "enum": [
+        "user_report",
+        "deterministic_result",
+        "research_evidence",
+        "traditional_interpretation",
+        "project_hypothesis",
+        "reflective_prompt"
+      ]
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method_ref": {
+      "type": "object",
+      "required": [
+        "domain_id",
+        "method_id",
+        "method_version"
+      ],
+      "properties": {
+        "domain_id": {
+          "type": "string"
+        },
+        "method_id": {
+          "type": "string"
+        },
+        "method_version": {
+          "type": "string"
+        }
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "calculation_trace": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Reproducibility metadata only; never include private input values."
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence_label": {
+      "enum": [
+        "not_assessed",
+        "low",
+        "moderate",
+        "high_for_calculation_only"
+      ],
+      "description": "Deprecated compatibility field. Do not use as a unified confidence score; prefer uncertainty_profile."
+    },
+    "user_feedback": {
+      "enum": [
+        "not_asked",
+        "agrees",
+        "partly_agrees",
+        "disagrees",
+        "unclear",
+        "skipped"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "preliminary",
+        "under_review",
+        "accepted_as_user_reflection",
+        "disputed",
+        "withdrawn"
+      ]
+    },
+    "next_question_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "uncertainty_profile": {
+      "type": "object",
+      "description": "Keep distinct dimensions; never infer interpretive certainty from computational correctness.",
+      "properties": {
+        "computational_reproducibility": {
+          "enum": [
+            "not_applicable",
+            "not_tested",
+            "partial",
+            "verified"
+          ]
+        },
+        "source_quality": {
+          "enum": [
+            "unknown",
+            "low",
+            "moderate",
+            "high"
+          ]
+        },
+        "empirical_support": {
+          "enum": [
+            "not_applicable",
+            "none_established",
+            "limited",
+            "moderate",
+            "strong"
+          ]
+        },
+        "interpretation_scope": {
+          "enum": [
+            "none",
+            "descriptive_only",
+            "traditional_reflection",
+            "limited_personal_reflection"
+          ]
+        },
+        "context_completeness": {
+          "enum": [
+            "not_assessed",
+            "incomplete",
+            "adequate_for_scope"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

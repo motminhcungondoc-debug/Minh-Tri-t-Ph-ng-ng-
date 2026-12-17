@@ -1,0 +1,43 @@
+{
+  "schema_version":"1.0.0",
+  "record_type":"third_party_public_catalogue_research",
+  "source_name":"Trung tâm Khoa học Tín ngưỡng Việt Lạc",
+  "source_domain":"vietlac.net",
+  "research_checked":"2026-12-10",
+  "usage_notice":"Chỉ lưu tên sản phẩm, danh mục, giá công khai tại thời điểm tra cứu và liên kết nguồn để nghiên cứu/đối chiếu. Không sao chép phần mềm, mã nguồn, cơ sở dữ liệu trả phí, mẫu sớ, nội dung sách, hình ảnh sản phẩm hoặc tài liệu có bản quyền khi chưa có giấy phép.",
+  "categories":[
+    {"name":"Phần mềm","source_url":"https://vietlac.net/phan-mem","items":[
+      {"name":"Phần mềm soạn khoa cúng phiên dịch tự động Việt Lạc","listed_price_vnd":200000,"source_url":"https://vietlac.net/phan-mem-soan-khoa-cung-phien-dich-tu-dong-viet-lac-1","public_description":"Trang bán hàng giới thiệu tự động phiên âm chữ Nho, bố cục khoa chữ Nho/song ngữ và tạo sẵn 100 trang khoa cúng.","research_note":"Mô tả nhà bán hàng; không phải đánh giá độc lập. Không sao chép phần mềm hoặc 100 trang nội dung."},
+      {"name":"Phần mềm viết sớ Việt Lạc 247","listed_price_vnd":1800000,"source_url":"https://vietlac.net/phan-mem","research_note":"Tên và giá hiển thị trong danh mục phần mềm tại thời điểm tra cứu."},
+      {"name":"Phần mềm in bài vị và cốt bát hương Việt Lạc","listed_price_vnd":500000,"source_url":"https://vietlac.net/phan-mem"},
+      {"name":"Phần mềm in biểu mẫu Phật giáo Việt Lạc","listed_price_vnd":500000,"source_url":"https://vietlac.net/phan-mem","research_note":"Danh mục hiển thị giá khuyến mại 500.000đ và giá gốc 1.000.000đ tại thời điểm tra cứu."},
+      {"name":"Bộ gõ Việt Hán Nôm","listed_price_vnd":300000,"source_url":"https://vietlac.net/phan-mem"},
+      {"name":"Bộ gõ Hán Nôm Vietlackey","listed_price_vnd":500000,"source_url":"https://vietlac.net/phan-mem"},
+      {"name":"Phần mềm viết sớ tự động Việt Lạc phiên bản đặc biệt","listed_price_vnd":4000000,"source_url":"https://vietlac.net/phan-mem"},
+      {"name":"Phần mềm Việt Lạc Sớ 4.0 + NQS vĩnh viễn + trải nghiệm 4.0 (1 năm)","listed_price_vnd":2000000,"source_url":"https://vietlac.net/phan-mem"}
+    ]},
+    {"name":"Sớ, giấy, vỏ sớ, hòm sớ","source_url":"https://vietlac.net/giay","items":[
+      {"name":"Bộ Sớ 9 lá Văn Khấn Quốc Ngữ Soạn Sẵn Cho Tư Gia Đinh Mùi 2027","listed_price_vnd":30000,"source_url":"https://vietlac.net/bo-so-van-khan-quoc-ngu-dinh-mui-2027"},
+      {"name":"Bộ Sớ 15 lá Văn Khấn Quốc Ngữ Soạn Sẵn Cho Tư Gia Đinh Mùi 2027","listed_price_vnd":50000,"source_url":"https://vietlac.net/bo-san-pham-danh-cho-dip-le-tet"},
+      {"name":"Giấy in sớ và vỏ sớ nhiều quy cách","listed_price_vnd":null,"source_url":"https://vietlac.net/giay","research_note":"Nhiều mã và quy cách; giá phải lấy từ trang sản phẩm cụ thể, không gom thành một giá."},
+      {"name":"Hòm sớ","listed_price_vnd":null,"source_url":"https://vietlac.net/giay","research_note":"Nhiều mẫu và màu; cần lập record riêng cho từng mã nếu nghiên cứu sâu."}
+    ]},
+    {"name":"Đàn kết và vật phẩm nghi lễ","source_url":"https://vietlac.net/dan-ket","items":[
+      {"name":"Bộ đàn kết không gồm sớ","listed_price_vnd":300000,"source_url":"https://vietlac.net/bo-dan-ket-viet-lac-bo-so-dan-ket","research_note":"Trang mô tả các thành phần vật phẩm đàn kết; không dùng mô tả này để tự tạo một nghi thức đầy đủ."},
+      {"name":"Bộ sớ đàn kết","listed_price_vnd":40000,"source_url":"https://vietlac.net/dan-ket"},
+      {"name":"Bộ 6 bảng dùng trong đàn kết","listed_price_vnd":150000,"source_url":"https://vietlac.net/dan-ket"},
+      {"name":"Bộ đàn kết Thủy Ba","listed_price_vnd":180000,"source_url":"https://vietlac.net/dan-ket","research_note":"Giá hiển thị có mức khuyến mại; cần xác nhận khi đặt mua."}
+    ]},
+    {"name":"Dịch vụ và hệ sinh thái thiết bị","source_url":"https://vietlac.net/collections/all","items":[
+      {"name":"Dịch vụ in sớ lễ Tết","listed_price_vnd":500000,"source_url":"https://vietlac.net/dich-vu-viet-lac-in-so-le-tet","research_note":"Trang dịch vụ nêu điều kiện nhận in tối thiểu 100 lá; mức giá cần xác nhận theo cấu hình thực tế."},
+      {"name":"Máy in sớ chuyên dụng VLH7","listed_price_vnd":21000000,"source_url":"https://vietlac.net/"},
+      {"name":"Dịch vụ số hóa di tích 360 Tour","listed_price_vnd":20000000,"source_url":"https://vietlac.net/collections/all"}
+    ]}
+  ],
+  "strategic_observations":[
+    "Việt Lạc có hệ sinh thái phần mềm viết sớ, gõ Hán Nôm, phiên âm/bố cục khoa cúng, vật tư in sớ, bài vị, đàn kết và thiết bị.",
+    "Đây là đối thủ/tham chiếu sản phẩm và mô hình kinh doanh, không phải nguồn để sao chép dữ liệu độc quyền.",
+    "Minh Triết nên phát triển năng lực riêng: thư viện có provenance, tách nguyên bản/phiên âm/hiệu đính/dịch nghĩa, tìm kiếm theo nghi lễ và nguồn, công cụ điền dữ liệu sớ, xuất PDF/ODT, và hệ thống quyền truy cập.",
+    "Giá trên website là dữ liệu biến động; phải lưu ngày kiểm tra và không dùng làm giá bán của Minh Triết."
+  ]
+}

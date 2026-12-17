@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0.0",
+  "status": "mixed_registry_with_partial_engines",
+  "algorithms": [
+    {
+      "id": "ALG-CAN-CHI-001",
+      "name": "Can Chi and 60 Hoa Giáp",
+      "domain": "calendar",
+      "inputs": [
+        "date",
+        "timezone",
+        "calendar_boundary_policy"
+      ],
+      "outputs": [
+        "year_pillar",
+        "month_pillar",
+        "day_pillar",
+        "hour_pillar"
+      ],
+      "status": "partial_engine_day_hour_only",
+      "tests_required": [
+        "known historical dates",
+        "solar-term boundary",
+        "timezone boundary"
+      ],
+      "implementation_ref": "src/calendar/sexagenary-day-hour.js",
+      "method_version": "0.1.0",
+      "scope": [
+        "Gregorian date to sexagenary day index",
+        "local civil hour to earthly branch",
+        "hour stem using day-stem rule",
+        "explicit day-boundary policy"
+      ],
+      "excluded": [
+        "lunar date conversion",
+        "year pillar boundary",
+        "month pillar by solar terms",
+        "true-solar-time correction",
+        "full BaZi chart"
+      ],
+      "validation_status": "17_direct_runtime_checks_passed_node_test_suite_not_yet_run",
+      "notes": "Deliberately limited, reproducible day/hour arithmetic engine; not a complete Can-Chi or BaZi engine.",
+      "tests_file": "tests/calendar/sexagenary-day-hour.test.cjs"
+    },
+    {
+      "id": "ALG-LUNAR-001",
+      "name": "Solar/lunar date conversion",
+      "domain": "calendar",
+      "inputs": [
+        "gregorian_date",
+        "timezone",
+        "location_policy"
+      ],
+      "outputs": [
+        "lunar_date",
+        "leap_month",
+        "solar_term"
+      ],
+      "status": "specified",
+      "tests_required": [
+        "leap month",
+        "Tet boundary",
+        "timezone offset"
+      ],
+      "method_version": "0.1.0-spec",
+      "scope": [
+        "Vietnamese modern lunisolar calendar UTC+7",
+        "new moon local civil day",
+        "principal solar terms",
+        "month 11 winter solstice anchor",
+        "leap month detection"
+      ],
+      "excluded": [
+        "historical official calendar before timezone policy review",
+        "Chinese UTC+8 calendar",
+        "true solar time",
+        "astrological interpretation"
+      ],
+      "specification_ref": "docs/algorithms/VIETNAMESE_LUNAR_CALENDAR_V0.1_SPEC.md",
+      "validation_status": "specification_written_engine_not_implemented"
+    },
+    {
+      "id": "ALG-BAT-TRACH-001",
+      "name": "Bát Trạch cung phi",
+      "domain": "feng_shui",
+      "inputs": [
+        "birth_year",
+        "school",
+        "year_boundary",
+        "gender_convention"
+      ],
+      "outputs": [
+        "gua_number",
+        "east_west_group",
+        "eight_directions"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "boundary years",
+        "each gua",
+        "documented school examples"
+      ]
+    },
+    {
+      "id": "ALG-HKFX-001",
+      "name": "Huyền Không Phi Tinh",
+      "domain": "feng_shui",
+      "inputs": [
+        "period",
+        "facing",
+        "sitting",
+        "year",
+        "month",
+        "school"
+      ],
+      "outputs": [
+        "base_chart",
+        "mountain_star",
+        "water_star",
+        "annual_chart"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "period transition",
+        "facing sectors",
+        "annual cycle"
+      ]
+    },
+    {
+      "id": "ALG-TUVI-001",
+      "name": "Tử Vi Đẩu Số chart",
+      "domain": "tu_vi",
+      "inputs": [
+        "birth_date",
+        "birth_time",
+        "timezone",
+        "calendar_type",
+        "school"
+      ],
+      "outputs": [
+        "12_palaces",
+        "principal_stars",
+        "secondary_stars",
+        "cycles"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "known sample charts",
+        "hour boundary",
+        "lunar leap month",
+        "school comparison"
+      ]
+    },
+    {
+      "id": "ALG-BAT-TU-001",
+      "name": "Bát Tự/Tứ Trụ",
+      "domain": "bat_tu",
+      "inputs": [
+        "birth_datetime",
+        "timezone",
+        "longitude_policy",
+        "solar_term_policy",
+        "school"
+      ],
+      "outputs": [
+        "four_pillars",
+        "hidden_stems",
+        "ten_gods",
+        "luck_pillars"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "solar-term boundary",
+        "day rollover",
+        "timezone"
+      ]
+    },
+    {
+      "id": "ALG-NUM-PYTH-001",
+      "name": "Pythagorean numerology",
+      "domain": "numerology",
+      "inputs": [
+        "birth_date",
+        "full_name",
+        "diacritic_policy"
+      ],
+      "outputs": [
+        "life_path",
+        "birthday",
+        "expression",
+        "soul_urge",
+        "personality",
+        "pinnacles",
+        "challenges"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "name normalization",
+        "master-number policy",
+        "published example cases"
+      ]
+    },
+    {
+      "id": "ALG-NUM-CHAL-001",
+      "name": "Chaldean numerology",
+      "domain": "numerology",
+      "inputs": [
+        "birth_date",
+        "full_name",
+        "transliteration_policy"
+      ],
+      "outputs": [
+        "number_profile"
+      ],
+      "status": "planned",
+      "tests_required": [
+        "letter mapping",
+        "name variants"
+      ]
+    },
+    {
+      "id": "ALG-PHAT-SO-001",
+      "name": "Phật Số Học — project method",
+      "domain": "phat_so_hoc",
+      "inputs": [
+        "user_selected_inputs",
+        "method_version"
+      ],
+      "outputs": [
+        "symbolic_reflection_profile",
+        "practice_suggestions"
+      ],
+      "status": "design_required",
+      "warning": "Không phải phương pháp kinh điển được xác lập; không gán nghiệp quá khứ hoặc dự đoán tương lai như sự thật."
+    },
+    {
+      "id": "ALG-DUYEN-KHOI-SO-001",
+      "name": "Duyên Khởi Số Học — project method",
+      "domain": "duyen_khoi_so_hoc",
+      "inputs": [
+        "user_selected_inputs",
+        "method_version"
+      ],
+      "outputs": [
+        "conditions_map",
+        "reflection_prompts"
+      ],
+      "status": "design_required",
+      "warning": "Phương pháp do dự án thiết kế; cần công bố quy tắc, ví dụ, giới hạn và kiểm thử."
+    },
+    {
+      "id": "ALG-BOI-KIEU-001",
+      "name": "Bói Kiều — chọn câu và diễn giải",
+      "domain": "boi_kieu",
+      "inputs": [
+        "edition_id",
+        "selection_method",
+        "selected_number_or_random_seed"
+      ],
+      "outputs": [
+        "selected_verse_range",
+        "source_text",
+        "edition_notes",
+        "reflection_interpretation"
+      ],
+      "status": "design_required",
+      "tests_required": [
+        "edition and verse numbering",
+        "selection reproducibility",
+        "variant text integrity"
+      ],
+      "warning": "Không thay đổi nguyên văn Truyện Kiều; tách chú giải văn học khỏi diễn giải chiêm nghiệm."
+    },
+    {
+      "id": "ALG-BOI-PLAYING-CARD-001",
+      "name": "Bói bài Tây — draw and spread",
+      "domain": "boi_bai_tay",
+      "inputs": [
+        "deck_definition",
+        "shuffle_method",
+        "spread_id",
+        "draw_count",
+        "orientation_policy"
+      ],
+      "outputs": [
+        "drawn_cards",
+        "positions",
+        "school_attributed_interpretation"
+      ],
+      "status": "design_required",
+      "tests_required": [
+        "52-card deck completeness",
+        "draw without replacement",
+        "seeded reproducibility",
+        "spread position mapping"
+      ],
+      "warning": "Ý nghĩa lá phụ thuộc trường phái; không trộn hệ diễn giải hoặc cam kết dự đoán chắc chắn."
+    }
+  ],
+  "governance_note": "A registry record is not proof of a working engine. Use per-algorithm status and acceptance gates; only verified implementations may emit claims."
+}

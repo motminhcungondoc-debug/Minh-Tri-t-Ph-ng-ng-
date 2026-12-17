@@ -1,0 +1,34 @@
+{
+  "id": "./",
+  "name": "Minh Triết Phương Đông",
+  "short_name": "Minh Triết",
+  "description": "Thư viện tri thức, tra cứu Hán văn và Hán Nôm, thư pháp, biên khảo và số hóa văn bản.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f4ee",
+  "theme_color": "#14251f",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Ma trận tự quán Phật Số Học — quy ước biên soạn Minh Triết",
+  "editor": "Viễn Phương",
+  "courtesyName": "Hàn Viễn",
+  "status": "PROJECT_DEFINED_REFLECTION_FRAMEWORK",
+  "disclaimer": "Không phải hệ thống số học được kinh điển Phật giáo xác lập; không đo nghiệp, trí tuệ, tính cách hay số phận; không phải khoa học thực nghiệm.",
+  "formula": {
+    "lifePath": "Rút gọn tổng chữ số ngày sinh dương lịch về 1–9.",
+    "personalYear": "Rút gọn tổng ngày + tháng sinh + năm dương lịch hiện tại về 1–9.",
+    "question": "Một trong năm lăng kính: tự nhận thức, công việc, quan hệ, khó khăn, thực hành."
+  },
+  "atoms": [
+    {
+      "value": 1,
+      "coreEssence": "Chánh niệm và khởi đầu",
+      "psychologicalBlindSpot": "Dễ nóng vội, đặt ý chí lên trên quan sát.",
+      "action": "Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn."
+    },
+    {
+      "value": 2,
+      "coreEssence": "Tương duyên và tiếp nhận",
+      "psychologicalBlindSpot": "Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng.",
+      "action": "Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình."
+    },
+    {
+      "value": 3,
+      "coreEssence": "Học hỏi và biểu đạt",
+      "psychologicalBlindSpot": "Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận.",
+      "action": "Chọn một điều cần học và chuyển thành hành động nhỏ."
+    },
+    {
+      "value": 4,
+      "coreEssence": "Nền tảng và trách nhiệm",
+      "psychologicalBlindSpot": "Dễ cứng nhắc, cầu toàn hoặc ôm việc.",
+      "action": "Chia việc thành bước, phân vai và xác định mức đủ tốt."
+    },
+    {
+      "value": 5,
+      "coreEssence": "Thay đổi và thích nghi",
+      "psychologicalBlindSpot": "Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó.",
+      "action": "Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích."
+    },
+    {
+      "value": 6,
+      "coreEssence": "Chăm sóc và phụng sự",
+      "psychologicalBlindSpot": "Dễ gánh trách nhiệm thay người khác hoặc quên bản thân.",
+      "action": "Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ."
+    },
+    {
+      "value": 7,
+      "coreEssence": "Quán chiếu và học sâu",
+      "psychologicalBlindSpot": "Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định.",
+      "action": "Kết hợp suy ngẫm với một phép thử thực tế."
+    },
+    {
+      "value": 8,
+      "coreEssence": "Năng lực và quản trị",
+      "psychologicalBlindSpot": "Dễ đo giá trị bằng thành tích hoặc kiểm soát.",
+      "action": "Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền."
+    },
+    {
+      "value": 9,
+      "coreEssence": "Hoàn tất và buông bỏ",
+      "psychologicalBlindSpot": "Dễ níu giữ điều đã hết vai trò hoặc tự trách.",
+      "action": "Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới."
+    }
+  ],
+  "personalYearAtoms": [
+    {
+      "value": 1,
+      "theme": "Khởi sự",
+      "coreEssence": "Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 2,
+      "theme": "Hợp tác",
+      "coreEssence": "Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 3,
+      "theme": "Biểu đạt",
+      "coreEssence": "Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 4,
+      "theme": "Củng cố",
+      "coreEssence": "Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 5,
+      "theme": "Điều chỉnh",
+      "coreEssence": "Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 6,
+      "theme": "Chăm sóc",
+      "coreEssence": "Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 7,
+      "theme": "Chiêm nghiệm",
+      "coreEssence": "Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 8,
+      "theme": "Quản trị",
+      "coreEssence": "Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    },
+    {
+      "value": 9,
+      "theme": "Hoàn tất",
+      "coreEssence": "Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật."
+    }
+  ],
+  "questionLenses": [
+    {
+      "id": "self",
+      "label": "Tự nhận thức",
+      "question": "Tôi đang phản ứng theo thói quen nào, và điều gì là dữ kiện?"
+    },
+    {
+      "id": "work",
+      "label": "Công việc",
+      "question": "Mục tiêu nào có thể đo được, và nguồn lực nào đang thiếu?"
+    },
+    {
+      "id": "relationship",
+      "label": "Quan hệ",
+      "question": "Nhu cầu và ranh giới của mỗi bên đã được nói rõ chưa?"
+    },
+    {
+      "id": "difficulty",
+      "label": "Khó khăn",
+      "question": "Điều gì nằm trong quyền kiểm soát của tôi ngay lúc này?"
+    },
+    {
+      "id": "practice",
+      "label": "Thực hành",
+      "question": "Một hành động nhỏ, an toàn và có thể kiểm tra là gì?"
+    }
+  ],
+  "interactions": [
+    {
+      "lifePath": 1,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề khởi sự: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề hợp tác: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề biểu đạt: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề củng cố: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề điều chỉnh: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề chăm sóc: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề chiêm nghiệm: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề quản trị: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 1,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp chánh niệm và khởi đầu với chủ đề hoàn tất: Dành một khoảng dừng ngắn trước phản ứng; nêu rõ điều mình thực sự muốn. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 1 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ nóng vội, đặt ý chí lên trên quan sát. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chánh niệm và khởi đầu đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 1; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề khởi sự: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề hợp tác: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề biểu đạt: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề củng cố: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề điều chỉnh: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề chăm sóc: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề chiêm nghiệm: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề quản trị: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 2,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp tương duyên và tiếp nhận với chủ đề hoàn tất: Lắng nghe nhu cầu hai phía, rồi xác định ranh giới của mình. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 2 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ lệ thuộc đánh giá bên ngoài hoặc né tránh bất đồng. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu tương duyên và tiếp nhận đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 2; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề khởi sự: Chọn một điều cần học và chuyển thành hành động nhỏ. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề hợp tác: Chọn một điều cần học và chuyển thành hành động nhỏ. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề biểu đạt: Chọn một điều cần học và chuyển thành hành động nhỏ. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề củng cố: Chọn một điều cần học và chuyển thành hành động nhỏ. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề điều chỉnh: Chọn một điều cần học và chuyển thành hành động nhỏ. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề chăm sóc: Chọn một điều cần học và chuyển thành hành động nhỏ. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề chiêm nghiệm: Chọn một điều cần học và chuyển thành hành động nhỏ. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề quản trị: Chọn một điều cần học và chuyển thành hành động nhỏ. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 3,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp học hỏi và biểu đạt với chủ đề hoàn tất: Chọn một điều cần học và chuyển thành hành động nhỏ. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 3 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ phân tán, nói nhiều hơn làm hoặc tìm sự công nhận. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu học hỏi và biểu đạt đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 3; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề khởi sự: Chia việc thành bước, phân vai và xác định mức đủ tốt. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề hợp tác: Chia việc thành bước, phân vai và xác định mức đủ tốt. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề biểu đạt: Chia việc thành bước, phân vai và xác định mức đủ tốt. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề củng cố: Chia việc thành bước, phân vai và xác định mức đủ tốt. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề điều chỉnh: Chia việc thành bước, phân vai và xác định mức đủ tốt. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề chăm sóc: Chia việc thành bước, phân vai và xác định mức đủ tốt. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề chiêm nghiệm: Chia việc thành bước, phân vai và xác định mức đủ tốt. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề quản trị: Chia việc thành bước, phân vai và xác định mức đủ tốt. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 4,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp nền tảng và trách nhiệm với chủ đề hoàn tất: Chia việc thành bước, phân vai và xác định mức đủ tốt. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 4 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ cứng nhắc, cầu toàn hoặc ôm việc. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu nền tảng và trách nhiệm đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 4; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề khởi sự: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề hợp tác: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề biểu đạt: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề củng cố: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề điều chỉnh: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề chăm sóc: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề chiêm nghiệm: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề quản trị: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 5,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp thay đổi và thích nghi với chủ đề hoàn tất: Thử thay đổi nhỏ, ghi kết quả và giữ điều có ích. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 5 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ tìm kích thích mới hoặc bỏ dở khi gặp khó. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu thay đổi và thích nghi đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 5; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề khởi sự: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề hợp tác: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề biểu đạt: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề củng cố: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề điều chỉnh: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề chăm sóc: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề chiêm nghiệm: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề quản trị: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 6,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp chăm sóc và phụng sự với chủ đề hoàn tất: Giúp đỡ trong giới hạn, có thỏa thuận và thời gian nghỉ. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 6 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ gánh trách nhiệm thay người khác hoặc quên bản thân. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu chăm sóc và phụng sự đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 6; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề khởi sự: Kết hợp suy ngẫm với một phép thử thực tế. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề hợp tác: Kết hợp suy ngẫm với một phép thử thực tế. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề biểu đạt: Kết hợp suy ngẫm với một phép thử thực tế. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề củng cố: Kết hợp suy ngẫm với một phép thử thực tế. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề điều chỉnh: Kết hợp suy ngẫm với một phép thử thực tế. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề chăm sóc: Kết hợp suy ngẫm với một phép thử thực tế. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề chiêm nghiệm: Kết hợp suy ngẫm với một phép thử thực tế. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề quản trị: Kết hợp suy ngẫm với một phép thử thực tế. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 7,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp quán chiếu và học sâu với chủ đề hoàn tất: Kết hợp suy ngẫm với một phép thử thực tế. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 7 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ thu mình, hoài nghi quá mức hoặc trì hoãn quyết định. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu quán chiếu và học sâu đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 7; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề khởi sự: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề hợp tác: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề biểu đạt: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề củng cố: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề điều chỉnh: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề chăm sóc: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề chiêm nghiệm: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề quản trị: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 8,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp năng lực và quản trị với chủ đề hoàn tất: Đặt mục tiêu có trách nhiệm, đo tác động và chia sẻ quyền. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 8 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ đo giá trị bằng thành tích hoặc kiểm soát. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu năng lực và quản trị đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 8; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 1,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề khởi sự: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Tập trung chọn một hướng và bắt đầu có chủ đích.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 1, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 1 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở khởi sự. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 2,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề hợp tác: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Ưu tiên lắng nghe, kiên nhẫn và xây dựng quan hệ.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 2, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 2 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở hợp tác. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 3,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề biểu đạt: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Thử nghiệm cách truyền đạt, học hỏi và sáng tạo.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 3, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 3 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở biểu đạt. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 4,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề củng cố: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Xây nền, quy trình, kỷ luật và sức bền.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 4, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 4 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở củng cố. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 5,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề điều chỉnh: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Thích nghi với thay đổi nhưng không đánh mất tiêu chí.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 5, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 5 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở điều chỉnh. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 6,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề chăm sóc: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Cân bằng trách nhiệm, gia đình, cộng đồng và bản thân.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 6, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 6 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở chăm sóc. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 7,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề chiêm nghiệm: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Rà soát niềm tin, học sâu và kiểm tra giả định.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 7, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 7 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở chiêm nghiệm. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 8,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề quản trị: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Tập trung nguồn lực, trách nhiệm và kết quả thực tế.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 8, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 8 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở quản trị. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    },
+    {
+      "lifePath": 9,
+      "personalYear": 9,
+      "coreEssence": "Sự kết hợp hoàn tất và buông bỏ với chủ đề hoàn tất: Khép một việc, rút kinh nghiệm và dành chỗ cho chu kỳ mới. Đánh giá, hoàn thành và buông bỏ việc không còn phù hợp.",
+      "psychologicalBlindSpot": "Khi khuynh hướng 9 gặp nhịp 9, cần tránh cực đoan hóa cả hai: Dễ níu giữ điều đã hết vai trò hoặc tự trách. Không xem chủ đề năm 9 là lời tiên đoán; hãy đối chiếu với hoàn cảnh, nguồn lực và lựa chọn thật.",
+      "crossInteraction": "Đặt câu hỏi liệu hoàn tất và buông bỏ đang hỗ trợ hay cản trở hoàn tất. Chủ đề câu hỏi của khách hàng là bộ lọc thứ ba; không dùng tổ hợp này để gán số phận.",
+      "action": "Trong 7 ngày, thử một hành động từ số lõi 9; cuối tuần ghi lại một dữ kiện ủng hộ và một dữ kiện trái chiều."
+    }
+  ]
+}
