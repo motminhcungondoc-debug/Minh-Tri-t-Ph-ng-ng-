@@ -65,7 +65,7 @@ const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8'
 assert.match(allInOne, /crypto\.subtle\.verify/u);
 assert.match(allInOne, /position:sticky;top:8px/u, 'Desktop sticky module tabs missing.');
 assert.match(allInOne, /position:fixed;left:0;right:0;bottom:0/u, 'Mobile fixed module tabs missing.');
-assert.match(allInOne, /data-tab=ich/u, 'I Ching module navigation missing.');
+assert.match(allInOne, /data-tab\s*=\s*(?:"ich"|'ich'|ich)(?=\s|>)/u, 'I Ching module navigation missing.');
 assert.match(allInOne, /<dialog id="numDialog" class="moduleDialog">/u, 'Numerology input modal missing.');
 assert.match(allInOne, /<dialog id="budDialog" class="moduleDialog">/u, 'Buddhist self-reflection modal missing.');
 assert.match(allInOne, /<dialog id="ichDialog" class="moduleDialog">/u, 'I Ching input modal missing.');
