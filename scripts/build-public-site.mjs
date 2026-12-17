@@ -1,12 +1,14 @@
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
 
 const root = process.cwd();
 const out = resolve(root, 'dist-public');
 const copy = async (source, target) => {
-  await mkdir(resolve(out, target, '..'), { recursive: true });
-  await cp(resolve(root, source), resolve(out, target), { force: true });
+  const sourcePath = resolve(root, source);
+  const targetPath = resolve(out, target);
+  await mkdir(dirname(targetPath), { recursive: true });
+  await cp(sourcePath, targetPath, { force: true, errorOnExist: false });
 };
 
 await rm(out, { recursive: true, force: true });
