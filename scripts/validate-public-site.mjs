@@ -49,18 +49,18 @@ for (const file of files) {
     assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
   }
   // Strict clean-public gate: only first-party URLs and the sitemap namespace may remain.
-  assert.doesNotMatch(content, /https?:\\/\\/(?!minh-triet-phuong-dong-public\\.onrender\\.com(?:[/:?#]|$)|www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9(?:[?#]|$))/iu,
+  assert.doesNotMatch(content, /https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com(?:[/:?#]|$)|www\.sitemaps\.org\/schemas\/sitemap\/0\.9(?:[?#]|$))/iu,
     'External URL detected in public artifact: ' + file);
-  assert.doesNotMatch(content, /\\b(?:pubmed|pmc\\.ncbi|ncbi\\.nlm|nih\\.gov|google scholar|apa psycnet|nist\\.gov|iso\\.org|wikipedia|jstor|oxford academic|cambridge\\.org|doi\\.org|arxiv\\.org)\\b/iu,
+  assert.doesNotMatch(content, /\b(?:pubmed|pmc\.ncbi|ncbi\.nlm|nih\.gov|google scholar|apa psycnet|nist\.gov|iso\.org|wikipedia|jstor|oxford academic|cambridge\.org|doi\.org|arxiv\.org)\b/iu,
     'External research source name/domain detected in public artifact: ' + file);
   const visibleText = content
-    .replace(/<!--[\\s\\S]*?-->/gu, ' ')
-    .replace(/<script\\b[^>]*>[\\s\\S]*?<\\/script>/giu, ' ')
-    .replace(/<style\\b[^>]*>[\\s\\S]*?<\\/style>/giu, ' ')
+    .replace(/<!--[\s\S]*?-->/gu, ' ')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/giu, ' ')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/giu, ' ')
     .replace(/<[^>]+>/gu, ' ');
-  assert.doesNotMatch(visibleText, /(?:\\[\\s*\\d{1,3}\\s*\\]|【\\s*\\d{1,3}\\s*】)/u,
+  assert.doesNotMatch(visibleText, /(?:\[\s*\d{1,3}\s*\]|【\s*\d{1,3}\s*】)/u,
     'Automatic citation marker detected in visible public text: ' + file);
-  assert.doesNotMatch(visibleText, /\\b(?:PMID|PMCID|DOI|ISBN|ISSN|arXiv)\\b/iu,
+  assert.doesNotMatch(visibleText, /\b(?:PMID|PMCID|DOI|ISBN|ISSN|arXiv)\b/iu,
     'Bibliographic identifier detected in visible public text: ' + file);
 }
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
