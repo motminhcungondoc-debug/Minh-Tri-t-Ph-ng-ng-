@@ -14,9 +14,11 @@ const files = (await walk(root)).sort();
 const expected = [
   'bang-gia.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
+  'bien-khao/kinh-dich-que-05-thuy-thien-nhu.md',
   'dat-dich-vu/index.html',
   'index.html',
   'manifest.webmanifest',
+  'phat-so-hoc/psh-sample-002.html',
   'robots.txt',
   'sitemap.xml',
   'sw.js',
@@ -43,7 +45,7 @@ const forbiddenTerms = [
 for (const file of files) {
   assert.ok(!forbiddenPaths.some(term => file.includes(term)), 'Forbidden public path: ' + file);
   const ext = extname(file).toLowerCase();
-  if (!['.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest'].includes(ext)) continue;
+  if (!['.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest', '.md'].includes(ext)) continue;
   const content = await readFile(resolve(root, file), 'utf8');
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
@@ -56,6 +58,8 @@ const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
+const psh = await readFile(resolve(root, 'phat-so-hoc/psh-sample-002.html'), 'utf8');
+const hexagram = await readFile(resolve(root, 'bien-khao/kinh-dich-que-05-thuy-thien-nhu.md'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
 assert.ok(home.includes('href="/bang-gia.html"') && home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
@@ -73,7 +77,11 @@ assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
 assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hiệu: Hàn Viễn'));
-assert.match(sw, /minh-triet-approved-public-v1/u);
+assert.ok(psh.includes('Bản Biên Khảo Sơ Bộ') && psh.includes('199.000đ'));
+assert.ok(psh.includes('https://zalo.me/09885599920') && psh.includes('không thu thập'));
+assert.ok(hexagram.includes('水天需') && hexagram.includes('Thượng Lục'));
+assert.match(sw, /minh-triet-approved-public-v2/u);
+assert.ok(sw.includes('/phat-so-hoc/psh-sample-002.html'));
 assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/'));
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 console.log('PASS: exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');

@@ -17,6 +17,8 @@ await copy('public-site/approved-pricing.html', 'bang-gia.html');
 await copy('public-site/concierge/index.html', 'dat-dich-vu/index.html');
 await copy('public-site/xuong-so/index.html', 'xuong-so/index.html');
 await copy('public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html');
+await copy('public-site/approved-samples/phat-so-hoc-002.html', 'phat-so-hoc/psh-sample-002.html');
+await copy('public-site/approved-samples/kinh-dich-que-05-thuy-thien-nhu.md', 'bien-khao/kinh-dich-que-05-thuy-thien-nhu.md');
 
 await writeFile(resolve(out, 'robots.txt'),
   'User-agent: *\nAllow: /\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\n', 'utf8');
@@ -28,6 +30,7 @@ await writeFile(resolve(out, 'sitemap.xml'),
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/dat-dich-vu/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/xuong-so/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/phat-so-hoc/psh-sample-002.html</loc></url>' +
   '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   name: 'Minh Triết Phương Đông',
@@ -38,8 +41,8 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   theme_color: '#203b30',
   lang: 'vi'
 }, null, 2) + '\n', 'utf8');
-await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v1';
-const CORE = ['/', '/index.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
+await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v2';
+const CORE = ['/', '/index.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/phat-so-hoc/psh-sample-002.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await cache.addAll(CORE);
@@ -63,5 +66,5 @@ self.addEventListener('fetch', event => {
 });
 `, 'utf8');
 
-console.log('PASS: public allowlist assembled with approved homepage, pricing, concierge intake, Sớ workshop and one approved essay.');
+console.log('PASS: exact public allowlist includes the approved homepage, pricing, concierge intake, Sớ workshop, approved essay, PSH sample 002 and I Ching hexagram 05 text.');
 console.log('Quarantined from dist-public: app workspaces, preview-site, research, livestream, design-review, progress pages, raw catalogues and research datasets.');
