@@ -74,7 +74,7 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - [x] G7-02 — Thêm tab/modal All-in-One với checklist 24 giờ đầu, lưu trạng thái cục bộ và Trợ lý An Tâm Tang Quyến.
 - [x] G7-03 — Thêm mẫu Xưởng Soạn Sớ PDF: tuần thất 49 ngày, bách nhật 100 ngày và giỗ đầu; có trường người đã khuất, quan hệ và ngày mất.
 - [x] G7-04 — Đối chiếu pháp lý: QĐ 37/2023/QĐ-UBND đã bãi bỏ khoản 1 Điều 6 và khoản 3 Điều 8 QĐ 2822/2015/QĐ-UBND; không dùng mốc 24 giờ cũ làm quy tắc chung. Mốc quàn hiện hành dẫn TT 21/2021/TT-BYT; 10 vòng hoa, giờ nhạc 06:00–22:00 và không rắc vàng mã/tiền được ghi theo các khoản không nằm trong danh mục bãi bỏ. **Artifact nội bộ:** `research-private/2026-12-17-funeral-support-sources.md`.
-- [x] G7-05 — Danh bạ tham khảo ghi chú rõ cần gọi xác nhận; địa chỉ Viện Y học Hải quân và thông tin Công ty Cổ phần Phục vụ Mai táng Hải Phòng được đối chiếu nguồn công khai.
+- [x] G7-05 — Danh bạ tham khảo ghi chú rõ cần gọi xác nhận; địa chỉ Viện Y học Hải quân và thông tin Công ty Cổ phần Phục vụ Mai táng Hải Phòng được đối chiếu nguồn công khai; tên Công ty TNHH MTV được ghi như tên gọi trong một số danh bạ cũ, không khẳng định là pháp nhân hiện hành.
 
 ## Giai đoạn 8 — Build, kiểm định và phát hành
 - [x] G8-01 — Cập nhật public builder, exact allowlist, sitemap, service-worker cache và validator cho route tang lễ, 5 modal, ma trận, 5 trục và mẫu tuần tiết.
@@ -99,3 +99,4 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 
 - 17/12/2026 — Ca tích hợp cuối: HEAD `9dbe45fc60e34b4c91098fa034bfeb6b5d09d119`. Kiểm tra cú pháp inline JS/JSON và module scripts: không có lỗi; 7/7 chuyên khảo có khung 5 trục; All-in-One 5 dialog/5 close, 81 cặp Phật Số Học, 64 quẻ có dữ liệu stressCompanion; builder/validator có route tang lễ. CI chưa có status/run trên HEAD này; hai run cũ ở HEAD trước vẫn 0 steps. G8-02/03/04 giữ NOT VERIFIED.
 - 17/12/2026 — Validator được bổ sung kiểm đếm đủ 384 lineAtoms cho 64 quẻ; commit `64fc52b`. Build/validator thật và browser QA vẫn NOT VERIFIED.
+- 17/12/2026 — Bổ sung đối chiếu tên gọi Công ty TNHH MTV (danh bạ cũ) và tên Công ty Cổ phần hiện công bố; validator kiểm tra cả hai tên. Commit: `f44ab82`.
