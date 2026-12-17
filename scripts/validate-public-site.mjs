@@ -73,6 +73,7 @@ const appSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf
 const classicHome = await readFile(resolve(root, 'index.html'), 'utf8');
 assert.match(classicHome, /class="wrap"/u);
 assert.match(classicHome, /BA KHÔNG GIAN TÌM HIỂU/u);
+for (const author of ['Viễn Phương', 'Hàn Viễn', 'Lâm Mộc Lan']) assert.ok(classicHome.includes(author), 'Missing author metadata: ' + author);
 assert.doesNotMatch(classicHome, /role="tablist"|class="app-nav"|class="tab"/u,
   'Rejected tab-based homepage interface must not be shipped.');
 assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
@@ -97,7 +98,13 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
-  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/bien-khao/kinh-dich-ung-dan-nhap.html',
+  '/bien-khao/tu-vi-dau-so-dan-nhap.html',
+  '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  '/bien-khao/phat-so-hoc-dan-nhap.html',
+  '/bien-khao/phong-thuy-dan-nhap.html',
+  '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
   '/xuong-so/', '/bang-gia.html', '/tools/minh-triet-all-in-one-offline.html'
 ]) assert.ok(home.includes(path), 'Homepage navigation missing ' + path);
 
