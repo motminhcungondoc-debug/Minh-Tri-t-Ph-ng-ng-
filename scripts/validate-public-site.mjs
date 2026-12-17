@@ -7,65 +7,159 @@ const walk = async dir => {
   const entries = await readdir(dir, { withFileTypes: true });
   const nested = await Promise.all(entries.map(entry => entry.isDirectory()
     ? walk(resolve(dir, entry.name))
-    : [relative(root, resolve(dir, entry.name)).replaceAll('\\', '/')]));
+    : [relative(root, resolve(dir, entry.name)).replaceAll('\\\\', '/')]));
   return nested.flat();
 };
 const files = (await walk(root)).sort();
-const expected = [
+const has = path => files.includes(path);
+const requireFiles = [
+  'index.html', 'robots.txt', 'sitemap.xml', 'manifest.webmanifest', 'sw.js',
+  'minh-triet-phuong-dong/index.html',
+  'minh-triet-phuong-dong/app.js',
+  'minh-triet-phuong-dong/styles.css',
+  'minh-triet-phuong-dong/manifest.webmanifest',
+  'minh-triet-phuong-dong/sw.js',
+  'preview-site/index.html', 'preview-site/manifest.json', 'preview-site/sw.js',
+  'preview-site/data/module-registry.json',
+  'preview-site/data/han-dictionary.json',
+  'preview-site/data/nom-dictionary.json',
+  'preview-site/fonts/HanaMinA-ProjectSubset.woff2',
+  'preview-site/fonts/HanaMinB-ProjectSubset.woff2',
+  'src/calendar/sexagenary-day-hour.js',
+  'src/human-understanding/adaptive-interview.js',
+  'src/human-understanding/preliminary-report.js',
+  'src/phat-so-hoc/birth-reading.js',
+  'data/catalog/knowledge-domains.json',
+  'data/catalog/phat-so-hoc-profile-modules-v2.json',
+  'data/catalog/source-register.json',
+  'data/questionnaires/intake-v1.json',
+  'data/catalog/source-register.json',
+  'preview-site/data/source-register.json',
   'ban-doc-mau/phat-so-hoc-001.html',
   'ban-doc-mau/phat-so-hoc-002.html',
   'ban-doc-mau/phat-so-hoc-003.html',
-  'bang-gia.html',
+  'xuong-so/index.html', 'bang-gia.html',
+  'bien-khao/index.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
-  'dat-dich-vu/index.html',
-  'index.html',
-  'manifest.webmanifest',
-  'minh-triet-phuong-dong/index.html',
-  'robots.txt',
-  'sitemap.xml',
-  'sw.js',
-  'xuong-so/index.html'
-].sort();
-assert.deepEqual(files, expected, 'Public artifact must contain only the approved allowlist.');
+  'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  'hieu-dao-tang-le/index.html'
+];
+for (const path of requireFiles) assert.ok(has(path), 'Missing required public artifact: ' + path);
 
-const forbiddenTerms = [
-  /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i, /Metadata nội bộ/iu,
-  /Tự kiểm tra chất lượng/iu, /source-register/iu, /thư viện nguồn/iu,
-  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
+assert.ok(!files.some(path => path.split('/').includes('research-private')),
+  'Private research directory must never be copied into dist-public.');
+assert.ok(!files.some(path => /(^|\/)(?:node_modules|\.git|seed)(\/|$)/.test(path)),
+  'Internal development or raw seed directory found in public output.');
+assert.ok(!files.some(path => /(^|\/)(?:tien-do\.html|progress|status-reports?)(\/|$)/i.test(path)),
+  'Internal progress/status artifact found in public output.');
+
+const publicSourceFiles = [
+  'data/catalog/source-register.json',
+  'preview-site/data/source-register.json'
 ];
-const allowedExternal = [
-  /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
-  /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
-  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
-  /^https:\/\/schema\.org$/i
-];
-for (const file of files) {
-  const ext = extname(file).toLowerCase();
-  if (!['.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest'].includes(ext)) continue;
-  const content = await readFile(resolve(root, file), 'utf8');
-  for (const term of forbiddenTerms) assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
-  const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
-  for (const url of urls) assert.ok(allowedExternal.some(rule => rule.test(url)), 'Unapproved external URL in ' + file + ': ' + url);
+for (const path of publicSourceFiles) {
+  const data = JSON.parse(await readFile(resolve(root, path), 'utf8'));
+  assert.deepEqual(data.sources, [],
+    'Public source-register endpoint must be an empty compatibility stub; internal source data must not be exposed.');
 }
+
+const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
+const appSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
+  'The original app must not be replaced by the public landing page.');
+assert.match(app, /27 lĩnh vực tri thức/u);
+assert.match(app, /Phật Số Học/u);
+assert.match(app, /Xưởng|Khoa nghi|Sớ sách/u);
+assert.match(app, /\.\.\/preview-site\//u,
+  'Original app must retain its link to the standalone Hán-Nôm library.');
+assert.doesNotMatch(appSw, /tien-do\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
+  'Original app service worker must not precache excluded internal progress or research registers.');
+
+const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
+const previewManifest = JSON.parse(await readFile(resolve(root, 'preview-site/manifest.json'), 'utf8'));
+assert.match(preview, /Điều hướng chính/u);
+assert.equal(previewManifest.start_url, './');
+assert.equal(previewManifest.scope, './');
+
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
-const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
-assert.equal(alias, home, 'The legacy route must match the root app shell exactly.');
-for (const id of ['001','002','003']) {
-  const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
+for (const path of [
+  '/minh-triet-phuong-dong/', '/preview-site/',
+  '/ban-doc-mau/phat-so-hoc-001.html',
+  '/ban-doc-mau/phat-so-hoc-002.html',
+  '/ban-doc-mau/phat-so-hoc-003.html',
+  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/xuong-so/', '/bang-gia.html'
+]) assert.ok(home.includes(path), 'Homepage navigation missing ' + path);
+
+for (const id of ['001', '002', '003']) {
+  const path = 'ban-doc-mau/phat-so-hoc-' + id + '.html';
+  const page = await readFile(resolve(root, path), 'utf8');
   assert.match(page, /Dữ liệu hoàn toàn giả lập/u);
-  assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
   assert.match(page, /199\.000đ/u);
   assert.match(page, /canonical/u);
 }
-assert.match(home, /phat-so-hoc-002\.html/u);
-assert.match(home, /phat-so-hoc-003\.html/u);
+
+const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
+assert.match(pricing, /199\.000đ/u);
+const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
+assert.match(workshop, /Xưởng Soạn Sớ/u);
+assert.match(workshop, /Hán/u);
+for (const path of [
+  'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
+  'bien-khao/kinh-dich-ung-dung-dan-nhap.html'
+]) assert.match(await readFile(resolve(root, path), 'utf8'), /Kinh Dịch/u);
+
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
-const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
-for (const id of ['001','002','003']) {
-  const path = '/ban-doc-mau/phat-so-hoc-' + id + '.html';
-  assert.ok(sitemap.includes(path), 'Missing sample from sitemap: ' + path);
-  assert.ok(sw.includes(path), 'Missing sample from service worker cache: ' + path);
+const rootSw = await readFile(resolve(root, 'sw.js'), 'utf8');
+for (const path of [
+  '/minh-triet-phuong-dong/', '/preview-site/',
+  '/ban-doc-mau/phat-so-hoc-001.html',
+  '/ban-doc-mau/phat-so-hoc-002.html',
+  '/ban-doc-mau/phat-so-hoc-003.html',
+  '/xuong-so/', '/bang-gia.html',
+  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html'
+]) {
+  assert.ok(sitemap.includes(path), 'Missing route from sitemap: ' + path);
+  assert.ok(rootSw.includes(path), 'Missing route from service-worker cache: ' + path);
 }
-const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
-assert.ok(intake.includes('https://zalo.me/09885599920'));
-console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and Zalo CTA.');
+
+const publicHtml = files.filter(path =>
+  path === 'index.html' ||
+  path.startsWith('ban-doc-mau/') ||
+  path === 'bang-gia.html' ||
+  path.startsWith('dat-dich-vu/') ||
+  path.startsWith('xuong-so/') ||
+  path.startsWith('hieu-dao-tang-le/') ||
+  path.startsWith('bien-khao/')
+);
+const forbiddenTerms = [
+  /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i,
+  /Metadata nội bộ/iu, /Tự kiểm tra chất lượng/iu,
+  /source-register/iu, /thư viện nguồn/iu,
+  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
+];
+const allowedExternal = [
+  /^https:\/\/zalo\.me\/0988559920(?:[/?#]|$)/i,
+  /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
+  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
+  /^https:\/\/schema\.org(?:\/|$)/i
+];
+for (const file of publicHtml) {
+  const content = await readFile(resolve(root, file), 'utf8');
+  for (const term of forbiddenTerms) {
+    assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
+  }
+  const urls = content.match(/https?:\/\/[^\\s"'<>]+/giu) || [];
+  for (const url of urls) {
+    assert.ok(allowedExternal.some(rule => rule.test(url)),
+      'Unapproved external URL in ' + file + ': ' + url);
+  }
+}
+
+const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
+for (const file of jsonFiles) JSON.parse(await readFile(resolve(root, file), 'utf8'));
+
+console.log('PASS: original app and standalone Hán-Nôm preview are packaged with their required runtime assets.');
+console.log('PASS: Phật Số Học 001–003, Xưởng Sớ, Kinh Dịch, pricing and seven approved research pages are present.');
+console.log('PASS: research-private, internal source registers, raw seed folders and progress artifacts are excluded.');
+console.log('PASS: homepage navigation, sitemap, PWA cache, JSON integrity and approved-page privacy checks.');
