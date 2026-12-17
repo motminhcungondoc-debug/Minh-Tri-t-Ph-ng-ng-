@@ -47,7 +47,8 @@ const requireFiles = [
   'bien-khao/phong-thuy-dan-nhap.html',
   'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   'bien-khao/sinh-trac-van-tay-dan-nhap.html',
-  'hieu-dao-tang-le/index.html'
+  'hieu-dao-tang-le/index.html',
+  'tools/minh-triet-all-in-one-offline.html'
 ];
 for (const path of requireFiles) assert.ok(has(path), 'Missing required public artifact: ' + path);
 
@@ -69,6 +70,11 @@ for (const path of [
 
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const appSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+const classicHome = await readFile(resolve(root, 'index.html'), 'utf8');
+assert.match(classicHome, /class="wrap"/u);
+assert.match(classicHome, /BA KHÔNG GIAN TÌM HIỂU/u);
+assert.doesNotMatch(classicHome, /role="tablist"|class="app-nav"|class="tab"/u,
+  'Rejected tab-based homepage interface must not be shipped.');
 assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
   'The original app must not be replaced by the public landing page.');
 assert.match(app, /27 lĩnh vực tri thức/u);
@@ -92,7 +98,7 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
-  '/xuong-so/', '/bang-gia.html'
+  '/xuong-so/', '/bang-gia.html', '/tools/minh-triet-all-in-one-offline.html'
 ]) assert.ok(home.includes(path), 'Homepage navigation missing ' + path);
 
 for (const id of ['001', '002', '003']) {
@@ -121,7 +127,8 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/xuong-so/', '/bang-gia.html',
-  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html'
+  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/tools/minh-triet-all-in-one-offline.html'
 ]) {
   assert.ok(sitemap.includes(path), 'Missing route from sitemap: ' + path);
   assert.ok(rootSw.includes(path), 'Missing route from service-worker cache: ' + path);
@@ -134,7 +141,8 @@ const publicHtml = files.filter(path =>
   path.startsWith('dat-dich-vu/') ||
   path.startsWith('xuong-so/') ||
   path.startsWith('hieu-dao-tang-le/') ||
-  path.startsWith('bien-khao/')
+  path.startsWith('bien-khao/') ||
+  path.startsWith('tools/')
 );
 const forbiddenTerms = [
   /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i,
