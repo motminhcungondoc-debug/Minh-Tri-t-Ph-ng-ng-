@@ -75,6 +75,13 @@ assert.match(allInOne, /dialog::backdrop/u, 'Modal backdrop styling missing.');
 assert.match(allInOne, /prefers-reduced-motion/u, 'Reduced-motion support missing.');
 
 assert.match(allInOne, /MTPD3/u);
+assert.match(allInOne, /MTPD2/u, 'Legacy license compatibility must remain.');
+assert.match(allInOne, /stressCompanionHtml/u, 'Five-axis report helper missing.');
+const pshMatch = allInOne.match(/<script type="application\\/json" id="psh-matrix">([\\s\\S]*?)<\\/script>/u);
+assert.ok(pshMatch, 'Embedded Phật Số Học matrix missing.');
+const pshMatrix = JSON.parse(pshMatch[1]);
+assert.equal(pshMatrix.interactions.length, 81, 'Expected 81 Phật Số Học pairings.');
+assert.equal(pshMatrix.questionLenses.length, 5, 'Expected five Phật Số Học lenses.');
 assert.match(allInOne, /stressCompanionHtml/u);
 assert.match(allInOne, /id="psh-matrix"/u);
 assert.match(allInOne, /partnerBrand/u);
@@ -125,6 +132,11 @@ assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách 
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
+assert.doesNotMatch(funeral, /nêu trường hợp người chết do dịch bệnh không để quá 24 giờ/u);
+assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
+assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
+assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
+assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
 assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
@@ -144,6 +156,7 @@ const researchPages = [
 ];
 for (const file of researchPages) {
   const page = await readFile(resolve(root, file), 'utf8');
+  assert.ok(page.includes('Khung Luận Giải Đồng Hành &amp; Giải Tỏa Stress 5 Trục'), 'Missing five-axis framework in ' + file);
   assert.match(page, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật:<\/strong> Viễn Phương/u, 'Missing author byline in ' + file);
   assert.match(page, /Hiệu:<\/strong> Hàn Viễn/u, 'Missing courtesy name in ' + file);
   assert.match(page, /Lâm Mộc Lan/u, 'Missing literary byline in ' + file);
@@ -185,7 +198,7 @@ assert.match(home, /class="bento"/u, 'Homepage must retain Bento card groups.');
 assert.match(allInOne, /\.tabs\{position:sticky;top:8px/u, 'Desktop module tabs must remain sticky.');
 assert.match(allInOne, /\.tabs\{position:fixed;left:0;right:0;bottom:0/u, 'Mobile module tabs must remain fixed at the bottom.');
 assert.match(allInOne, /env\(safe-area-inset-bottom\)/u, 'All-in-One mobile tabs/dialogs must respect safe-area insets.');
-for (const id of ['num','bud','ich','license']) {
+for (const id of ['num','bud','ich','license','mem']) {
   assert.match(allInOne, new RegExp('<dialog id="' + id + 'Dialog"', 'u'), 'Missing native modal: ' + id);
   assert.match(allInOne, new RegExp('data-tab="' + id + '"', 'u'), 'Missing modal opener: ' + id);
   assert.match(allInOne, new RegExp('data-close-dialog="' + id + 'Dialog"', 'u'), 'Missing modal close control: ' + id);
