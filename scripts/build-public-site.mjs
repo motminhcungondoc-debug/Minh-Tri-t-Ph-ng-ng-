@@ -51,7 +51,7 @@ const pages = [
   ['public-site/approved-samples/phat-so-hoc-003.html', 'ban-doc-mau/phat-so-hoc-003.html'],
   ['public-site/approved-pricing.html', 'bang-gia.html'],
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
-  ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
+  ['public-site/xuong-so/index.html', 'xuong-so/index.html'],\n  ['tools/minh-triet-all-in-one-offline.html', 'tools/minh-triet-all-in-one-offline.html'],
   ['public-site/hieu-dao-tang-le/index.html', 'hieu-dao-tang-le/index.html'],
   ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],
   ['public-site/bien-khao/bat-tu-tu-tru-dan-nhap.html', 'bien-khao/bat-tu-tu-tru-dan-nhap.html'],
@@ -128,7 +128,7 @@ const urls = [
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/',
-  '/hieu-dao-tang-le/index.html',
+  '/hieu-dao-tang-le/index.html', '/tools/minh-triet-all-in-one-offline.html',
   '/bien-khao/',
   ...researchLinks.map(([, path]) => '/bien-khao/' + path),
   '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'
@@ -152,7 +152,7 @@ const cache = urls.concat([
   '/data/catalog/phat-so-hoc-profile-modules-v2.json',
   '/data/questionnaires/intake-v1.json',
   '/data/catalog/source-register.json',
-  '/metadata/author-metadata.json'
+  '/metadata/author-metadata.json',\n  '/data/zhouyi/received-text-mit.json',\n  '/data/zhouyi/NOTICE.md',\n  '/tools/minh-triet-all-in-one-offline.html'
 ]);
 const sw = [
   "const CACHE = 'minh-triet-approved-public-v3';",
