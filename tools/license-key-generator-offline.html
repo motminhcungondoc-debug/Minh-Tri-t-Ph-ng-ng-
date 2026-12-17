@@ -8,7 +8,8 @@
 <section class="card warn"><b>Bảo mật bắt buộc</b><p>Private Key là quyền cấp phép của toàn bộ sản phẩm. Không gửi cho học viên/đại lý, không đưa vào GitHub, website, email công khai hoặc ứng dụng All-in-One. Giữ ít nhất hai bản sao ngoại tuyến ở nơi an toàn. Nếu nghi lộ khóa, phải tạo cặp khóa mới, thay Public Key trong ứng dụng và phát hành lại phần mềm; khóa cũ không thể thu hồi tức thời trên các máy offline.</p><p class="hint">Giấy phép offline kiểm tra ngày theo đồng hồ thiết bị; không thể chống tuyệt đối chỉnh lùi đồng hồ hoặc sửa mã nguồn client. Với B2B cần thu hồi tập trung / kiểm soát thiết bị, phải có máy chủ xác thực khi online.</p></section>
 </main><script>
 let signingKey=null,lastToken="",lastPayload=null;
-const $=id=>document.getElementById(id);\nconst APP_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE6t+KAyVZxWWYiDpe/nSOpHZrzuezPRQbQ2Trfe5clxP3a39hOFDZvEpMQuec6QD0REJNil8FcvgI5eSRc6Y9wQ==";
+const $=id=>document.getElementById(id);
+const APP_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE6t+KAyVZxWWYiDpe/nSOpHZrzuezPRQbQ2Trfe5clxP3a39hOFDZvEpMQuec6QD0REJNil8FcvgI5eSRc6Y9wQ==";
 const b64u=bytes=>{let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_")};
 const fromPem=pem=>{const b64=pem.replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\s/g,"");const raw=atob(b64);return Uint8Array.from(raw,c=>c.charCodeAt(0))};
 const validDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
