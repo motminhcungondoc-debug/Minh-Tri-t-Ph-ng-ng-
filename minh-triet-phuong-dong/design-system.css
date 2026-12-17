@@ -1,0 +1,58 @@
+/* Minh Triet Phuong Dong — single approved visual system
+   Direction: contemporary premium, restrained East-Asian classical character.
+   Shared by the main PWA and its ritual/sutra research view. */
+:root{
+  --mt-ink:#202c26;--mt-forest:#18382d;--mt-forest-2:#294b3b;
+  --mt-paper:#f4f0e6;--mt-paper-2:#fbf8f0;--mt-gold:#b4935b;
+  --mt-gold-soft:#dfc99e;--mt-line:#ded5c3;--mt-muted:#716f64;
+  --mt-card-shadow:0 12px 32px rgba(28,45,35,.075);
+  --mt-ui:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mt-serif:Cambria,Georgia,"Times New Roman",serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--mt-paper)!important;color:var(--mt-ink)!important;font-family:var(--mt-ui)!important}
+h1,h2,h3,h4,h5,h6,.hero h1,.section-head h2,.atlas-hero h1,.atlas-section h2,.atlas-card h3{font-family:var(--mt-serif)!important;letter-spacing:normal}
+a{ text-underline-offset:3px }
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--mt-gold)!important;outline-offset:3px}
+.topbar,.mt-sidebar{background:var(--mt-forest)!important}
+.mt-sidebar{border-right:1px solid rgba(223,201,158,.22)}
+.mt-sidebar-brand .brand-mark{background:var(--mt-gold)!important;color:#1b3026!important}
+.mt-sidebar-nav a{border-radius:9px;transition:background .18s ease,color .18s ease}
+.mt-sidebar-nav a:hover,.mt-sidebar-nav a[aria-current="page"]{background:rgba(223,201,158,.14)!important;color:#f5e8c9!important}
+.topbar{box-shadow:0 4px 18px rgba(18,37,28,.12)}
+.hero,.atlas-hero{background:linear-gradient(118deg,rgba(20,48,37,.97),rgba(42,72,54,.92))!important;border:1px solid rgba(180,147,91,.45);box-shadow:0 18px 42px rgba(22,42,31,.15)}
+.hero:after{border-color:rgba(223,201,158,.38)!important}
+.hero .eyebrow,.atlas-kicker,.eyebrow{color:var(--mt-gold)!important}
+.hero h1,.hero p,.atlas-hero h1,.atlas-hero p{color:#f7f1e5!important}
+.hero h1 em{color:var(--mt-gold-soft)!important}
+.section{scroll-margin-top:82px}
+.section-head h2,.atlas-section h2{color:var(--mt-forest)!important}
+.tier,.feature-card,.content-card,.source-panel,.source-item,.faq details,.ritual-collection,.atlas-card,.sources,.item,.status-card,.module-card{
+  border:1px solid var(--mt-line)!important;box-shadow:var(--mt-card-shadow)!important;
+}
+.tier,.feature-card,.content-card,.source-panel,.source-item,.faq details,.ritual-collection,.atlas-card,.sources,.item,.status-card{
+  background:var(--mt-paper-2)!important;border-radius:14px!important;
+}
+.tier h3,.feature-card h3,.atlas-card h3,.group h2{color:var(--mt-forest)!important}
+.pill,.atlas-tag{border-radius:999px!important;letter-spacing:.06em}
+.btn.primary,.hero-actions .primary{background:var(--mt-forest)!important;border-color:var(--mt-gold)!important;color:#fff8e9!important}
+.btn.primary:hover{background:var(--mt-forest-2)!important}
+.btn.outline,.btn.ghost{border-color:var(--mt-gold)!important;color:var(--mt-forest)!important}
+.module-card{border-radius:12px!important}
+.ritual-resource-links{gap:10px}
+.ritual-resource-links .btn{min-height:44px}
+.atlas-wrap,.wrap{color:var(--mt-ink)}
+.atlas-hero{border-radius:16px!important}
+.atlas-card{padding:18px!important}
+.atlas-card p,.atlas-card li,.atlas-lead,.item p{color:var(--mt-muted)!important}
+.atlas-table th{background:#e8e2d3!important;color:var(--mt-forest)!important}
+.atlas-note,.notice{background:#eee7d8!important;border-left-color:var(--mt-gold)!important}
+.atlas-footer,.footer{border-color:var(--mt-line)!important}
+@media(max-width:760px){
+ .hero{border-radius:13px!important}
+ .section{padding-left:15px!important;padding-right:15px!important}
+ .atlas-wrap{padding-left:14px!important;padding-right:14px!important}
+ .atlas-grid,.grid{grid-template-columns:1fr!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

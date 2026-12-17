@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-10",
+  "purpose": "Danh mục tiếp nhận nguồn công khai; không đồng nghĩa đã nhập toàn văn.",
+  "rules": [
+    "Lưu metadata và URL trước; chỉ nhập toàn văn khi quyền sử dụng của đúng bản/ấn bản đã được kiểm tra.",
+    "Tách tác phẩm gốc, bản chép, bản dịch, chú giải, ảnh quét và dữ liệu biên tập.",
+    "Với CC BY-SA: ghi công, giữ giấy phép tương thích cho phần phái sinh.",
+    "Với CC BY-NC-SA hoặc hạn chế phi thương mại: không dùng cho sản phẩm có thu phí nếu chưa có chấp thuận riêng.",
+    "Không crawl hàng loạt nguồn cấm tự động tải; không sao chép dữ liệu cá nhân hoặc nội dung không liên quan."
+  ],
+  "works": [
+    {
+      "id": "WORK-KIEU-1911-TVK",
+      "title": "Truyện Kiều (bản Trương Vĩnh Ký 1911)",
+      "creator": "Nguyễn Du",
+      "editor_transcriber": "Trương Vĩnh Ký",
+      "illustrator": "Nguyễn Hữu Nhiêu",
+      "publication": {
+        "place": "Sài Gòn",
+        "publisher": "F.-H. Schneider",
+        "year": 1911,
+        "edition": "Tái bản lần thứ ba"
+      },
+      "language": [
+        "vi",
+        "nom",
+        "fr"
+      ],
+      "work_type": "truyện thơ lục bát",
+      "canonical_line_count": 3254,
+      "source_ids": [
+        "SRC-WIKISOURCE-KIEU-1911",
+        "SRC-NATIONAL-DIGITAL-CULTURE-KIEU"
+      ],
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u_(b%E1%BA%A3n_Tr%C6%B0%C6%A1ng_V%C4%A9nh_K%C3%BD_1911)",
+      "work_rights_status": "public_domain_claimed_by_source",
+      "transcription_rights_status": "CC-BY-SA-4.0-page-contribution",
+      "commercial_use": "allowed_only_if_CC_BY_SA_attribution_and_sharealike_obligations_are_met; verify each image separately",
+      "import_status": "metadata_seeded_full_text_not_yet_imported",
+      "notes": [
+        "Không mặc định bản 1911 là bản chuẩn duy nhất của toàn bộ Truyện Kiều.",
+        "Giữ nguyên văn bản và chú giải của bản 1911 thành một edition riêng; không trộn với bản Nôm Liễu Văn Đường hoặc bản Quốc ngữ khác.",
+        "Cần kiểm đếm 3.254 câu, xác định đánh số, dấu câu, dị bản và đối chiếu scan trước khi bật Bói Kiều."
+      ]
+    },
+    {
+      "id": "CORPUS-CBETA-2026",
+      "title": "CBETA Electronic Buddhist Text Archive",
+      "source_ids": [
+        "SRC-CBETA-TERMS-2026"
+      ],
+      "source_url": "https://cbeta.org/en",
+      "rights_status": "item_level_rights_review_required",
+      "commercial_use": "blocked_without_specific_permission_for_noncommercial_or_excluded_items",
+      "import_status": "catalogue_link_only",
+      "notes": [
+        "Không coi toàn bộ CBETA là một giấy phép đồng nhất.",
+        "Mỗi kinh/văn bản phải giữ mã CBETA, ấn bản gốc, phiên bản dữ liệu, ghi công và điều kiện giấy phép riêng."
+      ]
+    },
+    {
+      "id": "CORPUS-NOMFOUNDATION",
+      "title": "Vietnamese Nôm Preservation Foundation — Digital Collections",
+      "source_ids": [
+        "SRC-NOMFOUNDATION-KIEU"
+      ],
+      "source_url": "https://lib.nomfoundation.org/",
+      "rights_status": "unknown_for_republication",
+      "commercial_use": "blocked_pending_permission",
+      "import_status": "catalogue_link_only"
+    },
+    {
+      "id": "WORK-KIEU-CHIEM-VAN-THI",
+      "title": "Truyện Kiều — bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú",
+      "creator": "Nguyễn Du",
+      "edition": {
+        "wikisource_page": "Truyện Kiều",
+        "revision_id": "205132",
+        "last_source_revision_date": "2026-05-06"
+      },
+      "source_ids": [
+        "SRC-WIKISOURCE-KIEU-CHIEM-VAN-THI"
+      ],
+      "source_url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u",
+      "expected_verse_count": 3254,
+      "work_rights_status": "public_domain_claimed_by_source",
+      "transcription_rights_status": "CC-BY-SA-4.0-page-contribution",
+      "commercial_use": "allowed_only_if_CC_BY_SA_attribution_and_sharealike_obligations_are_met; verify each image separately",
+      "import_status": "source_verified_metadata_only_full_text_not_yet_imported",
+      "notes": [
+        "Trang nguồn tự mô tả văn bản là bản Chiêm Vân Thị dưới tựa Thúy Kiều Truyện tường chú.",
+        "Trang hiển thị câu đánh số đến 3254 và ghi tác phẩm thuộc phạm vi công cộng; nội dung trang theo CC BY-SA.",
+        "Không gộp với bản Trương Vĩnh Ký 1911; giữ thành edition riêng."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "schema_version": "1.0.0",
+  "register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+  "updated_at": "2026-12-12",
+  "byline": {
+    "author": "VIỄN PHƯƠNG",
+    "role": "Tác giả – Biên khảo và nghiên cứu",
+    "honorific": "Hàn Viễn"
+  },
+  "policy": "Mỗi bản chứng được lưu riêng. Mục lục không đồng nghĩa toàn văn; bản scan công khai không đồng nghĩa quyền tái phân phối. Không chuyển khoa thành sớ hoặc gộp truyền bản khác nhau.",
+  "work_witnesses": [
+    {
+      "id": "WIT-THUY-LUC-AC340",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "AC.340",
+      "date": "Cảnh Thịnh 5 (1797)",
+      "format": "bản in",
+      "pages": 122,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-VHT19",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "VHt.19",
+      "date": "Thành Thái 6 (1894)",
+      "format": "bản in",
+      "pages": 150,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued",
+      "creator": "Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu (theo Creator field của Nom Foundation cho bản Thắng Nghiêm 1894)",
+      "pages_by_catalogue": {
+        "vien_han_nom": 150,
+        "nom_foundation": 152
+      },
+      "note": "Giữ nguyên sai khác số trang giữa hai hồ sơ thư mục; không tự chọn một con số làm chuẩn.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-VHT12",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "VHt.12",
+      "date": "cùng lần in với VHt.19",
+      "format": "bản in",
+      "pages": 106,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-SAPD2348",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "Paris SA.PD.2348",
+      "date": null,
+      "format": "bản in",
+      "pages": 288,
+      "repository": "Paris",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-AC92",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "AC.92",
+      "date": null,
+      "format": "bản viết",
+      "pages": 106,
+      "repository": "Viện Nghiên cứu Hán Nôm",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-3638"
+      ],
+      "status": "catalogued",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q01",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1371 / nlvnpf-1348-01",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 78,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q02",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1372 / nlvnpf-1348-02",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 87,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q03",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1373 / nlvnpf-1348-03",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 72,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q04",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1374",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 78,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1894-Q06",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1376 / nlvnpf-1348-06",
+      "date": "1894",
+      "format": "bản khắc in số hóa",
+      "pages": 75,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1894"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1924-Q01",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1052 / nlvnpf-1347-01",
+      "date": "1924",
+      "format": "bản khắc in số hóa",
+      "pages": 54,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1924"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1924-Q02",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1053 / nlvnpf-1347-02",
+      "date": "1924",
+      "format": "bản khắc in số hóa",
+      "pages": 66,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1924"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-NLV-1924-Q04",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.1054 / nlvnpf-1347-04",
+      "date": "1924",
+      "format": "bản khắc in số hóa",
+      "pages": 60,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-1924"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-TOAN-TAP-1887",
+      "work": "Thủy Lục toàn tập 水陸全集",
+      "edition": "Hồng Phúc Tự tàng bản, R.1067",
+      "date": "Đồng Khánh 2 (1887)",
+      "format": "bản khắc in số hóa",
+      "pages": 59,
+      "repository": "Thư viện Quốc gia Việt Nam",
+      "source_refs": [
+        "SRC-NLV-THUY-LUC-TOAN-TAP-1887"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-PHONHAN-043",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "PNVNPF-031-02 / 普仁禪寺043",
+      "date": "chưa rõ",
+      "format": "bản khắc in",
+      "pages": 158,
+      "repository": "Chùa Phổ Nhân / Nom Foundation",
+      "creator": "Anonymous",
+      "source_refs": [
+        "SRC-NOMFOUNDATION-THUY-LUC-PHONHAN-043"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Mục lục riêng gồm Mông Sơn, Thăng bảo đài, Chúc thực, Thập cúng, Thỉnh Mục Liên, Thỉnh Địa Tạng, Thụ phướn, Giải kết, Mãn tán tạ khóa nghi.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-MANUSCRIPT-137",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "TNVNPF-137",
+      "date": "chưa rõ",
+      "format": "thủ bản viết tay",
+      "pages": 122,
+      "repository": "Nom Foundation / Chùa Thắng Nghiêm Shaman",
+      "creator": "Anonymous",
+      "source_refs": [
+        "SRC-NOMFOUNDATION-THUY-LUC-MANUSCRIPT-137"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Mục lục riêng gồm Triệu linh, Giải kết, Tạ quá, Kết giải, Tam phủ, Đối khám, Tiếp linh.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-TAPTU-041",
+      "work": "Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "edition": "PNVNPF-030 / 普仁禪寺041",
+      "date": "Quý Dậu (chưa định niên)",
+      "format": "bản khắc in",
+      "pages": 122,
+      "repository": "Chùa Phổ Nhân / Nom Foundation",
+      "creator": "Tỷ khiêu, tự Tịnh Trinh, hiệu Từ Sĩ thọ trì (theo metadata)",
+      "source_refs": [
+        "SRC-NOMFOUNDATION-THUY-LUC-TAPTU-041"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Mục lục ghi Phóng sinh, Phóng đăng, Thăng bảo đài, Mông Sơn, Mãn tán tạ khóa nghi.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-TN032-430",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "TN.032/TN.033/TN.035",
+      "date": "1894",
+      "format": "bản khắc in, 3 quyển",
+      "pages": 430,
+      "repository": "Việt Điển",
+      "creator": "Trúc Lâm Tuệ Đăng Hòa thượng Chân Nguyên Diệu (metadata)",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-430"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Các quyển ghi 152/132/148 trang, cộng 432; bộ đếm ghi 430.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-PHONHAN-434",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "bản Phổ Nhân, 3 quyển",
+      "date": "chưa rõ",
+      "format": "bản khắc in",
+      "pages": 434,
+      "repository": "Việt Điển / Chùa Phổ Nhân",
+      "creator": "khuyết",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-434"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Bộ đếm 434; mô tả từng quyển 136/158/148, cộng 442.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-THUY-LUC-R584-74",
+      "work": "Thủy Lục chư khoa 水陸諸科",
+      "edition": "R.584",
+      "date": "chưa rõ",
+      "format": "bản khắc in",
+      "pages": 74,
+      "repository": "Hồng Phúc Tự / Việt Điển",
+      "creator": "chưa rõ",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-74"
+      ],
+      "status": "digitized_catalogue",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "WIT-CUNG-PHAT-TNVNPF134",
+      "work": "Cúng Phật khoa 供佛科",
+      "edition": "tnvnpf-134",
+      "date": "chưa rõ",
+      "format": "thủ bản chữ Hán",
+      "pages": 193,
+      "repository": "Digitizing Việt Nam / Việt Điển",
+      "creator": "khuyết",
+      "source_refs": [
+        "SRC-DVN-CUNG-PHAT-KHOA-001",
+        "SRC-VIETDIEN-CUNG-PHAT-185"
+      ],
+      "status": "digitized_catalogue",
+      "note": "Việt Điển đếm 185; Digitizing Việt Nam mô tả 193; thiếu trang 2, 4, 67 theo metadata.",
+      "image_rights_status": "review_required",
+      "text_rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    }
+  ],
+  "ritual_entries": [
+    {
+      "id": "RIT-EV-001",
+      "title": "Cúng Phật khoa",
+      "han_title": "供佛科",
+      "kind": "khoa",
+      "tradition": "Phật giáo",
+      "witness": "Thủ bản chữ Hán, VNPF SAT item 1526",
+      "attested_components": [
+        "Phát tấu khoa 發奏科",
+        "Phát đại quan đan khoa 發大關單科",
+        "Tiếp linh khoa 接靈科",
+        "Triệu linh khoa 召靈科"
+      ],
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-002",
+      "title": "Phát tấu khoa",
+      "han_title": "發奏科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ trong thủ bản Cúng Phật khoa",
+      "witness": "VNPF SAT item 1526",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-003",
+      "title": "Phát đại quan đan khoa",
+      "han_title": "發大關單科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ trong thủ bản Cúng Phật khoa",
+      "witness": "VNPF SAT item 1526",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-004",
+      "title": "Tiếp linh khoa",
+      "han_title": "接靈科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ",
+      "witness": "VNPF SAT item 1526 và item 1529",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-VNPF-THUY-LUC-1529"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-005",
+      "title": "Triệu linh khoa",
+      "han_title": "召靈科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ",
+      "witness": "VNPF SAT item 1526 và item 1529",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-VNPF-THUY-LUC-1529"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-006",
+      "title": "Tam phủ đối khám khoa",
+      "han_title": "三府對勘科",
+      "kind": "khoa",
+      "tradition": "Khoa lễ đàn Thượng trong khảo cứu Hán Nôm",
+      "witness": "Bài nghiên cứu đăng Tạp chí Hán Nôm số 3/2004",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004",
+        "SRC-VNPF-THUY-LUC-1529"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-007",
+      "title": "Khoa cúng Tổ",
+      "han_title": null,
+      "kind": "khoa",
+      "tradition": "Phật giáo tại một số chùa miền Bắc",
+      "witness": "Nghiên cứu về khoa cúng Tổ tại một số chùa miền Bắc",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-PHATHOC-CUNGTO-001"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-008",
+      "title": "Mông Sơn, Du Già, Phát tấu, Phá ngục, Giải oan, Cắt kết, Thập cúng",
+      "han_title": null,
+      "kind": "nhóm khoa",
+      "tradition": "Thủy Lục chư khoa trong nghiên cứu Hán Nôm",
+      "witness": "Bài nghiên cứu Hán Nôm về khoa lễ đàn Thượng",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-009",
+      "title": "Tạp Tiếu chư khoa — Liễu Chàng",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Liễu Chàng",
+      "witness": "Bản khắc 1848, 5 tập, 37 khoa, 380 trang",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-010",
+      "title": "Tạp Tiếu chư khoa — Yên Viên",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Yên Viên",
+      "witness": "Bản khắc 1858, 7 tập, 444 trang",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-011",
+      "title": "Tạp Tiếu chư khoa — Xuân Lôi",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Xuân Lôi",
+      "witness": "Bản khắc 1892, 5 tập, 57 khoa",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-012",
+      "title": "Pháp Sự Khoa Nghi",
+      "han_title": null,
+      "kind": "bộ sách",
+      "tradition": "Phật giáo",
+      "witness": "3 tập; Chùa Quang Thiện, California; ấn hành 2002",
+      "status": "digital_text_reference",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-013",
+      "title": "Nghi Di Kim quan",
+      "han_title": null,
+      "kind": "nghi lễ tang chế",
+      "tradition": "Phật giáo; Pháp Sự Khoa Nghi, Tập II",
+      "witness": "Mục lục Tập II",
+      "status": "contents_attested",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "note": "Không đồng nhất với một văn bản mang tên Sớ Di quan.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-014",
+      "title": "Văn sớ cúng Phật lễ cải táng",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Phật giáo; Pháp Sự Khoa Nghi, Tập III",
+      "witness": "Mục lục ghi 3 bản",
+      "status": "contents_attested",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-015",
+      "title": "Sớ Tiếp linh, Sớ Phật âm, Sớ Trạng mã, Sớ Biểu âm, Sớ Cấp vong",
+      "han_title": null,
+      "kind": "sớ/trạng",
+      "tradition": "Một khảo sát khóa lễ cầu siêu tại chùa Phúc Khánh, Hà Nội",
+      "witness": "Nghiên cứu thực hành năm 2009; không phải mẫu chung toàn quốc",
+      "status": "practice_attested",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-016",
+      "title": "Thủy Lục chư khoa — mô tả 6 quyển/36 khoa",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo nghi lễ",
+      "witness": "Một bài nghiên cứu Hán Nôm; cần đối chiếu đúng bản được nghiên cứu",
+      "status": "secondary_study_attested",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "note": "Không chuyển 36 khoa sang mọi truyền bản Thủy Lục.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-017",
+      "title": "Khoa Cúng Phương Tiện — nhóm 52 cuốn",
+      "han_title": null,
+      "kind": "bộ sưu tập ứng dụng",
+      "tradition": "Phật giáo",
+      "witness": "Hồ sơ ứng dụng Nhân Gian Phật Giáo",
+      "status": "collection_count_attested_inventory_pending",
+      "source_refs": [
+        "SRC-APP-NEUNGIAN-052"
+      ],
+      "note": "Đã có đầu mối số lượng 52; chưa có kiểm kê tên đủ 52 cuốn và bản chứng từng cuốn.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-018",
+      "title": "Uy nghi Thiền môn — đầu mối thầy Tiến ở Hà Đông",
+      "han_title": null,
+      "kind": "sách",
+      "tradition": "Phật giáo; chưa định danh ấn bản",
+      "witness": null,
+      "status": "owner_lead_unverified",
+      "source_refs": [],
+      "note": "Chưa xác minh được tên đầy đủ, pháp danh, nhan đề trên trang tên sách, nhà xuất bản, năm in hoặc nơi lưu trữ. Không thay bằng sách tên gần giống.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-019",
+      "title": "Sớ Di quan",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Tang lễ; chưa xác định truyền thống và bản chứng",
+      "witness": null,
+      "status": "unverified_search_lead",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002",
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "note": "Chưa tìm thấy bản văn độc lập có nhan đề chính xác Sớ Di quan trong các nguồn đã đối chiếu. Pháp Sự Khoa Nghi có Nghi Di Kim quan; nghiên cứu khác có các nghi Khiển điện/Di quan/Phát hành, nhưng không được đồng nhất các nghi lễ này với một bản sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-020",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮攻文要集",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ hỗn hợp; cần phân loại theo từng văn bản",
+      "witness": "Thư viện Quốc gia, R.1758 / nlvnpf-0448, 71 trang",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "note": "Nhan đề Hán trong metadata ghi 攻文; chưa tự sửa thành 公文. Mục lục nêu nhiều thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-021",
+      "title": "Nghênh sư sớ 迎師疏; Thánh tăng sớ 聖僧疏",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Văn thư nghi lễ trong Tạp Tiếu công văn yếu tập",
+      "witness": "Mục lục Thư viện Quốc gia R.1758",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-022",
+      "title": "Khải phù sứ tổng trạng 啟符使總狀; Sám tạ Thành Hoàng điệp 懺謝城隍牒; Hoàng tuyền cáo 黄泉告",
+      "han_title": null,
+      "kind": "trạng/điệp/cáo",
+      "tradition": "Văn thư nghi lễ trong Tạp Tiếu công văn yếu tập",
+      "witness": "Mục lục Thư viện Quốc gia R.1758",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-023",
+      "title": "Cúng Phật khoa — bản số hóa tnvnpf-134",
+      "han_title": "供佛科",
+      "kind": "thủ bản khoa nghi",
+      "tradition": "Phật giáo",
+      "witness": "Digitizing Việt Nam, 193 trang; thiếu trang 2, 4, 67; shelfmark tnvnpf-134",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-DVN-CUNG-PHAT-KHOA-001"
+      ],
+      "note": "Cùng shelfmark tnvnpf-134: Việt Điển đếm 185 trang; Digitizing Việt Nam mô tả 193 trang. Bản số hóa ghi thiếu trang 2, 4 và 67; giữ cả hai cách đếm, không tự bổ sung trang.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-024",
+      "title": "Tạp Tiếu công văn yếu tập 雜醮公文要集",
+      "han_title": "雜醮公文要集",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ; văn thư nhiều thể loại",
+      "witness": "Thư viện Quốc gia, R.1040 / nlvnpf-1342, bản khắc in, 73 trang",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-GONG-1040"
+      ],
+      "note": "Tóm tắt thư mục ghi 503 bài mẫu gồm sớ, điệp, hịch, trạng, trát, cáo, biểu, từ. 503 là tổng số mẫu thuộc nhiều thể, không phải 503 đầu sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-025",
+      "title": "Tấu Sớ Cúng Văn 奏疏供文",
+      "han_title": "奏疏供文",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ hỗn hợp; có chữ Nôm",
+      "witness": "Viện Nghiên cứu Hán Nôm, mục 3233; 1 bản viết, 180 trang, có mục lục",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-NLV-TAU-SO-CUNG-VAN-3233"
+      ],
+      "note": "Tóm tắt thư mục ghi tấu, sớ, văn cúng, kinh, hịch, sắc, biểu. Viện chưa đưa bản scan lên web.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-026",
+      "title": "Tam giáo sớ văn hợp lục 三教疏文合錄",
+      "han_title": "三教疏文合錄",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nho giáo · Phật giáo · Đạo giáo",
+      "witness": "Ngọc Sơn từ, Hà Thành, 1935; q.thượng 48 ảnh, q.hạ 55 ảnh",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-CHUNOM-TAM-GIAO-SO-VAN-HOP-LUC"
+      ],
+      "note": "Mô tả có các bài: Kiến từ cáo bạch, Phổ khuyến văn, Đầu thành quy y, Khất thiết hương lư, Khất lập đường đàn, Khai quang an vị, Khánh hạ chân hương, Tạ tế văn, Xuân tế văn. Không phải mọi mục đều là sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-027",
+      "title": "Đặng Hoàng Trung văn sao 鄧黃中文抄",
+      "han_title": "鄧黃中文抄",
+      "kind": "tập văn thư nhiều thể",
+      "tradition": "Hán Nôm; văn thư và văn học nghi lễ",
+      "witness": "Viện Nghiên cứu Hán Nôm, mục 952; 2 bản in, 1 bản viết; 266 bài, 4 quyển",
+      "status": "catalogue_attested",
+      "source_refs": [
+        "SRC-HANNOM-DANG-HOANG-TRUNG-VAN-SAO"
+      ],
+      "note": "Quyển 1 có thiếp, biển, điệp, sớ, văn tế; 266 là tổng số bài thuộc nhiều thể loại.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-028",
+      "title": "Công văn tâm nang diệu ngữ 攻文心囊妙語",
+      "han_title": "攻文心囊妙語",
+      "kind": "tập sớ",
+      "tradition": "Nghi lễ Phật giáo và gia tiên",
+      "witness": "q.02 R.1197, 33 trang; q.03 R.2027, 61 trang; Việt Điển ghi tổng 75 bài sớ",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "note": "Metadata nêu các sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, giỗ chạp, vợ tiến chồng. Cần đối chiếu từng mục; không coi 75 là số của mọi truyền bản.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-029",
+      "title": "Công văn tâm nang diệu ngữ q2 攻文心囊妙語",
+      "han_title": "攻文心囊妙語",
+      "kind": "tập sớ",
+      "tradition": "Văn thư nghi lễ",
+      "witness": "TN.057, q.02, 106 trang; metadata ghi 33 bài sớ; thiếu q.01 và q.03",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "note": "Metadata ghi bản q.02 trùng bản đã số hóa tại Thư viện Quốc gia R.1197; cần đối chiếu trước khi cộng với 75 bài của hồ sơ q.02–03.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-030",
+      "title": "Công văn sớ 攻文疏",
+      "han_title": "攻文疏",
+      "kind": "tập sớ và tấu",
+      "tradition": "Bạ tịch / nghi lễ dân gian theo metadata",
+      "witness": "Thủ bản tnvnpf-140, 105 trang bộ đếm / 109 trang mô tả vật lý",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "note": "Metadata ghi Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ. Chữ 攻 trong nhan đề giữ theo bản ghi.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-031",
+      "title": "Công văn độ âm 攻文度音",
+      "han_title": "攻文度音",
+      "kind": "tập văn chầu và sớ",
+      "tradition": "Nghi lễ cầu siêu và gia tiên",
+      "witness": "VHb.169; 1 bản viết, 176 trang, 1 mục lục; Bình Dân Nguyễn Văn Khẩn soạn năm Nhâm Tuất",
+      "status": "institutional_catalogue",
+      "source_refs": [
+        "SRC-HANNOM-CONG-VAN-DO-AM-592"
+      ],
+      "note": "Gồm văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-032",
+      "title": "Các khoa cúng thông dụng 各科供通用",
+      "han_title": "各科供通用",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng dân gian/Phật giáo theo bản chứng",
+      "witness": "tnvnpf-092, thủ bản 108 trang bộ đếm / 110 trang mô tả vật lý",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CAC-KHOA-CUNG-THONG-DUNG"
+      ],
+      "note": "Ghi 4 khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-033",
+      "title": "Cúng Thánh khoa 供聖科",
+      "han_title": "供聖科",
+      "kind": "khoa",
+      "tradition": "Tín ngưỡng Đức Thánh Trần",
+      "witness": "tnvnpf-139, thủ bản 25 trang, Chùa Thắng Nghiêm",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CUNG-THANH-25"
+      ],
+      "note": "Metadata ghi khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-034",
+      "title": "Cúng Tôn sư khoa 供尊師科",
+      "han_title": "供尊師科",
+      "kind": "khoa",
+      "tradition": "Cúng tôn sư/gia tiên tại chùa",
+      "witness": "TN.119, thủ bản 32 trang, Chùa Thắng Nghiêm",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CUNG-TON-SU-32"
+      ],
+      "note": "Metadata ghi cúng tôn sư (gia tiên) vào ngày sóc vọng cho người đã mất; không đồng nhất mọi khoa cúng Tổ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-035",
+      "title": "Chúc thực khoa 祝食科",
+      "han_title": "祝食科",
+      "kind": "khoa",
+      "tradition": "Phật giáo",
+      "witness": "tnvnpf-142, thủ bản 15 trang",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-CHUC-THUC-15"
+      ],
+      "note": "Metadata dẫn Quy sơn sớ 皈山疏 trong nhóm khoa cúng Phật thông dụng.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-036",
+      "title": "Tống thần khoa 送神科",
+      "han_title": "送神科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ theo bản chứng",
+      "witness": "tnvnpf-118, thủ bản 93 trang",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-TONG-THAN-93"
+      ],
+      "note": "Metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa và Quy sơn sớ.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-037",
+      "title": "Tào Động chính tông lịch đại Tổ sư khoa 漕洞正宗歷代祖師科",
+      "han_title": "漕洞正宗歷代祖師科",
+      "kind": "khoa cúng Tổ",
+      "tradition": "Thiền phái Tào Động",
+      "witness": "Chùa Phổ Nhân, 普仁禪寺037, thủ bản 52 trang",
+      "status": "digitized_catalogue",
+      "source_refs": [
+        "SRC-VIETDIEN-TAO-DONG-TO-SU-52"
+      ],
+      "note": "Metadata dẫn sắc phong các Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750).",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-038",
+      "title": "Thủy Lục chư khoa — bản Thắng Nghiêm ba quyển",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "Việt Điển: 3 quyển 430 trang bộ đếm; q1 152, q2 132, q3 148; TN.032/033/035; năm 1894",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-430"
+      ],
+      "note": "Bản Thắng Nghiêm 3 quyển: q1 152, q2 132, q3 148 trang; tổng bộ đếm 430, trong khi tổng từng quyển là 432. Ghi nhận chênh lệch, không tự hiệu chỉnh.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-039",
+      "title": "Thủy Lục chư khoa — bản Hồng Phúc Tự R.584",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "Bản khắc in, 74 trang, Hồng Phúc Tự tàng bản",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-74"
+      ],
+      "note": "Không đồng nhất với Thủy Lục toàn tập 1887.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-040",
+      "title": "Thủy Lục chư khoa — bản Phổ Nhân ba quyển",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "3 quyển, 434 trang bộ đếm; mô tả từng quyển 136/158/148 trang",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-434"
+      ],
+      "note": "Bản Phổ Nhân 3 quyển: bộ đếm 434 trang, mô tả từng quyển 136/158/148 (tổng 442). Giữ riêng cả hai số liệu.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-041",
+      "title": "Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "han_title": "水陸諸科集四",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo",
+      "witness": "Chùa Phổ Nhân, 普仁禪寺041; 122 trang mô tả vật lý, 118 trang bộ đếm",
+      "status": "digitized_primary_witness",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-TAPTU-118"
+      ],
+      "note": "Bản tập tứ Phổ Nhân: 118 trang theo bộ đếm, 122 trang theo mô tả vật lý. Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-042",
+      "title": "Các loại sớ cần phải thu thập",
+      "han_title": null,
+      "kind": "danh sách đầu mối thứ cấp",
+      "tradition": "Chưa xác định",
+      "witness": "Tài liệu tải lên Scribd, 6 trang, người tải lên Duy Khán",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "note": "Liệt kê 63 tên sớ và một danh sách riêng các thể văn khác. Trang Scribd ghi © All Rights Reserved; chỉ dùng làm đầu mối, không sao chép toàn văn.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-043",
+      "title": "Chẩn tế cô hồn sớ (sớ chúng sinh)",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Nghi lễ chẩn tế; chưa xác định truyền bản",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-044",
+      "title": "Sám hối trung thiên sớ",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Chưa xác định",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-045",
+      "title": "Di cung hoán số sớ",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Chưa xác định",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-046",
+      "title": "Sớ Sơn Trang",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Sơn Trang; cần xác định hệ thống thực hành",
+      "witness": "Danh sách thứ cấp Scribd; tài liệu có đoạn mẫu",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-047",
+      "title": "Thổ công sớ",
+      "han_title": null,
+      "kind": "sớ",
+      "tradition": "Gia lễ/tín ngưỡng dân gian; chưa định danh",
+      "witness": "Danh sách thứ cấp Scribd; tài liệu có đoạn mẫu",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-048",
+      "title": "Tam phủ trạng",
+      "han_title": null,
+      "kind": "trạng",
+      "tradition": "Văn thư nghi lễ; chưa xác định hệ phái",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-049",
+      "title": "Lễ kỳ thiên Đế Thích biểu",
+      "han_title": null,
+      "kind": "biểu",
+      "tradition": "Văn thư nghi lễ; chưa xác định",
+      "witness": "Danh sách thứ cấp Scribd",
+      "status": "unverified_secondary_list",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    },
+    {
+      "id": "RIT-EV-050",
+      "title": "Nhóm văn thư phát tấu",
+      "han_title": null,
+      "kind": "nhóm văn thư gồm sứ/quan/điệp/tráp/hịch",
+      "tradition": "Nghi lễ phát tấu; cần đối chiếu từng bản",
+      "witness": "Danh sách thứ cấp Scribd; đối chiếu thêm Cúng Phật khoa VNPF SAT item 1526",
+      "status": "mixed_evidence",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63",
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "note": "Danh sách thứ cấp nêu Khải phù sứ quan, Phát tấu tổng quan, Phát tấu tổng điệp, Sứ giả đơn, Kì thiên quan, Đương niên/đương cảnh tráp, Thiết tướng hịch. Đây là nhiều thể văn thư, không phải bảy đầu sớ. Bản Cúng Phật khoa còn ghi Phát tấu khoa và Phát đại quan đan khoa.",
+      "full_text_status": "not_transcribed",
+      "rights_status": "review_required",
+      "commercial_publication": "not_cleared"
+    }
+  ],
+  "source_statistics": {
+    "so_diep_cong_van_pdf": {
+      "so_cau_an": 3,
+      "so_cau_sieu": 10,
+      "so_khac": 10,
+      "total_so": 23,
+      "diep_cau_sieu": 13,
+      "diep_cung_dam": 8,
+      "trang": 10,
+      "van_khac": 6
+    },
+    "so_register_current_count": 181,
+    "so_register_note": "Sổ tra cứu có 181 tên đầu mục sớ, gồm tên từ mục lục thư viện, bản chứng số hóa, nghiên cứu thực hành và đầu mối thứ cấp. Riêng Thư viện Quốc gia mô tả một bản Tạp Tiếu công văn yếu tập R.1040 có 503 bài mẫu thuộc nhiều thể văn, không phải 503 đầu sớ. Các nguồn khác có bộ Tấu Sớ Cúng Văn 180 trang, Tam giáo sớ văn hợp lục hai quyển và Đặng Hoàng Trung văn sao 266 bài đa thể loại.",
+    "viet_dien_corpus": {
+      "texts": 777,
+      "pages": 100374,
+      "meaning": "Tổng thư mục Hán-Nôm của nền tảng, không phải số khoa nghi hoặc sớ."
+    },
+    "specific_so_counts": {
+      "cong_van_tam_nang_75": 75,
+      "cong_van_tam_nang_q2_33": 33,
+      "cong_van_so_categories": 6,
+      "warning": "75 và 33 có thể trùng do q.02 bản trùng; không cộng trước khi đối chiếu."
+    },
+    "secondary_list_note": "Một tài liệu tải lên Scribd liệt kê 63 tên sớ và các thể văn khác; đây là danh sách thứ cấp, không có nguồn gốc từng bản và được trang đánh dấu © All Rights Reserved. Không dùng làm căn cứ xác nhận toàn bộ 63 bản văn."
+  },
+  "rights_policy": "Mục lục/bản chứng/ảnh số hóa/OCR/toàn văn có quyền riêng. Không suy ra quyền thương mại từ khả năng truy cập. Chỉ chuyển sang cleared khi có giấy phép hoặc điều khoản áp dụng được ghi nhận cho đúng witness và lớp dữ liệu."
+}

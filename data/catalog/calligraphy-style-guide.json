@@ -1,0 +1,105 @@
+{
+  "schema_version": "0.1.0",
+  "status": "curation_plan_not_a_complete_image_corpus",
+  "sample_texts": [
+    {
+      "id": "CALLI-SAMPLE-001",
+      "text": "天地玄黃",
+      "reading_han_viet": "Thiên Địa Huyền Hoàng",
+      "purpose": "Cụm mẫu đối chiếu các thể chữ.",
+      "required_views": ["kaishu", "lishu", "zhuanshu", "caoshu", "kuangcao", "xingshu"],
+      "note": "Chỉ hiển thị tác phẩm có thật và nguồn xác minh; không giả lập tác phẩm danh gia."
+    }
+  ],
+  "styles": [
+    {
+      "id": "kaishu",
+      "name_vi": "Chân thư / Khải thư",
+      "name_zh": "楷書",
+      "pinyin": "kǎishū",
+      "display_role": "core_style",
+      "visual_quality": "thanh nhã, cân đối, nét rõ, kết cấu vững",
+      "candidate_masters": ["歐陽詢 – Âu Dương Tuân", "顏真卿 – Nhan Chân Khanh", "柳公權 – Liễu Công Quyền", "趙孟頫 – Triệu Mạnh Phủ"],
+      "selection_rule": "Chọn tác phẩm có hồ sơ bảo tàng/thư viện, không chọn ảnh chữ in thông thường làm tác phẩm thư pháp."
+    },
+    {
+      "id": "lishu",
+      "name_vi": "Lệ thư",
+      "name_zh": "隸書",
+      "pinyin": "lìshū",
+      "display_role": "core_style",
+      "visual_quality": "ngang rộng, nhịp bút rõ, có độ trang nghiêm",
+      "candidate_masters": ["Hán bi – mẫu bia đời Hán", "文彭 – Văn Bành (mẫu Lệ thư cần chọn tác phẩm cụ thể)"],
+      "selection_rule": "Ưu tiên bản bia/thiếp có provenance, ảnh rõ phần nét và niên đại."
+    },
+    {
+      "id": "zhuanshu",
+      "name_vi": "Triện thư",
+      "name_zh": "篆書",
+      "pinyin": "zhuànshū",
+      "display_role": "core_style",
+      "visual_quality": "cổ kính, đường nét đều, cấu trúc hài hòa",
+      "candidate_masters": ["Tiểu Triện Tần", "鄧石如 – Đặng Thạch Như", "吳讓之 – Ngô Nhượng Chi"],
+      "selection_rule": "Ghi rõ Đại Triện/Tiểu Triện và thời kỳ; không trộn chữ khắc con dấu hiện đại với nguyên tác cổ."
+    },
+    {
+      "id": "caoshu",
+      "name_vi": "Thảo thư",
+      "name_zh": "草書",
+      "pinyin": "cǎoshū",
+      "display_role": "core_style",
+      "visual_quality": "liền mạch, có nhịp, phóng khoáng nhưng vẫn có cấu trúc",
+      "candidate_masters": ["王羲之 – Vương Hi Chi", "孫過庭 – Tôn Quá Đình", "張旭 – Trương Húc", "懷素 – Hoài Tố"],
+      "selection_rule": "Ưu tiên bản có thể đối chiếu từng chữ và có chú giải lối viết."
+    },
+    {
+      "id": "kuangcao",
+      "name_vi": "Cuồng thảo",
+      "name_zh": "狂草",
+      "pinyin": "kuángcǎo",
+      "display_role": "featured_substyle_of_caoshu",
+      "visual_quality": "mạnh, bay, có tiết tấu và bố cục lớn; không chọn kiểu rối hoặc thiếu kiểm soát",
+      "candidate_masters": ["張旭 – Trương Húc", "懷素 – Hoài Tố", "黃庭堅 – Hoàng Đình Kiên", "祝允明 – Chúc Doãn Minh"],
+      "selection_rule": "Chọn tác phẩm cụ thể qua curator; lưu ảnh toàn cảnh và chi tiết nét; có transcription/đối chiếu để người xem đọc được."
+    },
+    {
+      "id": "xingshu",
+      "name_vi": "Hành thư",
+      "name_zh": "行書",
+      "pinyin": "xíngshū",
+      "display_role": "recommended_additional_style",
+      "visual_quality": "mềm mại, tao nhã, dễ đọc hơn Thảo thư",
+      "candidate_masters": ["王羲之 – Vương Hi Chi", "蘇軾 – Tô Thức", "米芾 – Mễ Phất", "董其昌 – Đổng Kỳ Xương", "王鐸 – Vương Đạc"],
+      "selection_rule": "Bổ sung vì đây là thể thư pháp quan trọng, hữu ích làm cầu nối giữa Khải và Thảo."
+    }
+  ],
+  "curation": {
+    "minimum_metadata": ["artist", "artist_name_zh", "date_or_period", "work_title", "script_style", "medium", "dimensions", "collection", "catalogue_url", "image_rights", "image_source", "attribution"],
+    "preferred_sources": ["museum_collections", "national_libraries", "university_museums", "peer_reviewed_catalogues"],
+    "reject": ["watermarked_low_resolution_images", "unattributed_social_media_images", "unverified_font_previews", "generated_fake_attributions"],
+    "rendering": ["zoomable_high_resolution_viewer", "light_and_dark_background", "glyph_transcription", "han_viet_reading", "historical_note", "source_and_rights_panel"],
+    "unverified_name_note": "Tên “Điển Anh Chương” người dùng nhắc chưa xác minh được. Cần tên Hán tự hoặc ảnh mẫu trước khi gán vào danh sách tác giả."
+  },
+  "reference_sources": [
+    {
+      "name": "The Metropolitan Museum of Art – Chinese Calligraphy",
+      "url": "https://www.metmuseum.org/ru/essays/chinese-calligraphy",
+      "use": "Phân loại thể chữ và lịch sử thư pháp."
+    },
+    {
+      "name": "The Metropolitan Museum of Art – Out of Character",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2014/out-of-character",
+      "use": "Mẫu tác phẩm Khải, Lệ, Thảo và hồ sơ danh gia."
+    },
+    {
+      "name": "The Metropolitan Museum of Art – The Embodied Image",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2000/john-b-elliott-collection",
+      "use": "Tư liệu Cuồng thảo của Hoàng Đình Kiên và bối cảnh phong cách."
+    },
+    {
+      "name": "National Palace Museum – Expressive Significance of Brush and Ink",
+      "url": "https://theme.npm.edu.tw/Calligraphy11206/en/page-2",
+      "use": "Tác phẩm và phong cách Chúc Doãn Minh."
+    }
+  ]
+}

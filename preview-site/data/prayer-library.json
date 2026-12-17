@@ -1,0 +1,135 @@
+{
+  "schema_version": "0.1.0",
+  "record_id": "MT-PRAYER-PACK-VIET-001",
+  "title": "Gói Văn khấn Việt hóa — bản biên soạn mở đầu",
+  "editorial_status": "public_sample_editorial_preview",
+  "product": {
+    "name": "Thư viện văn khấn Việt hóa"
+  },
+  "editorial_principles": [
+    "Viết tiếng Việt sáng rõ, trang trọng, có nhịp điệu tự nhiên; tránh Hán Việt dày đặc nếu không cần thiết.",
+    "Phân biệt văn khấn gia đình phổ thông với khoa nghi Phật giáo, Đạo giáo, tín ngưỡng dân gian và nghi thức địa phương.",
+    "Không tự nhận bản biên soạn hiện đại là văn bản cổ hoặc bản dịch nguyên bản.",
+    "Không hứa hẹn linh ứng, đổi vận, khỏi bệnh, phát tài hay kết quả siêu nhiên.",
+    "Mọi thuật ngữ, trình tự nghi lễ hoặc câu chữ trích từ nguồn cổ phải có dẫn nguồn, bản chứng và quyền sử dụng riêng.",
+    "Cho phép người dùng thay tên, ngày tháng, địa chỉ và cách xưng hô phù hợp phong tục gia đình."
+  ],
+  "prayers": [
+    {
+      "id": "PRAYER-ANCESTORS-DAILY-001",
+      "title": "Lời kính cáo gia tiên trong ngày thường",
+      "category": "gia_tien",
+      "occasion": "Dùng khi gia đình thắp hương tưởng niệm tổ tiên vào ngày thường; có thể điều chỉnh theo nếp nhà.",
+      "composition_status": "original_contemporary_vietnamese_composition",
+      "source_status": "Không phải bản dịch hay phiên chép từ một khoa nghi cổ; là bản văn Việt ngữ do dự án biên soạn mới.",
+      "fields": [
+        "Ngày, tháng, năm",
+        "Tên người đại diện gia đình",
+        "Địa chỉ hoặc nơi thờ tự",
+        "Tên người được tưởng niệm nếu có"
+      ],
+      "text": "Kính lạy chư vị tiên tổ, tiên linh nội ngoại, cùng các bậc tiền nhân đã gây dựng và gìn giữ gia phong.\n\nHôm nay, ngày … tháng … năm …, tại …, chúng con là …, cùng toàn thể con cháu trong gia đình, thành kính sửa soạn hương hoa, nước sạch và lễ mọn, dâng trước án thờ để tưởng nhớ tổ tiên.\n\nChúng con ghi lòng công đức sinh thành, dưỡng dục, vun bồi nếp nhà và truyền lại cho con cháu những điều tốt đẹp. Dẫu thời gian đổi thay, con cháu vẫn nguyện gìn giữ tình thân, kính trên nhường dưới, sống ngay thẳng, làm việc thiện lành, chăm lo gia đình và không quên cội nguồn.\n\nNếu trong đời sống thường ngày còn điều gì sơ suất, lời nói hay việc làm chưa trọn, chúng con xin tự nhắc mình sửa đổi, biết nhận lỗi, biết yêu thương và sống có trách nhiệm hơn.\n\nNay kính dâng nén hương lòng, cúi xin chư vị tiên tổ chứng giám tấm lòng tưởng niệm. Nguyện cho gia đình được thuận hòa, người già an vui, trẻ nhỏ chăm ngoan, mọi người giữ được sức khỏe, sự sáng suốt và lòng nhân hậu; gặp việc khó biết bình tĩnh cùng nhau vượt qua, gặp điều lành biết trân trọng và sẻ chia.\n\nLễ bạc lòng thành, trước án kính cáo. Cúi xin chứng giám.",
+      "optional_opening": "Gia đình có nếp niệm Phật có thể thêm câu niệm Phật theo phong tục riêng; không bắt buộc áp dụng cho mọi gia đình.",
+      "editorial_notes": [
+        "Dùng từ 'kính lạy' và 'kính cáo' theo lối văn trang trọng phổ thông; người dùng có thể đổi cách xưng hô theo tập quán gia đình.",
+        "Không nêu một danh sách thần linh hoặc nghi thức cụ thể khi chưa xác định truyền thống.",
+        "Câu kết không hứa hẹn kết quả siêu nhiên; nhấn vào sự hòa thuận, trách nhiệm và tưởng niệm."
+      ],
+      "review_status": "editorial_draft_requires_review_by_vietnamese_literary_editor_and_cultural_reviewer",
+      "version": "0.1.0"
+    },
+    {
+      "id": "PRAYER-ANCESTORS-ANNIVERSARY-001",
+      "title": "Lời tưởng niệm trong ngày giỗ",
+      "category": "gio_ky",
+      "occasion": "Bản nháp Việt ngữ để gia đình tham khảo trong ngày giỗ; cần điều chỉnh theo gia lễ và phong tục từng vùng.",
+      "composition_status": "original_contemporary_vietnamese_composition",
+      "source_status": "Bản biên soạn mới, không phải bản phục dựng nghi thức cổ.",
+      "fields": [
+        "Tên người được tưởng niệm",
+        "Ngày giỗ theo gia đình",
+        "Tên người đại diện",
+        "Địa chỉ nơi hành lễ"
+      ],
+      "text": "Kính lạy hương linh …\n\nHôm nay, ngày … tháng … năm …, nhân ngày tưởng niệm của …, con cháu trong gia đình tề tựu tại …, thành kính dâng nén hương, chén nước và lễ mọn, kính nhớ người đã khuất.\n\nMột đời người có lúc vui buồn, có điều trọn vẹn, cũng có điều còn dang dở. Hôm nay, chúng con xin gác lại những hơn thua thường nhật, cùng nhắc nhớ tình thân, công lao và những kỷ niệm tốt đẹp mà người đã để lại.\n\nCon cháu nguyện sống hòa thuận, biết gìn giữ gia phong, chăm sóc người còn sống, dạy bảo thế hệ sau, giữ gìn những điều tử tế và sửa mình trước khi trách người.\n\nKính mong hương linh an yên nơi cõi của người đã khuất. Chúng con xin thành tâm tưởng niệm, không quên cội nguồn và tình nghĩa gia đình.\n\nNén hương dâng trước, lòng thành kính sau. Cúi xin chứng giám.",
+      "editorial_notes": [
+        "Tên gọi và cách xưng hô cần thay theo vai vế thực tế.",
+        "Không gán một quan niệm về thế giới sau khi chết cho mọi truyền thống.",
+        "Cần người biên tập văn hóa kiểm tra thêm sắc thái vùng miền."
+      ],
+      "review_status": "editorial_draft_requires_review",
+      "version": "0.1.0"
+    },
+    {
+      "id": "PRAYER-FAMILY-WELLBEING-001",
+      "title": "Lời nguyện cầu bình an cho gia đình",
+      "category": "binh_an",
+      "occasion": "Bản lời nguyện Việt ngữ dùng trong sinh hoạt gia đình; không thay thế khoa nghi chuyên biệt.",
+      "composition_status": "original_contemporary_vietnamese_composition",
+      "source_status": "Bản biên soạn mới theo lối diễn đạt phổ thông; không tuyên bố là văn bản cổ.",
+      "fields": [
+        "Ngày tháng",
+        "Tên gia đình hoặc người đại diện",
+        "Nơi thực hiện"
+      ],
+      "text": "Hôm nay, tại …, chúng con cùng hướng lòng về điều thiện lành, thành tâm cầu nguyện cho gia đình được bình an.\n\nNguyện cho mỗi người biết giữ gìn thân thể, chăm sóc tinh thần, sống có chừng mực, biết lắng nghe và tôn trọng nhau. Khi gặp khó khăn, xin cho chúng con đủ bình tĩnh để tìm cách giải quyết; khi có bất đồng, biết nói lời chân thành và biết nhường nhịn đúng lúc.\n\nNguyện cho người đang đau yếu có thêm nghị lực, được chăm sóc và tiếp cận sự chữa trị phù hợp; người đang lo lắng tìm được sự nâng đỡ; người đi xa được bình an trên đường; người ở nhà biết thương yêu và đùm bọc nhau.\n\nChúng con hiểu rằng bình an không chỉ đến từ lời cầu nguyện mà còn từ cách sống mỗi ngày. Xin tự nguyện làm điều lành, tránh điều gây hại, giữ lời hứa và góp phần đem lại sự yên ổn cho những người quanh mình.\n\nLòng thành kính nguyện, cúi xin chứng giám.",
+      "editorial_notes": [
+        "Không khẳng định lời nguyện có thể chữa bệnh hoặc thay thế chăm sóc y tế.",
+        "Có thể dùng như lời nguyện phổ thông; nếu chuyển thành nghi thức của một tôn giáo cụ thể phải được người am hiểu truyền thống thẩm định."
+      ],
+      "review_status": "editorial_draft_requires_review",
+      "version": "0.1.0"
+    }
+  ],
+  "next_editorial_tasks": [
+    "Biên tập văn chương để bảo đảm nhịp điệu, sự trang trọng và tính tự nhiên của tiếng Việt.",
+    "Đối chiếu cách xưng hô, lễ vật và tập quán theo Bắc Bộ, Trung Bộ, Nam Bộ; không gộp thành một quy tắc duy nhất.",
+    "Phân nhóm rõ gia tiên, thần linh theo phong tục địa phương, Phật giáo, Đạo giáo, tín ngưỡng dân gian và nghi lễ tại chùa.",
+    "Mỗi văn bản có người biên soạn, người hiệu đính, ngày cập nhật, nguồn và phạm vi sử dụng."
+  ],
+  "research_status": "preliminary_source_mapping_expanded",
+  "research_references": [
+    {
+      "source_id": "SRC-NLV-GIA-LE-OR-VAN-R61",
+      "finding": "Gia lễ hoặc vấn R.61 là bản viết tay 31 trang, dạng hỏi đáp 52 câu về nghi lễ tế tự; có câu hỏi trực tiếp về ý nghĩa văn khấn, cách dâng hương và số tuần rượu. Đây là tư liệu để hiểu cách người xưa lý giải nghi tiết, không phải mẫu văn khấn phổ quát.",
+      "use_in_project": "Đối chiếu khái niệm và nghi tiết; chưa chép lại nội dung."
+    },
+    {
+      "source_id": "SRC-NLV-THO-MAI-R1816-1897",
+      "finding": "Thọ Mai gia lễ R.1816, bản in 1897, 66 trang; thư mục ghi các nghi thức tang lễ và hương đèn thờ cúng trong thời gian để tang.",
+      "use_in_project": "Lập nhánh nghiên cứu gia lễ/tang lễ riêng; không đồng nhất với văn khấn ngày thường."
+    },
+    {
+      "source_id": "SRC-VASS-GIA-LE-RESEARCH-2014",
+      "finding": "Nghiên cứu của Vũ Việt Bằng cho thấy tư liệu gia lễ Việt Nam có cách cấu trúc và điều chỉnh riêng, không thể dịch nguyên xi gia lễ Trung Quốc rồi coi là tập quán Việt Nam.",
+      "use_in_project": "Nguyên tắc biên soạn theo lịch sử và thực hành Việt Nam; ghi rõ khác biệt vùng miền và quan hệ thân thuộc."
+    },
+    {
+      "source_id": "SRC-NHATNGUYET-VAN-CUNG-2026",
+      "finding": "Có một chỉ mục hiện đại công bố 456 văn bản, trong đó 348 bài có địa chỉ nguồn và 108 bài chưa rõ nguồn.",
+      "use_in_project": "Dùng để phát hiện bài cần truy nguồn; chưa nhập corpus do chưa xác minh giấy phép và độ tin cậy từng dòng."
+    },
+    {
+      "source_id": "SRC-NOMFOUNDATION-HANNOM-DIGITAL-LIBRARY",
+      "finding": "Thư viện số Hán Nôm do VNPF phối hợp với NLV là đầu mối quan trọng để tìm ảnh bản chứng và metadata.",
+      "use_in_project": "Tìm bản gốc để đối chiếu; quyền ảnh được xét riêng."
+    },
+    {
+      "source_id": "SRC-DCV-VAN-KHAN-NOM-2009",
+      "finding": "Có ấn bản Văn khấn cổ truyền Việt Nam. Văn khấn Nôm (Hồng Đức, 2009), 120 trang, chia theo lễ tiết, vòng đời, tại gia và nơi thờ tự.",
+      "use_in_project": "Dùng mục lục thư viện để lập danh sách chủ đề; không sao chép văn bản có bản quyền."
+    },
+    {
+      "source_id": "SRC-EMICLIB-VAN-KHAN-NOM-2019",
+      "finding": "Có sách Văn khấn Nôm truyền thống (2019), 107 trang, giới thiệu văn khấn ở nhiều không gian thờ tự.",
+      "use_in_project": "Đối chiếu phạm vi thể loại; cần mượn/đọc bản sách hợp pháp và không sao chép toàn văn."
+    }
+  ],
+  "editorial_method_updates": [
+    "Không dùng một bài văn khấn trên internet làm chuẩn duy nhất; đối chiếu tối thiểu một thư mục/bản chứng và một nghiên cứu thứ cấp khi đưa ra nhận định lịch sử.",
+    "Phân biệt văn khấn (lời cáo/khấn), văn tế, sớ, sám kệ và văn bản khoa nghi; không gộp chỉ vì cùng xuất hiện trong một bộ sưu tập.",
+    "Phân loại theo không gian và truyền thống: gia tiên tại gia, lễ tiết, vòng đời, đình/đền/miếu/phủ, chùa và các khoa nghi Phật giáo/Đạo giáo.",
+    "Không dùng dữ liệu corpus có nguồn không rõ để làm bản chuẩn; mỗi văn bản phải có source URL, bản chứng, vùng miền, thời điểm và rights status.",
+    "Biên soạn Việt ngữ hiện đại phải ghi là bản biên soạn/diễn đạt lại; chỉ gọi là bản dịch khi có nguyên văn và thông tin bản chứng."
+  ]
+}

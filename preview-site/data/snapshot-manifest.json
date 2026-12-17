@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "status": "static_preview_snapshot_not_authoritative_source",
+  "source_branch": "feature/han-nom-research-library-v0.1",
+  "sync_policy": "Manual snapshots copied unchanged from authoritative root data. Keep root data as source of truth; refresh copies and source_blob_sha values together when root data changes.",
+  "snapshots": [
+    {
+      "source_path": "data/catalog/knowledge-domains.json",
+      "source_blob_sha": "39e1bad4a991ad2f48a92300f59e1bf2bf048c03",
+      "preview_path": "preview-site/data/knowledge-domains.json"
+    },
+    {
+      "source_path": "data/catalog/source-register.json",
+      "source_blob_sha": "03861f22fe0e4456f08a47a929ba08f8fb7ef491",
+      "preview_path": "preview-site/data/source-register.json"
+    },
+    {
+      "source_path": "data/algorithms/algorithm-registry.json",
+      "source_blob_sha": "cce05cfe2094b6a374837e3dd5b3065fd096fa65",
+      "preview_path": "preview-site/data/algorithm-registry.json"
+    },
+    {
+      "source_path": "data/psychology/assessment-catalog.json",
+      "source_blob_sha": "0d9ccb5cd3ee389a85d865911536c0a5e390bfad",
+      "preview_path": "preview-site/data/assessment-catalog.json"
+    },
+    {
+      "source_path": "data/questionnaires/intake-v1.json",
+      "source_blob_sha": "2223d51f533daebc65fc94fd5f22bdbd8a980ff9",
+      "preview_path": "preview-site/data/intake-v1.json"
+    }
+  ]
+}

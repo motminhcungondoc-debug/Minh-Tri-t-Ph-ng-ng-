@@ -1,0 +1,220 @@
+{
+  "schema_version": "0.1.0",
+  "status": "source_catalogue_only_not_a_dictionary_corpus",
+  "policy": {
+    "separate_collections": true,
+    "han_collection": "Tra chữ Hán tiêu chuẩn, chữ dị thể và âm đọc Hán-Việt/Quan thoại.",
+    "han_nom_collection": "Tra chữ Nôm, dị thể Nôm, âm đọc Nôm và dẫn chứng văn bản; không gộp vào mục chữ Hán.",
+    "cross_links_allowed": true,
+    "never_overwrite_original": true,
+    "pinyin_rule": "Pinyin là âm Quan thoại của chữ Hán, không phải âm Hán-Việt; chỉ gán khi nguồn xác nhận. Không tự gán Pinyin cho chữ Nôm.",
+    "rights_rule": "Nguồn tra cứu công khai không mặc nhiên cho phép sao chép, đóng gói offline hoặc bán lại.",
+    "public_views": "Bộ tra Hán-Việt, bộ tra Hán ngữ/Pinyin và bộ tra Hán Nôm có dữ liệu, giao diện và quy tắc biên tập riêng. HAN-LOOKUP là bộ dữ liệu nền tổng hợp, không thay thế các từ điển chuyên biệt."
+  },
+  "collections": [
+    {
+      "id": "HAN-VIET-LOOKUP",
+      "name": "Từ điển Hán–Việt",
+      "data_file": "public-site/research/data/han-viet-core.json",
+      "status": "1012_character_core_records_plus_Thieu_Chuu_layer_in_view_not_exhaustive",
+      "scope": [
+        "chữ Hán",
+        "âm Hán-Việt",
+        "đa âm/ dị đọc",
+        "nghĩa tiếng Việt",
+        "bộ thủ",
+        "số nét",
+        "dị thể",
+        "từ ghép và dẫn chứng khi đã biên tập"
+      ],
+      "record_fields": [
+        "char",
+        "unicode",
+        "han_viet",
+        "meanings",
+        "radical",
+        "strokes",
+        "note",
+        "source_ids"
+      ],
+      "sources": [
+        {
+          "id": "HAN-SRC-THIEU-CHUU",
+          "name": "Hán-Việt Tự Điển – Thiều Chửu",
+          "url": "https://archive.org/search?query=Thi%E1%BB%81u+Ch%E1%BB%ADu+H%C3%A1n+Vi%E1%BB%87t+t%E1%BB%B1+%C4%91i%E1%BB%83n",
+          "use": "Nguồn âm Hán-Việt và nghĩa; xác định ấn bản và quyền bản số."
+        },
+        {
+          "id": "HAN-SRC-UNICODE-UNIHAN",
+          "name": "Unicode Unihan Database",
+          "url": "https://www.unicode.org/reports/tr38/",
+          "use": "Nguồn thuộc tính và âm đọc CJK; không thay thế từ điển học thuật."
+        }
+      ]
+    },
+    {
+      "id": "HAN-NGU-PINYIN-LOOKUP",
+      "name": "Từ điển Hán ngữ – Pinyin Quan thoại",
+      "data_file": "public-site/research/data/han-ngu-pinyin-dictionary.json",
+      "status": "1012_character_core_records_not_exhaustive",
+      "scope": [
+        "chữ giản thể/phồn thể",
+        "âm Quan thoại",
+        "Pinyin có dấu thanh",
+        "nghĩa",
+        "bộ thủ",
+        "số nét",
+        "ví dụ sử dụng khi đã biên tập"
+      ],
+      "record_fields": [
+        "char",
+        "unicode",
+        "pinyin",
+        "meanings",
+        "radical",
+        "strokes",
+        "note",
+        "source_ids"
+      ],
+      "sources": [
+        {
+          "id": "HAN-SRC-UNICODE-UNIHAN",
+          "name": "Unicode Unihan Database",
+          "url": "https://www.unicode.org/reports/tr38/",
+          "use": "Nguồn thuộc tính và âm đọc Quan thoại/Pinyin."
+        }
+      ]
+    },
+    {
+      "id": "HAN-LOOKUP",
+      "name": "Bộ tra chữ Hán",
+      "scope": [
+        "Unicode Han",
+        "chữ giản thể/phồn thể",
+        "dị thể",
+        "bộ thủ",
+        "số nét",
+        "âm Quan thoại",
+        "âm Hán-Việt",
+        "nghĩa theo ngữ cảnh",
+        "từ ghép"
+      ],
+      "record_fields": [
+        "entry_id",
+        "unicode",
+        "glyph",
+        "traditional_form",
+        "simplified_form",
+        "variants",
+        "radical",
+        "stroke_count",
+        "mandarin_readings",
+        "pinyin_tone_marked",
+        "sino_vietnamese_readings",
+        "definitions",
+        "word_examples",
+        "etymology_notes",
+        "attestations",
+        "sources",
+        "rights_status",
+        "confidence",
+        "editorial_history"
+      ],
+      "sources": [
+        {
+          "id": "HAN-SRC-UNICODE-UNIHAN",
+          "name": "Unicode Unihan Database",
+          "url": "https://www.unicode.org/reports/tr38/",
+          "use": "Nguồn nền cho thuộc tính và âm đọc CJK; dùng đúng phiên bản UCD/Unihan.",
+          "rights_status": "unicode_license_3.0_review_notice",
+          "import_status": "candidate_for_offline_import_after_versioned_license_notice"
+        },
+        {
+          "id": "HAN-SRC-KANGXI",
+          "name": "Khang Hy Tự Điển (康熙字典)",
+          "url": "https://zh.wikisource.org/wiki/康熙字典",
+          "use": "Nguồn lịch sử để đối chiếu bộ thủ, âm vận và nghĩa cổ.",
+          "rights_status": "historical_work_public_domain_claim_scan_and_transcription_rights_review",
+          "import_status": "link_and_bibliographic_metadata_first"
+        },
+        {
+          "id": "HAN-SRC-THIEU-CHUU",
+          "name": "Hán-Việt Tự Điển – Thiều Chửu",
+          "url": "https://archive.org/search?query=Thi%E1%BB%81u+Ch%E1%BB%ADu+H%C3%A1n+Vi%E1%BB%87t+t%E1%BB%B1+%C4%91i%E1%BB%83n",
+          "use": "Nguồn âm Hán-Việt và nghĩa; phải xác định chính xác ấn bản, người số hóa và quyền bản số.",
+          "rights_status": "edition_and_scan_rights_review_required",
+          "import_status": "metadata_only_until_review"
+        }
+      ],
+      "role": "master_source_dataset",
+      "status": "1012_master_character_records_not_exhaustive"
+    },
+    {
+      "id": "HAN-NOM-LOOKUP",
+      "name": "Bộ tra chữ Hán Nôm",
+      "scope": [
+        "chữ Nôm",
+        "dị thể Nôm",
+        "âm Nôm",
+        "dẫn chứng",
+        "văn bản nguồn",
+        "trang/tờ/dòng",
+        "chữ chưa mã hóa"
+      ],
+      "record_fields": [
+        "entry_id",
+        "unicode_if_encoded",
+        "internal_glyph_id",
+        "glyph_image_ref",
+        "nom_forms",
+        "readings",
+        "sino_vietnamese_links",
+        "contextual_meanings",
+        "text_attestations",
+        "edition_id",
+        "page_folio_line",
+        "regional_notes",
+        "confidence",
+        "sources",
+        "rights_status",
+        "editorial_history"
+      ],
+      "sources": [
+        {
+          "id": "NOM-SRC-VNPF",
+          "name": "Vietnamese Nôm Preservation Foundation – Nôm Lookup and dictionaries",
+          "url": "https://nomfoundation.org/nom-tools/Nom-Dictionary?uiLang=en",
+          "use": "Nguồn tham khảo quan trọng; có nhiều từ điển và dữ liệu chữ Nôm.",
+          "rights_status": "all_rights_reserved_confirm_permissions",
+          "import_status": "link_only_no_bulk_copy"
+        },
+        {
+          "id": "NOM-SRC-NLV",
+          "name": "Thư viện Quốc gia Việt Nam – Sưu tập Hán Nôm",
+          "url": "https://nlv.gov.vn/ef/han-nom-collection.html",
+          "use": "Tra cứu metadata và xác định bản số hóa/ấn bản; ghi mã thư viện và trang.",
+          "rights_status": "collection_access_not_redistribution_permission",
+          "import_status": "catalogue_and_link_only_until_item_level_rights_check"
+        },
+        {
+          "id": "NOM-SRC-NOMFOUNDATION-LOOKUP-HISTORY",
+          "name": "Lịch sử nguồn dữ liệu Nôm Lookup",
+          "url": "https://www.nomfoundation.org/nom-tools/nom-lookup-tool/nom-lookup-story?uiLang=vn",
+          "use": "Truy nguyên các từ điển nền, nhóm biên soạn và xuất xứ dữ liệu.",
+          "rights_status": "citation_and_metadata_only_until_permission",
+          "import_status": "bibliographic_metadata_only"
+        }
+      ],
+      "data_file": "public-site/research/data/nom-dictionary.json",
+      "status": "66_attested_entries_from_kinh-tu-duc-1870_nom_text"
+    }
+  ],
+  "quality_gates": [
+    "Mỗi mục có ít nhất một nguồn định danh được.",
+    "Âm đọc có thể có nhiều dị đọc; không ép về một đáp án duy nhất.",
+    "Chữ chưa giải mã phải được đánh dấu chưa xác định.",
+    "Dẫn chứng phải chỉ tới văn bản, ấn bản và vị trí.",
+    "Mỗi gói offline phải có giấy phép và phiên bản dữ liệu đi kèm.",
+    "Không scrape hàng loạt hoặc tái phân phối dữ liệu của bên thứ ba khi chưa được phép."
+  ]
+}

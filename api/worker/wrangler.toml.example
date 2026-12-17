@@ -1,0 +1,17 @@
+name = "minh-triet-api"
+main = "index.js"
+compatibility_date = "2026-12-10"
+
+# Copy this file to wrangler.toml only after the owner approves creating/configuring a Cloudflare account.
+# Replace database_id with the D1 database ID created by the owner.
+[[d1_databases]]
+binding = "DB"
+database_name = "minh-triet-db"
+database_id = "REPLACE_WITH_OWNER_CREATED_D1_ID"
+migrations_dir = "../migrations"
+
+[vars]
+# Payment endpoints remain disabled unless the owner explicitly approves activation.
+PAYMENTS_ENABLED = "false"
+# Never put real bank details or webhook secrets here.
+# Set secrets with the platform secret manager after owner approval.

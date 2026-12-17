@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#203a30"><meta name="robots" content="index,follow">
+<title>Từ điển thuật ngữ & cách đọc nền tảng · Minh Triết Phương Đông</title>
+<meta name="description" content="Từ điển học tập về thuật ngữ, âm Hán-Việt, Pinyin và cách đọc cơ bản trong Tử Vi, Bát Tự, Phong thủy, Bát Trạch, Địa lý Tả Ao, Phật Số Học và Tâm lý học.">
+<style>
+:root{--ink:#20352b;--green:#244b39;--gold:#b58a4d;--paper:#f6f4ed;--line:#e4e3d9;--white:#fffefa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Arial,"Segoe UI",sans-serif}
+header{padding:34px clamp(18px,5vw,64px);background:linear-gradient(120deg,#172d27,#315542);color:#fff8e9}
+header h1{font:clamp(30px,4vw,46px)/1.15 Georgia,serif;margin:12px 0}
+header p{max-width:900px;color:#e1e7dd}header a{color:#e8d5ae}
+main{width:min(1120px,calc(100% - 28px));margin:24px auto 100px}
+.notice,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:17px;margin:12px 0}
+.notice{background:#f3eddf;border-left:4px solid var(--gold)}
+.tools{position:sticky;top:0;z-index:20;background:#f6f4edee;backdrop-filter:blur(12px);padding:12px 0}
+input{width:100%;min-height:48px;border:1px solid #c9d0c5;border-radius:12px;padding:12px 14px;font:inherit;background:white}
+.filters{display:flex;gap:8px;overflow:auto;padding:10px 0}
+.filters button{white-space:nowrap;border:1px solid #d5d9cf;border-radius:22px;background:#fffefa;padding:9px 13px;color:var(--green);font-weight:700}
+.filters button[aria-pressed=true]{background:var(--green);color:#fff}
+h2{font:26px/1.3 Georgia,serif;margin:28px 0 10px}
+h3{font:19px/1.35 Georgia,serif;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.term{background:var(--white);border:1px solid var(--line);border-radius:13px;padding:15px;min-width:0}
+.term[hidden],section[hidden]{display:none}
+.term-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.term-head strong{font-size:19px}.han{font-size:21px;font-family:"Noto Serif CJK SC","Noto Serif SC",serif}
+.reading{color:#526b59;font-size:13px}.meta{font-size:12px;color:#7a776c;margin-top:7px}
+footer{padding:25px;color:#68766d;font-size:12px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}main{width:calc(100% - 22px)}header{padding:28px 17px}}
+</style>
+</head>
+<body>
+<header><div style="font-size:11px;letter-spacing:.14em;color:#d7b777;font-weight:800">MINH TRIẾT PHƯƠNG ĐÔNG · TỪ ĐIỂN HỌC TẬP</div>
+<h1>Từ điển thuật ngữ & cách đọc nền tảng</h1>
+<p>Tra cứu nhanh thuật ngữ cốt lõi, âm Hán-Việt, Pinyin Quan thoại khi có căn cứ và nghĩa cơ bản. Đây là lớp nhập môn dùng chung cho các chuyên đề; không thay thế từ điển Hán/Nôm chuyên sâu, bản văn gốc hoặc quy tắc tính đã được kiểm định.</p>
+<p><a href="/research/">← Trung tâm nghiên cứu & biên soạn</a> · <a href="/research/han-nom-thu-phap.html">Từ điển Hán – Hán Nôm – Thư pháp</a></p></header>
+<main>
+<div class="notice"><b>Quy ước đọc:</b> Âm Hán-Việt là cách đọc theo truyền thống tiếng Việt; Pinyin là cách ghi âm Quan thoại phổ thông, không phải cách đọc tiếng Việt. Dấu thanh Pinyin: ā (thanh 1), á (thanh 2), ǎ (thanh 3), à (thanh 4); âm nhẹ thường không ghi dấu. Không gán Pinyin cho chữ Nôm hoặc từ chỉ có nguồn Việt.</div>
+<div class="tools"><input id="search" type="search" placeholder="Tìm thuật ngữ, chữ Hán, âm đọc hoặc nghĩa…" aria-label="Tìm thuật ngữ"><div class="filters" role="group" aria-label="Lọc lĩnh vực">
+<button data-filter="all" aria-pressed="true">Tất cả</button><button data-filter="han" aria-pressed="false">Hán – Hán Nôm</button><button data-filter="tuv" aria-pressed="false">Tử Vi</button><button data-filter="bazi" aria-pressed="false">Bát Tự</button><button data-filter="feng" aria-pressed="false">Phong thủy</button><button data-filter="batrach" aria-pressed="false">Bát Trạch</button><button data-filter="taao" aria-pressed="false">Địa lý Tả Ao</button><button data-filter="buddh" aria-pressed="false">Phật Số Học</button><button data-filter="psy" aria-pressed="false">Tâm lý</button>
+</div></div>
+<p id="count" class="meta" aria-live="polite"></p>
+
+<section data-domain="han"><h2>Hán văn – Hán Nôm: đọc và tra cứu</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Hán-Việt</strong><span class="han">漢越</span></div><div class="reading">Hán-Việt: Hán Việt · Pinyin: Hàn-Yuè</div><p>Cách đọc chữ Hán theo hệ thống âm đọc đã hình thành trong tiếng Việt. Không đồng nhất với Pinyin Quan thoại.</p></article>
+<article class="term"><div class="term-head"><strong>Pinyin</strong><span class="han">拼音</span></div><div class="reading">Pinyin: pīnyīn · Hán-Việt: bính âm</div><p>Hệ thống ghi âm Quan thoại phổ thông bằng chữ cái Latin và dấu thanh. Cần ghi rõ thanh điệu; không suy ra âm Hán-Việt từ Pinyin.</p></article>
+<article class="term"><div class="term-head"><strong>Bộ thủ</strong><span class="han">部首</span></div><div class="reading">Pinyin: bùshǒu · Hán-Việt: bộ thủ</div><p>Thành phần quy ước dùng để phân loại và tra chữ trong từ điển. Bộ thủ tra cứu không phải lúc nào cũng cho biết đầy đủ cấu tạo lịch sử của chữ.</p></article>
+<article class="term"><div class="term-head"><strong>Dị thể</strong><span class="han">異體</span></div><div class="reading">Pinyin: yìtǐ · Hán-Việt: dị thể</div><p>Dạng chữ khác nhau nhưng có quan hệ tương ứng trong truyền thống văn tự. Phải lưu từng dạng cùng nguồn, không tự động thay thế.</p></article>
+<article class="term"><div class="term-head"><strong>Chữ Nôm</strong><span class="han">𡨸喃</span></div><div class="reading">Tên gọi tiếng Việt: chữ Nôm</div><p>Hệ thống văn tự dùng chữ Hán và cấu tạo chữ dựa trên chữ Hán để ghi tiếng Việt. Âm đọc phải gắn với văn cảnh và văn bản; không mặc định có Pinyin.</p></article>
+<article class="term"><div class="term-head"><strong>Phiên âm ngoại giao</strong></div><div class="reading">Diplomatic transcription</div><p>Ghi lại văn bản theo đúng hình thức của bản chứng: giữ nguyên chữ, dấu, chỗ khuyết, lỗi và dị dạng có ý nghĩa; không âm thầm sửa thành bản chuẩn hóa.</p></article>
+</div></section>
+
+<section data-domain="tuv"><h2>Tử Vi Đẩu Số: thuật ngữ nhập môn</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Tử Vi Đẩu Số</strong><span class="han">紫微斗數</span></div><div class="reading">Pinyin: zǐwēi dǒushù · Hán-Việt: Tử Vi Đẩu Số</div><p>Hệ thống mệnh lý truyền thống dùng lá số, cung và hệ thống sao để diễn giải. Các quy tắc an sao và luận đoán có dị biệt giữa trường phái.</p></article>
+<article class="term"><div class="term-head"><strong>Mệnh bàn / lá số</strong><span class="han">命盤</span></div><div class="reading">Pinyin: mìngpán · Hán-Việt: mệnh bàn</div><p>Bản bố trí các cung và sao theo dữ liệu sinh cùng quy tắc lập số của một trường phái. Phải ghi rõ lịch, múi giờ và quy tắc chuyển đổi.</p></article>
+<article class="term"><div class="term-head"><strong>Mười hai cung</strong><span class="han">十二宮</span></div><div class="reading">Pinyin: shí'èr gōng · Hán-Việt: thập nhị cung</div><p>12 khu vực chủ đề trong lá số như Mệnh, Phụ Mẫu, Phúc Đức, Điền Trạch, Quan Lộc, Tài Bạch, Phu Thê, Tử Tức, Huynh Đệ, Nô Bộc, Thiên Di và Tật Ách.</p></article>
+<article class="term"><div class="term-head"><strong>Chính tinh</strong><span class="han">主星</span></div><div class="reading">Pinyin: zhǔxīng · Hán-Việt: chủ tinh</div><p>Nhóm sao chủ đạo trong một hệ an sao. Danh sách và cách phối hợp cần theo đúng hệ phái, không trộn bảng của nhiều phần mềm.</p></article>
+<article class="term"><div class="term-head"><strong>Tứ Hóa</strong><span class="han">四化</span></div><div class="reading">Pinyin: sìhuà · Hán-Việt: tứ hóa</div><p>Bốn trạng thái Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Kỵ. Quy tắc an Tứ Hóa theo thiên can có dị bản; phải công bố bảng đang dùng.</p></article>
+<article class="term"><div class="term-head"><strong>Đại hạn – Tiểu hạn – Lưu niên</strong></div><div class="reading">Các chu kỳ thời hạn trong luận giải Tử Vi</div><p>Đại hạn là chu kỳ dài; Tiểu hạn là chu kỳ ngắn hơn theo quy tắc từng phái; Lưu niên là lớp xét theo năm. Không dùng các nhãn này thay cho phép tính chính xác.</p></article>
+</div></section>
+
+<section data-domain="bazi"><h2>Bát Tự – Tứ Trụ: Can Chi và cấu trúc cơ bản</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Bát Tự / Tứ Trụ</strong><span class="han">八字 / 四柱</span></div><div class="reading">Pinyin: bāzì / sìzhù · Hán-Việt: bát tự / tứ trụ</div><p>Hệ thống mệnh lý dùng bốn trụ năm, tháng, ngày, giờ; mỗi trụ gồm một Thiên Can và một Địa Chi. Cần xác định chính xác lịch pháp và thời điểm giao tiết.</p></article>
+<article class="term"><div class="term-head"><strong>Thiên Can</strong><span class="han">天干</span></div><div class="reading">Pinyin: tiāngān · Hán-Việt: thiên can</div><p>Mười can: Giáp 甲 (jiǎ), Ất 乙 (yǐ), Bính 丙 (bǐng), Đinh 丁 (dīng), Mậu 戊 (wù), Kỷ 己 (jǐ), Canh 庚 (gēng), Tân 辛 (xīn), Nhâm 壬 (rén), Quý 癸 (guǐ).</p></article>
+<article class="term"><div class="term-head"><strong>Địa Chi</strong><span class="han">地支</span></div><div class="reading">Pinyin: dìzhī · Hán-Việt: địa chi</div><p>Mười hai chi: Tý 子 (zǐ), Sửu 丑 (chǒu), Dần 寅 (yín), Mão 卯 (mǎo), Thìn 辰 (chén), Tỵ 巳 (sì), Ngọ 午 (wǔ), Mùi 未 (wèi), Thân 申 (shēn), Dậu 酉 (yǒu), Tuất 戌 (xū), Hợi 亥 (hài).</p></article>
+<article class="term"><div class="term-head"><strong>Âm Dương – Ngũ Hành</strong><span class="han">陰陽五行</span></div><div class="reading">Pinyin: yīnyáng wǔxíng · Hán-Việt: âm dương ngũ hành</div><p>Khung phân loại truyền thống gồm âm/dương và năm hành Mộc, Hỏa, Thổ, Kim, Thủy. Tương sinh/tương khắc là quan hệ trong mô hình, không phải định luật vật lý.</p></article>
+<article class="term"><div class="term-head"><strong>Tàng Can</strong><span class="han">藏干</span></div><div class="reading">Pinyin: cánggān · Hán-Việt: tàng can</div><p>Các Thiên Can được quy ước ẩn chứa trong mỗi Địa Chi. Bảng tàng can phải thống nhất theo hệ Bát Tự đang áp dụng.</p></article>
+<article class="term"><div class="term-head"><strong>Thập Thần</strong><span class="han">十神</span></div><div class="reading">Pinyin: shíshén · Hán-Việt: thập thần</div><p>Mười quan hệ phân loại từ Nhật Chủ với các can khác: Tỷ Kiên, Kiếp Tài, Thực Thần, Thương Quan, Chính Tài, Thiên Tài, Chính Quan, Thất Sát, Chính Ấn, Thiên Ấn.</p></article>
+<article class="term"><div class="term-head"><strong>Nhật Chủ</strong><span class="han">日主</span></div><div class="reading">Pinyin: rìzhǔ · Hán-Việt: nhật chủ</div><p>Thiên Can của trụ ngày, được dùng làm điểm quy chiếu trong nhiều phép luận Bát Tự.</p></article>
+<article class="term"><div class="term-head"><strong>Dụng Thần</strong><span class="han">用神</span></div><div class="reading">Pinyin: yòngshén · Hán-Việt: dụng thần</div><p>Khái niệm chỉ yếu tố được chọn làm trọng tâm điều hòa/cân bằng theo một phương pháp luận. Cách xác định khác nhau giữa các trường phái; không được đưa ra nếu chưa nêu thuật toán và giả định.</p></article>
+<article class="term"><div class="term-head"><strong>Đại Vận – Lưu Niên</strong><span class="han">大運 / 流年</span></div><div class="reading">Pinyin: dàyùn / liúnián · Hán-Việt: đại vận / lưu niên</div><p>Đại Vận là chu kỳ vận hạn nhiều năm; Lưu Niên là lớp xét theo từng năm. Chiều và thời điểm khởi vận cần được tính theo quy tắc cụ thể.</p></article>
+</div></section>
+
+<section data-domain="feng"><h2>Phong thủy: trường phái và khái niệm chung</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Phong Thủy</strong><span class="han">風水</span></div><div class="reading">Pinyin: fēngshuǐ · Hán-Việt: phong thủy</div><p>Tập hợp truyền thống quan niệm và kỹ thuật chọn lựa, tổ chức không gian sống, mồ mả và cảnh quan. Có nhiều trường phái; không phải một hệ thống khoa học thống nhất.</p></article>
+<article class="term"><div class="term-head"><strong>Loan Đầu</strong><span class="han">巒頭</span></div><div class="reading">Pinyin: luántóu · Hán-Việt: loan đầu</div><p>Nhánh xem xét hình thế địa hình, núi, đồi, dòng nước, đường đi và bố cục cảnh quan. Các mô tả truyền thống cần phân biệt với khảo sát địa chất, thủy văn và an toàn thực tế.</p></article>
+<article class="term"><div class="term-head"><strong>Lý Khí</strong><span class="han">理氣</span></div><div class="reading">Pinyin: lǐqì · Hán-Việt: lý khí</div><p>Nhóm phương pháp truyền thống dùng phương vị, thời gian, la bàn và hệ quy chiếu khí. Quy tắc phụ thuộc trường phái và cần ghi rõ hệ bàn, vòng la bàn, lịch và phép tính.</p></article>
+<article class="term"><div class="term-head"><strong>Minh Đường</strong><span class="han">明堂</span></div><div class="reading">Pinyin: míngtáng · Hán-Việt: minh đường</div><p>Khoảng không gian phía trước được xem là nơi tụ hội trong mô tả phong thủy truyền thống. Khi khảo sát phải ghi địa hình thực, hướng nhìn, thoát nước và công trình lân cận.</p></article>
+<article class="term"><div class="term-head"><strong>Thủy Khẩu</strong><span class="han">水口</span></div><div class="reading">Pinyin: shuǐkǒu · Hán-Việt: thủy khẩu</div><p>Vị trí dòng nước đi vào/ra hoặc điểm khống chế thủy hệ trong mô tả địa hình phong thủy. Cần phân biệt khái niệm truyền thống với cửa xả, dòng chảy và nguy cơ ngập thực tế.</p></article>
+<article class="term"><div class="term-head"><strong>Hướng – Tọa</strong><span class="han">向 / 坐</span></div><div class="reading">Pinyin: xiàng / zuò · Hán-Việt: hướng / tọa</div><p>Hướng là phương diện nhìn/đón; tọa là phương diện lưng tựa theo quy ước khảo sát. Phải ghi phương vị đo, thiết bị, vị trí đứng và sai số, không suy ra chỉ từ ảnh.</p></article>
+</div></section>
+
+<section data-domain="batrach"><h2>Bát Trạch: tám loại trạch và tám khí</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Bát Trạch</strong><span class="han">八宅</span></div><div class="reading">Pinyin: bāzhái · Hán-Việt: bát trạch</div><p>Hệ thống phong thủy truyền thống phân loại nhà/hướng theo tám quái và quan hệ với mệnh quái. Các bảng quy đổi và quy tắc ứng dụng phải ghi rõ truyền bản/trường phái.</p></article>
+<article class="term"><div class="term-head"><strong>Đông Tứ Trạch – Tây Tứ Trạch</strong><span class="han">東四宅 / 西四宅</span></div><div class="reading">Pinyin: dōng sì zhái / xī sì zhái</div><p>Hai nhóm phân loại trong Bát Trạch. Việc xếp một căn nhà vào nhóm nào phải theo quy tắc xác định tọa/hướng của trường phái, không suy đoán theo cửa chính khi chưa kiểm tra.</p></article>
+<article class="term"><div class="term-head"><strong>Sinh Khí</strong><span class="han">生氣</span></div><div class="reading">Pinyin: shēngqì · Hán-Việt: sinh khí</div><p>Một trong tám loại khí theo bảng Bát Trạch; được diễn giải là cát trong hệ thống truyền thống. Không phải kết quả đo lường khoa học.</p></article>
+<article class="term"><div class="term-head"><strong>Thiên Y</strong><span class="han">天醫</span></div><div class="reading">Pinyin: tiānyī · Hán-Việt: thiên y</div><p>Một loại khí được xếp cát theo bảng Bát Trạch. Không được dùng thay cho tư vấn y tế hoặc dự đoán sức khỏe.</p></article>
+<article class="term"><div class="term-head"><strong>Diên Niên – Phục Vị</strong><span class="han">延年 / 伏位</span></div><div class="reading">Pinyin: yánnián / fúwèi</div><p>Hai loại khí được xếp cát trong hệ thống Bát Trạch. Cách ứng dụng vào từng phòng và thành viên phải trình bày theo quy tắc cụ thể.</p></article>
+<article class="term"><div class="term-head"><strong>Tuyệt Mệnh – Ngũ Quỷ – Lục Sát – Họa Hại</strong><span class="han">絕命 / 五鬼 / 六煞 / 禍害</span></div><div class="reading">Pinyin: juémìng / wǔguǐ / liùshà / huòhài</div><p>Bốn loại khí bị xếp hung trong bảng Bát Trạch. Đây là nhãn diễn giải truyền thống, không phải dự báo chắc chắn về tai họa hoặc số phận.</p></article>
+</div></section>
+
+<section data-domain="taao"><h2>Địa lý Tả Ao: thuật ngữ địa hình truyền thống</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Địa Lý Tả Ao</strong><span class="han">地理</span></div><div class="reading">Hán-Việt: địa lý · Tả Ao: tên gọi truyền thống gắn với dòng sách địa lý Việt Nam</div><p>Không gian nghiên cứu các văn bản và truyền thống địa lý phong thủy gắn với tên Tả Ao. Cần phân biệt tác phẩm, bản chép, bản khắc, dị bản và tác giả được quy truyền; không mặc nhiên xác nhận mọi sách mang tên Tả Ao là do một tác giả lịch sử viết.</p></article>
+<article class="term"><div class="term-head"><strong>Long</strong><span class="han">龍</span></div><div class="reading">Pinyin: lóng · Hán-Việt: long</div><p>Ẩn dụ hình thế núi/địa mạch trong ngôn ngữ địa lý truyền thống. Khi khảo sát phải mô tả địa hình thực, không coi “long mạch” là cấu trúc địa chất đã được khoa học xác nhận.</p></article>
+<article class="term"><div class="term-head"><strong>Huyệt</strong><span class="han">穴</span></div><div class="reading">Pinyin: xué · Hán-Việt: huyệt</div><p>Điểm được lựa chọn trong mô hình địa lý truyền thống. Vị trí, tiêu chí và cách xác định thay đổi theo văn bản/trường phái; không thay thế khảo sát địa chất, xây dựng hay pháp lý.</p></article>
+<article class="term"><div class="term-head"><strong>Sa</strong><span class="han">砂</span></div><div class="reading">Pinyin: shā · Hán-Việt: sa</div><p>Các gò, dải đất hoặc hình thế bao bọc được mô tả quanh huyệt trong thuật ngữ truyền thống. Cần ghi nhận địa hình bằng bản đồ/ảnh và ngày khảo sát.</p></article>
+<article class="term"><div class="term-head"><strong>Thủy</strong><span class="han">水</span></div><div class="reading">Pinyin: shuǐ · Hán-Việt: thủy</div><p>Dòng nước và quan hệ thủy hệ trong mô tả địa lý. Phải đối chiếu dòng chảy, cao độ, thoát nước, ngập lụt và biến đổi theo mùa.</p></article>
+<article class="term"><div class="term-head"><strong>Án Sơn – Triều Sơn</strong><span class="han">案山 / 朝山</span></div><div class="reading">Pinyin: ànshān / cháoshān</div><p>Các dạng núi/gò được gọi tên theo vị trí tương đối trong mô tả cảnh quan phong thủy. Ý nghĩa và tiêu chí nhận diện cần trích đúng sách hoặc phái đang dùng.</p></article>
+</div></section>
+
+<section data-domain="buddh"><h2>Phật Số Học – Duyên Khởi Số Học: thuật ngữ nghiên cứu</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Duyên Khởi</strong><span class="han">緣起</span></div><div class="reading">Pinyin: yuánqǐ · Hán-Việt: duyên khởi</div><p>Giáo lý Phật giáo về sự sinh khởi do điều kiện và quan hệ tương thuộc. Cần đọc trong văn cảnh kinh luận và truyền thống cụ thể; không rút gọn thành “mọi thứ đều do số”.</p></article>
+<article class="term"><div class="term-head"><strong>Ngũ Uẩn</strong><span class="han">五蘊</span></div><div class="reading">Pinyin: wǔyùn · Hán-Việt: ngũ uẩn</div><p>Sắc, Thọ, Tưởng, Hành, Thức: năm nhóm được dùng trong phân tích kinh nghiệm và con người trong Phật học.</p></article>
+<article class="term"><div class="term-head"><strong>Thập Nhị Nhân Duyên</strong><span class="han">十二因緣</span></div><div class="reading">Pinyin: shí'èr yīnyuán · Hán-Việt: thập nhị nhân duyên</div><p>Mô hình mười hai chi duyên khởi, thường gồm Vô minh, Hành, Thức, Danh sắc, Lục nhập, Xúc, Thọ, Ái, Thủ, Hữu, Sinh, Lão tử; cách giải thích cần theo nguồn kinh luận.</p></article>
+<article class="term"><div class="term-head"><strong>Vô Thường</strong><span class="han">無常</span></div><div class="reading">Pinyin: wúcháng · Hán-Việt: vô thường</div><p>Đặc tính biến đổi, không bền chắc của các pháp hữu vi trong giáo lý Phật giáo.</p></article>
+<article class="term"><div class="term-head"><strong>Vô Ngã</strong><span class="han">無我</span></div><div class="reading">Pinyin: wúwǒ · Hán-Việt: vô ngã</div><p>Giáo lý không có một tự ngã thường hằng, độc lập trong các pháp được phân tích. Không đồng nghĩa phủ nhận sự tồn tại quy ước của con người.</p></article>
+<article class="term"><div class="term-head"><strong>Phật Số Học / Duyên Khởi Số Học</strong></div><div class="reading">Tên phương pháp nghiên cứu do dự án phát triển</div><p>Khung khảo sát cấu trúc số trong văn bản, biểu tượng, lịch sử và thực hành Phật giáo. Mọi phép đếm, phân loại và diễn giải phải có quy tắc công khai, ví dụ tái lập, đối chứng và giới hạn. Không gán tên phương pháp này cho kinh điển cổ hoặc tuyên bố là khoa học đã được xác nhận.</p></article>
+</div></section>
+
+<section data-domain="psy"><h2>Tâm lý học: khái niệm cơ bản</h2><div class="grid">
+<article class="term"><div class="term-head"><strong>Nhận thức</strong><span class="han">認知</span></div><div class="reading">Pinyin: rènzhī · Hán-Việt: nhận tri</div><p>Các quá trình tiếp nhận, chú ý, ghi nhớ, diễn giải, suy luận và ra quyết định.</p></article>
+<article class="term"><div class="term-head"><strong>Cảm xúc</strong><span class="han">情緒</span></div><div class="reading">Pinyin: qíngxù · Hán-Việt: tình tự</div><p>Trạng thái tâm-sinh lý liên quan đến đánh giá tình huống, cảm nhận chủ quan, phản ứng cơ thể và xu hướng hành động.</p></article>
+<article class="term"><div class="term-head"><strong>Hành vi</strong><span class="han">行為</span></div><div class="reading">Pinyin: xíngwéi · Hán-Việt: hành vi</div><p>Hành động hoặc phản ứng có thể quan sát hay ghi nhận. Cần phân biệt hành vi quan sát được với suy đoán về động cơ bên trong.</p></article>
+<article class="term"><div class="term-head"><strong>Khí chất</strong><span class="han">氣質</span></div><div class="reading">Pinyin: qìzhì · Hán-Việt: khí chất</div><p>Khái niệm mô tả khuynh hướng phản ứng tương đối sớm và ổn định; không đồng nhất với toàn bộ nhân cách.</p></article>
+<article class="term"><div class="term-head"><strong>Nhân cách</strong><span class="han">人格</span></div><div class="reading">Pinyin: réngé · Hán-Việt: nhân cách</div><p>Mẫu hình tương đối bền vững của suy nghĩ, cảm xúc và hành vi trong bối cảnh xã hội; được nghiên cứu bằng nhiều mô hình và phương pháp.</p></article>
+<article class="term"><div class="term-head"><strong>Thiên kiến nhận thức</strong></div><div class="reading">Cognitive bias</div><p>Khuynh hướng sai lệch có hệ thống trong chú ý, ghi nhớ hoặc đánh giá. Một ví dụ không đủ để kết luận một người có đặc điểm tâm lý cố định.</p></article>
+<article class="term"><div class="term-head"><strong>Điều hòa cảm xúc</strong></div><div class="reading">Emotion regulation</div><p>Các quá trình nhận biết, điều chỉnh hoặc thay đổi cường độ/thời gian biểu hiện cảm xúc. Không đồng nghĩa với kìm nén mọi cảm xúc.</p></article>
+<article class="term"><div class="term-head"><strong>Sang chấn tâm lý</strong><span class="han">創傷</span></div><div class="reading">Pinyin: chuāngshāng · Hán-Việt: sang thương (không phải thuật ngữ thay thế chẩn đoán)</div><p>Khái niệm liên quan đến phản ứng trước trải nghiệm đe dọa hoặc gây tổn hại nghiêm trọng. Không tự chẩn đoán PTSD từ một bảng hỏi hoặc nội dung AI.</p></article>
+</div></section>
+
+<div class="notice"><b>Trạng thái biên soạn:</b> Đây là bản từ điển nhập môn đầu tiên, không phải từ điển chuyên ngành hoàn chỉnh. Các thuật ngữ phụ thuộc trường phái sẽ được mở rộng cùng nguồn, định nghĩa đối chiếu và ví dụ. Mọi quy tắc tính Tử Vi/Bát Tự/Bát Trạch phải có bộ test riêng; nội dung Tâm lý phải phân biệt giáo dục với đánh giá lâm sàng. Hán/Nôm vẫn là hai từ điển chuyên biệt, có quy trình kiểm chứng riêng.</div>
+</main>
+<footer>Minh Triết Phương Đông · Từ điển học tập · Nội dung có phiên bản và trạng thái hiệu đính.</footer>
+<script>
+(()=>{const input=document.getElementById('search'),buttons=[...document.querySelectorAll('[data-filter]')],sections=[...document.querySelectorAll('[data-domain]')],terms=[...document.querySelectorAll('.term')],count=document.getElementById('count');let filter='all';function apply(){const q=input.value.trim().toLocaleLowerCase('vi');let n=0;sections.forEach(s=>{const show=filter==='all'||s.dataset.domain===filter;s.hidden=!show;if(show){s.querySelectorAll('.term').forEach(t=>{const hit=!q||t.textContent.toLocaleLowerCase('vi').includes(q);t.hidden=!hit;if(hit)n++});if(q&&!n&&s.querySelectorAll('.term:not([hidden])').length===0)s.hidden=true}});count.textContent=n+' mục từ đang hiển thị';}buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));input.addEventListener('input',apply);apply()})();
+</script>
+</body></html>

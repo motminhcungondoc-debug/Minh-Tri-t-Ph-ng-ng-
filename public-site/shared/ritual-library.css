@@ -1,0 +1,66 @@
+/* Minh Triet ritual library — compact reader UI */
+:root{
+  --ritual-ink:#202c26;--ritual-muted:#6c756d;--ritual-paper:#f7f6f0;
+  --ritual-card:#fffefa;--ritual-green:#234b39;--ritual-gold:#b58a4d;
+  --ritual-line:#e5e2d8;--ritual-shadow:0 8px 24px rgba(27,44,33,.055)
+}
+body.ritual-library{background:var(--ritual-paper);color:var(--ritual-ink);font-family:Arial,"Segoe UI",sans-serif;line-height:1.62}
+.ritual-library .atlas-wrap{max-width:1120px;padding:18px 20px 52px}
+.ritual-library .atlas-top{position:sticky;top:0;z-index:20;padding:10px 12px;margin:0 -12px 16px;background:rgba(247,246,240,.94);border-bottom:1px solid var(--ritual-line);backdrop-filter:blur(12px)}
+.ritual-library .atlas-top a{font-size:12px;text-decoration:none;color:var(--ritual-green)}
+.ritual-library .atlas-hero{margin:12px 0 18px;padding:26px 28px;border-radius:18px;background:linear-gradient(118deg,#18372c,#315744);box-shadow:var(--ritual-shadow)}
+.ritual-library .atlas-hero h1{font:600 clamp(28px,4vw,42px)/1.16 Georgia,serif;letter-spacing:-.025em;margin:8px 0}
+.ritual-library .atlas-hero p{max-width:680px;margin:8px 0 0;color:#e4e9e1;font-size:14px;line-height:1.65}
+.ritual-library .atlas-kicker{font-size:10px;letter-spacing:.13em;color:#e1c58f}
+.ritual-library .atlas-search-box{padding:14px;border:1px solid var(--ritual-line);border-radius:14px;background:var(--ritual-card);box-shadow:var(--ritual-shadow)}
+.ritual-library .atlas-search-box label{font:600 15px Georgia,serif;color:var(--ritual-green)}
+.ritual-library .atlas-search-row input{min-height:44px;border-radius:10px;border-color:#d9d8ce;background:#fff}
+.ritual-library .atlas-search-row button{min-height:44px;border-radius:10px;background:var(--ritual-green);border-color:var(--ritual-green)}
+.ritual-library .atlas-record-results{max-height:380px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ritual-library .atlas-map-home{margin:18px 0 24px}
+.ritual-library .atlas-map-head h2{font:600 clamp(21px,3vw,27px)/1.2 Georgia,serif}
+.ritual-library .atlas-map-head p{font-size:12px}
+.ritual-library .atlas-map-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ritual-library .atlas-map-card{min-height:120px;padding:15px;border-radius:13px;background:#fffefa;border-color:var(--ritual-line);box-shadow:var(--ritual-shadow)}
+.ritual-library .atlas-map-card strong{font:600 17px/1.3 Georgia,serif;margin:7px 0 5px}
+.ritual-library .atlas-map-card small{font-size:11px;line-height:1.45}
+.ritual-library .atlas-section{margin:18px 0 24px}
+.ritual-library .atlas-section h2{font:600 clamp(22px,3vw,28px)/1.2 Georgia,serif;margin:0 0 8px}
+.ritual-library .atlas-section>.atlas-lead{font-size:13px;max-width:760px}
+.ritual-library .atlas-grid{gap:10px}
+.ritual-library .atlas-card{padding:15px;border:1px solid var(--ritual-line);border-radius:13px;background:var(--ritual-card);box-shadow:var(--ritual-shadow)}
+.ritual-library .atlas-card h3{font:600 16px/1.35 Georgia,serif;color:var(--ritual-green)}
+.ritual-library .atlas-card p,.ritual-library .atlas-card li{font-size:12px;line-height:1.6;color:var(--ritual-muted)}
+.ritual-library .atlas-tag{font-size:9px;letter-spacing:.08em}
+.ritual-library .atlas-subnav{padding:12px;background:#f0eee6;border-color:var(--ritual-line)}
+.ritual-library .atlas-subnav h3{font:600 15px Georgia,serif}
+.ritual-library .atlas-subnav-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.ritual-library .atlas-subnav button{min-height:44px;padding:9px 10px;border-radius:9px;font-size:11px}
+.ritual-library .atlas-map-back{min-height:40px;margin-bottom:12px;border-radius:9px;background:#fffefa}
+.ritual-library .ritual-extra{margin:12px 0 0;border:1px solid var(--ritual-line);border-radius:10px;background:#faf9f4}
+.ritual-library .ritual-extra summary{padding:10px 12px;cursor:pointer;color:var(--ritual-green);font-size:12px;font-weight:700;list-style:none}
+.ritual-library .ritual-extra summary::-webkit-details-marker{display:none}
+.ritual-library .ritual-extra summary:after{content:"＋";float:right;color:var(--ritual-gold)}
+.ritual-library .ritual-extra[open] summary:after{content:"−"}
+.ritual-library .ritual-extra-content{padding:0 12px 12px;font-size:12px;color:var(--ritual-muted)}
+.ritual-library .ritual-extra-content ul{margin:5px 0;padding-left:18px}
+.ritual-library .ritual-extra-content p{font-size:12px}
+.ritual-library .atlas-section.ritual-editorial{padding:12px 14px;border:1px solid var(--ritual-line);border-radius:13px;background:#f1efe7}
+.ritual-library .atlas-section.ritual-editorial>h2{font-size:17px}
+.ritual-library .atlas-section.ritual-editorial>.ritual-editorial-body{display:none}
+.ritual-library .atlas-section.ritual-editorial>.ritual-editorial-toggle{display:block}
+.ritual-library .atlas-footer{font-size:11px}
+.ritual-library :focus-visible{outline:3px solid var(--ritual-gold);outline-offset:3px}
+@media(max-width:820px){
+ .ritual-library .atlas-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ritual-library .atlas-subnav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .ritual-library .atlas-wrap{padding:12px 12px 40px}
+ .ritual-library .atlas-top{gap:8px}
+ .ritual-library .atlas-top a{font-size:11px}
+ .ritual-library .atlas-hero{padding:22px 18px;border-radius:14px}
+ .ritual-library .atlas-map-grid,.ritual-library .atlas-subnav-grid,.ritual-library .atlas-record-results{grid-template-columns:1fr}
+ .ritual-library .atlas-map-card{min-height:96px}
+ .ritual-library .atlas-map-card small{max-width:42ch}
+}

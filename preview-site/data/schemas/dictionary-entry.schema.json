@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minh-triet.local/schemas/dictionary-entry.schema.json",
+  "title": "Minh Triết dictionary entry",
+  "description": "Shared dictionary-entry contract. Hán and Nôm readings are kept distinct; Mandarin Pinyin is not a field for Nôm-only entries.",
+  "oneOf": [
+    {
+      "title": "Hán entry",
+      "type": "object",
+      "required": ["script", "char", "unicode", "han_viet", "meanings", "source_ids"],
+      "properties": {
+        "script": { "const": "han" },
+        "char": { "type": "string", "minLength": 1 },
+        "unicode": { "type": "string", "pattern": "^U\\+[0-9A-F]{4,6}$" },
+        "han_viet": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "pinyin": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "meanings": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "radical": { "type": "string" },
+        "strokes": { "type": "integer", "minimum": 1 },
+        "variants": { "type": "array", "items": { "type": "string" } },
+        "source_ids": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    {
+      "title": "Nôm entry",
+      "type": "object",
+      "required": ["script", "char", "unicode", "readings", "meanings", "source_ids"],
+      "properties": {
+        "script": { "const": "nom" },
+        "char": { "type": "string", "minLength": 1 },
+        "unicode": { "type": "string", "pattern": "^U\\+[0-9A-F]{4,6}$" },
+        "readings": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "meanings": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "han_origin": { "type": ["string", "null"] },
+        "attestation": { "type": ["string", "null"] },
+        "variants": { "type": "array", "items": { "type": "string" } },
+        "source_ids": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "note": { "type": "string" }
+      },
+      "not": { "required": ["pinyin"] },
+      "additionalProperties": true
+    }
+  ]
+}

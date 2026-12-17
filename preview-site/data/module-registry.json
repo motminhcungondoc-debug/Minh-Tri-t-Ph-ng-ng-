@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0.0",
+  "status": "preview_navigation_and_data_map_not_feature_completion",
+  "screens": [
+    {
+      "id": "home",
+      "title": "Tổng quan",
+      "stage": "data_driven_overview",
+      "data_sources": [
+        "./data/knowledge-domains.json",
+        "./data/source-register.json"
+      ],
+      "ready_message": "Đã nạp danh mục 27 lĩnh vực và 30 nguồn tham khảo. Đây là dữ liệu nền, không phải toàn bộ nội dung đã biên soạn."
+    },
+    {
+      "id": "understand",
+      "title": "Thấu hiểu",
+      "stage": "questionnaire_draft",
+      "data_sources": [
+        "./data/intake-v1.json",
+        "./data/assessment-catalog.json"
+      ],
+      "ready_message": "Đã nạp bộ câu hỏi nháp và danh mục công cụ tâm lý. Chưa có thang đo tiếng Việt được chuẩn hóa; trải nghiệm hiện vẫn là mô phỏng."
+    },
+    {
+      "id": "library",
+      "title": "Thư viện tri thức",
+      "stage": "seed_catalogue",
+      "data_sources": [
+        "./data/knowledge-domains.json",
+        "./data/source-register.json"
+      ],
+      "ready_message": "Đã nạp 27 lĩnh vực và 30 nguồn. Đây là danh mục khởi tạo, chưa phải thư viện toàn văn."
+    },
+    {
+      "id": "lookup",
+      "title": "Tra chữ",
+      "stage": "sample_dictionaries",
+      "data_sources": [
+        "./data/han-dictionary.json",
+        "./data/nom-dictionary.json"
+      ],
+      "ready_message": "Đã nạp hai bộ từ điển mẫu độc lập. Hán và Nôm không bị gộp; chữ Nôm không được tự gán Pinyin."
+    },
+    {
+      "id": "digitize",
+      "title": "Xưởng số hóa",
+      "stage": "local_editor_prototype",
+      "data_sources": [
+        "./data/schemas/classical-text-record.schema.json",
+        "./data/schemas/dictionary-entry.schema.json"
+      ],
+      "ready_message": "Đã nạp schema hồ sơ văn bản và từ điển. Hồ sơ chỉ lưu cục bộ trên thiết bị; chưa có đồng bộ hoặc kiểm định schema đầy đủ."
+    },
+    {
+      "id": "calligraphy",
+      "title": "Thư pháp",
+      "stage": "style_catalogue",
+      "data_sources": [
+        "./data/calligraphy-collection.json"
+      ],
+      "ready_message": "Đã nạp danh mục 6 thể chữ. Chưa có tác phẩm thư pháp ảnh được xác minh quyền và xuất xứ."
+    },
+    {
+      "id": "research",
+      "title": "Biên khảo",
+      "stage": "research_framework",
+      "data_sources": [
+        "./data/ritual-research.json",
+        "./data/traditions-timeline.json"
+      ],
+      "ready_message": "Đã nạp quy trình biên khảo và hai dòng thời gian. Chưa có bản scan khoa nghi gốc được chọn và xác minh quyền."
+    },
+    {
+      "id": "reading",
+      "title": "Sách đọc",
+      "stage": "category_catalogue",
+      "data_sources": [
+        "./data/reading-library.json"
+      ],
+      "ready_message": "Đã nạp danh mục thể loại đọc. Chưa có kho sách toàn văn đã kiểm tra bản quyền."
+    },
+    {
+      "id": "tools",
+      "title": "Công cụ",
+      "stage": "algorithm_registry",
+      "data_sources": [
+        "./data/algorithm-registry.json"
+      ],
+      "ready_message": "Đã nạp 12 bản ghi thuật toán. Can Chi ngày/giờ mới là engine một phần; lịch âm, Bát Tự và Tử Vi chưa nghiệm thu."
+    },
+    {
+      "id": "modules",
+      "title": "Bản đồ mô-đun",
+      "stage": "domain_map",
+      "data_sources": [
+        "./data/knowledge-domains.json",
+        "./data/algorithm-registry.json"
+      ],
+      "ready_message": "Đã nạp bản đồ 27 lĩnh vực và 12 thuật toán. Trạng thái từng lĩnh vực vẫn phải theo bằng chứng triển khai và kiểm thử."
+    },
+    {
+      "id": "profile",
+      "title": "Hồ sơ & cài đặt",
+      "stage": "local_preferences",
+      "data_sources": [
+        "./data/app-preferences.json"
+      ],
+      "ready_message": "Đã nạp tùy chọn mặc định. Chưa có tài khoản, thanh toán, đồng bộ máy chủ hoặc hồ sơ cá nhân trực tuyến."
+    }
+  ]
+}
