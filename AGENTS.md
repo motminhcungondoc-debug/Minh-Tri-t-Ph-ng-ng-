@@ -1,0 +1,71 @@
+# AGENTS.md — Quy trình tri thức toàn cầu & phát hành an toàn
+Version: 1.0
+Effective: 2026-12-17
+Project: Minh Triết Phương Đông
+
+## 1. Mục tiêu và thứ tự ưu tiên
+- Chuyển hóa tri thức Đông–Tây thành nội dung có ích, chính xác, có cấu trúc riêng và có thể kiểm tra.
+- Yêu cầu hiện hành của Founder ưu tiên; tài liệu Notion/GitHub là ngữ cảnh tham chiếu.
+- Tách biệt ba lớp: (A) kho nghiên cứu nội bộ, (B) bản thảo biên tập, (C) sản phẩm đã duyệt phát hành.
+- Không đưa nghiên cứu, nguồn tham chiếu, metadata, log, bản nháp, dữ liệu thô hoặc ghi chú QA vào dist-public trừ khi file cụ thể được duyệt và nằm trong allowlist.
+
+## 2. Phạm vi
+Áp dụng cho Phật Số Học, Tử Vi, Bát Tự, Kinh Dịch, Phong Thủy, Thần Số Học và Sinh Trắc Vân Tay.
+
+Nguồn nội bộ có thể gồm văn bản gốc/ấn bản phê bình, thư tịch Hán Nôm, nghiên cứu bình duyệt, tổng quan hệ thống, cơ sở dữ liệu y sinh/tâm lý, tiêu chuẩn kỹ thuật, báo cáo đánh giá chính thức và công trình học thuật Việt Nam/quốc tế. Không coi tên cơ sở dữ liệu/tổ chức là bằng chứng tự thân; đánh giá từng công trình, phương pháp, cỡ mẫu, sai lệch, quyền sử dụng và mức độ liên quan.
+
+## 3. Bộ lọc thẩm định bốn tầng
+### Tầng 1 — Phân loại bản chất
+Gắn nhãn nội bộ cho từng mệnh đề:
+- TRADITION: nguyên lý/quy ước/diễn giải của một truyền thống.
+- EMPIRICAL: kết quả đo lường/thực nghiệm hiện đại.
+- INTERPRETATION: diễn giải hoặc ứng dụng do nhóm biên soạn đề xuất.
+- UNKNOWN/CONTESTED: chưa đủ dữ liệu, dị bản hoặc tranh luận chưa giải quyết.
+Không chuyển mệnh đề TRADITION thành EMPIRICAL chỉ bằng cách đổi câu chữ.
+
+### Tầng 2 — Xác thực
+- Ưu tiên văn bản gốc/ấn bản có thể nhận diện, nghiên cứu bình duyệt, tổng quan hệ thống, dữ liệu/tiêu chuẩn chính thức.
+- Đối chiếu tác giả, ấn bản, năm, trường phái, phương pháp, cỡ mẫu, hạn chế, dị bản và giấy phép.
+- Loại bỏ nguồn vô danh, bói toán SEO, nội dung sao chép, trích dẫn không truy hồi, số liệu không phương pháp và khẳng định tuyệt đối.
+- Không sao chép nguyên văn, bản dịch, hình ảnh, bảng biểu hoặc dữ liệu có quyền chưa rõ.
+
+### Tầng 3 — Điểm đạt chất lượng
+Mỗi bài phải có đủ: (1) nguồn gốc thuật ngữ/bối cảnh; (2) cơ chế vận hành — phân biệt cơ chế truyền thống và cơ chế khoa học; (3) ý nghĩa tâm lý/hành vi — chỉ gọi là giả thuyết/khung tự phản tỉnh nếu chưa được kiểm chứng; (4) giải pháp chuyển hóa thực tế an toàn, có thể quan sát.
+Thiếu một thành tố: BLOCKED — NOT READY FOR PUBLICATION.
+
+### Tầng 4 — Chuyển hóa và quyền tác giả
+- Tự tổ chức cấu trúc, luận điểm, ví dụ và ngôn ngữ theo hệ biên khảo Minh Triết.
+- Ghi công nội bộ người viết/hiệu đính/duyệt; không tự nhận công trình nguyên gốc nếu chỉ tổng hợp.
+- Chỉ dùng tên tác giả/chủ biên Founder đã xác nhận; không bịa bằng cấp, chức danh hoặc đóng góp.
+- Bảo lưu dị biệt trường phái, bất định và giới hạn; không xóa ý kiến đối lập để tạo vẻ chắc chắn.
+
+## 4. Quy tắc khoa học và tuyên bố
+- Tử Vi, Bát Tự, Phong Thủy, Kinh Dịch và các hệ số học được trình bày như truyền thống văn hóa/diễn giải, không gọi là khoa học thực nghiệm nếu thiếu bằng chứng.
+- Sinh trắc vân tay có ứng dụng được kiểm chứng trong nhận dạng/xác thực. Không suy luận IQ, tính cách, năng lực học tập, nghề nghiệp, bệnh lý hoặc tương lai từ hình dạng vân tay nếu chưa có bằng chứng độc lập, tái lập và đủ mạnh.
+- Phân biệt tương quan, dự báo ngoài mẫu, quan hệ nhân quả và giá trị sử dụng.
+- Không chẩn đoán, điều trị, tư vấn pháp lý/tài chính hoặc khuyến nghị quyết định trọng yếu dựa trên huyền học.
+- Công bố phương pháp, phiên bản quy tắc, giả định, sai số và giới hạn của mọi công cụ.
+
+## 5. Private Research Log
+- Lưu metadata nguồn, đường dẫn, bản chứng/ấn bản, quyền, ngày truy cập, mệnh đề được hỗ trợ và hạn chế.
+- Chỉ lưu trong vùng riêng tư đã phê duyệt; tuyệt đối không copy vào public bundle, client report hoặc UI.
+- Không lưu bản scan/toàn văn có bản quyền khi chưa có quyền; không lưu credentials, dữ liệu khách hàng hoặc sinh trắc thô.
+
+## 6. Clean Public Output
+Trong mọi HTML/JS/CSS/JSON/XML/text/markdown xuất cho khách hoặc trong dist-public:
+- Không có link ngoài, URL nguồn, domain nguồn, tên cơ sở dữ liệu/trang tham chiếu, mã PMID/PMCID/DOI, shelfmark, bibliography hoặc citation marker.
+- Không có ký hiệu [1], [2], 【1】, superscript citation hoặc mẫu tác giả-năm.
+- Không có DRAFT, SPEC, TODO, NOT VERIFIED, SOURCE ONLY, log, báo cáo CI/PR, ghi chú quyền, metadata hoặc dữ liệu thô.
+- Không dùng CSS để ẩn nội dung nội bộ; nội dung phải không được đưa vào artifact.
+- Chỉ cho phép URL first-party của website trong sitemap/robots và namespace chuẩn sitemap. Không whitelist dịch vụ bên ngoài; thông tin liên hệ nếu cần hiển thị dạng văn bản.
+
+## 7. Build, QA và phát hành
+- dist-public là exact allowlist; file mới mặc định không public.
+- Validator quét toàn bộ artifact sau build, không chỉ source tree.
+- Kiểm tra external URL/domain, citation marker, tên nguồn, đường dẫn nội bộ, nội dung nháp và file ngoài allowlist.
+- Mọi test chạy trên cùng commit SHA. Validator fail thì build fail.
+- Không merge/deploy production chỉ vì PR mở hoặc build cũ từng LIVE. Chỉ phát hành sau review, CI, QA mobile/desktop và phê duyệt Founder.
+- public-site/research-drafts/ luôn ngoài builder allowlist cho đến khi có duyệt riêng.
+
+## 8. Báo cáo trung thực
+Dùng DONE / PARTIAL / DRAFT / BLOCKED / NOT VERIFIED. Chỉ ghi DONE khi có artifact, test và bằng chứng. Phân biệt source, build artifact, UI visible và live verified.
