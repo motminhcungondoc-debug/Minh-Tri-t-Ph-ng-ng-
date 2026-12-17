@@ -79,7 +79,7 @@ assert.match(app, /Phật Số Học/u);
 assert.match(app, /Khoa nghi|Sớ sách/u);
 assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
-assert.doesNotMatch(appSw, /tien-do\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
+assert.doesNotMatch(appSw, /tien-do\\.html|so-sach-thu-vien\\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
   'Original app service worker must not precache excluded internal progress or research registers.');
 
 const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
@@ -130,8 +130,14 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
-  '/xuong-so/', '/bang-gia.html',
-  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html'
+  '/xuong-so/', '/bang-gia.html', '/bien-khao/',
+  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  '/bien-khao/tu-vi-dau-so-dan-nhap.html',
+  '/bien-khao/phat-so-hoc-dan-nhap.html',
+  '/bien-khao/phong-thuy-dan-nhap.html',
+  '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  '/bien-khao/sinh-trac-van-tay-dan-nhap.html'
 ]) {
   assert.ok(sitemap.includes(path), 'Missing route from sitemap: ' + path);
   assert.ok(rootSw.includes(path), 'Missing route from service-worker cache: ' + path);
