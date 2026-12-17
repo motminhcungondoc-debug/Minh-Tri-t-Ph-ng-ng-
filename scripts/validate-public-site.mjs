@@ -20,7 +20,7 @@ const expected = [
   'bien-khao/kinh-dich-ung-dung-dan-nhap.html','bien-khao/phong-thuy-dan-nhap.html',
   'bien-khao/than-so-hoc-pythagoras-dan-nhap.html','bien-khao/sinh-trac-van-tay-dan-nhap.html',
   'bien-khao/sinh-trac-van-tay-tong-quan.html',
-  'dat-dich-vu/index.html','index.html','manifest.webmanifest','robots.txt','sitemap.xml','sw.js','xuong-so/index.html'
+  'dat-dich-vu/index.html','hieu-dao-tang-le/index.html','index.html','manifest.webmanifest','robots.txt','sitemap.xml','sw.js','xuong-so/index.html'
 ].sort();
 assert.deepEqual(files, expected, 'Public artifact must contain only the explicitly approved allowlist.');
 
@@ -71,10 +71,18 @@ const home = await readFile(resolve(root,'index.html'),'utf8');
 const pricing = await readFile(resolve(root,'bang-gia.html'),'utf8');
 const intake = await readFile(resolve(root,'dat-dich-vu/index.html'),'utf8');
 const so = await readFile(resolve(root,'xuong-so/index.html'),'utf8');
+const funeral = await readFile(resolve(root,'hieu-dao-tang-le/index.html'),'utf8');
 const app = await readFile(resolve(root,'all-in-one-offline.html'),'utf8');
 const essay = await readFile(resolve(root,'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'),'utf8');
 const sw = await readFile(resolve(root,'sw.js'),'utf8');
 assert.ok(home.includes('href="/all-in-one-offline.html"'));
+assert.ok(home.includes('href="/hieu-dao-tang-le/"'),'Homepage must expose the Hiếu Đạo feature card and quick navigation.');
+assert.ok(funeral.includes('Checklist Việc Cần Làm') && funeral.includes('24 giờ đầu'));
+assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
+assert.ok(funeral.includes('48 giờ') && funeral.includes('7 ngày') && funeral.includes('24 giờ'));
+assert.ok(funeral.includes('Trợ lý An Tâm Tang Quyến') && funeral.includes('Công ty Cổ phần Phục vụ Mai táng Hải Phòng'));
+assert.ok(app.includes('data-tab="mem"') && app.includes('id="mem"') && app.includes('memTask'));
+for (const phrase of ['Bài vị tưởng niệm','Điếu văn','Sớ cầu siêu','Sớ tuần thất 49 ngày','Sớ bách nhật 100 ngày','Văn tưởng niệm giỗ đầu']) assert.ok(so.includes(phrase),'Missing funeral document template: '+phrase);
 assert.ok(home.includes('/bien-khao/bat-tu-tong-quan.html') && home.includes('/bien-khao/sinh-trac-van-tay-tong-quan.html'));
 for (const phrase of ['Minh Triết Quản Trị','Chuẩn Hóa Nghi Lễ','Cố Vấn Văn Hóa','3.000.000đ','12.000.000đ','15.000.000đ','20.000.000đ','50–200 USD']) assert.ok(home.includes(phrase),'Homepage missing commercial offer: '+phrase);
 assert.ok(home.includes('5.000.000đ–20.000.000đ'));
@@ -98,7 +106,8 @@ for(const file of ['ban-doc-mau/phat-so-hoc-001.html','ban-doc-mau/phat-so-hoc-0
  const page=await readFile(resolve(root,file),'utf8');
  assert.match(page,/giả lập|minh họa/iu,'Sample report must identify simulated data: '+file);
 }
-assert.match(sw,/minh-triet-approved-public-v2/u);
+assert.match(sw,/minh-triet-approved-public-v3/u);
+assert.ok(sw.includes('/hieu-dao-tang-le/'),'Offline cache must include funeral support page.');
 assert.ok(sw.includes('/bien-khao/bat-tu-tong-quan.html')&&sw.includes('/bien-khao/sinh-trac-van-tay-tong-quan.html'));
 assert.doesNotMatch(sw,/preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 assert.ok(!files.some(file=>file.includes('key-generator-private')||file.startsWith('data/')||file.includes('research-private')),'Private generator, matrix and research log must remain outside public build.');
@@ -122,4 +131,4 @@ assert.equal(pshMatrix.interactions.length, 81);
 assert.equal(ichingMatrix.hexagrams.length, 64);
 assert.equal(ichingMatrix.hexagrams.reduce((n, g) => n + g.lineAtoms.length, 0), 384);
 assert.ok(!app.includes('BEGIN PRIVATE KEY'), 'Private key material must never enter the client app.');
-console.log('PASS: exact public allowlist, 9 research monographs, 3 simulated samples, B2B offers, 64 hexagrams × 6 lines, ECDSA licensing and clean-public privacy scan.');
+console.log('PASS: exact public allowlist, 9 research monographs, 3 simulated samples, B2B offers, 64 hexagrams × 6 lines, ECDSA licensing and clean-public privacy scan and funeral support module.');
