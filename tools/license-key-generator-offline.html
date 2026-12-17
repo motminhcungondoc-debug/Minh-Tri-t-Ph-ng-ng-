@@ -9,13 +9,13 @@
 </main><script>
 let signingKey=null,lastToken="",lastPayload=null;
 const $=id=>document.getElementById(id);
-const b64u=bytes=>{let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s).replace(/=/g,"").replace(/\\+/g,"-").replace(/\\//g,"_")};
-const fromPem=pem=>{const b64=pem.replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\\s/g,"");const raw=atob(b64);return Uint8Array.from(raw,c=>c.charCodeAt(0))};
-const validDate=s=>/^\\d{4}-\\d{2}-\\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+const b64u=bytes=>{let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_")};
+const fromPem=pem=>{const b64=pem.replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\s/g,"");const raw=atob(b64);return Uint8Array.from(raw,c=>c.charCodeAt(0))};
+const validDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
 async function loadPem(pem){if(!pem.includes("BEGIN PRIVATE KEY"))throw Error("Cần khóa riêng PKCS#8 PEM.");signingKey=await crypto.subtle.importKey("pkcs8",fromPem(pem),{name:"ECDSA",namedCurve:"P-256"},false,["sign"]);$("keyStatus").textContent="Đã nạp khóa riêng ECDSA P-256 trong bộ nhớ tab."; $("issue").disabled=false;}
 $("keyFile").onchange=async e=>{const f=e.target.files[0];if(f)$("privatePem").value=await f.text()};
 $("loadKey").onclick=async()=>{try{await loadPem($("privatePem").value.trim())}catch(e){signingKey=null;$("issue").disabled=true;$("keyStatus").textContent="Lỗi: "+e.message}};
 $("issue").onclick=async()=>{try{if(!signingKey)throw Error("Nạp Private Key trước.");const name=$("licensee").value.trim(),expiresAt=$("expires").value;if(!name||!validDate(expiresAt))throw Error("Nhập tên và ngày hết hạn hợp lệ.");if(expiresAt<new Date().toISOString().slice(0,10))throw Error("Không cấp giấy phép có hạn trong quá khứ.");const bytes=crypto.getRandomValues(new Uint8Array(16));const licenseId=[...bytes].map(x=>x.toString(16).padStart(2,"0")).join("");const payload={v:2,project:"MINH-TRIET-PHUONG-DONG",name,issuedAt:new Date().toISOString(),expiresAt,plan:$("plan").value,licenseId};const payloadB64=b64u(new TextEncoder().encode(JSON.stringify(payload)));const message=new TextEncoder().encode("MTPD2."+payloadB64);const signature=await crypto.subtle.sign({name:"ECDSA",hash:"SHA-256"},signingKey,message);lastToken="MTPD2."+payloadB64+"."+b64u(signature);lastPayload=payload;$("result").textContent=lastToken;$("copy").disabled=false;$("download").disabled=false}catch(e){$("result").textContent="Không thể cấp mã: "+e.message}};
 $("copy").onclick=async()=>{await navigator.clipboard.writeText(lastToken);$("copy").textContent="Đã sao chép"};
-$("download").onclick=()=>{const txt="MINH TRIET PHUONG DONG · GIAY PHEP OFFLINE\\n"+JSON.stringify(lastPayload,null,2)+"\\n\\nLICENSE KEY\\n"+lastToken+"\\n";const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain;charset=utf-8"}));a.download="MTPD-license-"+lastPayload.licenseId+".txt";a.click();URL.revokeObjectURL(a.href)};
+$("download").onclick=()=>{const txt="MINH TRIET PHUONG DONG · GIAY PHEP OFFLINE\n"+JSON.stringify(lastPayload,null,2)+"\n\nLICENSE KEY\n"+lastToken+"\n";const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain;charset=utf-8"}));a.download="MTPD-license-"+lastPayload.licenseId+".txt";a.click();URL.revokeObjectURL(a.href)};
 </script></body></html>
