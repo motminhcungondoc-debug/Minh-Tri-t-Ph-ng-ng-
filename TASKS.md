@@ -96,3 +96,5 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - Public build thật, validator thực thi và browser QA vẫn NOT VERIFIED cho đến khi runner thực thi thành công.
 
 - 17/12/2026 — Thu gọn luồng PR: #73, #75, #76 đã đóng theo chỉ thị Founder; cả ba đều chưa merge. PR #74 là luồng duy nhất tiếp tục xử lý. Build và Mobile Browser QA rerun vẫn có job rỗng (0 steps), nên G8-02/G8-03/G8-04 vẫn [ ] / NOT VERIFIED.
+
+- 17/12/2026 — Ca tích hợp cuối: HEAD `9dbe45fc60e34b4c91098fa034bfeb6b5d09d119`. Kiểm tra cú pháp inline JS/JSON và module scripts: không có lỗi; 7/7 chuyên khảo có khung 5 trục; All-in-One 5 dialog/5 close, 81 cặp Phật Số Học, 64 quẻ có dữ liệu stressCompanion; builder/validator có route tang lễ. CI chưa có status/run trên HEAD này; hai run cũ ở HEAD trước vẫn 0 steps. G8-02/03/04 giữ NOT VERIFIED.
