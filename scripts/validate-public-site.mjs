@@ -90,8 +90,8 @@ assert.ok(home.includes('data-modal-open="intakeModal"'), 'Primary intake entry 
 assert.match(home, /<iframe src="\/dat-dich-vu\/" title="Phiếu tiếp nhận Minh Triết Phương Đông"/u, 'Intake modal must retain the original intake route.');
 assert.ok(home.includes('data-modal-close'), 'Intake modal must expose a close control.');
 
-assert.match(home, /<nav class="nav" aria-label="Điều hướng chính">[\\s\\S]*?Phật Số Học[\\s\\S]*?Kinh Dịch · Gieo quẻ[\\s\\S]*?Tử Vi[\\s\\S]*?Bát Tự[\\s\\S]*?7 biên khảo[\\s\\S]*?Phiếu tiếp nhận[\\s\\S]*?Xưởng Soạn Sớ[\\s\\S]*?Bảng giá/u, 'Desktop app navigation must retain every major division.');
-assert.match(home, /<nav class="mobilebar" aria-label="Điều hướng nhanh">[\\s\\S]*?Phiếu[\\s\\S]*?Phật Số[\\s\\S]*?Gieo quẻ[\\s\\S]*?Tử Vi[\\s\\S]*?Bát Tự[\\s\\S]*?7 bài[\\s\\S]*?Soạn Sớ[\\s\\S]*?Giá/u, 'Swipeable mobile navigation must retain every major division.');
+assert.match(home, /<nav class="nav" aria-label="Điều hướng chính">[\s\S]*?Phật Số Học[\s\S]*?Kinh Dịch · Gieo quẻ[\s\S]*?Tử Vi[\s\S]*?Bát Tự[\s\S]*?7 biên khảo[\s\S]*?Phiếu tiếp nhận[\s\S]*?Xưởng Soạn Sớ[\s\S]*?Bảng giá/u, 'Desktop app navigation must retain every major division.');
+assert.match(home, /<nav class="mobilebar" aria-label="Điều hướng nhanh">[\s\S]*?Phiếu[\s\S]*?Phật Số[\s\S]*?Gieo quẻ[\s\S]*?Tử Vi[\s\S]*?Bát Tự[\s\S]*?7 bài[\s\S]*?Soạn Sớ[\s\S]*?Giá/u, 'Swipeable mobile navigation must retain every major division.');
 assert.match(home, /overflow-x:auto/u, 'Mobile bottom navigation must remain horizontally swipeable.');
 assert.ok(home.includes('Zalo tư vấn 0đ'), 'Zalo 0đ CTA missing.');
 assert.ok(home.includes('Bảng giá · 199.000đ'), '199,000đ pricing CTA missing.');
