@@ -150,3 +150,11 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - Lỗi `dist-public/data/xuong-so/rituals-v1.json` được xác định thuộc validator trên release lane; PR #81 (`fix/xuong-so-validator-embedded-data-2026-12-17`) đã có bản sửa: đọc JSON được nhúng trong HTML allowlisted thay vì tìm tệp JSON rời. PR #81 đang Draft, chưa merge và chưa có build/validator PASS. Không tạo JSON giả hoặc nới public allowlist.
 - Build/validator/browser QA: NOT VERIFIED — connector GitHub không cung cấp môi trường checkout để chạy `node scripts/build-public-site.mjs` và `node scripts/validate-public-site.mjs`; cần CI thực thi trên HEAD `144f94db4fc40e4c99fa63042c00b0aa60e0cb71`.
 - Mục tiếp theo: xác định nguồn/quyền của `rituals-v1.json` nếu validator của workflow mục tiêu thực sự yêu cầu; sau đó chạy build + validator + browser QA trên đúng SHA.
+
+
+## Đồng bộ hướng xử lý validator PR #81 vào nhánh công việc — 17/12/2026
+- Đối chiếu PR #81: PR đang Draft, base `release/public-review-2026-12-11-v2`, head `fix/xuong-so-validator-embedded-data-2026-12-17`; không merge chéo release vào feature branch vì hai nhánh có phiên bản Xưởng Sớ khác nhau.
+- Nhánh feature hiện giữ giao diện gốc: builder copy `public-site/xuong-so/index.html` nguyên tệp vào `dist-public/xuong-so/index.html`; thư mục được tạo trước khi copy. Source HTML gốc không có `id="ritual-data"`, và validator nhánh này không đọc JSON rời hoặc embedded ritual dataset. Vì vậy không áp dụng nguyên xi đoạn parse 22 mẫu của PR #81 vào nhánh giao diện gốc (sẽ kiểm tra sai schema/nội dung).
+- Đã hợp nhất nguyên tắc an toàn tương ứng vào validator nhánh này: exact allowlist phải loại trừ `data/xuong-so/rituals-v1.json`; thêm assertion tường minh không phát hành JSON nghi lễ rời. Commit `859d35c187206e2e81b7320cc62f682c1eb9940d`.
+- Build source diff được rà soát: Xưởng Sớ được copy nguyên bản; trang chủ được copy từ `public-site/approved-home.html`; không có thao tác sửa nội dung/layout nguồn trong builder. Validator hiện không còn chuỗi tham chiếu `rituals-v1.json`. CI trên HEAD trước đó `ff99201`: không có run; PR #81 run #1297 kết luận FAIL, job `build-and-validate` failed. Job log endpoint hiện trả BlobNotFound nên không thể xác minh dòng lỗi cuối cùng từ log.
+- Build/validator trên HEAD mới: chờ GitHub Actions; chưa được đánh dấu PASS.
