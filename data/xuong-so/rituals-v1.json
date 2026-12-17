@@ -519,6 +519,21 @@
           "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
           "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
         }
+      },
+      {
+        "id": "mongson-trang",
+        "title": "Trạng thỉnh chứng đàn Mông Sơn",
+        "docType": "Trạng",
+        "traditional": "今具狀恭請諸佛菩薩慈悲證明，納受施食，普攝無依有情，令聞法得安。",
+        "simplified": "今具状恭请诸佛菩萨慈悲证明，纳受施食，普摄无依有情，令闻法得安。",
+        "pinyin": "Jīn jù zhuàng gōng qǐng zhū fó pú sà cí bēi zhèng míng, nà shòu shī shí, pǔ shè wú yī yǒu qíng, lìng wén fǎ dé ān.",
+        "hanViet": "Kim cụ trạng cung thỉnh chư Phật Bồ Tát từ bi chứng minh, nạp thụ thí thực, phổ nhiếp vô y hữu tình, linh văn pháp đắc an.",
+        "meaning": "Trạng thỉnh chư Phật, Bồ Tát chứng minh pháp hội thí thực và nguyện cho các hữu tình không nơi nương tựa được nghe pháp, nhận sự bố thí, lìa sợ hãi.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
       }
     ]
   },
