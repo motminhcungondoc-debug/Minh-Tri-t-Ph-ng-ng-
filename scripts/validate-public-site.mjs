@@ -182,7 +182,7 @@ assert.ok(so.includes('id="paper"') && so.includes('A4') && so.includes('A3') &&
 assert.ok(so.includes('0988559920') && !so.includes('09885599920'), 'The public Zalo number must remain exact.');
 assert.doesNotMatch(so, /"(?:editor|courtesyName|status|schemaVersion)"\s*:/u, 'Internal editorial metadata must not be embedded in public Xưởng Sớ.');
 
-const ritualDataMatch = so.match(/<script type="application\\/json" id="ritual-data">([\\s\\S]*?)<\\/script>/u);
+const ritualDataMatch = so.match(/<script type="application\/json" id="ritual-data">([\s\S]*?)<\/script>/u);
 assert.ok(ritualDataMatch, 'Built Xưởng Sớ page must contain the embedded ritual dataset.');
 const ritualData = JSON.parse(ritualDataMatch[1]);
 assert.equal(ritualData.length, 22, 'Expected 14 Northern, four Central and four Southern ritual templates.');
