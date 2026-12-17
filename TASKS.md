@@ -66,7 +66,7 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 
 ## Giai đoạn 6 — Khung Luận Giải Đồng Hành & Giải Tỏa Stress 5 Trục
 - [x] G6-01 — Áp dụng khung 5 trục cho đủ 7 chuyên khảo; mỗi bộ môn có giới hạn diễn giải riêng, không biến huyền học thành chẩn đoán.
-- [x] G6-02 — Bổ sung trường `stressCompanion` cho 64 quẻ Kinh Dịch; kiểm đếm 64 ID và 64 pattern duy nhất. **Artifact:** `data/matrix/kinh-dich-64.json`.
+- [x] G6-02 — Bổ sung trường `stressCompanion` cho 64 quẻ Kinh Dịch; kiểm đếm 64 ID, 64 pattern duy nhất và 384 lineAtoms (6 hào/quẻ). **Artifact:** `data/matrix/kinh-dich-64.json`.
 - [x] G6-03 — Thêm khung 5 trục vào hàm xuất báo cáo All-in-One; áp dụng cho báo cáo Thần Số Học, Phật Số Học và Kinh Dịch.
 
 ## Giai đoạn 7 — Hiếu Đạo & Nghi Lễ Tang Chế Văn Minh (Chuẩn Hải Phòng)
@@ -98,3 +98,4 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - 17/12/2026 — Thu gọn luồng PR: #73, #75, #76 đã đóng theo chỉ thị Founder; cả ba đều chưa merge. PR #74 là luồng duy nhất tiếp tục xử lý. Build và Mobile Browser QA rerun vẫn có job rỗng (0 steps), nên G8-02/G8-03/G8-04 vẫn [ ] / NOT VERIFIED.
 
 - 17/12/2026 — Ca tích hợp cuối: HEAD `9dbe45fc60e34b4c91098fa034bfeb6b5d09d119`. Kiểm tra cú pháp inline JS/JSON và module scripts: không có lỗi; 7/7 chuyên khảo có khung 5 trục; All-in-One 5 dialog/5 close, 81 cặp Phật Số Học, 64 quẻ có dữ liệu stressCompanion; builder/validator có route tang lễ. CI chưa có status/run trên HEAD này; hai run cũ ở HEAD trước vẫn 0 steps. G8-02/03/04 giữ NOT VERIFIED.
+- 17/12/2026 — Validator được bổ sung kiểm đếm đủ 384 lineAtoms cho 64 quẻ; commit `64fc52b`. Build/validator thật và browser QA vẫn NOT VERIFIED.
