@@ -85,3 +85,18 @@ Mọi báo cáo tiến độ, bàn giao nội dung hoặc thông báo tạo/cậ
   - /bien-khao/sinh-trac-van-tay-dan-nhap.html
 Các đường dẫn trang bài chỉ được gọi là LIVE khi đã xác minh trên domain production; nếu chưa, ghi rõ là đường dẫn dự kiến sau deploy.
 Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai. Không bao giờ commit Private Key hoặc secret.
+
+
+## 10. Ma trận tri thức nguyên tử
+- Dữ liệu chuẩn hóa đặt trong `data/matrix/`; không tự động đưa vào public build.
+- Mỗi nguyên tử có bản chất cốt lõi, điểm mù tâm lý/diễn giải, tương tác chéo và hành động quan sát được.
+- Phật Số Học là khung tự quán do dự án định nghĩa; không nhận là pháp số kinh điển, phép đo khoa học hoặc công cụ xác định nghiệp/số phận.
+- Kinh Dịch giữ riêng lớp cổ văn và lớp phản tư hiện đại; mọi hào động phải liên kết đúng quẻ biến bằng quy tắc tái lập.
+- Không tuyên bố bảo đảm tuyệt đối không trùng giữa mọi khách hàng; ghi phiên bản ma trận, đầu vào và quy tắc để tái lập kết quả.
+
+## 11. License B2B và White-label
+- Chỉ ký license bằng ECDSA P-256/SHA-256; private key chỉ nằm trong công cụ nội bộ của chủ sở hữu, không commit hoặc phân phối.
+- Public app chỉ chứa public key; generator phải kiểm tra cặp khóa trước khi cấp mã.
+- Ba tier: RETAIL trọn đời; EXPERT_ANNUAL có ngày hết hạn; WHITE_LABEL trọn đời với quyền nhập thương hiệu/số liên hệ và quyền phân phối lại theo hợp đồng.
+- Không gọi license offline là chống giả mạo tuyệt đối; chỉnh đồng hồ, sửa client và chia sẻ key có thể xảy ra. Muốn thu hồi tập trung cần dịch vụ xác thực online.
+- Kho khảo cứu chỉ được cấp tài liệu mà dự án có quyền phân phối; không nhúng private research log vào app public.
