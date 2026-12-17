@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#203b30">
+<title>Minh Triết Phương Đông — Phiếu luận giải Thần Số Học</title>
+<style>
+:root{--ink:#26372e;--muted:#667269;--paper:#f5f2e9;--panel:#fffefa;--green:#244b39;--gold:#b18a4d;--line:#e4ddcf}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:22px 16px 60px}.brand{font-size:12px;letter-spacing:.18em;color:var(--green);font-weight:800;border-bottom:1px solid var(--line);padding:8px 0 18px}
+.hero{padding:36px 0 24px}.eyebrow{font-size:11px;letter-spacing:.16em;color:var(--gold);font-weight:800}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;font-weight:500;color:var(--green);line-height:1.2}h1{font-size:clamp(34px,7vw,58px);margin:10px 0}h2{font-size:27px;margin:0 0 12px}h3{font-size:20px;margin:0 0 8px}.lead{color:var(--muted);max-width:760px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0;box-shadow:0 12px 35px #26372e0a}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:6px}.field input{width:100%;padding:13px;border:1px solid #cfc8b9;border-radius:10px;font:inherit;background:white;color:var(--ink)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:999px;padding:12px 19px;background:var(--green);color:white;font-weight:750;font:inherit;cursor:pointer}.btn.alt{background:white;color:var(--green);border:1px solid var(--green)}.btn:focus,input:focus{outline:3px solid #b18a4d55;outline-offset:2px}
+.small{font-size:12px;color:var(--muted)}.error{color:#9a2e2e;font-weight:700;margin-top:10px}
+.result{display:none}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.metric{border:1px solid var(--line);border-radius:13px;padding:14px;background:#fbfaf5}.metric b{display:block;font:34px Georgia,serif;color:var(--green)}.metric span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.reading{padding:16px;border:1px solid var(--line);border-radius:13px;background:#fff}.reading p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:640px){.grid,.cards{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:16px 13px 44px}.panel{padding:17px}}
+@media print{body{background:white}.wrap{max-width:none;padding:0}.brand,.hero .small,.input-panel,.actions,.footer .no-print{display:none!important}.panel{box-shadow:none;break-inside:avoid;border:0;padding:8px}.result{display:block!important}.metric,.reading{break-inside:avoid}.result h2{margin-top:10px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="brand">明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</div>
+<header class="hero">
+<div class="eyebrow">CÔNG CỤ NỘI BỘ · BẢN DÙNG THỬ 01</div>
+<h1>Phiếu Thấu Hiểu<br>Thần Số Học</h1>
+<p class="lead">Tính các chỉ số theo hệ Pythagoras từ ngày sinh và họ tên Latin hóa. Công cụ chạy hoàn toàn trên trình duyệt, không gửi dữ liệu lên máy chủ và không lưu hồ sơ.</p>
+<p class="small">Đây là hệ diễn giải biểu tượng để tự phản tỉnh, không phải khoa học dự báo, chẩn đoán tâm lý/y tế, hay căn cứ quyết định tài chính, pháp lý và sức khỏe.</p>
+</header>
+
+<section class="panel input-panel">
+<h2>Thông tin đầu vào</h2>
+<div class="grid">
+<div class="field"><label for="fullName">Họ và tên (không dấu hoặc có dấu tiếng Việt)</label><input id="fullName" autocomplete="off" placeholder="Ví dụ: Nguyen Minh An"></div>
+<div class="field"><label for="birthDate">Ngày sinh dương lịch</label><input id="birthDate" type="date" autocomplete="off"></div>
+</div>
+<div class="actions">
+<button class="btn" id="calculate">Tính và lập báo cáo</button>
+<button class="btn alt" id="clear" type="button">Xóa dữ liệu</button>
+</div>
+<div id="error" class="error" role="alert"></div>
+<p class="small">Quy tắc: số chủ đạo = tổng chữ số ngày/tháng/năm; giữ 11, 22, 33 ở bước rút gọn. Tên dùng bảng chữ cái Pythagoras 1–9 sau khi bỏ dấu tiếng Việt.</p>
+</section>
+
+<section id="result" class="panel result" aria-live="polite">
+<div class="eyebrow">BÁO CÁO MẪU · CHỈ SỐ VÀ GỢI Ý CHIÊM NGHIỆM</div>
+<h2 id="reportTitle">Báo cáo Thấu Hiểu Bản Thân</h2>
+<p id="reportMeta" class="small"></p>
+<div id="metrics" class="metrics"></div>
+<h2>Các lớp diễn giải</h2>
+<div id="readings" class="cards"></div>
+<h2 style="margin-top:24px">Gợi ý thực hành 7 ngày</h2>
+<ol id="actionsList">
+<li>Viết một điều bạn muốn hiểu rõ hơn về chính mình.</li>
+<li>Quan sát một thói quen trong ngày mà không vội phán xét.</li>
+<li>Chọn một hành động nhỏ, cụ thể và có thể kiểm chứng để cải thiện tuần này.</li>
+</ol>
+<p class="small">Báo cáo này là mẫu diễn giải biểu tượng theo quy tắc Pythagoras được ghi trong công cụ. Trước khi cung cấp dịch vụ có thu phí, người tư vấn cần kiểm tra dữ liệu đầu vào, nói rõ phương pháp và biên tập nhận định phù hợp câu hỏi thực tế của khách.</p>
+<div class="actions no-print">
+<button class="btn" id="print">In / Lưu PDF</button>
+<button class="btn alt" id="copy">Sao chép nội dung báo cáo</button>
+</div>
+</section>
+
+<footer class="footer">
+<strong>Minh Triết Phương Đông</strong>
+<p>Phiên bản 0.1 · Xử lý tại thiết bị · Không dùng cookie, tài khoản, API hoặc dịch vụ đám mây.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const meanings={
+0:["Chưa đủ dữ liệu chữ cái","Không có ký tự phù hợp để tính chỉ số này theo quy tắc đang dùng."],
+1:["Chủ động và khởi xướng","Gợi ý quan sát cách bạn bắt đầu việc mới, mức độ tự chủ và khả năng chịu trách nhiệm. Cân bằng bằng lắng nghe và hợp tác."],
+2:["Hợp tác và tinh tế","Gợi ý quan sát khả năng lắng nghe, kết nối và làm việc cùng người khác. Cân bằng bằng ranh giới rõ ràng và nói nhu cầu của mình."],
+3:["Biểu đạt và sáng tạo","Gợi ý quan sát cách bạn diễn đạt ý tưởng, học hỏi và tạo niềm vui. Cân bằng bằng hoàn tất việc đã bắt đầu."],
+4:["Nền tảng và kỷ luật","Gợi ý quan sát thói quen, kế hoạch và sự bền bỉ. Cân bằng bằng linh hoạt khi hoàn cảnh thay đổi."],
+5:["Trải nghiệm và thích nghi","Gợi ý quan sát cách bạn phản ứng trước thay đổi và tìm kiếm trải nghiệm. Cân bằng bằng cân nhắc hệ quả trước khi quyết định."],
+6:["Chăm sóc và trách nhiệm","Gợi ý quan sát cách bạn chăm sóc gia đình, cộng đồng và bản thân. Cân bằng bằng không ôm hết trách nhiệm về mình."],
+7:["Chiêm nghiệm và đào sâu","Gợi ý quan sát nhu cầu học hỏi, suy tư và tìm hiểu bản chất vấn đề. Cân bằng bằng chia sẻ điều đã hiểu và kiểm chứng giả định."],
+8:["Tổ chức và quản trị","Gợi ý quan sát cách bạn đặt mục tiêu, quản lý nguồn lực và chịu trách nhiệm. Cân bằng bằng công bằng và tránh đồng nhất thành công với giá trị con người."],
+9:["Nhân văn và hoàn tất","Gợi ý quan sát lòng trắc ẩn, tinh thần đóng góp và khả năng khép lại chu kỳ. Cân bằng bằng ranh giới và ưu tiên cụ thể."],
+11:["Trực giác và cảm hứng (số chủ)","Trong truyền thống số học, 11 thường được diễn giải như biểu tượng của cảm hứng và độ nhạy. Hãy xem đây là câu hỏi tự phản tỉnh, không phải năng lực đặc biệt đã được chứng minh."],
+22:["Kiến tạo và tầm nhìn (số chủ)","Trong truyền thống số học, 22 thường gợi chủ đề biến ý tưởng thành cấu trúc. Có thể tự hỏi: mục tiêu nào cần kế hoạch và bước nhỏ thực tế?"],
+33:["Phụng sự và lòng trắc ẩn (số chủ)","Trong truyền thống số học, 33 thường gợi chủ đề chăm sóc và phụng sự. Cân bằng bằng giới hạn lành mạnh và chăm sóc chính mình."]
+};
+const letterValues={A:1,J:1,S:1,B:2,K:2,T:2,C:3,L:3,U:3,D:4,M:4,V:4,E:5,N:5,W:5,F:6,O:6,X:6,G:7,P:7,Y:7,H:8,Q:8,Z:8,I:9,R:9};
+function reduce(n,keepMasters=true){while(n>9 && !(keepMasters && [11,22,33].includes(n))){n=String(n).split("").reduce((a,d)=>a+Number(d),0)}return n}
+function sumDigits(s){return String(s).replace(/\D/g,"").split("").reduce((a,d)=>a+Number(d),0)}
+function latinize(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[đĐ]/g,"D").toUpperCase().replace(/[^A-Z]/g,"")}
+function nameSum(name,mode){const chars=latinize(name).split("").filter(c=>mode==="all"|| (mode==="vowels"?"AEIOU".includes(c):!"AEIOU".includes(c)));return chars.reduce((a,c)=>a+letterValues[c],0)}
+function formatDate(s){const [y,m,d]=s.split("-");return `${d}/${m}/${y}`}
+function card(label,n,detail){return `<article class="metric"><b>${n}</b><span>${label}</span><div class="small">${detail}</div></article>`}
+function reading(label,n){const m=meanings[n]||meanings[reduce(n)];return `<article class="reading"><h3>${label} · ${n}</h3><strong>${m[0]}</strong><p>${m[1]}</p></article>`}
+let latestReport="";
+document.getElementById("calculate").addEventListener("click",()=>{
+ const name=document.getElementById("fullName").value.trim(),date=document.getElementById("birthDate").value,error=document.getElementById("error");
+ error.textContent="";
+ if(!name||!date){error.textContent="Vui lòng nhập họ tên và ngày sinh.";return}
+ const dt=new Date(date+"T00:00:00");if(Number.isNaN(dt.getTime())||dt.toISOString().slice(0,10)!==date||dt>new Date()){error.textContent="Ngày sinh không hợp lệ hoặc nằm trong tương lai.";return}
+ const [year,month,day]=date.split("-").map(Number);
+ const life=reduce(sumDigits(date));const birthday=reduce(day);const attitude=reduce(day+month);const personalYear=reduce(day+month+sumDigits(year));
+ const expression=reduce(nameSum(name,"all"));const soul=reduce(nameSum(name,"vowels"));const personality=reduce(nameSum(name,"consonants"));
+ const vals=[["Số chủ đạo",life],["Ngày sinh",birthday],["Thái độ",attitude],["Năm cá nhân",personalYear],["Biểu đạt",expression],["Linh hồn",soul],["Nhân cách",personality]];
+ document.getElementById("reportTitle").textContent="Báo cáo Thấu Hiểu Bản Thân — "+name;
+ document.getElementById("reportMeta").textContent=`Ngày sinh: ${formatDate(date)} · Hệ Pythagoras · Lập ngày ${new Date().toLocaleDateString("vi-VN")}`;
+ document.getElementById("metrics").innerHTML=vals.map(([label,n])=>card(label,n,meanings[n][0])).join("");
+ document.getElementById("readings").innerHTML=vals.map(([label,n])=>reading(label,n)).join("");
+ const lines=vals.map(([l,n])=>`${l}: ${n} — ${meanings[n][0]}`);
+ latestReport=`BÁO CÁO THẤU HIỂU BẢN THÂN\nHọ tên: ${name}\nNgày sinh: ${formatDate(date)}\nPhương pháp: Thần số học Pythagoras\n\n${lines.join("\n")}\n\nLưu ý: Diễn giải biểu tượng để tự phản tỉnh; không phải khoa học dự báo hay chẩn đoán. Dữ liệu chỉ xử lý trên trình duyệt, không gửi lên máy chủ.`;
+ document.getElementById("result").style.display="block";
+ document.getElementById("result").scrollIntoView({behavior:"smooth",block:"start"});
+});
+document.getElementById("clear").addEventListener("click",()=>{document.getElementById("fullName").value="";document.getElementById("birthDate").value="";document.getElementById("error").textContent="";document.getElementById("result").style.display="none";latestReport="";});
+document.getElementById("print").addEventListener("click",()=>window.print());
+document.getElementById("copy").addEventListener("click",async()=>{if(!latestReport)return;try{await navigator.clipboard.writeText(latestReport);alert("Đã sao chép nội dung báo cáo.");}catch{alert("Trình duyệt chưa cấp quyền sao chép. Hãy dùng chức năng In / Lưu PDF.");}});
+</script>
+</body>
+</html>
