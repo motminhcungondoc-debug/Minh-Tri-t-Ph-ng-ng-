@@ -113,3 +113,14 @@ Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai
 - Không được làm mất submit/tính báo cáo, in hoặc lưu PDF, copy, reset, xác minh chữ ký số, deep-link mở module hay trạng thái active của tab.
 - Validator phải kiểm tra cấu trúc app shell, nav desktop/mobile, Bento, safe-area, sticky/fixed positioning, đủ 4 modal, nút mở/đóng và các thao tác cốt lõi. Browser QA vẫn là cổng độc lập; static assertion không thay thế kiểm thử tương tác thật.
 - Mọi thay đổi phải giữ nguyên palette xanh rêu–vàng trầm–nền giấy. Không thêm framework, thư viện hoặc dịch vụ trả phí chỉ để đạt giao diện.
+
+
+### 10.2 — Tích hợp thương mại, đồng hành 5 trục và Hiếu Đạo Hải Phòng
+- Mọi bổ sung phải giữ nguyên app shell, Bento Grid, sticky header, mobile bottom bar và các modal hiện hữu; không thay trang ứng dụng bằng văn bản cuộn dài.
+- Ma trận Phật Số Học là quy ước tự phản tư do dự án biên soạn: 9 số lõi × 9 năm cá nhân = 81 cặp, 5 lăng kính tạo 405 góc đối chiếu. Không gọi đây là giáo lý kinh điển hay phép đo khoa học.
+- Ba cấp B2B: Tier 1 3.000.000đ trọn đời; Tier 2 12–15 triệu đồng/năm; Tier 3 White-label 20.000.000đ trọn đời. Tên thương hiệu/số liên hệ chỉ được in khi có giấy phép Tier 3. Private Key không được commit, nhúng trong app hoặc đưa lên web.
+- Khung 5 trục phải có trong cả 7 chuyên khảo, báo cáo All-in-One và dữ liệu 64 quẻ; mọi nội dung stress là phản tư/đồng hành, không chẩn đoán hay thay thế chuyên gia.
+- Trang Hiếu Đạo Hải Phòng phải phân biệt văn bản còn hiệu lực và phần đã bị bãi bỏ. Quyết định 37/2023/QĐ-UBND bãi bỏ khoản 1 Điều 6 và khoản 3 Điều 8 của QĐ 2822/2015/QĐ-UBND; không tái sử dụng các yêu cầu cũ này như luật hiện hành. Mốc quàn hiện hành phải đối chiếu Thông tư 21/2021/TT-BYT; không áp dụng mốc 24 giờ đại trà.
+- Danh bạ tang lễ là thông tin tham khảo cần gọi xác nhận; không cam kết còn chỗ, chất lượng hoặc giá.
+- Xưởng Soạn Sớ chỉ tạo bản nháp phổ thông cho 49 ngày, 100 ngày, giỗ đầu; phải ghi rõ không phải bản khoa nghi cổ và cần gia đình/người hướng dẫn nghi lễ duyệt.
+- Validator phải kiểm tra đủ 5 modal, ma trận 81 cặp/5 lăng kính, khung 5 trục, route tang lễ, 3 mẫu tuần tiết và các mốc pháp lý đã cập nhật. Browser QA vẫn là cổng riêng, không được suy diễn từ static checks.
