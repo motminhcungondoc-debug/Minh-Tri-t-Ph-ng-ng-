@@ -166,11 +166,64 @@ assert.ok(intake.includes('MÃ YÊU CẦU:') && intake.includes('crypto.getRando
 assert.ok(home.includes('window.addEventListener("message"') && home.includes('event.origin!==window.location.origin'),
   'Parent must validate the iframe message origin.');
 assert.ok(home.includes('event.source!==intakeFrame?.contentWindow'), 'Parent must validate iframe source.');
-assert.ok(so.includes('Xưởng Soạn Sớ · V2') && so.includes('V2 đang hoàn thiện'));
-assert.ok(so.includes('PDF A4/A3') && so.includes('lịch âm Việt Nam') && so.includes('tiết khí'));
-assert.ok(so.includes('/dat-dich-vu/') && so.includes('https://zalo.me/0988559920'));
-assert.ok(!so.includes('function ganzhi') && !so.includes('window.print()'), 'V1 must not expose the deferred Sớ workshop engine.');
-assert.ok(!so.includes('Sớ tuần thất 49 ngày') && !so.includes('Sớ bách nhật 100 ngày'), 'V1 must not ship the deferred Sớ templates.');
+assert.ok(so.includes('Xưởng Sớ — Kích vào mở bản văn'));
+assert.ok(so.includes('data-region="MIỀN BẮC"') && so.includes('data-region="MIỀN TRUNG"') && so.includes('data-region="MIỀN NAM"'));
+assert.ok(so.includes('data-layer="traditional"') && so.includes('data-layer="simplified"') && so.includes('data-layer="pinyin"') && so.includes('data-layer="hanViet"') && so.includes('data-layer="meaning"'));
+assert.ok(so.includes('Sao chép &amp; Gửi qua Zalo 0988559920') && so.includes('window.print()'));
+assert.ok(so.includes('A3s') && so.includes('Chân / Khải thư') && so.includes('Lệ thư') && so.includes('Triện thư') && so.includes('Thảo / Hành thảo'));
+assert.ok(so.includes('https://zalo.me/0988559920'));
+assert.ok(so.includes('preview.script-khai') && so.includes('preview.script-le') && so.includes('preview.script-trien') && so.includes('preview.script-thao'), 'Each calligraphy selection needs a distinct preview style.');
+assert.ok(so.includes('componentBlocks') && so.includes('selected.components'), 'Ceremony component documents must render in the opened preview.');
+assert.ok(so.includes('id="addFamily"') && so.includes('+ Thêm tín chủ'), 'Family intake must allow adding household members.');
+assert.ok(so.includes('family-gender') && so.includes('family-role') && so.includes('family-age') && so.includes('family-canchi'), 'Each family row must expose gender, role, lunar age and Can Chi.');
+assert.ok(so.includes('id="todayLunar"') && so.includes('solarToLunar'), 'Today button must convert current solar date to Vietnamese lunar date.');
+assert.ok(so.includes('id="verticalMode"') && so.includes('writing-mode:vertical-rl') && so.includes('#F7D94C'), 'Golden vertical scroll preview is required.');
+assert.ok(so.includes('id="paper"') && so.includes('A4') && so.includes('A3') && so.includes('A3s'), 'A4/A3/A3s paper options must remain visible.');
+assert.ok(so.includes('0988559920') && !so.includes('09885599920'), 'The public Zalo number must remain exact.');
+assert.doesNotMatch(so, /"(?:editor|courtesyName|status|schemaVersion)"\s*:/u, 'Internal editorial metadata must not be embedded in public Xưởng Sớ.');
+
+const ritualData = JSON.parse(await readFile(resolve(root, 'data/xuong-so/rituals-v1.json'), 'utf8'));
+assert.equal(ritualData.length, 22, 'Expected 14 Northern, four Central and four Southern ritual templates.');
+const regionCounts = Object.fromEntries(['MIỀN BẮC','MIỀN TRUNG','MIỀN NAM','DÙNG CHUNG 3 MIỀN'].map(region => [region, ritualData.filter(item => item.region === region).length]));
+assert.deepEqual(regionCounts, {'MIỀN BẮC':14,'MIỀN TRUNG':4,'MIỀN NAM':4,'DÙNG CHUNG 3 MIỀN':0}, 'Regional ritual filters must contain the expected records.');
+const allDocumentTypes = new Set();
+for (const record of ritualData) {
+  for (const key of ['id','title','region','docType','comboId','traditional','simplified','pinyin','hanViet','meaning','calligraphyGuide']) {
+    assert.ok(Object.hasOwn(record, key), 'Missing ritual data field: ' + key + ' / ' + record.id);
+  }
+  assert.ok(['MIỀN BẮC','MIỀN TRUNG','MIỀN NAM','DÙNG CHUNG 3 MIỀN'].includes(record.region), 'Invalid region label: ' + record.id);
+  assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(record, key)));
+  assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(record)));
+  assert.ok(record.traditional && record.simplified && record.pinyin && record.hanViet && record.meaning);
+  for (const variable of ['{{HO_TEN}}','{{TUOI_AM}}','{{CAN_CHI}}','{{DIA_CHI}}','{{NGAY_AM}}']) {
+    for (const layer of ['traditional','simplified','pinyin','hanViet','meaning']) {
+      assert.ok(record[layer].includes(variable), 'Missing sponsor variable ' + variable + ' in ' + layer + ' / ' + record.id);
+    }
+  }
+  allDocumentTypes.add(record.docType);
+  for (const component of record.components || []) {
+    for (const key of ['id','title','docType','traditional','simplified','pinyin','hanViet','meaning','calligraphyGuide']) {
+      assert.ok(Object.hasOwn(component, key), 'Missing component document field: ' + key + ' / ' + component.id);
+    }
+    assert.ok(component.traditional && component.simplified && component.pinyin && component.hanViet && component.meaning, 'Incomplete five-layer component: ' + component.id);
+    for (const variable of ['{{HO_TEN}}','{{TUOI_AM}}','{{CAN_CHI}}','{{DIA_CHI}}','{{NGAY_AM}}']) {
+      for (const layer of ['traditional','simplified','pinyin','hanViet','meaning']) {
+        assert.ok(component[layer].includes(variable), 'Missing sponsor variable ' + variable + ' in ' + layer + ' / ' + component.id);
+      }
+    }
+    assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(component, key)));
+    assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(component)));
+    allDocumentTypes.add(component.docType);
+  }
+}
+for (const type of ['Sớ','Tấu','Điệp','Trạng','Hịch','Kê khai Mã','Văn tế']) assert.ok(allDocumentTypes.has(type), 'Missing document type: ' + type);
+for (const id of ['so-nguthat','so-chungthat','giai-oan','mong-son']) {
+  const bundle = ritualData.find(item => item.id === id);
+  assert.ok(bundle && bundle.components?.length >= 4, 'Major ritual bundle must expose separate component documents: ' + id);
+}
+for (const id of ['pt-thien','pt-dia','pt-thuy','pt-nhac','pt-congvan','so-sothat','so-nguthat','so-chungthat','giai-oan','mong-son','tu-tu-phu','so-phat','so-tay-phuong','so-phat-am']) {
+  assert.ok(ritualData.some(record => record.id === id), 'Missing required ritual template: ' + id);
+}
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
