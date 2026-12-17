@@ -14,10 +14,15 @@ assert.equal(guanyinSeed.records.length, 20, 'original Quan Am reflection seed m
 assert.equal(guanyinSeed.authorship, 'Biên soạn độc lập bởi Minh Triết Phương Đông; không sao chép nguyên văn hoặc diễn giải lại một thẻ xăm có bản quyền cụ thể.');
 assert.ok(guanyinSeed.records.every(record => record.source_text === null && record.hanzi_original === null && record.historical_status === 'not_a_historical_lot' && record.public_allowed === false), 'original reflections must not be misrepresented as canonical ancient lots or published directly');
 assert.doesNotMatch(JSON.stringify(guanyinSeed), /ctc\.org|Hong Kong Chinese Temples Committee/iu, 'independent Quan Am seed must not reuse restricted-source witness data');
-assert.match(home, /Minh Triết Phương Đông/u);
-assert.match(home, /Mệnh Lý &amp; Thấu Hiểu Bản Thân/u);
-assert.match(home, /Kinh Dịch &amp; Biến Dịch Học/u);
-assert.match(home, /Quẻ Quan Âm/u);
+assert.match(home, /Minh Triết Phương Đông/u);\nassert.match(home, /class=\"wrap\"/u, 'Classic landing layout must be retained.');\nassert.doesNotMatch(home, /class=\"app-nav\"|role=\"tablist\"/u, 'Rejected tab-based interface must not be used.');
+for (const path of [
+  '/minh-triet-phuong-dong/', '/preview-site/',
+  '/ban-doc-mau/phat-so-hoc-001.html',
+  '/ban-doc-mau/phat-so-hoc-002.html',
+  '/ban-doc-mau/phat-so-hoc-003.html',
+  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/xuong-so/', '/bang-gia.html', '/bien-khao/',\n  '/bien-khao/bat-tu-tu-tru-dan-nhap.html',\n  '/bien-khao/tu-vi-dau-so-dan-nhap.html',\n  '/bien-khao/phat-so-hoc-dan-nhap.html',\n  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',\n  '/bien-khao/phong-thuy-dan-nhap.html',\n  '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',\n  '/bien-khao/sinh-trac-van-tay-dan-nhap.html'
+]) assert.ok(home.includes(path), 'Public homepage must link to ' + path);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
