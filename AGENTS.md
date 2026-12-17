@@ -124,3 +124,13 @@ Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai
 - Danh bạ tang lễ là thông tin tham khảo cần gọi xác nhận; không cam kết còn chỗ, chất lượng hoặc giá.
 - Xưởng Soạn Sớ chỉ tạo bản nháp phổ thông cho 49 ngày, 100 ngày, giỗ đầu; phải ghi rõ không phải bản khoa nghi cổ và cần gia đình/người hướng dẫn nghi lễ duyệt.
 - Validator phải kiểm tra đủ 5 modal, ma trận 81 cặp/5 lăng kính, khung 5 trục, route tang lễ, 3 mẫu tuần tiết và các mốc pháp lý đã cập nhật. Browser QA vẫn là cổng riêng, không được suy diễn từ static checks.
+
+
+## 12. Cổng chất lượng tri thức và Clean Public
+- Mỗi bộ môn phải tách rõ: nguồn/văn bản truyền thống; chú giải/diễn giải học thuật; quy ước tính toán của dự án; phản tư hiện đại; khuyến nghị hành động. Không gán nội dung biên soạn hiện đại thành nguyên văn cổ.
+- Ghi rõ trường phái, phiên bản, giả định, dữ liệu đầu vào, phép tính, giới hạn và mức độ chắc chắn. Khi thiếu nguồn/ấn bản/quyền, giữ ở trạng thái nội bộ và không trình bày như sự thật đã xác minh.
+- Huyền học, số học và các truyền thống chiêm nghiệm không được gọi là khoa học thực nghiệm nếu thiếu bằng chứng độc lập/tái lập. Không chẩn đoán, điều trị, tư vấn pháp lý/tài chính hoặc quyết định nhân sự dựa trên các hệ này.
+- Sinh trắc vân tay chỉ được trình bày trong phạm vi nhận dạng/xác thực và quyền riêng tư; không suy IQ, tính cách, năng lực, học lực, nghề nghiệp hoặc bệnh lý từ dấu vân tay.
+- Private Research Log, URL nguồn, citation marker, bibliography, bản scan có bản quyền, dữ liệu thô và ghi chú quyền phải nằm ngoài public bundle. Chỉ public nội dung đã biên tập, có quyền và có trong exact allowlist.
+- Validator phải quét toàn bộ dist-public sau build; chặn URL/domain ngoài, citation, tên cơ sở dữ liệu, source register, log, nội dung nháp và tệp ngoài allowlist. Static check không thay browser QA.
+- Khung Stress 5 trục là phương pháp hỗ trợ đối thoại và tự phản tư, không phải thang đo/đánh giá sức khỏe tâm thần. Không gắn nhãn hoặc đưa ra kết luận nguyên nhân bệnh lý.
