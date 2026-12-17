@@ -94,3 +94,13 @@ Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai
 - Ưu tiên dashboard/Bento cards, nhóm chức năng rõ ràng, thao tác một chạm; trang chủ không biến thành bài viết dài. Giữ nguyên bảng màu thương hiệu hiện hành trừ khi Founder duyệt thay đổi.
 - Trước và sau mọi thay đổi UI, đối chiếu danh sách route/nút trước đó; kiểm tra liên kết, trạng thái focus, bàn phím, responsive và vùng chạm. Không báo cáo “giữ nguyên 100%” nếu chưa kiểm thử.
 - Không dùng CSS ẩn chức năng cũ để đạt điểm QA; không chuyển các chức năng chính sang cuối trang hoặc chỉ truy cập qua footer.
+
+### 10.1 — Khóa giao diện App theo chỉ thị Founder 17/12/2026
+- Đây là quy tắc bất biến, áp dụng cho homepage, PWA, Offline Studio, các module con và mọi trang public. Không tự ý thay đổi layout, palette thương hiệu, font chủ đạo, cấu trúc điều hướng, thứ tự ưu tiên hoặc hành vi responsive.
+- Không chuyển App thành trang văn bản dài xếp dọc. Không đẩy bất kỳ CTA hoặc tính năng cốt lõi nào xuống footer/cuối trang, không ẩn trong menu nhiều tầng và không thay thế bằng liên kết chỉ có ở footer.
+- Các lối vào luôn phải hiển thị trong vùng đầu trang hoặc thanh điều hướng cố định: Phiếu tiếp nhận; Gieo quẻ/Kinh Dịch; Xưởng Soạn Sớ; bảy bài biên khảo; Bảng giá (bao gồm gói 199.000đ); Zalo tư vấn 0đ.
+- Desktop giữ sticky header/nav; mobile giữ bottom navigation có thể vuốt ngang, hỗ trợ safe-area, không che nội dung, nút hoặc trường nhập. Không đổi bottom bar thành các liên kết nằm cuối trang.
+- Trang chủ giữ hero ngắn + Bento Grid/cards. Bảy bài biên khảo và công cụ chính phải truy cập được ngay trong 1–2 màn hình đầu trên điện thoại; phần mô tả dài được đặt sau cards hoặc trong vùng mở rộng, không làm mất nội dung.
+- Phiếu tiếp nhận, biểu mẫu Phật Số Học, Gieo quẻ và nhập/xác minh License Key phải mở trong modal/dialog hoặc drawer có nút đóng rõ ràng, hỗ trợ Escape, bàn phím và vùng cuộn nội bộ. Không làm mất chức năng submit, tạo báo cáo, in/PDF, copy/Zalo hoặc xác minh chữ ký.
+- Không thay màu thương hiệu xanh rêu–vàng trầm–nền giấy hiện hành trừ khi Founder duyệt bằng văn bản. Chỉ được nâng cấp độ bo góc, bóng nhẹ, phân cấp chữ, focus state, hit target, responsive và animation tôn trọng prefers-reduced-motion.
+- Trước khi commit UI, đối chiếu mọi route, ID, nút, event handler, form field và output với bản trước; thêm kiểm tra tự động cho nav desktop/mobile, 7 links, CTA, modal, License Key và ba module. Nếu không thể chạy browser QA thì ghi NOT VERIFIED, không suy diễn.
