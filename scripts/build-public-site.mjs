@@ -75,7 +75,10 @@ for (const path of [
   'data/catalog/knowledge-domains.json',
   'data/catalog/phat-so-hoc-profile-modules-v2.json',
   'data/questionnaires/intake-v1.json'
-]) await copyFile(path, path);\n\n// Publish the approved author metadata alongside the public editorial content.\nawait copyFile('config/author-metadata.json', 'metadata/author-metadata.json');
+]) await copyFile(path, path);
+
+// Publish the approved author metadata alongside the public editorial content.
+await copyFile('config/author-metadata.json', 'metadata/author-metadata.json');
 
 // The apps expect a source-register endpoint. Publish an explicit empty stub,
 // not the internal source register or its rights/provenance ledger.
