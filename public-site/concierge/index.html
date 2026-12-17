@@ -64,11 +64,16 @@ function review(){
  const state={calm:"Tương đối bình ổn",worry:"Lo lắng, áp lực",stuck:"Bế tắc",uncertain:"Phân vân",change:"Muốn thay đổi",other:"Khác"}[answers.state]||"";
  const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
  screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự gửi yêu cầu này qua Zalo. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép đơn & mở Zalo</button><a class="btn alt" href="/xuong-so/">Đặt dịch vụ soạn Sớ PDF</a></div>';
- document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}window.location.href="https://zalo.me/09885599920";};
+ document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}window.location.href="https://zalo.me/0988559920";};
  document.getElementById("consent").onchange=e=>document.getElementById("send").disabled=!e.target.checked;
  bar.style.width="100%";next.disabled=true;back.disabled=false;back.onclick=()=>{step=questions.length-1;draw();};
 }
 next.onclick=()=>{if(step===questions.length-1){review();return;}if(questions[step].key==="division"&&answers.division==="so"){location.href="/xuong-so/";return;}move(1);};
 back.onclick=()=>{if(screen.querySelector("#send")){step=questions.length-1;draw();return;}move(-1);};
+document.addEventListener("keydown",event=>{
+ if(event.key!=="Escape"||window.parent===window)return;
+ event.preventDefault();
+ window.parent.postMessage({type:"MTPD_CLOSE_INTAKE"},window.location.origin);
+});
 draw();
 </script></body></html>
