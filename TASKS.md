@@ -56,3 +56,41 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 
 - GitHub commits của Ca 1: `861b621bad09adb0aeca3c212b3af177f1d4eecd` (TASKS ledger) và `a7eff8393ae28788de5a48f77f6e35338845ebeb` (bản thảo Quẻ 01–08; hiện là HEAD PR #74).
 - Build/validator local: NOT RUN — môi trường thực thi hiện tại không có checkout repo/private credentials để chạy npm/node scripts; GitHub Actions logs cho hai job cũ trả BlobNotFound. Không đánh dấu build sạch.
+
+
+## Giai đoạn 5 — Chuyển tính năng thương mại từ PR #76 vào PR #74
+- [x] G5-01 — Chuyển ma trận Phật Số Học: 9 số lõi, 9 năm cá nhân, 5 lăng kính và 81 cặp tương tác; nhúng dữ liệu vào All-in-One và lưu bản dữ liệu riêng trong `data/matrix/phat-so-hoc.json`. **Artifact:** `tools/minh-triet-all-in-one-offline.html`, `data/matrix/phat-so-hoc.json`. **Kiểm đếm:** 9 × 9 × 5 = 405 góc đối chiếu; 81 cặp nền.
+- [x] G5-02 — Bảng giá B2B Tier 1 3.000.000đ trọn đời; Tier 2 12–15 triệu đồng/năm; Tier 3 White-label 20.000.000đ trọn đời; có trường nhập tên thương hiệu và số liên hệ riêng in trên đầu phiếu. **Artifact:** homepage và All-in-One MTPD3.
+- [x] G5-03 — Đưa ba thị trường ứng dụng lên homepage: Quản trị & Nhân sự; Nghi lễ & Gia phả số; Cố vấn Văn hóa & Tâm thức Song ngữ.
+- [x] G5-04 — Thêm công cụ cấp License MTPD3 nội bộ, kiểm tra cặp khóa trước khi ký. **Artifact:** `tools/key-generator-private.html`; không có Private Key thực trong tệp/repository.
+
+## Giai đoạn 6 — Khung Luận Giải Đồng Hành & Giải Tỏa Stress 5 Trục
+- [x] G6-01 — Áp dụng khung 5 trục cho đủ 7 chuyên khảo; mỗi bộ môn có giới hạn diễn giải riêng, không biến huyền học thành chẩn đoán.
+- [x] G6-02 — Bổ sung trường `stressCompanion` cho 64 quẻ Kinh Dịch; kiểm đếm 64 ID và 64 pattern duy nhất. **Artifact:** `data/matrix/kinh-dich-64.json`.
+- [x] G6-03 — Thêm khung 5 trục vào hàm xuất báo cáo All-in-One; áp dụng cho báo cáo Thần Số Học, Phật Số Học và Kinh Dịch.
+
+## Giai đoạn 7 — Hiếu Đạo & Nghi Lễ Tang Chế Văn Minh (Chuẩn Hải Phòng)
+- [x] G7-01 — Tạo chuyên trang, thẻ Bento, desktop/mobile navigation, build route, sitemap và PWA cache.
+- [x] G7-02 — Thêm tab/modal All-in-One với checklist 24 giờ đầu, lưu trạng thái cục bộ và Trợ lý An Tâm Tang Quyến.
+- [x] G7-03 — Thêm mẫu Xưởng Soạn Sớ PDF: tuần thất 49 ngày, bách nhật 100 ngày và giỗ đầu; có trường người đã khuất, quan hệ và ngày mất.
+- [x] G7-04 — Đối chiếu pháp lý: QĐ 37/2023/QĐ-UBND đã bãi bỏ khoản 1 Điều 6 và khoản 3 Điều 8 QĐ 2822/2015/QĐ-UBND; không dùng mốc 24 giờ cũ làm quy tắc chung. Mốc quàn hiện hành dẫn TT 21/2021/TT-BYT; 10 vòng hoa, giờ nhạc 06:00–22:00 và không rắc vàng mã/tiền được ghi theo các khoản không nằm trong danh mục bãi bỏ. **Artifact nội bộ:** `research-private/2026-12-17-funeral-support-sources.md`.
+- [x] G7-05 — Danh bạ tham khảo ghi chú rõ cần gọi xác nhận; địa chỉ Viện Y học Hải quân và thông tin Công ty Cổ phần Phục vụ Mai táng Hải Phòng được đối chiếu nguồn công khai.
+
+## Giai đoạn 8 — Build, kiểm định và phát hành
+- [x] G8-01 — Cập nhật public builder, exact allowlist, sitemap, service-worker cache và validator cho route tang lễ, 5 modal, ma trận, 5 trục và mẫu tuần tiết.
+- [ ] G8-02 — Chạy build + validator trên đúng HEAD; chưa có runner/local checkout được xác nhận. **NOT VERIFIED** — không đánh dấu DONE.
+- [ ] G8-03 — Browser QA desktop/mobile: modal, tab, checklist, PDF, branding, menu vuốt ngang, route và responsive. **NOT VERIFIED**.
+- [ ] G8-04 — Chờ GitHub Actions có runner và các required checks xanh; không merge/deploy khi chưa có bằng chứng.
+
+## Giai đoạn 9 — Private Key và cặp khóa ECDSA
+- [x] G9-01 — Xác nhận Public Key nhúng trong All-in-One khớp Public Key mặc định trong công cụ cấp mã MTPD3; thêm tương thích MTPD2 để không làm hỏng giấy phép cũ.
+- [ ] G9-02 — Cung cấp Private Key PEM tương ứng với Public Key hiện tại. **BLOCKED:** repository và PR #76 chỉ có trường nhập PEM trống; không có khóa riêng thực. Không thể suy ra Private Key từ Public Key. Không tạo PEM giả.
+- [ ] G9-03 — Nếu chủ sở hữu duyệt xoay khóa, tạo cặp ECDSA P-256 mới, thay Public Key trong app và công cụ cấp mã, xác minh cặp, rồi xuất Private Key PEM riêng cho chủ sở hữu. Việc này làm các license ký bằng khóa cũ không còn xác minh trên phiên bản app mới.
+
+## Giai đoạn 10 — Thu gọn Pull Request
+- [ ] G10-01 — Đóng PR #73, #75, #76 sau khi kiểm tra các tính năng được Founder yêu cầu đã có mặt trên PR #74. Không merge các PR cũ vào nhánh release.
+
+## Nhật ký ca — 17/12/2026 (bổ sung PR #74)
+- Chuyển ma trận, B2B MTPD3, White-label, ba thị trường, 5 trục, 64 quẻ, phân khu tang lễ, checklist và mẫu tuần tiết lên nhánh PR #74; các commit liên quan gần nhất: `3be84d1`, `a7f1e07`, `e06efde`, `ed91175`, `6c2a122`, `1288166`, `c128e8f`, `9518c54`, `d643ecc`, `0f8dc25`, `3e84313`, `8ef463b`, `76da125`, `cb4681d`, `f14850c`, `abe54b1`, `1042ee6`, `7395122`, `dccde14`, `e85ddd7`, `2a84504`, `bf4a337`, `830e015`, `582a3c6`, `b5beba0`.
+- Kiểm đếm dữ liệu qua nội dung GitHub: 9 số lõi, 9 năm cá nhân, 5 lăng kính, 81 tương tác; 64 quẻ, 64 pattern duy nhất và 64 mục stressCompanion; All-in-One có 5 dialog / 5 nút đóng.
+- Public build thật, validator thực thi và browser QA vẫn NOT VERIFIED cho đến khi runner thực thi thành công.
