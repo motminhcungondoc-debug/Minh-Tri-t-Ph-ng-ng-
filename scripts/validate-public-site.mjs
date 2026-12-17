@@ -23,6 +23,7 @@ const expected = [
   'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   'bien-khao/sinh-trac-van-tay-dan-nhap.html',
   'dat-dich-vu/index.html',
+  'hieu-dao-tang-le/index.html',
   'index.html',
   'manifest.webmanifest',
   'robots.txt',
@@ -68,11 +69,17 @@ assert.match(allInOne, /<dialog id="numDialog" class="moduleDialog">/u, 'Numerol
 assert.match(allInOne, /<dialog id="budDialog" class="moduleDialog">/u, 'Buddhist self-reflection modal missing.');
 assert.match(allInOne, /<dialog id="ichDialog" class="moduleDialog">/u, 'I Ching input modal missing.');
 assert.match(allInOne, /<dialog id="licenseDialog" class="moduleDialog">/u, 'License verification modal missing.');
-assert.equal((allInOne.match(/data-close-dialog=/gu) || []).length, 4, 'Every modal must expose a close control.');
+assert.match(allInOne, /<dialog id="memDialog" class="moduleDialog">/u, 'Funeral companion modal missing.');
+assert.equal((allInOne.match(/data-close-dialog=/gu) || []).length, 5, 'Every modal must expose a close control.');
 assert.match(allInOne, /dialog::backdrop/u, 'Modal backdrop styling missing.');
 assert.match(allInOne, /prefers-reduced-motion/u, 'Reduced-motion support missing.');
 
-assert.match(allInOne, /MTPD2/u);
+assert.match(allInOne, /MTPD3/u);
+assert.match(allInOne, /stressCompanionHtml/u);
+assert.match(allInOne, /id="psh-matrix"/u);
+assert.match(allInOne, /partnerBrand/u);
+assert.match(allInOne, /partnerPhone/u);
+assert.match(allInOne, /Checklist 24 giờ đầu/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
 assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
 assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
@@ -80,6 +87,7 @@ const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
+const funeral = await readFile(resolve(root, 'hieu-dao-tang-le/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
@@ -113,12 +121,17 @@ assert.ok(intake.includes('BƯỚC ') && intake.includes('Sao chép đơn & mở
 assert.ok(intake.includes('Quyền truy cập cộng đồng tương ứng được cấp trọn đời'));
 assert.ok(intake.includes('https://zalo.me/09885599920'));
 assert.ok(so.includes('function ganzhi') && so.includes('window.print()'));
+assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
+assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
+assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
+assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
 assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
 assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hiệu: Hàn Viễn'));
 assert.match(sw, /minh-triet-approved-public-v1/u);
-assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/'));
+assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/') && sw.includes('/hieu-dao-tang-le/'));
+assert.match(sw, /minh-triet-approved-public-v2/u);
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 const researchPages = [
   'bien-khao/bat-tu-tu-tru-dan-nhap.html',
@@ -149,7 +162,7 @@ assert.match(home, /class="bento"/u, 'Homepage must retain Bento card groups.');
 assert.match(allInOne, /\.tabs\{position:sticky;top:8px/u, 'Desktop module tabs must remain sticky.');
 assert.match(allInOne, /\.tabs\{position:fixed;left:0;right:0;bottom:0/u, 'Mobile module tabs must remain fixed at the bottom.');
 assert.match(allInOne, /env\(safe-area-inset-bottom\)/u, 'All-in-One mobile tabs/dialogs must respect safe-area insets.');
-for (const id of ['num','bud','ich','license']) {
+for (const id of ['num','bud','ich','license','mem']) {
   assert.match(allInOne, new RegExp('<dialog id="' + id + 'Dialog"', 'u'), 'Missing native modal: ' + id);
   assert.match(allInOne, new RegExp('data-tab="' + id + '"', 'u'), 'Missing modal opener: ' + id);
   assert.match(allInOne, new RegExp('data-close-dialog="' + id + 'Dialog"', 'u'), 'Missing modal close control: ' + id);
@@ -184,4 +197,4 @@ for (const id of ['goNum','goBud','goIch','checkLic','print','copy','reset']) {
   assert.ok(allInOne.includes('$("' + id + '")'), 'Missing event binding for core action: ' + id);
 }
 
-console.log('PASS: seven authored research pages, exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');
+console.log('PASS: seven research pages, five-axis framework, matrix, five All-in-One dialogs, B2B tiers, Hải Phòng funeral guide, memorial templates, public allowlist and PWA cache.');
