@@ -84,8 +84,8 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 
 ## Giai đoạn 9 — Private Key và cặp khóa ECDSA
 - [x] G9-01 — Xác nhận Public Key nhúng trong All-in-One khớp Public Key mặc định trong công cụ cấp mã MTPD3; thêm tương thích MTPD2 để không làm hỏng giấy phép cũ.
-- [ ] G9-02 — Cung cấp Private Key PEM tương ứng với Public Key hiện tại. **BLOCKED:** repository và PR #76 chỉ có trường nhập PEM trống; không có khóa riêng thực. Không thể suy ra Private Key từ Public Key. Không tạo PEM giả.
-- [ ] G9-03 — Nếu chủ sở hữu duyệt xoay khóa, tạo cặp ECDSA P-256 mới, thay Public Key trong app và công cụ cấp mã, xác minh cặp, rồi xuất Private Key PEM riêng cho chủ sở hữu. Việc này làm các license ký bằng khóa cũ không còn xác minh trên phiên bản app mới.
+- [x] G9-02 — Tạo cặp ECDSA P-256 mới theo phê duyệt Founder 17/12/2026; xuất Private Key PKCS#8 PEM trực tiếp trong báo cáo riêng tư của cuộc trò chuyện, không lưu PEM lên GitHub, Notion hoặc TASKS.md. **Bảo mật:** chủ sở hữu cần sao lưu PEM ngoại tuyến; không đưa PEM vào repo.
+- [x] G9-03 — Đã xoay Public Key mới trong All-in-One và cả hai vị trí cấu hình của công cụ cấp License; tạo mã thử MTPD3 nội bộ, xác minh chữ ký bằng Python cryptography và WebCrypto (Node) đều TRUE. Không phát hành mã cho khách. Khóa cũ bị thay thế; chưa có license khách hàng theo xác nhận Founder.
 
 ## Giai đoạn 10 — Thu gọn Pull Request
 - [x] G10-01 — Đóng PR #73, #75, #76 sau khi chuyển các tính năng Founder yêu cầu sang PR #74. Cả ba PR đã ở trạng thái CLOSED, không merge vào nhánh release.
@@ -100,3 +100,5 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - 17/12/2026 — Ca tích hợp cuối: HEAD `9dbe45fc60e34b4c91098fa034bfeb6b5d09d119`. Kiểm tra cú pháp inline JS/JSON và module scripts: không có lỗi; 7/7 chuyên khảo có khung 5 trục; All-in-One 5 dialog/5 close, 81 cặp Phật Số Học, 64 quẻ có dữ liệu stressCompanion; builder/validator có route tang lễ. CI chưa có status/run trên HEAD này; hai run cũ ở HEAD trước vẫn 0 steps. G8-02/03/04 giữ NOT VERIFIED.
 - 17/12/2026 — Validator được bổ sung kiểm đếm đủ 384 lineAtoms cho 64 quẻ; commit `64fc52b`. Build/validator thật và browser QA vẫn NOT VERIFIED.
 - 17/12/2026 — Bổ sung đối chiếu tên gọi Công ty TNHH MTV (danh bạ cũ) và tên Công ty Cổ phần hiện công bố; validator kiểm tra cả hai tên. Commit: `f44ab82`.
+
+- 17/12/2026 — Hoàn tất xoay cặp khóa ECDSA P-256 theo phê duyệt Founder. Public Key mới đã cập nhật vào `tools/minh-triet-all-in-one-offline.html` và `tools/key-generator-private.html`; chữ ký MTPD3 test đã qua xác minh Python và WebCrypto. Private PEM chỉ hiển thị trong báo cáo cuộc trò chuyện, tuyệt đối không commit.
