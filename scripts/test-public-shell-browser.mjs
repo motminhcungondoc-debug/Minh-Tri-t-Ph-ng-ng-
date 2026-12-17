@@ -29,7 +29,7 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    assert.equal(await page.locator('section').filter({hasText:'BA KHÔNG GIAN TÌM HIỂU'}).locator('.card').count(),3);
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
     await page.locator('a[href="/bang-gia.html"]').click();
