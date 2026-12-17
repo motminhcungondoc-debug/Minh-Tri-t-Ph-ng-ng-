@@ -85,6 +85,8 @@ const pshEnd = allInOne.indexOf('</script>', pshBodyStart);
 const pshMatrix = JSON.parse(allInOne.slice(pshBodyStart, pshEnd));
 assert.equal(pshMatrix.interactions.length, 81, 'Expected 81 Phật Số Học pairings.');
 assert.equal(pshMatrix.questionLenses.length, 5, 'Expected five Phật Số Học lenses.');
+assert.ok(!('editor' in pshMatrix) && !('courtesyName' in pshMatrix) && !('status' in pshMatrix),
+  'Internal PSH editorial metadata must not ship in All-in-One.');
 assert.ok(!['schemaVersion','editor','courtesyName','status'].some(key => Object.hasOwn(pshMatrix, key)),
   'Internal PSH schema/editorial metadata must not ship in All-in-One.');
 const zhouyiMatrix = JSON.parse(await readFile(resolve('data/matrix/kinh-dich-64.json'), 'utf8'));
@@ -99,7 +101,7 @@ assert.match(allInOne, /Checklist 24 giờ đầu/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
 assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
 assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
-assert.doesNotMatch(allInOne, /sourceRepository|sourceCommit|sourceLicense|sourceNotice|sourceCombinedText|editorialCorrections|textBasis|qingshano|yijing-data|85479622197efde01d98199ded59a91871e12660/u,
+assert.doesNotMatch(allInOne, /sourceRepository|sourceCommit|sourceLicense|sourceNotice|sourceNote|sourceCombinedText|editorialCorrections|textBasis|qingshano|yijing-data|85479622197efde01d98199ded59a91871e12660/u,
   'Internal editorial/provenance metadata must not ship in All-in-One.');
 const zhouyiStart = allInOne.indexOf('<script type="application/json" id="zhouyi-data">');
 assert.ok(zhouyiStart >= 0, 'Public I Ching data missing.');
