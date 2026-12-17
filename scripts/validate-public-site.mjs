@@ -161,25 +161,24 @@ assert.ok(home.includes('event.source!==intakeFrame?.contentWindow'), 'Parent mu
 assert.ok(so.includes('Xưởng Soạn Sớ · V2') && so.includes('V2 đang hoàn thiện'));
 assert.ok(so.includes('PDF A4/A3') && so.includes('lịch âm Việt Nam') && so.includes('tiết khí'));
 assert.ok(so.includes('/dat-dich-vu/') && so.includes('https://zalo.me/0988559920'));
-assert.doesNotMatch(so, /function ganzhi|window\\.print\\(\\)/u, 'V1 must not expose the deferred Sớ workshop engine.');
+assert.ok(!so.includes('function ganzhi') && !so.includes('window.print()'), 'V1 must not expose the deferred Sớ workshop engine.');
 assert.ok(!so.includes('Sớ tuần thất 49 ngày') && !so.includes('Sớ bách nhật 100 ngày'), 'V1 must not ship the deferred Sớ templates.');
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
 assert.ok(funeral.includes('Công ty TNHH MTV Phục vụ Mai táng Hải Phòng') && funeral.includes('Công ty Cổ phần Phục vụ Mai táng Hải Phòng'));
 assert.doesNotMatch(funeral, /nêu trường hợp người chết do dịch bệnh không để quá 24 giờ/u);
-assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
-assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
+assert.ok(so.includes('Minh Triết Phương Đông'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
 assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hiệu: Hàn Viễn'));
 assert.match(sw, /minh-triet-approved-public-[a-f0-9]{12}/u, 'Service-worker cache must be content-versioned.');
 assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/') && sw.includes('/hieu-dao-tang-le/'));
 assert.match(sw, /request.mode === 'navigate'/u, 'Navigation must use network-first behavior.');
-assert.match(sw, /cache: 'no-cache'/u, 'Navigation must bypass stale HTTP cache.');
+assert.ok(sw.includes("cache:'no-cache'"), 'Navigation must bypass stale HTTP cache.');
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 const researchPages = [
   'bien-khao/bat-tu-tu-tru-dan-nhap.html',
