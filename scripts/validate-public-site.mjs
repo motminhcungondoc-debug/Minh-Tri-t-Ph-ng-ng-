@@ -87,6 +87,7 @@ assert.equal(pshMatrix.questionLenses.length, 5, 'Expected five Phật Số Họ
 const zhouyiMatrix = JSON.parse(await readFile(resolve('data/matrix/kinh-dich-64.json'), 'utf8'));
 assert.equal(zhouyiMatrix.hexagrams.length, 64, 'Expected 64 hexagrams in internal matrix.');
 assert.equal(zhouyiMatrix.hexagrams.filter(g => g.stressCompanion).length, 64, 'Every hexagram needs five-axis companion data.');
+assert.equal(zhouyiMatrix.hexagrams.reduce((sum, g) => sum + g.lineAtoms.length, 0), 384, 'Expected 384 moving-line atoms across 64 hexagrams.');
 assert.match(allInOne, /stressCompanionHtml/u);
 assert.match(allInOne, /id="psh-matrix"/u);
 assert.match(allInOne, /partnerBrand/u);
