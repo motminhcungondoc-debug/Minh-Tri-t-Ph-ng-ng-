@@ -166,11 +166,16 @@ assert.ok(intake.includes('MÃ YÊU CẦU:') && intake.includes('crypto.getRando
 assert.ok(home.includes('window.addEventListener("message"') && home.includes('event.origin!==window.location.origin'),
   'Parent must validate the iframe message origin.');
 assert.ok(home.includes('event.source!==intakeFrame?.contentWindow'), 'Parent must validate iframe source.');
-assert.ok(so.includes('Xưởng Soạn Sớ · V2') && so.includes('V2 đang hoàn thiện'));
-assert.ok(so.includes('PDF A4/A3') && so.includes('lịch âm Việt Nam') && so.includes('tiết khí'));
-assert.ok(so.includes('/dat-dich-vu/') && so.includes('https://zalo.me/0988559920'));
-assert.ok(!so.includes('function ganzhi') && !so.includes('window.print()'), 'V1 must not expose the deferred Sớ workshop engine.');
-assert.ok(!so.includes('Sớ tuần thất 49 ngày') && !so.includes('Sớ bách nhật 100 ngày'), 'V1 must not ship the deferred Sớ templates.');
+assert.ok(so.includes('Xưởng Soạn Sớ PDF') && so.includes('Soạn & xuất Sớ lễ theo yêu cầu'), 'Original Xưởng Soạn Sớ interface must be restored.');
+for (const id of ['owner','title','deceased','relation','dateOfDeath','birth','address','ritualDate','ritualTime','kind','price','purpose','notes','generate','copy','print','paper','doc']) {
+  assert.ok(so.includes('id="'+id+'"'), 'Missing existing Xưởng Soạn Sớ field/control: ' + id);
+}
+assert.ok(so.includes('function ganzhi') && so.includes('function hourGanzhi'), 'Existing Can Chi calculation logic must remain.');
+assert.ok(so.includes('window.print()') && so.includes('navigator.clipboard.writeText(order)'), 'Existing print/PDF and copy actions must remain.');
+for (const label of ['Sớ tuần thất 49 ngày','Sớ bách nhật 100 ngày','Văn tưởng niệm giỗ đầu']) {
+  assert.ok(so.includes(label), 'Existing ritual template must remain: ' + label);
+}
+assert.ok(so.includes('/dat-dich-vu/') && so.includes('0988559920'));
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
