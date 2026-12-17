@@ -1,18 +1,21 @@
 {
   "schema_version": "1.0.0",
   "project": "Minh Triết Phương Đông",
-  "copyright": "© 2026 Minh Triết Phương Đông. Bảo lưu mọi quyền khảo cứu và biên soạn đối với phần nội dung do dự án tự sáng tạo.",
+  "copyright": "© 2026 Minh Triết Phương Đông. Bảo lưu mọi quyền đối với công trình nguyên gốc do dự án biên soạn.",
   "author": {
-    "display_role": "Nhà sáng lập Minh Triết Phương Đông",
-    "full_name": "[Tên Đầy Đủ / Bút Danh Của Tôi]",
-    "research_byline": "Viễn Phương",
-    "literary_pen_name": "Lâm Mộc Lan",
+    "research_editor": "Viễn Phương",
     "courtesy_name": "Hàn Viễn",
-    "name_status": "PLACEHOLDER_REQUIRES_FOUNDER_CONFIRMATION"
+    "literary_pen_name": "Lâm Mộc Lan",
+    "research_role": "Tác giả / Chủ biên Khảo cứu & Học thuật",
+    "literary_role": "Bút danh Văn học & Triết luận Tâm thức",
+    "name_status": "CONFIRMED_BY_FOUNDER"
   },
   "publication": {
     "edition_statement": "Công trình khảo cứu & hệ thống hóa tri thức Phương Đông — Ấn bản lưu hành chính thức",
-    "attribution_position": ["beginning", "end"],
+    "attribution_position": [
+      "beginning",
+      "end"
+    ],
     "apply_to_original_project_authored_content_only": true,
     "preserve_third_party_attribution": true,
     "preserve_source_citations_and_rights_notices": true,
@@ -24,5 +27,12 @@
     "identify_uncertain_dates_attributions_and_textual_variants": true,
     "record_research_version_and_review_date": true,
     "biometrics_must_not_infer_personality_iq_gender_or_destiny": true
+  },
+  "owner": "Minh Triết Phương Đông",
+  "license": {
+    "algorithm": "ECDSA-P256-SHA256",
+    "format": "MTPD2.<base64url-payload>.<base64url-signature>",
+    "public_key_spki_base64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgpqdUTC5z8BRCzwtEzW6CW5omVmFNhplIxpKjDvz7juXOobk3I481KG72aQE3Riifo8UoT3e1BeFhJZkqJdGtA==",
+    "private_key_storage": "OFFLINE_OWNER_ONLY_NOT_IN_REPOSITORY"
   }
 }
