@@ -1,9 +1,15 @@
 name: Mobile browser QA
+permissions:
+  contents: read
 on:
   push:
     branches:
-      - feature/han-nom-research-library-v0.1
+      - release/public-review-2026-12-11-v2
     paths:
+      - 'public-site/approved-home.html'
+      - 'public-site/concierge/**'
+      - 'public-site/xuong-so/**'
+      - 'tools/minh-triet-all-in-one-offline.html'
       - 'public-site/research/**'
       - 'public-site/shared/research-shell.*'
       - 'public-site/sw.js'
@@ -18,6 +24,10 @@ on:
       - '.github/workflows/mobile-browser-qa.yml'
   pull_request:
     paths:
+      - 'public-site/approved-home.html'
+      - 'public-site/concierge/**'
+      - 'public-site/xuong-so/**'
+      - 'tools/minh-triet-all-in-one-offline.html'
       - 'public-site/research/**'
       - 'public-site/shared/research-shell.*'
       - 'public-site/sw.js'

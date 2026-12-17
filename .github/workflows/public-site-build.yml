@@ -1,5 +1,10 @@
 name: Build public Minh Triet site
 # Pull requests assemble and validate the allowlisted public output; only release-branch pushes publish via the connected host.
+permissions:
+  contents: read
+concurrency:
+  group: public-site-build-${{ github.ref }}
+  cancel-in-progress: true
 on:
   pull_request:
     paths:
