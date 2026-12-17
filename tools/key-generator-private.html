@@ -6,7 +6,7 @@
 <section class="card"><h2>1. Nạp khóa riêng và kiểm tra cặp khóa</h2><p class="hint">Chọn Private Key PKCS#8 PEM. Khóa chỉ được đọc vào bộ nhớ tab; không tải lên mạng. Công cụ sẽ ký một thử thách ngẫu nhiên rồi xác minh bằng Public Key đang nhúng trong phần mềm khách.</p>
 <div class="field"><label>Private Key (.pem)</label><input id="keyFile" type="file" accept=".pem,.txt"></div>
 <div class="field" style="margin-top:10px"><label>Hoặc dán Private Key PEM</label><textarea id="privatePem" rows="5" placeholder="-----BEGIN PRIVATE KEY-----"></textarea></div>
-<div class="field" style="margin-top:10px"><label>Public Key SPKI Base64 đang dùng trong phần mềm</label><textarea id="publicKey" rows="3">MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgpqdUTC5z8BRCzwtEzW6CW5omVmFNhplIxpKjDvz7juXOobk3I481KG72aQE3Riifo8UoT3e1BeFhJZkqJdGtA==</textarea></div>
+<div class="field" style="margin-top:10px"><label>Public Key SPKI Base64 đang dùng trong phần mềm</label><textarea id="publicKey" rows="3">MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEII2Z39emHZMSlgl12li+uemi4kcr5R/M6ykxHWkKB8kpnXb2BxhPi9bZZbHF5B61jfZq2TUi06izb5vJX8R/EQ==</textarea></div>
 <button id="loadKey">Nạp Private Key</button><button id="testPair" class="secondary" disabled>Kiểm tra cặp khóa</button><span id="keyStatus" class="hint status">Chưa nạp khóa.</span>
 </section>
 <section class="card"><h2>2. Cấp giấy phép theo 3 cấp độ</h2>
@@ -26,7 +26,7 @@
 </main><script>
 const $=id=>document.getElementById(id);
 let signingKey=null,lastToken="",lastPayload=null,pairVerified=false;
-const APP_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgpqdUTC5z8BRCzwtEzW6CW5omVmFNhplIxpKjDvz7juXOobk3I481KG72aQE3Riifo8UoT3e1BeFhJZkqJdGtA==";
+const APP_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEII2Z39emHZMSlgl12li+uemi4kcr5R/M6ykxHWkKB8kpnXb2BxhPi9bZZbHF5B61jfZq2TUi06izb5vJX8R/EQ==";
 const b64u=bytes=>{let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_")};
 const fromPem=pem=>{const b64=pem.replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\s/g,"");const raw=atob(b64);return Uint8Array.from(raw,c=>c.charCodeAt(0))};
 const validDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
