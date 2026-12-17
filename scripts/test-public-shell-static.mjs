@@ -9,7 +9,7 @@ const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const manifest = JSON.parse(await readFile(resolve(root, 'manifest.webmanifest'), 'utf8'));
-const author = JSON.parse(await readFile(resolve(root, 'metadata/author-metadata.json'), 'utf8'));
+const author = JSON.parse(await readFile(resolve(root, 'metadata/author-metadata.json'), 'utf8'));\nconst allInOne = await readFile(resolve(root, 'tools/minh-triet-all-in-one-offline.html'), 'utf8');
 const guanyinSeed = JSON.parse(await readFile(resolve('data/seed/guanyin-original-reflections-batch-01.json'), 'utf8'));
 assert.equal(guanyinSeed.records.length, 20, 'original Quan Am reflection seed must contain exactly 20 project-authored records');
 assert.equal(guanyinSeed.authorship, 'Biên soạn độc lập bởi Minh Triết Phương Đông; không sao chép nguyên văn hoặc diễn giải lại một thẻ xăm có bản quyền cụ thể.');
@@ -20,7 +20,7 @@ assert.match(home, /class="wrap"/u, 'Classic landing layout must be retained.');
 assert.doesNotMatch(home, /class="app-nav"|role="tablist"/u, 'Rejected tab-based interface must not be used.');
 assert.equal(author.author.research_editor, 'Viễn Phương');
 assert.equal(author.author.courtesy_name, 'Hàn Viễn');
-assert.equal(author.author.literary_pen_name, 'Lâm Mộc Lan');
+assert.equal(author.author.literary_pen_name, 'Lâm Mộc Lan');\nassert.match(allInOne, /Phiếu Thấu Hiểu/u);\nassert.doesNotMatch(allInOne, /-----BEGIN (?:EC )?PRIVATE KEY-----/u);
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
   '/ban-doc-mau/phat-so-hoc-001.html',
@@ -34,7 +34,7 @@ for (const path of [
   '/bien-khao/phong-thuy-dan-nhap.html',
   '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
-  '/xuong-so/', '/bang-gia.html'
+  '/tools/minh-triet-all-in-one-offline.html',\n  '/xuong-so/', '/bang-gia.html'
 ]) assert.ok(home.includes(path), 'Public homepage must link to ' + path);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
