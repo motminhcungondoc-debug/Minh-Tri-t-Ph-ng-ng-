@@ -36,7 +36,7 @@ const forbiddenTerms = [
   /\bLIVE VERIFIED\b/i, /đang xây dựng/iu, /đang chuẩn hóa/iu,
   /đang nạp/iu, /chưa hoàn thành/iu, /chờ xác minh/iu,
   /thư viện nguồn/iu, /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,
-  /bibliography/iu, /shelfmark/iu, /source-register/iu,
+  /bibliography/iu, /shelfmark/iu, /source-register/iu, /tài liệu tham chiếu học thuật/iu, /tài liệu tham khảo/iu,
   /ctext\.org/iu, /cbeta/iu, /jstor/iu, /oxfordacademic/iu,
   /cambridge\.org/iu, /archive\.org/iu, /googleapis\.com/iu
 ];
@@ -49,7 +49,7 @@ for (const file of files) {
     assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
   }
   // Strict clean-public gate: only first-party URLs and the sitemap namespace may remain.
-  assert.doesNotMatch(content, /https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com(?:[/:?#]|$)|www\.sitemaps\.org\/schemas\/sitemap\/0\.9(?:[?#]|$))/iu,
+  assert.doesNotMatch(content, /https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com(?:[/:?#"' \t]|$)|www\.sitemaps\.org\/schemas\/sitemap\/0\.9(?:[?#"' \t]|$))/iu,
     'External URL detected in public artifact: ' + file);
   assert.doesNotMatch(content, /(?:href|src|action|poster)\s*=\s*["']\s*\/\//iu,
     'Protocol-relative external link detected in public artifact: ' + file);
@@ -58,7 +58,7 @@ for (const file of files) {
     .replace(/https?:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9[^\s"'<>]*/giu, ' ');
   assert.doesNotMatch(domainScan, /\b(?:[a-z0-9-]+\.)+(?:com|org|net|edu|gov|io|vn|info|biz)\b/iu,
     'External domain name detected in public artifact: ' + file);
-  assert.doesNotMatch(content, /\b(?:pubmed|pmc\.ncbi|ncbi\.nlm|nih\.gov|google scholar|apa psycnet|nist\.gov|iso\.org|wikipedia|jstor|oxford academic|cambridge\.org|doi\.org|arxiv\.org)\b/iu,
+  assert.doesNotMatch(content, /\b(?:pubmed|pmc\.ncbi|ncbi\.nlm|nih\.gov|google scholar|apa psycnet|nist\.gov|iso\.org|wikipedia|jstor|oxford academic|cambridge\.org|doi\.org|arxiv\.org|chinese text project|stanford encyclopedia|journal of analytical psychology|princeton university press|tài liệu tham chiếu học thuật|tài liệu tham khảo|nguồn tham khảo)\b/iu,
     'External research source name/domain detected in public artifact: ' + file);
   const visibleText = content
     .replace(/<!--[\s\S]*?-->/gu, ' ')
