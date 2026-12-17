@@ -100,3 +100,16 @@ Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai
 - Ba tier: RETAIL trọn đời; EXPERT_ANNUAL có ngày hết hạn; WHITE_LABEL trọn đời với quyền nhập thương hiệu/số liên hệ và quyền phân phối lại theo hợp đồng.
 - Không gọi license offline là chống giả mạo tuyệt đối; chỉnh đồng hồ, sửa client và chia sẻ key có thể xảy ra. Muốn thu hồi tập trung cần dịch vụ xác thực online.
 - Kho khảo cứu chỉ được cấp tài liệu mà dự án có quyền phân phối; không nhúng private research log vào app public.
+
+## 13. Phân khu Hiếu Đạo & Tang Lễ Văn Minh
+
+- Nội dung tang chế phải phân biệt rõ: (a) luật và văn bản có hiệu lực; (b) quy định/hướng dẫn địa phương theo đúng địa bàn; (c) phong tục/tôn giáo; (d) khuyến nghị hỗ trợ gia đình. Không biến tập tục thành nghĩa vụ pháp luật.
+- Khi dẫn mốc thời gian, vệ sinh, khai tử, âm thanh, vòng hoa hoặc an táng, kiểm tra văn bản hiện hành, ngày hiệu lực và văn bản thay thế. Quyết định 2822/2015/QĐ-UBND không thay thế quy định quốc gia ban hành sau đó; Thông tư 21/2021/TT-BYT là căn cứ vệ sinh mai táng/hỏa táng cần đối chiếu.
+- Không khẳng định mọi phường Hải Phòng có cùng quy chế. Nếu chưa tìm thấy quyết định địa phương cụ thể, ghi rõ cần xác nhận với UBND cấp xã/phường.
+- Quy trình Bắc Bộ, khai thị/trợ niệm, khâm liệm, phát tang, truy điệu, di quan, tuần thất, bách nhật, giỗ đầu và đại tường là khung tham khảo; tôn trọng lựa chọn của gia đình, tôn giáo, dân tộc, điều kiện kinh tế và nguyện vọng người đã khuất.
+- Trường hợp tử vong bất thường, tai nạn, chưa rõ nguyên nhân hoặc cần xác minh, không hướng dẫn di chuyển thi thể/hiện trường; hướng dẫn liên hệ cơ sở y tế/cơ quan có thẩm quyền.
+- Không gây áp lực mua dịch vụ, không hứa hẹn kết quả siêu độ/tâm linh, không dùng sợ hãi hoặc mê tín để thúc ép chi tiêu. Công khai chi phí và khuyến khích gia đình hỏi báo giá từng hạng mục.
+- Checklist đồng hành chỉ là công cụ tổ chức việc và hỗ trợ tinh thần thông thường, không phải chẩn đoán hoặc điều trị tâm lý. Nếu có nguy cơ tự hại hoặc khủng hoảng nghiêm trọng, khuyên liên hệ người tin cậy và dịch vụ y tế khẩn cấp.
+- Checklist và mẫu soạn văn bản ưu tiên xử lý cục bộ; không tải lên tên người mất, thông tin tang quyến, ngày sinh, địa chỉ hoặc giấy tờ nếu không có sự đồng ý rõ ràng và mục đích cần thiết.
+- Mẫu văn khấn, bài vị, điếu văn và sớ tuần tiết phải ghi là bản mẫu dự án biên soạn; không sao chép nguyên văn tư liệu nghi lễ chưa rõ quyền, không mặc định một bản mẫu phù hợp mọi truyền thống.
+- Giao diện giữ bố cục Modern Web App/Bento: thêm thẻ và điều hướng trong vùng hiện có, ưu tiên tab chuyên biệt; không biến trang chủ thành bài viết dài hoặc đẩy chức năng cũ khỏi vùng thao tác chính.
