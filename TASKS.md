@@ -14,7 +14,7 @@ Nguồn điều phối duy nhất: tệp này. Mỗi ca lấy 1–2 mục [ ] th
 
 ## Giai đoạn 1 — Khóa cứng Modern Web App UI
 - [x] G1-01 — Bổ sung regression assertions cho sticky header, Bento Grid, mobile fixed bottom navigation/safe-area, 4 modal và các thao tác cốt lõi vào `scripts/validate-public-site.mjs`; khóa quy tắc trong AGENTS.md mục 11. **Artifact:** `AGENTS.md` (commit chứa mục 11: `2d8d28472f4dc2e4fd4c59bd23746e2f22aa24c1`), `scripts/validate-public-site.mjs` (commit `65e2e234682c186b0fc5f77f2fd9778bdd8a14da`). **Kiểm tra:** source review + static assertions được thêm; CI/browser QA chưa chạy trên HEAD mới nên vẫn NOT VERIFIED.
-- [ ] G1-02 — Chạy build + validator trên đúng HEAD; xác nhận syntax/lint, exact public allowlist, privacy scan và UI assertions mới. **Lần thử:** SHA `3b20e57559785a640c4c42612522c66788140307`; Build Public #1178 và Mobile Browser QA #582 ban đầu FAILED trước bước đầu (steps=[]), đã yêu cầu rerun cả hai; trạng thái hiện QUEUED, chưa có kết quả.
+- [ ] G1-02 — Chạy build + validator trên đúng HEAD; xác nhận syntax/lint, exact public allowlist, privacy scan và UI assertions mới. **BLOCKED — runner allocation:** SHA `3b20e57559785a640c4c42612522c66788140307`; Build Public #1178 và Mobile Browser QA #582 FAILED cả lần đầu lẫn rerun, job steps=[] và không có logs. Đây là lỗi cấp runner trước khi chạy lệnh, chưa có bằng chứng lỗi từ source. Không đánh dấu hoàn thành. Static source checks riêng trên file branch hiện đạt 20/20 điều kiện UI; không thay thế build/validator/browser QA.
 - [ ] G1-03 — Browser QA desktop/tablet/mobile (360/390/412/768/1024 px): sticky header, bottom bar, vuốt ngang, safe-area, Bento, tất cả route/CTA, không che nội dung; đối chiếu chức năng trước/sau.
 - [ ] G1-04 — Kiểm thử modal: mở từ từng tab/deep-link, đóng bằng nút và Escape, focus/keyboard, cuộn nội bộ, submit; xác nhận báo cáo/in-PDF/copy/reset/license không mất chức năng.
 
@@ -50,7 +50,7 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - [ ] G4-05 — Lập hồ sơ nghiệm thu cuối: DONE/PARTIAL/BLOCKED/NOT VERIFIED, commit/PR, CI theo đúng SHA, browser QA, artifact và giới hạn còn lại. Không merge/deploy nếu chưa có phê duyệt riêng.
 
 ## Nhật ký ca
-- 17/12/2026 — Ca 1: AGENTS.md khóa UI (commit `2d8d28472f4dc2e4fd4c59bd23746e2f22aa24c1`); validator regression assertions (commit `65e2e234682c186b0fc5f77f2fd9778bdd8a14da`); TASKS.md tạo (commit `c8f2365710f26ad1086dea713ad3b99e6d970cb1`), ghi nhật ký (commit `3b20e57559785a640c4c42612522c66788140307`). Ca 1 tiếp tục kiểm tra G1-02: workflow ban đầu lỗi do không có steps, đã rerun; hai run đang QUEUED, chưa kết luận PASS.
+- 17/12/2026 — Ca 1: AGENTS.md khóa UI (commit `2d8d28472f4dc2e4fd4c59bd23746e2f22aa24c1`); validator regression assertions (commit `65e2e234682c186b0fc5f77f2fd9778bdd8a14da`); TASKS.md tạo (commit `c8f2365710f26ad1086dea713ad3b99e6d970cb1`), nhật ký (commit `3b20e57559785a640c4c42612522c66788140307`). Static source checks trên source hiện tại đạt 20/20. Build Public #1178 và Mobile Browser QA #582 thất bại cả sau rerun trước khi có bất kỳ step nào; G1-02 BLOCKED/NOT VERIFIED do runner allocation, không kết luận lỗi source.
 
 - 17/12/2026 — Ca 1 (bổ sung): tạo bản thảo phản tư hiện đại cho Quẻ 01–08 tại `docs/zhouyi/batch-01-08-reflection-vi.md` (8 tên quẻ, tượng quẻ, 48 câu hỏi phản tư). **A01 vẫn [ ]** vì artifact chưa đáp ứng chuẩn hiệu khám đầy đủ Hán văn/âm Hán-Việt cho Quái từ, Thoán truyện, Đại Tượng, 384 Hào từ và Tiểu Tượng; cần đối chiếu ấn bản và quyền trước khi nghiệm thu.
 
