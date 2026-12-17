@@ -156,6 +156,7 @@ for (const path of [
   '/bien-khao/phong-thuy-dan-nhap.html',
   '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   '/bien-khao/sinh-trac-van-tay-dan-nhap.html'
+  '/tools/minh-triet-all-in-one-offline.html'
 ]) {
   assert.ok(sitemap.includes(path), 'Missing route from sitemap: ' + path);
   assert.ok(rootSw.includes(path), 'Missing route from service-worker cache: ' + path);
