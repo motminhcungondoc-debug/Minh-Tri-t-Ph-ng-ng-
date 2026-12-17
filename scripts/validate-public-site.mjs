@@ -32,8 +32,8 @@ const expected = [
   'xuong-so/index.html'
 ].sort();
 assert.deepEqual(files, expected, 'Public artifact must contain only the explicitly approved allowlist.');
-assert.ok(!expected.includes('data/xuong-so/rituals-v1.json') && !files.includes('data/xuong-so/rituals-v1.json'),
-  'Ritual data must not be published as a standalone JSON file; only explicitly allowlisted HTML is public.');
+assert.ok(!expected.some(file => file.endsWith('.json')),
+  'Standalone JSON datasets are not part of this public artifact allowlist.');
 
 const forbiddenPaths = [
   '/preview-site/', '/research/', '/livestream/', '/design-review/',
