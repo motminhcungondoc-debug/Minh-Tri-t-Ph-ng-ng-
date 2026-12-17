@@ -179,7 +179,69 @@
       "{{DIA_CHI}}",
       "{{NGAY_AM}}"
     ],
-    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ."
+    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ.",
+    "components": [
+      {
+        "id": "nguthat-tau",
+        "title": "Tờ Tấu trình đàn tuần Ngũ Thất",
+        "docType": "Tấu",
+        "traditional": "今逢五七薦修，謹具香儀，奏陳法事。伏願鑒納微誠，護持壇場，俾薦拔功德圓成。",
+        "simplified": "今逢五七荐修，谨具香仪，奏陈法事。伏愿鉴纳微诚，护持坛场，俾荐拔功德圆成。",
+        "pinyin": "Jīn féng wǔ qī jiàn xiū, jǐn jù xiāng yí, zòu chén fǎ shì. Fú yuàn jiàn nà wēi chéng, hù chí tán chǎng, bǐ jiàn bá gōng dé yuán chéng.",
+        "hanViet": "Kim phùng ngũ thất tiến tu, cẩn cụ hương nghi, tấu trần pháp sự. Phục nguyện giám nạp vi thành, hộ trì đàn trường, tỷ tiến bạt công đức viên thành.",
+        "meaning": "Tờ trình nghi lễ tuần 35 ngày, kính cầu chứng giám và hộ trì để việc tưởng niệm, hồi hướng được viên mãn.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "nguthat-diep",
+        "title": "Điệp Dẫn Vong tuần Ngũ Thất",
+        "docType": "Điệp",
+        "traditional": "今立薦亡文牒，恭請先靈隨壇受薦，聞經聞法，離苦向善。",
+        "simplified": "今立荐亡文牒，恭请先灵随坛受荐，闻经闻法，离苦向善。",
+        "pinyin": "Jīn lì jiàn wáng wén dié, gōng qǐng xiān líng suí tán shòu jiàn, wén jīng wén fǎ, lí kǔ xiàng shàn.",
+        "hanViet": "Kim lập tiến vong văn điệp, cung thỉnh tiên linh tùy đàn thụ tiến, văn kinh văn pháp, ly khổ hướng thiện.",
+        "meaning": "Điệp nghi thức thỉnh người đã khuất nương đàn lễ, nghe kinh pháp và hướng về điều thiện.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "nguthat-trang",
+        "title": "Trạng thỉnh chứng tuần Ngũ Thất",
+        "docType": "Trạng",
+        "traditional": "今具狀恭請諸尊證明，俯察孝思，成就薦拔。",
+        "simplified": "今具状恭请诸尊证明，俯察孝思，成就荐拔。",
+        "pinyin": "Jīn jù zhuàng gōng qǐng zhū zūn zhèng míng, fǔ chá xiào sī, chéng jiù jiàn bá.",
+        "hanViet": "Kim cụ trạng cung thỉnh chư tôn chứng minh, phủ sát hiếu tư, thành tựu tiến bạt.",
+        "meaning": "Trạng trình thỉnh các bậc tôn chứng giám lòng tưởng niệm và việc hồi hướng.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "nguthat-ma",
+        "title": "Kê khai Mã tuần Ngũ Thất",
+        "docType": "Kê khai Mã",
+        "traditional": "今列紙帛香花之儀物，量力備辦，敬慎焚化；不以厚薄較功德。",
+        "simplified": "今列纸帛香花之仪物，量力备办，敬慎焚化；不以厚薄较功德。",
+        "pinyin": "Jīn liè zhǐ bó xiāng huā zhī yí wù, liàng lì bèi bàn, jìng shèn fén huà; bù yǐ hòu bó jiào gōng dé.",
+        "hanViet": "Kim liệt chỉ bạch hương hoa chi nghi vật, lượng lực bị biện, kính thận phần hóa; bất dĩ hậu bạc giảo công đức.",
+        "meaning": "Bảng kê lễ vật, giấy mã tùy điều kiện gia đình; nhấn mạnh lòng thành, không lấy số lượng đồ mã làm thước đo công đức.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      }
+    ]
   },
   {
     "id": "so-chungthat",
@@ -205,7 +267,84 @@
       "{{DIA_CHI}}",
       "{{NGAY_AM}}"
     ],
-    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ."
+    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ.",
+    "components": [
+      {
+        "id": "chungthat-tau",
+        "title": "Tờ Tấu trình đàn Chung Thất",
+        "docType": "Tấu",
+        "traditional": "今值七七圓滿，謹奏薦度法事，願三寶慈光攝受，壇儀清淨。",
+        "simplified": "今值七七圆满，谨奏荐度法事，愿三宝慈光摄受，坛仪清净。",
+        "pinyin": "Jīn zhí qī qī yuán mǎn, jǐn zòu jiàn dù fǎ shì, yuàn Sān bǎo cí guāng shè shòu, tán yí qīng jìng.",
+        "hanViet": "Kim trị thất thất viên mãn, cẩn tấu tiến độ pháp sự, nguyện Tam Bảo từ quang nhiếp thụ, đàn nghi thanh tịnh.",
+        "meaning": "Tờ tấu trình đàn lễ 49 ngày, cầu Tam Bảo gia hộ để nghi lễ trang nghiêm.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "chungthat-diep-dan-vong",
+        "title": "Điệp Dẫn Vong Chung Thất",
+        "docType": "Điệp",
+        "traditional": "今立引亡文牒，恭請先靈臨壇受薦，隨善因緣，離諸怖畏。",
+        "simplified": "今立引亡文牒，恭请先灵临坛受荐，随善因缘，离诸怖畏。",
+        "pinyin": "Jīn lì yǐn wáng wén dié, gōng qǐng xiān líng lín tán shòu jiàn, suí shàn yīn yuán, lí zhū bù wèi.",
+        "hanViet": "Kim lập dẫn vong văn điệp, cung thỉnh tiên linh lâm đàn thụ tiến, tùy thiện nhân duyên, ly chư bố úy.",
+        "meaning": "Điệp dẫn thỉnh người mất về đàn lễ trong ý nghĩa nghi thức để tiếp nhận lời kinh và sự hồi hướng.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "chungthat-diep-quy-y",
+        "title": "Điệp Quy Y hồi hướng",
+        "docType": "Điệp",
+        "traditional": "今為先靈稱名歸依佛法僧，願離迷津，增長善根。",
+        "simplified": "今为先灵称名归依佛法僧，愿离迷津，增长善根。",
+        "pinyin": "Jīn wèi xiān líng chēng míng guī yī Fó Fǎ Sēng, yuàn lí mí jīn, zēng zhǎng shàn gēn.",
+        "hanViet": "Kim vị tiên linh xưng danh quy y Phật Pháp Tăng, nguyện ly mê tân, tăng trưởng thiện căn.",
+        "meaning": "Điệp ghi nhận lời phát nguyện quy y Tam Bảo theo nghi thức hồi hướng.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "chungthat-trang",
+        "title": "Trạng thỉnh Phật chứng đàn",
+        "docType": "Trạng",
+        "traditional": "今具狀奉請諸佛菩薩慈悲證明，納受供養，攝受亡靈。",
+        "simplified": "今具状奉请诸佛菩萨慈悲证明，纳受供养，摄受亡灵。",
+        "pinyin": "Jīn jù zhuàng fèng qǐng zhū fó pú sà cí bēi zhèng míng, nà shòu gòng yǎng, shè shòu wáng líng.",
+        "hanViet": "Kim cụ trạng phụng thỉnh chư Phật Bồ Tát từ bi chứng minh, nạp thụ cúng dưỡng, nhiếp thụ vong linh.",
+        "meaning": "Trạng thỉnh chư Phật, Bồ Tát chứng minh đàn lễ và nhiếp thọ người đã khuất.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "chungthat-ma",
+        "title": "Kê khai Mã Chung Thất",
+        "docType": "Kê khai Mã",
+        "traditional": "今列薦亡紙帛、蓮花、香燭等儀物，隨力備辦，清淨供養。",
+        "simplified": "今列荐亡纸帛、莲花、香烛等仪物，随力备办，清净供养。",
+        "pinyin": "Jīn liè jiàn wáng zhǐ bó, lián huā, xiāng zhú děng yí wù, suí lì bèi bàn, qīng jìng gòng yǎng.",
+        "hanViet": "Kim liệt tiến vong chỉ bạch, liên hoa, hương chúc đẳng nghi vật, tùy lực bị biện, thanh tịnh cúng dưỡng.",
+        "meaning": "Kê khai các phẩm vật dùng trong nghi thức, tùy sức sắm sửa, không cổ súy đốt quá nhiều vàng mã.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      }
+    ]
   },
   {
     "id": "giai-oan",
@@ -231,7 +370,69 @@
       "{{DIA_CHI}}",
       "{{NGAY_AM}}"
     ],
-    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ."
+    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ.",
+    "components": [
+      {
+        "id": "giaioan-tau",
+        "title": "Tờ Tấu trình đàn Giải Oan",
+        "docType": "Tấu",
+        "traditional": "今啟解冤釋結法事，謹奏壇前，願慈悲攝受，令諸怨結漸次消融。",
+        "simplified": "今启解冤释结法事，谨奏坛前，愿慈悲摄受，令诸怨结渐次消融。",
+        "pinyin": "Jīn qǐ jiě yuān shì jié fǎ shì, jǐn zòu tán qián, yuàn cí bēi shè shòu, lìng zhū yuàn jié jiàn cì xiāo róng.",
+        "hanViet": "Kim khải giải oan thích kết pháp sự, cẩn tấu đàn tiền, nguyện từ bi nhiếp thụ, linh chư oán kết tiệm thứ tiêu dung.",
+        "meaning": "Tờ tấu trình việc tu tập sám hối và hóa giải oán kết bằng tâm từ bi.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "giaioan-diep",
+        "title": "Điệp Giải Oan",
+        "docType": "Điệp",
+        "traditional": "今立解冤文牒，為有情懺悔往愆，願冤親兩利，各得安寧。",
+        "simplified": "今立解冤文牒，为有情忏悔往愆，愿冤亲两利，各得安宁。",
+        "pinyin": "Jīn lì jiě yuān wén dié, wèi yǒu qíng chàn huǐ wǎng qiān, yuàn yuān qīn liǎng lì, gè dé ān níng.",
+        "hanViet": "Kim lập giải oan văn điệp, vị hữu tình sám hối vãng khiên, nguyện oan thân lưỡng lợi, các đắc an ninh.",
+        "meaning": "Điệp ghi lời sám hối và nguyện cầu các bên liên hệ được an ổn, không nuôi dưỡng thù hận.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "giaioan-trang",
+        "title": "Trạng thỉnh chứng giải kết",
+        "docType": "Trạng",
+        "traditional": "今具狀恭請三寶慈悲證明，俯納懺悔，護念壇儀。",
+        "simplified": "今具状恭请三宝慈悲证明，俯纳忏悔，护念坛仪。",
+        "pinyin": "Jīn jù zhuàng gōng qǐng Sān bǎo cí bēi zhèng míng, fǔ nà chàn huǐ, hù niàn tán yí.",
+        "hanViet": "Kim cụ trạng cung thỉnh Tam Bảo từ bi chứng minh, phủ nạp sám hối, hộ niệm đàn nghi.",
+        "meaning": "Trạng thỉnh Tam Bảo chứng minh tâm nguyện sám hối và hóa giải.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "giaioan-ma",
+        "title": "Kê khai Mã đàn Giải Oan",
+        "docType": "Kê khai Mã",
+        "traditional": "今列香花燈果及紙帛儀物，依俗從簡，敬慎備辦，不以焚化代替修善。",
+        "simplified": "今列香花灯果及纸帛仪物，依俗从简，敬慎备办，不以焚化代替修善。",
+        "pinyin": "Jīn liè xiāng huā dēng guǒ jí zhǐ bó yí wù, yī sú cóng jiǎn, jìng shèn bèi bàn, bù yǐ fén huà dài tì xiū shàn.",
+        "hanViet": "Kim liệt hương hoa đăng quả cập chỉ bạch nghi vật, y tục tòng giản, kính thận bị biện, bất dĩ phần hóa đại thế tu thiện.",
+        "meaning": "Kê khai lễ vật ở mức giản tiện theo phong tục; nhắc rằng đốt đồ mã không thay thế việc sửa mình và làm thiện.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      }
+    ]
   },
   {
     "id": "mong-son",
@@ -257,7 +458,69 @@
       "{{DIA_CHI}}",
       "{{NGAY_AM}}"
     ],
-    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ."
+    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ.",
+    "components": [
+      {
+        "id": "mongson-tau",
+        "title": "Tờ Tấu thỉnh chứng đàn Thí Thực",
+        "docType": "Tấu",
+        "traditional": "今設施食法會，謹奏壇前，願諸尊證明，護持法席，普利有情。",
+        "simplified": "今设施食法会，谨奏坛前，愿诸尊证明，护持法席，普利有情。",
+        "pinyin": "Jīn shè shī shí fǎ huì, jǐn zòu tán qián, yuàn zhū zūn zhèng míng, hù chí fǎ xí, pǔ lì yǒu qíng.",
+        "hanViet": "Kim thiết thí thực pháp hội, cẩn tấu đàn tiền, nguyện chư tôn chứng minh, hộ trì pháp tịch, phổ lợi hữu tình.",
+        "meaning": "Tờ tấu trình pháp hội thí thực, cầu nghi lễ thanh tịnh và lợi ích bình đẳng.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "mongson-diep",
+        "title": "Điệp thỉnh cô hồn",
+        "docType": "Điệp",
+        "traditional": "今立施食文牒，普告無依有情，隨緣赴會，聞法受施，離怖得安。",
+        "simplified": "今立施食文牒，普告无依有情，随缘赴会，闻法受施，离怖得安。",
+        "pinyin": "Jīn lì shī shí wén dié, pǔ gào wú yī yǒu qíng, suí yuán fù huì, wén fǎ shòu shī, lí bù dé ān.",
+        "hanViet": "Kim lập thí thực văn điệp, phổ cáo vô y hữu tình, tùy duyên phó hội, văn pháp thụ thí, ly bố đắc an.",
+        "meaning": "Điệp mời các hữu tình không nơi nương tựa đến thọ nhận sự bố thí và nghe lời lành.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "mongson-hich",
+        "title": "Hịch sai khiển hộ đàn",
+        "docType": "Hịch",
+        "traditional": "奉法宣令，護持壇界，維護香燈供品，勿令驚擾；事畢各歸其位。",
+        "simplified": "奉法宣令，护持坛界，维护香灯供品，勿令惊扰；事毕各归其位。",
+        "pinyin": "Fèng fǎ xuān lìng, hù chí tán jiè, wéi hù xiāng dēng gòng pǐn, wù lìng jīng rǎo; shì bì gè guī qí wèi.",
+        "hanViet": "Phụng pháp tuyên lệnh, hộ trì đàn giới, duy hộ hương đăng cúng phẩm, vật linh kinh nhiễu; sự tất các quy kỳ vị.",
+        "meaning": "Văn hiệu triệu mang tính biểu trưng trong nghi thức, nhắc giữ sự trang nghiêm và trật tự đàn lễ.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      },
+      {
+        "id": "mongson-ma",
+        "title": "Kê khai Mã đàn Thí Thực",
+        "docType": "Kê khai Mã",
+        "traditional": "今列香燭、清水、淨食、紙帛等供物，量力備辦，惜物護生。",
+        "simplified": "今列香烛、清水、净食、纸帛等供物，量力备办，惜物护生。",
+        "pinyin": "Jīn liè xiāng zhú, qīng shuǐ, jìng shí, zhǐ bó děng gòng wù, liàng lì bèi bàn, xī wù hù shēng.",
+        "hanViet": "Kim liệt hương chúc, thanh thủy, tịnh thực, chỉ bạch đẳng cúng vật, lượng lực bị biện, tích vật hộ sinh.",
+        "meaning": "Bảng kê hương đèn, nước sạch, thức ăn thanh tịnh và vật phẩm tùy khả năng; đề cao tiết chế và bảo vệ sự sống.",
+        "calligraphyGuide": {
+          "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+          "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+          "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+        }
+      }
+    ]
   },
   {
     "id": "tu-tu-phu",
@@ -362,5 +625,213 @@
       "{{NGAY_AM}}"
     ],
     "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ."
+  },
+  {
+    "id": "tr-hue-trai-dan",
+    "title": "Trai đàn chẩn tế lối Huế",
+    "region": "MIỀN TRUNG",
+    "docType": "Văn tế",
+    "comboId": "trung-core",
+    "traditional": "今為法界有情，虔設齋壇，誦經施食，禮佛懺悔。願以清淨法供，普施幽明；冤親平等，離苦得安。信士{{HO_TEN}}，住居{{DIA_CHI}}，恭逢{{NGAY_AM}}，至心回向。",
+    "simplified": "今为法界有情，虔设斋坛，诵经施食，礼佛忏悔。愿以清净法供，普施幽明；冤亲平等，离苦得安。信士{{HO_TEN}}，住居{{DIA_CHI}}，恭逢{{NGAY_AM}}，至心回向。",
+    "pinyin": "Jīn wèi fǎ jiè yǒu qíng, qián shè zhāi tán, sòng jīng shī shí, lǐ fó chàn huǐ. Yuàn yǐ qīng jìng fǎ gòng, pǔ shī yōu míng; yuān qīn píng děng, lí kǔ dé ān. Xìn shì {{HO_TEN}}, zhù jū {{DIA_CHI}}, gōng féng {{NGAY_AM}}, zhì xīn huí xiàng.",
+    "hanViet": "Kim vị pháp giới hữu tình, kiền thiết trai đàn, tụng kinh thí thực, lễ Phật sám hối. Nguyện dĩ thanh tịnh pháp cúng, phổ thí u minh; oan thân bình đẳng, ly khổ đắc an. Tín sĩ {{HO_TEN}}, trú cư {{DIA_CHI}}, cung phùng {{NGAY_AM}}, chí tâm hồi hướng.",
+    "meaning": "Vì hết thảy hữu tình trong pháp giới, gia chủ thành kính thiết trai đàn, tụng kinh, thí thực và sám hối; nguyện đem phẩm vật thanh tịnh và công đức hồi hướng bình đẳng, giúp các duyên oan kết cùng lìa khổ, hướng đến an lành.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "tr-hue-causieu",
+    "title": "Cầu siêu – Bạt độ lối Huế",
+    "region": "MIỀN TRUNG",
+    "docType": "Sớ",
+    "comboId": "trung-core",
+    "traditional": "今為先亡薦拔，敬修超薦之儀。仰仗佛慈，宣揚正法，願亡者聞法離怖，隨善趣安；陽眷節哀修德，孝思綿遠。信士{{HO_TEN}}，年{{TUOI_AM}}，歲次{{CAN_CHI}}，住居{{DIA_CHI}}，謹疏。",
+    "simplified": "今为先亡荐拔，敬修超荐之仪。仰仗佛慈，宣扬正法，愿亡者闻法离怖，随善趣安；阳眷节哀修德，孝思绵远。信士{{HO_TEN}}，年{{TUOI_AM}}，岁次{{CAN_CHI}}，住居{{DIA_CHI}}，谨疏。",
+    "pinyin": "Jīn wèi xiān wáng jiàn bá, jìng xiū chāo jiàn zhī yí. Yǎng zhàng Fó cí, xuān yáng zhèng fǎ, yuàn wáng zhě wén fǎ lí bù, suí shàn qù ān; yáng juàn jié āi xiū dé, xiào sī mián yuǎn. Xìn shì {{HO_TEN}}, nián {{TUOI_AM}}, suì cì {{CAN_CHI}}, zhù jū {{DIA_CHI}}, jǐn shū.",
+    "hanViet": "Kim vị tiên vong tiến bạt, kính tu siêu tiến chi nghi. Ngưỡng trượng Phật từ, tuyên dương chính pháp, nguyện vong giả văn pháp ly bố, tùy thiện thú an; dương quyến tiết ai tu đức, hiếu tư miên viễn. Tín sĩ {{HO_TEN}}, niên {{TUOI_AM}}, tuế thứ {{CAN_CHI}}, trú cư {{DIA_CHI}}, cẩn sớ.",
+    "meaning": "Gia đình lập sớ cầu siêu, nguyện người mất được nghe chính pháp, lìa sợ hãi và hướng về nẻo lành; người sống nén đau thương, tu dưỡng đạo đức và giữ lòng hiếu kính.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "tr-ky-an",
+    "title": "Kỳ an xứ Trung",
+    "region": "MIỀN TRUNG",
+    "docType": "Sớ",
+    "comboId": "trung-core",
+    "traditional": "今為闔家祈安，敬陳香供，禮敬三寶，祈願境域清寧，風雨以時，家門和順。伏願慈光護念，災障消弭，老幼康寧，善根增長。信士{{HO_TEN}}，住居{{DIA_CHI}}，謹疏。",
+    "simplified": "今为阖家祈安，敬陈香供，礼敬三宝，祈愿境域清宁，风雨以时，家门和顺。伏愿慈光护念，灾障消弭，老幼康宁，善根增长。信士{{HO_TEN}}，住居{{DIA_CHI}}，谨疏。",
+    "pinyin": "Jīn wèi hé jiā qí ān, jìng chén xiāng gòng, lǐ jìng Sān bǎo, qí yuàn jìng yù qīng níng, fēng yǔ yǐ shí, jiā mén hé shùn. Fú yuàn cí guāng hù niàn, zāi zhàng xiāo mí, lǎo yòu kāng níng, shàn gēn zēng zhǎng. Xìn shì {{HO_TEN}}, zhù jū {{DIA_CHI}}, jǐn shū.",
+    "hanViet": "Kim vị hợp gia kỳ an, kính trần hương cúng, lễ kính Tam Bảo, kỳ nguyện cảnh vực thanh ninh, phong vũ dĩ thời, gia môn hòa thuận. Phục nguyện từ quang hộ niệm, tai chướng tiêu di, lão ấu khang ninh, thiện căn tăng trưởng. Tín sĩ {{HO_TEN}}, trú cư {{DIA_CHI}}, cẩn sớ.",
+    "meaning": "Gia chủ cầu bình an cho gia đình và xóm cư trú, mong thời tiết thuận hòa, tai chướng lắng dịu, người già trẻ nhỏ đều được yên ổn.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "tr-hiep-ky",
+    "title": "Hiệp kỵ",
+    "region": "MIỀN TRUNG",
+    "docType": "Văn tế",
+    "comboId": "trung-core",
+    "traditional": "歲逢合祭，宗親咸集，追思先德，敬薦香花。念祖恩之深厚，思親愛之綿長；願存者敦睦，逝者安寧，世守孝悌，家道昌隆。主祭{{HO_TEN}}，謹告。",
+    "simplified": "岁逢合祭，宗亲咸集，追思先德，敬荐香花。念祖恩之深厚，思亲爱之绵长；愿存者敦睦，逝者安宁，世守孝悌，家道昌隆。主祭{{HO_TEN}}，谨告。",
+    "pinyin": "Suì féng hé jì, zōng qīn xián jí, zhuī sī xiān dé, jìng jiàn xiāng huā. Niàn zǔ ēn zhī shēn hòu, sī qīn ài zhī mián cháng; yuàn cún zhě dūn mù, shì zhě ān níng, shì shǒu xiào tì, jiā dào chāng lóng. Zhǔ jì {{HO_TEN}}, jǐn gào.",
+    "hanViet": "Tuế phùng hợp tế, tông thân hàm tập, truy tư tiên đức, kính tiến hương hoa. Niệm tổ ân chi thâm hậu, tư thân ái chi miên trường; nguyện tồn giả đôn mục, thệ giả an ninh, thế thủ hiếu đễ, gia đạo xương long. Chủ tế {{HO_TEN}}, cẩn cáo.",
+    "meaning": "Ngày hiệp tế, con cháu các chi cùng hội tụ tưởng nhớ công đức tổ tiên, dâng hương hoa; nguyện người còn sống hòa thuận, người đã khuất an yên, đời sau gìn giữ đạo hiếu.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "nam-ky-sieu",
+    "title": "Kỳ siêu Nam Bộ",
+    "region": "MIỀN NAM",
+    "docType": "Sớ",
+    "comboId": "nam-core",
+    "traditional": "今為先靈薦度，合家虔備香燈果品，恭修追薦之儀。願先靈離諸苦惱，隨善因緣；眷屬同修福慧，敦親睦族，和樂鄉里。信士{{HO_TEN}}，住居{{DIA_CHI}}，謹疏。",
+    "simplified": "今为先灵荐度，合家虔备香灯果品，恭修追荐之仪。愿先灵离诸苦恼，随善因缘；眷属同修福慧，敦亲睦族，和乐乡里。信士{{HO_TEN}}，住居{{DIA_CHI}}，谨疏。",
+    "pinyin": "Jīn wèi xiān líng jiàn dù, hé jiā qián bèi xiāng dēng guǒ pǐn, gōng xiū zhuī jiàn zhī yí. Yuàn xiān líng lí zhū kǔ nǎo, suí shàn yīn yuán; juàn shǔ tóng xiū fú huì, dūn qīn mù zú, hé lè xiāng lǐ. Xìn shì {{HO_TEN}}, zhù jū {{DIA_CHI}}, jǐn shū.",
+    "hanViet": "Kim vị tiên linh tiến độ, hợp gia kiền bị hương đăng quả phẩm, cung tu truy tiến chi nghi. Nguyện tiên linh ly chư khổ não, tùy thiện nhân duyên; quyến thuộc đồng tu phúc tuệ, đôn thân mục tộc, hòa lạc hương lý. Tín sĩ {{HO_TEN}}, trú cư {{DIA_CHI}}, cẩn sớ.",
+    "meaning": "Gia đình thành kính làm lễ tưởng niệm và cầu siêu cho tổ tiên, người thân đã khuất; đồng thời nguyện con cháu vun bồi phúc tuệ, đoàn kết họ hàng và sống hòa thuận trong cộng đồng.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "nam-ky-an",
+    "title": "Kỳ an Nam Bộ",
+    "region": "MIỀN NAM",
+    "docType": "Sớ",
+    "comboId": "nam-core",
+    "traditional": "今為家門祈安，敬備清香素果，禮敬天地神明。願風調雨順，田園豐稔，工商順遂，老幼平康；鄰里相親，遠離災厄。信士{{HO_TEN}}，住居{{DIA_CHI}}，謹疏。",
+    "simplified": "今为家门祈安，敬备清香素果，礼敬天地神明。愿风调雨顺，田园丰稔，工商顺遂，老幼平康；邻里相亲，远离灾厄。信士{{HO_TEN}}，住居{{DIA_CHI}}，谨疏。",
+    "pinyin": "Jīn wèi jiā mén qí ān, jìng bèi qīng xiāng sù guǒ, lǐ jìng tiān dì shén míng. Yuàn fēng tiáo yǔ shùn, tián yuán fēng rěn, gōng shāng shùn suì, lǎo yòu píng kāng; lín lǐ xiāng qīn, yuǎn lí zāi è. Xìn shì {{HO_TEN}}, zhù jū {{DIA_CHI}}, jǐn shū.",
+    "hanViet": "Kim vị gia môn kỳ an, kính bị thanh hương tố quả, lễ kính thiên địa thần minh. Nguyện phong điều vũ thuận, điền viên phong nhẫm, công thương thuận toại, lão ấu bình khang; lân lý tương thân, viễn ly tai ách. Tín sĩ {{HO_TEN}}, trú cư {{DIA_CHI}}, cẩn sớ.",
+    "meaning": "Gia chủ cầu bình an cho gia đình, công việc, ruộng vườn và xóm giềng; nguyện mưa thuận gió hòa, sinh kế thuận lợi, người già trẻ nhỏ mạnh khỏe.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "nam-ky-yen",
+    "title": "Lễ Kỳ Yên Đình – Miếu – Lăng",
+    "region": "MIỀN NAM",
+    "docType": "Văn tế",
+    "comboId": "nam-core",
+    "traditional": "伏以鄉里同心，敬修祈安之典。今值良辰，耆老善信，齊集廟庭，敬獻香花，恭陳禮品。願境內清平，民生康泰，五穀豐登，百業和興。主 lễ{{HO_TEN}}，謹告。",
+    "simplified": "伏以乡里同心，敬修祈安之典。今值良辰，耆老善信，齐集庙庭，敬献香花，恭陈礼品。愿境内清平，民生康泰，五谷丰登，百业和兴。主 lễ{{HO_TEN}}，谨告。",
+    "pinyin": "Fú yǐ xiāng lǐ tóng xīn, jìng xiū qí ān zhī diǎn. Jīn zhí liáng chén, qí lǎo shàn xìn, qí jí miào tíng, jìng xiàn xiāng huā, gōng chén lǐ pǐn. Yuàn jìng nèi qīng píng, mín shēng kāng tài, wǔ gǔ fēng dēng, bǎi yè hé xīng. Zhǔ jì {{HO_TEN}}, jǐn gào.",
+    "hanViet": "Phục dĩ hương lý đồng tâm, kính tu kỳ an chi điển. Kim trị lương thần, kỳ lão thiện tín, tề tập miếu đình, kính hiến hương hoa, cung trần lễ phẩm. Nguyện cảnh nội thanh bình, dân sinh khang thái, ngũ cốc phong đăng, bách nghiệp hòa hưng. Chủ tế {{HO_TEN}}, cẩn cáo.",
+    "meaning": "Cộng đồng trong vùng cùng dự lễ Kỳ Yên tại đình, miếu hoặc lăng, dâng hương và lễ phẩm, cầu địa phương yên ổn, dân chúng khỏe mạnh, mùa màng và nghề nghiệp phát đạt.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
+  },
+  {
+    "id": "nam-ong-ba-phongsanh",
+    "title": "Cúng Ông Bà / Phóng sanh",
+    "region": "MIỀN NAM",
+    "docType": "Văn tế",
+    "comboId": "nam-core",
+    "traditional": "追思祖德，敬奉先靈；慈心護生，不忍傷害。今備清供，誦念善願，隨緣放生，回向六道。願祖先蒙安，眾生離怖，施者長養慈悲，家庭和順。",
+    "simplified": "追思祖德，敬奉先灵；慈心护生，不忍伤害。今备清供，诵念善愿，随缘放生，回向六道。愿祖先蒙安，众生离怖，施者长养慈悲，家庭和顺。",
+    "pinyin": "Zhuī sī zǔ dé, jìng fèng xiān líng; cí xīn hù shēng, bù rěn shāng hài. Jīn bèi qīng gòng, sòng niàn shàn yuàn, suí yuán fàng shēng, huí xiàng liù dào. Yuàn zǔ xiān méng ān, zhòng shēng lí bù, shī zhě cháng yǎng cí bēi, jiā tíng hé shùn.",
+    "hanViet": "Truy tư tổ đức, kính phụng tiên linh; từ tâm hộ sinh, bất nhẫn thương hại. Kim bị thanh cúng, tụng niệm thiện nguyện, tùy duyên phóng sinh, hồi hướng lục đạo. Nguyện tổ tiên mông an, chúng sinh ly bố, thí giả trưởng dưỡng từ bi, gia đình hòa thuận.",
+    "meaning": "Tưởng nhớ công đức tổ tiên, đồng thời nuôi dưỡng lòng từ và ý thức không làm tổn hại sinh mạng; nếu thực hiện phóng sinh, cần chọn cách phù hợp môi trường, tránh gây hại thêm cho sinh vật và hệ sinh thái.",
+    "calligraphyGuide": {
+      "body": "Lòng văn ưu tiên Chân/Khải thư, kết cấu cân đối, nét sáng rõ.",
+      "cover": "Lệ thư dùng cho bìa và tiêu đề; Triện thư dành cho ấn/dấu đề khoản.",
+      "reference": "Thảo/Hành thảo dùng đối chiếu bản viết tay, không dùng làm bản in chuẩn."
+    },
+    "paper": "A4",
+    "variables": [
+      "{{HO_TEN}}",
+      "{{TUOI_AM}}",
+      "{{CAN_CHI}}",
+      "{{DIA_CHI}}",
+      "{{NGAY_AM}}"
+    ],
+    "textNature": "Bản biên soạn thực hành bằng Hán văn nghi lễ; cần đối chiếu tập quán địa phương và người chủ lễ trước khi sử dụng."
   }
 ]
