@@ -47,3 +47,14 @@ Editorial lead: Viễn Phương / Hiệu Hàn Viễn
 - BaZi: inspect critical editions, document variants and selected calendar convention; validate calendar engine with independent test vectors.
 - Fingerprints: separate privacy/security/legal review before any identity product; do not market a dermatoglyphics personality product.
 - Both: obtain independent subject-matter review and maintain a claim-by-claim internal evidence matrix.
+
+## Vietnamese research/context additions
+- Khoa Đông phương học, Trường Đại học KHXH&NV — ĐHQGHN. “Thiên văn học Phương Đông: Ngũ hành và Can chi” (2010): https://fos.ussh.vnu.edu.vn/vi/news/tan-man-phuong-dong/thien-van-hoc-phuong-dong-ngu-hanh-va-can-chi-156.html
+  - Type: university-hosted contextual essay, not treated as a peer-reviewed BaZi validation study.
+  - Use: local context for Can Chi in calendar/astronomical history. Claims about exact chronology and planetary-cycle derivation need independent verification; public article deliberately avoids adopting precise disputed origin claims.
+- Phó Thị Thúy Hằng. “Những vấn đề khoa học và ứng dụng của dấu vân tay ít được biết đến.” TNU Journal of Science and Technology, Vol. 188, No. 12/1 (2018). https://jst.tnu.edu.vn/jst/article/view/79
+  - Type: Vietnamese university journal article; abstract covers fingerprint biology and applications, with “multiple intelligence” among keywords.
+  - Limitation: the abstract alone does not establish validity of commercial DMIT/personality/IQ claims; do not rely on it for that conclusion without reading and appraising the full paper.
+- TCVN 14190-2:2024, “An toàn thông tin – Tiêu chí và phương pháp đánh giá an toàn hệ thống sinh trắc học – Phần 2: Hiệu suất nhận dạng sinh trắc học.” Official standards catalogue record: https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+14190-2%3A2024
+  - Status in catalogue: active; equivalent to ISO/IEC 19989-2:2020.
+  - Scope: biometric recognition performance evaluation; it does not support personality or intelligence inference.
