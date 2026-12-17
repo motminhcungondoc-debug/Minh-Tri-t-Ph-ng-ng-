@@ -85,8 +85,8 @@ const pshEnd = allInOne.indexOf('</script>', pshBodyStart);
 const pshMatrix = JSON.parse(allInOne.slice(pshBodyStart, pshEnd));
 assert.equal(pshMatrix.interactions.length, 81, 'Expected 81 Phật Số Học pairings.');
 assert.equal(pshMatrix.questionLenses.length, 5, 'Expected five Phật Số Học lenses.');
-assert.ok(!('editor' in pshMatrix) && !('courtesyName' in pshMatrix) && !('status' in pshMatrix),
-  'Internal PSH editorial metadata must not ship in All-in-One.');
+assert.ok(!['schemaVersion','editor','courtesyName','status'].some(key => Object.hasOwn(pshMatrix, key)),
+  'Internal PSH schema/editorial metadata must not ship in All-in-One.');
 const zhouyiMatrix = JSON.parse(await readFile(resolve('data/matrix/kinh-dich-64.json'), 'utf8'));
 assert.equal(zhouyiMatrix.hexagrams.length, 64, 'Expected 64 hexagrams in internal matrix.');
 assert.equal(zhouyiMatrix.hexagrams.filter(g => g.stressCompanion).length, 64, 'Every hexagram needs five-axis companion data.');
@@ -106,6 +106,8 @@ assert.ok(zhouyiStart >= 0, 'Public I Ching data missing.');
 const zhouyiJsonStart = zhouyiStart + '<script type="application/json" id="zhouyi-data">'.length;
 const zhouyiEnd = allInOne.indexOf('</script>', zhouyiJsonStart);
 const publicZhouyi = JSON.parse(allInOne.slice(zhouyiJsonStart, zhouyiEnd));
+assert.ok(!['schemaVersion','textBasis','sourceRepository','sourceCommit','sourceLicense','sourceNotice']
+  .some(key => Object.hasOwn(publicZhouyi, key)), 'Internal I Ching provenance metadata must not ship in All-in-One.');
 assert.equal(publicZhouyi.hexagrams.length, 64);
 assert.equal(publicZhouyi.hexagrams.reduce((sum, hexagram) => sum + hexagram.yaoCi.length, 0), 384);
 for (const hexagram of publicZhouyi.hexagrams) {
@@ -156,7 +158,11 @@ assert.ok(intake.includes('BƯỚC ') && intake.includes('Sao chép đơn & mở
 assert.ok(intake.includes('Quyền truy cập cộng đồng tương ứng được cấp trọn đời'));
 assert.ok(intake.includes('https://zalo.me/0988559920'));
 assert.ok(intake.includes('MTPD_CLOSE_INTAKE'), 'Iframe Escape close message missing.');
+assert.ok(intake.includes('event.key!=="Escape"') && intake.includes('window.parent.postMessage'),
+  'Iframe must forward Escape to the parent dialog.');
 assert.ok(intake.includes('MÃ YÊU CẦU:') && intake.includes('crypto.getRandomValues'), 'V1 request code generation missing.');
+assert.ok(home.includes('window.addEventListener("message"') && home.includes('event.origin!==window.location.origin'),
+  'Parent must validate the iframe message origin.');
 assert.ok(home.includes('event.source!==intakeFrame?.contentWindow'), 'Parent must validate iframe source.');
 assert.ok(so.includes('Xưởng Soạn Sớ · V2') && so.includes('V2 đang hoàn thiện'));
 assert.ok(so.includes('PDF A4/A3') && so.includes('lịch âm Việt Nam') && so.includes('tiết khí'));
