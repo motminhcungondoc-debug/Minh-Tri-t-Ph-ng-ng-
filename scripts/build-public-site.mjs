@@ -46,7 +46,7 @@ publicAllInOne = replaceJsonScript(publicAllInOne, 'zhouyi-stress-data', records
   stressCompanion:record.stressCompanion?pickFields(record.stressCompanion,['axis1','axis2','axis3','axis4','axis5']):undefined
 })));
 publicAllInOne = replaceJsonScript(publicAllInOne, 'psh-matrix', data =>
-  pickFields(data, ['schemaVersion','title','disclaimer','formula','atoms','personalYearAtoms','questionLenses','interactions'])
+  pickFields(data, ['title','disclaimer','formula','atoms','personalYearAtoms','questionLenses','interactions'])
 );
 publicAllInOne = publicAllInOne.replace(
   '<p>Dữ liệu chữ Hán: qingshano/yijing-data, commit 85479622197efde01d98199ded59a91871e12660, giấy phép MIT. Đây là bản chép cấu trúc nhận bản Chu Dịch, chưa phải bản hiệu khám học thuật. Âm Hán-Việt và lớp phản tư tâm lý/quản trị là phần biên soạn riêng của Minh Triết.</p>',
