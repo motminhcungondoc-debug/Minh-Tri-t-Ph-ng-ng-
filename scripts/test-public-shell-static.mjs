@@ -19,12 +19,19 @@ assert.match(home, /Minh Triết Phương Đông/u);
 assert.match(home, /class="wrap"/u);
 assert.doesNotMatch(home, /role="tablist"|class="app-nav"|class="tab"/u);
 assert.match(allInOne, /Phiếu Thấu Hiểu/u);
+for (const author of ['Viễn Phương', 'Hàn Viễn', 'Lâm Mộc Lan']) assert.ok(home.includes(author), 'Missing author metadata: ' + author);
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/bien-khao/tu-vi-dau-so-dan-nhap.html',
+  '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  '/bien-khao/phat-so-hoc-dan-nhap.html',
+  '/bien-khao/phong-thuy-dan-nhap.html',
+  '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
   '/xuong-so/', '/bang-gia.html', '/tools/minh-triet-all-in-one-offline.html'
 ]) assert.ok(home.includes(path), 'Public homepage must link to ' + path);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
