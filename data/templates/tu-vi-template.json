@@ -1,0 +1,112 @@
+{
+  "template_id": "TUVI-REPORT-TEMPLATE-001",
+  "version": "0.1.0",
+  "status": "DRAFT_TEMPLATE",
+  "domain": "Tử Vi Đẩu Số",
+  "purpose": "Khung thu thập dữ liệu và biên soạn báo cáo Tử Vi có thể kiểm tra; không tự suy diễn khi thiếu dữ liệu.",
+  "required_inputs": {
+    "birth_date": {
+      "type": "date",
+      "calendar": "solar_or_lunar_explicit",
+      "required": true
+    },
+    "birth_time": {
+      "type": "time",
+      "required": true,
+      "allow_unknown": true
+    },
+    "timezone": {
+      "type": "iana_timezone_or_utc_offset",
+      "required": true
+    },
+    "birth_place": {
+      "type": "string",
+      "required": false
+    },
+    "gender_rule": {
+      "type": "explicit_tradition_rule",
+      "required": false
+    },
+    "school": {
+      "type": "string",
+      "required": true
+    },
+    "calendar_method": {
+      "type": "string",
+      "required": true
+    },
+    "source_version": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "calculation_record": [
+    "raw_input",
+    "calendar_conversion",
+    "timezone_and_dst",
+    "lunar_month_day",
+    "year_stem_branch",
+    "hour_branch",
+    "leap_month_rule",
+    "solar_term_boundary_if_used",
+    "palace_placement",
+    "star_placement",
+    "transformation_rule",
+    "calculation_trace",
+    "test_vector_ids"
+  ],
+  "output_sections": [
+    "Phạm vi và trường phái",
+    "Dữ liệu đầu vào và đồng thuận",
+    "Lịch pháp và múi giờ",
+    "Bản đồ 12 cung",
+    "An sao và tứ hóa theo quy tắc đã chọn",
+    "Luận giải từng chủ đề",
+    "Các cách đọc khác nhau giữa trường phái",
+    "Điểm chưa đủ dữ liệu",
+    "Câu hỏi phản tư và hành động thực tế",
+    "Giới hạn và lịch sử phiên bản"
+  ],
+  "evidence_policy": {
+    "tradition": "Ghi rõ nguồn, trường phái, quy tắc an sao và dị bản.",
+    "modern_science": "Không gọi diễn giải Tử Vi là kết quả khoa học.",
+    "uncertainty": "Mọi giả định phải được đánh dấu; không tự lấp dữ liệu thiếu."
+  },
+  "guardrails": [
+    "Không dự đoán chắc chắn sự kiện hoặc tuổi thọ.",
+    "Không chẩn đoán y tế, tâm lý, pháp lý hoặc tài chính.",
+    "Không dùng bản đồ sao để áp đặt giới tính, hôn nhân hoặc nghề nghiệp.",
+    "Không công bố hồ sơ cá nhân khi chưa có đồng thuận.",
+    "Không đánh dấu VERIFIED nếu thiếu test vector và reviewer."
+  ],
+  "markdown_template": "# Báo cáo Tử Vi — [MÃ HỒ SƠ]\n\n**Trạng thái:** DRAFT / VERIFIED / EXPERT_APPROVED\n\n## Phạm vi và trường phái\n[Điền]\n\n## Dữ liệu và lịch pháp\n[Điền đầu vào, múi giờ, lịch, quy tắc tháng nhuận]\n\n## Bản đồ 12 cung và an sao\n[Điền kết quả kèm trace]\n\n## Luận giải theo chủ đề\n[Phân biệt văn bản truyền thống, diễn giải và suy ngẫm]\n\n## Điểm chưa chắc chắn và giới hạn\n[Điền]\n\n## Kế hoạch phản tư\n[Điền]",
+  "html_template": {
+    "document_title": "Báo cáo Tử Vi — Minh Triết Phương Đông",
+    "language": "vi",
+    "semantic_sections": [
+      "header",
+      "main",
+      "section",
+      "h1",
+      "h2",
+      "table_or_cards",
+      "footer"
+    ],
+    "seo_policy": "noindex until approved; canonical only after publication",
+    "accessibility": [
+      "lang=vi",
+      "viewport",
+      "heading hierarchy",
+      "table headers",
+      "keyboard access"
+    ]
+  },
+  "qa_checklist": [
+    "Lịch pháp được kiểm tra độc lập",
+    "Múi giờ và quy tắc giờ sinh rõ",
+    "Test vectors pass",
+    "Trường phái ghi rõ",
+    "Reviewer xác nhận",
+    "Founder duyệt trước công bố"
+  ]
+}

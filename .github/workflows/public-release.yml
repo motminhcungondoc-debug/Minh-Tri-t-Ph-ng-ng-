@@ -1,0 +1,39 @@
+name: Public release build
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'public-site/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-public-site.mjs'
+      - 'data/seed/**'
+      - 'data/templates/**'
+      - '.github/workflows/public-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: public-release-\${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Assemble explicit public allowlist
+        run: node scripts/build-public-site.mjs
+      - name: Validate SEO pages and privacy boundary
+        run: node scripts/validate-public-site.mjs
+      - name: Upload public build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: minh-triet-public-dist
+          path: dist-public/
+          if-no-files-found: error
+          retention-days: 7
