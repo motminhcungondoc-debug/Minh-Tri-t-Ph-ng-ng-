@@ -109,4 +109,4 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - [x] G11-02 — Thêm Trợ Lý Dẫn Sóng trong All-in-One: nhập tên/ngày sinh tùy chọn hoặc chọn quẻ; hiển thị 5 trục từ dữ liệu quẻ hiện có, kèm câu mở lời và câu hỏi gợi mở riêng cho người dẫn. Dữ liệu chỉ xử lý trong trang, không lưu/gửi máy chủ; ngày sinh chỉ là nhãn, không suy luận tính cách/vận mệnh.
 - [x] G11-03 — Thêm liên kết Phiếu tiếp nhận, Xưởng Soạn Sớ PDF và Zalo trong phòng Live; không tự gửi tin nhắn hoặc tự cấp PDF.
 - **Artifact:** `public-site/approved-home.html`, `tools/minh-triet-all-in-one-offline.html`.
-- **Kiểm tra source:** read-back và static assertions sẽ được ghi sau commit; browser QA/build trên GitHub Actions vẫn phải được xác minh riêng, không coi là PASS nếu runner lỗi.
+- **Kiểm tra source:** read-back xác nhận đầy đủ ID/nút, ba thẻ, timer 60 giây, 2 tỷ lệ khung hình, vùng bình luận, liên kết intake/Xưởng/Zalo và 5 trục dữ liệu. Browser QA/build trên GitHub Actions: NOT VERIFIED; hai workflow gần nhất kết thúc FAILURE, chưa có bằng chứng QA tương tác thật.
