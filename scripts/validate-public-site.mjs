@@ -109,7 +109,7 @@ assert.match(app, /ACTIVE_LICENSE/u);
 assert.match(app, /MTPD3/u);
 assert.match(app, /partnerBrand/u);
 assert.match(app, /disabled=!licensed/u);
-assert.match(keygen, /crypto\\.subtle\\.sign/u);
+assert.match(keygen, /crypto\.subtle\.sign/u);
 assert.match(keygen, /testPair/u);
 assert.match(keygen, /MTPD3/u);
 const appKey = app.match(/const LICENSE_PUBLIC_KEY_B64="([^"]+)"/u)?.[1];
