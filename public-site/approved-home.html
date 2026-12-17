@@ -102,6 +102,11 @@ const intakeModal=document.getElementById("intakeModal");
 document.querySelectorAll('[data-modal-open="intakeModal"]').forEach(link=>link.addEventListener("click",event=>{event.preventDefault();if(intakeModal&&!intakeModal.open)intakeModal.showModal()}));
 document.querySelectorAll("[data-modal-close]").forEach(button=>button.addEventListener("click",()=>intakeModal?.close()));
 intakeModal?.addEventListener("click",event=>{if(event.target===intakeModal)intakeModal.close()});
+const intakeFrame=intakeModal?.querySelector("iframe");
+window.addEventListener("message",event=>{
+ if(event.origin!==window.location.origin||event.source!==intakeFrame?.contentWindow)return;
+ if(event.data?.type==="MTPD_CLOSE_INTAKE")intakeModal?.close();
+});
 </script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}</script>
 
