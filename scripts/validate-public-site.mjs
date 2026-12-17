@@ -61,6 +61,9 @@ for (const file of files) {
 }
 const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8');
 assert.match(allInOne, /crypto\.subtle\.verify/u);
+assert.match(allInOne, /position:sticky;top:8px/u, 'Desktop sticky module tabs missing.');
+assert.match(allInOne, /position:fixed;left:0;right:0;bottom:0/u, 'Mobile fixed module tabs missing.');
+assert.match(allInOne, /data-tab=ich/u, 'I Ching module navigation missing.');
 assert.match(allInOne, /MTPD2/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
 assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
@@ -72,6 +75,13 @@ const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
+assert.match(home, /class="topbar"/u, 'Desktop sticky app header missing.');
+assert.match(home, /class="mobilebar"/u, 'Mobile bottom navigation missing.');
+assert.match(home, /id="tools"/u, 'Primary app actions section missing.');
+assert.ok(home.includes('href="/dat-dich-vu/"'), 'Intake route missing from app home.');
+assert.ok(home.includes('href="/xuong-so/"'), 'Sớ workshop route missing from app home.');
+assert.ok(home.includes('href="/bang-gia.html"'), 'Pricing route missing from app home.');
+assert.match(home, /Bảy chuyên khảo dẫn nhập/u, 'Research Bento section missing.');
 assert.ok(home.includes('href="/all-in-one-offline.html"'));
 assert.ok(home.includes('href="/bang-gia.html"') && home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
