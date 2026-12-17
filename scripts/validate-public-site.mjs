@@ -156,6 +156,7 @@ assert.ok(intake.includes('BƯỚC ') && intake.includes('Sao chép đơn & mở
 assert.ok(intake.includes('Quyền truy cập cộng đồng tương ứng được cấp trọn đời'));
 assert.ok(intake.includes('https://zalo.me/0988559920'));
 assert.ok(intake.includes('MTPD_CLOSE_INTAKE'), 'Iframe Escape close message missing.');
+assert.ok(intake.includes('MÃ YÊU CẦU:') && intake.includes('crypto.getRandomValues'), 'V1 request code generation missing.');
 assert.ok(home.includes('event.source!==intakeFrame?.contentWindow'), 'Parent must validate iframe source.');
 assert.ok(so.includes('function ganzhi') && so.includes('window.print()'));
 assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
