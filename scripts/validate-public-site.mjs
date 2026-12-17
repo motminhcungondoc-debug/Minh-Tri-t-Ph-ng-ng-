@@ -99,7 +99,7 @@ assert.match(allInOne, /partnerBrand/u);
 assert.match(allInOne, /partnerPhone/u);
 assert.match(allInOne, /Checklist 24 giờ đầu/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
-assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
+assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu (?:&amp;|&) Học thuật/u, 'Research author/editorial heading must be present in HTML-escaped or literal form.');
 assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
 assert.doesNotMatch(allInOne, /sourceRepository|sourceCommit|sourceLicense|sourceNotice|sourceNote|sourceCombinedText|editorialCorrections|textBasis|qingshano|yijing-data|85479622197efde01d98199ded59a91871e12660/u,
   'Internal editorial/provenance metadata must not ship in All-in-One.');
@@ -174,6 +174,14 @@ assert.ok(so.includes('A3s') && so.includes('Chân / Khải thư') && so.include
 assert.ok(so.includes('https://zalo.me/0988559920'));
 assert.ok(so.includes('preview.script-khai') && so.includes('preview.script-le') && so.includes('preview.script-trien') && so.includes('preview.script-thao'), 'Each calligraphy selection needs a distinct preview style.');
 assert.ok(so.includes('componentBlocks') && so.includes('selected.components'), 'Ceremony component documents must render in the opened preview.');
+assert.ok(so.includes('id="addFamily"') && so.includes('+ Thêm tín chủ'), 'Family intake must allow adding household members.');
+assert.ok(so.includes('family-gender') && so.includes('family-role') && so.includes('family-age') && so.includes('family-canchi'), 'Each family row must expose gender, role, lunar age and Can Chi.');
+assert.ok(so.includes('id="todayLunar"') && so.includes('solarToLunar'), 'Today button must convert current solar date to Vietnamese lunar date.');
+assert.ok(so.includes('id="verticalMode"') && so.includes('writing-mode:vertical-rl') && so.includes('#F7D94C'), 'Golden vertical scroll preview is required.');
+assert.ok(so.includes('id="paper"') && so.includes('A4') && so.includes('A3') && so.includes('A3s'), 'A4/A3/A3s paper options must remain visible.');
+assert.ok(so.includes('0988559920') && !so.includes('09885599920'), 'The public Zalo number must remain exact.');
+assert.doesNotMatch(so, /"(?:editor|courtesyName|status|schemaVersion)"\s*:/u, 'Internal editorial metadata must not be embedded in public Xưởng Sớ.');
+
 const ritualData = JSON.parse(await readFile(resolve(root, 'data/xuong-so/rituals-v1.json'), 'utf8'));
 assert.equal(ritualData.length, 22, 'Expected 14 Northern, four Central and four Southern ritual templates.');
 const regionCounts = Object.fromEntries(['MIỀN BẮC','MIỀN TRUNG','MIỀN NAM','DÙNG CHUNG 3 MIỀN'].map(region => [region, ritualData.filter(item => item.region === region).length]));
