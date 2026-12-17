@@ -113,7 +113,7 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 
 
 ## 2026-12-17 — Founder final corrections before PR #74 merge
-- Contact/Zalo canonical number: `0988559920` (display format `0988 559 920`). Replaced the erroneous `09885599920` in homepage, All-in-One/Livestream links, Xưởng Soạn Sớ, seven public research pages, and payment example config.
+- Contact/Zalo canonical number: `0988559920` (display format `0988 559 920`). Replaced the erroneous extra-digit contact value in homepage, All-in-One/Livestream links, Xưởng Soạn Sớ, seven public research pages, and payment example config.
 - Rotated license signing key to ECDSA P-256 / SHA-256. New SPKI Public Key is pinned in All-in-One, offline license issuer, and private key-pair verification utility. Private Key PEM was delivered only in the founder's chat response; it is not committed to the repository.
 - Offline license issuer now verifies that the loaded Private Key matches the pinned Public Key before enabling issuance.
 - Key rotation consequence: licenses signed by the previous key will no longer verify in the updated app; issue future licenses only with the new Private Key. Keep the PEM offline and backed up securely.
