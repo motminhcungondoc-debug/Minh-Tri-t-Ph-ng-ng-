@@ -53,3 +53,6 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - 17/12/2026 — Ca 1: source review giao diện hiện có; khóa quy tắc trong AGENTS.md; regression assertions đang chờ commit do xung đột ghi đồng thời. CI và browser QA NOT VERIFIED.
 
 - 17/12/2026 — Ca 1 (bổ sung): tạo bản thảo phản tư hiện đại cho Quẻ 01–08 tại `docs/zhouyi/batch-01-08-reflection-vi.md` (8 tên quẻ, tượng quẻ, 48 câu hỏi phản tư). **A01 vẫn [ ]** vì artifact chưa đáp ứng chuẩn hiệu khám đầy đủ Hán văn/âm Hán-Việt cho Quái từ, Thoán truyện, Đại Tượng, 384 Hào từ và Tiểu Tượng; cần đối chiếu ấn bản và quyền trước khi nghiệm thu.
+
+- GitHub commits của Ca 1: `861b621bad09adb0aeca3c212b3af177f1d4eecd` (TASKS ledger) và `a7eff8393ae28788de5a48f77f6e35338845ebeb` (bản thảo Quẻ 01–08; hiện là HEAD PR #74).
+- Build/validator local: NOT RUN — môi trường thực thi hiện tại không có checkout repo/private credentials để chạy npm/node scripts; GitHub Actions logs cho hai job cũ trả BlobNotFound. Không đánh dấu build sạch.
