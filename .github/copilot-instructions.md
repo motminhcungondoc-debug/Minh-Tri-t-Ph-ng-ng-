@@ -10,6 +10,18 @@ Build a lightweight, privacy-conscious, offline-capable PWA for Minh Triết Ph�
 - Prefer static files, browser-native APIs, and no-cost/open formats. Keep the app usable on low-spec phones and older computers.
 - Do not claim a feature is complete because a placeholder, catalog entry, mock screen, or schema exists.
 
+## Public packaging invariant
+- When running `scripts/build-public-site.mjs`, always package both the original `minh-triet-phuong-dong/` application and `preview-site/` into `dist-public/`.
+- Always include the public application surfaces and new features in `public-site/`, including Phật Số Học, Xưởng Sớ, and Bảng giá.
+- Preserve the existing UI, desktop sticky navigation, mobile fixed/swipe navigation, route behavior, forms, dialogs, and all existing feature entries. Do not replace the original interface or remove existing features.
+- Keep the internal research workspace `research-private/` outside the public release. Never copy `research-private/` or private research metadata/source logs into `dist-public/`.
+- Before every commit and `git push`, run both:
+  ```sh
+  node scripts/build-public-site.mjs
+  node scripts/validate-public-site.mjs
+  ```
+- Do not commit or push if either command reports an error. Fix the packaging or validation issue first.
+
 ## Evidence and editorial rules
 - Every historical, linguistic, ritual, or textual claim must carry traceable source information and a confidence/editorial status.
 - Separate primary-source witness, diplomatic transcription, normalized transcription, Hán-Việt reading, Mandarin Pinyin, literal translation, smooth translation, glossary, and editorial commentary.
