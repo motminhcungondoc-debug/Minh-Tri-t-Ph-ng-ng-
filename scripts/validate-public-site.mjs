@@ -7,7 +7,7 @@ const walk = async dir => {
   const entries = await readdir(dir, { withFileTypes: true });
   const nested = await Promise.all(entries.map(entry => entry.isDirectory()
     ? walk(resolve(dir, entry.name))
-    : [relative(root, resolve(dir, entry.name)).replaceAll('\\\\', '/')]));
+    : [relative(root, resolve(dir, entry.name)).replaceAll('\\', '/')]));
   return nested.flat();
 };
 const files = (await walk(root)).sort();
@@ -30,12 +30,12 @@ const forbiddenPaths = [
   'han-nom-source-register','ritual-evidence-register','so-register-extended'
 ];
 const forbiddenTerms = [
-  /\\bDRAFT\\b/i,/\\bSPEC\\b/i,/\\bTODO\\b/i,/\\bNOT VERIFIED\\b/i,
-  /\\bSOURCE ONLY\\b/i,/\\bINCLUDED IN BUILD\\b/i,/\\bVISIBLE IN UI\\b/i,/\\bLIVE VERIFIED\\b/i,
+  /\bDRAFT\b/i,/\bSPEC\b/i,/\bTODO\b/i,/\bNOT VERIFIED\b/i,
+  /\bSOURCE ONLY\b/i,/\bINCLUDED IN BUILD\b/i,/\bVISIBLE IN UI\b/i,/\bLIVE VERIFIED\b/i,
   /đang xây dựng/iu,/đang chuẩn hóa/iu,/đang nạp/iu,/chưa hoàn thành/iu,/chờ xác minh/iu,
   /thư viện nguồn/iu,/danh mục nguồn/iu,/nguồn tư liệu và quyền sử dụng/iu,
   /bibliography/iu,/shelfmark/iu,/source-register/iu,
-  /ctext\\.org/iu,/cbeta/iu,/jstor/iu,/oxfordacademic/iu,/cambridge\\.org/iu,/archive\\.org/iu,/googleapis\\.com/iu,
+  /ctext\.org/iu,/cbeta/iu,/jstor/iu,/oxfordacademic/iu,/cambridge\.org/iu,/archive\.org/iu,/googleapis\.com/iu,
   /sourceRepository|sourceCommit|sourceLicense|sourceNotice/iu,
   /private key|begin private key|begin rsa private key/iu
 ];
@@ -45,26 +45,26 @@ for (const file of files) {
   if (!['.html','.js','.css','.json','.xml','.txt','.webmanifest'].includes(ext)) continue;
   const content = await readFile(resolve(root, file), 'utf8');
   for (const term of forbiddenTerms) assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
-  assert.doesNotMatch(content, /https?:\\/\\/(?!minh-triet-phuong-dong-public\\.onrender\\.com(?:[/:?#"' \\t]|$)|www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9(?:[?#"' \\t]|$))/iu,
+  assert.doesNotMatch(content, /https?:\/\/(?!minh-triet-phuong-dong-public\.onrender\.com(?:[/:?#"' \t]|$)|www\.sitemaps\.org\/schemas\/sitemap\/0\.9(?:[?#"' \t]|$))/iu,
     'External URL detected in public artifact: ' + file);
-  assert.doesNotMatch(content, /(?:href|src|action|poster)\\s*=\\s*["']\\s*\\/\\//iu,
+  assert.doesNotMatch(content, /(?:href|src|action|poster)\s*=\s*["']\s*\/\//iu,
     'Protocol-relative external link detected in public artifact: ' + file);
   const domainScan = content
-    .replace(/https?:\\/\\/minh-triet-phuong-dong-public\\.onrender\\.com[^\\s"'<>]*/giu, ' ')
-    .replace(/https?:\\/\\/www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9[^\\s"'<>]*/giu, ' ');
-  assert.doesNotMatch(domainScan, /\\b(?:[a-z0-9-]+\\.)+(?:com|org|net|edu|gov|io|vn|info|biz)\\b/iu,
+    .replace(/https?:\/\/minh-triet-phuong-dong-public\.onrender\.com[^\s"'<>]*/giu, ' ')
+    .replace(/https?:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9[^\s"'<>]*/giu, ' ');
+  assert.doesNotMatch(domainScan, /\b(?:[a-z0-9-]+\.)+(?:com|org|net|edu|gov|io|vn|info|biz)\b/iu,
     'External domain name detected in public artifact: ' + file);
-  assert.doesNotMatch(content, /\\b(?:pubmed|pmc\\.ncbi|ncbi\\.nlm|nih\\.gov|google scholar|apa psycnet|nist\\.gov|iso\\.org|wikipedia|jstor|oxford academic|cambridge\\.org|doi\\.org|arxiv\\.org|chinese text project|stanford encyclopedia|journal of analytical psychology|tài liệu tham chiếu học thuật|tài liệu tham khảo|nguồn tham khảo)\\b/iu,
+  assert.doesNotMatch(content, /\b(?:pubmed|pmc\.ncbi|ncbi\.nlm|nih\.gov|google scholar|apa psycnet|nist\.gov|iso\.org|wikipedia|jstor|oxford academic|cambridge\.org|doi\.org|arxiv\.org|chinese text project|stanford encyclopedia|journal of analytical psychology|tài liệu tham chiếu học thuật|tài liệu tham khảo|nguồn tham khảo)\b/iu,
     'External research source name/domain detected in public artifact: ' + file);
-  const visibleText = content.replace(/<!--[\\s\\S]*?-->/gu,' ')
-    .replace(/<script\\b[^>]*>[\\s\\S]*?<\\/script>/giu,' ')
-    .replace(/<style\\b[^>]*>[\\s\\S]*?<\\/style>/giu,' ')
+  const visibleText = content.replace(/<!--[\s\S]*?-->/gu,' ')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/giu,' ')
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/giu,' ')
     .replace(/<[^>]+>/gu,' ');
-  assert.doesNotMatch(visibleText, /(?:\\[\\s*(?:\\d{1,3}|source|citation|reference|nguồn)\\s*\\]|【\\s*(?:\\d{1,3}|来源)\\s*】|［\\s*\\d{1,3}\\s*］)/iu,
+  assert.doesNotMatch(visibleText, /(?:\[\s*(?:\d{1,3}|source|citation|reference|nguồn)\s*\]|【\s*(?:\d{1,3}|来源)\s*】|［\s*\d{1,3}\s*］)/iu,
     'Automatic citation marker detected in visible public text: ' + file);
-  assert.doesNotMatch(content, /<sup\\b[^>]*>\\s*\\d+\\s*<\\/sup>/iu,
+  assert.doesNotMatch(content, /<sup\b[^>]*>\s*\d+\s*<\/sup>/iu,
     'Superscript citation marker detected in public artifact: ' + file);
-  assert.doesNotMatch(visibleText, /\\b(?:PMID|PMCID|DOI|ISBN|ISSN|arXiv)\\b/iu,
+  assert.doesNotMatch(visibleText, /\b(?:PMID|PMCID|DOI|ISBN|ISSN|arXiv)\b/iu,
     'Bibliographic identifier detected in visible public text: ' + file);
 }
 const home = await readFile(resolve(root,'index.html'),'utf8');
@@ -83,8 +83,8 @@ assert.ok(intake.includes('BƯỚC ')&&intake.includes('Sao chép đơn & thông
 assert.ok(intake.includes('09885599920')&&!intake.includes('https://'));
 assert.ok(so.includes('function ganzhi')&&so.includes('window.print()'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
-assert.match(app,/crypto\\.subtle\\.verify/u);assert.match(app,/MTPD3/u);assert.match(app,/partnerBrand/u);
-const zhouyiMatch=app.match(/<script type="application\\/json" id="zhouyi-data">([\\s\\S]*?)<\\/script>/u);
+assert.match(app,/crypto\.subtle\.verify/u);assert.match(app,/MTPD3/u);assert.match(app,/partnerBrand/u);
+const zhouyiMatch=app.match(/<script type="application\/json" id="zhouyi-data">([\s\S]*?)<\/script>/u);
 assert.ok(zhouyiMatch,'Missing embedded 64-hexagram dataset');
 const zhouyi=JSON.parse(zhouyiMatch[1]);
 assert.equal(zhouyi.hexagrams.length,64,'All 64 hexagrams must be present');
@@ -100,6 +100,6 @@ for(const file of ['ban-doc-mau/phat-so-hoc-001.html','ban-doc-mau/phat-so-hoc-0
 }
 assert.match(sw,/minh-triet-approved-public-v2/u);
 assert.ok(sw.includes('/bien-khao/bat-tu-tong-quan.html')&&sw.includes('/bien-khao/sinh-trac-van-tay-tong-quan.html'));
-assert.doesNotMatch(sw,/preview-site|\\/research\\/|livestream|design-review|source-register|tien-do/i);
+assert.doesNotMatch(sw,/preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 assert.ok(!files.some(file=>file.includes('key-generator-private')||file.startsWith('data/')||file.includes('research-private')),'Private generator, matrix and research log must remain outside public build.');
 console.log('PASS: exact public allowlist, 9 research monographs, 3 simulated samples, B2B offers, 64 hexagrams × 6 lines, ECDSA licensing and clean-public privacy scan.');
