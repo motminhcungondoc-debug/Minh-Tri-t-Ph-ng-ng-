@@ -12,6 +12,7 @@ const walk = async dir => {
 };
 const files = (await walk(root)).sort();
 const expected = [
+  'all-in-one-offline.html',
   'bang-gia.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'bien-khao/bat-tu-tu-tru-dan-nhap.html',
@@ -58,6 +59,12 @@ for (const file of files) {
   assert.doesNotMatch(content, /https?:\/\/(?!zalo\.me\/09885599920|minh-triet-phuong-dong-public\.onrender\.com|www\.sitemaps\.org\/schemas\/sitemap\/0\.9)/iu,
     'Unapproved external URL detected in ' + file);
 }
+const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8');
+assert.match(allInOne, /crypto\\.subtle\\.verify/u);
+assert.match(allInOne, /MTPD2/u);
+assert.match(allInOne, /id="zhouyi-data"/u);
+assert.match(allInOne, /Tác giả \\/ Chủ biên Khảo cứu &amp; Học thuật/u);
+assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
@@ -65,6 +72,7 @@ const so = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 const essay = await readFile(resolve(root, 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
+assert.ok(home.includes('href="/all-in-one-offline.html"'));
 assert.ok(home.includes('href="/bang-gia.html"') && home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
   assert.ok(pricing.includes(price) && pricing.includes(pages + ' trang'), 'Missing tier: ' + price + ' / ' + pages + ' pages');
