@@ -172,16 +172,36 @@ assert.ok(so.includes('data-layer="traditional"') && so.includes('data-layer="si
 assert.ok(so.includes('Sao chép &amp; Gửi qua Zalo 0988559920') && so.includes('window.print()'));
 assert.ok(so.includes('A3s') && so.includes('Chân / Khải thư') && so.includes('Lệ thư') && so.includes('Triện thư') && so.includes('Thảo / Hành thảo'));
 assert.ok(so.includes('https://zalo.me/0988559920'));
+assert.ok(so.includes('preview.script-khai') && so.includes('preview.script-le') && so.includes('preview.script-trien') && so.includes('preview.script-thao'), 'Each calligraphy selection needs a distinct preview style.');
+assert.ok(so.includes('componentBlocks') && so.includes('selected.components'), 'Ceremony component documents must render in the opened preview.');
 const ritualData = JSON.parse(await readFile(resolve(root, 'data/xuong-so/rituals-v1.json'), 'utf8'));
-assert.equal(ritualData.length, 14, 'Expected five Phát Tấu sheets and nine core ritual templates.');
+assert.equal(ritualData.length, 22, 'Expected 14 Northern, four Central and four Southern ritual templates.');
+const regionCounts = Object.fromEntries(['MIỀN BẮC','MIỀN TRUNG','MIỀN NAM','DÙNG CHUNG 3 MIỀN'].map(region => [region, ritualData.filter(item => item.region === region).length]));
+assert.deepEqual(regionCounts, {'MIỀN BẮC':14,'MIỀN TRUNG':4,'MIỀN NAM':4,'DÙNG CHUNG 3 MIỀN':0}, 'Regional ritual filters must contain the expected records.');
+const allDocumentTypes = new Set();
 for (const record of ritualData) {
   for (const key of ['id','title','region','docType','comboId','traditional','simplified','pinyin','hanViet','meaning','calligraphyGuide']) {
     assert.ok(Object.hasOwn(record, key), 'Missing ritual data field: ' + key + ' / ' + record.id);
   }
-  assert.equal(record.region, 'MIỀN BẮC');
+  assert.ok(['MIỀN BẮC','MIỀN TRUNG','MIỀN NAM','DÙNG CHUNG 3 MIỀN'].includes(record.region), 'Invalid region label: ' + record.id);
   assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(record, key)));
   assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(record)));
   assert.ok(record.traditional && record.simplified && record.pinyin && record.hanViet && record.meaning);
+  allDocumentTypes.add(record.docType);
+  for (const component of record.components || []) {
+    for (const key of ['id','title','docType','traditional','simplified','pinyin','hanViet','meaning','calligraphyGuide']) {
+      assert.ok(Object.hasOwn(component, key), 'Missing component document field: ' + key + ' / ' + component.id);
+    }
+    assert.ok(component.traditional && component.simplified && component.pinyin && component.hanViet && component.meaning, 'Incomplete five-layer component: ' + component.id);
+    assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(component, key)));
+    assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(component)));
+    allDocumentTypes.add(component.docType);
+  }
+}
+for (const type of ['Sớ','Tấu','Điệp','Trạng','Hịch','Kê khai Mã','Văn tế']) assert.ok(allDocumentTypes.has(type), 'Missing document type: ' + type);
+for (const id of ['so-nguthat','so-chungthat','giai-oan','mong-son']) {
+  const bundle = ritualData.find(item => item.id === id);
+  assert.ok(bundle && bundle.components?.length >= 4, 'Major ritual bundle must expose separate component documents: ' + id);
 }
 for (const id of ['pt-thien','pt-dia','pt-thuy','pt-nhac','pt-congvan','so-sothat','so-nguthat','so-chungthat','giai-oan','mong-son','tu-tu-phu','so-phat','so-tay-phuong','so-phat-am']) {
   assert.ok(ritualData.some(record => record.id === id), 'Missing required ritual template: ' + id);
