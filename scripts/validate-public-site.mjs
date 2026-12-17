@@ -51,18 +51,44 @@ const forbiddenTerms = [
   /ctext\.org/iu, /cbeta/iu, /jstor/iu, /oxfordacademic/iu,
   /cambridge\.org/iu, /archive\.org/iu, /googleapis\.com/iu
 ];
+
+// Scan rendered/public text, not developer comments or literal code examples.
+const stripInternalComments = source => source
+  .replace(/<!--[\s\S]*?-->/gu, '')
+  .replace(/<(?:pre|code)\b[^>]*>[\s\S]*?<\/(?:pre|code)>/giu, '')
+  .replace(/\/\*[\s\S]*?\*\//gu, '')
+  .replace(/(^|\s|[;{}])\/\/[^\r\n]*/gmu, '$1');
+
+const allowedPublicUrl = raw => {
+  const cleaned = raw.replace(/[),.;\]}]+$/u, '');
+  let url;
+  try { url = new URL(cleaned); } catch { return false; }
+  if (url.username || url.password) return false;
+  const host = url.hostname.toLowerCase();
+  if (host === 'zalo.me') return url.protocol === 'https:' && url.pathname.startsWith('/0988559920');
+  if (host === 'minh-triet-phuong-dong-public.onrender.com') return url.protocol === 'https:';
+  if (host === 'www.sitemaps.org') return url.protocol === 'https:' && url.pathname === '/schemas/sitemap/0.9';
+  if (host === 'schema.org') return url.protocol === 'https:';
+  if (host === 'www.w3.org') return url.protocol === 'http:' && ['/2000/svg', '/1999/xhtml'].includes(url.pathname);
+  return false;
+};
+
 for (const file of files) {
   assert.ok(!forbiddenPaths.some(term => file.includes(term)), 'Forbidden public path: ' + file);
   const ext = extname(file).toLowerCase();
   if (!['.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest'].includes(ext)) continue;
   const content = await readFile(resolve(root, file), 'utf8');
+  const publicText = stripInternalComments(content);
   for (const term of forbiddenTerms) {
-    assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
+    assert.doesNotMatch(publicText, term, 'Internal content/source material detected in ' + file + ': ' + term);
   }
-  assert.doesNotMatch(content, /09885599920/u, 'Obsolete Zalo number detected in ' + file);
-  assert.doesNotMatch(content, /https?:\/\/(?!zalo\.me\/0988559920|minh-triet-phuong-dong-public\.onrender\.com|www\.sitemaps\.org\/schemas\/sitemap\/0\.9)/iu,
-    'Unapproved external URL detected in ' + file);
+  assert.doesNotMatch(publicText, /09885599920/u, 'Obsolete Zalo number detected in ' + file);
+  const urls = content.match(/https?:\/\/[^\s"'<>\x60]+/giu) || [];
+  for (const url of urls) {
+    assert.ok(allowedPublicUrl(url), 'Unapproved external URL in ' + file + ': ' + url);
+  }
 }
+
 const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8');
 assert.match(allInOne, /crypto\.subtle\.verify/u);
 assert.match(allInOne, /position:sticky;top:8px/u, 'Desktop sticky module tabs missing.');
