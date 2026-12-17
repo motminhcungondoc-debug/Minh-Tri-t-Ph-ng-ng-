@@ -109,10 +109,10 @@
     "region": "MIỀN BẮC",
     "docType": "Hịch",
     "comboId": "phat-tau",
-    "traditional": "使者奉令，谨遵法旨。今有法坛启建，差遣承行，宣达文牒，传宣善愿。凡所经由，毋得侵扰；各安其位，各尽其职。事毕复命，不得稽延。奉行。",
-    "simplified": "Shǐ zhě fèng lìng, jǐn zūn fǎ zhǐ. Jīn yǒu fǎ tán qǐ jiàn, chāi qiǎn chéng xíng, xuān dá wén dié, chuán xuān shàn yuàn. Fán suǒ jīng yóu, wú dé qīn rǎo; gè ān qí wèi, gè jìn qí zhí. Shì bì fù mìng, bù dé jī yán. Fèng xíng.",
-    "pinyin": "Sứ giả phụng lệnh, cẩn tuân pháp chỉ. Kim hữu pháp đàn khải kiến, sai khiển thừa hành, tuyên đạt văn điệp, truyền tuyên thiện nguyện. Phàm sở kinh do, vô đắc xâm nhiễu; các an kỳ vị, các tận kỳ chức. Sự tất phục mệnh, bất đắc kê diên. Phụng hành.",
-    "hanViet": "Văn sai khiến sứ giả thực hiện việc truyền đạt văn thư và nghi vụ trong phạm vi đàn lễ; nội dung mang tính nghi thức biểu trưng, không phải mệnh lệnh hành chính ngoài đời.",
+    "traditional": "使者奉令，謹遵法旨。今有法壇啟建，差遣承行，宣達文牒，傳宣善願。凡所經由，毋得侵擾；各安其位，各盡其職。事畢復命，不得稽延。奉行。",
+    "simplified": "使者奉令，谨遵法旨。今有法坛启建，差遣承行，宣达文牒，传宣善愿。凡所经由，毋得侵扰；各安其位，各尽其职。事毕复命，不得稽延。奉行。",
+    "pinyin": "Shǐ zhě fèng lìng, jǐn zūn fǎ zhǐ. Jīn yǒu fǎ tán qǐ jiàn, chāi qiǎn chéng xíng, xuān dá wén dié, chuán xuān shàn yuàn. Fán suǒ jīng yóu, wú dé qīn rǎo; gè ān qí wèi, gè jìn qí zhí. Shì bì fù mìng, bù dé jī yán. Fèng xíng.",
+    "hanViet": "Sứ giả phụng lệnh, cẩn tuân pháp chỉ. Kim hữu pháp đàn khải kiến, sai khiển thừa hành, tuyên đạt văn điệp, truyền tuyên thiện nguyện. Phàm sở kinh do, vô đắc xâm nhiễu; các an kỳ vị, các tận kỳ chức. Sự tất phục mệnh, bất đắc kê diên. Phụng hành.",
     "calligraphyGuide": {
       "body": "Khải thư / Chân thư theo kết cấu cân đối, nét rõ; lòng văn ưu tiên Khải thư.",
       "cover": "Lệ thư cho tiêu đề đầu đàn; Triện thư chỉ dùng dấu ấn/đề khoản.",
@@ -126,7 +126,8 @@
       "{{DIA_CHI}}",
       "{{NGAY_AM}}"
     ],
-    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ."
+    "textNature": "Bản biên soạn thực hành để đối chiếu; cần người am hiểu nghi lễ địa phương duyệt trước khi dùng hành lễ.",
+    "meaning": "Văn sai khiến sứ giả thực hiện việc truyền đạt văn thư và nghi vụ trong phạm vi đàn lễ; nội dung mang tính nghi thức biểu trưng, không phải mệnh lệnh hành chính ngoài đời."
   },
   {
     "id": "so-sothat",
