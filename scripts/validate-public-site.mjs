@@ -7,7 +7,7 @@ const walk = async dir => {
   const entries = await readdir(dir, { withFileTypes: true });
   const nested = await Promise.all(entries.map(entry => entry.isDirectory()
     ? walk(resolve(dir, entry.name))
-    : [relative(root, resolve(dir, entry.name)).replaceAll('\\\\', '/')]));
+    : [relative(root, resolve(dir, entry.name)).replaceAll('\\', '/')]));
   return nested.flat();
 };
 const files = (await walk(root)).sort();
@@ -33,7 +33,6 @@ const requireFiles = [
   'data/catalog/phat-so-hoc-profile-modules-v2.json',
   'data/catalog/source-register.json',
   'data/questionnaires/intake-v1.json',
-  'data/catalog/source-register.json',
   'preview-site/data/source-register.json',
   'ban-doc-mau/phat-so-hoc-001.html',
   'ban-doc-mau/phat-so-hoc-002.html',
@@ -53,11 +52,10 @@ assert.ok(!files.some(path => /(^|\/)(?:node_modules|\.git|seed)(\/|$)/.test(pat
 assert.ok(!files.some(path => /(^|\/)(?:tien-do\.html|progress|status-reports?)(\/|$)/i.test(path)),
   'Internal progress/status artifact found in public output.');
 
-const publicSourceFiles = [
+for (const path of [
   'data/catalog/source-register.json',
   'preview-site/data/source-register.json'
-];
-for (const path of publicSourceFiles) {
+]) {
   const data = JSON.parse(await readFile(resolve(root, path), 'utf8'));
   assert.deepEqual(data.sources, [],
     'Public source-register endpoint must be an empty compatibility stub; internal source data must not be exposed.');
@@ -69,8 +67,8 @@ assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
   'The original app must not be replaced by the public landing page.');
 assert.match(app, /27 lĩnh vực tri thức/u);
 assert.match(app, /Phật Số Học/u);
-assert.match(app, /Xưởng|Khoa nghi|Sớ sách/u);
-assert.match(app, /\.\.\/preview-site\//u,
+assert.match(app, /Khoa nghi|Sớ sách/u);
+assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
 assert.doesNotMatch(appSw, /tien-do\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
   'Original app service worker must not precache excluded internal progress or research registers.');
@@ -149,7 +147,7 @@ for (const file of publicHtml) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
   }
-  const urls = content.match(/https?:\/\/[^\\s"'<>]+/giu) || [];
+  const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
   for (const url of urls) {
     assert.ok(allowedExternal.some(rule => rule.test(url)),
       'Unapproved external URL in ' + file + ': ' + url);
