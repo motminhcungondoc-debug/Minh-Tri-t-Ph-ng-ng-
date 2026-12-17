@@ -58,7 +58,7 @@ assert.ok(!files.some(path => path.split('/').includes('research-private')),
   'Private research directory must never be copied into dist-public.');
 assert.ok(!files.some(path => /(^|\/)(?:node_modules|\.git|seed)(\/|$)/.test(path)),
   'Internal development or raw seed directory found in public output.');
-assert.ok(!files.some(path => /(^|\/)(?:tien-do\.html|progress|status-reports?)(\/|$)/i.test(path)),
+assert.ok(!files.some(path => /(^|\/)(?:tien-do\.html|so-sach-thu-vien\.html|progress|status-reports?)(\/|$)/i.test(path)),
   'Internal progress/status artifact found in public output.');
 
 for (const path of [
@@ -79,7 +79,7 @@ assert.match(app, /Phật Số Học/u);
 assert.match(app, /Khoa nghi|Sớ sách/u);
 assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
-assert.doesNotMatch(appSw, /tien-do\\.html|so-sach-thu-vien\\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
+assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
   'Original app service worker must not precache excluded internal progress or research registers.');
 
 const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
@@ -96,7 +96,14 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
+  '/bien-khao/',
+  '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  '/bien-khao/tu-vi-dau-so-dan-nhap.html',
+  '/bien-khao/phat-so-hoc-dan-nhap.html',
   '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/bien-khao/phong-thuy-dan-nhap.html',
+  '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
   '/xuong-so/', '/bang-gia.html'
 ]) assert.ok(home.includes(path), 'Homepage navigation missing ' + path);
 
