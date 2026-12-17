@@ -78,7 +78,7 @@ const initialTab=location.hash.slice(1);if(["num","bud","ich","license","mem"].i
 $("print").onclick=()=>window.print();
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText(window.reportText||$("reportBody").innerText);alert("Đã sao chép.")}catch(e){alert("Không thể truy cập clipboard; vui lòng chọn và sao chép nội dung thủ công.")}};
 $("reset").onclick=()=>$("report").classList.remove("show");
-const LICENSE_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgpqdUTC5z8BRCzwtEzW6CW5omVmFNhplIxpKjDvz7juXOobk3I481KG72aQE3Riifo8UoT3e1BeFhJZkqJdGtA==";
+const LICENSE_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEII2Z39emHZMSlgl12li+uemi4kcr5R/M6ykxHWkKB8kpnXb2BxhPi9bZZbHF5B61jfZq2TUi06izb5vJX8R/EQ==";
 let ACTIVE_LICENSE=null;
 const LICENSE_TIERS={RETAIL:"Thực hành lẻ",EXPERT_ANNUAL:"Chuyên gia nghiên cứu",WHITE_LABEL:"Đối tác chiến lược / White-label"};
 const originalReport=report;
