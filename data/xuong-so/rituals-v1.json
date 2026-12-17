@@ -9,7 +9,7 @@
     "simplified": "天府受奏，谨陈法事。伏愿慈光下照，俯察微诚。今据越南国，信士{{HO_TEN}}，年{{TUOI_AM}}，岁次{{CAN_CHI}}，住居{{DIA_CHI}}，恭逢{{NGAY_AM}}，敬备香花，启建法坛。伏乞天府垂慈，鉴纳丹忱，护佑阖门，增延福寿。谨奏。",
     "pinyin": "Tiān fǔ shòu zòu, jǐn chén fǎ shì. Fú yuàn cí guāng xià zhào, fǔ chá wēi chéng. Jīn jù Yuènán guó, xìn shì {{HO_TEN}}, nián {{TUOI_AM}}, suì cì {{CAN_CHI}}, zhù jū {{DIA_CHI}}, gōng féng {{NGAY_AM}}, jìng bèi xiāng huā, qǐ jiàn fǎ tán. Fú qǐ Tiān fǔ chuí cí, jiàn nà dān chéng, hù yòu hé mén, zēng yán fú shòu. Jǐn zòu.",
     "hanViet": "Thiên phủ thụ tấu, cẩn trần pháp sự. Phục nguyện từ quang hạ chiếu, phủ sát vi thành. Kim cứ Việt Nam quốc, tín sĩ {{HO_TEN}}, niên {{TUOI_AM}}, tuế thứ {{CAN_CHI}}, trú cư {{DIA_CHI}}, cung phùng {{NGAY_AM}}, kính bị hương hoa, khải kiến pháp đàn. Phục khất Thiên phủ thùy từ, giám nạp đan thành, hộ hựu hợp môn, tăng diên phúc thọ. Cẩn tấu.",
-    "meaning": "Kính trình lên Thiên phủ về pháp sự do gia chủ {{HO_TEN}} thành tâm thiết lập; kính nguyện soi xét lòng thành, che chở gia môn, tăng trưởng phúc thọ.",
+    "meaning": "Thông tin trình lễ: tín chủ {{HO_TEN}}, tuổi mụ {{TUOI_AM}}, Can Chi {{CAN_CHI}}, địa chỉ hành lễ {{DIA_CHI}}, ngày âm {{NGAY_AM}}. Kính trình lên Thiên phủ về pháp sự do gia chủ {{HO_TEN}} thành tâm thiết lập; kính nguyện soi xét lòng thành, che chở gia môn, tăng trưởng phúc thọ. Hồi hướng: nguyện đem thiện tâm và công đức của nghi lễ hướng đến gia tiên, người quá vãng và mọi hữu tình; khuyến khích người sống hiếu kính, làm lành, giữ tâm từ và sống hòa thuận.",
     "calligraphyGuide": {
       "body": "Khải thư / Chân thư theo kết cấu cân đối, nét rõ; lòng văn ưu tiên Khải thư.",
       "cover": "Lệ thư cho tiêu đề đầu đàn; Triện thư chỉ dùng dấu ấn/đề khoản.",
@@ -35,7 +35,7 @@
     "simplified": "地府受奏，谨陈法事。伏愿厚德载物，安镇方隅。今据越南国，信士{{HO_TEN}}，年{{TUOI_AM}}，岁次{{CAN_CHI}}，住居{{DIA_CHI}}，恭逢{{NGAY_AM}}，敬陈香供，启建法坛。伏乞地府鉴察，安宁土地，护持宅舍，俾众咸安。谨奏。",
     "pinyin": "Dì fǔ shòu zòu, jǐn chén fǎ shì. Fú yuàn hòu dé zài wù, ān zhèn fāng yú. Jīn jù Yuènán guó, xìn shì {{HO_TEN}}, nián {{TUOI_AM}}, suì cì {{CAN_CHI}}, zhù jū {{DIA_CHI}}, gōng féng {{NGAY_AM}}, jìng chén xiāng gòng, qǐ jiàn fǎ tán. Fú qǐ Dì fǔ jiàn chá, ān níng tǔ dì, hù chí zhái shè, bǐ zhòng xián ān. Jǐn zòu.",
     "hanViet": "Địa phủ thụ tấu, cẩn trần pháp sự. Phục nguyện hậu đức tải vật, an trấn phương ngung. Kim cứ Việt Nam quốc, tín sĩ {{HO_TEN}}, niên {{TUOI_AM}}, tuế thứ {{CAN_CHI}}, trú cư {{DIA_CHI}}, cung phùng {{NGAY_AM}}, kính trần hương cúng, khải kiến pháp đàn. Phục khất Địa phủ giám sát, an ninh thổ địa, hộ trì trạch xá, tỷ chúng hàm an. Cẩn tấu.",
-    "meaning": "Kính trình Địa phủ, cầu sự yên ổn đất đai, nhà cửa và mọi người trong khu vực cư trú.",
+    "meaning": "Thông tin trình lễ: tín chủ {{HO_TEN}}, tuổi mụ {{TUOI_AM}}, Can Chi {{CAN_CHI}}, địa chỉ hành lễ {{DIA_CHI}}, ngày âm {{NGAY_AM}}. Kính trình Địa phủ, cầu sự yên ổn đất đai, nhà cửa và mọi người trong khu vực cư trú. Hồi hướng: nguyện đem thiện tâm và công đức của nghi lễ hướng đến gia tiên, người quá vãng và mọi hữu tình; khuyến khích người sống hiếu kính, làm lành, giữ tâm từ và sống hòa thuận.",
     "calligraphyGuide": {
       "body": "Khải thư / Chân thư theo kết cấu cân đối, nét rõ; lòng văn ưu tiên Khải thư.",
       "cover": "Lệ thư cho tiêu đề đầu đàn; Triện thư chỉ dùng dấu ấn/đề khoản.",
@@ -61,7 +61,7 @@
     "simplified": "水府受奏，谨陈法事。伏愿流恩广被，润泽群生。今据越南国，信士{{HO_TEN}}，年{{TUOI_AM}}，岁次{{CAN_CHI}}，住居{{DIA_CHI}}，恭逢{{NGAY_AM}}，敬备清供，启建法坛。伏乞水府垂鉴，消除灾沴，调和水土，普利有情。谨奏。",
     "pinyin": "Shuǐ fǔ shòu zòu, jǐn chén fǎ shì. Fú yuàn liú ēn guǎng bèi, rùn zé qún shēng. Jīn jù Yuènán guó, xìn shì {{HO_TEN}}, nián {{TUOI_AM}}, suì cì {{CAN_CHI}}, zhù jū {{DIA_CHI}}, gōng féng {{NGAY_AM}}, jìng bèi qīng gòng, qǐ jiàn fǎ tán. Fú qǐ Shuǐ fǔ chuí jiàn, xiāo chú zāi lì, tiáo hé shuǐ tǔ, pǔ lì yǒu qíng. Jǐn zòu.",
     "hanViet": "Thủy phủ thụ tấu, cẩn trần pháp sự. Phục nguyện lưu ân quảng bị, nhuận trạch quần sinh. Kim cứ Việt Nam quốc, tín sĩ {{HO_TEN}}, niên {{TUOI_AM}}, tuế thứ {{CAN_CHI}}, trú cư {{DIA_CHI}}, cung phùng {{NGAY_AM}}, kính bị thanh cúng, khải kiến pháp đàn. Phục khất Thủy phủ thùy giám, tiêu trừ tai lệ, điều hòa thủy thổ, phổ lợi hữu tình. Cẩn tấu.",
-    "meaning": "Kính trình Thủy phủ, cầu điều hòa thủy thổ, giảm trừ tai ách và đem lợi ích đến muôn loài.",
+    "meaning": "Thông tin trình lễ: tín chủ {{HO_TEN}}, tuổi mụ {{TUOI_AM}}, Can Chi {{CAN_CHI}}, địa chỉ hành lễ {{DIA_CHI}}, ngày âm {{NGAY_AM}}. Kính trình Thủy phủ, cầu điều hòa thủy thổ, giảm trừ tai ách và đem lợi ích đến muôn loài. Hồi hướng: nguyện đem thiện tâm và công đức của nghi lễ hướng đến gia tiên, người quá vãng và mọi hữu tình; khuyến khích người sống hiếu kính, làm lành, giữ tâm từ và sống hòa thuận.",
     "calligraphyGuide": {
       "body": "Khải thư / Chân thư theo kết cấu cân đối, nét rõ; lòng văn ưu tiên Khải thư.",
       "cover": "Lệ thư cho tiêu đề đầu đàn; Triện thư chỉ dùng dấu ấn/đề khoản.",
@@ -87,7 +87,7 @@
     "simplified": "岳府受奏，谨陈法事。伏愿山川宁谧，灵秀钟祥。今据越南国，信士{{HO_TEN}}，年{{TUOI_AM}}，岁次{{CAN_CHI}}，住居{{DIA_CHI}}，恭逢{{NGAY_AM}}，敬陈香供，启建法坛。伏乞岳府鉴纳，镇护山川，和顺境域，福及群生。谨奏。",
     "pinyin": "Yuè fǔ shòu zòu, jǐn chén fǎ shì. Fú yuàn shān chuān níng mì, líng xiù zhōng xiáng. Jīn jù Yuènán guó, xìn shì {{HO_TEN}}, nián {{TUOI_AM}}, suì cì {{CAN_CHI}}, zhù jū {{DIA_CHI}}, gōng féng {{NGAY_AM}}, jìng chén xiāng gòng, qǐ jiàn fǎ tán. Fú qǐ Yuè fǔ jiàn nà, zhèn hù shān chuān, hé shùn jìng yù, fú jí qún shēng. Jǐn zòu.",
     "hanViet": "Nhạc phủ thụ tấu, cẩn trần pháp sự. Phục nguyện sơn xuyên ninh mật, linh tú chung tường. Kim cứ Việt Nam quốc, tín sĩ {{HO_TEN}}, niên {{TUOI_AM}}, tuế thứ {{CAN_CHI}}, trú cư {{DIA_CHI}}, cung phùng {{NGAY_AM}}, kính trần hương cúng, khải kiến pháp đàn. Phục khất Nhạc phủ giám nạp, trấn hộ sơn xuyên, hòa thuận cảnh vực, phúc cập quần sinh. Cẩn tấu.",
-    "meaning": "Kính trình Nhạc phủ, cầu núi sông yên ổn, cảnh vực hòa thuận và phúc lành lan đến cộng đồng.",
+    "meaning": "Thông tin trình lễ: tín chủ {{HO_TEN}}, tuổi mụ {{TUOI_AM}}, Can Chi {{CAN_CHI}}, địa chỉ hành lễ {{DIA_CHI}}, ngày âm {{NGAY_AM}}. Kính trình Nhạc phủ, cầu núi sông yên ổn, cảnh vực hòa thuận và phúc lành lan đến cộng đồng. Hồi hướng: nguyện đem thiện tâm và công đức của nghi lễ hướng đến gia tiên, người quá vãng và mọi hữu tình; khuyến khích người sống hiếu kính, làm lành, giữ tâm từ và sống hòa thuận.",
     "calligraphyGuide": {
       "body": "Khải thư / Chân thư theo kết cấu cân đối, nét rõ; lòng văn ưu tiên Khải thư.",
       "cover": "Lệ thư cho tiêu đề đầu đàn; Triện thư chỉ dùng dấu ấn/đề khoản.",
