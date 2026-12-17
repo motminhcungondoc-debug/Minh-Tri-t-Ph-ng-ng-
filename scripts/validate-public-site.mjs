@@ -97,7 +97,7 @@ assert.match(allInOne, /Checklist 24 giờ đầu/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
 assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
 assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
-assert.doesNotMatch(allInOne, /sourceRepository|sourceCommit|sourceNotice|sourceCombinedText|editorialCorrections|qingshano\\/yijing-data|85479622197efde01d98199ded59a91871e12660/u,
+assert.doesNotMatch(allInOne, /sourceRepository|sourceCommit|sourceNotice|sourceCombinedText|editorialCorrections|qingshano|yijing-data|85479622197efde01d98199ded59a91871e12660/u,
   'Internal editorial/provenance metadata must not ship in All-in-One.');
 const zhouyiStart = allInOne.indexOf('<script type="application/json" id="zhouyi-data">');
 assert.ok(zhouyiStart >= 0, 'Public I Ching data missing.');
