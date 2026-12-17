@@ -161,4 +161,27 @@ for (const id of ['goNum','goBud','goIch','checkLic','print','copy','reset']) {
   assert.ok(allInOne.includes('$("' + id + '")'), 'Missing event binding for core action: ' + id);
 }
 
+
+// Modern App UI regression guards — static source-level checks.
+assert.match(home, /\.topbar\{position:sticky;top:0/u, 'Desktop sticky header must remain persistent.');
+assert.match(home, /\.bento\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/u, 'Homepage Bento grid must remain compact.');
+assert.match(home, /\.mobilebar\{position:fixed;z-index:30;left:0;right:0;bottom:0/u, 'Mobile bottom navigation must remain fixed.');
+assert.match(home, /env\(safe-area-inset-bottom\)/u, 'Mobile navigation must respect the device safe area.');
+assert.match(home, /class="hero"[^>]*[\s\S]*?class="hero-side"[^>]*id="tools"/u, 'Hero and primary tool launcher must remain together near the top.');
+assert.match(home, /class="bento"/u, 'Homepage must retain Bento card groups.');
+assert.match(allInOne, /\.tabs\{position:sticky;top:8px/u, 'Desktop module tabs must remain sticky.');
+assert.match(allInOne, /\.tabs\{position:fixed;left:0;right:0;bottom:0/u, 'Mobile module tabs must remain fixed at the bottom.');
+assert.match(allInOne, /env\(safe-area-inset-bottom\)/u, 'All-in-One mobile tabs/dialogs must respect safe-area insets.');
+for (const id of ['num','bud','ich','license']) {
+  assert.match(allInOne, new RegExp('<dialog id="' + id + 'Dialog"', 'u'), 'Missing native modal: ' + id);
+  assert.match(allInOne, new RegExp('data-tab="' + id + '"', 'u'), 'Missing modal opener: ' + id);
+  assert.match(allInOne, new RegExp('data-close-dialog="' + id + 'Dialog"', 'u'), 'Missing modal close control: ' + id);
+}
+assert.match(allInOne, /dialog\.showModal\(\)/u, 'Module tabs must open native dialogs.');
+assert.match(allInOne, /\[data-close-dialog\].*?\.close\(\)/u, 'Modal close controls must close their dialogs.');
+for (const id of ['goNum','goBud','goIch','checkLic','print','copy','reset']) {
+  assert.ok(allInOne.includes('id="' + id + '"'), 'Missing core action control: ' + id);
+  assert.ok(allInOne.includes('$("' + id + '")'), 'Missing event binding for core action: ' + id);
+}
+
 console.log('PASS: seven authored research pages, exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');
