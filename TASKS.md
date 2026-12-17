@@ -88,9 +88,11 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - [ ] G9-03 — Nếu chủ sở hữu duyệt xoay khóa, tạo cặp ECDSA P-256 mới, thay Public Key trong app và công cụ cấp mã, xác minh cặp, rồi xuất Private Key PEM riêng cho chủ sở hữu. Việc này làm các license ký bằng khóa cũ không còn xác minh trên phiên bản app mới.
 
 ## Giai đoạn 10 — Thu gọn Pull Request
-- [ ] G10-01 — Đóng PR #73, #75, #76 sau khi kiểm tra các tính năng được Founder yêu cầu đã có mặt trên PR #74. Không merge các PR cũ vào nhánh release.
+- [x] G10-01 — Đóng PR #73, #75, #76 sau khi chuyển các tính năng Founder yêu cầu sang PR #74. Cả ba PR đã ở trạng thái CLOSED, không merge vào nhánh release.
 
 ## Nhật ký ca — 17/12/2026 (bổ sung PR #74)
 - Chuyển ma trận, B2B MTPD3, White-label, ba thị trường, 5 trục, 64 quẻ, phân khu tang lễ, checklist và mẫu tuần tiết lên nhánh PR #74; các commit liên quan gần nhất: `3be84d1`, `a7f1e07`, `e06efde`, `ed91175`, `6c2a122`, `1288166`, `c128e8f`, `9518c54`, `d643ecc`, `0f8dc25`, `3e84313`, `8ef463b`, `76da125`, `cb4681d`, `f14850c`, `abe54b1`, `1042ee6`, `7395122`, `dccde14`, `e85ddd7`, `2a84504`, `bf4a337`, `830e015`, `582a3c6`, `b5beba0`.
 - Kiểm đếm dữ liệu qua nội dung GitHub: 9 số lõi, 9 năm cá nhân, 5 lăng kính, 81 tương tác; 64 quẻ, 64 pattern duy nhất và 64 mục stressCompanion; All-in-One có 5 dialog / 5 nút đóng.
 - Public build thật, validator thực thi và browser QA vẫn NOT VERIFIED cho đến khi runner thực thi thành công.
+
+- 17/12/2026 — Thu gọn luồng PR: #73, #75, #76 đã đóng theo chỉ thị Founder; cả ba đều chưa merge. PR #74 là luồng duy nhất tiếp tục xử lý. Build và Mobile Browser QA rerun vẫn có job rỗng (0 steps), nên G8-02/G8-03/G8-04 vẫn [ ] / NOT VERIFIED.
