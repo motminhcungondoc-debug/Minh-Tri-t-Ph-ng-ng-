@@ -53,6 +53,7 @@ const pages = [
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
   ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
   ['public-site/hieu-dao-tang-le/index.html', 'hieu-dao-tang-le/index.html'],
+  ['tools/minh-triet-all-in-one-offline.html', 'tools/minh-triet-all-in-one-offline.html'],
   ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],
   ['public-site/bien-khao/bat-tu-tu-tru-dan-nhap.html', 'bien-khao/bat-tu-tu-tru-dan-nhap.html'],
   ['public-site/bien-khao/tu-vi-dau-so-dan-nhap.html', 'bien-khao/tu-vi-dau-so-dan-nhap.html'],
@@ -124,7 +125,7 @@ const urls = [
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/',
-  '/hieu-dao-tang-le/index.html',
+  '/hieu-dao-tang-le/index.html', '/tools/minh-triet-all-in-one-offline.html',
   '/bien-khao/',
   ...researchLinks.map(([, path]) => '/bien-khao/' + path),
   '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'
