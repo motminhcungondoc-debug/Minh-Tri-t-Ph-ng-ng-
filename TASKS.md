@@ -158,3 +158,5 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - Đã hợp nhất nguyên tắc an toàn tương ứng vào validator nhánh này: exact allowlist phải loại trừ `data/xuong-so/rituals-v1.json`; thêm assertion tường minh không phát hành JSON nghi lễ rời. Commit `859d35c187206e2e81b7320cc62f682c1eb9940d`.
 - Build source diff được rà soát: Xưởng Sớ được copy nguyên bản; trang chủ được copy từ `public-site/approved-home.html`; không có thao tác sửa nội dung/layout nguồn trong builder. Validator hiện không còn chuỗi tham chiếu `rituals-v1.json`. CI trên HEAD trước đó `ff99201`: không có run; PR #81 run #1297 kết luận FAIL, job `build-and-validate` failed. Job log endpoint hiện trả BlobNotFound nên không thể xác minh dòng lỗi cuối cùng từ log.
 - Build/validator trên HEAD mới: chờ GitHub Actions; chưa được đánh dấu PASS.
+
+- Cập nhật assertion để không còn nhắc đường dẫn/tên file JSON rời: allowlist hiện xác nhận không chứa artifact `.json` độc lập. Commit code cuối `00aa168b837b60d5403eececef19c29edda41056`.
