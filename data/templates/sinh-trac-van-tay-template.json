@@ -1,0 +1,94 @@
+{
+  "template_id": "SINH-TRAC-VANTAY-TEMPLATE-001",
+  "version": "0.1.0",
+  "status": "DRAFT_TEMPLATE",
+  "domain": "Sinh trắc vân tay",
+  "purpose": "Khung tiếp nhận yêu cầu giáo dục về hình thái vân tay với bảo vệ dữ liệu sinh trắc; không suy luận trí tuệ, tính cách, bệnh lý hoặc số phận từ dấu vân tay.",
+  "required_inputs": {
+    "purpose": {
+      "type": "explicit_user_purpose",
+      "required": true
+    },
+    "consent": {
+      "type": "explicit_separate_consent",
+      "required": true
+    },
+    "image_handling": {
+      "type": "on_device_or_ephemeral_processing_only",
+      "required": true
+    },
+    "retention_policy": {
+      "type": "explicit_retention_and_deletion",
+      "required": true
+    },
+    "age_confirmation": {
+      "type": "adult_or_guardian_policy",
+      "required": true
+    }
+  },
+  "permitted_observations": [
+    "Chất lượng ảnh và độ rõ của vùng quan sát",
+    "Mô tả hình thái bề mặt chỉ khi có phương pháp đã công bố và người đọc được thông báo",
+    "Giải thích giới hạn kỹ thuật, sai số và khả năng không phân loại được"
+  ],
+  "prohibited_inferences": [
+    "Không suy luận IQ, năng lực học tập, trí thông minh hoặc thiên hướng nghề nghiệp từ vân tay.",
+    "Không chẩn đoán bệnh, thần kinh, tâm lý hoặc nguy cơ sức khỏe.",
+    "Không nhận diện danh tính hoặc đối chiếu cơ sở dữ liệu cá nhân.",
+    "Không gán phẩm chất, tính cách, đạo đức hoặc vận mệnh."
+  ],
+  "output_sections": [
+    "Mục đích và đồng thuận",
+    "Dữ liệu thu thập tối thiểu",
+    "Mô tả quan sát được và chất lượng ảnh",
+    "Phương pháp và giới hạn khoa học",
+    "Sai số và trường hợp không thể kết luận",
+    "Khuyến nghị giáo dục không dựa trên suy đoán sinh trắc",
+    "Quyền rút đồng thuận và xóa dữ liệu"
+  ],
+  "privacy_controls": {
+    "default_publication": "forbidden",
+    "raw_image_storage": "disabled_by_default",
+    "biometric_template_storage": "forbidden_without_separate_explicit_approval_and_legal_review",
+    "sharing": "never_without_explicit_permission",
+    "retention": "minimum_necessary",
+    "deletion": "documented_and_verifiable"
+  },
+  "guardrails": [
+    "Vân tay là dữ liệu sinh trắc nhạy cảm; chỉ xử lý khi có mục đích hợp pháp và đồng thuận rõ ràng.",
+    "Không quảng cáo sinh trắc vân tay là phép đo khoa học về trí thông minh hoặc tính cách.",
+    "Không giữ ảnh gốc hoặc mẫu sinh trắc theo mặc định.",
+    "Không thu thập dữ liệu của trẻ em nếu chưa có quy trình bảo vệ phù hợp.",
+    "Chuyển yêu cầu y tế/tâm lý đến chuyên gia có thẩm quyền."
+  ],
+  "markdown_template": "# Phiếu giải thích quan sát vân tay — [MÃ PHIẾU]\n\n**Trạng thái:** DRAFT / REVIEW_REQUIRED\n\n## Mục đích và đồng thuận\n[Điền]\n\n## Dữ liệu tối thiểu và xử lý\n[Điền; không chép ảnh gốc vào báo cáo]\n\n## Quan sát kỹ thuật\n[Chỉ mô tả những gì nhìn thấy và phương pháp đã xác nhận]\n\n## Giới hạn và sai số\n[Điền]\n\n## Quyền riêng tư và xóa dữ liệu\n[Điền]",
+  "html_template": {
+    "document_title": "Phiếu giải thích quan sát vân tay",
+    "language": "vi",
+    "semantic_sections": [
+      "header",
+      "main",
+      "section",
+      "h1",
+      "h2",
+      "consent_notice",
+      "privacy_notice",
+      "footer"
+    ],
+    "seo_policy": "noindex,nofollow; never publish biometric records",
+    "accessibility": [
+      "lang=vi",
+      "viewport",
+      "heading hierarchy",
+      "accessible consent controls"
+    ]
+  },
+  "qa_checklist": [
+    "Có đồng thuận riêng biệt",
+    "Mục đích xử lý được xác định",
+    "Không lưu ảnh/mẫu sinh trắc mặc định",
+    "Không có suy luận IQ/tính cách/y tế",
+    "Chính sách lưu giữ và xóa được nêu",
+    "QA quyền riêng tư hoàn tất"
+  ]
+}
