@@ -77,7 +77,7 @@ const essay = await readFile(resolve(root,'bien-khao/kinh-dich-va-triet-hoc-ra-q
 const sw = await readFile(resolve(root,'sw.js'),'utf8');
 assert.ok(home.includes('href="/all-in-one-offline.html"'));
 assert.ok(home.includes('href="/hieu-dao-tang-le/"'),'Homepage must expose the Hiếu Đạo feature card and quick navigation.');
-assert.ok(funeral.includes('Checklist Việc Cần Làm') && funeral.includes('24 giờ đầu'));
+assert.ok(funeral.includes('Việc cần làm trong 24 giờ đầu') && funeral.includes('24 giờ đầu'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('48 giờ') && funeral.includes('7 ngày') && funeral.includes('24 giờ'));
 assert.ok(funeral.includes('Trợ lý An Tâm Tang Quyến') && funeral.includes('Công ty Cổ phần Phục vụ Mai táng Hải Phòng'));
