@@ -47,11 +47,12 @@ const requireFiles = [
   'bien-khao/phong-thuy-dan-nhap.html',
   'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   'bien-khao/sinh-trac-van-tay-dan-nhap.html',
-  'hieu-dao-tang-le/index.html',\n  'metadata/author-metadata.json'
+  'hieu-dao-tang-le/index.html',
+  'metadata/author-metadata.json'
 ];
 for (const path of requireFiles) assert.ok(has(path), 'Missing required public artifact: ' + path);
 
-assert.ok(!files.some(path => path.split('/').includes('research-private')),
+assert.ok(!files.some(path => path.endsWith('/so-sach-thu-vien.html') || path === 'so-sach-thu-vien.html'),\n  'Internal library file must not be published.');\nassert.ok(!files.some(path => path.split('/').includes('research-private')),
   'Private research directory must never be copied into dist-public.');
 assert.ok(!files.some(path => /(^|\/)(?:node_modules|\.git|seed)(\/|$)/.test(path)),
   'Internal development or raw seed directory found in public output.');
@@ -86,6 +87,8 @@ assert.equal(previewManifest.start_url, './');
 assert.equal(previewManifest.scope, './');
 
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
+assert.match(home, /class="wrap"/u, 'Public homepage must retain the classic layout.');
+assert.doesNotMatch(home, /class="app-nav"|role="tablist"/u, 'Rejected tab-based interface must not be published.');
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
   '/ban-doc-mau/phat-so-hoc-001.html',
@@ -103,7 +106,12 @@ for (const id of ['001', '002', '003']) {
   assert.match(page, /canonical/u);
 }
 
-const author = JSON.parse(await readFile(resolve(root, 'metadata/author-metadata.json'), 'utf8'));\nassert.equal(author.author.research_editor, 'Viễn Phương');\nassert.equal(author.author.courtesy_name, 'Hàn Viễn');\nassert.equal(author.author.literary_pen_name, 'Lâm Mộc Lan');\n\nconst pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
+const author = JSON.parse(await readFile(resolve(root, 'metadata/author-metadata.json'), 'utf8'));
+assert.equal(author.author.research_editor, 'Viễn Phương');
+assert.equal(author.author.courtesy_name, 'Hàn Viễn');
+assert.equal(author.author.literary_pen_name, 'Lâm Mộc Lan');
+
+const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 assert.match(pricing, /199\.000đ/u);
 const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 assert.match(workshop, /Xưởng Soạn Sớ/u);
