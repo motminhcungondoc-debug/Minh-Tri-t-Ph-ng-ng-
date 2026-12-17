@@ -1,12 +1,13 @@
+import { handleAuthRequest } from "./auth-api.mjs";
 /**
- * Minh Triết API — order creation and SePay webhook verification.
+ * Minh Triết API — member authentication, order creation and SePay webhook verification.
  * Runtime: Cloudflare Workers + D1.
  *
- * IMPORTANT:
- * - Requires an already-implemented, secure login flow that creates member_sessions.
- * - This file does NOT implement registration/login/password reset.
- * - Never enable webhook without HMAC secret and receiving-account allowlist.
- * - Bank account details are intentionally not hard-coded.
+ * Authentication routes are implemented in auth-api.mjs. Apply D1 migrations 0001–0003
+ * before deployment. Email verification and password-reset delivery remain outstanding.
+ * Payment routes remain disabled unless PAYMENTS_ENABLED is exactly "true".
+ * Never enable webhook without HMAC secret and receiving-account allowlist.
+ * Bank account details are intentionally not hard-coded.
  */
 const json = (data, status = 200) => new Response(JSON.stringify(data), {
   status,
@@ -249,11 +250,15 @@ async function sepayWebhook(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const isPaymentRoute = url.pathname === "/api/v1/orders" || /^\/api\/v1\/orders\/[0-9a-f-]{36}$/i.test(url.pathname) || url.pathname.startsWith("/api/v1/payments/");
+    const authResponse = await handleAuthRequest(request, env);
+    if (authResponse) return authResponse;
+    const orderPrefix = "/api/v1/orders/";
+    const orderIdPath = url.pathname.startsWith(orderPrefix) ? url.pathname.slice(orderPrefix.length) : "";
+    const validOrderPath = /^[0-9a-f-]{36}$/i.test(orderIdPath);
+    const isPaymentRoute = url.pathname === "/api/v1/orders" || (validOrderPath && url.pathname.startsWith(orderPrefix)) || url.pathname.startsWith("/api/v1/payments/");
     if (isPaymentRoute && env.PAYMENTS_ENABLED !== "true") return json({ error: "PAYMENTS_DISABLED" }, 404);
     if (request.method === "POST" && url.pathname === "/api/v1/orders") return createOrder(request, env);
-    const orderMatch = url.pathname.match(/^\/api\/v1\/orders\/([0-9a-f-]{36})$/i);
-    if (request.method === "GET" && orderMatch) return getOrder(request, env, orderMatch[1]);
+    if (request.method === "GET" && validOrderPath) return getOrder(request, env, orderIdPath);
     if (request.method === "POST" && url.pathname === "/api/v1/payments/webhooks/sepay") return sepayWebhook(request, env);
     return json({ error: "NOT_FOUND" }, 404);
   }
