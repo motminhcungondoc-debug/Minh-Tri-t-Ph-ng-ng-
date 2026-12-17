@@ -4,16 +4,25 @@ on:
     branches: [main]
     paths:
       - 'public-site/**'
-      - 'scripts/build-public-site.mjs'
-      - 'scripts/validate-public-site.mjs'
+      - 'preview-site/**'
+      - 'minh-triet-phuong-dong/**'
+      - 'src/**'
+      - 'data/catalog/**'
+      - 'data/questionnaires/**'
       - 'data/seed/**'
       - 'data/templates/**'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/validate-public-site.mjs'
+      - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-content.mjs'
+      - 'scripts/validate-so-workshop.mjs'
+      - 'scripts/test-public-shell-static.mjs'
       - '.github/workflows/public-release.yml'
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: public-release-\${{ github.ref }}
+  group: public-release-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build-and-validate:
