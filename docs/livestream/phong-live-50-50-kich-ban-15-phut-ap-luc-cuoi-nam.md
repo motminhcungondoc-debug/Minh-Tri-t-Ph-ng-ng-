@@ -2,6 +2,7 @@
 ## Áp lực công việc cuối năm & cách dùng Kinh Dịch / Phật Số Học để tự định vị
 
 **Định dạng:** livestream dọc 9:16; Safe-Zone; ba thẻ chiêm nghiệm; Trợ lý Dẫn Sóng; năm trục đồng hành.  
+**Lưu ý xác minh giao diện:** năm trục dưới đây là khung biên tập được đặt tên để hoàn thành kịch bản theo chỉ thị. Không kiểm tra lại PR #74 theo yêu cầu, vì vậy chưa xác nhận các nhãn này trùng từng chữ với nhãn hiển thị trong giao diện hiện hữu.
 **Mục tiêu:** giúp người xem gọi tên áp lực, nhìn rõ điểm nghẽn và chọn một bước nhỏ có thể thực hiện.  
 **Nguyên tắc dẫn:** không phán số mệnh, không kết luận tính cách từ ngày sinh, không tư vấn y tế/pháp lý/tài chính qua bình luận. Giữ nhịp 50-50: khoảng một nửa thời lượng dẫn giải ngắn, một nửa dành cho câu hỏi, phản hồi và lắng nghe khán giả.
 
