@@ -51,3 +51,5 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 
 ## Nhật ký ca
 - 17/12/2026 — Ca 1: source review giao diện hiện có; khóa quy tắc trong AGENTS.md; regression assertions đang chờ commit do xung đột ghi đồng thời. CI và browser QA NOT VERIFIED.
+
+- 17/12/2026 — Ca 1 (bổ sung): tạo bản thảo phản tư hiện đại cho Quẻ 01–08 tại `docs/zhouyi/batch-01-08-reflection-vi.md` (8 tên quẻ, tượng quẻ, 48 câu hỏi phản tư). **A01 vẫn [ ]** vì artifact chưa đáp ứng chuẩn hiệu khám đầy đủ Hán văn/âm Hán-Việt cho Quái từ, Thoán truyện, Đại Tượng, 384 Hào từ và Tiểu Tượng; cần đối chiếu ấn bản và quyền trước khi nghiệm thu.
