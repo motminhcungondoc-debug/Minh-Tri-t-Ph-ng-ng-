@@ -1,0 +1,108 @@
+{
+  "template_id": "BATTU-REPORT-TEMPLATE-001",
+  "version": "0.1.0",
+  "status": "DRAFT_TEMPLATE",
+  "domain": "Bát Tự / Tứ Trụ",
+  "purpose": "Khung chuẩn hóa lập trụ và diễn giải Bát Tự; không kết luận khi chưa xác định lịch pháp, tiết khí và múi giờ.",
+  "required_inputs": {
+    "birth_date": {
+      "type": "date",
+      "required": true
+    },
+    "birth_time": {
+      "type": "time",
+      "required": true,
+      "allow_unknown": true
+    },
+    "timezone": {
+      "type": "iana_timezone_or_utc_offset",
+      "required": true
+    },
+    "birth_place": {
+      "type": "string",
+      "required": false
+    },
+    "calendar_basis": {
+      "type": "solar_terms_or_lunar_rule",
+      "required": true
+    },
+    "day_boundary_rule": {
+      "type": "midnight_or_zi_hour_explicit",
+      "required": true
+    },
+    "school": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "calculation_record": [
+    "raw_datetime",
+    "timezone_conversion",
+    "true_solar_time_policy_if_used",
+    "solar_term_table_version",
+    "year_pillar",
+    "month_pillar",
+    "day_pillar",
+    "hour_pillar",
+    "hidden_stems",
+    "ten_gods_mapping",
+    "five_phase_balance_method",
+    "luck_cycle_start_rule",
+    "calculation_trace",
+    "test_vector_ids"
+  ],
+  "output_sections": [
+    "Phạm vi và trường phái",
+    "Dữ liệu đầu vào và đồng thuận",
+    "Tiết khí, múi giờ và ranh giới ngày",
+    "Bốn trụ và tàng can",
+    "Thập thần theo quy tắc công bố",
+    "Ngũ hành và phương pháp cân bằng",
+    "Đại vận/lưu niên nếu đủ dữ liệu",
+    "Các giả định và cách đọc khác nhau",
+    "Câu hỏi phản tư và hành động",
+    "Giới hạn"
+  ],
+  "evidence_policy": {
+    "tradition": "Phân biệt lịch pháp, quy tắc môn phái và diễn giải.",
+    "modern_science": "Không tuyên bố Bát Tự là công cụ khoa học dự báo.",
+    "uncertainty": "Nếu sinh gần ranh tiết khí hoặc không rõ giờ, nêu các phương án thay vì tự chọn."
+  },
+  "guardrails": [
+    "Không dự đoán chắc chắn tai họa, bệnh tật, hôn nhân hoặc tài chính.",
+    "Không khuyên ngừng điều trị hay thay đổi thuốc.",
+    "Không gắn phẩm chất đạo đức với ngũ hành hoặc giới tính.",
+    "Không suy diễn giờ sinh khi người dùng không biết.",
+    "Không công bố dữ liệu cá nhân nếu chưa được phép."
+  ],
+  "markdown_template": "# Báo cáo Bát Tự — [MÃ HỒ SƠ]\n\n**Trạng thái:** DRAFT / VERIFIED / EXPERT_APPROVED\n\n## Dữ liệu và lịch pháp\n[Ngày giờ, múi giờ, tiết khí, ranh giới ngày]\n\n## Bốn trụ và tàng can\n[Điền bảng và trace]\n\n## Phương pháp luận giải\n[Thập thần, ngũ hành, đại vận — nêu trường phái]\n\n## Diễn giải và câu hỏi phản tư\n[Không dự báo chắc chắn]\n\n## Giới hạn và kiểm chứng\n[Điền]",
+  "html_template": {
+    "document_title": "Báo cáo Bát Tự — Minh Triết Phương Đông",
+    "language": "vi",
+    "semantic_sections": [
+      "header",
+      "main",
+      "section",
+      "h1",
+      "h2",
+      "structured_tables",
+      "footer"
+    ],
+    "seo_policy": "noindex until approved; canonical only after publication",
+    "accessibility": [
+      "lang=vi",
+      "viewport",
+      "heading hierarchy",
+      "table headers",
+      "keyboard access"
+    ]
+  },
+  "qa_checklist": [
+    "Bảng tiết khí có phiên bản",
+    "Múi giờ và ranh giới ngày được kiểm tra",
+    "Bốn trụ được tái lập độc lập",
+    "Test vectors pass",
+    "Reviewer Bát Tự xác nhận",
+    "Founder duyệt trước công bố"
+  ]
+}
