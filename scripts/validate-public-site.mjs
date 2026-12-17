@@ -195,12 +195,22 @@ for (const record of ritualData) {
   assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(record, key)));
   assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(record)));
   assert.ok(record.traditional && record.simplified && record.pinyin && record.hanViet && record.meaning);
+  for (const variable of ['{{HO_TEN}}','{{TUOI_AM}}','{{CAN_CHI}}','{{DIA_CHI}}','{{NGAY_AM}}']) {
+    for (const layer of ['traditional','simplified','pinyin','hanViet','meaning']) {
+      assert.ok(record[layer].includes(variable), 'Missing sponsor variable ' + variable + ' in ' + layer + ' / ' + record.id);
+    }
+  }
   allDocumentTypes.add(record.docType);
   for (const component of record.components || []) {
     for (const key of ['id','title','docType','traditional','simplified','pinyin','hanViet','meaning','calligraphyGuide']) {
       assert.ok(Object.hasOwn(component, key), 'Missing component document field: ' + key + ' / ' + component.id);
     }
     assert.ok(component.traditional && component.simplified && component.pinyin && component.hanViet && component.meaning, 'Incomplete five-layer component: ' + component.id);
+    for (const variable of ['{{HO_TEN}}','{{TUOI_AM}}','{{CAN_CHI}}','{{DIA_CHI}}','{{NGAY_AM}}']) {
+      for (const layer of ['traditional','simplified','pinyin','hanViet','meaning']) {
+        assert.ok(component[layer].includes(variable), 'Missing sponsor variable ' + variable + ' in ' + layer + ' / ' + component.id);
+      }
+    }
     assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(component, key)));
     assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(component)));
     allDocumentTypes.add(component.docType);
