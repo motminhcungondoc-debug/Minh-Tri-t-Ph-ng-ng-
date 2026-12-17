@@ -48,7 +48,7 @@ const requireFiles = [
   'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   'bien-khao/sinh-trac-van-tay-dan-nhap.html',
   'hieu-dao-tang-le/index.html',
-  'metadata/author-metadata.json'
+  'metadata/author-metadata.json',\n  'tools/minh-triet-all-in-one-offline.html',\n  'data/zhouyi/received-text-mit.json',\n  'data/zhouyi/NOTICE.md'
 ];
 for (const path of requireFiles) assert.ok(has(path), 'Missing required public artifact: ' + path);
 
@@ -120,7 +120,7 @@ assert.equal(author.author.research_editor, 'Viễn Phương');
 assert.equal(author.author.courtesy_name, 'Hàn Viễn');
 assert.equal(author.author.literary_pen_name, 'Lâm Mộc Lan');
 
-const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
+const tool = await readFile(resolve(root, 'tools/minh-triet-all-in-one-offline.html'), 'utf8');\nassert.match(tool, /Phiếu Thấu Hiểu/u);\nassert.doesNotMatch(tool, /-----BEGIN (?:EC )?PRIVATE KEY-----/u);\nconst notice = await readFile(resolve(root, 'data/zhouyi/NOTICE.md'), 'utf8');\nassert.match(notice, /MIT License/u);\nassert.match(notice, /Copyright \\(c\\) 2026 guan/u);\n\nconst pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 assert.match(pricing, /199\.000đ/u);
 const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 assert.match(workshop, /Xưởng Soạn Sớ/u);
@@ -157,7 +157,7 @@ const publicHtml = files.filter(path =>
   path.startsWith('dat-dich-vu/') ||
   path.startsWith('xuong-so/') ||
   path.startsWith('hieu-dao-tang-le/') ||
-  path.startsWith('bien-khao/')
+  path.startsWith('bien-khao/') ||\n  path.startsWith('tools/')
 );
 const forbiddenTerms = [
   /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i,
