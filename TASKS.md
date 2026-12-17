@@ -102,3 +102,11 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - 17/12/2026 — Bổ sung đối chiếu tên gọi Công ty TNHH MTV (danh bạ cũ) và tên Công ty Cổ phần hiện công bố; validator kiểm tra cả hai tên. Commit: `f44ab82`.
 
 - 17/12/2026 — Hoàn tất xoay cặp khóa ECDSA P-256 theo phê duyệt Founder. Public Key mới đã cập nhật vào `tools/minh-triet-all-in-one-offline.html` và `tools/key-generator-private.html`; chữ ký MTPD3 test đã qua xác minh Python và WebCrypto. Private PEM chỉ hiển thị trong báo cáo cuộc trò chuyện, tuyệt đối không commit.
+
+
+## Livestream 50-50 — Founder directive 17/12/2026
+- [x] G11-01 — Thêm nút Phòng Live 50-50 trên sticky nav homepage và thanh module All-in-One; tạo sân khấu trình chiếu với khung dọc 9:16/ngang 16:9, vùng dự phòng bình luận điều chỉnh được, ba thẻ chiêm nghiệm và Auto-Slide 60 giây có đếm ngược/tạm dừng.
+- [x] G11-02 — Thêm Trợ Lý Dẫn Sóng trong All-in-One: nhập tên/ngày sinh tùy chọn hoặc chọn quẻ; hiển thị 5 trục từ dữ liệu quẻ hiện có, kèm câu mở lời và câu hỏi gợi mở riêng cho người dẫn. Dữ liệu chỉ xử lý trong trang, không lưu/gửi máy chủ; ngày sinh chỉ là nhãn, không suy luận tính cách/vận mệnh.
+- [x] G11-03 — Thêm liên kết Phiếu tiếp nhận, Xưởng Soạn Sớ PDF và Zalo trong phòng Live; không tự gửi tin nhắn hoặc tự cấp PDF.
+- **Artifact:** `public-site/approved-home.html`, `tools/minh-triet-all-in-one-offline.html`.
+- **Kiểm tra source:** read-back và static assertions sẽ được ghi sau commit; browser QA/build trên GitHub Actions vẫn phải được xác minh riêng, không coi là PASS nếu runner lỗi.
