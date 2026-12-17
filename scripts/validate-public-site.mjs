@@ -166,11 +166,26 @@ assert.ok(intake.includes('MÃ YÊU CẦU:') && intake.includes('crypto.getRando
 assert.ok(home.includes('window.addEventListener("message"') && home.includes('event.origin!==window.location.origin'),
   'Parent must validate the iframe message origin.');
 assert.ok(home.includes('event.source!==intakeFrame?.contentWindow'), 'Parent must validate iframe source.');
-assert.ok(so.includes('Xưởng Soạn Sớ · V2') && so.includes('V2 đang hoàn thiện'));
-assert.ok(so.includes('PDF A4/A3') && so.includes('lịch âm Việt Nam') && so.includes('tiết khí'));
-assert.ok(so.includes('/dat-dich-vu/') && so.includes('https://zalo.me/0988559920'));
-assert.ok(!so.includes('function ganzhi') && !so.includes('window.print()'), 'V1 must not expose the deferred Sớ workshop engine.');
-assert.ok(!so.includes('Sớ tuần thất 49 ngày') && !so.includes('Sớ bách nhật 100 ngày'), 'V1 must not ship the deferred Sớ templates.');
+assert.ok(so.includes('Xưởng Sớ — Kích vào mở bản văn'));
+assert.ok(so.includes('data-region="MIỀN BẮC"') && so.includes('data-region="MIỀN TRUNG"') && so.includes('data-region="MIỀN NAM"'));
+assert.ok(so.includes('data-layer="traditional"') && so.includes('data-layer="simplified"') && so.includes('data-layer="pinyin"') && so.includes('data-layer="hanViet"') && so.includes('data-layer="meaning"'));
+assert.ok(so.includes('Sao chép &amp; Gửi qua Zalo 0988559920') && so.includes('window.print()'));
+assert.ok(so.includes('A3s') && so.includes('Chân / Khải thư') && so.includes('Lệ thư') && so.includes('Triện thư') && so.includes('Thảo / Hành thảo'));
+assert.ok(so.includes('https://zalo.me/0988559920'));
+const ritualData = JSON.parse(await readFile(resolve(root, 'data/xuong-so/rituals-v1.json'), 'utf8'));
+assert.equal(ritualData.length, 14, 'Expected five Phát Tấu sheets and nine core ritual templates.');
+for (const record of ritualData) {
+  for (const key of ['id','title','region','docType','comboId','traditional','simplified','pinyin','hanViet','meaning','calligraphyGuide']) {
+    assert.ok(Object.hasOwn(record, key), 'Missing ritual data field: ' + key + ' / ' + record.id);
+  }
+  assert.equal(record.region, 'MIỀN BẮC');
+  assert.ok(!['editor','courtesyName','status','schemaVersion'].some(key => Object.hasOwn(record, key)));
+  assert.ok(!/TODO|SOURCE|https?:\/\//iu.test(JSON.stringify(record)));
+  assert.ok(record.traditional && record.simplified && record.pinyin && record.hanViet && record.meaning);
+}
+for (const id of ['pt-thien','pt-dia','pt-thuy','pt-nhac','pt-congvan','so-sothat','so-nguthat','so-chungthat','giai-oan','mong-son','tu-tu-phu','so-phat','so-tay-phuong','so-phat-am']) {
+  assert.ok(ritualData.some(record => record.id === id), 'Missing required ritual template: ' + id);
+}
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
 assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
