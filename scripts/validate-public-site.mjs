@@ -52,7 +52,9 @@ const requireFiles = [
 ];
 for (const path of requireFiles) assert.ok(has(path), 'Missing required public artifact: ' + path);
 
-assert.ok(!files.some(path => path.endsWith('/so-sach-thu-vien.html') || path === 'so-sach-thu-vien.html'),\n  'Internal library file must not be published.');\nassert.ok(!files.some(path => path.split('/').includes('research-private')),
+assert.ok(!files.some(path => path.endsWith('/so-sach-thu-vien.html') || path === 'so-sach-thu-vien.html'),
+  'Internal library file must not be published.');
+assert.ok(!files.some(path => path.split('/').includes('research-private')),
   'Private research directory must never be copied into dist-public.');
 assert.ok(!files.some(path => /(^|\/)(?:node_modules|\.git|seed)(\/|$)/.test(path)),
   'Internal development or raw seed directory found in public output.');
