@@ -102,6 +102,7 @@ const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let appSw = await readFile(appSwPath, 'utf8');
 appSw = appSw
   .replace(/^\s*['"]\.\/tien-do\.html['"],?\s*$/gmu, '')
+  .replace(/['\"]\\.\\/so-sach-thu-vien\\.html['\"],?/gu, '')
   .replace(/^\s*['"]\.\.\/research\/[^'"]+['"],?\s*$/gmu, '')
   .replace(/^\s*['"]\.\.\/data\/catalog\/(?:so-register-extended|ritual-evidence-register|ritual-collections)\.json['"],?\s*$/gmu, '');
 await writeFile(appSwPath, appSw, 'utf8');
@@ -150,7 +151,7 @@ const cache = urls.concat([
   '/data/catalog/knowledge-domains.json',
   '/data/catalog/phat-so-hoc-profile-modules-v2.json',
   '/data/questionnaires/intake-v1.json',
-  '/data/catalog/source-register.json'
+  '/data/catalog/source-register.json',
   '/metadata/author-metadata.json'
 ]);
 const sw = [
