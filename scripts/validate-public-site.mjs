@@ -64,6 +64,14 @@ assert.match(allInOne, /crypto\.subtle\.verify/u);
 assert.match(allInOne, /position:sticky;top:8px/u, 'Desktop sticky module tabs missing.');
 assert.match(allInOne, /position:fixed;left:0;right:0;bottom:0/u, 'Mobile fixed module tabs missing.');
 assert.match(allInOne, /data-tab=ich/u, 'I Ching module navigation missing.');
+assert.match(allInOne, /<dialog id="numDialog" class="moduleDialog">/u, 'Numerology input modal missing.');
+assert.match(allInOne, /<dialog id="budDialog" class="moduleDialog">/u, 'Buddhist self-reflection modal missing.');
+assert.match(allInOne, /<dialog id="ichDialog" class="moduleDialog">/u, 'I Ching input modal missing.');
+assert.match(allInOne, /<dialog id="licenseDialog" class="moduleDialog">/u, 'License verification modal missing.');
+assert.equal((allInOne.match(/data-close-dialog=/gu) || []).length, 4, 'Every modal must expose a close control.');
+assert.match(allInOne, /dialog::backdrop/u, 'Modal backdrop styling missing.');
+assert.match(allInOne, /prefers-reduced-motion/u, 'Reduced-motion support missing.');
+
 assert.match(allInOne, /MTPD2/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
 assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
@@ -77,6 +85,12 @@ const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
 assert.match(home, /class="topbar"/u, 'Desktop sticky app header missing.');
 assert.match(home, /class="mobilebar"/u, 'Mobile bottom navigation missing.');
+assert.match(home, /<nav class="nav" aria-label="Điều hướng chính">[\\s\\S]*?Phật Số Học[\\s\\S]*?Kinh Dịch · Gieo quẻ[\\s\\S]*?Tử Vi[\\s\\S]*?Bát Tự[\\s\\S]*?7 biên khảo[\\s\\S]*?Phiếu tiếp nhận[\\s\\S]*?Xưởng Soạn Sớ[\\s\\S]*?Bảng giá/u, 'Desktop app navigation must retain every major division.');
+assert.match(home, /<nav class="mobilebar" aria-label="Điều hướng nhanh">[\\s\\S]*?Phiếu[\\s\\S]*?Phật Số[\\s\\S]*?Gieo quẻ[\\s\\S]*?Tử Vi[\\s\\S]*?Bát Tự[\\s\\S]*?7 bài[\\s\\S]*?Soạn Sớ[\\s\\S]*?Giá/u, 'Swipeable mobile navigation must retain every major division.');
+assert.match(home, /overflow-x:auto/u, 'Mobile bottom navigation must remain horizontally swipeable.');
+assert.ok(home.includes('Zalo tư vấn 0đ'), 'Zalo 0đ CTA missing.');
+assert.ok(home.includes('Bảng giá · 199.000đ'), '199,000đ pricing CTA missing.');
+
 assert.match(home, /id="tools"/u, 'Primary app actions section missing.');
 assert.ok(home.includes('href="/dat-dich-vu/"'), 'Intake route missing from app home.');
 assert.ok(home.includes('href="/xuong-so/"'), 'Sớ workshop route missing from app home.');
