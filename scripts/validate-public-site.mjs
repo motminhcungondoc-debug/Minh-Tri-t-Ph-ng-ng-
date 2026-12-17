@@ -85,6 +85,11 @@ const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(home, /Minh Triết Phương Đông/u);
 assert.match(home, /class="topbar"/u, 'Desktop sticky app header missing.');
 assert.match(home, /class="mobilebar"/u, 'Mobile bottom navigation missing.');
+assert.match(home, /<dialog id="intakeModal" class="intake-modal"/u, 'Concierge intake modal missing.');
+assert.ok(home.includes('data-modal-open="intakeModal"'), 'Primary intake entry must open a modal.');
+assert.match(home, /<iframe src="\/dat-dich-vu\/" title="Phiếu tiếp nhận Minh Triết Phương Đông"/u, 'Intake modal must retain the original intake route.');
+assert.ok(home.includes('data-modal-close'), 'Intake modal must expose a close control.');
+
 assert.match(home, /<nav class="nav" aria-label="Điều hướng chính">[\\s\\S]*?Phật Số Học[\\s\\S]*?Kinh Dịch · Gieo quẻ[\\s\\S]*?Tử Vi[\\s\\S]*?Bát Tự[\\s\\S]*?7 biên khảo[\\s\\S]*?Phiếu tiếp nhận[\\s\\S]*?Xưởng Soạn Sớ[\\s\\S]*?Bảng giá/u, 'Desktop app navigation must retain every major division.');
 assert.match(home, /<nav class="mobilebar" aria-label="Điều hướng nhanh">[\\s\\S]*?Phiếu[\\s\\S]*?Phật Số[\\s\\S]*?Gieo quẻ[\\s\\S]*?Tử Vi[\\s\\S]*?Bát Tự[\\s\\S]*?7 bài[\\s\\S]*?Soạn Sớ[\\s\\S]*?Giá/u, 'Swipeable mobile navigation must retain every major division.');
 assert.match(home, /overflow-x:auto/u, 'Mobile bottom navigation must remain horizontally swipeable.');
