@@ -46,6 +46,6 @@ $("generate").onclick=()=>{
  $("doc").textContent=body;
  $("signer").textContent=owner;$("paper").style.display="block";$("copy").disabled=false;$("print").disabled=false;$("paper").scrollIntoView({behavior:"smooth"});
 };
-$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(order);}catch(e){const t=document.createElement("textarea");t.value=order;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}alert("Số liên hệ tư vấn: 09885599920. Hãy mở ứng dụng nhắn tin và nhập số này.");};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(order);}catch(e){const t=document.createElement("textarea");t.value=order;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}alert("Số liên hệ tư vấn: 0988559920. Hãy mở ứng dụng nhắn tin và nhập số này.");};
 $("print").onclick=()=>window.print();
 </script></body></html>
