@@ -83,3 +83,119 @@
 - Không chạy workflow, không rerun job, không yêu cầu runner.
 - Không sửa .github/workflows.
 - Không merge, không deploy Render, không thay đổi branch production.
+
+
+## 5. Phụ lục — path filters nguyên văn theo từng trigger
+
+Các mục dưới đây ghi đầy đủ các path filters đã đọc trực tiếp; wildcard được giữ nguyên như trong YAML.
+
+### build-nom-font-subset.yml
+
+- push.branches: feature/han-nom-research-library-v0.1
+- push.paths:
+  - preview-site/data/han-dictionary.json
+  - preview-site/data/nom-dictionary.json
+  - scripts/build-nom-font-subset.py
+  - .github/workflows/build-nom-font-subset.yml
+- workflow_dispatch: có.
+
+### daily-google-trends.yml
+
+- schedule.cron: 0 23 * * * (UTC).
+- workflow_dispatch: có.
+- Không khai báo push hoặc pull_request.
+
+### mobile-browser-qa.yml
+
+- push.branches: feature/han-nom-research-library-v0.1
+- push.paths:
+  - public-site/research/**
+  - public-site/shared/research-shell.*
+  - public-site/sw.js
+  - scripts/build-public-site.mjs
+  - scripts/test-public-research-navigation.mjs
+  - scripts/test-report-sessions.mjs
+  - preview-site/**
+  - minh-triet-phuong-dong/**
+  - src/**
+  - data/**
+  - scripts/test-mobile-preview.mjs
+  - .github/workflows/mobile-browser-qa.yml
+- pull_request.paths:
+  - public-site/research/**
+  - public-site/shared/research-shell.*
+  - public-site/sw.js
+  - scripts/build-public-site.mjs
+  - scripts/test-public-research-navigation.mjs
+  - preview-site/**
+  - minh-triet-phuong-dong/**
+  - src/**
+  - data/**
+  - scripts/test-mobile-preview.mjs
+  - .github/workflows/mobile-browser-qa.yml
+- Lưu ý: scripts/test-report-sessions.mjs có trong push.paths nhưng không có trong pull_request.paths.
+- workflow_dispatch: có.
+
+### public-site-build.yml
+
+- pull_request.paths:
+  - public-site/**
+  - public-site/release.json
+  - preview-site/**
+  - minh-triet-phuong-dong/**
+  - data/catalog/**
+  - data/questionnaires/**
+  - src/calendar/**
+  - src/human-understanding/**
+  - scripts/build-public-site.mjs
+  - scripts/validate-preview.mjs
+  - scripts/validate-content.mjs
+  - scripts/validate-public-site.mjs
+  - scripts/validate-so-workshop.mjs
+  - scripts/test-main-app-navigation.mjs
+  - scripts/windows/**
+  - GEMINI.md
+  - .gemini/**
+  - .geminiignore
+  - docs/agent-work-queue.md
+  - docs/antigravity-remote-agent-setup.md
+  - docs/marketing/**
+  - docs/research/**
+  - .github/workflows/public-site-build.yml
+- push.branches: release/public-review-2026-12-11-v2
+- push.paths:
+  - public-site/**
+  - public-site/release.json
+  - preview-site/**
+  - minh-triet-phuong-dong/**
+  - data/catalog/**
+  - data/questionnaires/**
+  - src/calendar/**
+  - src/human-understanding/**
+  - scripts/build-public-site.mjs
+  - scripts/validate-preview.mjs
+  - scripts/validate-content.mjs
+  - scripts/validate-public-site.mjs
+  - scripts/validate-so-workshop.mjs
+  - .github/workflows/public-site-build.yml
+- Lưu ý: các path scripts/test-main-app-navigation.mjs, scripts/windows/**, GEMINI.md, .gemini/**, .geminiignore, docs/agent-work-queue.md, docs/antigravity-remote-agent-setup.md và docs/marketing/**, docs/research/** có trong pull_request.paths nhưng không có trong push.paths.
+- workflow_dispatch: có.
+
+### validate-preview.yml
+
+- push.branches: feature/han-nom-research-library-v0.1
+- push.paths:
+  - preview-site/**
+  - scripts/validate-preview.mjs
+  - tests/**
+  - .github/workflows/validate-preview.yml
+- pull_request.paths:
+  - preview-site/**
+  - scripts/validate-preview.mjs
+  - tests/**
+  - .github/workflows/validate-preview.yml
+- workflow_dispatch: không có.
+
+## 6. Kết quả phân tích YAML độc lập
+
+Đã chạy bộ phân tích cú pháp YAML cục bộ trên đúng nội dung của cả 5 tệp (không gọi GitHub Actions, không dùng runner). Cả 5 tệp đều parse thành công; mỗi job có runs-on: ubuntu-latest và steps là danh sách. Không có steps: null.
