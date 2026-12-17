@@ -1,0 +1,120 @@
+# TASKS.md — Minh Triết Phương Đông
+Cập nhật: 17/12/2026 · Múi giờ: Asia/Ho_Chi_Minh
+Nhánh công việc hiện tại: `feature/author-metadata-master-intros-and-all-in-one-tool-2026-12-17`
+Nguồn điều phối duy nhất: tệp này. Mỗi ca lấy 1–2 mục [ ] theo thứ tự; không bỏ qua blocker, không đánh dấu [x] khi chưa có artifact và bằng chứng.
+
+## Quy tắc thực thi mỗi ca
+- Đọc lại `TASKS.md` và `AGENTS.md` trước khi làm; xác định đúng branch và HEAD SHA.
+- Chỉ xử lý 1–2 mục chưa hoàn thành; kiểm tra phụ thuộc và tránh trùng công việc đang chạy.
+- Thực hiện kiểm tra tĩnh phù hợp (syntax/lint/validator/test); ghi chính xác lệnh và kết quả. Nếu không chạy được, ghi NOT VERIFIED và không đánh dấu [x].
+- Commit thay đổi lên đúng branch hiện tại; cập nhật mục công việc với commit SHA, artifact và test evidence.
+- Không merge PR, không deploy production, không đổi quyền/secrets, không bật thanh toán, không phát sinh chi phí, không xóa/ghi đè dữ liệu gốc.
+- Nội dung nguồn, bản scan, quyền, metadata và log nghiên cứu giữ trong vùng nội bộ; public chỉ dùng nội dung đã biên tập, có quyền và được allowlist.
+- Khi blocker nghiêm trọng, ghi BLOCKED kèm log và cách tái hiện; tiếp tục việc độc lập an toàn nếu có thể.
+
+## Giai đoạn 1 — Khóa cứng Modern Web App UI
+- [x] G1-01 — Bổ sung regression assertions cho sticky header, Bento Grid, mobile fixed bottom navigation/safe-area, 4 modal và các thao tác cốt lõi vào `scripts/validate-public-site.mjs`; khóa quy tắc trong AGENTS.md mục 11. **Artifact:** `AGENTS.md` (commit chứa mục 11: `2d8d28472f4dc2e4fd4c59bd23746e2f22aa24c1`), `scripts/validate-public-site.mjs` (commit `65e2e234682c186b0fc5f77f2fd9778bdd8a14da`). **Kiểm tra:** source review + static assertions được thêm; CI/browser QA chưa chạy trên HEAD mới nên vẫn NOT VERIFIED.
+- [ ] G1-02 — Chạy build + validator trên đúng HEAD; xác nhận syntax/lint, exact public allowlist, privacy scan và UI assertions mới. **BLOCKED — runner allocation:** SHA `3b20e57559785a640c4c42612522c66788140307`; Build Public #1178 và Mobile Browser QA #582 FAILED cả lần đầu lẫn rerun, job steps=[] và không có logs. Đây là lỗi cấp runner trước khi chạy lệnh, chưa có bằng chứng lỗi từ source. Không đánh dấu hoàn thành. Static source checks riêng trên file branch hiện đạt 20/20 điều kiện UI; không thay thế build/validator/browser QA.
+- [ ] G1-03 — Browser QA desktop/tablet/mobile (360/390/412/768/1024 px): sticky header, bottom bar, vuốt ngang, safe-area, Bento, tất cả route/CTA, không che nội dung; đối chiếu chức năng trước/sau.
+- [ ] G1-04 — Kiểm thử modal: mở từ từng tab/deep-link, đóng bằng nút và Escape, focus/keyboard, cuộn nội bộ, submit; xác nhận báo cáo/in-PDF/copy/reset/license không mất chức năng.
+
+## Giai đoạn 2 — Hiệu khám 64 quẻ / 384 hào Kinh Dịch
+Chuẩn cho mỗi quẻ: văn bản Hán được đối chiếu; âm Hán-Việt đầy đủ cho tên quẻ, Quái từ, Thoán truyện, Đại Tượng, sáu Hào từ và Tiểu Tượng khi có văn bản; dịch nghĩa; chú giải thuật ngữ/dị bản; tách rõ truyền thống và phản tư hiện đại do dự án biên soạn. Mỗi hào có bản Hán, âm Hán-Việt, dịch nghĩa và lớp phản tư; không gán diễn giải hiện đại thành nguyên văn cổ. Ghi provenance/quyền trong kho nội bộ; không công khai source register hoặc URL nguồn. Mỗi batch đúng 8 quẻ, có kiểm đếm và QA độc lập.
+- [ ] G2-01 — Quẻ 01–08: Thuần Càn, Thuần Khôn, Thủy Lôi Truân, Sơn Thủy Mông, Thủy Thiên Nhu, Thiên Thủy Tụng, Địa Thủy Sư, Thủy Địa Tỷ.
+- [ ] G2-02 — Quẻ 09–16: Phong Thiên Tiểu Súc, Thiên Trạch Lý, Địa Thiên Thái, Thiên Địa Bĩ, Thiên Hỏa Đồng Nhân, Hỏa Thiên Đại Hữu, Địa Sơn Khiêm, Lôi Địa Dự.
+- [ ] G2-03 — Quẻ 17–24: Trạch Lôi Tùy, Sơn Phong Cổ, Địa Trạch Lâm, Phong Địa Quan, Hỏa Lôi Phệ Hạp, Sơn Hỏa Bí, Sơn Địa Bác, Địa Lôi Phục.
+- [ ] G2-04 — Quẻ 25–32: Thiên Lôi Vô Vọng, Sơn Thiên Đại Súc, Sơn Lôi Di, Trạch Phong Đại Quá, Thuần Khảm, Thuần Ly, Trạch Sơn Hàm, Lôi Phong Hằng.
+- [ ] G2-05 — Quẻ 33–40: Thiên Sơn Độn, Lôi Thiên Đại Tráng, Hỏa Địa Tấn, Địa Hỏa Minh Di, Phong Hỏa Gia Nhân, Hỏa Trạch Khuê, Thủy Sơn Kiển, Lôi Thủy Giải.
+- [ ] G2-06 — Quẻ 41–48: Sơn Trạch Tổn, Phong Lôi Ích, Trạch Thiên Quải, Thiên Phong Cấu, Trạch Địa Tụy, Địa Phong Thăng, Trạch Thủy Khốn, Thủy Phong Tỉnh.
+- [ ] G2-07 — Quẻ 49–56: Trạch Hỏa Cách, Hỏa Phong Đỉnh, Thuần Chấn, Thuần Cấn, Phong Sơn Tiệm, Lôi Trạch Quy Muội, Lôi Hỏa Phong, Hỏa Sơn Lữ.
+- [ ] G2-08 — Quẻ 57–64: Thuần Tốn, Thuần Đoài, Phong Thủy Hoán, Thủy Trạch Tiết, Phong Trạch Trung Phu, Lôi Sơn Tiểu Quá, Thủy Hỏa Ký Tế, Hỏa Thủy Vị Tế.
+- [ ] G2-09 — Hợp nhất 8 batch; kiểm đếm đủ 64 quẻ/384 hào, không trùng ID, đúng thứ tự hào từ dưới lên; rà âm Hán-Việt và nhất quán thuật ngữ.
+- [ ] G2-10 — Kiểm định học thuật độc lập: đối chiếu văn bản, dị bản, quyền sử dụng, phân biệt lời kinh/văn truyện/chú giải/diễn giải; chặn nội dung không đủ căn cứ.
+
+## Giai đoạn 3 — Bộ luận giải mẫu hoàn chỉnh cho 7 bộ môn
+Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương pháp/phiên bản, bước tính có thể tái lập, luận giải hoàn chỉnh, giới hạn, kế hoạch thực hành an toàn, quyền nội dung và QA; không biến truyền thống thành khoa học thực nghiệm.
+- [ ] G3-01 — Phật Số Học: luận giải mẫu cá nhân hóa, tách pháp số/biểu tượng/trục tự quán; không suy nghiệp, căn cơ hay số phận như sự thật.
+- [ ] G3-02 — Tử Vi: mẫu đủ dữ liệu đầu vào, lịch pháp, an sao, cung/sao/tứ hóa theo trường phái đã nêu, trace phép tính và giới hạn.
+- [ ] G3-03 — Bát Tự: mẫu đủ năm-tháng-ngày-giờ, múi giờ, tiết khí, lịch pháp, giao tiết và quy tắc trường phái; test vector tái lập.
+- [ ] G3-04 — Kinh Dịch: mẫu gieo/lập quẻ, quẻ chủ/quẻ biến/hào động, văn bản đã hiệu khám, diễn giải truyền thống và phản tư hiện đại tách lớp.
+- [ ] G3-05 — Phong Thủy: mẫu khảo sát giả lập có hướng/đo đạc/mặt bằng, nêu trường phái, điều kiện môi trường và giới hạn; không khẳng định nhân quả thiếu bằng chứng.
+- [ ] G3-06 — Thần Số Học: mẫu Pythagoras và Chaldean tách riêng, công thức quy đổi/giảm số, kiểm tra đầu vào và giới hạn diễn giải.
+- [ ] G3-07 — Sinh Trắc Vân Tay: mẫu giáo dục về nhận dạng/xác thực và quyền riêng tư; không suy IQ, tính cách, học lực, nghề nghiệp, bệnh lý hoặc số phận từ vân tay.
+- [ ] G3-08 — QA liên bộ môn: kiểm tra định dạng, nguồn nội bộ, bản quyền, dữ liệu giả lập, disclaimers và tách bạch các hệ.
+
+## Giai đoạn 4 — Liên kết, hiệu năng và bảo mật
+- [ ] G4-01 — Kiểm kê route/link nội bộ, deep-link, CTA, sitemap, manifest và service-worker; phát hiện 404, vòng lặp, link mồ côi; không thêm outbound links chưa duyệt.
+- [ ] G4-02 — Đo hiệu năng desktop/mobile: kích thước HTML/CSS/JS/ảnh, số request, cache, tải lần đầu/lần sau; tối ưu có đo trước/sau, không đổi UI/tính năng.
+- [ ] G4-03 — Rà soát bảo mật: XSS/DOM injection, CSP/headers, dependency, secrets, dữ liệu cá nhân/sinh trắc, quyền truy cập, build artifact và public allowlist; chỉ báo cáo, không tự đổi secrets/quyền/dịch vụ.
+- [ ] G4-04 — Kiểm thử hồi quy toàn bộ chức năng và 7 chuyên khảo trên desktop/mobile; kiểm tra accessibility, privacy, performance, nội dung và quyền.
+- [ ] G4-05 — Lập hồ sơ nghiệm thu cuối: DONE/PARTIAL/BLOCKED/NOT VERIFIED, commit/PR, CI theo đúng SHA, browser QA, artifact và giới hạn còn lại. Không merge/deploy nếu chưa có phê duyệt riêng.
+
+## Nhật ký ca
+- 17/12/2026 — Ca 1: AGENTS.md khóa UI (commit `2d8d28472f4dc2e4fd4c59bd23746e2f22aa24c1`); validator regression assertions (commit `65e2e234682c186b0fc5f77f2fd9778bdd8a14da`); TASKS.md tạo (commit `c8f2365710f26ad1086dea713ad3b99e6d970cb1`), nhật ký (commit `3b20e57559785a640c4c42612522c66788140307`). Static source checks trên source hiện tại đạt 20/20. Build Public #1178 và Mobile Browser QA #582 thất bại cả sau rerun trước khi có bất kỳ step nào; G1-02 BLOCKED/NOT VERIFIED do runner allocation, không kết luận lỗi source.
+
+- 17/12/2026 — Ca 1 (bổ sung): tạo bản thảo phản tư hiện đại cho Quẻ 01–08 tại `docs/zhouyi/batch-01-08-reflection-vi.md` (8 tên quẻ, tượng quẻ, 48 câu hỏi phản tư). **A01 vẫn [ ]** vì artifact chưa đáp ứng chuẩn hiệu khám đầy đủ Hán văn/âm Hán-Việt cho Quái từ, Thoán truyện, Đại Tượng, 384 Hào từ và Tiểu Tượng; cần đối chiếu ấn bản và quyền trước khi nghiệm thu.
+
+- GitHub commits của Ca 1: `861b621bad09adb0aeca3c212b3af177f1d4eecd` (TASKS ledger) và `a7eff8393ae28788de5a48f77f6e35338845ebeb` (bản thảo Quẻ 01–08; hiện là HEAD PR #74).
+- Build/validator local: NOT RUN — môi trường thực thi hiện tại không có checkout repo/private credentials để chạy npm/node scripts; GitHub Actions logs cho hai job cũ trả BlobNotFound. Không đánh dấu build sạch.
+
+
+## Giai đoạn 5 — Chuyển tính năng thương mại từ PR #76 vào PR #74
+- [x] G5-01 — Chuyển ma trận Phật Số Học: 9 số lõi, 9 năm cá nhân, 5 lăng kính và 81 cặp tương tác; nhúng dữ liệu vào All-in-One và lưu bản dữ liệu riêng trong `data/matrix/phat-so-hoc.json`. **Artifact:** `tools/minh-triet-all-in-one-offline.html`, `data/matrix/phat-so-hoc.json`. **Kiểm đếm:** 9 × 9 × 5 = 405 góc đối chiếu; 81 cặp nền.
+- [x] G5-02 — Bảng giá B2B Tier 1 3.000.000đ trọn đời; Tier 2 12–15 triệu đồng/năm; Tier 3 White-label 20.000.000đ trọn đời; có trường nhập tên thương hiệu và số liên hệ riêng in trên đầu phiếu. **Artifact:** homepage và All-in-One MTPD3.
+- [x] G5-03 — Đưa ba thị trường ứng dụng lên homepage: Quản trị & Nhân sự; Nghi lễ & Gia phả số; Cố vấn Văn hóa & Tâm thức Song ngữ.
+- [x] G5-04 — Thêm công cụ cấp License MTPD3 nội bộ, kiểm tra cặp khóa trước khi ký. **Artifact:** `tools/key-generator-private.html`; không có Private Key thực trong tệp/repository.
+
+## Giai đoạn 6 — Khung Luận Giải Đồng Hành & Giải Tỏa Stress 5 Trục
+- [x] G6-01 — Áp dụng khung 5 trục cho đủ 7 chuyên khảo; mỗi bộ môn có giới hạn diễn giải riêng, không biến huyền học thành chẩn đoán.
+- [x] G6-02 — Bổ sung trường `stressCompanion` cho 64 quẻ Kinh Dịch; kiểm đếm 64 ID, 64 pattern duy nhất và 384 lineAtoms (6 hào/quẻ). **Artifact:** `data/matrix/kinh-dich-64.json`.
+- [x] G6-03 — Thêm khung 5 trục vào hàm xuất báo cáo All-in-One; áp dụng cho báo cáo Thần Số Học, Phật Số Học và Kinh Dịch.
+
+## Giai đoạn 7 — Hiếu Đạo & Nghi Lễ Tang Chế Văn Minh (Chuẩn Hải Phòng)
+- [x] G7-01 — Tạo chuyên trang, thẻ Bento, desktop/mobile navigation, build route, sitemap và PWA cache.
+- [x] G7-02 — Thêm tab/modal All-in-One với checklist 24 giờ đầu, lưu trạng thái cục bộ và Trợ lý An Tâm Tang Quyến.
+- [x] G7-03 — Thêm mẫu Xưởng Soạn Sớ PDF: tuần thất 49 ngày, bách nhật 100 ngày và giỗ đầu; có trường người đã khuất, quan hệ và ngày mất.
+- [x] G7-04 — Đối chiếu pháp lý: QĐ 37/2023/QĐ-UBND đã bãi bỏ khoản 1 Điều 6 và khoản 3 Điều 8 QĐ 2822/2015/QĐ-UBND; không dùng mốc 24 giờ cũ làm quy tắc chung. Mốc quàn hiện hành dẫn TT 21/2021/TT-BYT; 10 vòng hoa, giờ nhạc 06:00–22:00 và không rắc vàng mã/tiền được ghi theo các khoản không nằm trong danh mục bãi bỏ. **Artifact nội bộ:** `research-private/2026-12-17-funeral-support-sources.md`.
+- [x] G7-05 — Danh bạ tham khảo ghi chú rõ cần gọi xác nhận; địa chỉ Viện Y học Hải quân và thông tin Công ty Cổ phần Phục vụ Mai táng Hải Phòng được đối chiếu nguồn công khai; tên Công ty TNHH MTV được ghi như tên gọi trong một số danh bạ cũ, không khẳng định là pháp nhân hiện hành.
+
+## Giai đoạn 8 — Build, kiểm định và phát hành
+- [x] G8-01 — Cập nhật public builder, exact allowlist, sitemap, service-worker cache và validator cho route tang lễ, 5 modal, ma trận, 5 trục và mẫu tuần tiết.
+- [ ] G8-02 — Chạy build + validator trên đúng HEAD; chưa có runner/local checkout được xác nhận. **NOT VERIFIED** — không đánh dấu DONE.
+- [ ] G8-03 — Browser QA desktop/mobile: modal, tab, checklist, PDF, branding, menu vuốt ngang, route và responsive. **NOT VERIFIED**.
+- [ ] G8-04 — Chờ GitHub Actions có runner và các required checks xanh; không merge/deploy khi chưa có bằng chứng.
+
+## Giai đoạn 9 — Private Key và cặp khóa ECDSA
+- [x] G9-01 — Xác nhận Public Key nhúng trong All-in-One khớp Public Key mặc định trong công cụ cấp mã MTPD3; thêm tương thích MTPD2 để không làm hỏng giấy phép cũ.
+- [x] G9-02 — Tạo cặp ECDSA P-256 mới theo phê duyệt Founder 17/12/2026; xuất Private Key PKCS#8 PEM trực tiếp trong báo cáo riêng tư của cuộc trò chuyện, không lưu PEM lên GitHub, Notion hoặc TASKS.md. **Bảo mật:** chủ sở hữu cần sao lưu PEM ngoại tuyến; không đưa PEM vào repo.
+- [x] G9-03 — Đã xoay Public Key mới trong All-in-One và cả hai vị trí cấu hình của công cụ cấp License; tạo mã thử MTPD3 nội bộ, xác minh chữ ký bằng Python cryptography và WebCrypto (Node) đều TRUE. Không phát hành mã cho khách. Khóa cũ bị thay thế; chưa có license khách hàng theo xác nhận Founder.
+
+## Giai đoạn 10 — Thu gọn Pull Request
+- [x] G10-01 — Đóng PR #73, #75, #76 sau khi chuyển các tính năng Founder yêu cầu sang PR #74. Cả ba PR đã ở trạng thái CLOSED, không merge vào nhánh release.
+
+## Nhật ký ca — 17/12/2026 (bổ sung PR #74)
+- Chuyển ma trận, B2B MTPD3, White-label, ba thị trường, 5 trục, 64 quẻ, phân khu tang lễ, checklist và mẫu tuần tiết lên nhánh PR #74; các commit liên quan gần nhất: `3be84d1`, `a7f1e07`, `e06efde`, `ed91175`, `6c2a122`, `1288166`, `c128e8f`, `9518c54`, `d643ecc`, `0f8dc25`, `3e84313`, `8ef463b`, `76da125`, `cb4681d`, `f14850c`, `abe54b1`, `1042ee6`, `7395122`, `dccde14`, `e85ddd7`, `2a84504`, `bf4a337`, `830e015`, `582a3c6`, `b5beba0`.
+- Kiểm đếm dữ liệu qua nội dung GitHub: 9 số lõi, 9 năm cá nhân, 5 lăng kính, 81 tương tác; 64 quẻ, 64 pattern duy nhất và 64 mục stressCompanion; All-in-One có 5 dialog / 5 nút đóng.
+- Public build thật, validator thực thi và browser QA vẫn NOT VERIFIED cho đến khi runner thực thi thành công.
+
+- 17/12/2026 — Thu gọn luồng PR: #73, #75, #76 đã đóng theo chỉ thị Founder; cả ba đều chưa merge. PR #74 là luồng duy nhất tiếp tục xử lý. Build và Mobile Browser QA rerun vẫn có job rỗng (0 steps), nên G8-02/G8-03/G8-04 vẫn [ ] / NOT VERIFIED.
+
+- 17/12/2026 — Ca tích hợp cuối: HEAD `9dbe45fc60e34b4c91098fa034bfeb6b5d09d119`. Kiểm tra cú pháp inline JS/JSON và module scripts: không có lỗi; 7/7 chuyên khảo có khung 5 trục; All-in-One 5 dialog/5 close, 81 cặp Phật Số Học, 64 quẻ có dữ liệu stressCompanion; builder/validator có route tang lễ. CI chưa có status/run trên HEAD này; hai run cũ ở HEAD trước vẫn 0 steps. G8-02/03/04 giữ NOT VERIFIED.
+- 17/12/2026 — Validator được bổ sung kiểm đếm đủ 384 lineAtoms cho 64 quẻ; commit `64fc52b`. Build/validator thật và browser QA vẫn NOT VERIFIED.
+- 17/12/2026 — Bổ sung đối chiếu tên gọi Công ty TNHH MTV (danh bạ cũ) và tên Công ty Cổ phần hiện công bố; validator kiểm tra cả hai tên. Commit: `f44ab82`.
+
+- 17/12/2026 — Hoàn tất xoay cặp khóa ECDSA P-256 theo phê duyệt Founder. Public Key mới đã cập nhật vào `tools/minh-triet-all-in-one-offline.html` và `tools/key-generator-private.html`; chữ ký MTPD3 test đã qua xác minh Python và WebCrypto. Private PEM chỉ hiển thị trong báo cáo cuộc trò chuyện, tuyệt đối không commit.
+
+
+## Livestream 50-50 — Founder directive 17/12/2026
+- [x] G11-01 — Thêm nút Phòng Live 50-50 trên sticky nav homepage và thanh module All-in-One; tạo sân khấu trình chiếu với khung dọc 9:16/ngang 16:9, vùng dự phòng bình luận điều chỉnh được, ba thẻ chiêm nghiệm và Auto-Slide 60 giây có đếm ngược/tạm dừng.
+- [x] G11-02 — Thêm Trợ Lý Dẫn Sóng trong All-in-One: nhập tên/ngày sinh tùy chọn hoặc chọn quẻ; hiển thị 5 trục từ dữ liệu quẻ hiện có, kèm câu mở lời và câu hỏi gợi mở riêng cho người dẫn. Dữ liệu chỉ xử lý trong trang, không lưu/gửi máy chủ; ngày sinh chỉ là nhãn, không suy luận tính cách/vận mệnh.
+- [x] G11-03 — Thêm liên kết Phiếu tiếp nhận, Xưởng Soạn Sớ PDF và Zalo trong phòng Live; không tự gửi tin nhắn hoặc tự cấp PDF.
+- **Artifact:** `public-site/approved-home.html`, `tools/minh-triet-all-in-one-offline.html`.
+- **Kiểm tra source:** read-back xác nhận đầy đủ ID/nút, ba thẻ, timer 60 giây, 2 tỷ lệ khung hình, vùng bình luận, liên kết intake/Xưởng/Zalo và 5 trục dữ liệu. Browser QA/build trên GitHub Actions: NOT VERIFIED; hai workflow gần nhất kết thúc FAILURE, chưa có bằng chứng QA tương tác thật.
+
+
+## 2026-12-17 — Founder final corrections before PR #74 merge
+- Contact/Zalo canonical number: `0988559920` (display format `0988 559 920`). Replaced the erroneous extra-digit contact value in homepage, All-in-One/Livestream links, Xưởng Soạn Sớ, seven public research pages, and payment example config.
+- Rotated license signing key to ECDSA P-256 / SHA-256. New SPKI Public Key is pinned in All-in-One, offline license issuer, and private key-pair verification utility. Private Key PEM was delivered only in the founder's chat response; it is not committed to the repository.
+- Offline license issuer now verifies that the loaded Private Key matches the pinned Public Key before enabling issuance.
+- Key rotation consequence: licenses signed by the previous key will no longer verify in the updated app; issue future licenses only with the new Private Key. Keep the PEM offline and backed up securely.
+- Verification required after this commit: reread all changed files, scan for the obsolete phone/public key, validate ECDSA keypair and issuer/app key parity, then rerun Build and Mobile Browser QA. No merge/deploy performed.
