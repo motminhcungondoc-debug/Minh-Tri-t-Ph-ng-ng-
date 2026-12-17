@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'public-site/**'
+      - 'tools/**'
       - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'
       - 'src/**'
