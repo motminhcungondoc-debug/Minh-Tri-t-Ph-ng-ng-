@@ -83,7 +83,7 @@ for (const file of files) {
     assert.doesNotMatch(publicText, term, 'Internal content/source material detected in ' + file + ': ' + term);
   }
   assert.doesNotMatch(publicText, /09885599920/u, 'Obsolete Zalo number detected in ' + file);
-  const urls = content.match(/https?:\/\/[^\s"'<>\x60]+/giu) || [];
+  const urls = publicText.match(/https?:\/\/[^\s"'<>\x60]+/giu) || [];
   for (const url of urls) {
     assert.ok(allowedPublicUrl(url), 'Unapproved external URL in ' + file + ': ' + url);
   }
