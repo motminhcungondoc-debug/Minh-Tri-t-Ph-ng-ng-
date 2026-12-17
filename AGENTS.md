@@ -85,3 +85,12 @@ Mọi báo cáo tiến độ, bàn giao nội dung hoặc thông báo tạo/cậ
   - /bien-khao/sinh-trac-van-tay-dan-nhap.html
 Các đường dẫn trang bài chỉ được gọi là LIVE khi đã xác minh trên domain production; nếu chưa, ghi rõ là đường dẫn dự kiến sau deploy.
 Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai. Không bao giờ commit Private Key hoặc secret.
+
+## 10. Bất biến kiến trúc giao diện App — Founder directive 17/12/2026
+- Không tự ý thay đổi cấu trúc layout, bảng màu, hệ thống điều hướng, thứ tự ưu tiên hoặc mô hình tương tác hiện có khi thêm nội dung hay sửa lỗi.
+- Không xóa, ẩn, vô hiệu hóa hoặc đẩy xuống cuối trang bất kỳ lối vào/nút tính năng hiện có: Phiếu tiếp nhận, Gieo quẻ, Xưởng Soạn Sớ, bảy bài biên khảo và Bảng giá. Các lối vào phải tiếp cận được ngay ở khu vực đầu trang hoặc thanh điều hướng cố định.
+- Mọi nâng cấp giao diện phải bảo toàn 100% tính năng, route, nội dung đã duyệt, quyền truy cập và hành vi hiện có; chỉ cải thiện thẩm mỹ, khả năng đọc, responsive và khả năng thao tác theo chuẩn Modern App UI.
+- Desktop: điều hướng chính dạng sticky header; Mobile: điều hướng cố định ở cạnh dưới, chừa safe-area và không che nội dung/điều khiển.
+- Ưu tiên dashboard/Bento cards, nhóm chức năng rõ ràng, thao tác một chạm; trang chủ không biến thành bài viết dài. Giữ nguyên bảng màu thương hiệu hiện hành trừ khi Founder duyệt thay đổi.
+- Trước và sau mọi thay đổi UI, đối chiếu danh sách route/nút trước đó; kiểm tra liên kết, trạng thái focus, bàn phím, responsive và vùng chạm. Không báo cáo “giữ nguyên 100%” nếu chưa kiểm thử.
+- Không dùng CSS ẩn chức năng cũ để đạt điểm QA; không chuyển các chức năng chính sang cuối trang hoặc chỉ truy cập qua footer.
