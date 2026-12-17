@@ -13,7 +13,7 @@
 - Đặt khuôn mặt người dẫn trong vùng trung tâm phía trên; không để tiêu đề hoặc chữ quan trọng sát mép.
 - Ba thẻ chiêm nghiệm hiển thị lần lượt, không chồng lên khu vực bình luận hoặc nút nền tảng.
 - Trợ lý Dẫn Sóng chỉ hỗ trợ nhắc mốc, chọn câu hỏi và tổng hợp bình luận; không tự kết luận thay người dẫn.
-- Zalo hiển thị rõ ở phần CTA cuối và trong lời nhắc ngắn: **0988 559 9920**.
+- Zalo hiển thị rõ ở phần CTA cuối và trong lời nhắc ngắn: **0988559920**.
 - Không hiển thị ngày sinh, tên đầy đủ, số điện thoại hay câu chuyện riêng của người xem khi chưa có sự đồng ý.
 
 ### Ba thẻ chiêm nghiệm và thời điểm chuyển
@@ -171,7 +171,7 @@ Không cần trả lời cả năm. Chọn một trục đang gây áp lực l�
 
 **13:00–14:10 | CTA — bản đọc khởi điểm 0đ hoặc gói trải nghiệm 199.000đ**
 
-“Nếu quý vị muốn có một bản đọc khởi điểm để tự xem lại các câu hỏi và định vị ban đầu, có thể nhắn Zalo **0988 559 9920** với nội dung: **KHỞI ĐIỂM 0Đ**.
+“Nếu quý vị muốn có một bản đọc khởi điểm để tự xem lại các câu hỏi và định vị ban đầu, có thể nhắn Zalo **0988559920** với nội dung: **KHỞI ĐIỂM 0Đ**.
 
 Nếu muốn tìm hiểu sâu hơn theo phạm vi gói trải nghiệm, quý vị nhắn **TRẢI NGHIỆM 199K**. Mức phí gói trải nghiệm là **199.000 đồng**. Trước khi xác nhận, chúng tôi sẽ trao đổi rõ phạm vi, nội dung bàn giao và điều kiện thực hiện; không có cam kết dự đoán tương lai hoặc bảo đảm kết quả.
 
