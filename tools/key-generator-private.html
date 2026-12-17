@@ -27,9 +27,9 @@
 const $=id=>document.getElementById(id);
 let signingKey=null,lastToken="",lastPayload=null,pairVerified=false;
 const APP_PUBLIC_KEY_B64="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgpqdUTC5z8BRCzwtEzW6CW5omVmFNhplIxpKjDvz7juXOobk3I481KG72aQE3Riifo8UoT3e1BeFhJZkqJdGtA==";
-const b64u=bytes=>{let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s).replace(/=/g,"").replace(/\\+/g,"-").replace(/\\//g,"_")};
-const fromPem=pem=>{const b64=pem.replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\\s/g,"");const raw=atob(b64);return Uint8Array.from(raw,c=>c.charCodeAt(0))};
-const validDate=s=>/^\\d{4}-\\d{2}-\\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+const b64u=bytes=>{let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_")};
+const fromPem=pem=>{const b64=pem.replace(/-----BEGIN PRIVATE KEY-----|-----END PRIVATE KEY-----|\s/g,"");const raw=atob(b64);return Uint8Array.from(raw,c=>c.charCodeAt(0))};
+const validDate=s=>/^\d{4}-\\d{2}-\\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
 const tiers={
  RETAIL:{label:"Thực hành lẻ",validity:"lifetime",priceVnd:3000000,features:["seven_disciplines_reference","personal_reflection","pdf_export"]},
  EXPERT_ANNUAL:{label:"Chuyên gia nghiên cứu",validity:"annual",features:["unlimited_pdf_export","licensed_research_library_access"]},
