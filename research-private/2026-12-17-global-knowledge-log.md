@@ -58,3 +58,9 @@ Editorial lead: Viễn Phương / Hiệu Hàn Viễn
 - TCVN 14190-2:2024, “An toàn thông tin – Tiêu chí và phương pháp đánh giá an toàn hệ thống sinh trắc học – Phần 2: Hiệu suất nhận dạng sinh trắc học.” Official standards catalogue record: https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+14190-2%3A2024
   - Status in catalogue: active; equivalent to ISO/IEC 19989-2:2020.
   - Scope: biometric recognition performance evaluation; it does not support personality or intelligence inference.
+
+## Existing public essay — additional internal reference
+- Zeng, Jingchao & Fraikin, Nathan (2025). “Synchronicity in Post-Jungian Astrology: A Cosmological Quest.” Journal of Analytical Psychology, 70(5), 808–824. DOI: 10.1111/1468-5922.70016.
+  - Type: peer-reviewed academic article.
+  - Use: context for historical/interpretive discussion of synchronicity and astrology; does not establish predictive validity of astrology or the I Ching.
+  - Keep bibliographic details private; public article uses a non-identifying paraphrase and contains no citation marker.
