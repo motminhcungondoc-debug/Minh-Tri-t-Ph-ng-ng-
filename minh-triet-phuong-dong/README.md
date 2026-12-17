@@ -14,7 +14,7 @@ Bản khung giao diện thử nghiệm, ưu tiên nhẹ và responsive.
 - Khoa nghi phân tầng phổ thông/chuyên sâu/đại đàn.
 - Giá 1.990.000đ trọn đời cho danh mục phổ thông.
 - Trang xem trước và giao diện khóa nội dung.
-- Khung dịch vụ, số Zalo 0988 559 9920 và liên kết Zalo.
+- Khung dịch vụ, số Zalo 0988559920 và liên kết Zalo.
 - Khu vực QR thanh toán đang để placeholder.
 - Manifest và service worker cơ bản.
 
