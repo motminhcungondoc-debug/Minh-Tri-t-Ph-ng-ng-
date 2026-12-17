@@ -1,0 +1,9 @@
+{
+  "name": "Minh Triết Phương Đông",
+  "short_name": "Minh Triết",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#203b30",
+  "lang": "vi"
+}

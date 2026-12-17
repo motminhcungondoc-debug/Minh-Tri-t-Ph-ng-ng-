@@ -228,12 +228,9 @@ for (const id of ['pt-thien','pt-dia','pt-thuy','pt-nhac','pt-congvan','so-sotha
 }
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
-assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
+assert.match(funeral, /không rắc vàng mã, tiền âm phủ/iu);
 assert.ok(funeral.includes('Công ty TNHH MTV Phục vụ Mai táng Hải Phòng') && funeral.includes('Công ty Cổ phần Phục vụ Mai táng Hải Phòng'));
 assert.doesNotMatch(funeral, /nêu trường hợp người chết do dịch bệnh không để quá 24 giờ/u);
-assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
-assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
-assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
 assert.ok(so.includes('Minh Triết Phương Đông'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));

@@ -121,3 +121,6 @@ self.addEventListener('fetch', event => {
 console.log('PASS: allowlisted public output; All-in-One stripped to public fields (64 hexagrams / 384 lines).');
 console.log('PASS: content-hash service-worker cache; navigation network-first with offline fallback.');
 console.log('Quarantined from dist-public: app workspaces, preview-site, research, livestream, design-review, progress pages, raw catalogues and research datasets.');
+
+// Fail the deploy before publishing if the root document or public allowlist/privacy checks fail.
+await import('./validate-public-site.mjs');

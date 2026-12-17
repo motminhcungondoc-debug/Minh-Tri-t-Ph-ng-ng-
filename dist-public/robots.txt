@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml
