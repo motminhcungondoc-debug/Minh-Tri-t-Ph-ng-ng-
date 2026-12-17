@@ -42,7 +42,7 @@ const questions=[
 {key:"birth",title:"Có cần cung cấp ngày giờ sinh không?",type:"birth",hint:"Chỉ nhập nếu bạn chọn hệ Mệnh Lý và muốn đối chiếu dữ liệu sinh. Có thể bỏ qua."},
 {key:"tier",title:"Bạn muốn chọn mức dịch vụ nào?",type:"tier"}
 ];
-let step=0,answers={};const screen=document.getElementById("screen"),next=document.getElementById("next"),back=document.getElementById("back"),bar=document.getElementById("bar");
+let step=0,answers={},requestCode="";const screen=document.getElementById("screen"),next=document.getElementById("next"),back=document.getElementById("back"),bar=document.getElementById("bar");
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function draw(){
  const q=questions[step];bar.style.width=((step+1)/questions.length*100)+"%";back.disabled=step===0;next.textContent=step===questions.length-1?"Xem lại đơn":"Tiếp tục";
@@ -59,10 +59,16 @@ function draw(){
 function valid(q){if(q.type==="choice"||q.type==="tier")return !!answers[q.key];if(q.type==="text")return q.key==="name"||!!String(answers[q.key]||"").trim();return true;}
 function move(n){const q=questions[step];if(q.type==="birth"&&answers.division!=="menh"){step++;if(step>=questions.length)review();else draw();return;}step=Math.max(0,Math.min(questions.length-1,step+n));draw();}
 function review(){
+ if(!requestCode){
+  const now=new Date(),date=[now.getFullYear(),String(now.getMonth()+1).padStart(2,"0"),String(now.getDate()).padStart(2,"0")].join("");
+  const bytes=new Uint8Array(4);crypto.getRandomValues(bytes);
+  const suffix=Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("").toUpperCase();
+  requestCode="MTPD-"+date+"-"+suffix;
+ }
  const tier=tiers.find(t=>t.id===answers.tier)||tiers[0];
  const division={menh:"Mệnh Lý & Phật Số Học",dich:"Kinh Dịch & Biến Dịch Học",quanam:"Quẻ Quan Âm"}[answers.division]||"";
  const state={calm:"Tương đối bình ổn",worry:"Lo lắng, áp lực",stuck:"Bế tắc",uncertain:"Phân vân",change:"Muốn thay đổi",other:"Khác"}[answers.state]||"";
- const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
+ const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","MÃ YÊU CẦU: "+requestCode,"Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
  screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự gửi yêu cầu này qua Zalo. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép đơn & mở Zalo</button><a class="btn alt" href="/xuong-so/">Đặt dịch vụ soạn Sớ PDF</a></div>';
  document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}window.location.href="https://zalo.me/0988559920";};
  document.getElementById("consent").onchange=e=>document.getElementById("send").disabled=!e.target.checked;
