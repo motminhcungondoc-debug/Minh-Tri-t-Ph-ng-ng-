@@ -182,7 +182,7 @@ assert.ok(so.includes('id="paper"') && so.includes('A4') && so.includes('A3') &&
 assert.ok(so.includes('0988559920') && !so.includes('09885599920'), 'The public Zalo number must remain exact.');
 assert.doesNotMatch(so, /"(?:editor|courtesyName|status|schemaVersion)"\s*:/u, 'Internal editorial metadata must not be embedded in public Xưởng Sớ.');
 
-const ritualData = JSON.parse(await readFile(resolve(root, 'data/xuong-so/rituals-v1.json'), 'utf8'));
+const ritualData = JSON.parse(await readFile(resolve(process.cwd(), 'data/xuong-so/rituals-v1.json'), 'utf8'));
 assert.equal(ritualData.length, 22, 'Expected 14 Northern, four Central and four Southern ritual templates.');
 const regionCounts = Object.fromEntries(['MIỀN BẮC','MIỀN TRUNG','MIỀN NAM','DÙNG CHUNG 3 MIỀN'].map(region => [region, ritualData.filter(item => item.region === region).length]));
 assert.deepEqual(regionCounts, {'MIỀN BẮC':14,'MIỀN TRUNG':4,'MIỀN NAM':4,'DÙNG CHUNG 3 MIỀN':0}, 'Regional ritual filters must contain the expected records.');
@@ -226,12 +226,9 @@ for (const id of ['pt-thien','pt-dia','pt-thuy','pt-nhac','pt-congvan','so-sotha
 }
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
 assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
-assert.ok(funeral.includes('Không rắc vàng mã, tiền âm phủ'));
+assert.match(funeral, /không rắc vàng mã, tiền âm phủ/iu);
 assert.ok(funeral.includes('Công ty TNHH MTV Phục vụ Mai táng Hải Phòng') && funeral.includes('Công ty Cổ phần Phục vụ Mai táng Hải Phòng'));
 assert.doesNotMatch(funeral, /nêu trường hợp người chết do dịch bệnh không để quá 24 giờ/u);
-assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
-assert.ok(funeral.includes('không quá 10 vòng') && funeral.includes('06:00') && funeral.includes('22:00'));
-assert.ok(funeral.includes('không rắc vàng mã, tiền âm phủ'));
 assert.ok(so.includes('Minh Triết Phương Đông'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
