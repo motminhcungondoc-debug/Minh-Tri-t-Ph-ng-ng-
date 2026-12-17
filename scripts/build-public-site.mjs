@@ -17,6 +17,7 @@ const pages = [
   ['public-site/approved-pricing.html', 'bang-gia.html'],
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
   ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
+  ['public-site/hieu-dao-tang-le/index.html', 'hieu-dao-tang-le/index.html'],
   ['tools/minh-triet-all-in-one-offline.html', 'all-in-one-offline.html'],
   ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],
   ['public-site/bien-khao/bat-tu-tu-tru-dan-nhap.html', 'bien-khao/bat-tu-tu-tru-dan-nhap.html'],
@@ -35,7 +36,7 @@ const pages = [
 for (const [source, target] of pages) await copy(source, target);
 
 const urls = [
-  '/', '/all-in-one-offline.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/',
+  '/', '/all-in-one-offline.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/hieu-dao-tang-le/',
   ...pages.slice(5).map(([, target]) => '/' + target)
 ];
 await writeFile(resolve(out, 'robots.txt'),
@@ -51,7 +52,7 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   theme_color: '#203b30', lang: 'vi'
 }, null, 2) + '\n', 'utf8');
 const core = ['/', '/index.html', '/all-in-one-offline.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', ...urls.slice(5), '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
-await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v2';
+await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v3';
 const CORE = ${JSON.stringify(core)};
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE); await cache.addAll(CORE); await self.skipWaiting();
