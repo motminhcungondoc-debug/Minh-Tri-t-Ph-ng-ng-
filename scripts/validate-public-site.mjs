@@ -129,7 +129,8 @@ assert.match(tool, /Phiếu Thấu Hiểu/u);
 assert.doesNotMatch(tool, /-----BEGIN (?:EC )?PRIVATE KEY-----/u);
 const notice = await readFile(resolve(root, 'data/zhouyi/NOTICE.md'), 'utf8');
 assert.match(notice, /MIT License/u);
-assert.match(notice, /Copyright \\(c\\) 2026 guan/u);
+assert.ok(notice.includes('Copyright (c) 2026 guan'));
+const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 
 assert.match(pricing, /199\.000đ/u);
 const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
