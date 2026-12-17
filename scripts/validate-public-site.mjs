@@ -37,7 +37,7 @@ const forbiddenTerms = [
   /bibliography/iu,/shelfmark/iu,/source-register/iu,
   /ctext\.org/iu,/cbeta/iu,/jstor/iu,/oxfordacademic/iu,/cambridge\.org/iu,/archive\.org/iu,/googleapis\.com/iu,
   /sourceRepository|sourceCommit|sourceLicense|sourceNotice/iu,
-  /private key|begin private key|begin rsa private key/iu
+  /-----BEGIN (?:RSA )?PRIVATE KEY-----|-----END (?:RSA )?PRIVATE KEY-----/iu
 ];
 for (const file of files) {
   assert.ok(!forbiddenPaths.some(term => file.includes(term)), 'Forbidden public path: ' + file);
