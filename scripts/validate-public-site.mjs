@@ -60,10 +60,10 @@ for (const file of files) {
     'Unapproved external URL detected in ' + file);
 }
 const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8');
-assert.match(allInOne, /crypto\\.subtle\\.verify/u);
+assert.match(allInOne, /crypto\.subtle\.verify/u);
 assert.match(allInOne, /MTPD2/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
-assert.match(allInOne, /Tác giả \\/ Chủ biên Khảo cứu &amp; Học thuật/u);
+assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
 assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
