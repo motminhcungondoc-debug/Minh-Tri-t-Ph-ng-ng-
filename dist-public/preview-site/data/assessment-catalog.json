@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "status": "candidate_register_not_approved_for_scoring",
+  "measures": [
+    {
+      "id": "PSY-IPIP-B5-50-CANDIDATE",
+      "name": "IPIP Big-Five markers (50-item candidate)",
+      "construct": "Five broad personality domains",
+      "source_id": "SRC-IPIP-ORI-001",
+      "license_status": "public_domain_per_official_ipip_site",
+      "localization_status": "not_translated_or_validated_for_vietnamese",
+      "norms_status": "no_vietnamese_norms_established",
+      "scoring_status": "not_implemented",
+      "decision_status": "candidate_only",
+      "notes": "Assess original scale documentation, item keying, reliability/validity evidence and intended use before adoption."
+    },
+    {
+      "id": "PSY-IPIP-MINI-20-CANDIDATE",
+      "name": "Mini-IPIP (20-item candidate)",
+      "construct": "Brief Big Five personality domains",
+      "source_id": "SRC-IPIP-ORI-001",
+      "license_status": "public_domain_per_official_ipip_site",
+      "localization_status": "not_translated_or_validated_for_vietnamese",
+      "norms_status": "no_vietnamese_norms_established",
+      "scoring_status": "not_implemented",
+      "decision_status": "candidate_only",
+      "notes": "Short form reduces burden but may provide less precision; do not assume it is sufficient for individual-level conclusions."
+    },
+    {
+      "id": "PSY-OPEN-INTERVIEW-001",
+      "name": "Project adaptive self-reflection interview",
+      "construct": "Self-reported context: personality reflection, work, stability and family",
+      "source_id": "SRC-APA-ETHICS-2017",
+      "license_status": "project_authored",
+      "localization_status": "Vietnamese_original_draft",
+      "norms_status": "not_applicable_not_a_standardized_test",
+      "scoring_status": "no_score",
+      "decision_status": "prototype_in_use",
+      "notes": "Not a psychometric instrument and not a diagnostic interview; summarize user statements only."
+    }
+  ]
+}

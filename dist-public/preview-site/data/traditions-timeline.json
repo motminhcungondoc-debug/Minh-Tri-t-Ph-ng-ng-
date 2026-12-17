@@ -1,0 +1,93 @@
+{
+  "schema_version": "0.1.0",
+  "status": "orientation_timeline_requires_source_level_expansion",
+  "buddhism": [
+    {
+      "period": "Khoảng thế kỷ V–IV TCN",
+      "region": "Bắc Ấn Độ",
+      "event": "Sự hình thành cộng đồng Phật giáo gắn với Đức Phật lịch sử và các cộng đồng đệ tử.",
+      "certainty": "khung niên đại học thuật còn tranh luận",
+      "topic": "early-buddhism"
+    },
+    {
+      "period": "Thế kỷ III TCN",
+      "region": "Ấn Độ",
+      "event": "Phật giáo được bảo trợ mạnh dưới triều Aśoka; các truyền thống truyền bá phát triển.",
+      "certainty": "mốc lịch sử khái quát",
+      "topic": "mauryan"
+    },
+    {
+      "period": "Các thế kỷ đầu Công nguyên",
+      "region": "Ấn Độ và Trung Á",
+      "event": "Nhiều trường phái, văn bản và tuyến giao lưu Phật giáo phát triển.",
+      "certainty": "quá trình dài, không phải một sự kiện đơn nhất",
+      "topic": "schools"
+    },
+    {
+      "period": "Từ khoảng thế kỷ I–II CN trở đi",
+      "region": "Trung Hoa",
+      "event": "Các bản dịch kinh Phật sang Hán văn phát triển và tạo nền cho Phật giáo Đông Á.",
+      "certainty": "mốc khái quát; cần hồ sơ dịch giả/kinh cụ thể",
+      "topic": "sinicization"
+    },
+    {
+      "period": "Từ khoảng thế kỷ II CN trở đi",
+      "region": "Việt Nam",
+      "event": "Các tuyến giao lưu Phật giáo qua vùng Giao Châu và Đông Nam Á; thời điểm và mức độ cần phân tích theo nguồn.",
+      "certainty": "không giản lược thành một mốc du nhập duy nhất",
+      "topic": "vietnam"
+    },
+    {
+      "period": "Thế kỷ X–XV",
+      "region": "Việt Nam",
+      "event": "Phật giáo có vai trò lớn trong đời sống chính trị, văn hóa và học thuật ở nhiều triều đại.",
+      "certainty": "khái quát theo từng triều đại",
+      "topic": "dai-viet"
+    },
+    {
+      "period": "Thế kỷ XIX–XX",
+      "region": "Việt Nam",
+      "event": "Các phong trào chấn hưng, tổ chức giáo hội, giáo dục và xuất bản Phật giáo hiện đại.",
+      "certainty": "cần phân kỳ theo khu vực và tổ chức",
+      "topic": "modern"
+    }
+  ],
+  "christianity": [
+    {
+      "period": "Thế kỷ I CN",
+      "region": "Đông Địa Trung Hải",
+      "event": "Các cộng đồng Kitô giáo sơ kỳ hình thành trong bối cảnh Do Thái giáo và Đế quốc La Mã.",
+      "certainty": "khung lịch sử phổ biến",
+      "topic": "early-church"
+    },
+    {
+      "period": "Thế kỷ IV",
+      "region": "Đế quốc La Mã",
+      "event": "Kitô giáo chuyển từ vị thế bị hạn chế sang được hợp pháp hóa và có vị thế công khai lớn hơn.",
+      "certainty": "mốc pháp lý cần nêu riêng các sắc lệnh",
+      "topic": "late-antiquity"
+    },
+    {
+      "period": "1054 (quy ước lịch sử)",
+      "region": "Đông/Tây Kitô giáo",
+      "event": "Sự phân ly Đông–Tây thường được gắn với mốc 1054, nhưng là tiến trình kéo dài.",
+      "certainty": "mốc quy ước, không phải một lần chia tách đơn giản",
+      "topic": "east-west"
+    },
+    {
+      "period": "Thế kỷ XVI",
+      "region": "Tây Âu",
+      "event": "Cải cách Tin Lành và các cải cách Công giáo làm thay đổi sâu sắc lịch sử Kitô giáo.",
+      "certainty": "cần trình bày nhiều nhánh và bối cảnh",
+      "topic": "reformation"
+    },
+    {
+      "period": "Thế kỷ XVI–XVII",
+      "region": "Việt Nam",
+      "event": "Các hoạt động truyền giáo Kitô giáo tại Việt Nam phát triển trong bối cảnh giao thương và tiếp xúc quốc tế.",
+      "certainty": "cần đối chiếu nguồn Việt, châu Âu và giáo hội",
+      "topic": "vietnam"
+    }
+  ],
+  "editorial_note": "Đây là mốc định hướng, không phải giáo trình hoàn chỉnh. Mỗi mục cần trích dẫn nguồn sơ cấp/thứ cấp, tranh luận học thuật và vùng/nhánh cụ thể. Nhánh Kitô giáo/Công giáo độc lập với phần Phật giáo."
+}

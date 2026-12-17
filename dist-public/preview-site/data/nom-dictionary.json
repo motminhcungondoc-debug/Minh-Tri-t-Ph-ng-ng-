@@ -1,0 +1,107 @@
+{
+  "schema_version": "0.1.0",
+  "collection_id": "HAN-NOM-LOOKUP",
+  "title": "Bộ tra chữ Hán Nôm – dữ liệu mẫu có dẫn chứng",
+  "status": "small_verified_sample_not_exhaustive",
+  "notice": "Đây là mẫu khởi đầu, không phải toàn bộ từ điển. Không tự gán Pinyin Quan thoại cho chữ Nôm. Các mục và dẫn chứng được ghi nguồn; quyền tái phân phối dữ liệu gốc của bên thứ ba chưa được cấp.",
+  "sources": [
+    {
+      "id": "vnpf-dan-giai",
+      "name": "Tự Điển Chữ Nôm Dẫn Giải – Hội Bảo tồn Di sản chữ Nôm",
+      "url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?uiLang=vn",
+      "use": "Đối chiếu âm đọc, nghĩa và dẫn chứng chữ Nôm."
+    }
+  ],
+  "entries": [
+    {
+      "char": "𡗶",
+      "unicode": "U+215F6",
+      "readings": [
+        "trời"
+      ],
+      "meanings": [
+        "bầu không gian ở phía trên mặt đất; trời"
+      ],
+      "han_origin": "天 (thiên) – thành tố ghi nghĩa theo từ điển",
+      "attestation": "Ngọc âm, tờ 5b; Ức Trai, tờ 68b (dẫn chứng được liệt kê trong mục từ).",
+      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%B6&uiLang=vn",
+      "note": "Âm Nôm: trời. Không có Pinyin Quan thoại được gán.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
+    },
+    {
+      "char": "𠊛",
+      "unicode": "U+2029B",
+      "readings": [
+        "người"
+      ],
+      "meanings": [
+        "người; con người"
+      ],
+      "han_origin": "Mục từ giải thích có liên hệ chữ 㝵 và bộ 人; xem nguyên mục nguồn để biết các phân tích.",
+      "attestation": "Truyện Kiều, câu mở đầu, tờ 1a: “Trăm năm trong cõi người ta” (dẫn chứng trong mục từ).",
+      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%8A%9B&uiLang=en",
+      "note": "Có thể có biến thể và dị đọc theo nguồn; mẫu này chỉ ghi âm đọc được dẫn.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
+    },
+    {
+      "char": "𡗋",
+      "unicode": "U+215CB",
+      "readings": [
+        "lắm"
+      ],
+      "meanings": [
+        "nhiều; ở mức độ cao"
+      ],
+      "han_origin": "Mục từ ghi thành tố liên hệ 稟; xem nguồn để đối chiếu dị thể và nghĩa chuyển dụng.",
+      "attestation": "Truyền kỳ và Truyện Kiều có dẫn chứng trong mục từ.",
+      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A1%97%8B&uiLang=vn",
+      "note": "Mục từ nguồn còn ghi một nghĩa chuyển dụng khác; cần đọc toàn bộ mục từ khi nghiên cứu.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
+    },
+    {
+      "char": "𠓨",
+      "unicode": "U+204E8",
+      "readings": [
+        "vào"
+      ],
+      "meanings": [
+        "đi vào; vào trong"
+      ],
+      "han_origin": "Mục từ liên hệ chữ 入 (nhập); cần giữ nguyên ghi chú chuyển dụng của nguồn.",
+      "attestation": "Có dẫn chứng trong Cổ Châu, Hồng Đức và Truyện Kiều ở mục từ.",
+      "source_url": "https://www.nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A0%93%A8&uiLang=vn",
+      "note": "Không đồng nhất chữ Nôm này với mọi cách viết chữ vào trong các văn bản.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
+    },
+    {
+      "char": "𥪝",
+      "unicode": "U+25A9D",
+      "readings": [
+        "trong"
+      ],
+      "meanings": [
+        "ở phía trong; phần nội tại được bao bọc"
+      ],
+      "han_origin": "Mục từ ghi quan hệ với 龍/竜 và các cách phân tích khác; cần đối chiếu bản gốc.",
+      "attestation": "Truyện Kiều, tờ 4a: “Tình trong như đã, mặt ngoài còn e” (dẫn chứng trong mục từ).",
+      "source_url": "https://nomfoundation.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%F0%A5%AA%9D&uiLang=en",
+      "note": "Có các dạng/biến thể được liệt kê ở cuối mục từ nguồn.",
+      "script": "nom",
+      "source_ids": [
+        "vnpf-dan-giai"
+      ]
+    }
+  ]
+}

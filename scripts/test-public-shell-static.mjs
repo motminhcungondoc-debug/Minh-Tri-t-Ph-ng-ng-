@@ -28,7 +28,7 @@ assert.match(pricing, /Gói Sơ Tâm/u);
 assert.ok(pricing.includes('href="/dat-dich-vu/"'));
 assert.match(intake, /BƯỚC /u);
 assert.match(intake, /Sao chép đơn & mở Zalo/u);
-assert.match(so, /function ganzhi/u);
+assert.match(so, /solarToLunar/u);
 assert.match(so, /window\.print\(\)/u);
 assert.match(essay, /Kinh Dịch và Triết học ra quyết định/u);
 assert.equal(manifest.name, 'Minh Triết Phương Đông');

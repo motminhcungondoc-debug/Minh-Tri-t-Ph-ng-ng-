@@ -1,0 +1,465 @@
+{
+  "schema_version": "0.4.0",
+  "status": "curation_workspace_no_verified_artwork_images_yet",
+  "sample_text": {
+    "text": "天地玄黃",
+    "han_viet": "Thiên Địa Huyền Hoàng",
+    "source": "Thiên Tự Văn (千字文), văn bản cổ thuộc phạm vi public-domain; bản dịch/ghi chú do dự án biên tập.",
+    "gloss": [
+      {
+        "char": "天",
+        "han_viet": "thiên",
+        "pinyin": "tiān",
+        "gloss": "trời"
+      },
+      {
+        "char": "地",
+        "han_viet": "địa",
+        "pinyin": "dì",
+        "gloss": "đất"
+      },
+      {
+        "char": "玄",
+        "han_viet": "huyền",
+        "pinyin": "xuán",
+        "gloss": "đen sẫm; sâu xa"
+      },
+      {
+        "char": "黃",
+        "han_viet": "hoàng",
+        "pinyin": "huáng",
+        "gloss": "vàng"
+      }
+    ],
+    "translation_literal": "Trời – đất – huyền – vàng (bốn chữ mở đầu Thiên Tự Văn).",
+    "translation_smooth": "Trời đất mang sắc huyền và vàng.",
+    "editorial_note": "Bản dịch nghĩa văn chương cần đặt trong toàn câu và đối chiếu chú giải; không coi bản dịch ngắn này là bản dịch phê bình."
+  },
+  "styles": [
+    {
+      "id": "kaishu",
+      "vi": "Chân thư / Khải thư",
+      "zh": "楷書",
+      "pinyin": "kǎishū",
+      "traits": "Nét rõ, kết cấu cân đối, trang nhã.",
+      "masters": [
+        "歐陽詢 – Âu Dương Tuân",
+        "顏真卿 – Nhan Chân Khanh",
+        "柳公權 – Liễu Công Quyền",
+        "田英章 – Điền Anh Chương (tư liệu giảng dạy Khải thư; chỉ gán cho mẫu có nguồn xác thực)"
+      ],
+      "reference_sources": [
+        "https://www.thuphapdungpham.com/blogs/tin-tuc/net-but-co-ban-thu-phap-but-sat-but-may-dien-anh-chuong",
+        "https://www.thuphapdungpham.com/products/giao-trinh-nhap-mon-khai-thu-but-sat-tac-gia-dien-anh-chuong"
+      ],
+      "attribution_limit": "Tư liệu tìm được xác nhận trọng tâm giáo trình và mẫu của Điền Anh Chương là Khải thư. Không tự gán Lệ, Triện, Thảo cho ông khi chưa có tác phẩm/nguồn tương ứng và quyền sử dụng."
+    },
+    {
+      "id": "lishu",
+      "vi": "Lệ thư",
+      "zh": "隸書",
+      "pinyin": "lìshū",
+      "traits": "Ngang rộng, nhịp bút rõ, trang nghiêm.",
+      "masters": [
+        "Hán bi – bia khắc thời Hán",
+        "鄧石如 – Đặng Thạch Như"
+      ],
+      "attribution_limit": "Không gán thể chữ này cho Điền Anh Chương nếu chưa có tác phẩm cụ thể được xác minh; dùng mẫu cổ điển có nguồn riêng."
+    },
+    {
+      "id": "zhuanshu",
+      "vi": "Triện thư",
+      "zh": "篆書",
+      "pinyin": "zhuànshū",
+      "traits": "Cổ kính, đường nét đều; phân biệt Đại Triện và Tiểu Triện.",
+      "masters": [
+        "Tiểu Triện Tần",
+        "吳讓之 – Ngô Nhượng Chi"
+      ],
+      "attribution_limit": "Không gán thể chữ này cho Điền Anh Chương nếu chưa có tác phẩm cụ thể được xác minh; dùng mẫu cổ điển có nguồn riêng."
+    },
+    {
+      "id": "caoshu",
+      "vi": "Thảo thư",
+      "zh": "草書",
+      "pinyin": "cǎoshū",
+      "traits": "Liên bút, nhịp điệu và cấu trúc biến hóa.",
+      "masters": [
+        "王羲之 – Vương Hi Chi",
+        "孫過庭 – Tôn Quá Đình",
+        "懷素 – Hoài Tố"
+      ],
+      "attribution_limit": "Không gán thể chữ này cho Điền Anh Chương nếu chưa có tác phẩm cụ thể được xác minh; dùng mẫu cổ điển có nguồn riêng."
+    },
+    {
+      "id": "kuangcao",
+      "vi": "Cuồng thảo",
+      "zh": "狂草",
+      "pinyin": "kuángcǎo",
+      "traits": "Phóng khoáng, mạnh và có tiết tấu; phải đọc/đối chiếu được, không chọn mẫu rối.",
+      "masters": [
+        "張旭 – Trương Húc",
+        "懷素 – Hoài Tố"
+      ],
+      "attribution_limit": "Không gán thể chữ này cho Điền Anh Chương nếu chưa có tác phẩm cụ thể được xác minh; dùng mẫu cổ điển có nguồn riêng."
+    },
+    {
+      "id": "xingshu",
+      "vi": "Hành thư",
+      "zh": "行書",
+      "pinyin": "xíngshū",
+      "traits": "Mềm mại, lưu động, cầu nối giữa Khải và Thảo.",
+      "masters": [
+        "王羲之 – Vương Hi Chi",
+        "蘇軾 – Tô Thức",
+        "米芾 – Mễ Phất"
+      ],
+      "attribution_limit": "Không gán thể chữ này cho Điền Anh Chương nếu chưa có tác phẩm cụ thể được xác minh; dùng mẫu cổ điển có nguồn riêng."
+    }
+  ],
+  "works": [
+    {
+      "id": "thien-tu-van",
+      "title": "Thiên Tự Văn 千字文",
+      "tradition": "Văn học Hán cổ",
+      "script": "han",
+      "sample_text": "天地玄黃",
+      "note": "Đã có cụm mẫu bốn chữ trong bộ sưu tập. Toàn văn và bản dịch cần gắn với ấn bản cụ thể."
+    },
+    {
+      "id": "tam-kinh",
+      "title": "Tâm Kinh 般若波羅蜜多心經",
+      "tradition": "Phật giáo",
+      "script": "han",
+      "sample_text": "觀自在菩薩，行深般若波羅蜜多時。",
+      "note": "Câu mở đầu dùng làm mẫu trình bày. Khi đưa toàn văn cần ghi rõ bản dịch, truyền bản và nguồn."
+    },
+    {
+      "id": "kim-cang-kinh",
+      "title": "Kim Cang Kinh 金剛般若波羅蜜經",
+      "tradition": "Phật giáo",
+      "script": "han",
+      "sample_text": "",
+      "note": "Chưa nạp toàn văn. Cần chọn bản Hán văn/ấn bản và ghi nguồn trước khi phát hành."
+    },
+    {
+      "id": "phap-hoa-kinh",
+      "title": "Diệu Pháp Liên Hoa Kinh 妙法蓮華經",
+      "tradition": "Phật giáo",
+      "script": "han",
+      "sample_text": "",
+      "note": "Chưa nạp toàn văn. Cần phân kỳ phẩm, bản dịch và nguồn văn bản."
+    },
+    {
+      "id": "dao-duc-kinh",
+      "title": "Đạo Đức Kinh 道德經",
+      "tradition": "Đạo gia",
+      "script": "han",
+      "sample_text": "道可道，非常道。名可名，非常名。",
+      "note": "Hai câu mở đầu dùng làm mẫu giao diện; cần đối chiếu bản văn và dị bản."
+    },
+    {
+      "id": "luan-ngu",
+      "title": "Luận Ngữ 論語",
+      "tradition": "Nho học",
+      "script": "han",
+      "sample_text": "學而時習之，不亦說乎。",
+      "note": "Một câu mở đầu thiên Học Nhi làm mẫu; cần ghi rõ thiên/chương và bản văn."
+    },
+    {
+      "id": "tho-duong",
+      "title": "Thơ Đường 唐詩",
+      "tradition": "Thi ca Trung Hoa",
+      "script": "han",
+      "sample_text": "",
+      "note": "Danh mục tuyển tập; từng bài phải ghi tác giả, nhan đề, dị bản và nguồn."
+    },
+    {
+      "id": "tho-co-viet",
+      "title": "Thơ văn cổ Việt Nam",
+      "tradition": "Văn học Việt Nam",
+      "script": "han_nom",
+      "sample_text": "",
+      "note": "Danh mục tuyển tập; cần tách chữ Hán, chữ Nôm và Quốc ngữ theo từng tác phẩm."
+    },
+    {
+      "id": "truyen-kieu-nom",
+      "title": "Truyện Kiều · bản Nôm",
+      "tradition": "Văn học Việt Nam",
+      "script": "nom",
+      "sample_text": "",
+      "note": "Chưa nạp văn bản Nôm. Cần chọn bản chứng/ấn bản, giữ dị thể và số câu; chỉ thêm ảnh scan khi quyền sử dụng được xác minh."
+    },
+    {
+      "id": "bai-hoc-co-nhan",
+      "title": "Cổ huấn · gia huấn · danh ngôn",
+      "tradition": "Văn hiến Trung–Việt",
+      "script": "han_nom",
+      "sample_text": "",
+      "note": "Danh mục mở; mỗi trích đoạn cần xác định tác giả, tác phẩm, nguồn và ngữ cảnh."
+    },
+    {
+      "id": "daxue",
+      "title": "Đại Học 大學",
+      "collection_group": "Tứ Thư 四書",
+      "script": "han",
+      "sample_text": "大學之道，在明明德，在親民，在止於至善。",
+      "note": "Từng là một thiên trong Lễ Ký; được xếp vào Tứ Thư trong truyền thống Tống Nho. Cần phân biệt bản văn, chương cú và chú giải Chu Hy.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "zhongyong",
+      "title": "Trung Dung 中庸",
+      "collection_group": "Tứ Thư 四書",
+      "script": "han",
+      "sample_text": "天命之謂性，率性之謂道，修道之謂教。",
+      "note": "Vốn là một thiên của Lễ Ký; cần phân biệt nguyên văn với các lớp chương cú và chú giải.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "lunyu",
+      "title": "Luận Ngữ 論語",
+      "collection_group": "Tứ Thư 四書",
+      "script": "han",
+      "sample_text": "學而時習之，不亦說乎。",
+      "note": "Gồm 20 thiên theo truyền bản phổ biến; phải ghi rõ bản nền và chú giải khi nhập toàn văn.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "mengzi",
+      "title": "Mạnh Tử 孟子",
+      "collection_group": "Tứ Thư 四書",
+      "script": "han",
+      "sample_text": "孟子見梁惠王。",
+      "note": "Gồm bảy thiên chính theo truyền thống; cần phân biệt văn bản và các lớp chú sớ.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "shijing",
+      "title": "Kinh Thi 詩經",
+      "collection_group": "Ngũ Kinh 五經",
+      "script": "han",
+      "sample_text": "關關雎鳩，在河之洲。",
+      "note": "Thi ca cổ gồm Phong, Nhã, Tụng; cần lưu thiên, chương, câu và dị bản.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "shangshu",
+      "title": "Kinh Thư 尚書",
+      "collection_group": "Ngũ Kinh 五經",
+      "script": "han",
+      "sample_text": "允執厥中。",
+      "note": "Tư liệu văn thư cổ; có nhiều vấn đề văn bản học và phân biệt cổ văn/kim văn, không tự coi một bản phổ thông là bản duy nhất.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "liji",
+      "title": "Kinh Lễ · Lễ Ký 禮記",
+      "collection_group": "Ngũ Kinh 五經",
+      "script": "han",
+      "sample_text": "禮者，天地之序也；樂者，天地之和也。",
+      "note": "Danh mục hiện lấy Lễ Ký làm bản đại diện; nghiên cứu mở rộng cần đối chiếu Chu Lễ 周禮 và Nghi Lễ 儀禮.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "zhouyi",
+      "title": "Kinh Dịch · Chu Dịch 周易",
+      "collection_group": "Ngũ Kinh 五經",
+      "script": "han",
+      "sample_text": "天行健，君子以自強不息。",
+      "note": "Cần tách Kinh văn, Thoán truyện, Tượng truyện, Hệ từ và các chú giải theo từng truyền thống.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    },
+    {
+      "id": "chunqiu",
+      "title": "Kinh Xuân Thu 春秋",
+      "collection_group": "Ngũ Kinh 五經",
+      "script": "han",
+      "sample_text": "隱公元年，春，王正月。",
+      "note": "Cần tách Kinh văn với Tam Truyện: Tả Truyện, Công Dương Truyện và Cốc Lương Truyện.",
+      "source_url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "source_name": "Wikisource – Cổng Tứ Thư Ngũ Kinh",
+      "text_status": "catalogue_and_short_sample_only",
+      "full_text_status": "Chưa nhập toàn văn; cần khóa bản nền, đối chiếu và xác nhận giấy phép/điều kiện tái phân phối.",
+      "calligraphy_styles": [
+        "kaishu",
+        "lishu",
+        "zhuanshu",
+        "caoshu"
+      ],
+      "reading_layers": [
+        "nguyên văn",
+        "Hán-Việt",
+        "Pinyin Quan thoại khi phù hợp",
+        "dịch sát",
+        "dịch nghĩa",
+        "chú giải",
+        "dị bản"
+      ],
+      "calligraphy_note": "Bốn lựa chọn thể chữ là phạm vi trình bày/học tập. Chỉ mẫu Khải thư có thể dẫn giáo trình Điền Anh Chương khi xác minh đúng mẫu; các thể khác phải dẫn mẫu thư pháp gia tương ứng."
+    }
+  ],
+  "collection_rule": "Không hiển thị ảnh giả lập như tác phẩm thư pháp. Mỗi tác phẩm chỉ được thêm khi có nghệ nhân, tên tác phẩm, niên đại, bộ sưu tập, URL catalogue, nguồn ảnh, giấy phép và ghi công.",
+  "collection_title": "Thư pháp và văn bản kinh điển Hán văn – Hán Nôm",
+  "editorial_policy": "Mỗi tác phẩm có nguồn, truyền bản, quyền, trạng thái chép văn bản và trạng thái hiệu đính. Mẫu thư pháp là minh họa kiểu chữ, không được coi là bút tích cổ nhân nếu không có ảnh gốc và xuất xứ.",
+  "source_register": [
+    {
+      "id": "sishu-wujing-wikisource",
+      "title": "Wikisource – Portal 四書五經",
+      "url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
+      "scope": "Danh mục phân loại Tứ Thư và Ngũ Kinh; dùng để xác định phạm vi tuyển tập, không thay cho kiểm chứng từng bản văn và giấy phép từng bản số hóa."
+    }
+  ]
+}

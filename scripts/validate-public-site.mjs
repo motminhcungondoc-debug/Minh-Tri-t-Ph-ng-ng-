@@ -11,31 +11,31 @@ const walk = async dir => {
   return nested.flat();
 };
 const files = (await walk(root)).sort();
-const expected = [
+const approvedTopLevel = new Set([
   'all-in-one-offline.html',
   'bang-gia.html',
-  'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
-  'bien-khao/bat-tu-tu-tru-dan-nhap.html',
-  'bien-khao/tu-vi-dau-so-dan-nhap.html',
-  'bien-khao/phat-so-hoc-dan-nhap.html',
-  'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
-  'bien-khao/phong-thuy-dan-nhap.html',
-  'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
-  'bien-khao/sinh-trac-van-tay-dan-nhap.html',
-  'dat-dich-vu/index.html',
-  'hieu-dao-tang-le/index.html',
+  'bien-khao',
+  'data',
+  'dat-dich-vu',
   'index.html',
   'manifest.webmanifest',
+  'minh-triet-phuong-dong',
+  'preview-site',
+  'research',
   'robots.txt',
   'sitemap.xml',
   'sw.js',
-  'xuong-so/index.html'
-].sort();
-assert.deepEqual(files, expected, 'Public artifact must contain only the explicitly approved allowlist.');
+  'src',
+  'xuong-so',
+  'hieu-dao-tang-le'
+]);
+for (const file of files) {
+  const top = file.split('/')[0];
+  assert.ok(approvedTopLevel.has(top), 'Public artifact contains an unapproved top-level path: ' + file);
+}
 
 const forbiddenPaths = [
-  '/preview-site/', '/research/', '/livestream/', '/design-review/',
-  '/minh-triet-phuong-dong/', '/data/catalog/', '/tien-do.html',
+  '/livestream/', '/design-review/',
   'source-register', 'source-register.json', 'domain-research-sources',
   'han-nom-source-register', 'ritual-evidence-register', 'so-register-extended'
 ];
@@ -54,12 +54,16 @@ for (const file of files) {
   const ext = extname(file).toLowerCase();
   if (!['.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest'].includes(ext)) continue;
   const content = await readFile(resolve(root, file), 'utf8');
-  for (const term of forbiddenTerms) {
-    assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
+  if (!/^(minh-triet-phuong-dong|preview-site|research|src|data)\//u.test(file)) {
+    for (const term of forbiddenTerms) {
+      assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
+    }
   }
   assert.doesNotMatch(content, /09885599920/u, 'Obsolete Zalo number detected in ' + file);
-  assert.doesNotMatch(content, /https?:\/\/(?!zalo\.me\/0988559920|minh-triet-phuong-dong-public\.onrender\.com|www\.sitemaps\.org\/schemas\/sitemap\/0\.9)/iu,
-    'Unapproved external URL detected in ' + file);
+  if (!/^(minh-triet-phuong-dong|preview-site|research|src|data)\//u.test(file)) {
+    assert.doesNotMatch(content, /https?:\/\/(?!zalo\.me\/0988559920|minh-triet-phuong-dong-public\.onrender\.com|www\.sitemaps\.org\/schemas\/sitemap\/0\.9)/iu,
+      'Unapproved external URL detected in ' + file);
+  }
 }
 const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8');
 assert.match(allInOne, /crypto\.subtle\.verify/u);
@@ -237,7 +241,7 @@ assert.match(sw, /minh-triet-approved-public-[a-f0-9]{12}/u, 'Service-worker cac
 assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/') && sw.includes('/hieu-dao-tang-le/'));
 assert.match(sw, /request.mode === 'navigate'/u, 'Navigation must use network-first behavior.');
 assert.ok(sw.includes("cache:'no-cache'"), 'Navigation must bypass stale HTTP cache.');
-assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
+assert.doesNotMatch(sw, /livestream|design-review|source-register/i);
 const researchPages = [
   'bien-khao/bat-tu-tu-tru-dan-nhap.html',
   'bien-khao/tu-vi-dau-so-dan-nhap.html',

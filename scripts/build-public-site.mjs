@@ -6,7 +6,7 @@ const root = process.cwd();
 const out = resolve(root, 'dist-public');
 const copy = async (source, target) => {
   await mkdir(resolve(out, target, '..'), { recursive: true });
-  await cp(resolve(root, source), resolve(out, target), { force: true });
+  await cp(resolve(root, source), resolve(out, target), { force: true, recursive: true });
 };
 
 await rm(out, { recursive: true, force: true });
@@ -16,6 +16,50 @@ await mkdir(out, { recursive: true });
 await copy('public-site/approved-home.html', 'index.html');
 await copy('public-site/approved-pricing.html', 'bang-gia.html');
 await copy('public-site/concierge/index.html', 'dat-dich-vu/index.html');
+// Package the original app and the standalone preview as public application surfaces.
+await copy('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
+await copy('preview-site', 'preview-site');
+await copy('public-site/research', 'research');
+await copy('src', 'src');
+await copy('data/questionnaires', 'data/questionnaires');
+await mkdir(resolve(out, 'data/catalog'), { recursive: true });
+for (const file of [
+  'knowledge-domains.json',
+  'phat-so-hoc-profile-modules-v2.json'
+]) {
+  await cp(resolve(root, 'data/catalog', file), resolve(out, 'data/catalog', file), { force: true });
+}
+
+for (const forbiddenFile of [
+  'preview-site/data/source-register.json',
+  'preview-site/data/snapshot-manifest.json',
+  'research/data/domain-research-sources.json',
+  'research/data/han-nom-source-register.json',
+  'research/data/rime-hannom-meta.json'
+]) {
+  await rm(resolve(out, forbiddenFile), { force: true });
+}
+
+let previewIndex = await readFile(resolve(out, 'preview-site/index.html'), 'utf8');
+previewIndex = previewIndex
+  .replace(/,\n loadData\('\.\/data\/source-register\.json'\)/u, '')
+  .replace(/,sourceRegister\)\)=>\{/u, ')=>{');
+await writeFile(resolve(out, 'preview-site/index.html'), previewIndex, 'utf8');
+let previewSw = await readFile(resolve(out, 'preview-site/sw.js'), 'utf8');
+previewSw = previewSw
+  .replace("'./data/source-register.json',", '')
+  .replace("'./data/source-register.json'", '');
+await writeFile(resolve(out, 'preview-site/sw.js'), previewSw, 'utf8');
+
+let appSw = await readFile(resolve(out, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+appSw = appSw
+  .replace("'../data/catalog/source-register.json',", '')
+  .replace("'../data/catalog/so-register-extended.json',", '')
+  .replace("'../data/catalog/ritual-evidence-register.json',", '')
+  .replace("'../preview-site/fonts/LICENSE-Hanazono.txt',", '')
+  .replace("'./khong-gian-chua.html',", '')
+  .replace("'./an-sinh-tang-ni.html',", '');
+await writeFile(resolve(out, 'minh-triet-phuong-dong/sw.js'), appSw, 'utf8');
 const ritualData = JSON.parse(await readFile(resolve(root, 'data/xuong-so/rituals-v1.json'), 'utf8'));
 const ritualTemplate = await readFile(resolve(root, 'public-site/xuong-so/index.html'), 'utf8');
 if (!ritualTemplate.includes('__RITUAL_DATA__')) throw new Error('Missing Xưởng Sớ data insertion marker.');
@@ -72,6 +116,8 @@ await writeFile(resolve(out, 'sitemap.xml'),
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/all-in-one-offline.html</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/minh-triet-phuong-dong/</loc></url>' +
+  '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/preview-site/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/bang-gia.html</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/dat-dich-vu/</loc></url>' +
   '<url><loc>https://minh-triet-phuong-dong-public.onrender.com/xuong-so/</loc></url>' +
@@ -87,12 +133,12 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   theme_color: '#203b30',
   lang: 'vi'
 }, null, 2) + '\n', 'utf8');
-const cacheSeedFiles = ['index.html','all-in-one-offline.html','bang-gia.html','dat-dich-vu/index.html','xuong-so/index.html','hieu-dao-tang-le/index.html','bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html','bien-khao/bat-tu-tu-tru-dan-nhap.html','bien-khao/tu-vi-dau-so-dan-nhap.html','bien-khao/phat-so-hoc-dan-nhap.html','bien-khao/kinh-dich-ung-dung-dan-nhap.html','bien-khao/phong-thuy-dan-nhap.html','bien-khao/than-so-hoc-pythagoras-dan-nhap.html','bien-khao/sinh-trac-van-tay-dan-nhap.html'];
+const cacheSeedFiles = ['index.html','all-in-one-offline.html','bang-gia.html','dat-dich-vu/index.html','xuong-so/index.html','hieu-dao-tang-le/index.html','minh-triet-phuong-dong/index.html','preview-site/index.html','bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html','bien-khao/bat-tu-tu-tru-dan-nhap.html','bien-khao/tu-vi-dau-so-dan-nhap.html','bien-khao/phat-so-hoc-dan-nhap.html','bien-khao/kinh-dich-ung-dung-dan-nhap.html','bien-khao/phong-thuy-dan-nhap.html','bien-khao/than-so-hoc-pythagoras-dan-nhap.html','bien-khao/sinh-trac-van-tay-dan-nhap.html'];
 const releaseHash = createHash('sha256');
 for (const file of cacheSeedFiles) { releaseHash.update(file); releaseHash.update(await readFile(resolve(out,file))); }
 const cacheVersion = releaseHash.digest('hex').slice(0,12);
 await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-${cacheVersion}';
-const CORE = ['/', '/index.html', '/all-in-one-offline.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/hieu-dao-tang-le/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/bien-khao/bat-tu-tu-tru-dan-nhap.html', '/bien-khao/tu-vi-dau-so-dan-nhap.html', '/bien-khao/phat-so-hoc-dan-nhap.html', '/bien-khao/kinh-dich-ung-dung-dan-nhap.html', '/bien-khao/phong-thuy-dan-nhap.html', '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html', '/bien-khao/sinh-trac-van-tay-dan-nhap.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
+const CORE = ['/', '/index.html', '/all-in-one-offline.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', '/hieu-dao-tang-le/', '/minh-triet-phuong-dong/', '/preview-site/', '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', '/bien-khao/bat-tu-tu-tru-dan-nhap.html', '/bien-khao/tu-vi-dau-so-dan-nhap.html', '/bien-khao/phat-so-hoc-dan-nhap.html', '/bien-khao/kinh-dich-ung-dung-dan-nhap.html', '/bien-khao/phong-thuy-dan-nhap.html', '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html', '/bien-khao/sinh-trac-van-tay-dan-nhap.html', '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
   await cache.addAll(CORE.map(path => new Request(path,{cache:'reload'})));
