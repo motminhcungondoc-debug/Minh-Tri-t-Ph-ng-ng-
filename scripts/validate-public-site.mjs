@@ -57,7 +57,8 @@ for (const file of files) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal content/source material detected in ' + file + ': ' + term);
   }
-  assert.doesNotMatch(content, /09885599920/u, 'Obsolete Zalo number detected in ' + file);\n  assert.doesNotMatch(content, /https?:\\/\\/(?!zalo\\.me\\/0988559920|minh-triet-phuong-dong-public\\.onrender\\.com|www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9)/iu,
+  assert.doesNotMatch(content, /09885599920/u, 'Obsolete Zalo number detected in ' + file);
+  assert.doesNotMatch(content, /https?:\/\/(?!zalo\.me\/0988559920|minh-triet-phuong-dong-public\.onrender\.com|www\.sitemaps\.org\/schemas\/sitemap\/0\.9)/iu,
     'Unapproved external URL detected in ' + file);
 }
 const allInOne = await readFile(resolve(root, 'all-in-one-offline.html'), 'utf8');
@@ -96,14 +97,22 @@ assert.match(allInOne, /Checklist 24 giờ đầu/u);
 assert.match(allInOne, /id="zhouyi-data"/u);
 assert.match(allInOne, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật/u);
 assert.ok(allInOne.includes('Viễn Phương') && allInOne.includes('Hàn Viễn') && allInOne.includes('Lâm Mộc Lan'));
-assert.doesNotMatch(allInOne,/sourceRepository|sourceCommit|sourceNotice|sourceCombinedText|editorialCorrections|qingshano\\/yijing-data|85479622197efde01d98199ded59a91871e12660/u);
-const zStart=allInOne.indexOf('<script type="application/json" id="zhouyi-data">');
-const zJsonStart=zStart+'<script type="application/json" id="zhouyi-data">'.length;
-const zEnd=allInOne.indexOf('</script>',zJsonStart);
-const publicZhouyi=JSON.parse(allInOne.slice(zJsonStart,zEnd));
-assert.equal(publicZhouyi.hexagrams.length,64);
-assert.equal(publicZhouyi.hexagrams.reduce((sum,g)=>sum+g.yaoCi.length,0),384);
-for(const g of publicZhouyi.hexagrams) for(const line of g.yaoCi) assert.deepEqual(Object.keys(line).sort(),['applicationPsychologyManagement','classicalText','polarity','position','positionHanViet','smallImage'].sort());
+assert.doesNotMatch(allInOne, /sourceRepository|sourceCommit|sourceNotice|sourceCombinedText|editorialCorrections|qingshano\\/yijing-data|85479622197efde01d98199ded59a91871e12660/u,
+  'Internal editorial/provenance metadata must not ship in All-in-One.');
+const zhouyiStart = allInOne.indexOf('<script type="application/json" id="zhouyi-data">');
+assert.ok(zhouyiStart >= 0, 'Public I Ching data missing.');
+const zhouyiJsonStart = zhouyiStart + '<script type="application/json" id="zhouyi-data">'.length;
+const zhouyiEnd = allInOne.indexOf('</script>', zhouyiJsonStart);
+const publicZhouyi = JSON.parse(allInOne.slice(zhouyiJsonStart, zhouyiEnd));
+assert.equal(publicZhouyi.hexagrams.length, 64);
+assert.equal(publicZhouyi.hexagrams.reduce((sum, hexagram) => sum + hexagram.yaoCi.length, 0), 384);
+for (const hexagram of publicZhouyi.hexagrams) {
+  for (const line of hexagram.yaoCi) {
+    assert.deepEqual(Object.keys(line).sort(),
+      ['applicationPsychologyManagement', 'classicalText', 'polarity', 'position', 'positionHanViet', 'smallImage'].sort(),
+      'Public line record contains a non-allowlisted field.');
+  }
+}
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
@@ -143,7 +152,9 @@ assert.match(pricing, /Gói Sơ Tâm/u);
 assert.ok(pricing.includes('href="/dat-dich-vu/"'));
 assert.ok(intake.includes('BƯỚC ') && intake.includes('Sao chép đơn & mở Zalo'));
 assert.ok(intake.includes('Quyền truy cập cộng đồng tương ứng được cấp trọn đời'));
-assert.ok(intake.includes('https://zalo.me/0988559920'));\nassert.ok(intake.includes('MTPD_CLOSE_INTAKE'));\nassert.ok(home.includes('event.source!==intakeFrame?.contentWindow'));
+assert.ok(intake.includes('https://zalo.me/0988559920'));
+assert.ok(intake.includes('MTPD_CLOSE_INTAKE'), 'Iframe Escape close message missing.');
+assert.ok(home.includes('event.source===intakeFrame?.contentWindow'), 'Parent must validate iframe source.');
 assert.ok(so.includes('function ganzhi') && so.includes('window.print()'));
 assert.ok(so.includes('Sớ tuần thất 49 ngày') && so.includes('Sớ bách nhật 100 ngày') && so.includes('Văn tưởng niệm giỗ đầu'));
 assert.ok(funeral.includes('Quyết định 37/2023/QĐ-UBND') && funeral.includes('Thông tư 21/2021/TT-BYT'));
@@ -159,9 +170,10 @@ assert.ok(so.includes('VIỄN PHƯƠNG · HIỆU HÀN VIỄN'));
 assert.ok(essay.includes('Kinh Dịch và Triết học ra quyết định'));
 assert.ok(essay.includes('Synchronicity'));
 assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hiệu: Hàn Viễn'));
-assert.match(sw, /minh-triet-approved-public-[a-f0-9]{12}/u, 'Cache name must be content-versioned.');
+assert.match(sw, /minh-triet-approved-public-[a-f0-9]{12}/u, 'Service-worker cache must be content-versioned.');
 assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/') && sw.includes('/hieu-dao-tang-le/'));
-assert.match(sw, /request.mode === 'navigate'/u);\nassert.match(sw, /cache: 'no-cache'/u);
+assert.match(sw, /request.mode === 'navigate'/u, 'Navigation must use network-first behavior.');
+assert.match(sw, /cache: 'no-cache'/u, 'Navigation must bypass stale HTTP cache.');
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
 const researchPages = [
   'bien-khao/bat-tu-tu-tru-dan-nhap.html',
