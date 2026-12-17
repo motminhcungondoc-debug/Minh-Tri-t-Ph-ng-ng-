@@ -41,6 +41,12 @@ const requireFiles = [
   'bien-khao/index.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  'bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  'bien-khao/tu-vi-dau-so-dan-nhap.html',
+  'bien-khao/phat-so-hoc-dan-nhap.html',
+  'bien-khao/phong-thuy-dan-nhap.html',
+  'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  'bien-khao/sinh-trac-van-tay-dan-nhap.html',
   'hieu-dao-tang-le/index.html'
 ];
 for (const path of requireFiles) assert.ok(has(path), 'Missing required public artifact: ' + path);
