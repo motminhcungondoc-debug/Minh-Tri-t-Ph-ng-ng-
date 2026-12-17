@@ -104,3 +104,12 @@ Không đưa link công cụ tạo khóa riêng vào mục truy cập công khai
 - Phiếu tiếp nhận, biểu mẫu Phật Số Học, Gieo quẻ và nhập/xác minh License Key phải mở trong modal/dialog hoặc drawer có nút đóng rõ ràng, hỗ trợ Escape, bàn phím và vùng cuộn nội bộ. Không làm mất chức năng submit, tạo báo cáo, in/PDF, copy/Zalo hoặc xác minh chữ ký.
 - Không thay màu thương hiệu xanh rêu–vàng trầm–nền giấy hiện hành trừ khi Founder duyệt bằng văn bản. Chỉ được nâng cấp độ bo góc, bóng nhẹ, phân cấp chữ, focus state, hit target, responsive và animation tôn trọng prefers-reduced-motion.
 - Trước khi commit UI, đối chiếu mọi route, ID, nút, event handler, form field và output với bản trước; thêm kiểm tra tự động cho nav desktop/mobile, 7 links, CTA, modal, License Key và ba module. Nếu không thể chạy browser QA thì ghi NOT VERIFIED, không suy diễn.
+
+## 11. Cổng kiểm định giao diện Modern Web App — bổ sung 17/12/2026
+- Homepage phải giữ app shell: sticky header trên desktop; mobile bottom navigation cố định, vuốt ngang, có `env(safe-area-inset-bottom)`; không thay bằng trang văn bản cuộn dài.
+- Hero ngắn và các lối vào chức năng được trình bày bằng Bento Grid/cards; giữ nguyên đầy đủ liên kết Phiếu tiếp nhận, Gieo quẻ, Xưởng Soạn Sớ, Bảng giá, All-in-One và bảy chuyên khảo.
+- All-in-One giữ thanh tab module luôn truy cập được: sticky ngang trên màn hình lớn; fixed bottom trên mobile; không che nội dung, trường nhập hoặc nút thao tác.
+- Các biểu mẫu Thần Số Học, Phật Số Học, Kinh Dịch và xác minh giấy phép dùng native `<dialog>` hoặc cơ chế tương đương có ngữ nghĩa truy cập; mỗi cửa sổ có nút đóng rõ ràng. Không thay modal bằng biểu mẫu dài chen giữa trang.
+- Không được làm mất submit/tính báo cáo, in hoặc lưu PDF, copy, reset, xác minh chữ ký số, deep-link mở module hay trạng thái active của tab.
+- Validator phải kiểm tra cấu trúc app shell, nav desktop/mobile, Bento, safe-area, sticky/fixed positioning, đủ 4 modal, nút mở/đóng và các thao tác cốt lõi. Browser QA vẫn là cổng độc lập; static assertion không thay thế kiểm thử tương tác thật.
+- Mọi thay đổi phải giữ nguyên palette xanh rêu–vàng trầm–nền giấy. Không thêm framework, thư viện hoặc dịch vụ trả phí chỉ để đạt giao diện.
