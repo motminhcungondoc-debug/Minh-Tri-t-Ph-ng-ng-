@@ -39,17 +39,17 @@ const urls = [
   ...pages.slice(5).map(([, target]) => '/' + target)
 ];
 await writeFile(resolve(out, 'robots.txt'),
-  'User-agent: *\\nAllow: /\\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\\n', 'utf8');
+  'User-agent: *\nAllow: /\nSitemap: https://minh-triet-phuong-dong-public.onrender.com/sitemap.xml\n', 'utf8');
 await writeFile(resolve(out, 'sitemap.xml'),
-  '<?xml version="1.0" encoding="UTF-8"?>\\n' +
+  '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
   urls.map(path => '<url><loc>https://minh-triet-phuong-dong-public.onrender.com' + path + '</loc></url>').join('') +
-  '</urlset>\\n', 'utf8');
+  '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   name: 'Minh Triết Phương Đông', short_name: 'Minh Triết',
   start_url: '/', display: 'standalone', background_color: '#f5f1e8',
   theme_color: '#203b30', lang: 'vi'
-}, null, 2) + '\\n', 'utf8');
+}, null, 2) + '\n', 'utf8');
 const core = ['/', '/index.html', '/all-in-one-offline.html', '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/', ...urls.slice(5), '/robots.txt', '/sitemap.xml', '/manifest.webmanifest'];
 await writeFile(resolve(out, 'sw.js'), `const CACHE = 'minh-triet-approved-public-v2';
 const CORE = ${JSON.stringify(core)};
