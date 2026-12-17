@@ -1,39 +1,129 @@
-import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { cp, mkdir, rm, writeFile, readFile } from 'node:fs/promises';
+import { dirname, resolve, relative, sep } from 'node:path';
 
 const root = process.cwd();
 const out = resolve(root, 'dist-public');
-const copy = async (source, target) => {
-  await mkdir(resolve(out, target, '..'), { recursive: true });
-  await cp(resolve(root, source), resolve(out, target), { force: true });
+const origin = 'https://minh-triet-phuong-dong-public.onrender.com';
+
+const copyFile = async (source, target) => {
+  const sourcePath = resolve(root, source);
+  const targetPath = resolve(out, target);
+  await mkdir(dirname(targetPath), { recursive: true });
+  await cp(sourcePath, targetPath, { force: true });
+};
+
+const isPrivateOrInternal = path => {
+  const rel = relative(root, path).split(sep).join('/');
+  const parts = rel.split('/');
+  return parts.includes('research-private') ||
+    parts.includes('node_modules') ||
+    parts.includes('.git') ||
+    parts.includes('dist-public') ||
+    parts.includes('seed') ||
+    parts.includes('source-register.json') ||
+    parts.at(-1) === 'tien-do.html';
+};
+
+const copyTree = async (source, target) => {
+  const sourcePath = resolve(root, source);
+  const targetPath = resolve(out, target);
+  await mkdir(dirname(targetPath), { recursive: true });
+  await cp(sourcePath, targetPath, {
+    recursive: true,
+    force: true,
+    filter: path => !isPrivateOrInternal(path)
+  });
 };
 
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
-// Strict public allowlist. Internal seed files and templates are never copied.
+// Public entry page and approved product pages.
 const pages = [
   ['public-site/approved-home.html', 'index.html'],
-  ['public-site/approved-home.html', 'minh-triet-phuong-dong/index.html'],
   ['public-site/approved-samples/phat-so-hoc-001.html', 'ban-doc-mau/phat-so-hoc-001.html'],
   ['public-site/approved-samples/phat-so-hoc-002.html', 'ban-doc-mau/phat-so-hoc-002.html'],
   ['public-site/approved-samples/phat-so-hoc-003.html', 'ban-doc-mau/phat-so-hoc-003.html'],
   ['public-site/approved-pricing.html', 'bang-gia.html'],
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
   ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
-  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html']
+  ['public-site/hieu-dao-tang-le/index.html', 'hieu-dao-tang-le/index.html'],
+  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],
+  ['public-site/bien-khao/bat-tu-tu-tru-dan-nhap.html', 'bien-khao/bat-tu-tu-tru-dan-nhap.html'],
+  ['public-site/bien-khao/tu-vi-dau-so-dan-nhap.html', 'bien-khao/tu-vi-dau-so-dan-nhap.html'],
+  ['public-site/bien-khao/phat-so-hoc-dan-nhap.html', 'bien-khao/phat-so-hoc-dan-nhap.html'],
+  ['public-site/bien-khao/kinh-dich-ung-dung-dan-nhap.html', 'bien-khao/kinh-dich-ung-dung-dan-nhap.html'],
+  ['public-site/bien-khao/phong-thuy-dan-nhap.html', 'bien-khao/phong-thuy-dan-nhap.html'],
+  ['public-site/bien-khao/than-so-hoc-pythagoras-dan-nhap.html', 'bien-khao/than-so-hoc-pythagoras-dan-nhap.html'],
+  ['public-site/bien-khao/sinh-trac-van-tay-dan-nhap.html', 'bien-khao/sinh-trac-van-tay-dan-nhap.html']
 ];
-for (const [source, target] of pages) await copy(source, target);
+for (const [source, target] of pages) await copyFile(source, target);
+
+// Preserve both original applications and the shared public runtime.
+await copyTree('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
+await copyTree('preview-site', 'preview-site');
+await copyTree('src', 'src');
+
+// Only the data files actually consumed by the original app are copied.
+// Internal source registers and raw seed datasets remain outside the release.
+for (const path of [
+  'data/catalog/knowledge-domains.json',
+  'data/catalog/phat-so-hoc-profile-modules-v2.json',
+  'data/questionnaires/intake-v1.json'
+]) await copyFile(path, path);
+
+// The apps expect a source-register endpoint. Publish an explicit empty stub,
+// not the internal source register or its rights/provenance ledger.
+const publicSourceStub = JSON.stringify({
+  schema_version: '1.0.0',
+  sources: [],
+  metadata_policy: 'Internal source registers and rights ledgers are not included in the public package.'
+}, null, 2) + '\n';
+for (const path of [
+  'data/catalog/source-register.json',
+  'preview-site/data/source-register.json'
+]) {
+  const target = resolve(out, path);
+  await mkdir(dirname(target), { recursive: true });
+  await writeFile(target, publicSourceStub, 'utf8');
+}
+
+// Remove service-worker precache entries for intentionally excluded private
+// registers, raw ritual catalogues and internal progress pages.
+const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
+let appSw = await readFile(appSwPath, 'utf8');
+appSw = appSw
+  .replace(/^\s*['"]\.\/tien-do\.html['"],?\s*$/gmu, '')
+  .replace(/^\s*['"]\.\.\/research\/[^'"]+['"],?\s*$/gmu, '')
+  .replace(/^\s*['"]\.\.\/data\/catalog\/(?:so-register-extended|ritual-evidence-register|ritual-collections)\.json['"],?\s*$/gmu, '');
+await writeFile(appSwPath, appSw, 'utf8');
+
+// Add a compact index for the seven approved public research pages.
+const researchLinks = [
+  ['Tử Vi Đẩu Số', 'tu-vi-dau-so-dan-nhap.html'],
+  ['Bát Tự Tứ Trụ', 'bat-tu-tu-tru-dan-nhap.html'],
+  ['Phật Số Học', 'phat-so-hoc-dan-nhap.html'],
+  ['Kinh Dịch ứng dụng', 'kinh-dich-ung-dung-dan-nhap.html'],
+  ['Phong thủy', 'phong-thuy-dan-nhap.html'],
+  ['Thần số học Pythagoras', 'than-so-hoc-pythagoras-dan-nhap.html'],
+  ['Sinh trắc vân tay', 'sinh-trac-van-tay-dan-nhap.html']
+];
+const researchIndex = '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biên khảo · Minh Triết Phương Đông</title><body><main><h1>Thư viện biên khảo</h1><ul>' +
+  researchLinks.map(([label, path]) => '<li><a href="/bien-khao/' + path + '">' + label + '</a></li>').join('') +
+  '</ul><p><a href="/">Về trang chủ</a></p></main></body></html>';
+await writeFile(resolve(out, 'bien-khao/index.html'), researchIndex, 'utf8');
 
 const urls = [
-  '/', '/minh-triet-phuong-dong/',
+  '/', '/minh-triet-phuong-dong/', '/preview-site/',
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/',
+  '/hieu-dao-tang-le/index.html',
+  '/bien-khao/',
+  ...researchLinks.map(([, path]) => '/bien-khao/' + path),
   '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'
 ];
-const origin = 'https://minh-triet-phuong-dong-public.onrender.com';
 await writeFile(resolve(out, 'robots.txt'),
   'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n', 'utf8');
 await writeFile(resolve(out, 'sitemap.xml'),
@@ -46,9 +136,16 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   start_url: '/', display: 'standalone',
   background_color: '#f5f1e8', theme_color: '#203b30', lang: 'vi'
 }, null, 2) + '\n', 'utf8');
-const cache = urls.concat(['/robots.txt', '/sitemap.xml', '/manifest.webmanifest']);
+
+const cache = urls.concat([
+  '/robots.txt', '/sitemap.xml', '/manifest.webmanifest',
+  '/data/catalog/knowledge-domains.json',
+  '/data/catalog/phat-so-hoc-profile-modules-v2.json',
+  '/data/questionnaires/intake-v1.json',
+  '/data/catalog/source-register.json'
+]);
 const sw = [
-  "const CACHE = 'minh-triet-approved-public-v2';",
+  "const CACHE = 'minh-triet-approved-public-v3';",
   'const CORE = ' + JSON.stringify(cache) + ';',
   "self.addEventListener('install', event => event.waitUntil((async () => {",
   '  const cache = await caches.open(CACHE);',
@@ -74,4 +171,5 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
-console.log('PASS: 9 approved HTML routes copied; internal seed, templates and research drafts excluded.');
+
+console.log('PASS: original app, Hán-Nôm preview, approved samples, Xưởng Sớ, Kinh Dịch, pricing and research pages packaged; research-private and internal source registers excluded.');
