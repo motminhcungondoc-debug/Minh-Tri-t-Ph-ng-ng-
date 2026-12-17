@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#18352f">
+<title>Minh Triết Phương Đông — Bộ công cụ luận giải</title>
+<meta name="description" content="Công cụ offline: Thần số học Pythagoras, Phật Số Học theo quy ước dự án và lập quẻ Kinh Dịch.">
+<style>
+:root{--ink:#20352f;--muted:#63736d;--paper:#fffdf7;--line:#dce4dc;--green:#1d5b49;--gold:#b18a42;--bg:#eef2ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(120deg,#173d34,#315f4e);color:white;padding:24px max(18px,calc((100% - 1050px)/2))}
+header h1{margin:0;font:600 clamp(25px,5vw,38px)/1.2 Georgia,serif}header p{margin:8px 0 0;color:#e1e9df}
+main{max-width:1050px;margin:20px auto;padding:0 14px 40px}.notice{background:#fff6df;border:1px solid #ead6a5;padding:12px 14px;border-radius:12px;color:#5d4a21;font-size:14px}
+.tabs{display:flex;gap:8px;overflow:auto;margin:16px 0}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;color:var(--ink);padding:11px 15px;border-radius:999px;font-weight:650}.tabs button[aria-selected=true]{background:var(--green);color:white}
+.panel,.report{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px);box-shadow:0 5px 20px #18352f0c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}label{display:block;font-weight:650;margin:10px 0 5px}input,textarea,select{width:100%;border:1px solid #cbd6ce;border-radius:9px;padding:12px;font:inherit;background:white;color:var(--ink)}textarea{min-height:82px;resize:vertical}
+button.primary{background:var(--green);color:white;border:0;border-radius:9px;padding:12px 17px;font:650 15px system-ui;cursor:pointer;margin-top:14px}button.secondary{background:white;color:var(--green);border:1px solid var(--green);border-radius:9px;padding:10px 14px;font-weight:650;cursor:pointer}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.muted,small{color:var(--muted)}.hidden{display:none!important}
+.result{margin-top:18px}.book{max-width:780px;margin:22px auto;background:#fffef9;padding:clamp(20px,5vw,48px);border:1px solid #e7dfcc;box-shadow:0 8px 32px #263d3210}
+.book h2{font:600 28px/1.25 Georgia,serif;color:#25483c;margin-top:0}.book h3{font:600 19px Georgia,serif;color:#805e27;margin-top:24px}.book .eyebrow{text-transform:uppercase;letter-spacing:.13em;color:#9b7939;font-size:12px;font-weight:700}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:9px;margin:16px 0}.metric{padding:12px;background:#f0f4ed;border-radius:10px}.metric b{display:block;font:600 26px Georgia,serif;color:var(--green)}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}.foot{font-size:12px;color:#68766e}.upgrade{background:#f7f0df;border:1px solid #e8d8b5;padding:16px;border-radius:12px;margin-top:20px}
+@media print{body{background:white}.no-print,header,.tabs,.notice{display:none!important}main{max-width:none;margin:0;padding:0}.panel{display:none!important}.report{border:0;box-shadow:none;padding:0}.book{border:0;box-shadow:none;margin:0;max-width:none;padding:10mm}.book h2{font-size:25pt}}
+</style></head>
+<body>
+<header><h1>Minh Triết Phương Đông</h1><p>Bộ công cụ luận giải cá nhân · Hoạt động độc lập trên trình duyệt</p></header>
+<main>
+<div class="notice">Công cụ mang tính tham khảo, tự phản tư và văn hóa. Các phép tính không phải giáo lý Phật học, chẩn đoán tâm lý, dự báo chắc chắn hay tư vấn y khoa/tài chính/pháp lý. Dữ liệu được xử lý tại thiết bị; không có máy chủ hay thanh toán tích hợp.</div>
+<div class="tabs no-print" role="tablist">
+<button data-tab="pyth" aria-selected="true">Thần số học</button><button data-tab="psh" aria-selected="false">Phật Số Học</button><button data-tab="iching" aria-selected="false">Lập quẻ Kinh Dịch</button><button data-tab="license" aria-selected="false">Kích hoạt</button>
+</div>
+<section id="pyth" class="panel">
+<h2>Thần số học Pythagoras</h2><p class="muted">Quy đổi chữ cái Latin A–Z theo chu kỳ 1–9. Tên tiếng Việt được chuẩn hóa dấu để tính.</p>
+<label for="pname">Họ tên</label><input id="pname" autocomplete="name" placeholder="Ví dụ: Nguyen Van An">
+<label for="pbirth">Ngày sinh</label><input id="pbirth" type="date">
+<button class="primary" id="calcPyth">Lập bản đọc</button>
+<div id="pythResult" class="result"></div>
+</section>
+<section id="psh" class="panel hidden">
+<h2>Phật Số Học — quy ước dự án</h2><p class="muted">Tính S (tổng chữ số ngày sinh), R (căn số), D/M/Y (căn số ngày/tháng/năm). Câu hỏi định hướng được dùng để tạo gợi ý tự suy ngẫm, không được máy tự phán quyết.</p>
+<div class="grid"><div><label for="sname">Tên người xem</label><input id="sname" placeholder="Tên gọi"></div><div><label for="sbirth">Ngày sinh</label><input id="sbirth" type="date"></div></div>
+<label for="question">Câu hỏi định hướng</label><textarea id="question" placeholder="Điều gì đang khiến tôi phân vân?"></textarea>
+<button class="primary" id="calcPsh">Tạo bản thấu hiểu</button><div id="pshResult" class="result"></div>
+</section>
+<section id="iching" class="panel hidden">
+<h2>Lập quẻ Kinh Dịch</h2><p class="muted">Phương pháp mô phỏng ba đồng xu, gieo sáu lần từ hào dưới lên. Chế độ theo thời gian dùng thời điểm hiện tại làm hạt giống tái lập trong cùng phút; đây không phải phép lập quẻ cổ điển duy nhất.</p>
+<label for="topic">Chủ đề muốn suy xét</label><textarea id="topic" placeholder="Một việc cần cân nhắc..."></textarea>
+<div class="grid"><div><label for="ichingMode">Cách lập quẻ</label><select id="ichingMode"><option value="random">Ngẫu nhiên</option><option value="time">Theo thời gian hiện tại</option></select></div><div><label for="timeInfo">Thời điểm</label><input id="timeInfo" readonly></div></div>
+<button class="primary" id="cast">Lập quẻ</button><div id="ichingResult" class="result"></div>
+</section>
+<section id="license" class="panel hidden">
+<h2>Kích hoạt bản dùng thương mại</h2><p class="muted">Nhập mã cấp riêng cho người dùng và ngày hết hạn. Mã dạng MTPD1.TEN.YYYYMMDD.CHECKSUM.</p>
+<label for="licName">Tên người được cấp</label><input id="licName" placeholder="Tên người dùng">
+<label for="licKey">Mã kích hoạt</label><input id="licKey" placeholder="MTPD1.TEN.20271231.CHECKSUM">
+<button class="primary" id="activate">Kiểm tra mã</button><div id="licResult" class="result" aria-live="polite"></div>
+<p class="foot">Lưu ý bảo mật: kiểm tra SHA-256 phía trình duyệt chỉ là rào cản cơ bản. Vì mã kiểm tra và thuật toán nằm trong HTML, người có kỹ năng có thể phân tích và giả lập mã; người dùng cũng có thể sửa đồng hồ hệ thống. Không dùng cơ chế này để bảo vệ tài sản số có giá trị cao hoặc dữ liệu nhạy cảm.</p>
+</section>
+<section id="report" class="report hidden" aria-live="polite"><div class="actions no-print"><button class="secondary" id="print">Xuất PDF / In</button><button class="secondary" id="copy">Sao chép gửi Zalo</button><button class="secondary" id="back">Quay lại công cụ</button></div><article id="book" class="book"></article></section>
+</main>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/gi,"d").toUpperCase();
+const root=n=>{while(n>9 && n!==11 && n!==22 && n!==33)n=String(n).split("").reduce((a,b)=>a+Number(b),0);return n};
+const digitSum=s=>String(s).replace(/\D/g,"").split("").reduce((a,b)=>a+Number(b),0);
+const validDate=s=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;const d=new Date(s+"T00:00:00Z");return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===s};
+const dateParts=s=>s.split("-").map(Number);
+const safe=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const showReport=(title,sub,body,plain)=>{$("book").innerHTML='<div class="eyebrow">Minh Triết Phương Đông · Bản đọc tham khảo</div><h2>'+safe(title)+'</h2><p class="muted">'+safe(sub)+'</p><hr>'+body+'<div class="upgrade"><b>Bước tiếp theo</b><p>Muốn có bản luận giải chuyên sâu, đối chiếu nhiều hệ thống và biên tập theo hồ sơ riêng, hãy liên hệ Minh Triết Phương Đông để được tư vấn gói phù hợp từ <b>199.000đ đến 3.000.000đ</b>.</p><p><b>Zalo:</b> vui lòng dùng kênh Zalo chính thức của dự án để xác nhận giá, phạm vi và thời gian bàn giao. Không chuyển khoản chỉ dựa trên bản HTML offline này.</p></div><hr><p class="foot">Bản đọc được tạo tại thiết bị. Không thay thế tư vấn chuyên môn. Kết quả là diễn giải biểu tượng theo quy ước đã nêu, không phải kết luận khoa học hay định mệnh.</p>';$("report").classList.remove("hidden");document.querySelectorAll("main>section.panel").forEach(x=>x.classList.add("hidden"));window.currentPlain=plain;window.scrollTo({top:0,behavior:"smooth"});};
+document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-selected",String(x===b)));document.querySelectorAll("main>section.panel").forEach(x=>x.classList.toggle("hidden",x.id!==b.dataset.tab));$("report").classList.add("hidden");}));
+$("calcPyth").addEventListener("click",()=>{
+const name=$("pname").value.trim(),birth=$("pbirth").value;if(!name||!validDate(birth)){alert("Vui lòng nhập tên và ngày sinh hợp lệ.");return}
+const map={A:1,J:1,S:1,B:2,K:2,T:2,C:3,L:3,U:3,D:4,M:4,V:4,E:5,N:5,W:5,F:6,O:6,X:6,G:7,P:7,Y:7,H:8,Q:8,Z:8,I:9,R:9};
+const letters=norm(name).replace(/[^A-Z]/g,"").split(""),total=letters.reduce((a,c)=>a+(map[c]||0),0),life=root(digitSum(birth)),expression=root(total);
+const vowels=letters.filter(c=>"AEIOU".includes(c)).reduce((a,c)=>a+map[c],0),consonants=letters.filter(c=>!"AEIOU".includes(c)).reduce((a,c)=>a+map[c],0);
+const body='<div class="metrics"><div class="metric"><b>'+life+'</b><small>Đường đời</small></div><div class="metric"><b>'+expression+'</b><small>Biểu đạt tên</small></div><div class="metric"><b>'+root(vowels)+'</b><small>Nguyên âm</small></div><div class="metric"><b>'+root(consonants)+'</b><small>Phụ âm</small></div></div><h3>Gợi ý tự suy ngẫm</h3><p>Hãy xem các con số như một ngôn ngữ biểu tượng để đặt câu hỏi về thói quen, lựa chọn và mục tiêu. Đối chiếu với trải nghiệm thực tế thay vì coi con số là kết luận về tính cách.</p><p><b>Thực hành:</b> ghi một thế mạnh có bằng chứng, một thói quen muốn điều chỉnh và một hành động nhỏ có thể thực hiện trong bảy ngày.</p>';
+showReport("Bản đọc Pythagoras",name+" · Ngày sinh "+birth,body,"BẢN ĐỌC PYTHAGORAS\nTên: "+name+"\nNgày sinh: "+birth+"\nĐường đời: "+life+"\nBiểu đạt: "+expression+"\nNguyên âm: "+root(vowels)+"\nPhụ âm: "+root(consonants));
+});
+$("calcPsh").addEventListener("click",()=>{
+const name=$("sname").value.trim(),birth=$("sbirth").value,q=$("question").value.trim();if(!name||!validDate(birth)||!q){alert("Vui lòng nhập tên, ngày sinh hợp lệ và câu hỏi.");return}
+const [y,m,d]=dateParts(birth),S=digitSum(birth),R=root(S),D=root(d),M=root(m),Y=root(y);
+const body='<div class="metrics"><div class="metric"><b>'+S+'</b><small>S · Tổng chữ số</small></div><div class="metric"><b>'+R+'</b><small>R · Căn số</small></div><div class="metric"><b>'+D+'</b><small>D · Ngày</small></div><div class="metric"><b>'+M+'</b><small>M · Tháng</small></div><div class="metric"><b>'+Y+'</b><small>Y · Năm</small></div></div><h3>Câu hỏi đang suy xét</h3><p>'+safe(q)+'</p><h3>Ba câu hỏi phản tư</h3><ol><li>Điều gì trong tình huống này nằm trong khả năng chủ động của tôi?</li><li>Tôi đang dựa vào dữ kiện nào, và điều gì mới chỉ là suy đoán?</li><li>Bước nhỏ, an toàn và có thể kiểm chứng nhất trong 24 giờ tới là gì?</li></ol><h3>Lời khuyên</h3><p>Không trao quyền quyết định cho một con số. Hãy kết hợp trải nghiệm, dữ kiện, trách nhiệm với bản thân và sự tham vấn phù hợp. Nếu câu hỏi liên quan sức khỏe, tài chính, pháp lý hoặc an toàn, hãy tìm người có chuyên môn.</p>';
+showReport("Phiếu thấu hiểu — Phật Số Học",name+" · "+birth,body,"PHIẾU THẤU HIỂU — PHẬT SỐ HỌC\nTên: "+name+"\nNgày sinh: "+birth+"\nS: "+S+" | R: "+R+" | D: "+D+" | M: "+M+" | Y: "+Y+"\nCâu hỏi: "+q+"\nGợi ý: xác định dữ kiện, phân biệt điều chủ động được và chọn bước nhỏ an toàn.");
+});
+const hex=["坤","復","師","臨","謙","明夷","升","泰","震","豫","解","小過","漸","蹇","艮","謙","坎","屯","坎","臨","小過","既濟","蹇","比","巽","小畜","家人","益","中孚","節","渙","井","離","旅","鼎","恒","未濟","豐","家人","既濟","兌","履","睽","歸妹","中孚","節","損","臨","乾","姤","訟","遯","同人","无妄","履","大有","兌","夬","革","隨","大過","困","咸","萃"];
+const names=["Khôn","Phục","Sư","Lâm","Khiêm","Minh Di","Thăng","Thái","Chấn","Dự","Giải","Tiểu Quá","Tiệm","Kiển","Cấn","Khiêm (dị bản)","Khảm","Truân","Khảm","Lâm","Tiểu Quá","Ký Tế","Kiển","Tỷ","Tốn","Tiểu Súc","Gia Nhân","Ích","Trung Phu","Tiết","Hoán","Tỉnh","Ly","Lữ","Đỉnh","Hằng","Vị Tế","Phong","Gia Nhân","Ký Tế","Đoài","Lý","Khuê","Quy Muội","Trung Phu","Tiết","Tổn","Lâm","Càn","Cấu","Tụng","Độn","Đồng Nhân","Vô Vọng","Lý","Đại Hữu","Đoài","Quải","Cách","Tùy","Đại Quá","Khốn","Hàm","Tụy"];
+function makeLines(seed){let x=seed>>>0,lines=[];for(let i=0;i<6;i++){x=(1664525*x+1013904223)>>>0;const toss=[0,1,2].map(()=>{x=(1664525*x+1013904223)>>>0;return (x>>>31)?3:2}).reduce((a,b)=>a+b,0);lines.push(toss)}return lines}
+function rngSeed(){const a=new Uint32Array(1);if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(a);else a[0]=Date.now()>>>0;return a[0]}
+$("cast").addEventListener("click",()=>{
+const topic=$("topic").value.trim();if(!topic){alert("Hãy nhập chủ đề muốn suy xét.");return}
+const mode=$("ichingMode").value,now=new Date(),stamp=now.toLocaleString("vi-VN");$("timeInfo").value=stamp;
+let seed;if(mode==="time"){seed=Number(now.getFullYear()+String(now.getMonth()+1).padStart(2,"0")+String(now.getDate()).padStart(2,"0")+String(now.getHours()).padStart(2,"0")+String(now.getMinutes()).padStart(2,"0"));}else seed=rngSeed();
+const lines=makeLines(seed),binary=lines.map(v=>v===7||v===9?1:0),idx=binary.reduce((a,b,i)=>a+b*(1<<i),0),moving=lines.map((v,i)=>(v===6||v===9)?i+1:null).filter(Boolean);
+const changed=binary.map((v,i)=>moving.includes(i+1)?1-v:v),idx2=changed.reduce((a,b,i)=>a+b*(1<<i),0);
+const lineText=lines.map((v,i)=>"Hào "+(i+1)+": "+(v===6?"lão âm (động)":v===7?"thiếu dương":v===8?"thiếu âm":"lão dương (động)")).join("\n");
+const body='<div class="metrics"><div class="metric"><b>'+hex[idx]+'</b><small>Quẻ chủ · '+names[idx]+'</small></div><div class="metric"><b>'+hex[idx2]+'</b><small>Quẻ biến · '+names[idx2]+'</small></div></div><h3>Chủ đề</h3><p>'+safe(topic)+'</p><h3>Sáu hào (từ dưới lên)</h3><ol>'+lines.map((v,i)=>'<li>Hào '+(i+1)+': '+(v===6?"Âm động":v===7?"Dương tĩnh":v===8?"Âm tĩnh":"Dương động")+'</li>').join("")+'</ol><h3>Gợi ý đọc quẻ</h3><p>Quẻ chủ gợi một khung để nhìn tình thế; hào động đánh dấu điểm cần chú ý; quẻ biến gợi hướng thay đổi có thể suy xét. Hãy tra bản Kinh Dịch có xuất xứ rõ ràng trước khi diễn giải quái từ/hào từ. Công cụ này chưa tích hợp toàn văn 64 quẻ và không tự gán lời phán cho quẻ.</p><p class="foot">Phương pháp mô phỏng đồng xu; seed: '+seed+'; thời điểm: '+safe(stamp)+'. Mã quẻ ở đây dùng quy ước nhị phân nội bộ để nhận diện, cần đối chiếu thứ tự Tiên thiên/Hậu thiên trước khi dùng cho nghiên cứu chuyên sâu.</p>';
+showReport("Phiếu lập quẻ Kinh Dịch",stamp,body,"PHIẾU LẬP QUẺ KINH DỊCH\nChủ đề: "+topic+"\nQuẻ chủ: "+names[idx]+" ("+hex[idx]+")\nQuẻ biến: "+names[idx2]+" ("+hex[idx2]+")\n"+lineText+"\nThời điểm: "+stamp+"\nLưu ý: cần đối chiếu bản Kinh Dịch và quy ước quẻ.");
+});
+async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("").slice(0,12).toUpperCase()}
+$("activate").addEventListener("click",async()=>{
+const name=$("licName").value.trim(),key=$("licKey").value.trim().toUpperCase(),m=key.match(/^MTPD1\.([A-Z0-9_-]{2,20})\.(\d{8})\.([A-F0-9]{12})$/);
+if(!name||!m){$("licResult").textContent="Tên hoặc định dạng mã không hợp lệ.";return}
+const user=norm(name).replace(/[^A-Z0-9_-]/g,"").slice(0,20),exp=m[2],expected=await sha(user+"|"+exp+"|MTPD-LOCAL-CHECK-v1");
+if(user!==m[1]||expected!==m[3]){$("licResult").textContent="Mã không khớp tên hoặc checksum.";return}
+const date=exp.slice(0,4)+"-"+exp.slice(4,6)+"-"+exp.slice(6,8);
+if(!validDate(date)||date<new Date().toISOString().slice(0,10)){$("licResult").textContent="Mã đã hết hạn hoặc ngày hết hạn không hợp lệ.";return}
+$("licResult").textContent="Checksum hợp lệ trên thiết bị này đến "+date+". Đây không phải xác thực chống sao chép mạnh; mã có thể được tạo lại khi thuật toán bị phân tích.";
+});
+$("print").addEventListener("click",()=>window.print());
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(window.currentPlain||$("book").innerText);$("copy").textContent="Đã sao chép";}catch(e){const t=document.createElement("textarea");t.value=window.currentPlain||$("book").innerText;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();$("copy").textContent="Đã sao chép";}});
+$("back").addEventListener("click",()=>{$("report").classList.add("hidden");const active=document.querySelector('[data-tab][aria-selected="true"]');$(active?active.dataset.tab:"pyth").classList.remove("hidden");});
+$("timeInfo").value=new Date().toLocaleString("vi-VN");
+})();
+</script></body></html>
