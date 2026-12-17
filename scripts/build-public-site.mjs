@@ -102,7 +102,7 @@ const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let appSw = await readFile(appSwPath, 'utf8');
 appSw = appSw
   .replace(/^\s*['"]\.\/tien-do\.html['"],?\s*$/gmu, '')
-  .replace(/['\"]\\.\\/so-sach-thu-vien\\.html['\"],?/gu, '')
+  .replace(/['"]\.\/so-sach-thu-vien\.html['"],?/gu, '')
   .replace(/^\s*['"]\.\.\/research\/[^'"]+['"],?\s*$/gmu, '')
   .replace(/^\s*['"]\.\.\/data\/catalog\/(?:so-register-extended|ritual-evidence-register|ritual-collections)\.json['"],?\s*$/gmu, '');
 await writeFile(appSwPath, appSw, 'utf8');
