@@ -14,6 +14,13 @@ const files = (await walk(root)).sort();
 const expected = [
   'bang-gia.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
+  'bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  'bien-khao/tu-vi-dau-so-dan-nhap.html',
+  'bien-khao/phat-so-hoc-dan-nhap.html',
+  'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  'bien-khao/phong-thuy-dan-nhap.html',
+  'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  'bien-khao/sinh-trac-van-tay-dan-nhap.html',
   'dat-dich-vu/index.html',
   'index.html',
   'manifest.webmanifest',
@@ -76,4 +83,22 @@ assert.ok(essay.includes('Biên khảo bởi Tác giả: Viễn Phương · Hi�
 assert.match(sw, /minh-triet-approved-public-v1/u);
 assert.ok(sw.includes('/dat-dich-vu/') && sw.includes('/xuong-so/'));
 assert.doesNotMatch(sw, /preview-site|\/research\/|livestream|design-review|source-register|tien-do/i);
-console.log('PASS: exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');
+const researchPages = [
+  'bien-khao/bat-tu-tu-tru-dan-nhap.html',
+  'bien-khao/tu-vi-dau-so-dan-nhap.html',
+  'bien-khao/phat-so-hoc-dan-nhap.html',
+  'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  'bien-khao/phong-thuy-dan-nhap.html',
+  'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
+  'bien-khao/sinh-trac-van-tay-dan-nhap.html'
+];
+for (const file of researchPages) {
+  const page = await readFile(resolve(root, file), 'utf8');
+  assert.match(page, /Tác giả \/ Chủ biên Khảo cứu &amp; Học thuật:<\/strong> Viễn Phương/u, 'Missing author byline in ' + file);
+  assert.match(page, /Hiệu:<\/strong> Hàn Viễn/u, 'Missing courtesy name in ' + file);
+  assert.match(page, /Lâm Mộc Lan/u, 'Missing literary byline in ' + file);
+  assert.match(page, /© 2026 Minh Triết Phương Đông/u, 'Missing copyright in ' + file);
+}
+for (const file of researchPages) assert.ok(home.includes(file.replace('bien-khao/','/bien-khao/')), 'Homepage missing research entry: ' + file);
+
+console.log('PASS: seven authored research pages, exact public allowlist, privacy scan, six-tier pricing, concierge intake, Sớ PDF workshop, approved essay and PWA cache.');
