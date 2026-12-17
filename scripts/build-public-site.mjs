@@ -43,11 +43,14 @@ publicAllInOne = replaceJsonScript(publicAllInOne, 'zhouyi-stress-data', records
   id:record.id,hanViet:record.hanViet,name:record.name,
   stressCompanion:record.stressCompanion?pickFields(record.stressCompanion,['axis1','axis2','axis3','axis4','axis5']):undefined
 })));
+publicAllInOne = replaceJsonScript(publicAllInOne, 'psh-matrix', data =>
+  pickFields(data, ['schemaVersion','title','disclaimer','formula','atoms','personalYearAtoms','questionLenses','interactions'])
+);
 publicAllInOne = publicAllInOne.replace(
   '<p>Dữ liệu chữ Hán: qingshano/yijing-data, commit 85479622197efde01d98199ded59a91871e12660, giấy phép MIT. Đây là bản chép cấu trúc nhận bản Chu Dịch, chưa phải bản hiệu khám học thuật. Âm Hán-Việt và lớp phản tư tâm lý/quản trị là phần biên soạn riêng của Minh Triết.</p>',
   '<p>Dữ liệu Chu Dịch được sử dụng theo giấy phép MIT; đây là bản chép cấu trúc nhận bản, chưa phải bản hiệu khám học thuật. Âm Hán-Việt và lớp phản tư tâm lý/quản trị là phần biên soạn riêng của Minh Triết.</p>'
 );
-if (/sourceRepository|sourceCommit|sourceNotice|sourceCombinedText|editorialCorrections|qingshano\/yijing-data|85479622197efde01d98199ded59a91871e12660/u.test(publicAllInOne)) throw new Error('Internal All-in-One metadata remains.');
+if (/sourceRepository|sourceCommit|sourceLicense|sourceNotice|sourceCombinedText|editorialCorrections|textBasis|qingshano\/yijing-data|85479622197efde01d98199ded59a91871e12660/u.test(publicAllInOne)) throw new Error('Internal All-in-One metadata remains.');
 await writeFile(resolve(out,'all-in-one-offline.html'),publicAllInOne,'utf8');
 await copy('public-site/bien-khao/bat-tu-tu-tru-dan-nhap.html', 'bien-khao/bat-tu-tu-tru-dan-nhap.html');
 await copy('public-site/bien-khao/tu-vi-dau-so-dan-nhap.html', 'bien-khao/tu-vi-dau-so-dan-nhap.html');
