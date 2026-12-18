@@ -160,3 +160,15 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - Build/validator trên HEAD mới: chờ GitHub Actions; chưa được đánh dấu PASS.
 
 - Cập nhật assertion để không còn nhắc đường dẫn/tên file JSON rời: allowlist hiện xác nhận không chứa artifact `.json` độc lập. Commit code cuối `00aa168b837b60d5403eececef19c29edda41056`.
+
+
+## Ca TASK QUEUE RUNNER — 2026-12-18 15:22 Asia/Ho_Chi_Minh
+- **Mục chọn:** G1-02 (ưu tiên đầu tiên còn mở). G1-03/G1-04 chưa bắt đầu vì phụ thuộc G1-02 và chưa có build/validator đạt trên cùng HEAD.
+- **Branch xác minh:** `feature/author-metadata-master-intros-and-all-in-one-tool-2026-12-17`; GitHub branch lookup trả đúng một nhánh khớp. HEAD xác minh bằng fetch commit: `e04400caef23eeca6b3226a07efbd7d4aaf102b0`.
+- **TASKS/AGENTS đã đọc trực tiếp:** TASKS blob `5a827d9b03e8e72ec84e37d573c3287cc869c018`; AGENTS blob `b1a9247babf0be8cd5fa5977a3eced021a7deb0c`. Quy tắc UI, exact public allowlist, privacy, same-SHA validation và không đánh dấu khi thiếu test được giữ nguyên.
+- **PR/CI:** PR #74 đã MERGED ngày 17/12/2026, merge commit `3f53645bbf1e25dda00fac7880f77bcbfe649b37`; không thực hiện merge trong ca này. GitHub workflow-run lookup trên HEAD `e04400caef23eeca6b3226a07efbd7d4aaf102b0` trả `push=[]` và `pull_request=[]`; do đó không có run/check evidence gắn với HEAD hiện tại. PR #87 là PR khác, OPEN, base `main`, không phải PR #74 và không được dùng làm bằng chứng cho branch này.
+- **Artifact/source inspection:** đọc `data/matrix/kinh-dich-64.json` để xác nhận đây là dữ liệu ma trận Kinh Dịch đã có, không chọn G2-01 để tạo batch trùng. Commit HEAD `e04400c` sửa URL scan trong `scripts/validate-public-site.mjs` từ `content` sang `publicText`; đây chỉ là diff source, không phải kết quả chạy validator.
+- **Lệnh/kiểm thử:** `fetch_file(TASKS.md, AGENTS.md)`, branch lookup, `fetch_commit(HEAD)`, `fetch_commit_workflow_runs(HEAD, push)`, `fetch_commit_workflow_runs(HEAD, pull_request)`, `fetch_file(data/matrix/kinh-dich-64.json)`. Kết quả: source/file retrieval PASS; branch/HEAD xác định PASS; CI/build/validator/browser QA trên HEAD **NOT VERIFIED** vì không có workflow run và môi trường này không có checkout/runtime repository để chạy lệnh Node tại chỗ.
+- **Blocker và thử đường vòng:** nguyên nhân cụ thể hiện có là GitHub Actions chưa tạo workflow run trên SHA này (không có job/steps/log để phân tích); chưa thể kết luận lỗi source hay runner. Đã thử tra cứu cả push và pull_request theo đúng SHA, không có run. Không rerun vì không có run/job ID; không đổi workflow hoặc secrets khi chưa có log chứng minh nguyên nhân.
+- **Kết luận:** G1-02 vẫn `[ ] BLOCKED / NOT VERIFIED`; không đánh dấu DONE, không sửa source, không sửa main/release, không merge/deploy.
+- **Mục tiếp theo:** (1) G1-02 — khôi phục/tạo được workflow run trên đúng HEAD rồi chạy Build Public + validator/privacy scan; (2) chỉ sau khi G1-02 đạt mới làm G1-03 browser QA desktop/tablet/mobile. Owner: CHƯA PHÂN CÔNG. Không có agent nào được xác nhận nhận việc.
