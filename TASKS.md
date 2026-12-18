@@ -172,3 +172,15 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - **Blocker và thử đường vòng:** nguyên nhân cụ thể hiện có là GitHub Actions chưa tạo workflow run trên SHA này (không có job/steps/log để phân tích); chưa thể kết luận lỗi source hay runner. Đã thử tra cứu cả push và pull_request theo đúng SHA, không có run. Không rerun vì không có run/job ID; không đổi workflow hoặc secrets khi chưa có log chứng minh nguyên nhân.
 - **Kết luận:** G1-02 vẫn `[ ] BLOCKED / NOT VERIFIED`; không đánh dấu DONE, không sửa source, không sửa main/release, không merge/deploy.
 - **Mục tiếp theo:** (1) G1-02 — khôi phục/tạo được workflow run trên đúng HEAD rồi chạy Build Public + validator/privacy scan; (2) chỉ sau khi G1-02 đạt mới làm G1-03 browser QA desktop/tablet/mobile. Owner: CHƯA PHÂN CÔNG. Không có agent nào được xác nhận nhận việc.
+
+
+## Ca TASK QUEUE RUNNER — 2026-12-18 19:17 Asia/Ho_Chi_Minh
+- **Mục chọn:** G1-02 (mục ưu tiên còn mở đầu tiên). G1-03 và G1-04 chưa chọn vì phụ thuộc G1-02; không có bằng chứng một agent/owner khác đang nhận G1-02. TASKS vẫn ghi owner CHƯA PHÂN CÔNG.
+- **Branch:** xác minh tồn tại đúng nhánh `feature/author-metadata-master-intros-and-all-in-one-tool-2026-12-17`. HEAD hiện hành được đối chiếu theo nhật ký và fetch commit: `e04400caef23eeca6b3226a07efbd7d4aaf102b0` (commit “Exclude internal comments and code samples from public URL scan”).
+- **TASKS/AGENTS:** đọc trực tiếp cả hai trên đúng branch. Giữ nguyên G1-02 [ ] / BLOCKED / NOT VERIFIED; không đánh dấu hoàn tất khi thiếu build và validator chạy thật.
+- **PR #74:** merge commit `3f53645bbf1e25dda00fac7880f77bcbfe649b37` xác nhận PR #74 đã MERGED ngày 17/12/2026. Nhánh feature vẫn tồn tại và có commit sau đó; không thực hiện thao tác merge nào trong ca này.
+- **CI trên HEAD `e04400caef23eeca6b3226a07efbd7d4aaf102b0`:** tra workflow runs theo cả `push` và `pull_request` đều trả danh sách rỗng; combined commit statuses cũng rỗng. Không có workflow/job/step/log để kết luận source pass hoặc fail. Build, validator, privacy scan và browser QA: **NOT VERIFIED**.
+- **Lệnh/thao tác kiểm chứng:** fetch TASKS.md + AGENTS.md; branch lookup; fetch commit; fetch workflow runs (push + pull_request); get combined commit status; tra cứu PR/merge commit. Kết quả retrieval/branch/commit: PASS; CI evidence: NONE.
+- **Blocker:** môi trường connector không cung cấp checkout/runtime Node để chạy `node scripts/build-public-site.mjs` và `node scripts/validate-public-site.mjs`; GitHub Actions chưa tạo run trên HEAD này. Không có run ID để rerun. Không sửa workflow/secrets, không tạo runner, không sửa main/release, không merge/deploy.
+- **Kết luận:** G1-02 vẫn **[ ] BLOCKED / NOT VERIFIED**. Không có artifact source mới; mục nhật ký này chỉ ghi bằng chứng kiểm tra trạng thái.
+- **Mục tiếp theo:** (1) G1-02 — khi có runner/checkout, chạy build + validator + exact allowlist/privacy scan trên cùng SHA; (2) G1-03 — browser QA desktop/tablet/mobile chỉ sau khi G1-02 PASS.
