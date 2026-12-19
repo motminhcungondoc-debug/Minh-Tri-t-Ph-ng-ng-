@@ -10,7 +10,7 @@
     "public_release_prohibited": true
   },
   "naming": {
-    "filename_rule": "ASCII code only; no diacritics; zero-padded 3-digit sequence.",
+    "filename_rule": "ASCII code only; no diacritics; sequence zero-padded to at least 3 digits and expands to 4+ digits when a category exceeds 999 records.",
     "data_path": "/data/{CODE}.json",
     "preview_path": "/preview/{CODE}.html",
     "cover_path": "/preview/assets/{CODE}.webp",
@@ -22,7 +22,8 @@
       "commentary",
       "application_notes"
     ],
-    "content_layers_are_not_created_by_this_manifest": true
+    "content_layers_are_not_created_by_this_manifest": true,
+    "code_pattern": "^[A-Z]{2,3}-[0-9]{3,}$"
   },
   "prefix_definitions": {
     "PG": "Sớ records tagged phat",
