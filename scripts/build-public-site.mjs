@@ -68,7 +68,71 @@ for (const [source, target] of pages) await copyFile(source, target);
 // Preserve both original applications and the shared public runtime.
 await copyTree('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
 await copyTree('preview-site', 'preview-site');
+
 await copyTree('src', 'src');
+
+// Publish a clean app shell without the internal progress report.
+const publicAppIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
+let publicAppIndex = await readFile(publicAppIndexPath, 'utf8');
+const progressStart = publicAppIndex.indexOf('<section id="tien-do"');
+if (progressStart >= 0) {
+  const sectionTokens = /<\/?section\b[^>]*>/gu;
+  sectionTokens.lastIndex = progressStart;
+  let depth = 0;
+  let match;
+  let progressEnd = -1;
+  while ((match = sectionTokens.exec(publicAppIndex))) {
+    if (match[0].startsWith('</')) depth -= 1;
+    else depth += 1;
+    if (depth === 0) { progressEnd = sectionTokens.lastIndex; break; }
+  }
+  if (progressEnd > progressStart) publicAppIndex = publicAppIndex.slice(0, progressStart) + publicAppIndex.slice(progressEnd);
+}
+await writeFile(publicAppIndexPath, publicAppIndex, 'utf8');
+
+// Remove stale app precache entries that point to pages absent from the public package.
+const publicAppSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
+let publicAppSw = await readFile(publicAppSwPath, 'utf8');
+publicAppSw = publicAppSw.split('\n').filter(line =>
+  !/^\s*['"]\.\/(?:khong-gian-chua|an-sinh-tang-ni|thu-vien-tri-thuc|tien-do|so-sach-thu-vien)\.html['"],?\s*$/.test(line)
+).join('\n');
+await writeFile(publicAppSwPath, publicAppSw, 'utf8');
+
+// Remove third-party provenance from the public dictionary payload while preserving lookup data.
+for (const dictionaryName of ['han-dictionary.json', 'nom-dictionary.json']) {
+  const dictionaryPath = resolve(out, 'preview-site/data', dictionaryName);
+  const dictionary = JSON.parse(await readFile(dictionaryPath, 'utf8'));
+  delete dictionary.sources;
+  delete dictionary.source_policy;
+  for (const entry of dictionary.entries || []) {
+    delete entry.source_ids;
+    delete entry.source_url;
+    delete entry.attestation;
+  }
+  await writeFile(dictionaryPath, JSON.stringify(dictionary, null, 2) + '\n', 'utf8');
+}
+
+// Publish only a reader-facing Thủy Lục summary, never the internal dossier, shelfmarks or rights ledger.
+const ritualPublicPath = resolve(out, 'preview-site/data/ritual-monograph-thuy-luc.json');
+const ritualRaw = JSON.parse(await readFile(ritualPublicPath, 'utf8'));
+const redactPublicText = value => String(value ?? '')
+  .replace(/\b(?:AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+)\b/gu, 'một bản tư liệu')
+  .replace(/https?:\/\/\S+/gu, '')
+  .replace(/\s{2,}/gu, ' ')
+  .trim();
+const ritualPublic = {
+  schema_version: ritualRaw.schema_version,
+  title: ritualRaw.title,
+  status: 'Bản tóm lược nghiên cứu đang tiếp tục đối chiếu',
+  scope: redactPublicText(ritualRaw.scope),
+  tradition: redactPublicText(ritualRaw.tradition),
+  region: redactPublicText(ritualRaw.region),
+  period: redactPublicText(ritualRaw.period),
+  primary_questions: (ritualRaw.primary_questions || []).map(redactPublicText),
+  provisional_findings: (ritualRaw.provisional_findings || []).map(redactPublicText)
+};
+await writeFile(ritualPublicPath, JSON.stringify(ritualPublic, null, 2) + '\n', 'utf8');
+
 
 // Only the data files actually consumed by the original app are copied.
 // Internal source registers and raw seed datasets remain outside the release.
@@ -160,7 +224,7 @@ const sw = [
   '})()));',
   "self.addEventListener('activate', event => event.waitUntil((async () => {",
   '  const keys = await caches.keys();',
-  "  await Promise.all(keys.filter(key => key.startsWith('minh-triet-') && key !== CACHE).map(key => caches.delete(key)));",
+  "  await Promise.all(keys.filter(key => key.startsWith('minh-triet-approved-public-') && key !== CACHE).map(key => caches.delete(key)));",
   '  await self.clients.claim();',
   '})()));',
   "self.addEventListener('fetch', event => {",
