@@ -34,7 +34,6 @@ const forbiddenTerms = [
   /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
 ];
 const allowedExternal = [
-  /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org$/i
@@ -45,7 +44,11 @@ for (const file of files) {
   const content = await readFile(resolve(root, file), 'utf8');
   for (const term of forbiddenTerms) assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
   const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
-  for (const url of urls) assert.ok(allowedExternal.some(rule => rule.test(url)), 'Unapproved external URL in ' + file + ': ' + url);
+  for (const url of urls) {
+    if (file === 'sitemap.xml' && url === 'http://www.sitemaps.org/schemas/sitemap/0.9') continue;
+    assert.ok(allowedExternal.some(rule => rule.test(url)), 'Unapproved external URL in ' + file + ': ' + url);
+  }
+  assert.doesNotMatch(content, /zalo\.me/iu, 'Unverified contact destination found in ' + file);
 }
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
@@ -53,7 +56,7 @@ assert.equal(alias, home, 'The legacy route must match the root app shell exactl
 for (const id of ['001','002','003']) {
   const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
   assert.match(page, /Dữ liệu hoàn toàn giả lập/u);
-  assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
+  assert.match(page, /href="\/dat-dich-vu\/"/u);
   assert.match(page, /199\.000đ/u);
   assert.match(page, /canonical/u);
 }
@@ -67,5 +70,3 @@ for (const id of ['001','002','003']) {
   assert.ok(sw.includes(path), 'Missing sample from service worker cache: ' + path);
 }
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
-assert.ok(intake.includes('https://zalo.me/09885599920'));
-console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and Zalo CTA.');
