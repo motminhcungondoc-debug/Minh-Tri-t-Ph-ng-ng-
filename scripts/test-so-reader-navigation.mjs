@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 import { chromium } from 'playwright';
 
 const port = Number(process.env.PORT || 4174);
-const base = `http://127.0.0.1:${port}/minh-triet-phuong-dong/khoa-nghi-so-sach.html`;
+const base = \`http://127.0.0.1:\${port}/minh-triet-phuong-dong/khoa-nghi-so-sach.html\`;
 const server = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { stdio: 'ignore' });
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -25,12 +25,13 @@ try {
       await page.locator('#soPreview').click();
       await page.locator('#soReader').waitFor({ state: 'visible' });
       const total = await page.locator('#soPageCount').innerText();
-      assert.match(total, /Trang 1\\/[2-9]|Trang 1\\/[1-9][0-9]/, 'Reader sample must contain multiple pages.');
+      const pageTotal = Number(total.match(/Trang 1\/(\d+)/)?.[1] || 0);
+      assert.ok(pageTotal > 1, 'Reader sample must contain multiple pages.');
       await page.locator('#soNextPage').click();
-      assert.equal(await page.locator('#soPageNumber').innerText(), '2', 'Next button did not advance.');
+      await page.waitForFunction(() => document.querySelector('#soPageNumber')?.textContent === '2');
       await page.locator('#soReaderPage').focus();
       await page.keyboard.press('ArrowRight');
-      assert.equal(await page.locator('#soPageNumber').innerText(), '3', 'ArrowRight did not advance.');
+      await page.waitForFunction(() => document.querySelector('#soPageNumber')?.textContent === '3');
       await page.locator('#soReaderPage').evaluate(el => {
         el.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, pointerId: 1, pointerType: 'touch', clientX: 300, clientY: 300 }));
         el.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, pointerId: 1, pointerType: 'touch', clientX: 295, clientY: 200 }));
@@ -42,7 +43,7 @@ try {
       });
       await page.waitForFunction(() => document.querySelector('#soPageNumber')?.textContent === '4');
       await page.locator('#soPrevPage').click();
-      assert.equal(await page.locator('#soPageNumber').innerText(), '3', 'Previous button did not return.');
+      await page.waitForFunction(() => document.querySelector('#soPageNumber')?.textContent === '3');
       assert.deepEqual(errors, [], 'Reader emitted browser errors.');
       await page.close();
     }
