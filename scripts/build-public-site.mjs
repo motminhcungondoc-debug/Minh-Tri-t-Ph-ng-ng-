@@ -95,7 +95,7 @@ const publicAppSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let publicAppSw = await readFile(publicAppSwPath, 'utf8');
 const appFilesMatch = publicAppSw.match(/const FILES=\[([\s\S]*?)\];/u);
 if (appFilesMatch) {
-  const declaredFiles = JSON.parse('[' + appFilesMatch[1] + ']');
+  const declaredFiles = [...appFilesMatch[1].matchAll(/['\"]([^'\"]+)['\"]/gu)].map(match => match[1]);
   const availableFiles = [];
   for (const file of declaredFiles) {
     try { await access(resolve(out, 'minh-triet-phuong-dong', file)); availableFiles.push(file); }
