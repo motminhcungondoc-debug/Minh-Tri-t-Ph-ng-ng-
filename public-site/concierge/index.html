@@ -8,7 +8,7 @@
 <div class="eyebrow">PHIẾU TIẾP NHẬN TINH GỌN · MỖI MÀN HÌNH MỘT CÂU HỎI</div><div class="progress"><span id="bar"></span></div>
 <div id="screen" aria-live="polite"></div>
 <div class="actions"><button class="btn alt" id="back" type="button">Quay lại</button><button class="btn" id="next" type="button" disabled>Tiếp tục</button></div>
-<div class="note">Thông tin được xử lý ngay trong trình duyệt ở bước tạo đơn. Website không tự gửi ngày sinh, nội dung riêng tư hay dữ liệu quẻ lên máy chủ. Khi bấm nút Zalo, cậu sẽ tự kiểm tra nội dung đã sao chép và chủ động gửi.</div>
+<div class="note">Thông tin được xử lý ngay trong trình duyệt ở bước tạo đơn. Website không tự gửi ngày sinh, nội dung riêng tư hay dữ liệu quẻ lên máy chủ. Sau khi tạo đơn, bạn có thể sao chép nội dung để tự lưu và gửi qua kênh liên hệ chính thức khi được công bố.</div>
 </section>
 <section class="panel"><div class="eyebrow">SÁU CỘNG ĐỒNG ĐỒNG HÀNH</div><h2>Quyền tham gia theo cấp dịch vụ</h2>
 <div class="choices">
@@ -25,7 +25,7 @@
 <script>
 const tiers=[
 {id:"free",label:"Sơ Tâm",price:0,pages:"Trao đổi khởi điểm",detail:"Trải nghiệm gieo duyên ban đầu; không bắt buộc chọn gói trả phí.",community:0},
-{id:"intro",label:"Ưu đãi Phật Số Học",price:199000,pages:"Theo phạm vi xác nhận",detail:"Chỉ 03 đơn đầu tiên; phải xác nhận còn suất qua Zalo.",community:0},
+{id:"intro",label:"Ưu đãi Phật Số Học",price:199000,pages:"Theo phạm vi xác nhận",detail:"Chỉ 03 đơn đầu tiên; chỉ nhận sau khi xác nhận còn suất, phạm vi và điều kiện bàn giao.",community:0},
 {id:"t1",label:"Khai Tâm",price:500000,pages:"Tối thiểu 06 trang",detail:"Một vấn đề, một hệ thống; kết hợp tâm lý và triết học.",community:1},
 {id:"t2",label:"Định Hướng",price:1000000,pages:"Tối thiểu 11 trang",detail:"Đối chiếu hai hệ; triết học Đông–Tây, lịch sử và văn học.",community:2},
 {id:"t3",label:"Thấu Suốt",price:1500000,pages:"Tối thiểu 16 trang",detail:"Tổng hợp ba hệ; bản thân, tâm lý, gia đình và chu kỳ.",community:3},
@@ -63,8 +63,8 @@ function review(){
  const division={menh:"Mệnh Lý & Phật Số Học",dich:"Kinh Dịch & Biến Dịch Học",quanam:"Quẻ Quan Âm"}[answers.division]||"";
  const state={calm:"Tương đối bình ổn",worry:"Lo lắng, áp lực",stuck:"Bế tắc",uncertain:"Phân vân",change:"Muốn thay đổi",other:"Khác"}[answers.state]||"";
  const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
- screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự gửi yêu cầu này qua Zalo. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép đơn & mở Zalo</button><a class="btn alt" href="/xuong-so/">Đặt dịch vụ soạn Sớ PDF</a></div>';
- document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}window.location.href="https://zalo.me/09885599920";};
+ screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự lưu, chủ động gửi yêu cầu qua kênh liên hệ chính thức khi được công bố. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép nội dung đơn</button><a class="btn alt" href="/xuong-so/">Đặt dịch vụ soạn Sớ PDF</a></div>';
+ document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}document.getElementById("send").textContent="Đã sao chép nội dung đơn";};
  document.getElementById("consent").onchange=e=>document.getElementById("send").disabled=!e.target.checked;
  bar.style.width="100%";next.disabled=true;back.disabled=false;back.onclick=()=>{step=questions.length-1;draw();};
 }
