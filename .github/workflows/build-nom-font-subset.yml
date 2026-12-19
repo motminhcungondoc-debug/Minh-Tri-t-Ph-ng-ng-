@@ -3,9 +3,12 @@ on:
   push:
     branches:
       - feature/han-nom-research-library-v0.1
+      - feature/han-nom-font-coverage-2026-12-19
     paths:
       - 'preview-site/data/han-dictionary.json'
       - 'preview-site/data/nom-dictionary.json'
+      - 'public-site/research/data/han-dictionary.json'
+      - 'public-site/research/data/nom-dictionary.json'
       - 'scripts/build-nom-font-subset.py'
       - '.github/workflows/build-nom-font-subset.yml'
   workflow_dispatch:
@@ -39,8 +42,8 @@ jobs:
           python scripts/build-nom-font-subset.py \
             --font-a "${{ steps.fonts.outputs.font_a }}" \
             --font-b "${{ steps.fonts.outputs.font_b }}" \
-            --han-data preview-site/data/han-dictionary.json \
-            --nom-data preview-site/data/nom-dictionary.json \
+            --han-data public-site/research/data/han-dictionary.json \
+            --nom-data public-site/research/data/nom-dictionary.json \
             --output-dir preview-site/fonts
           cp /usr/share/doc/fonts-hanazono/copyright preview-site/fonts/LICENSE-Hanazono.txt
       - name: Commit generated font assets
