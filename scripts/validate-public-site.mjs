@@ -233,6 +233,17 @@ assert.doesNotMatch(JSON.stringify(publicRitual), /SRC-|WIT-|AC\\.\\d+|VHt\\.\\d
 const rootServiceWorker = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(rootServiceWorker, /key\\.startsWith\\('minh-triet-approved-public-'/u);
 
+const publicTranslation = JSON.parse(await readFile(resolve(root, 'preview-site/data/translation-pipeline-sample.json'), 'utf8'));
+assert.equal(Object.hasOwn(publicTranslation, 'provenance'), false);
+assert.equal(Object.hasOwn(publicTranslation, 'witnesses'), false);
+assert.equal(Object.hasOwn(publicTranslation, 'rights_status'), false);
+const publicPrayer = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
+assert.equal(Object.hasOwn(publicPrayer, 'research_references'), false);
+assert.ok(publicPrayer.prayers.every(prayer => !Object.hasOwn(prayer, 'source_status') && !Object.hasOwn(prayer, 'review_status')));
+const publicRitualResearch = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-research.json'), 'utf8'));
+assert.equal(Object.hasOwn(publicRitualResearch.sample_case || {}, 'rights_status'), false);
+const publicNom = JSON.parse(await readFile(resolve(root, 'preview-site/data/nom-dictionary.json'), 'utf8'));
+assert.doesNotMatch(publicNom.notice || '', /quyền tái phân phối|Nom Foundation|https?:\\/\\//iu);
 const publicTool = await readFile(resolve(root, 'tools/minh-triet-all-in-one-offline.html'), 'utf8');
 assert.match(publicTool, /MIT License/u);
 assert.doesNotMatch(publicTool, /qingshano\\/yijing-data|85479622197efde01d98199ded59a91871e12660|github\\.com\\/qingshano/u);
