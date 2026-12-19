@@ -205,3 +205,27 @@ Mỗi bộ mẫu phải có đầu vào giả lập được ghi rõ, phương p
 - **Artifact/commit:** chỉ cập nhật nhật ký ca này trong TASKS.md; không sửa source, UI, dữ liệu gốc, allowlist, main/release hoặc production. G1-02 vẫn [ ] / BLOCKED / NOT VERIFIED; không đánh dấu [x].
 - **Blocker cụ thể:** GitHub chưa tạo workflow run trên HEAD hiện tại và phiên connector không có local checkout/runtime. Vì không có job/log, chưa thể kết luận lỗi source, workflow bootstrap hay runner allocation.
 - **Mục tiếp theo:** (1) G1-02 — có runner/checkout thì chạy build + validator/privacy scan trên cùng HEAD; (2) chỉ sau PASS mới làm G1-03 browser QA desktop/tablet/mobile 360/390/412/768/1024 px.
+
+
+## 7-day handover sprint — started 19/12/2026 (Asia/Ho_Chi_Minh)
+Target deadline: 26/12/2026 16:52 ICT (seven days from Founder instruction). Daily Founder report due before 21:00. This section records new evidence only; it does not mark any content, QA or release item DONE without full evidence.
+
+### Day 1 — actual evidence and blockers
+- Render public build failure identified from deploy `dep-dchv4k4s728c73eadqug`: `node scripts/build-public-site.mjs && node scripts/validate-public-site.mjs` generated 9 approved routes, then validator failed because the exact standard sitemap namespace `http://www.sitemaps.org/schemas/sitemap/0.9` was treated as an unapproved external URL. Last successful Render deploy: `dep-dchufpjl550s73ftrvs0`, commit `927ad7b67e337868eacbc48759d72fb0f62fefe8`. No new deploy was triggered.
+- PR #89 (DRAFT): remove the Zalo destination confirmed by Founder as belonging to another person from the public home, pricing/sample CTA, intake and Sớ workshop; keep copy-only intake until a verified first-party contact is supplied; validator exception is scoped to the exact sitemap namespace only. Head `6161a43c28ebea65b2cd58ac7d4365b38f7e4092`. Build Public #1350 and Mobile QA #743 FAILED with `steps=[]` and no logs; therefore build, validator and browser QA remain NOT VERIFIED. Link: https://github.com/motminhcungondoc-debug/Minh-Tri-t-Ph-ng-ng-/pull/89.
+- PR #90 (DRAFT): reader page navigation now supports Pointer Events, ArrowLeft/ArrowRight and guards rapid overlapping turns; Playwright regression script added. Head `cfb6a677584e86087983d9bfe2039bc5a0fcbfa1`. Browser test NOT VERIFIED. Link: https://github.com/motminhcungondoc-debug/Minh-Tri-t-Ph-ng-ng-/pull/90.
+- PR #91 (DRAFT): internal Hán-Nôm font coverage branch uses 1,012 Han entries + 66 Nôm entries = 1,059 unique codepoints; current bundled font report contains only 17 codepoints. Added BMP CJK unicode ranges and switched subset inputs to internal full corpora. Head `5a258afda42f2c38ab75984b69d68dcdd4298307`. Font-generation workflow has not run; generated font and mobile glyph rendering NOT VERIFIED. Link: https://github.com/motminhcungondoc-debug/Minh-Tri-t-Ph-ng-ng-/pull/91.
+- Inventory snapshot (Notion 15/12/2026): 181 Sớ title records, 181/181 not transcribed and commercial rights not cleared; 50/50 ritual entries not transcribed and rights review required; 41 collections and 21 witnesses are indexes/evidence, not completed texts. No full-text item is counted complete from catalogue records.
+- Contact blocker: the unverified Zalo destination is not used in the new public source. No replacement contact has been assumed or added.
+
+### Seven-day execution order (proposed targets, not completed work)
+- Day 1–2: freeze inventory snapshot and code mapping without altering originals; unblock public build/validator; generate and verify Hán-Nôm fonts; test reader on desktop/mobile; confirm the correct contact route.
+- Day 3–5: produce only source-backed, rights-cleared four-layer content (original/transcription, translation, notes, application commentary); move each finished work to private `/data/` and `/preview/` with a cover under 200 KB and a 150-word summary. Do not transcribe or publish works lacking source scans or rights.
+- Day 6: test exact public allowlist, privacy, font coverage, reader navigation, 8 pricing cards, preview-to-unlock flow, performance and desktop/mobile behavior on the same head SHA.
+- Day 7: prepare handover package and release only if all gates pass; otherwise report the specific unmet gates and do not launch a misleading commercial release.
+
+### Next 1–2 tasks
+1. G1-02: obtain a runnable GitHub Build Public + validator job for PR #89 and confirm the scoped sitemap fix on the exact head; do not merge while CI/browser QA is failed or missing.
+2. Font/reader: obtain a real font-generation run for PR #91 and browser QA for PR #90; keep all outputs internal until verified.
+
+Status: PARTIAL / NOT VERIFIED. Owner: CHƯA PHÂN CÔNG outside COO self-execution. No main/release edits, merge, production deploy, payment activation, permission/secret change, external contact, or original-data overwrite performed.
