@@ -31,6 +31,9 @@ const requireFiles = [
   'src/phat-so-hoc/birth-reading.js',
   'data/catalog/knowledge-domains.json',
   'data/catalog/phat-so-hoc-profile-modules-v2.json',
+  'data/catalog/so-register-extended.json',
+  'data/catalog/ritual-evidence-register.json',
+  'data/catalog/ritual-collections.json',
   'data/catalog/source-register.json',
   'data/questionnaires/intake-v1.json',
   'preview-site/data/source-register.json',
@@ -209,6 +212,19 @@ for (const name of ['han-dictionary.json', 'nom-dictionary.json']) {
   assert.equal(Object.hasOwn(dictionary, 'sources'), false);
   assert.ok((dictionary.entries || []).every(entry => !Object.hasOwn(entry, 'source_ids') && !Object.hasOwn(entry, 'source_url')));
 }
+const soIndex = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
+assert.ok(soIndex.records.length >= 1);
+assert.ok(soIndex.records.every(record => !Object.hasOwn(record, 'source_refs') && !Object.hasOwn(record, 'source_note') && !Object.hasOwn(record, 'editorial_status')));
+const ritualIndex = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
+assert.ok(ritualIndex.ritual_entries.length >= 1);
+assert.equal(ritualIndex.work_witnesses.length, 0);
+assert.ok(ritualIndex.ritual_entries.every(entry => !Object.hasOwn(entry, 'source_refs') && !Object.hasOwn(entry, 'rights_status')));
+const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
+assert.ok(ritualCollections.collections.length >= 1);
+assert.ok(ritualCollections.collections.every(entry => !Object.hasOwn(entry, 'evidence') && !Object.hasOwn(entry, 'source_status')));
+const publicKhoaPage = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+assert.doesNotMatch(publicKhoaPage, /rightsLabels|Mở nguồn gốc|Quyền văn bản:|Nguồn đối chiếu:/u);
+assert.ok(['../data/catalog/so-register-extended.json', '../data/catalog/ritual-evidence-register.json', '../data/catalog/ritual-collections.json'].every(path => publicAppSw.includes(path)));
 const publicRitual = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-monograph-thuy-luc.json'), 'utf8'));
 assert.equal(Object.hasOwn(publicRitual, 'evidence'), false);
 assert.equal(Object.hasOwn(publicRitual, 'manuscript_register'), false);
