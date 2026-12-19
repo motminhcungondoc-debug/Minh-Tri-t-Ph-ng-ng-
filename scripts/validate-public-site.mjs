@@ -175,6 +175,22 @@ const publicHtml = files.filter(path =>
   path.startsWith('bien-khao/') ||
   path.startsWith('tools/')
 );
+const linkCheckPaths = [...publicHtml,
+  'minh-triet-phuong-dong/index.html',
+  'minh-triet-phuong-dong/khoa-nghi-so-sach.html',
+  'preview-site/index.html'
+];
+const allowedPublicHosts = new Set([
+  'beacons.ai', 'www.beacons.ai', 'youtube.com', 'www.youtube.com',
+  'm.youtube.com', 'youtu.be', 'tiktok.com', 'www.tiktok.com',
+  'facebook.com', 'www.facebook.com', 'm.facebook.com',
+  'zalo.me', 'www.zalo.me'
+]);
+for (const path of linkCheckPaths) {
+  const html = await readFile(resolve(root, path), 'utf8');
+  const hosts = [...html.matchAll(/<a\\b[^>]*href=["']https?:\\/\\/([^/"'?#]+)/giu)].map(match => match[1].toLowerCase());
+  assert.ok(hosts.every(host => allowedPublicHosts.has(host)), 'Unexpected outbound source link in ' + path + ': ' + hosts.join(', '));
+}
 const forbiddenTerms = [
   /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i,
   /Metadata nội bộ/iu, /Tự kiểm tra chất lượng/iu,
