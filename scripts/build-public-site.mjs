@@ -63,7 +63,18 @@ const pages = [
   ['public-site/bien-khao/than-so-hoc-pythagoras-dan-nhap.html', 'bien-khao/than-so-hoc-pythagoras-dan-nhap.html'],
   ['public-site/bien-khao/sinh-trac-van-tay-dan-nhap.html', 'bien-khao/sinh-trac-van-tay-dan-nhap.html']
 ];
+
 for (const [source, target] of pages) await copyFile(source, target);
+
+// Export a clean customer-facing All-in-One page; retain the complete MIT notice without publishing repository internals.
+const publicToolPath = resolve(out, 'tools/minh-triet-all-in-one-offline.html');
+let publicTool = await readFile(publicToolPath, 'utf8');
+publicTool = publicTool.replace(
+  /Dữ liệu chữ Hán: qingshano\/yijing-data, commit [^,]+, giấy phép MIT\./u,
+  'Dữ liệu chữ Hán theo nhận bản Chu Dịch; giấy phép MIT.'
+);
+await writeFile(publicToolPath, publicTool, 'utf8');
+
 
 // Preserve both original applications and the shared public runtime.
 await copyTree('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
@@ -180,6 +191,17 @@ for (const path of [
   'data/zhouyi/received-text-mit.json',
   'data/zhouyi/NOTICE.md'
 ]) await copyFile(path, path);
+
+// Keep the required MIT copyright and permission notice while omitting upstream repository/commit links from the public site.
+const publicNoticePath = resolve(out, 'data/zhouyi/NOTICE.md');
+let publicNotice = await readFile(publicNoticePath, 'utf8');
+publicNotice = publicNotice
+  .replace(/Imported 64 hexagrams and 384 line records from \*\*qingshano\/yijing-data\*\*, source commit [^.]+\./u,
+    'Imported 64 hexagrams and 384 line records for the received Zhouyi text.')
+  .replace(/Upstream repository: https:\/\/github\.com\/qingshano\/yijing-data\s*/u, '')
+  .replace(/Upstream licence: MIT\./u, 'Licence: MIT.');
+await writeFile(publicNoticePath, publicNotice, 'utf8');
+
 
 // Publish the approved author metadata alongside the public editorial content.
 await copyFile('config/author-metadata.json', 'metadata/author-metadata.json');
