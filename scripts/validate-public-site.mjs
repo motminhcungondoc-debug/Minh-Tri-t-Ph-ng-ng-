@@ -212,6 +212,14 @@ assert.doesNotMatch(JSON.stringify(publicRitual), /SRC-|WIT-|AC\\.\\d+|VHt\\.\\d
 const rootServiceWorker = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(rootServiceWorker, /key\\.startsWith\\('minh-triet-approved-public-'/u);
 
+const publicTool = await readFile(resolve(root, 'tools/minh-triet-all-in-one-offline.html'), 'utf8');
+assert.match(publicTool, /MIT License/u);
+assert.doesNotMatch(publicTool, /qingshano\\/yijing-data|85479622197efde01d98199ded59a91871e12660|github\\.com\\/qingshano/u);
+const publicNotice = await readFile(resolve(root, 'data/zhouyi/NOTICE.md'), 'utf8');
+assert.match(publicNotice, /MIT License/u);
+assert.match(publicNotice, /Copyright \\(c\\) 2026 guan/u);
+assert.doesNotMatch(publicNotice, /github\\.com\\/qingshano|85479622197efde01d98199ded59a91871e12660/u);
+
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
 for (const file of jsonFiles) JSON.parse(await readFile(resolve(root, file), 'utf8'));
 
