@@ -71,6 +71,51 @@ await copyTree('preview-site', 'preview-site');
 
 await copyTree('src', 'src');
 
+ // Export public title-only indexes. Original source registers and rights ledgers remain untouched.
+ const publicCatalogDir = resolve(out, 'data/catalog');
+ await mkdir(publicCatalogDir, { recursive: true });
+ const soRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
+ const soPublic = {
+   schema_version: soRaw.schema_version,
+   status: 'public_title_index_not_full_text',
+   record_count: (soRaw.records || []).length,
+   records: (soRaw.records || []).map(record => ({
+     title: record.title || '',
+     tradition_label: record.tradition_label || record.tradition || '',
+     status_label: 'Tên mục tra cứu; chưa phải toàn văn đã thẩm định',
+     public_note: 'Tên mục được giữ để tra cứu; cần đối chiếu bản văn và truyền thống trước khi sử dụng.'
+   }))
+ };
+ await writeFile(resolve(publicCatalogDir, 'so-register-extended.json'), JSON.stringify(soPublic, null, 2) + '\n', 'utf8');
+
+ const ritualEvidenceRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
+ const ritualEvidencePublic = {
+   schema_version: ritualEvidenceRaw.schema_version,
+   status: 'public_title_index_not_source_register',
+   ritual_entries: (ritualEvidenceRaw.ritual_entries || []).map(entry => ({
+     title: entry.title || '',
+     han_title: entry.han_title || '',
+     kind: entry.kind || '',
+     tradition: entry.tradition || ''
+   })),
+   work_witnesses: []
+ };
+ await writeFile(resolve(publicCatalogDir, 'ritual-evidence-register.json'), JSON.stringify(ritualEvidencePublic, null, 2) + '\n', 'utf8');
+
+ const ritualCollectionsRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
+ const ritualCollectionsPublic = {
+   schema_version: ritualCollectionsRaw.schema_version,
+   status: 'public_title_index_not_source_register',
+   collections: (ritualCollectionsRaw.collections || []).map(entry => ({
+     title: entry.title || '',
+     han_title: entry.han_title || '',
+     aliases: Array.isArray(entry.aliases) ? entry.aliases : [],
+     tradition: entry.tradition || ''
+   }))
+ };
+ await writeFile(resolve(publicCatalogDir, 'ritual-collections.json'), JSON.stringify(ritualCollectionsPublic, null, 2) + '\n', 'utf8');
+
+
 // Publish a clean app shell without the internal progress report.
 const publicAppIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
 let publicAppIndex = await readFile(publicAppIndexPath, 'utf8');
