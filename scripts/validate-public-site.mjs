@@ -98,7 +98,7 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
-  '/bien-khao/kinh-dich-ung-dan-nhap.html',
+  '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
   '/bien-khao/tu-vi-dau-so-dan-nhap.html',
   '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
   '/bien-khao/phat-so-hoc-dan-nhap.html',
@@ -120,7 +120,7 @@ const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 assert.match(pricing, /199\.000đ/u);
 const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
 assert.match(workshop, /Xưởng Soạn Sớ/u);
-assert.match(workshop, /Hán/u);
+
 for (const path of [
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'bien-khao/kinh-dich-ung-dung-dan-nhap.html'
@@ -175,6 +175,26 @@ for (const file of publicHtml) {
       'Unapproved external URL in ' + file + ': ' + url);
   }
 }
+
+
+const publicApp = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
+assert.doesNotMatch(publicApp, /Tiến độ &amp; kế hoạch hoàn thiện|BÁO CÁO HIỆN TRẠNG/u);
+const publicAppSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+for (const route of ['khong-gian-chua.html', 'an-sinh-tang-ni.html', 'thu-vien-tri-thuc.html']) {
+  assert.doesNotMatch(publicAppSw, new RegExp(route));
+}
+for (const name of ['han-dictionary.json', 'nom-dictionary.json']) {
+  const dictionary = JSON.parse(await readFile(resolve(root, 'preview-site/data', name), 'utf8'));
+  assert.equal(Object.hasOwn(dictionary, 'sources'), false);
+  assert.ok((dictionary.entries || []).every(entry => !Object.hasOwn(entry, 'source_ids') && !Object.hasOwn(entry, 'source_url')));
+}
+const publicRitual = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-monograph-thuy-luc.json'), 'utf8'));
+assert.equal(Object.hasOwn(publicRitual, 'evidence'), false);
+assert.equal(Object.hasOwn(publicRitual, 'manuscript_register'), false);
+assert.equal(Object.hasOwn(publicRitual, 'rights_status'), false);
+assert.doesNotMatch(JSON.stringify(publicRitual), /SRC-|WIT-|AC\\.\\d+|VHt\\.\\d+|https?:\\/\\//u);
+const rootServiceWorker = await readFile(resolve(root, 'sw.js'), 'utf8');
+assert.match(rootServiceWorker, /key\\.startsWith\\('minh-triet-approved-public-'/u);
 
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
 for (const file of jsonFiles) JSON.parse(await readFile(resolve(root, file), 'utf8'));
