@@ -215,7 +215,8 @@ await writeFile(ritualPublicPath, JSON.stringify(ritualPublic, null, 2) + '\n', 
 for (const path of [
   'data/catalog/knowledge-domains.json',
   'data/catalog/phat-so-hoc-profile-modules-v2.json',
-  'data/questionnaires/intake-v1.json'
+  'data/questionnaires/intake-v1.json',
+  'data/zhouyi/NOTICE.md'
 ]) await copyFile(path, path);
 
 // Keep the required MIT copyright and permission notice while omitting upstream repository/commit links from the public site.
