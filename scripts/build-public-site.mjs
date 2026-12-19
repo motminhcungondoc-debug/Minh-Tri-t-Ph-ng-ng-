@@ -255,7 +255,7 @@ const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let appSw = await readFile(appSwPath, 'utf8');
 const appFilesMatch = appSw.match(/const FILES=\[([\s\S]*?)\];/u);
 if (appFilesMatch) {
-  const declaredFiles = [...appFilesMatch[1].matchAll(/['\"]([^'\"]+)['\"]/gu)].map(match => match[1]);
+  const declaredFiles = [...appFilesMatch[1].matchAll(/['"]([^'"]+)['"]/gu)].map(match => match[1]);
   const availableFiles = [];
   for (const file of declaredFiles) {
     try { await access(resolve(out, 'minh-triet-phuong-dong', file)); availableFiles.push(file); }
