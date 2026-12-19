@@ -152,6 +152,7 @@ for (const dictionaryName of ['han-dictionary.json', 'nom-dictionary.json']) {
   const dictionary = JSON.parse(await readFile(dictionaryPath, 'utf8'));
   delete dictionary.sources;
   delete dictionary.source_policy;
+  if (dictionary.collection_id === 'HAN-NOM-LOOKUP') dictionary.notice = 'Bộ dữ liệu mẫu có giới hạn; không tự gán Pinyin Quan thoại cho chữ Nôm.';
   for (const entry of dictionary.entries || []) {
     delete entry.source_ids;
     delete entry.source_url;
@@ -159,6 +160,33 @@ for (const dictionaryName of ['han-dictionary.json', 'nom-dictionary.json']) {
   }
   await writeFile(dictionaryPath, JSON.stringify(dictionary, null, 2) + '\n', 'utf8');
 }
+
+// Remove editorial/source ledgers from the public translation and prayer samples.
+const translationPublicPath = resolve(out, 'preview-site/data/translation-pipeline-sample.json');
+const translationPublic = JSON.parse(await readFile(translationPublicPath, 'utf8'));
+for (const key of ['provenance', 'witnesses', 'rights_status', 'editorial_status', 'pipeline_checklist']) delete translationPublic[key];
+if (translationPublic.source_text) delete translationPublic.source_text.source_ids;
+await writeFile(translationPublicPath, JSON.stringify(translationPublic, null, 2) + '\n', 'utf8');
+
+const prayerPublicPath = resolve(out, 'preview-site/data/prayer-library.json');
+const prayerPublic = JSON.parse(await readFile(prayerPublicPath, 'utf8'));
+for (const key of ['record_id', 'editorial_status', 'editorial_principles', 'next_editorial_tasks', 'research_status', 'research_references', 'editorial_method_updates']) delete prayerPublic[key];
+for (const prayer of prayerPublic.prayers || []) {
+  delete prayer.id;
+  delete prayer.composition_status;
+  delete prayer.source_status;
+  delete prayer.review_status;
+  prayer.public_note = 'Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ.';
+}
+await writeFile(prayerPublicPath, JSON.stringify(prayerPublic, null, 2) + '\n', 'utf8');
+
+const ritualResearchPath = resolve(out, 'preview-site/data/ritual-research.json');
+const ritualResearchPublic = JSON.parse(await readFile(ritualResearchPath, 'utf8'));
+ritualResearchPublic.status = 'Public editorial framework';
+if (ritualResearchPublic.sample_case) {
+  for (const key of ['id', 'source_text', 'earliest_attestation', 'manuscripts', 'variants', 'evidence_level', 'rights_status', 'next_action']) delete ritualResearchPublic.sample_case[key];
+}
+await writeFile(ritualResearchPath, JSON.stringify(ritualResearchPublic, null, 2) + '\n', 'utf8');
 
 // Publish only a reader-facing Thủy Lục summary, never the internal dossier, shelfmarks or rights ledger.
 const ritualPublicPath = resolve(out, 'preview-site/data/ritual-monograph-thuy-luc.json');
