@@ -1,4 +1,4 @@
-import { cp, mkdir, rm, writeFile, readFile } from 'node:fs/promises';
+import { cp, mkdir, rm, writeFile, readFile, access } from 'node:fs/promises';
 import { dirname, resolve, relative, sep } from 'node:path';
 
 const root = process.cwd();
@@ -93,9 +93,16 @@ await writeFile(publicAppIndexPath, publicAppIndex, 'utf8');
 // Remove stale app precache entries that point to pages absent from the public package.
 const publicAppSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let publicAppSw = await readFile(publicAppSwPath, 'utf8');
-publicAppSw = publicAppSw.split('\n').filter(line =>
-  !/^\s*['"]\.\/(?:khong-gian-chua|an-sinh-tang-ni|thu-vien-tri-thuc|tien-do|so-sach-thu-vien)\.html['"],?\s*$/.test(line)
-).join('\n');
+const appFilesMatch = publicAppSw.match(/const FILES=\[([\s\S]*?)\];/u);
+if (appFilesMatch) {
+  const declaredFiles = JSON.parse('[' + appFilesMatch[1] + ']');
+  const availableFiles = [];
+  for (const file of declaredFiles) {
+    try { await access(resolve(out, 'minh-triet-phuong-dong', file)); availableFiles.push(file); }
+    catch { /* Missing or intentionally excluded assets must not break PWA installation. */ }
+  }
+  publicAppSw = publicAppSw.replace(appFilesMatch[0], 'const FILES=' + JSON.stringify(availableFiles) + ';');
+}
 await writeFile(publicAppSwPath, publicAppSw, 'utf8');
 
 // Remove third-party provenance from the public dictionary payload while preserving lookup data.
