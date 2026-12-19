@@ -135,21 +135,6 @@ if (progressStart >= 0) {
 }
 await writeFile(publicAppIndexPath, publicAppIndex, 'utf8');
 
-// Remove stale app precache entries that point to pages absent from the public package.
-const publicAppSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
-let publicAppSw = await readFile(publicAppSwPath, 'utf8');
-const appFilesMatch = publicAppSw.match(/const FILES=\[([\s\S]*?)\];/u);
-if (appFilesMatch) {
-  const declaredFiles = [...appFilesMatch[1].matchAll(/['\"]([^'\"]+)['\"]/gu)].map(match => match[1]);
-  const availableFiles = [];
-  for (const file of declaredFiles) {
-    try { await access(resolve(out, 'minh-triet-phuong-dong', file)); availableFiles.push(file); }
-    catch { /* Missing or intentionally excluded assets must not break PWA installation. */ }
-  }
-  publicAppSw = publicAppSw.replace(appFilesMatch[0], 'const FILES=' + JSON.stringify(availableFiles) + ';');
-}
-await writeFile(publicAppSwPath, publicAppSw, 'utf8');
-
 // Remove third-party provenance from the public dictionary payload while preserving lookup data.
 for (const dictionaryName of ['han-dictionary.json', 'nom-dictionary.json']) {
   const dictionaryPath = resolve(out, 'preview-site/data', dictionaryName);
@@ -210,14 +195,19 @@ for (const path of [
   await writeFile(target, publicSourceStub, 'utf8');
 }
 
-// Remove service-worker precache entries for intentionally excluded private
-// registers, raw ritual catalogues and internal progress pages.
+// Filter the app precache only after every approved public data file and compatibility stub exists.
 const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let appSw = await readFile(appSwPath, 'utf8');
-appSw = appSw
-  .replace(/^\s*['"]\.\/tien-do\.html['"],?\s*$/gmu, '')
-  .replace(/^\s*['"]\.\.\/research\/[^'"]+['"],?\s*$/gmu, '')
-  .replace(/^\s*['"]\.\.\/data\/catalog\/(?:so-register-extended|ritual-evidence-register|ritual-collections)\.json['"],?\s*$/gmu, '');
+const appFilesMatch = appSw.match(/const FILES=\[([\s\S]*?)\];/u);
+if (appFilesMatch) {
+  const declaredFiles = [...appFilesMatch[1].matchAll(/['\"]([^'\"]+)['\"]/gu)].map(match => match[1]);
+  const availableFiles = [];
+  for (const file of declaredFiles) {
+    try { await access(resolve(out, 'minh-triet-phuong-dong', file)); availableFiles.push(file); }
+    catch { /* Missing or intentionally excluded assets must not break PWA installation. */ }
+  }
+  appSw = appSw.replace(appFilesMatch[0], 'const FILES=' + JSON.stringify(availableFiles) + ';');
+}
 await writeFile(appSwPath, appSw, 'utf8');
 
 // Add a compact index for the seven approved public research pages.
