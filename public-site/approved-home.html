@@ -15,7 +15,7 @@ a{color:var(--green)}button,input{font:inherit}.app-header{max-width:1100px;marg
 main{max-width:1100px;margin:0 auto;padding:26px 20px 90px}.screen{animation:appear .22s ease both}.screen[hidden]{display:none}@keyframes appear{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
 .hero{padding:clamp(24px,5vw,54px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#fffdf8,#eee8d9);box-shadow:var(--shadow)}.eyebrow{font-size:11px;letter-spacing:.17em;font-weight:800;color:var(--gold)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;color:var(--green);font-weight:500;line-height:1.2}h1{font-size:clamp(34px,6vw,56px);margin:10px 0 14px}h2{font-size:clamp(27px,4vw,38px);margin:8px 0 12px}h3{font-size:23px;margin:8px 0}.lead{font-size:17px;color:#566158;max-width:800px}.muted{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px);margin-top:18px;box-shadow:var(--shadow)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.feature{padding:18px;border:1px solid var(--line);border-radius:14px;background:#fff}.feature p{margin:8px 0;color:var(--muted);font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:10px;background:var(--green);color:white;text-decoration:none;font-weight:750;border:1px solid var(--green);cursor:pointer}.btn.alt{background:transparent;color:var(--green)}.btn.gold{background:#8b7048;border-color:#8b7048}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .birth-form{display:grid;gap:10px;max-width:580px}.birth-form label{font-weight:750}.birth-controls{display:flex;gap:10px;flex-wrap:wrap}.birth-controls input{min-width:190px;flex:1;border:1px solid var(--line);border-radius:10px;padding:12px;background:white}.result{margin-top:16px;padding:16px;border-radius:12px;background:#f1eee5;border:1px solid var(--line)}.result:empty{display:none}.number-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.number-chip{min-width:42px;text-align:center;border:1px solid var(--line);border-radius:9px;background:#fff;padding:7px;font-weight:750}.number-chip small{display:block;color:var(--muted);font-weight:500}
-.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price-item{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px}.price-item strong{display:block;color:var(--green)}.price-item b{font:24px Georgia,serif;color:#8b7048}.note{font-size:13px;color:var(--muted);margin-top:14px}.zalo-float{position:fixed;right:18px;bottom:18px;z-index:40;background:#087c58;color:#fff;text-decoration:none;border-radius:999px;padding:12px 18px;font-weight:800;box-shadow:0 8px 24px #0002}
+.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price-item{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px}.price-item strong{display:block;color:var(--green)}.price-item b{font:24px Georgia,serif;color:#8b7048}.note{font-size:13px;color:var(--muted);margin-top:14px}.pwa-help{margin-top:14px;padding:14px;border:1px solid var(--gold);border-radius:12px;background:#f1eee5;color:var(--ink)}.pwa-help[hidden]{display:none}.zalo-float{position:fixed;right:18px;bottom:18px;z-index:40;background:#087c58;color:#fff;text-decoration:none;border-radius:999px;padding:12px 18px;font-weight:800;box-shadow:0 8px 24px #0002}
 footer{max-width:1100px;margin:auto;padding:0 20px 24px;color:var(--muted);font-size:12px}
 @media(max-width:720px){body{padding-bottom:84px}.app-header{padding:14px 14px 8px}.app-nav{position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:flex-start;overflow-x:auto;gap:4px;padding:8px max(8px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);border-bottom:0;box-shadow:0 -8px 26px #203b3012}.tab{padding:10px 13px;font-size:13px}.app-nav::-webkit-scrollbar{display:none}main{padding:16px 12px 30px}.grid,.price-grid{grid-template-columns:1fr}.zalo-float{right:12px;bottom:78px;padding:10px 14px;font-size:13px}.birth-controls{display:grid}.birth-controls input{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
@@ -33,7 +33,7 @@ footer{max-width:1100px;margin:auto;padding:0 20px 24px;color:var(--muted);font-
 <main id="app-main">
 <section class="screen" id="screen-psh" role="tabpanel" aria-labelledby="tab-psh">
 <div class="hero"><div class="eyebrow">BẮT ĐẦU TỪ VIỆC HIỂU MÌNH</div><h1>Phật Số Học<br><em>và Duyên Khởi Số Học</em></h1><p class="lead">Minh Triết Phương Đông kết nối việc tìm hiểu truyền thống Á Đông với câu hỏi của đời sống hôm nay. Các con số được dùng như chất liệu chiêm nghiệm và tự quan sát, không định đoạt con người, không thay thế bằng chứng khoa học hay quyết định của chính bạn.</p>
-<div class="actions"><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-001.html">Mẫu 01</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-002.html">Mẫu 02</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-003.html">Mẫu 03</a><a class="btn" href="/dat-dich-vu/">Trao đổi về bản luận giải</a></div></div>
+<div class="actions"><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-001.html">Mẫu 01</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-002.html">Mẫu 02</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-003.html">Mẫu 03</a><a class="btn" href="/dat-dich-vu/">Trao đổi về bản luận giải</a><button class="btn alt" id="mtp-install-app" type="button">📲 Cài đặt App</button></div><div id="mtp-install-help" class="pwa-help" hidden><b>Hướng dẫn cài đặt:</b><p><b>iPhone/iPad:</b> mở bằng Safari → Chia sẻ → Thêm vào Màn hình chính → Thêm.</p><p><b>Android:</b> mở menu Chrome/Edge → Cài đặt ứng dụng hoặc Thêm vào màn hình chính.</p><p id="mtp-install-status" aria-live="polite"></p></div></div>
 <div class="panel"><div class="eyebrow">BẢN ĐỌC KHỞI ĐIỂM · MIỄN PHÍ</div><h2>Khám phá cấu trúc ngày sinh</h2><p class="muted">Nhập ngày sinh để xem phép cộng chữ số cơ bản và tần suất các chữ số xuất hiện. Kết quả chỉ là phép tính minh họa, không suy ra tính cách hoặc dự báo tương lai.</p>
 <form id="birth-form" class="birth-form"><label for="birth-date">Ngày sinh dương lịch</label><div class="birth-controls"><input id="birth-date" type="date" required max="2026-12-17"><button class="btn" type="submit">Lập bản đọc khởi điểm</button></div></form>
 <div id="birth-result" class="result" aria-live="polite"></div><p class="note">Ngày sinh được xử lý ngay trên thiết bị trong phiên này; trang không gửi hoặc lưu ngày sinh lên máy chủ.</p></div>
@@ -76,5 +76,50 @@ tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>activateTab(tab.data
 const hash=location.hash.slice(1);if(tabs.some(tab=>tab.dataset.tab===hash))activateTab(hash);
 document.getElementById('birth-form').addEventListener('submit',event=>{event.preventDefault();const value=document.getElementById('birth-date').value;const result=document.getElementById('birth-result');if(!value)return;const digits=value.replace(/\D/g,'').split('').map(Number);const sum=digits.reduce((a,b)=>a+b,0);let reduced=sum;while(reduced>9)reduced=String(reduced).split('').reduce((a,b)=>a+Number(b),0);const counts=Array.from({length:9},(_,i)=>digits.filter(n=>n===i+1).length);result.innerHTML='<strong>Phép tính ngày sinh cơ bản</strong><p>Chuỗi chữ số: '+digits.join(' + ')+' = '+sum+' → '+reduced+'.</p><p>Bản đồ tần suất chữ số (không tính số 0):</p><div class="number-row">'+counts.map((count,i)=>'<span class="number-chip">'+(i+1)+'<small>'+count+' lần</small></span>').join('')+'</div><p class="note">Đây chỉ là phép tính số học theo chữ số ngày sinh, chưa phải bản luận giải cá nhân hoàn chỉnh. Hãy đọc phần phương pháp và giới hạn trong bản mẫu.</p>'});
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+  
+  let mtpDeferredInstallPrompt = null;
+  const mtpInstallButton = document.getElementById("mtp-install-app");
+  const mtpInstallHelp = document.getElementById("mtp-install-help");
+  const mtpInstallStatus = document.getElementById("mtp-install-status");
+  const mtpIsIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const mtpIsStandalone = window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+  window.addEventListener("beforeinstallprompt", event => {
+    event.preventDefault();
+    mtpDeferredInstallPrompt = event;
+    if (mtpInstallButton) mtpInstallButton.hidden = false;
+  });
+  window.addEventListener("appinstalled", () => {
+    mtpDeferredInstallPrompt = null;
+    if (mtpInstallStatus) mtpInstallStatus.textContent = "Ứng dụng đã được cài đặt.";
+    if (mtpInstallHelp) mtpInstallHelp.hidden = true;
+  });
+  if (mtpInstallButton) {
+    mtpInstallButton.addEventListener("click", async () => {
+      if (mtpIsStandalone) {
+        if (mtpInstallStatus) mtpInstallStatus.textContent = "Ứng dụng đang chạy ở chế độ đã cài đặt.";
+        return;
+      }
+      if (mtpIsIOS) {
+        if (mtpInstallHelp) mtpInstallHelp.hidden = false;
+        if (mtpInstallStatus) mtpInstallStatus.textContent = "Trên iPhone/iPad, hãy dùng Safari và làm theo hướng dẫn.";
+        return;
+      }
+      if (mtpDeferredInstallPrompt) {
+        const promptEvent = mtpDeferredInstallPrompt;
+        mtpDeferredInstallPrompt = null;
+        await promptEvent.prompt();
+        const choice = await promptEvent.userChoice;
+        if (mtpInstallStatus) mtpInstallStatus.textContent =
+          choice && choice.outcome === "accepted" ? "Đã chấp nhận cài đặt. Hoàn tất theo thông báo của trình duyệt." :
+          "Bạn chưa cài đặt ứng dụng. Có thể thử lại từ menu trình duyệt.";
+        return;
+      }
+      if (mtpInstallHelp) mtpInstallHelp.hidden = false;
+      if (mtpInstallStatus) mtpInstallStatus.textContent =
+        "Nếu trình duyệt chưa hiện nút cài đặt, mở menu Chrome/Edge và chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính.";
+    });
+  }
 </script>
 </body></html>
