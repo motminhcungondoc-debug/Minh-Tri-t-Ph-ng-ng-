@@ -1,0 +1,49 @@
+{
+  "topic": "Phật Số Học – Số 1, 2, 3 trong phân tích nhân cách và quyết định",
+  "nguon_tac_han_nom": {
+    "tuyen_giao": "漢字",
+    "nguon_nguoi": "Phật (佛) – biểu tượng cho trí tuệ, tuệ tỉnh; Số (數) – khái niệm về đếm, đo lường.",
+    "nghia_nguoi": "Phật số học là hệ thống số học dựa trên các con số 1, 2, 3, 4, 5, 6, 7, 8, 9 trong trí tuệ đạo giáo Phật, thường được dùng để giải thích bản chất, tương tác và tương quan của các hiện tượng."
+  },
+  "phien_am_chuan": {
+    "chuẩn": "Phật số học (fó shù) – phát âm chuẩn: /fɔ̂ʂʂ̩/ (phî fô shù)."
+  },
+  "giao_thuc_tay": {
+    "Richard Wilhelm": {
+      "tên": "Richard Wilhelm",
+      "định_lý": "Giáo sư người Đức, dịch \"Wilhelm interpretation of numerology\" (1910s). Nhấn mạnh vai trò của số trong việc thể hiện cấu trúc tâm lý và quy luật nhân cách, coi số như \"các biểu tượng năng lượng\".",
+      "so_sánh": "So sánh với James Legge (1841‑1925) – dịch \"The numbers of the Buddha\", nhấn mạnh tính biểu tượng và liên hệ với các kinh, còn Wilhelm侧重 vào cách số phản ánh cấu trúc nội tâm và các quy tắc hành vi."
+    },
+    "James Legge": {
+      "tên": "James Legge",
+      "định_lý": "\"The numbers of the Buddha\" (1889). Dịch dịch chú giải các con số 1‑9 trong các kinh Phật, coi chúng là biểu tượng cho các khái niệm triết học như Đạo, Khổ, Nirodha."
+    },
+    "Thomas Cleary": {
+      "tên": "Thomas Cleary",
+      "định_lý": "\"Buddhist numerology\" (1970s). Tóm tắt các con số như 1 – Đạo đơn nhất, 2 – Đối kháng, 3 – Tổng hợp, 4 – ổn định, 5 – Hiện diện, 6 – Hình thành, 7 – Thoái hoà, 8 – Pháy, 9 – Thoát."
+    },
+    "Alan Watts": {
+      "tên": "Alan Watts",
+      "định_lý": "\"The numbers of the Buddha\" (1960s). Đánh giá cao tính tượng trưng và cách số phản ánh cấu trúc tâm lý, nhấn mạnh \"sự hòa hợp\" và \"trí tuệ vô hình\"."
+    }
+  },
+  "ph_an_tuyen": {
+    "cơ_sở_đi": "Số 1 – biểu tượng cho \"Tự thân\" (Self) trong phân tích Jung; 2 – biểu tượng cho \"Dối kháng\" (Anima/Animus) và mối quan hệ; 3 – biểu tượng cho \"Sự tổng hợp\" (Trinity) – quá trình hòa nhập các khía cạnh đối lập.",
+    "các_trai_đặc_biệt_jung": {
+      "1": "Liên quan tới Archetype của \"Self\" – khát vọng về tích hợp, cá tính, và sự độc lập. Trong quyết định, con số 1 thường xuất hiện khi cá nhân hướng tới mục tiêu cá nhân, không受外在 áp lực.",
+      "2": "Liên quan tới Archetype của \"Relationship\" – khát vọng về đối xứng, cân bằng. Trong quyết định, 2 thể hiện khi cá nhân cân nhắc mối quan hệ, cân nhắc lợi ích chung.",
+      "3": "Liên quan tới Archetype của \"Trinity\" – khép lại ba khía cạnh: thể, tinh, thần. Trong quyết định, 3 biểu hiện khi cá nhân tìm kiếm sự cân bằng giữa cơ thể, cảm xúc và trí tuệ."
+    },
+    "khoa_học_hành_vi_hiện_đại": {
+      "1": "Áp dụng trong mô hình Big Five: số 1 đại diện cho tính cách \"Conscientiousness\" cao, có xu hướng tự-động, mục tiêu rõ ràng.",
+      "2": "Áp dụng trong các mô hình \"Attachment theory\": số 2 đại diện cho người có \"Attachment security\" và quan tâm đến mối quan hệ.",
+      "3": "Áp dụng trong \"Decision-making heuristics\": số 3 thường xuất hiện trong \"triadic thinking\" (sử dụng ba yếu tố cân bằng) và \"triad\" trong các mô hình \"Triadic reciprocal causality\"."
+    },
+    "cách_ứng_dụng_thực_tiễn": [
+      "Sử dụng số 1 để nhận diện các quyết định có tính tự chủ, tập trung vào mục tiêu cá nhân và tránh lặp lại các hành vi \"đánh mất\" (over‑reliance on external validation).",
+      "Sử dụng số 2 để đánh giá mức độ quan tâm tới mối quan hệ, cân nhắc lợi ích chung và tránh \"self‑centrism\" trong quyết định nhóm.",
+      "Sử dụng số 3 để xác định mức độ tổng hợp thông tin (body, emotion, cognition) và tạo ra các lựa chọn cân bằng, giảm bias \"confirmation\" và \"availability\"."
+    ],
+    "cảnh_báo": "Không nên dùng số như công cụ dự đoán chắc chắn; chúng chỉ là công cụ phản chiếu nội tâm và hỗ trợ quyết định, không thay thế vào dữ liệu thực tế và các nguyên lý khoa học."
+  }
+}
