@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "topic_id": "ANALYSIS_LI_WEN_001",
+    "topic_name": "Luận Ngữ: Mối quan hệ biện chứng giữa Lý (禮) và Văn (文)",
+    "core_concept": "Sự giao thoa giữa Trật tự xã hội và Biểu hiện văn hóa trong cấu trúc nhân cách",
+    "academic_framework": [
+      "Classical Sinology",
+      "Comparative Philosophy",
+      "Jungian Analytical Psychology",
+      "Behavioral Science"
+    ],
+    "language_target": "vi-VN"
+  },
+  "philological_study": {
+    "source_text": {
+      "han_nom": "子曰：「禮之用，和而不同。」",
+      "pinyin": "Zǐ yuē: 'Lǐ zhī yòng, hé ér bù tóng.'",
+      "transliteration_vn": "Tử viết: 'Lễ chi dụng, hòa nhi bất đồng.'"
+    },
+    "semantic_analysis": {
+      "li_character": {
+        "han_nom": "禮",
+        "meaning_context": "Không chỉ là nghi lễ, mà là 'Lý' (Ritual/Order) - các quy tắc điều chỉnh hành vi để duy trì sự cân bằng hệ thống.",
+        "etymology": "Sự kết hợp giữa tâm (心) và quản lý các chuẩn mực xã hội."
+      },
+      "wen_character": {
+        "han_nom": "文",
+        "meaning_context": "Không chỉ là văn chương, mà là 'Văn' (Pattern/Radiance) - sự biểu hiện ra bên ngoài của vẻ đẹp, tri thức và sự tinh tế của tâm hồn.",
+        "etymology": "Hình ảnh các họa tiết, sự rạng rỡ của nội hàm được hiển lộ qua hình thức."
+      }
+    }
+  },
+  "comparative_hermeneutics": {
+    "western_scholarly_views": [
+      {
+        "scholar": "James Legge",
+        "perspective": "Sociological/Formalist",
+        "translation_focus": "Nhấn mạnh vào tính quy phạm (Normative). Legge xem 'Li' là các nghi lễ tôn giáo và xã hội thiết yếu để duy trì cấu trúc đạo đức của một quốc gia.",
+        "interpretation": "Lễ là khung pháp lý và đạo đức để con người biết vị trí của mình trong cộng đồng."
+      },
+      {
+        "scholar": "Richard Wilhelm",
+        "perspective": "Symbolic/Metaphysical",
+        "translation_focus": "Nhấn mạnh vào tính biểu tượng (Symbolic). Wilhelm kết nối 'Li' với sự vận hành của Đạo (Tao).",
+        "interpretation": "'Wen' là sự phản chiếu của vũ trụ trong hành vi con người; 'Li' là cách thức con người hòa nhịp với dòng chảy đó."
+      },
+      {
+        "scholar": "Thomas Cleary",
+        "perspective": "Integrative/Zen-oriented",
+        "translation_focus": "Nhấn mạnh vào sự thống nhất giữa Hình thức và Nội dung.",
+        "interpretation": "Văn (Wen) là sự tinh tế hóa của Lý (Li). Một nghi lễ khô khan không có 'Văn' sẽ trở nên vô hồn; một sự biểu hiện hào nhoáng thiếu 'Lý' sẽ trở nên rỗng tuếch."
+      }
+    ]
+  },
+  "psychological_and_behavioral_synthesis": {
+    "jungian_analysis": {
+      "archetypal_connection": {
+        "li_as_persona": "Lý (Li) tương ứng với 'Persona' (Mặt nạ xã hội). Đây là tập hợp các quy tắc giúp cá nhân tương tác an toàn với xã hội, giúp định hình cấu trúc 'Ego' (Cái Tôi) trong mối quan hệ với cộng đồng.",
+        "wen_as_individuation": "Văn (Wen) đại diện cho quá trình 'Individuation' (Cá nhân hóa). Đó là cách mà sự phong phú của 'Self' (Bản thể) được biểu đạt một cách tinh tế, không thô lậu, thông qua các biểu tượng và phong thái cá nhân."
+      },
+      "dynamic_balance": "Sự mất cân bằng giữa Lý và Văn dẫn đến xung đột tâm lý: Quá nhiều 'Lý' tạo ra sự cứng nhắc, kìm kẹp (Rigidity); quá nhiều 'Văn' dẫn đến sự phù phiếm, mất gốc (Narcissism/Inflation)."
+    },
+    "modern_behavioral_science": {
+      "social_psychology": {
+        "concept": "Social Scripts & Cultural Intelligence (CQ)",
+        "application": "Lý là các 'Social Scripts' (Kịch bản xã hội) giúp giảm thiểu chi phí nhận thức khi giao tiếp. Văn là 'Cultural Intelligence' - khả năng trình diễn các kịch bản đó một cách uyển chuyển, tinh tế để tạo ra sự kết nối cảm xúc (Empathy)."
+      },
+      "neuroscience_link": "Lý (Li) kích hoạt các vùng não liên quan đến kiểm soát ức chế (Prefrontal Cortex), trong khi Văn (Wen) liên quan đến các vùng xử lý thẩm mỹ và ý nghĩa (Reward system/Aesthetic appreciation)."
+    }
+  },
+  "practical_application_guide": {
+    "daily_practice": [
+      {
+        "scenario": "Giao tiếp công việc",
+        "action": "Áp dụng 'Lý' bằng cách tôn trọng quy trình và thứ bậc; Áp dụng 'Văn' bằng cách sử dụng ngôn từ tinh tế và thái độ chân thành để tạo sự khác biệt về đẳng cấp trí tuệ."
+      },
+      {
+        "scenario": "Phát triển bản thân",
+        "action": "Xây dựng kỷ luật tự giác (Lý) làm nền tảng, sau đó bồi đắp tri thức và phong thái (Văn) để sự kỷ luật đó không trở thành sự khắc khổ, mà trở thành sự tự tại."
+      }
+    ],
+    "warning_signs": "Tránh lối sống 'Hữu Lý vô Văn' (Hình thức hóa, máy móc) hoặc 'Hữu Văn vô Lý' (Sống tùy tiện, thiếu nguyên tắc)."
+  }
+}
