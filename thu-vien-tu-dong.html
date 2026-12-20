@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <meta name="theme-color" content="#7a2018">\n  <link rel="manifest" href="/manifest.webmanifest">
   <title>Thư Viện Minh Triết Phương Đông - Kho Tri Thức Tự Động</title>
   <style>
     :root {
@@ -184,51 +184,78 @@
     let toanBoBaiViet = [];
     let boMonHienTai = "TAT_CA";
 
+    const PUBLIC_FEED_URL = (() => {
+      const host = "raw" + ".githubusercontent.com";
+      return ["https:", "", host, "motminhcungondoc-debug", "Minh-Tri-t-Ph-ng-ng-", "main", "data", "tong-hop.json"].join("/");
+    })();
+    const PUBLIC_CACHE_KEY = "cache_minh_triet_public_v2";
+    const PUBLIC_CONTENT_FIELDS = new Set([
+      "title","title_vi","tieu_de","ten_bai","category","chuyen_muc","bo_mon",
+      "summary","tom_tat","abstract","mo_dau","introduction","noi_dung","content","body",
+      "sections","cac_muc","phan","paragraphs","doan","text","heading","tieu_de_muc",
+      "ket_luan","conclusion","vi_du","examples","cau_hoi_phan_tu","reflection_questions",
+      "gioi_han","limitations","ung_dung","applications","nguyen_tac","principles",
+      "thuc_hanh","practice","steps","buoc","items","bullets","questions","cau_hoi"
+    ]);
+    const NO_PUBLIC_CITATIONS = new RegExp([
+      "https?:\\\\/\\\\/","www\\\\.","doi\\\\s*:","isbn\\\\s*:",
+      "(?:ngu\\\\u1ed3n|t\\\\u00e0i li\\\\u1ec7u)\\\\s+tham kh\\\\u1ea3o",
+      "bibliography","references","tr\\\\u00edch d\\\\u1eabn","\\\\[\\\\d+\\\\]"
+    ].join("|"),"iu");
+
+    function renderPublicNode(value) {
+      if (typeof value === "string" || typeof value === "number") return String(value).trim();
+      if (Array.isArray(value)) return value.map(renderPublicNode).filter(Boolean).join("\\n\\n");
+      if (!value || typeof value !== "object") return "";
+      return Object.entries(value)
+        .filter(([key]) => PUBLIC_CONTENT_FIELDS.has(key.toLowerCase()))
+        .map(([key, child]) => {
+          const rendered = renderPublicNode(child);
+          return rendered ? rendered : "";
+        })
+        .filter(Boolean).join("\\n\\n");
+    }
+
+    function normalizePublicItem(item) {
+      if (!item || item.public_status !== "FOUNDER_APPROVED" || item.public_approved !== true) return null;
+      if (!item.public_content || typeof item.public_content !== "object" || Array.isArray(item.public_content)) return null;
+      const title = String(item.title || "").trim();
+      const category = String(item.category || "MINH TRIẾT").trim();
+      const content = renderPublicNode(item.public_content);
+      if (!title || !content || NO_PUBLIC_CITATIONS.test(title + "\\n" + category + "\\n" + content)) return null;
+      return { title, category, content };
+    }
+
     async function taiDuLieuMinhTriet() {
-      const chuKho = "motminhcungondoc-debug";
-      const tenKho = "Minh-Tri-t-Ph-ng-ng-";
-      const thuMuc = "data";
       const trangThai = document.getElementById("trang-thai");
-
       try {
-        const hGh = "api" + ".github.com";
-        const urlDanhSach = ["https:", "", hGh, "repos", chuKho, tenKho, "contents", thuMuc].join("/");
-        const res = await fetch(urlDanhSach);
-        if (!res.ok) throw new Error("Chưa mở quyền Public hoặc chưa có thư mục data");
-
-        const danhSachFile = await res.json();
-        const cacFileJson = danhSachFile
-          .filter(file => file.name.endsWith(".json"))
-          .reverse();
-
-        if (cacFileJson.length === 0) {
-          trangThai.textContent = "Kho dữ liệu đang sẵn sàng, hệ thống AI sẽ tự động cập nhật bài viết mới tại đây.";
-          return;
-        }
-
-        for (const file of cacFileJson) {
-          try {
-            const resFile = await fetch(file.download_url);
-            const textGoc = await resFile.text();
-            let noiDungHienThi = textGoc;
-
-            try {
-              const duLieu = JSON.parse(textGoc);
-              noiDungHienThi = dinhDangJsonDep(duLieu);
-            } catch (e) {}
-
-            const chuyenMuc = nhanDienBoMon(noiDungHienThi);
-            toanBoBaiViet.push({
-              tenFile: file.name,
-              chuyenMuc: chuyenMuc,
-              noiDung: noiDungHienThi
-            });
-          } catch (errFile) {}
-        }
-
+        const response = await fetch(PUBLIC_FEED_URL, { cache: "no-store" });
+        if (!response.ok) throw new Error("PUBLIC_FEED_UNAVAILABLE");
+        const feed = await response.json();
+        if (!Array.isArray(feed)) throw new Error("PUBLIC_FEED_SCHEMA_INVALID");
+        const normalized = feed.map(normalizePublicItem).filter(Boolean);
+        toanBoBaiViet = normalized;
+        localStorage.setItem(PUBLIC_CACHE_KEY, JSON.stringify(normalized));
         hienThiDanhSach(toanBoBaiViet);
-      } catch (loi) {
-        trangThai.textContent = "⚠️ Chưa tải được dữ liệu: Hãy đảm bảo kho GitHub của bạn đã chuyển sang chế độ Công khai (Public) trong mục Settings.";
+        trangThai.textContent = normalized.length
+          ? "Đang hiển thị " + normalized.length + " tài liệu đã qua cổng phê duyệt nội dung."
+          : "Chưa có tài liệu nào đạt đủ điều kiện công khai. Bản nháp đang được giữ lại để kiểm duyệt.";
+      } catch (error) {
+        try {
+          const cached = JSON.parse(localStorage.getItem(PUBLIC_CACHE_KEY) || "[]");
+          if (Array.isArray(cached)) {
+            toanBoBaiViet = cached.filter(item => item && item.title && item.content &&
+              !NO_PUBLIC_CITATIONS.test(item.title + "\\n" + item.content));
+            hienThiDanhSach(toanBoBaiViet);
+            trangThai.textContent = toanBoBaiViet.length
+              ? "Đang đọc bản công khai đã lưu trên thiết bị (ngoại tuyến)."
+              : "Chưa có bản công khai đã kiểm duyệt để đọc ngoại tuyến.";
+          } else {
+            trangThai.textContent = "Chưa tải được kho bài đã phê duyệt. Nội dung chưa kiểm duyệt không được hiển thị.";
+          }
+        } catch (cacheError) {
+          trangThai.textContent = "Chưa tải được kho bài đã phê duyệt. Nội dung chưa kiểm duyệt không được hiển thị.";
+        }
       }
     }
 
@@ -240,23 +267,6 @@
       if (chuHoa.includes("LUẬN NGỮ") || chuHoa.includes("KHỔNG TỬ") || chuHoa.includes("TRUNG DUNG")) return "LUẬN NGỮ";
       if (chuHoa.includes("TỬ VI") || chuHoa.includes("PHONG THỦY")) return "TỬ VI";
       return "MINH TRIẾT TỔNG HỢP";
-    }
-
-    function dinhDangJsonDep(obj) {
-      if (typeof obj !== "object" || obj === null) return String(obj);
-      if (Array.isArray(obj)) {
-        return obj.map(item => dinhDangJsonDep(item)).join("\n\n────────────────────\n\n");
-      }
-      let ketQua = "";
-      for (const [khoa, giaTri] of Object.entries(obj)) {
-        const nhanDep = khoa.replace(/_/g, " ").toUpperCase();
-        if (typeof giaTri === "object" && giaTri !== null) {
-          ketQua += `\n【${nhanDep}】\n${dinhDangJsonDep(giaTri)}\n`;
-        } else {
-          ketQua += `• ${nhanDep}: ${giaTri}\n`;
-        }
-      }
-      return ketQua.trim();
     }
 
     function hienThiDanhSach(danhSach) {
@@ -273,14 +283,37 @@
           <div class="dau-the">
             <span class="nhan-chuyen-muc">${bai.chuyenMuc}</span>
             <span class="ten-file">Mã lưu trữ: ${bai.tenFile}</span>
-          </div>
-          <div class="noi-dung-bai" id="bai-${index}"></div>
-          <div class="chan-the">
-            <button class="nut-sao-chep" onclick="saoChepBai(${index}, this)">📋 Sao chép nội dung</button>
-          </div>
-        `;
-        the.querySelector(`#bai-${index}`).textContent = bai.noiDung;
-        khung.appendChild(the);
+     function hienThiDanhSach(danhSach) {
+      const khung = document.getElementById("danh-sach-bai");
+      const trangThai = document.getElementById("trang-thai");
+      khung.replaceChildren();
+      trangThai.textContent = "Đang hiển thị " + danhSach.length + " / " + toanBoBaiViet.length + " tài liệu đã được kiểm duyệt.";
+
+      danhSach.forEach((bai, index) => {
+        const card = document.createElement("article");
+        card.className = "the-bai";
+        const header = document.createElement("div");
+        header.className = "dau-the";
+        const category = document.createElement("span");
+        category.className = "nhan-chuyen-muc";
+        category.textContent = bai.category;
+        const title = document.createElement("strong");
+        title.textContent = bai.title;
+        header.append(category, title);
+        const content = document.createElement("div");
+        content.className = "noi-dung-bai";
+        content.id = "bai-" + index;
+        content.textContent = bai.content;
+        const footer = document.createElement("div");
+        footer.className = "chan-the";
+        const copyButton = document.createElement("button");
+        copyButton.className = "nut-sao-chep";
+        copyButton.type = "button";
+        copyButton.textContent = "📋 Sao chép nội dung";
+        copyButton.addEventListener("click", () => saoChepBai(index, copyButton));
+        footer.append(copyButton);
+        card.append(header, content, footer);
+        khung.appendChild(card);
       });
     }
 
