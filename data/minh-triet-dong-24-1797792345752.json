@@ -1,0 +1,50 @@
+{
+  "original_text": {
+    "han_viet": "克己復禮",
+    "nguon": "《論語》 Bản 12.1 (Đoạn Truyện Trương Vị hỏi Nhân)",
+    "pronunciation_viet": "Khắc thân Lễ (Sino‑Việt)",
+    "pronunciation_pinyin": "Kè jī fù lǐ",
+    "nghia_anh_quoc_te": "Self‑restraint and return to ritual propriety – the core practice of benevolence (Nhân)"
+  },
+  "translation_comparison": [
+    {
+      "hoc_gia": "James Legge (1895)",
+      "bien_dich_nhan": "Benevolence is to conquer self and return to propriety",
+      "bien_dich_li": "Propriety is the outward expression of respect, order and cultivated humanity",
+      "chu_ghi": "Legge ưu tiên chính xác từ điển Trung cổ, coi 仁 là triết lý đạo đức và 禮 là hình thức có cấu trúc thể hiện出来."
+    },
+    {
+      "hoc_gia": "Richard Wilhelm (1972)",
+      "bien_dich_nhan": "Nhân là sự hòa nhập giữa bản chất nhân hậu và quy luật tự nhiên",
+      "bien_dich_li": "Légi là đấc mỗc giữa con người và cộng đồng, tuân nguyện không làm giảm cái chết bản năng",
+      "chu_ghi": "Wilhelm nhấn mạnh chuyển hóa tâm lý, Nhân như 'cành gốc', Lí như 'cành gai', hai khái niệm không tách rời."
+    },
+    {
+      "hoc_gia": "Thomas Cleary (1995)",
+      "bien_dich_nhan": "Nhân là lòng tha thứ, nhận thức đúng đắn, dẫn dắt về lại trạng thái cân bằng",
+      "bien_dich_li": "Nghi lễ là phương tiện chỉnh lý tâm lý, tuân thủ tự nguyện để giải tỏa căng thẳng",
+      "chu_ghi": "Cleary dịch theo lăng kính thiền và tâm lý sâu, biến nghi lễ thành 'catalysts' cho świadomość (tỉnh thức)."
+    }
+  ],
+  "topic_analysis_ren_reactive_li": {
+    "nhan_vs_reactive": "Trong tư duy CBT, 'reactive' là nhận thức tự động tiêu cực gắn liền với 'trigger'. Khái niệm Nhân (Ren) trong Analects cung cấp năng lực 'khắc' –即 khả năng dừng lại, quan sát và chọn lựa thay vì phản ứng bách tuệ. 'Khắc thân Lễ' chính là kỹ thuật 'cognitive defusion': nhận biết cảm xúc căng thẳng, không bị mắc kẹt vào nội dung, mà quay về nguyên tắc có dựng chế.",
+    "li_nghi_vs_pattern_gia": "Lễ nghi (Lí) đóng vai trò như 'behavioral cue' trong CBT. Các routine có ý nghĩa (uống trà, thở dài, đạp xe) hoạt động như stimulus an ninh, giúp cơ thể và não bộ chuyển từ trạng thái căng thẳng sang trạng thái điều chỉnh. Sự liên hệ Nhân‑Légi tạo nên một vòng lặp điều chỉnh: nhận thức → kiểm soát → hành vi có dựng chế → cảm giác an toàn."
+  },
+  "psychological_depth_cbt_jung": {
+    "carl_jung": {
+      "phan_tich": "Nhân tương đương với 'Self' hướng tới individuation – quá trình toàn vẹn bản thân. Lí đóng vai trò 'Persona' hay 'Rituel', cung cấp cấu trúc xã hội để 'Tôi cá nhân' không bị lún lỏi vào Schatten (hổ bại). Xung đột giữa Nhân và Lí là khủng hoảng giữa 'Tôi thực sự' và 'Tôi xã hội'.",
+      "ket_luan": "CBT xử lý xung đột này bằng cách nhận diện định dạng nhận thức tự động liên quan đến kỳ vọng xã hội, sau đó dùng práctica có dựng chế (lễ nghi) để tái cấu trúc 'Persona' và dần hòa mềm hổ bại."
+    },
+    "tri_tim_kinh_nghiem": {
+      "cbt_behavioral": "Quy trình giảm stress ứng dụng: 1) Nhận biết trigger (tự động thought). 2) 'Khắc thân Lễ' – dừng lại 3 nhịp thở (cognitive defusion). 3) Thực hiện nghi lễ nhỏ có ý nghĩa (behavioral activation). 4) Đánh giá lại giá trị Nhân: nhận thức này có hữu hiệu không? Có cần thay thế hay không?"
+    }
+  },
+  "application_for_app_minh_triet_phuong_dong": {
+    "mo_ta_chuc_nang": "Tích hợp triết lý Nhân‑Légi vào CBT hiện đại: người dùng được hướng dẫn theo dõi cảm xúc, thực hành 'khắc thân Lễ' như một mindfulness ritual, và nhận giá trị Nhân làm nền tảng cải thiện nhận thức điều chỉnh.",
+    "li_do_nhin_nghiem": "Công cụ tâm lý có nền tảng lịch sử trị liệu, không bắt buộc tín ngưỡng tôn giáo hay siêu nhiên, phù hợp với xu hướng tâm lý tích cực hiện đại và dùng cho đại chúng."
+  },
+  "scholarly_references": {
+    "nguon_goc": "Văn bản gốc 《論語》, Đoạn 12.1, truyền thống học thuật phương Đông.",
+    "bien_dich_tim_line": "James Legge (Oxford University Press, 1895) – bản dịch tiếng Anh đầu tiên toàn tập, đánh giá cao về chính xác điển phân. Richard Wilhelm (Karl Lampert Verlag, 1972) – chú giải văn hóa, liên kết tâm lý với đạo lý Trung Quốc. Thomas Cleary (Shambhala Publications, 1995) – bản dịch hiện đại, chú hợp thiền và tâm lý học."
+  }
+}
