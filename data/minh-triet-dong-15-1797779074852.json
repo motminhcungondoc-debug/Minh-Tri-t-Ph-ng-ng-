@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "project_name": "Minh Triết Phương Đông",
+    "research_id": "I-CHING-COMP-001",
+    "topic": "Kinh Dịch 64 Quẻ – So sánh ba bản dịch (Wilhelm, Legge, Cleary) và tác động tới hiểu biết hiện đại",
+    "academic_framework": [
+      "Philology (Ngữ văn học)",
+      "Comparative Translation Studies (Dịch thuật học so sánh)",
+      "Analytical Psychology (Tâm lý học phân tích)",
+      "Behavioral Science (Khoa học hành vi)"
+    ],
+    "language": "vi-VN"
+  },
+  "research_core": {
+    "subject": {
+      "original_han_nom": "六十四卦",
+      "pinyin": "Liùshísì guà",
+      "vietnamese_transliteration": "Lục thập tứ quái",
+      "english_term": "The 64 Hexagrams of the I Ching"
+    },
+    "comparative_linguistic_analysis": {
+      "methodology": "Phân tích sự biến thiên ý nghĩa qua các lớp chuyển ngữ từ Hán văn sang Anh ngữ.",
+      "scholarly_profiles": [
+        {
+          "scholar": "Richard Wilhelm",
+          "approach": "Interpretative & Spiritual (Thông diễn & Tâm linh)",
+          "characteristic": "Chú trọng vào sự tương đồng giữa Đạo giáo và trải nghiệm trực giác. Bản dịch mang tính biểu tượng cao, gần gũi với dòng chảy tâm thức.",
+          "impact": "Tạo nền tảng cho sự thấu hiểu Kinh Dịch tại phương Tây thông qua lăng kính triết học nhân văn."
+        },
+        {
+          "scholar": "James Legge",
+          "approach": "Philological & Literal (Ngữ văn & Văn bản học)",
+          "characteristic": "Tiếp cận theo lối học thuật cổ điển, dịch sát nghĩa đen của văn bản Hán cổ. Chú trọng vào tính chính xác của từ vựng và bối cảnh lịch sử.",
+          "impact": "Cung cấp độ tin cậy về mặt tư liệu lịch sử và cấu trúc ngữ pháp gốc."
+        },
+        {
+          "scholar": "Thomas Cleary",
+          "approach": "Integrative & Zen-oriented (Tích hợp & Thiền tông)",
+          "characteristic": "Kết nối Kinh Dịch với các truyền thống tâm linh Á Đông khác (Thiền, Đạo). Ngôn ngữ súc tích, tập trung vào sự vận hành của thực tại.",
+          "impact": "Giúp hiện đại hóa cách tiếp cận, đưa triết học vào đời sống thực hành tâm thức."
+        }
+      ]
+    },
+    "psychological_and_behavioral_synthesis": {
+      "jungian_perspective": {
+        "concept": "Synchronicity (Sự đồng hiện)",
+        "analysis": "Carl Jung sử dụng Kinh Dịch để minh họa cho khái niệm 'Synchronicity' – sự kết nối ý nghĩa giữa các sự kiện bên ngoài và trạng thái tâm lý bên trong mà không cần quan hệ nhân quả vật lý.",
+        "archetypal_function": "Mỗi quẻ không phải là 'số mệnh' mà là một 'nguyên mẫu' (Archetype) về một trạng thái tâm lý hoặc một xu hướng năng lượng trong vô thức tập thể."
+      },
+      "behavioral_science_application": {
+        "framework": "Cognitive Reframing (Tái cấu trúc nhận thức)",
+        "application": "Thay vì coi quẻ là điềm báo (superstition), người dùng sử dụng các biểu tượng của quẻ để thực hiện việc quan sát các mô hình hành vi (Behavioral Patterns).",
+        "practical_utility": [
+          "Nhận diện chu kỳ (Cycles): Hiểu về tính thời điểm để tối ưu hóa quyết định.",
+          "Quản trị sự thay đổi (Adaptability): Sử dụng triết lý 'Biến' để rèn luyện khả năng thích nghi trong môi trường VUCA (Biến động, Bất định, Phức tạp, Mơ hồ).",
+          "Self-Regulation (Tự điều chỉnh): Dùng các hình tượng quẻ để soi chiếu trạng thái cảm xúc, từ đó điều chỉnh hành vi hướng tới sự cân bằng."
+        ]
+      }
+    },
+    "conclusion_for_app_development": {
+      "user_experience_strategy": "Chuyển đổi từ 'Bói toán' sang 'Công cụ tự phản chiếu' (Self-reflection tool).",
+      "content_structure_recommendation": [
+        "Layer 1: Nguyên tác (Tra cứu chuẩn xác)",
+        "Layer 2: So sánh học thuật (Mở rộng tri thức đa chiều)",
+        "Layer 3: Ứng dụng tâm lý (Hướng dẫn thực hành đời sống/Mindfulness)"
+      ]
+    }
+  }
+}
