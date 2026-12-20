@@ -81,6 +81,46 @@ await copyTree('preview-site', 'preview-site');
 
 await copyTree('src', 'src');
 
+// Public routes replace internal research workspaces; original source files remain untouched.
+await copyFile('public-site/placeholders/khoa-nghi-so-sach.html', 'minh-triet-phuong-dong/khoa-nghi-so-sach.html');
+await copyFile('public-site/placeholders/tho-mai-gia-le.html', 'preview-site/tho-mai-gia-le.html');
+
+const replaceDivByClass = (html, className, replacement) => {
+  const start = html.indexOf('<div class="' + className + '">');
+  if (start < 0) return html;
+  const tokens = /<\\/?div\\b[^>]*>/gu;
+  tokens.lastIndex = start;
+  let depth = 0;
+  let match;
+  let end = -1;
+  while ((match = tokens.exec(html))) {
+    if (match[0].startsWith('</')) depth -= 1;
+    else depth += 1;
+    if (depth === 0) { end = tokens.lastIndex; break; }
+  }
+  if (end < 0) throw new Error('Unclosed public div block: ' + className);
+  return html.slice(0, start) + replacement + html.slice(end);
+};
+
+const replaceSectionByHeading = (html, headingText, replacement) => {
+  const headingAt = html.indexOf(headingText);
+  if (headingAt < 0) return html;
+  const start = html.lastIndexOf('<section', headingAt);
+  if (start < 0) throw new Error('Could not locate section for heading: ' + headingText);
+  const tokens = /<\\/?section\\b[^>]*>/gu;
+  tokens.lastIndex = start;
+  let depth = 0;
+  let match;
+  let end = -1;
+  while ((match = tokens.exec(html))) {
+    if (match[0].startsWith('</')) depth -= 1;
+    else depth += 1;
+    if (depth === 0) { end = tokens.lastIndex; break; }
+  }
+  if (end < 0) throw new Error('Unclosed public section: ' + headingText);
+  return html.slice(0, start) + replacement + html.slice(end);
+};
+
  // Export public title-only indexes. Original source registers and rights ledgers remain untouched.
  const publicCatalogDir = resolve(out, 'data/catalog');
  await mkdir(publicCatalogDir, { recursive: true });
@@ -114,7 +154,53 @@ if (progressStart >= 0) {
   }
   if (progressEnd > progressStart) publicAppIndex = publicAppIndex.slice(0, progressStart) + publicAppIndex.slice(progressEnd);
 }
+publicAppIndex = replaceDivByClass(publicAppIndex, 'ritual-research-entry',
+  '<div class="ritual-research-entry">' +
+  '<div class="eyebrow">THƯ VIỆN NGHI LỄ</div>' +
+  '<h3>Thọ Mai gia lễ 壽梅家禮</h3>' +
+  '<p>Mục đọc công khai sẽ được bổ sung sau khi hoàn tất biên tập và kiểm duyệt nội dung.</p>' +
+  '<a href="../preview-site/tho-mai-gia-le.html">Mở mục Thọ Mai gia lễ</a>' +
+  '</div>');
+publicAppIndex = publicAppIndex.replace(/<a\\b[^>]*href=["']\\.\\.\\/research\\/thien-mon\\.html#tini-nhat-dung["'][^>]*>[\\s\\S]*?<\\/a>/giu,
+  '<a href="../preview-site/">Thư viện Hán Nôm</a>');
 await writeFile(publicAppIndexPath, publicAppIndex, 'utf8');
+
+// Remove source-reference sections from the public family guide while preserving its layout.
+const publicGuidePath = resolve(out, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html');
+let publicGuide = await readFile(publicGuidePath, 'utf8');
+publicGuide = replaceSectionByHeading(publicGuide, 'Nguồn đối chiếu và giới hạn áp dụng',
+  '<section class="manual-section"><h2>Giới hạn áp dụng</h2>' +
+  '<p>Nghi thức có thể khác nhau theo vùng miền, tín ngưỡng và nếp nhà. Gia đình nên điều chỉnh phù hợp, không áp đặt một khuôn mẫu duy nhất.</p>' +
+  '<p>Với nghi lễ tại cơ sở tôn giáo, hãy thực hiện theo hướng dẫn của cơ sở nơi hành lễ.</p></section>');
+publicGuide = replaceDivByClass(publicGuide, 'manual-call',
+  '<div class="manual-call"><p>Hướng dẫn dưới đây mang tính khái quát; gia đình nên điều chỉnh theo nếp nhà, vùng miền và điều kiện thực tế.</p></div>');
+publicGuide = publicGuide.replace(/dự thảo biên tập[^<]*/giu, 'Minh Triết Phương Đông · Cẩm nang gia đình');
+publicGuide = publicGuide.replace(/Nội dung cần tiếp tục phản biện[^<]*/giu, 'Nội dung hướng dẫn chung; không thay thế nghi quỹ hoặc hướng dẫn của cơ sở tôn giáo.');
+await writeFile(publicGuidePath, publicGuide, 'utf8');
+
+// Remove source-reference and internal research-status language from the standalone preview UI.
+const previewIndexPath = resolve(out, 'preview-site/index.html');
+let previewIndex = await readFile(previewIndexPath, 'utf8');
+previewIndex = previewIndex
+  .replace('Dữ liệu chữ Hán Nôm trong bản thử nghiệm được ghi nguồn tham khảo. Quyền phân phối lại toàn bộ từ điển bên thứ ba chưa được cấp; vì vậy đây chỉ là một tập mẫu nhỏ do dự án biên tập, không sao chép nguyên kho dữ liệu.',
+    'Bản thử nghiệm giới thiệu một tập mẫu chữ Hán Nôm do dự án biên soạn. Chỉ những mục đã hoàn tất kiểm tra nội dung mới được hiển thị.')
+  .replace('Mỗi phân hệ có phạm vi, nguồn tham khảo và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.',
+    'Mỗi phân hệ có phạm vi và giới hạn riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.')
+  .replace('Chọn lĩnh vực để đọc nội dung, xem nguồn và xác định phạm vi nghiên cứu.',
+    'Chọn lĩnh vực để đọc nội dung và xác định phạm vi tìm hiểu.')
+  .replace('Công cụ phải công khai phương pháp, quy ước, nguồn và giới hạn của kết quả.',
+    'Công cụ phải công khai phương pháp, quy ước và giới hạn của kết quả.')
+  .replace('Không chỉ sưu tầm văn bản: phải tìm nguồn gốc, bản chứng, vùng miền, truyền thừa, chức năng nghi lễ và dị bản.',
+    'Không chỉ sưu tầm văn bản: cần phân biệt truyền thống, vùng miền, chức năng nghi lễ và dị bản.')
+  .replace('Hiện chưa có bản scan khoa nghi do cậu chọn hoặc được xác nhận quyền. Vì vậy đây là hồ sơ quy trình thật, chưa phải một khoa nghi đã được biên khảo xong.',
+    'Thư viện chỉ hiển thị những nội dung đã hoàn tất biên tập và kiểm duyệt.')
+  .replace('HỒ SƠ NGHIÊN CỨU ĐANG MỞ', 'THƯ VIỆN NGHI LỄ')
+  .replace('HỒ SƠ KHOA NGHI MẪU', 'THƯ VIỆN NGHI LỄ')
+  .replace('Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc. Cậu có thể tra cứu nguồn tham khảo bên dưới.',
+    'Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc.')
+  .replace("e.note,e.attestation].join(' ')", "e.note].join(' ')")
+  .replace("p.public_note||'Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ.'", "p.public_note||'Chưa có chú giải cho mục này.'");
+await writeFile(previewIndexPath, previewIndex, 'utf8');
 
 // Remove third-party provenance from the public dictionary payload while preserving lookup data.
 for (const dictionaryName of ['han-dictionary.json', 'nom-dictionary.json']) {
