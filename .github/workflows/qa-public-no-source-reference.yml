@@ -1,0 +1,21 @@
+name: Public package QA — no references
+
+on:
+  push:
+    branches:
+      - qa/public-no-source-reference-gate-2026-12-20
+
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build public package
+        run: node scripts/build-public-site.mjs
+      - name: Validate public package
+        run: node scripts/validate-public-site.mjs
