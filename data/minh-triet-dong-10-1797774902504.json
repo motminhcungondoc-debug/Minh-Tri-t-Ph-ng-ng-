@@ -1,0 +1,31 @@
+{
+  "tua": "Đạo Đức Kinh – Nguyên tắc đạo đức và hành vi xã hội",
+  "topic": "Đạo Đức Kinh – Nguyên tắc đạo đức và hành vi xã hội",
+  "original": "道德經",
+  "english": "James Legge translation",
+  "psychology": "Jungian individuation and social harmony",
+  "nguon_han_nom_phien_am": {
+    "tieu_de": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+    "noi_dung": "Tên gọi: Đạo Đức Kinh (Dao De Jing). Ba ký tự: 道 (đạo), 德 (đức), 經 (kinh). Phiên âm chuẩn (IPA): 道 [tâu] (tone 4), 德 [tɤ̌] (tone 2), 經 [tɕiŋ] (tone 1). In Vietnamese: \"đạo\" (huyền 4), \"đức\" (huyền 2), \"kinh\" (huyền 1)."
+  },
+  "so_sanh_phien_am": {
+    "Richard Wilhelm": "Bản dịch 1921, giữ nguyên nghĩa, dùng \"the Tao that may be told...\" – phiên âm \"đạo\" (tone 4), \"đức\" (tone 2), \"kinh\" (tone 1) tương tự.",
+    "James Legge": "Bản dịch 1891, ngữ言 gần gũi, dùng \"the Tao which may be spoken...\" – phiên âm tương tự, nhưng chú giải thêm các nghĩa ẩn."
+  },
+  "tuyen_chan_tuyen_tich": {
+    "Richard Wilhelm": "Giải thích literal, nhấn mạnh \"Tao\" là con đường tự nhiên, không cố định; dùng \"wu-wei\" (vô vi) để mô tả hành động không ép buộc.",
+    "James Legge": "Dịch ngữ cổ, chú giải các khái niệm như \"âm dương\", \"hòa nhịp\", nhấn mạnh tầm quan trọng của đạo đức cá nhân và xã hội.",
+    "Thomas Cleary": "Bản dịch hiện đại, cố gắng duy trì độ tinh tế của từng ký tự, dùng \"the Tao that can be named...\" và cung cấp các chú thích về \"huyền\" và \"dựng\" (công cụ).",
+    "Alan Watts": "Giải thích tâm lý,把 \"đạo\" hiểu như quy trình tự giải, liên hệ tới quy tắc nội tâm và cảm xúc; dùng ngôn ngữ sinh động, không nhấn mạnh ngữ pháp."
+  },
+  "ph_analysis_jung_behavioral": {
+    "jungian_individuation": "Trong \"Đạo Đức Kinh\" có nhiều khái niệm phù hợp với quy trình Jungian individuation: 1) \"Vô danh\" (tự nhường danh tính) – tương tự khái niệm \"tự ngã\" trong Jung, 2) \"Hòa nhịp\" (cân bằng âm dương) – đại diện cho tích hợp các khía cạnh darkness/shadow và light/self, 3) \"Wu-wei\" (hành động vô vi) – khái niệm \"flow\" trong tâm lý, khi người dùng hành động trôi theo xu hướng nội tâm, giảm cạn thốn ego.",
+    "modern_behavioral_science": "Áp dụng thực tiễn: 1) Thực hành \"hiếu nhi\" (tự trân trọng) và \"tôn trọng\" người khác – nghiên cứu cho thấy tăng cường các hành vi chung đồng; 2) Sử dụng \"wu-wei\" trong công việc và mạng xã hội – các nghiên cứu về \"mindfulness\" và \"flow\" cho thấy tăng năng suất và hài lòng; 3) Đối xử với \"đạo\" như một khung giá trị linh hoạt, không cứng nhắc – phù hợp với lý thuyết Self-Determination Theory (SDT) về tính tự chủ, thẩm quyền và liên kết; 4) Tích hợp \"âm dương\" trong quyết định – nghiên cứu về \"dual process\" cho thấy cân bằng giữa tư duy tính toán và cảm xúc dẫn đến quyết định cân đối.",
+    "practical_guidance": [
+      "1. Thực hành 5‑phút thiền mỗi sáng, chú ý vào hơi thở để rèn luyện \"tinh thần vô vi\" (wu‑wei) trong hành động.",
+      "2. Khi đối mặt với xung đột, dùng tư duy \"hòa nhịp\" – cân bằng giữa nhu cầu cá nhân và lợi ích chung, tránh phản ứng impulsive.",
+      "3. Áp dụng \"đạo\" như một ‘cách nghĩ’ mientras, không cố định, giúp tăng tính linh hoạt trong quyết định (đánh giá rủi ro, sáng tạo).",
+      "4. Tạo thói quen chăm sóc cộng đồng: giúp đỡ, chia sẻ kiến thức, góp phần xây dựng “đạo đức xã hội” – các nghiên cứu xã hội cho thấy việc góp phần vào cộng đồng tăng cường cảm giác ý nghĩa và hài lòng."
+    ]
+  }
+}
