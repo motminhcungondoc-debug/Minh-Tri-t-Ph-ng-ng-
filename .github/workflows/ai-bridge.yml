@@ -1,0 +1,33 @@
+name: Ket Noi Gemini va DeepSeek
+
+on:
+  workflow_dispatch:
+    inputs:
+      yeu_cau:
+        description: 'Nhap cau hoi hoac yeu cau gui cho AI'
+        required: true
+        default: 'Xin chao, hay xac nhan ket noi thanh cong'
+
+jobs:
+  goi-ai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tai ma nguon kho
+        uses: actions/checkout@v4
+
+      - name: Goi Gemini
+        env:
+          GEMINI_KEY: ${{ secrets.gemini }}
+        run: |
+          curl -s -X POST "https://googleapis.com" \
+            -H 'Content-Type: application/json' \
+            -d "{\"contents\":[{\"parts\":[{\"text\":\"${{ github.event.inputs.yeu_cau }}\"}]}]}"
+
+      - name: Goi DeepSeek
+        env:
+          DEEPSEEK_KEY: ${{ secrets.deepseek }}
+        run: |
+          curl -s -X POST "https://deepseek.com" \
+            -H "Content-Type: application/json" \
+            -H "Authorization: Bearer $DEEPSEEK_KEY" \
+            -d "{\"model\": \"deepseek-chat\", \"messages\": [{\"role\": \"user\", \"content\": \"${{ github.event.inputs.yeu_cau }}\"}]}"
