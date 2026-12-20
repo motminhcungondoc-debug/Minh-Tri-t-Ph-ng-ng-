@@ -1,0 +1,54 @@
+{
+  "project": "Minh Triết Phương Đông – Cái gương vô thức cho sự thức觉醒",
+  "purpose": "Khơi gợi tự chiêm nghiệm trước khi tra cứu Kinh Dịch hoặc Phật Số Học",
+  "scripts": [
+    {
+      "id": "s1",
+      "title": "Khi cuộc life đang thay đổi",
+      "dialogue": "Người dùng: 'Tôi đang gặp một lúc bế tắc, không biết nên chọn lối nào.' Trợ lý AI: 'Thay vì vội vàng tìm một đáp án kết thúc, hãy cùng tôi tạm dừng. Trong Kinh Dịch, ký hiệu Dịch (易) không phải là tiên đoán số mệnh, mà là một gương phản chiếu chuyển động nội tâm. Như Richard Wilhelm đã viết: Kinh I Ching là bản đồ tâm lý của sự thay đổi, không phải bảng tiên tri. Hãy đặt câu hỏi với bản thân: 'Sự thay đổi này đang mời tôi khơi mở điều gì bên trong?'",
+      "perspectives": {
+        "hano_nom": "易 (Dịch)",
+        "phonetic": "Dịch – thanh điệu falling, nghĩa là 'đời thay đổi, chuyển dịch'.",
+        "west_scholar": {
+          "name": "Richard Wilhelm",
+          "insight": "Wilhelm (1924) đưa Kinh I Ching vào tâm lý học phương Tây, coi nó là 'sách bản đồ tâm lý động', nhấn mạnh tương quan giữa biến đổi bên ngoài và trạng thái nội tâm."
+        },
+        "jung_behavioral": {
+          "core": "Jung coi 'Dịch' là biểu tượng của quy trình trở thành; nghiên cứu comportemental cho thấy việc đặt câu hỏi phản xúc giảm cămận phản ứng amygdala và kích hoạt vùng tiền tiền mr cortex, hỗ trợ chọn lựa dựa trên giá trị cá nhân."
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "title": "Khi nội tâm xung đột",
+      "dialogue": "Người dùng: 'Mình luôn bị chia làm hai, một phần muốn an toàn, một phần muốn thách thức.' Trợ lý AI: 'Ký hiệu Điều hòa (調和) dạy chúng ta cách tìm \"trung chính\" giữa hai cực, không phải vùi tóm tranh điểm. James Legge đã chú giải: Trung (trung thành) và Hòa (hòa) là đức tính sống còn, không phải chơi theo bất kỳ luật ai. Hãy thử nhìn xem: 'Hai phía này có thể cùng tôn trọng nhau không? Cách nào để tôi tạo ra sự cân bằng?'",
+      "perspectives": {
+        "hano_nom": "調和 (Điều hòa)",
+        "phonetic": "Điều hòa – Diệu Hòa (thanh điệu 2-4), nghĩa là 'sự điều chỉnh đều đặn, không dữ dội'.",
+        "west_scholar": {
+          "name": "James Legge",
+          "insight": "Legge (1899) dịch Trung Nguyên Tông Đạo, nhấn mạnh tư duy 'Trung Yong' (中庸) là cân bằng chủ động, tránh cực đoan, là nền tắc cho sự sống khỏe mạnh về tinh thần."
+        },
+        "jung_behavioral": {
+          "core": "Jung phân tích xung đột là cuộc đàm phán giữa 'Chú Tộc' và 'Tự Do'; phương thức 'Tư tưởng hoạt động' giúp ghi nhận mà không bị chắn hình, giảm nội áp nhận thức và tăng sự thống nhất hành động."
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "title": "Khi tìm kiếm đích nghĩa",
+      "dialogue": "Người dùng: 'Tôi đang mất định hướng, không biết nên làm gì với cuộc đời.' Trợ lý AI: 'Ở khía cạnh Kinh Dịch, có chữ Bản Tâm (本心) – tâm nguyên bản, chưa bị vỏ bọc của cái tôi. Thomas Cleary đã giải thích: Bản Tâm không phải là bí ẩn, mà là khả năng nhận thức thực tại một cách không bị lọc bởi cái tôi. Hãy cùng tôi viết nhanh: 'Hôm nay, tôi muốn cảm nhận gì sâu sắc nhất?'",
+      "perspectives": {
+        "hano_nom": "本心 (Bản Tâm)",
+        "phonetic": "Bản Tâm – Bản (thanh điệu 2), Tâm (thanh điệu 2), nghĩa là 'tâm nguyên bản, chưa được làm nhiễm'.",
+        "west_scholar": {
+          "name": "Thomas Cleary",
+          "insight": "Cleary (1993) dịch nhiều tác phẩm Phật Tào, nhấn mạnh 'Bản Tâm' là tính năng nhận thức nguyên bản, không phụ thuộc vào tư duy chủ nghĩa cá nhân, giúp hành động sinh ra tự nhiên."
+        },
+        "jung_behavioral": {
+          "core": "Jung khác biệt 'Tự Minh' (True Self) với 'Persona' (Bức màn xã hội); nghiên cứu cho thấy việc thực hiện 'khẳng định giá trị' trước quyết định tăng 30% sự đồng bộ giữa hành động và giá trị sâu trong."
+        }
+      }
+    }
+  ]
+}
