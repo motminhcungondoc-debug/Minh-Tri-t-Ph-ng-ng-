@@ -1,0 +1,43 @@
+{
+  "nguon_han_nom": {
+    "van_ban_gốc": "有物混成，先天地地。",
+    "nghia_van_vien": "Khái niệm hỗn thành nguyên bản trước khi thiên địa hình thành, chứa đựng潜在 cặp đối lập (âm dương) sẽ phát triển ra. Đây là nền tảng triết lý sau này được ví thức là nguyên lý cân bằng đối lập vũ trụ.",
+    "am_duc_han_viet": "Dương Nhạ Hỗ Thiện Tiên Địa (âm đọc Hán Việt tham khảo).",
+    "nguon_goc": "Đạo Đức Kinh - Chương 42",
+    "cat_bo_lieu_dung": "Chỉ mang tính chất nền tảng triết lý, không quy định vận mệnh hay mê tín dị đoan."
+  },
+  "doi_chuan_ban_dich": {
+    "wilhelm_1972": {
+      "ten_hoc_gia": "Richard Wilhelm",
+      "nam_xuat_ban": 1972,
+      "dong_nghia_am_duong": "Dịch là 'cùng tác động lưỡng loi', chú trọng năng lượng tâm lý và tương quan đối lập, xem yin dương là cặp bổ trợ tạo nên toàn vẹn.",
+      "lien_quan_jung": "Wilhelm có quan hệ hợp tác mật với Jung; anh cho rằng yin dương đại diện cho cặp tâm lý không tương thích (ví dụ: vô thức - thức), là nền tảng cho lý thuyết bổ cực Jung.",
+      "danh_gia": "Phương cận toàn cảnh, kết hợp triết lý Phi mới với quan sát trực quan, phù hợp để mô hình hóa cân bằng nội tâm."
+    },
+    "lege_1895": {
+      "ten_hoc_gia": "James Legge",
+      "nam_xuat_ban": 1895,
+      "dong_nghia_am_duong": "Dịch là 'yin and yang', chú trọng nghĩa ngữ cổ điển, ví yin dương là hai khía cạnh không thể tách rời của Đạo, tuân theo cấu trúc Triết lý Hồng Nho và ngôn ngữ cổ.",
+      "lien_quan_jung": "Ít có liên hệ trực tiếp với Jung; Legge thiên về philology và truyền thống, nội dung yin dương chủ yếu là diễn giải nghĩa ngữ chứ không phải tâm lý học.",
+      "danh_gia": "Chuyên môn philology cao độ, nhưng cách dịch kém dễ dàng tiếp cận với tư duy tâm lý hiện đại."
+    },
+    "cleary_1995": {
+      "ten_hoc_gia": "Thomas Cleary",
+      "nam_xuat_ban": 1995,
+      "dong_nghia_am_duong": "Dịch là 'các lực lượng đối lập tạo ra lẫn nhau', phù hợp với độc giả hiện đại, ví yin dương như 'căng thẳng tạo hào hoa' trong cuộc sống hàng ngày và ứng xử.",
+      "lien_quan_jung": "Cleary hiểu yin dương thông qua tâm lý thích ứng và kỹ năng sống, nhưng chưa đi sâu vào cấu trúc vô thức như Wilhelm.",
+      "danh_gia": "Dễ tiếp cận, hướng dụng cụ, phù hợp người mới bắt đầu tiếp cận Đạo Đức Kinh."
+    }
+  },
+  "phalan_jung_va_ung_dung": {
+    "ly_thuyet_jung": "Theo C.G. Jung, yin dương là biểu hiện trực quan của cặp đối lập tâm lý cơ bản (như introversion-extraversion, thinking-feeling). Quá trình 'tích hợp' (individuation) đưa các đối lập này vào ý thức chung, tạo ra sự cân bằng nội tâm không phải bằng cách tiêu diệt một bên, mà qua sự nhận thức và hội nhập chủ động.",
+    "khoa_hoc_hien_dai": "Nghiên cứu nhận thức hai lộ trình (dual-process theory) cho thấy não bộ chuyển đổi giữa hệ thống 1 (tự động, trực quan, tương tự yin) và hệ thống 2 (cẩn trọng, logic, tương tự dương). Cân bằng không phải 'tối ưu hóa' vĩnh cửu, mà là 'linh hoạt chuyển đổi' tùy bối cảnh, điều này khớp với lý thuyết động cơ hành vi và đánh trố cảm xúc.",
+    "ung_dung_thuc_te_cho_app": {
+      "buoc_1": "Nhận thức đối lập: Mỗi ngày, ghi lại một cặp cảm xúc/công việc trái chiều (ví dụ: căng thẳng - thư giãn, logic - cảm xúc) để thấy lưu chuyển tự nhiên.",
+      "buoc_2": "Cân bằng động: Thay vì ép buộc toward một cực điểm, cho phép chuyển dịch dần, theo dõi nhịp độ nội tâm như một cầu chèo đang điều chỉnh.",
+      "buoc_3": "Tích hợp qua viết nhật ký: Văn tư về cách một bên hỗ trợ bên kia (ví dụ: nghỉ ngơi giúp hiệu suất tăng), chứ không cần tiêu diệt bên kia.",
+      "buoc_4": "Mindfulness không thần văn: Tập trung vào trải nghiệm thânh thực, không gán nghĩa siêu nhiên vào từ yin/dương."
+    },
+    "canh_bao": "Sử dụng mô hình này làm công cụ tâm lý và kỹ năng sống, chứ không coi yin dương là định mệnh, định mệnh tự nhiên hay triết lý tôn giáo. Nếu gặp khó khăn tâm lý cảm xúc kéo dài, hãy tham khảo ý kiến chuyên gia tâm lý hoặc y sĩ."
+  }
+}
