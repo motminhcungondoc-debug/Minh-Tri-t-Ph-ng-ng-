@@ -262,6 +262,9 @@ const moduleRegistry = JSON.parse(await readFile(moduleRegistryPath, 'utf8'));
 moduleRegistry.status = 'public_navigation';
 for (const screen of moduleRegistry.screens || []) {
   screen.stage = undefined;
+  screen.status = undefined;
+  screen.progress = undefined;
+  screen.completion = undefined;
   screen.data_sources = (screen.data_sources || []).filter(path =>
     !/source-register|schemas\//iu.test(path)
   );
