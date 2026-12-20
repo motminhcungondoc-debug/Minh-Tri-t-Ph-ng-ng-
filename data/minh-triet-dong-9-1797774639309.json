@@ -1,0 +1,248 @@
+{
+  "app": "Minh Triết Phương Đông",
+  "deTai": "Kinh Dịch 64 Quẻ – Phân tích biểu tượng và ý nghĩa tâm lý Jung",
+  "phiBan": "1.0",
+  "ngonNgu": "Tiếng Việt",
+  "tongSoQue": 64,
+  "luuYSuDung": "Nội dung dùng cho tra cứu tựihe, trau dồi tư duy và phát triển cá nhân. Không khuyến khích mê tín, số mệnh hay áo mũ dị đoan.",
+  "gocNhinQuocTe": [
+    {
+      "hocGia": "Richard Wilhelm",
+      "tacPham": "I Ching / Das Buch der Wandlungen (1923)",
+      "phuongPhap": "Dịch thuật trực tiếp từ Hán văn, chú giải triết học Việt Nam/Trung Quốc cổ điển, nhấn mạnh hình ảnh và thời cơ."
+    },
+    {
+      "hocGia": "James Legge",
+      "tacPham": "The I Ching / Book of Changes (1882)",
+      "phuongPhap": "Dịch thuật học thuật Anh, chú giải lịch sử, văn hóa và bối cảnh triều đại Trung Quốc cổ đại."
+    },
+    {
+      "hocGia": "Thomas Cleary",
+      "tacPham": "I Ching: The Tao of Organization",
+      "phuongPhap": "Thông dịch ứng dụng triết học Đạo vào lãnh đạo, quản trị và tổ chức hiện đại."
+    },
+    {
+      "hocGia": "Alan Watts",
+      "tacPham": "Các bài giảng về Đạo và Kinh Dịch",
+      "phuongPhap": "Thông dịch triết học Đông–Tây, nhấn mạnh luồng chảy tự nhiên và không chấp forms cứng nhắc."
+    }
+  ],
+  "lopPhanTich": [
+    {
+      "ten": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+      "moTa": "Giữ nguyên chữ Hán, phiên âm Hán Việt chuẩn, nghĩa cơ bản cổ điển."
+    },
+    {
+      "ten": "Đối chiếu học giả phương Tây",
+      "moTa": "So sánh bản dịch Wilhelm, Legge, Cleary, Watts để tránh hiểu lầm do văn bản đơn一."
+    },
+    {
+      "ten": "Tâm lý học chiều sâu & Khoa học hành vi",
+      "moTa": "Áp dụng nguyên mẫu Jung (archetype) và tâm lý học nhận thức hành vi (CBT) để biến biểu tượng trắc nghiệm thành công cụ tự nhận thức thực tế."
+    }
+  ],
+  "danhSachQueChiTiet": [
+    {
+      "stt": 1,
+      "tenQue": "Càn – Thiên",
+      "tenHánViệt": "乾 / Qian / Càn",
+      "bieuTuong": "Hai cung Càn chồng nhau (trời trên trời), biểu diễn năng lượng dương純粹, sáng tạo và hành động.",
+      "nguyenTac": {
+        "hanNom": "乾",
+        "phienAm": "Càn / Qian",
+        "nghiaCoBan": "Nguyên nguyên, khởi đầu, sức sáng tạo trời."
+      },
+      "dichGiaTay": {
+        "richardWilhelm": {
+          "ten": "The Creative / Das Schöpferische",
+          "nghiaTomTat": "Sự sáng tạo nguyên thủy, nguyên lý của trời.",
+          "chuGiai": "Dấu hiệu khởi đầu công việc mới, cần kiên định và đúng thời cơ."
+        },
+        "jamesLegge": {
+          "ten": "The Creative",
+          "nghiaTomTat": "Nguyên lý trời, mạnh mẽ, không ngừng biến đổi.",
+          "chuGiai": "Nhấn mạnh đức tính quân tử và luật trời vận hành."
+        },
+        "thomasCleary": {
+          "ten": "The Creative",
+          "nghiaTomTat": "Khởi tạo và tổ chức từ sự trống rỗng.",
+          "chuGiai": "Ứng dụng vào lãnh đạo: tạo cấu trúc từ hỗn loạn."
+        },
+        "alanWatts": {
+          "ten": "The Creative",
+          "nghiaTomTat": "Luồng chảy tự nhiên của sự tồn tại.",
+          "chuGiai": "Không gượng gạo, hòa nhập vào chu kỳ tự nhiên."
+        }
+      },
+      "tamLyJung": {
+        "nguyenMau": "Tinh Thần (Self) – Nguyên mẫu Tạo hóa / The Creator",
+        "bieuTuongTamTharn": "Ánh sáng, ý chí, ý thức tỉnh táo, khả năng khởi đầu.",
+        "ungDungThucTe": "Dùng khi lập kế hoạch, khởi nghiệp, định hướng sự nghiệp. Nhận thức mọi cuộc hành trình đều có thời điểm khởi đầu.",
+        "cauHoiTuTra": "Tôi đang khởi đầu điều gì? Tôi có sẵn sàng chấp nhận trách nhiệm sáng tạo không?"
+      },
+      "khoaHocHanhVi": {
+        "chanThuongThucTe": "Bắt đầu thói quen mới đòi hỏi động lực cao và môi trường hỗ trợ.",
+        "thoiQuenTuongTu": "Lập mục tiêu SMART, chia thành bước nhỏ, theo dõi tiến độ hàng ngày.",
+        "buocHanhDong": "Xác định một hành động cụ thể có thể làm ngay hôm nay để khởi động mục tiêu.",
+        "khuyenNghich": "Không coi quẻ như lệnh mệnh. Hãy dùng nó như gợi ý để tự hỏi và xem lại hành vi."
+      }
+    },
+    {
+      "stt": 2,
+      "tenQue": "Khôn – Địa",
+      "tenHánViệt": "坤 / Kun / Khôn",
+      "bieuTuong": "Hai cung Khôn chồng nhau (địa trên địa), biểu diễn năng lượng âm純粹, sự dung nạp và Follow-through.",
+      "nguyenTac": {
+        "hanNom": "坤",
+        "phienAm": "Khôn / Kun",
+        "nghiaCoBan": "Dung nạp, 순응, sự phát triển từ sự kiên nhẫn."
+      },
+      "dichGiaTay": {
+        "richardWilhelm": {
+          "ten": "The Receptive / Das Empfangende",
+          "nghiaTomTat": "Sự dung nạp, nguyên lý của đất.",
+          "chuGiai": "Thời điểm nên lắng nghe, tuân thủ và chờ đợi thời cơ."
+        },
+        "jamesLegge": {
+          "ten": "The Receptive",
+          "nghiaTomTat": "Đất vốn là nơi chứa đựng và nuôi dưỡng.",
+          "chuGiai": "Khuyên quân tử biết lui để tiến, biết phục từ để lãnh đạo."
+        },
+        "thomasCleary": {
+          "ten": "The Receptive",
+          "nghiaTomTat": "Hỗ trợ và duy trì tổ chức đã có.",
+          "chuGiai": "Quản trị hiện đại nhấn mạnh vai trò hỗ trợ của đội ngũ."
+        },
+        "alanWatts": {
+          "ten": "The Receptive",
+          "nghiaTomTat": "Khả năng tiếp thu và kết nối với luồng chảy.",
+          "chuGiai": "Hãy mở rộng bản thân để nhận lấy những gì vũ trụ trao."
+        }
+      },
+      "tamLyJung": {
+        "nguyenMau": "Nguyên mẫu Mẹ / The Mother – Tinh thần nuôi dưỡng",
+        "bieuTuongTamTharn": "Bụng mẹ, lòng dung nạp, tiềm năng chưa khai phá, sự kiên nhẫn.",
+        "ungDungThucTe": "Dùng khi cần xây dựng nền tảng, hỗ trợ người khác, hoặc chín ch angle trước khi hành động.",
+        "cauHoiTuTra": "Tôi đang ở vị trí hỗ trợ hay lãnh đạo? Tôi đã tạo không gian đủ để ý tưởng phát triển chưa?"
+      },
+      "khoaHocHanhVi": {
+        "chanThuongThucTe": "Sự kiên nhẫn và lắng nghe là kỹ năng then chốt trong làm việc nhóm.",
+        "thoiQuenTuongTu": "Thực hành lắng nghe chủ động, ghi nhận phản hồi của đồng nghiệp trước khi đưa ra ý kiến.",
+        "buocHanhDong": "Tìm một người bạn có thể hỗ trợ hôm nay mà không mong đợi phần đáp.",
+        "khuyenNghich": "Tránh bị động cực độ; sự dung nạp không đồng nghĩa với việc bỏ Check 판단 của mình."
+      }
+    },
+    {
+      "stt": 3,
+      "tenQue": "Churn – Sơ khai",
+      "tenHánViệt": "屯 / Chun / Churn",
+      "bieuTuong": "Khảm dưới (nước), Chấn trên (sấm), biểu diễn mầm non gặp khó khăn, khởi đầu gian nan.",
+      "nguyenTac": {
+        "hanNom": "屯",
+        "phienAm": "Churn / Chun",
+        "nghiaCoBan": "Khởi đầu gặp rào cản, cần kiên trì."
+      },
+      "dichGiaTay": {
+        "richardWilhelm": {
+          "ten": "Difficulty at the Beginning / Schwierigkeit am Anfang",
+          "nghiaTomTat": "Khởi đầu gặp khó khăn, cần kiên nhẫn.",
+          "chuGiai": "Không vội vàng, phải chuẩn bị kỹ lưỡng trước khi hành động."
+        },
+        "jamesLegge": {
+          "ten": "Difficulty at the Beginning",
+          "nghiaTomTat": "Như mầm non bắt nguồn từ đất đai khó khăn.",
+          "chuGiai": "Cần có người dẫn dắt hoặc bạn đồng hành."
+        },
+        "thomasCleary": {
+          "ten": "Initial Difficulty",
+          "nghiaTomTat": "Khởi động dự án trong điều kiện nguồn lực hạn chế.",
+          "chuGiai": "Quản lý rủi ro và tập trung vào bước đầu nhỏ nhất."
+        },
+        "alanWatts": {
+          "ten": "Difficulty at the Beginning",
+          "nghiaTomTat": "Cơn đau sinh sản của mọi sự mới mẻ.",
+          "chuGiai": "Chấp nhận sự bất an làm phần integrates của quá trình phát triển."
+        }
+      },
+      "tamLyJung": {
+        "nguyenMau": "Nguyên mẫu Nhân Vật chính trong chuyến phiêu lưu / The Hero at the Threshold",
+        "bieuTuongTamTharn": "Sự lo âu trước bước đi đầu tiên, ham muốn thành công mixed with fear.",
+        "ungDungThucTe": "Dùng khi khởi động dự án mới, học kỹ năng mới, hoặc thay đổi nghề nghiệp.",
+        "cauHoiTuTra": "Rào cản lớn nhất lúc bắt đầu là gì? Tôi cần ai để đồng hành cùng tôi?"
+      },
+      "khoaHocHanhVi": {
+        "chanThuongThucTe": "Giai đoạn khởi đầu thường có tỷ lệ bỏ Check cao do không có phản hồi tức thì.",
+        "thoiQuenTuongTu": "Sử dụng quy tắc '2 phút': bắt đầu một việc chỉ trong 2 phút để vượt qua sự chần chừ.",
+        "buocHanhDong": "Viết ra bước đầu tiên cực nhỏ và thực hiện ngay trong vòng 10 phút.",
+        "khuyenNghich": "Không coi sự khó khăn ban đầu là dấu hiệu thất bại vĩnh viễn."
+      }
+    }
+  ],
+  "danhMuc64Que": [
+    { "stt": 1, "tenQue": "Càn", "hanNom": "乾" },
+    { "stt": 2, "tenQue": "Khôn", "hanNom": "坤" },
+    { "stt": 3, "tenQue": "Churn", "hanNom": "屯" },
+    { "stt": 4, "tenQue": "Mông", "hanNom": "蒙" },
+    { "stt": 5, "tenQue": "Hủ", "hanNom": "需" },
+    { "stt": 6, "tenQue": "Visung", "hanNom": "訟" },
+    { "stt": 7, "tenQue": "Sư", "hanNom": "师" },
+    { "stt": 8, "tenQue": "Bí", "hanNom": "比" },
+    { "stt": 9, "tenQue": "Tiểu Súc", "hanNom": "小畜" },
+    { "stt": 10, "tenQue": "Lữ", "hanNom": "履" },
+    { "stt": 11, "tenQue": "Thái", "hanNom": "泰" },
+    { "stt": 12, "tenQue": "Tứ", "hanNom": "否" },
+    { "stt": 13, "tenQue": "Đồng Nhân", "hanNom": "同人" },
+    { "stt": 14, "tenQue": "Đại Có", "hanNom": "大有" },
+    { "stt": 15, "tenQue": "Kiển", "hanNom": "謙" },
+    { "stt": 16, "tenQue": "Dục", "hanNom": "豫" },
+    { "stt": 17, "tenQue": "Tuần", "hanNom": "隨" },
+    { "stt": 18, "tenQue": "Cổ", "hanNom": "蠱" },
+    { "stt": 19, "tenQue": "Lâm", "hanNom": "臨" },
+    { "stt": 20, "tenQue": "Quan", "hanNom": "觀" },
+    { "stt": 21, "tenQue": "Hệ Nhị", "hanNom": "噬嗑" },
+    { "stt": 22, "tenQue": "Bì", "hanNom": "賁" },
+    { "stt": 23, "tenQue": "Bại", "hanNom": "剥" },
+    { "stt": 24, "tenQue": "Phục", "hanNom": "復" },
+    { "stt": 25, "tenQue": "Vô Vị", "hanNom": "无妄" },
+    { "stt": 26, "tenQue": "Đại Súc", "hanNom": "大畜" },
+    { "stt": 27, "tenQue": "Di", "hanNom": "頤" },
+    { "stt": 28, "tenQue": "Đại Quá", "hanNom": "大過" },
+    { "stt": 29, "tenQue": "Khảm", "hanNom": "坎" },
+    { "stt": 30, "tenQue": "Ly", "hanNom": "離" },
+    { "stt": 31, "tenQue": "Hiển", "hanNom": "咸" },
+    { "stt": 32, "tenQue": "Hằng", "hanNom": "恆" },
+    { "stt": 33, "tenQue": "Thoái", "hanNom": "遯" },
+    { "stt": 34, "tenQue": "Đại Tráng", "hanNom": "大壯" },
+    { "stt": 35, "tenQue": "Tiến", "hanNom": "晉" },
+    { "stt": 36, "tenQue": "Minh Hạn", "hanNom": "明夷" },
+    { "stt": 37, "tenQue": "Gia Nhân", "hanNom": "家人" },
+    { "stt": 38, "tenQue": "Khải Dị", "hanNom": "睽" },
+    { "stt": 39, "tenQue": "Chân", "hanNom": "蹇" },
+    { "stt": 40, "tenQue": "Giải", "hanNom": "解" },
+    { "stt": 41, "tenQue": "Hại", "hanNom": "損" },
+    { "stt": 42, "tenQue": "Ích", "hanNom": "益" },
+    { "stt": 43, "tenQue": "Đi", "hanNom": "夬" },
+    { "stt": 44, "tenQue": "Câu", "hanNom": "姤" },
+    { "stt": 45, "tenQue": "Thụ", "hanNom": "萃" },
+    { "stt": 46, "tenQue": "Tăng", "hanNom": "升" },
+    { "stt": 47, "tenQue": "Cận", "hanNom": "困" },
+    { "stt": 48, "tenQue": "Cảnh", "hanNom": "井" },
+    { "stt": 49, "tenQue": "Cách Mệnh", "hanNom": "革" },
+    { "stt": 50, "tenQue": "Đỉnh", "hanNom": "鼎" },
+    { "stt": 51, "tenQue": "Chấn", "hanNom": "震" },
+    { "stt": 52, "tenQue": "Cần", "hanNom": "艮" },
+    { "stt": 53, "tenQue": "Tiến Dần", "hanNom": "漸" },
+    { "stt": 54, "tenQue": "Quy Mị", "hanNom": "歸妹" },
+    { "stt": 55, "tenQue": "Phồn", "hanNom": "豐" },
+    { "stt": 56, "tenQue": "Lữ", "hanNom": "旅" },
+    { "stt": 57, "tenQue": "Tốn", "hanNom": "巽" },
+    { "stt": 58, "tenQue": "Đối", "hanNom": "兌" },
+    { "stt": 59, "tenQue": "Huan", "hanNom": "渙" },
+    { "stt": 60, "tenQue": "Tiết", "hanNom": "節" },
+    { "stt": 61, "tenQue": "Trung Phúc", "hanNom": "中孚" },
+    { "stt": 62, "tenQue": "Tiểu Quá", "hanNom": "小過" },
+    { "stt": 63, "tenQue": "Hà Thỉ", "hanNom": "既濟" },
+    { "stt": 64, "tenQue": "Chưa Thỉ", "hanNom": "未濟" }
+  ],
+  "mauHuaConLai": "Các quẻ từ 4 đến 64 áp dụng chính xác cùng cấu trúc JSON trong danhSachQueChiTiet, bao gồm: tên quẻ, biểu tượng trigrams, bản dịch Wilhelm/Legge/Cleary/Watts, nguyên mẫu Jung, ứng dụng hành vi và câu hỏi tự tra."
+}
