@@ -1,0 +1,14 @@
+{
+  "id": "string",                     // Mã duy nhất của mục (ví dụ: TD001)
+  "title": "string",                    // Tiêu đề ngắn gọn (tiếng Việt)
+  "original_han": "string",             // Văn bản gốc bằng chữ Hán (hoặc Nôm)
+  "vietnamese_phonetics": "string",     // Phiên Âm Hán Việt (dùng dấu thanh)
+  "meaning": "string",                  // Dịch nghĩa ngắn gọn, giải thích ý nghĩa
+  "teaching_nho": "string",             // Bình giảng cốt lõi theo Nho giáo
+  "teaching_phat": "string",            // Bình giảng cốt lõi theo Phật giáo
+  "teaching_dao": "string",             // Bình giảng cốt lõi theo Đạo giáo
+  "practical_application": "string",    // Ứng dụng thực tế vào đời sống hiện đại
+  "source": "string",                   // Nguồn gốc (tên sách, câu, ngữ cảnh)
+  "language": "string",                 // Loại ngôn ngữ (Hán Nôm, Phật ngữ, v.v.)
+  "category": "string"                  // Thể loại (kinh, từ, câu, châm ngôn…)
+}
