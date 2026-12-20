@@ -231,9 +231,16 @@
       if (!item.public_content || typeof item.public_content !== "object" || Array.isArray(item.public_content)) return null;
       const title = String(item.title || "").trim();
       const category = String(item.category || "MINH TRIẾT").trim();
+      const categoryUpper = category.toLocaleUpperCase("vi-VN");
+      let categoryFilter = "MINH TRIẾT TỔNG HỢP";
+      if (categoryUpper.includes("KINH DỊCH") || categoryUpper.includes("DỊCH HỌC")) categoryFilter = "KINH DỊCH";
+      else if (categoryUpper.includes("PHẬT")) categoryFilter = "PHẬT";
+      else if (categoryUpper.includes("ĐẠO ĐỨC KINH") || categoryUpper.includes("LÃO TỬ")) categoryFilter = "ĐẠO ĐỨC KINH";
+      else if (categoryUpper.includes("LUẬN NGỮ") || categoryUpper.includes("NHO")) categoryFilter = "LUẬN NGỮ";
+      else if (categoryUpper.includes("TỬ VI") || categoryUpper.includes("PHONG THỦY")) categoryFilter = "TỬ VI";
       const content = renderPublicNode(item.public_content);
       if (!title || !content || NO_PUBLIC_CITATIONS.test(title + "\n" + category + "\n" + content)) return null;
-      return { title, category, content, chuyenMuc: category, noiDung: title + "\n\n" + content };
+      return { title, category, content, chuyenMuc: categoryFilter, noiDung: title + "\n\n" + content };
     }
 
     async function taiDuLieuMinhTriet() {
