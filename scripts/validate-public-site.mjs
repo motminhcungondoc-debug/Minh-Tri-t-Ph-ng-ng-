@@ -23,6 +23,9 @@ const requireFiles = [
   'preview-site/data/module-registry.json',
   'preview-site/data/han-dictionary.json',
   'preview-site/data/nom-dictionary.json',
+  'minh-triet-phuong-dong/khoa-nghi-so-sach.html',
+  'minh-triet-phuong-dong/cam-nang-gia-dinh.html',
+  'preview-site/tho-mai-gia-le.html',
   'preview-site/fonts/HanaMinA-ProjectSubset.woff2',
   'preview-site/fonts/HanaMinB-ProjectSubset.woff2',
   'src/calendar/sexagenary-day-hour.js',
@@ -31,12 +34,8 @@ const requireFiles = [
   'src/phat-so-hoc/birth-reading.js',
   'data/catalog/knowledge-domains.json',
   'data/catalog/phat-so-hoc-profile-modules-v2.json',
-  'data/catalog/so-register-extended.json',
-  'data/catalog/ritual-evidence-register.json',
   'data/catalog/ritual-collections.json',
-  'data/catalog/source-register.json',
   'data/questionnaires/intake-v1.json',
-  'preview-site/data/source-register.json',
   'ban-doc-mau/phat-so-hoc-001.html',
   'ban-doc-mau/phat-so-hoc-002.html',
   'ban-doc-mau/phat-so-hoc-003.html',
@@ -67,15 +66,6 @@ assert.ok(!files.some(path => /(^|\/)(?:node_modules|\.git|seed)(\/|$)/.test(pat
 assert.ok(!files.some(path => /(^|\/)(?:tien-do\.html|so-sach-thu-vien\.html|progress|status-reports?)(\/|$)/i.test(path)),
   'Internal progress/status artifact found in public output.');
 
-for (const path of [
-  'data/catalog/source-register.json',
-  'preview-site/data/source-register.json'
-]) {
-  const data = JSON.parse(await readFile(resolve(root, path), 'utf8'));
-  assert.deepEqual(data.sources, [],
-    'Public source-register endpoint must be an empty compatibility stub; internal source data must not be exposed.');
-}
-
 const app = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 const appSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
 assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
@@ -85,7 +75,7 @@ assert.match(app, /Phật Số Học/u);
 assert.match(app, /Khoa nghi|Sớ sách/u);
 assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
-assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
+assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private|source-register|so-register-extended|ritual-evidence-register/u,
   'Original app service worker must not precache excluded internal progress or research registers.');
 
 const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
@@ -165,16 +155,7 @@ for (const path of [
   assert.ok(rootSw.includes(path), 'Missing route from service-worker cache: ' + path);
 }
 
-const publicHtml = files.filter(path =>
-  path === 'index.html' ||
-  path.startsWith('ban-doc-mau/') ||
-  path === 'bang-gia.html' ||
-  path.startsWith('dat-dich-vu/') ||
-  path.startsWith('xuong-so/') ||
-  path.startsWith('hieu-dao-tang-le/') ||
-  path.startsWith('bien-khao/') ||
-  path.startsWith('tools/')
-);
+const publicHtml = files.filter(path => path.toLowerCase().endsWith('.html'));
 const linkCheckPaths = [...publicHtml,
   'minh-triet-phuong-dong/index.html',
   'minh-triet-phuong-dong/khoa-nghi-so-sach.html',
@@ -184,7 +165,6 @@ const allowedPublicHosts = new Set([
   'beacons.ai', 'www.beacons.ai', 'youtube.com', 'www.youtube.com',
   'm.youtube.com', 'youtu.be', 'tiktok.com', 'www.tiktok.com',
   'facebook.com', 'www.facebook.com', 'm.facebook.com',
-  'zalo.me', 'www.zalo.me'
 ]);
 for (const path of linkCheckPaths) {
   const html = await readFile(resolve(root, path), 'utf8');
@@ -195,10 +175,14 @@ const forbiddenTerms = [
   /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i,
   /Metadata nội bộ/iu, /Tự kiểm tra chất lượng/iu,
   /source-register/iu, /thư viện nguồn/iu,
-  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
+  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,
+  /Tài liệu tham khảo/iu, /Nguồn tham khảo/iu, /Tài liệu định hướng/iu,
+  /Bibliography/iu, /References\\b/iu, /Footnotes?\\b/iu,
+  /\\bDOI\\s*[:：]?\\s*10\\./iu, /\\bISBN\\b/iu,
+  /trích dẫn/iu, /tham khảo tại/iu, /nguồn bên thứ ba/iu,
+  /source_id|source_url|source_name|reference_sources|shelfmark|witness_id/iu
 ];
 const allowedExternal = [
-  /^https:\/\/zalo\.me\/0988559920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org(?:\/|$)/i
@@ -208,7 +192,7 @@ for (const file of publicHtml) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
   }
-  assert.doesNotMatch(content, /09885599920/u, 'Incorrect legacy Zalo phone number found in ' + file);
+  assert.doesNotMatch(content, /09885599920|0988559920|0988[\\s-]?559[\\s-]?920/u, 'Forbidden unverified legacy Zalo number found in ' + file);
   const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
   for (const url of urls) {
     assert.ok(allowedExternal.some(rule => rule.test(url)),
@@ -228,23 +212,20 @@ for (const name of ['han-dictionary.json', 'nom-dictionary.json']) {
   assert.equal(Object.hasOwn(dictionary, 'sources'), false);
   assert.ok((dictionary.entries || []).every(entry => !Object.hasOwn(entry, 'source_ids') && !Object.hasOwn(entry, 'source_url')));
 }
-const soIndex = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
-assert.ok(soIndex.records.length >= 1);
-assert.ok(soIndex.records.every(record => !Object.hasOwn(record, 'source_refs') && !Object.hasOwn(record, 'source_note') && !Object.hasOwn(record, 'editorial_status')));
-const ritualIndex = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
-assert.ok(ritualIndex.ritual_entries.length >= 1);
-assert.equal(ritualIndex.work_witnesses.length, 0);
-assert.ok(ritualIndex.ritual_entries.every(entry => !Object.hasOwn(entry, 'source_refs') && !Object.hasOwn(entry, 'rights_status')));
 const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
 assert.ok(ritualCollections.collections.length >= 1);
 assert.ok(ritualCollections.collections.every(entry => !Object.hasOwn(entry, 'evidence') && !Object.hasOwn(entry, 'source_status')));
 const publicKhoaPage = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
-assert.doesNotMatch(publicKhoaPage, /rightsLabels|Mở nguồn gốc|Quyền văn bản:|Nguồn đối chiếu:/u);
-assert.ok(['../data/catalog/so-register-extended.json', '../data/catalog/ritual-evidence-register.json', '../data/catalog/ritual-collections.json'].every(path => publicAppSw.includes(path)));
+assert.match(publicKhoaPage, /Chưa có bản đọc công khai/u);
+assert.doesNotMatch(publicKhoaPage, /rightsLabels|Mở nguồn gốc|Quyền văn bản:|Nguồn đối chiếu:|source_id|source_url|shelfmark/iu);
+assert.doesNotMatch(publicAppSw, /source-register|so-register-extended|ritual-evidence-register/u);
 const publicRitual = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-monograph-thuy-luc.json'), 'utf8'));
 assert.equal(Object.hasOwn(publicRitual, 'evidence'), false);
 assert.equal(Object.hasOwn(publicRitual, 'manuscript_register'), false);
 assert.equal(Object.hasOwn(publicRitual, 'rights_status'), false);
+assert.equal(publicRitual.status, 'public_placeholder');
+assert.deepEqual(publicRitual.primary_questions, []);
+assert.deepEqual(publicRitual.provisional_findings, []);
 assert.doesNotMatch(JSON.stringify(publicRitual), /SRC-|WIT-|AC\.\d+|VHt\.\d+|https?:\/\//u);
 const rootServiceWorker = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(rootServiceWorker, /key\.startsWith\('minh-triet-approved-public-'/u);
@@ -255,9 +236,11 @@ assert.equal(Object.hasOwn(publicTranslation, 'witnesses'), false);
 assert.equal(Object.hasOwn(publicTranslation, 'rights_status'), false);
 const publicPrayer = JSON.parse(await readFile(resolve(root, 'preview-site/data/prayer-library.json'), 'utf8'));
 assert.equal(Object.hasOwn(publicPrayer, 'research_references'), false);
-assert.ok(publicPrayer.prayers.every(prayer => !Object.hasOwn(prayer, 'source_status') && !Object.hasOwn(prayer, 'review_status')));
+assert.equal(publicPrayer.status, 'public_placeholder');
+assert.deepEqual(publicPrayer.prayers, []);
 const publicRitualResearch = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-research.json'), 'utf8'));
-assert.equal(Object.hasOwn(publicRitualResearch.sample_case || {}, 'rights_status'), false);
+assert.equal(publicRitualResearch.status, 'public_placeholder');
+assert.equal(publicRitualResearch.sample_case, null);
 const publicNom = JSON.parse(await readFile(resolve(root, 'preview-site/data/nom-dictionary.json'), 'utf8'));
 assert.doesNotMatch(publicNom.notice || '', /quyền tái phân phối|Nom Foundation|https?:\/\//iu);
 const publicTool = await readFile(resolve(root, 'tools/minh-triet-all-in-one-offline.html'), 'utf8');
