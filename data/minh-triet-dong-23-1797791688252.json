@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "project_name": "Minh Triết Phương Đông - Academic Research Module",
+    "research_id": "CONF-LUNYU-001",
+    "topic": "Khảo sát khái niệm 'Lý' (理) và 'Văn' (文) trong Luận Ngữ và sự giao thoa với Tâm lý học phân tích Jungian",
+    "methodology": "Comparative Philology, Hermeneutics, and Analytical Psychology",
+    "language_standard": "Vietnamese (Academic)",
+    "academic_rigor": "High"
+  },
+  "research_core": {
+    "primary_text": {
+      "source_title": "Luận Ngữ (論語)",
+      "key_concepts": [
+        {
+          "term_cn": "理",
+          "pinyin": "Lǐ",
+          "hán_nôm": "Lý",
+          "definition_oriental": "Nguyên lý bản thể, trật tự tự nhiên của vũ trụ và đạo đức nội tại.",
+          "semantic_layer": "Cấu trúc cốt lõi, tính chân thực (Authenticity) không biến đổi."
+        },
+        {
+          "term_cn": "文",
+          "pinyin": "Wén",
+          "hán_nôm": "Văn",
+          "definition_oriental": "Sự biểu hiện ra bên ngoài, lễ nghi, văn hóa, hình thức biểu đạt của đạo.",
+          "semantic_layer": "Sự hình thức hóa (Formalization), vẻ đẹp của sự thể hiện."
+        }
+      }
+    },
+    "comparative_translation_analysis": [
+      {
+        "scholar": "James Legge (1895)",
+        "approach": "Missionary-Philological (Dịch thuật truyền giáo - Ngôn ngữ học cổ điển)",
+        "interpretation_style": "Chú trọng vào tính đạo đức học Chính thống và cấu trúc xã hội phong kiến.",
+        "view_on_li_wen": "Coi 'Lý' là Divine Law (Luật lệ thiêng liêng) và 'Văn' là Ritual Propriety (Lễ nghi chuẩn mực).",
+        "academic_critique": "Mang nặng tính giáo điều phương Tây, đôi khi làm mất đi tính chất 'trải nghiệm tâm linh' tự thân của triết học Đông Á."
+      },
+      {
+        "scholar": "Richard Wilhelm (1972)",
+        "approach": "Symbolic-Esoteric (Biểu tượng học - Huyền học)",
+        "interpretation_style": "Kết nối triết học phương Đông với tâm lý học chiều sâu.",
+        "view_on_li_wen": "Coi 'Lý' là dòng chảy của vũ trụ (Cosmic Order) và 'Văn' là sự biểu hiện của các biểu tượng (Symbolic Manifestation).",
+        "academic_critique": "Rất gần với tư duy Jungian, nhấn mạnh vào tính biểu tượng hơn là tính quy tắc cứng nhắc."
+      },
+      {
+        "scholar": "Thomas Cleary (1995)",
+        "approach": "Zen-Psychological (Tâm lý học Thiền định)",
+        "interpretation_style": "Tập trung vào tính ứng dụng của thực hành tâm thức.",
+        "view_on_li_wen": "Coi 'Lý' là bản thể trống rỗng (Emptiness/Essence) và 'Văn' là các hiện tượng hình tướng (Phenomena/Form).",
+        "academic_critique": "Làm nổi bật sự thống nhất giữa Hình và Sắc, giúp người dùng hiện đại dễ tiếp cận qua lăng kính nhận thức luận."
+      }
+    ],
+    "interdisciplinary_synthesis": {
+      "jungian_psychology_mapping": {
+        "concept_mapping": [
+          {
+            "oriental_term": "Lý (理)",
+            "jungian_archetype": "The Self (Cái Tôi đích thực)",
+            "description": "Sự thống nhất giữa ý thức và vô thức; bản chất nguyên thủy của cá nhân khi không bị tác động bởi xã hội.",
+            "connection": "Lý là 'mẫu số chung' của sự tồn tại, tương ứng với sự toàn vẹn của Self."
+          },
+          {
+            "oriental_term": "Văn (文)",
+            "jungian_archetype": "Persona (Mặt nạ xã hội)",
+            "description": "Vai trò, hình ảnh và cách thức cá nhân trình diễn trước cộng đồng để thích nghi.",
+            "connection": "Văn là hình thức giao tiếp xã hội, nếu 'Văn' quá dày sẽ che lấp 'Lý' (Persona lấn át Self)."
+          },
+          {
+            "oriental_term": "Sự tương tác Lý-Văn",
+            "jungian_archetype": "Anima/Animus (Cực tính đối lập)",
+            "description": "Sự cân bằng giữa tính logic/cấu trúc (Lý) và tính biểu cảm/hình thức (Văn).",
+            "connection": "Sự phát triển cá nhân (Individuation) đòi hỏi sự hài hòa giữa bản chất nội tại và biểu hiện bên ngoài."
+          }
+        ],
+        "modern_behavioral_science": {
+          "application": "Cân bằng giữa Authentic Self (Lý) và Social Identity (Văn).",
+          "risk_factor": "Sự lệch lạc giữa 'Lý' và 'Văn' dẫn đến khủng hoảng danh tính (Identity Crisis) hoặc sự giả tạo xã hội (Social Hypocrisy).",
+          "optimization_strategy": "Sử dụng 'Văn' (kỹ năng, lễ nghi, hành vi) như một công cụ để phụng sự 'Lý' (giá trị cốt lõi), thay vì để 'Văn' điều khiển 'Lý'."
+        }
+      }
+    },
+    "practical_application_for_users": {
+      "core_message": "Sống minh triết là sự thống nhất giữa Bản chất (Lý) và Biểu hiện (Văn).",
+      "daily_practice": [
+        {
+          "step": "Self-Reflection (Kiểm soát Lý)",
+          "action": "Xác định giá trị cốt lõi của bản thân thông qua thiền định hoặc tĩnh tâm, tách biệt khỏi áp lực dư luận."
+        },
+        {
+          "step": "Social Adaptation (Tinh chỉnh Văn)",
+          "action": "Lựa chọn cách ứng xử, ngôn từ và hình ảnh phù hợp với hoàn cảnh xã hội nhưng không làm biến chất giá trị nội tại."
+        },
+        {
+          "step": "Integration (Hợp nhất)",
+          "action": "Khi hành động bên ngoài (Văn) phản ánh trung thực ý chí bên trong (Lý), cá nhân đạt được trạng thái 'Chính danh' và sự bình an nội tâm."
+        }
+      ],
+      "disclaimer": "Nội dung dựa trên phân tích triết học và tâm lý học, không mang tính chất mê tín dị đoan hay định mệnh luận."
+    }
+  }
+}
