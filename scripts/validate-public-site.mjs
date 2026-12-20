@@ -19,7 +19,7 @@ const expected = [
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'dat-dich-vu/index.html',
   'index.html',
-  'manifest.webmanifest',
+  'manifest.webmanifest',\n  'icon-192.svg',\n  'icon-512.svg',\n  'thu-vien-tu-dong.html',
   'minh-triet-phuong-dong/index.html',
   'robots.txt',
   'sitemap.xml',
@@ -31,7 +31,7 @@ assert.deepEqual(files, expected, 'Public artifact must contain only the approve
 const forbiddenTerms = [
   /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i, /Metadata nội bộ/iu,
   /Tự kiểm tra chất lượng/iu, /source-register/iu, /thư viện nguồn/iu,
-  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
+  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,\n  /nguồn tham khảo/iu, /tài liệu tham khảo/iu, /bibliography/iu, /references/iu
 ];
 const allowedExternal = [
   /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
@@ -66,6 +66,18 @@ for (const id of ['001','002','003']) {
   assert.ok(sitemap.includes(path), 'Missing sample from sitemap: ' + path);
   assert.ok(sw.includes(path), 'Missing sample from service worker cache: ' + path);
 }
+const library = await readFile(resolve(root, 'thu-vien-tu-dong.html'), 'utf8');
+assert.match(library, /data.*tong-hop\\.json/u);
+assert.match(library, /FOUNDER_APPROVED/u);
+assert.match(library, /public_content/u);
+assert.doesNotMatch(library, /contents["']?,\\s*["']data/u, 'Library must never enumerate the data directory.');
+assert.match(library, /beforeinstallprompt/u);
+assert.match(library, /serviceWorker\\.register/u);
+const manifest = JSON.parse(await readFile(resolve(root, 'manifest.webmanifest'), 'utf8'));
+assert.ok(manifest.icons.some(icon => icon.src === '/icon-192.svg'));
+assert.ok(manifest.icons.some(icon => icon.src === '/icon-512.svg'));
+assert.match(home, /beforeinstallprompt/u);
+assert.match(home, /Thêm vào Màn hình chính/u);
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 assert.ok(intake.includes('https://zalo.me/09885599920'));
 console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and Zalo CTA.');
