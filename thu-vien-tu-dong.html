@@ -2,7 +2,8 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <meta name="theme-color" content="#7a2018">\n  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7a2018">\n  <link rel="manifest" href="/manifest.webmanifest">
   <title>Thư Viện Minh Triết Phương Đông - Kho Tri Thức Tự Động</title>
   <style>
     :root {
@@ -197,15 +198,11 @@
       "gioi_han","limitations","ung_dung","applications","nguyen_tac","principles",
       "thuc_hanh","practice","steps","buoc","items","bullets","questions","cau_hoi"
     ]);
-    const NO_PUBLIC_CITATIONS = new RegExp([
-      "https?:\\\\/\\\\/","www\\\\.","doi\\\\s*:","isbn\\\\s*:",
-      "(?:ngu\\\\u1ed3n|t\\\\u00e0i li\\\\u1ec7u)\\\\s+tham kh\\\\u1ea3o",
-      "bibliography","references","tr\\\\u00edch d\\\\u1eabn","\\\\[\\\\d+\\\\]"
-    ].join("|"),"iu");
+    const NO_PUBLIC_CITATIONS = /https?:\/\/|www\.|doi\s*:|isbn\s*:|nguồn\s+tham\s+khảo|tài\s+liệu\s+tham\s+khảo|bibliography|references|trích\s+dẫn|\[\d+\]/iu;
 
     function renderPublicNode(value) {
       if (typeof value === "string" || typeof value === "number") return String(value).trim();
-      if (Array.isArray(value)) return value.map(renderPublicNode).filter(Boolean).join("\\n\\n");
+      if (Array.isArray(value)) return value.map(renderPublicNode).filter(Boolean).join("\n\n");
       if (!value || typeof value !== "object") return "";
       return Object.entries(value)
         .filter(([key]) => PUBLIC_CONTENT_FIELDS.has(key.toLowerCase()))
@@ -213,7 +210,7 @@
           const rendered = renderPublicNode(child);
           return rendered ? rendered : "";
         })
-        .filter(Boolean).join("\\n\\n");
+        .filter(Boolean).join("\n\n");
     }
 
     function normalizePublicItem(item) {
@@ -222,8 +219,8 @@
       const title = String(item.title || "").trim();
       const category = String(item.category || "MINH TRIẾT").trim();
       const content = renderPublicNode(item.public_content);
-      if (!title || !content || NO_PUBLIC_CITATIONS.test(title + "\\n" + category + "\\n" + content)) return null;
-      return { title, category, content };
+      if (!title || !content || NO_PUBLIC_CITATIONS.test(title + "\n" + category + "\n" + content)) return null;
+      return { title, category, content, chuyenMuc: category, noiDung: title + "\n\n" + content };
     }
 
     async function taiDuLieuMinhTriet() {
@@ -245,7 +242,7 @@
           const cached = JSON.parse(localStorage.getItem(PUBLIC_CACHE_KEY) || "[]");
           if (Array.isArray(cached)) {
             toanBoBaiViet = cached.filter(item => item && item.title && item.content &&
-              !NO_PUBLIC_CITATIONS.test(item.title + "\\n" + item.content));
+              !NO_PUBLIC_CITATIONS.test(item.title + "\n" + item.content));
             hienThiDanhSach(toanBoBaiViet);
             trangThai.textContent = toanBoBaiViet.length
               ? "Đang đọc bản công khai đã lưu trên thiết bị (ngoại tuyến)."
@@ -342,6 +339,50 @@
     }
 
     taiDuLieuMinhTriet();
+
+    let mtpDeferredInstallPrompt = null;
+    const mtpInstallButton = document.getElementById("mtp-install-app");
+    const mtpInstallHelp = document.getElementById("mtp-install-help");
+    const mtpInstallStatus = document.getElementById("mtp-install-status");
+    const mtpIsIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const mtpIsStandalone = window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+    window.addEventListener("beforeinstallprompt", event => {
+      event.preventDefault();
+      mtpDeferredInstallPrompt = event;
+    });
+    window.addEventListener("appinstalled", () => {
+      mtpDeferredInstallPrompt = null;
+      if (mtpInstallStatus) mtpInstallStatus.textContent = "Ứng dụng đã được cài đặt.";
+      if (mtpInstallHelp) mtpInstallHelp.hidden = true;
+    });
+    if (mtpInstallButton) mtpInstallButton.addEventListener("click", async () => {
+      if (mtpInstallHelp) mtpInstallHelp.hidden = false;
+      if (mtpIsStandalone) {
+        if (mtpInstallStatus) mtpInstallStatus.textContent = "Ứng dụng đang chạy ở chế độ đã cài đặt.";
+        return;
+      }
+      if (mtpIsIOS) {
+        if (mtpInstallStatus) mtpInstallStatus.textContent = "Trên iPhone/iPad, hãy dùng Safari và làm theo hướng dẫn.";
+        return;
+      }
+      if (mtpDeferredInstallPrompt) {
+        const promptEvent = mtpDeferredInstallPrompt;
+        mtpDeferredInstallPrompt = null;
+        await promptEvent.prompt();
+        const choice = await promptEvent.userChoice;
+        if (mtpInstallStatus) mtpInstallStatus.textContent =
+          choice && choice.outcome === "accepted" ? "Đã chấp nhận cài đặt. Hoàn tất theo thông báo của trình duyệt." :
+          "Bạn chưa cài đặt ứng dụng. Có thể thử lại từ menu trình duyệt.";
+        return;
+      }
+      if (mtpInstallStatus) mtpInstallStatus.textContent =
+        "Nếu trình duyệt chưa hiện nút cài đặt, mở menu Chrome/Edge và chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính.";
+    });
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+    }
   </script>
 </body>
 </html>
