@@ -88,7 +88,7 @@ await copyFile('public-site/placeholders/tho-mai-gia-le.html', 'preview-site/tho
 const replaceDivByClass = (html, className, replacement) => {
   const start = html.indexOf('<div class="' + className + '">');
   if (start < 0) return html;
-  const tokens = /<\\/?div\\b[^>]*>/gu;
+  const tokens = /<\/?div\b[^>]*>/gu;
   tokens.lastIndex = start;
   let depth = 0;
   let match;
@@ -107,7 +107,7 @@ const replaceSectionByHeading = (html, headingText, replacement) => {
   if (headingAt < 0) return html;
   const start = html.lastIndexOf('<section', headingAt);
   if (start < 0) throw new Error('Could not locate section for heading: ' + headingText);
-  const tokens = /<\\/?section\\b[^>]*>/gu;
+  const tokens = /<\/?section\b[^>]*>/gu;
   tokens.lastIndex = start;
   let depth = 0;
   let match;
@@ -161,7 +161,7 @@ publicAppIndex = replaceDivByClass(publicAppIndex, 'ritual-research-entry',
   '<p>Mục đọc công khai sẽ được bổ sung sau khi hoàn tất biên tập và kiểm duyệt nội dung.</p>' +
   '<a href="../preview-site/tho-mai-gia-le.html">Mở mục Thọ Mai gia lễ</a>' +
   '</div>');
-publicAppIndex = publicAppIndex.replace(/<a\\b[^>]*href=["']\\.\\.\\/research\\/thien-mon\\.html#tini-nhat-dung["'][^>]*>[\\s\\S]*?<\\/a>/giu,
+publicAppIndex = publicAppIndex.replace(/<a\b[^>]*href=["']\.\.\/research\/thien-mon\.html#tini-nhat-dung["'][^>]*>[\s\S]*?<\/a>/giu,
   '<a href="../preview-site/">Thư viện Hán Nôm</a>');
 await writeFile(publicAppIndexPath, publicAppIndex, 'utf8');
 
@@ -263,7 +263,7 @@ moduleRegistry.status = 'public_navigation';
 for (const screen of moduleRegistry.screens || []) {
   screen.stage = undefined;
   screen.data_sources = (screen.data_sources || []).filter(path =>
-    !/source-register|schemas\\//iu.test(path)
+    !/source-register|schemas\//iu.test(path)
   );
   const messages = {
     home: 'Đã nạp danh mục 27 lĩnh vực để khám phá.',
@@ -312,10 +312,10 @@ await makePlaceholder('intake-v1.json', ['questions', 'items', 'sections'],
 const blockedPublicKeys = /^(?:source|sources|source_id|source_ids|source_url|source_name|source_refs|reference_sources|research_references|source_register|source_policy|references|bibliography|citation|citations|provenance|rights_status|rights|license|witness_id|witnesses|shelfmark|locator|attestation|evidence|manuscript_register|record_id|editorial_status|editorial_principles|next_editorial_tasks|research_status|editorial_method_updates|publication_year|publisher|translator|edition|doi|isbn)$/iu;
 const blockedFieldLabels = /^(?:source_url|source_id|source_ids|rights_status|shelfmark|witness_id|provenance|citation|bibliography|references|edition|translator|publisher|publication_year)$/iu;
 const scrubPublicText = value => String(value)
-  .replace(/https?:\\/\\/\\S+/giu, '')
-  .replace(/\\bDOI\\s*[:：]?\\s*10\\.\\d{4,9}\\/\\S+/giu, '')
-  .replace(/\\bISBN\\b[\\s:#-]*[0-9Xx-]{10,17}/giu, '')
-  .replace(/\\b(?:SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\\.\\d+|VHt\\.\\d+|Paris\\.SA\\.PD\\.\\d+|R\\.\\d+)\\b/giu, '')
+  .replace(/https?:\/\/\S+/giu, '')
+  .replace(/\bDOI\s*[:：]?\s*10\.\d{4,9}\/\S+/giu, '')
+  .replace(/\bISBN\b[\s:#-]*[0-9Xx-]{10,17}/giu, '')
+  .replace(/\b(?:SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+)\b/giu, '')
   .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?)/giu, '')
   .trim();
 const sanitizePublicValue = value => {
