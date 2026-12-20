@@ -1,0 +1,50 @@
+{
+  "hexagram": 23,
+  "vietnamese_name": "Phụng",
+  "original_character": "剥",
+  "pronunciation": {
+    "pinyin": "Bō",
+    "sino_vietnamese": "Phụng"
+  },
+  "source_reference": "《易經》 第二十三卦",
+  "western_translations": {
+    "richard_wilhelm_1972": {
+      "judgment": "Remove. Success. No mistake. It furthers one to make offerings. The offering of food has perseverance.",
+      "image": "Heaven and earth do not mix; the wise man stands aloof and watches over his conduct.",
+      "notes": "Wilhelm將 ‘remove’ ví như sự rút lui kịp thời, thuận lợi, phù hợp với chu kỳ tự nhiên của sự suy giảm và tái thiết."
+    },
+    "james_legge_1895": {
+      "judgment": "Remove. Success. No mistake. It is advantageous to make an offering. The offering of food perseveres.",
+      "image": "Heaven and earth have no intercourse with each other; the sage alone stands, and guards his conduct.",
+      "notes": "Legge nhấn mạnh khía cạnh tu dưỡng đức moral: đứng một mình với vữn lòng khi thế giới rơi vào bất hòa."
+    },
+    "thomas_cleary_1995": {
+      "judgment": "Remove. Success. No mistake. It furthers one to make offerings. Perseverance in offering food.",
+      "image": "Heaven and earth do not interact. The superior man stands alone and watches his conduct.",
+      "notes": "Phong cách gọn nhẹ, hiện đại của Cleary nhấn mạnh tính năng lýThao chức khái quát của câu hexagram này."
+    }
+  },
+  "psychological_analysis": {
+    "carl_jung_individuation": {
+      "core_principle": "‘Remove’ (bỏ bỏ) của Hexagram 23 tượng trưng cho việc tan nhân tạo (persona) của Ego để gặp gỡ Biến thế (Shadow), là giai đoạn then chốt trong quá trình individuation của Jung khi tâm lý rút him để cho phép chuyển hóa.",
+      "image_correspondence": "‘Trời và Địa không giao thoa’ phản ánh giai đoạn rút him h inward, tách rời các đối đầu để tạo căng thẳng tâm lý thúc đẩy sự phát triển.",
+      "judgment_insight": "‘Thành công dù bỏ’ cho thấy việc phá bỏ các mô hình không thích nghi không phải là mất mát mà là điều chỉnh lại hướng đi về Bản thân (Self).",
+      "stress_application": "Trong quản lý stress doanh nghiệp, này tương ứng với quá trình bỏ bỏ các vai mắc định rígid/có tính tiêu cực để tiếp cận sự khỏe mạnh sâu hơn."
+    },
+    "cognitive_behavioral_therapy_cbt": {
+      "core_principle": "CBT將 ‘remove’ dịch thành defusion nhận thức: thực hành rời khỏi các tự luận tiêu cực tự động (ANTs) gây stress mà không cần chènупott.",
+      "technique_map": [
+        "‘Remove’: Đặt nhận diện ANT, ghim câu (‘Tôi đang có tư duy rằng...’) và thực hiện bài tập defusion.",
+        "‘Thành công dù bỏ’: Thử nghiệm hành vi để kiểm tra xem giảm bớt kết cấu nhận thức có hạ giá trị stress và cải thiện chức năng không.",
+        "‘Lễ vật dinh dưỡng có kiên trì’: Giữ các quy tắc chăm sóc bản thân cơ bản (ngủ đủ, dinh dưỡng, tỉnh thức) là các biến ổn định trong lúc tái cấu trúc nhận thức."
+      ],
+      "practical_exercise": "Bước 1: Ghi nhận một tư duy gây stress. Bước 2: Viết ‘Tôi đang có tư duy rằng [nội dung]’. Bước 3: ‘Bỏ bỏ’ nó tư duy bằng cách tưởng tượng nó bay đi. Bước 4: Đánh giá mức stress trước/sau. Bước 5: Cam kết duy trì một thói quen chăm sóc bản thân như ‘lễ vật’."
+    },
+    "integrated_non_superstitious_model": "Hexagram 23 được tái cấu thành như một métaphore hệ thống tâm lý: giai đoạn tháo lắp -> giai đoạn suy ngẫm ngắt quãng -> giai đoạn tái xây dựng. Cơ sở trên khoa học nhận thức, tâm lý chiều sâu và hành vi tổ chức, cung cấp ngôn ngữ không tiên tri cho thảo luận các giai đoạn stress trong bối cảnh doanh nghiệp."
+  },
+  "enterprise_application": {
+    "trigger_scenarios": "Stress mãn cơ quan tại nơi làm việc, tê liệt quyết đoán, thoái lui ngh nghiệp, quá tải nhận thức do stress minor mãn kéo dài.",
+    "step_by_step_framework": "1) Nhận diện giai đoạn ‘bỏ bỏ’ – stress là tín hiệu cần sự điều chỉnh nhận thức/ hành vi, không phải cái chết ngay. 2) Áp dụng defusion CBT để ‘bỏ bỏ’ các tư duy stress được xác định. 3) Lên lịch một khoảng thời gian suy ngẫm/ rút him có cấu trúc (đạo Jungian không phán xét). 4) Về tiếp cận với công việc, duy trì các quy tắc chăm sóc bản thân đã khôi phục như ‘lễ vật’ để duy trì cân bằng.",
+    "success_metrics": "• Giảm điểm số Scales cảm nhận stress (PSS). • Giảm tần suất các tự luận nhận thức bị dạng. • Tăng tỷ lệ tuân thủ các thói quen chăm sóc bản thân. • Cải thiện sự chàng thật và sức khỏe tinh thần do nhân viên báo cáo."
+  }
+}
