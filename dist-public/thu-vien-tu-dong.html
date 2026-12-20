@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư Viện Minh Triết Phương Đông - Kho Tri Thức Tự Động</title>
+  <style>
+    :root {
+      --bg-giay-do: #f7f3e9;
+      --bg-the: #fffdf9;
+      --chu-chinh: #2c221e;
+      --chu-phu: #6e5d4f;
+      --do-son: #7a2018;
+      --vang-dong: #b8860b;
+      --vien: #dfd3be;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+      background-color: var(--bg-giay-do);
+      color: var(--chu-chinh);
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+      line-height: 1.75;
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--vien);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      color: var(--do-son);
+      font-size: 1.9rem;
+      margin: 0 0 8px;
+      letter-spacing: 0.5px;
+    }
+    header p {
+      color: var(--chu-phu);
+      margin: 0;
+      font-style: italic;
+    }
+    .thanh-cong-cu {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--bg-the);
+      border: 1px solid var(--vien);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(44, 34, 30, 0.04);
+    }
+    #o-tim-kiem {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 1rem;
+      font-family: inherit;
+      border: 1px solid #cbbba0;
+      border-radius: 6px;
+      background: #fff;
+      color: var(--chu-chinh);
+    }
+    #o-tim-kiem:focus {
+      outline: none;
+      border-color: var(--do-son);
+    }
+    .nhom-bo-loc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .nut-loc {
+      padding: 6px 14px;
+      border: 1px solid #cbbba0;
+      background: var(--bg-giay-do);
+      color: var(--chu-chinh);
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+    }
+    .nut-loc:hover, .nut-loc.dang-chon {
+      background: var(--do-son);
+      color: #fff;
+      border-color: var(--do-son);
+    }
+    .trang-thai {
+      text-align: center;
+      font-style: italic;
+      color: var(--chu-phu);
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+    .the-bai {
+      background: var(--bg-the);
+      border: 1px solid var(--vien);
+      border-left: 5px solid var(--do-son);
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+    }
+    .dau-the {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px dashed var(--vien);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .nhan-chuyen-muc {
+      background: #efe6d5;
+      color: var(--do-son);
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+    .ten-file {
+      font-size: 0.82rem;
+      color: #8a7968;
+    }
+    .noi-dung-bai {
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+    }
+    .chan-the {
+      margin-top: 16px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--vien);
+      display: flex;
+      justify-content: flex-end;
+    }
+    .nut-sao-chep {
+      background: transparent;
+      border: 1px solid var(--vang-dong);
+      color: var(--vang-dong);
+      padding: 5px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+    .nut-sao-chep:hover {
+      background: var(--vang-dong);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📜 Thư Viện Số Minh Triết Phương Đông</h1>
+    <p>Tinh hoa Tam Giáo (Nho - Phật - Đạo) & Khoa học Hành vi Ứng dụng</p>
+  </header>
+
+  <div class="thanh-cong-cu">
+    <input type="text" id="o-tim-kiem" placeholder="🔍 Nhập từ khóa cần tra cứu (ví dụ: Đạo Đức Kinh, Quẻ Càn, Vô Vi, Nhân Quả...)" oninput="locDuLieu()">
+    <div class="nhom-bo-loc">
+      <button class="nut-loc dang-chon" onclick="chonBoMon('TAT_CA', this)">Tất cả tài liệu</button>
+      <button class="nut-loc" onclick="chonBoMon('KINH DỊCH', this)">Kinh Dịch</button>
+      <button class="nut-loc" onclick="chonBoMon('PHẬT', this)">Phật Số Học & Phật Pháp</button>
+      <button class="nut-loc" onclick="chonBoMon('ĐẠO ĐỨC KINH', this)">Đạo Đức Kinh</button>
+      <button class="nut-loc" onclick="chonBoMon('LUẬN NGỮ', this)">Luận Ngữ & Nho Gia</button>
+      <button class="nut-loc" onclick="chonBoMon('TỬ VI', this)">Tử Vi & Phong Thủy</button>
+    </div>
+  </div>
+
+  <div id="trang-thai" class="trang-thai">Đang đồng bộ kho tri thức từ hệ thống lưu trữ...</div>
+  <div id="danh-sach-bai"></div>
+
+  <script>
+    let toanBoBaiViet = [];
+    let boMonHienTai = "TAT_CA";
+
+    async function taiDuLieuMinhTriet() {
+      const chuKho = "motminhcungondoc-debug";
+      const tenKho = "Minh-Tri-t-Ph-ng-ng-";
+      const thuMuc = "data";
+      const trangThai = document.getElementById("trang-thai");
+
+      try {
+        const hGh = "api" + ".github.com";
+        const urlDanhSach = ["https:", "", hGh, "repos", chuKho, tenKho, "contents", thuMuc].join("/");
+        const res = await fetch(urlDanhSach);
+        if (!res.ok) throw new Error("Chưa mở quyền Public hoặc chưa có thư mục data");
+
+        const danhSachFile = await res.json();
+        const cacFileJson = danhSachFile
+          .filter(file => file.name.endsWith(".json"))
+          .reverse();
+
+        if (cacFileJson.length === 0) {
+          trangThai.textContent = "Kho dữ liệu đang sẵn sàng, hệ thống AI sẽ tự động cập nhật bài viết mới tại đây.";
+          return;
+        }
+
+        for (const file of cacFileJson) {
+          try {
+            const resFile = await fetch(file.download_url);
+            const textGoc = await resFile.text();
+            let noiDungHienThi = textGoc;
+
+            try {
+              const duLieu = JSON.parse(textGoc);
+              noiDungHienThi = dinhDangJsonDep(duLieu);
+            } catch (e) {}
+
+            const chuyenMuc = nhanDienBoMon(noiDungHienThi);
+            toanBoBaiViet.push({
+              tenFile: file.name,
+              chuyenMuc: chuyenMuc,
+              noiDung: noiDungHienThi
+            });
+          } catch (errFile) {}
+        }
+
+        hienThiDanhSach(toanBoBaiViet);
+      } catch (loi) {
+        trangThai.textContent = "⚠️ Chưa tải được dữ liệu: Hãy đảm bảo kho GitHub của bạn đã chuyển sang chế độ Công khai (Public) trong mục Settings.";
+      }
+    }
+
+    function nhanDienBoMon(vanBan) {
+      const chuHoa = vanBan.toUpperCase();
+      if (chuHoa.includes("KINH DỊCH") || chuHoa.includes("QUẺ")) return "KINH DỊCH";
+      if (chuHoa.includes("PHẬT") || chuHoa.includes("CHÁNH NIỆM") || chuHoa.includes("NHÂN QUẢ")) return "PHẬT";
+      if (chuHoa.includes("ĐẠO ĐỨC KINH") || chuHoa.includes("LÃO TỬ") || chuHoa.includes("VÔ VI")) return "ĐẠO ĐỨC KINH";
+      if (chuHoa.includes("LUẬN NGỮ") || chuHoa.includes("KHỔNG TỬ") || chuHoa.includes("TRUNG DUNG")) return "LUẬN NGỮ";
+      if (chuHoa.includes("TỬ VI") || chuHoa.includes("PHONG THỦY")) return "TỬ VI";
+      return "MINH TRIẾT TỔNG HỢP";
+    }
+
+    function dinhDangJsonDep(obj) {
+      if (typeof obj !== "object" || obj === null) return String(obj);
+      if (Array.isArray(obj)) {
+        return obj.map(item => dinhDangJsonDep(item)).join("\n\n────────────────────\n\n");
+      }
+      let ketQua = "";
+      for (const [khoa, giaTri] of Object.entries(obj)) {
+        const nhanDep = khoa.replace(/_/g, " ").toUpperCase();
+        if (typeof giaTri === "object" && giaTri !== null) {
+          ketQua += `\n【${nhanDep}】\n${dinhDangJsonDep(giaTri)}\n`;
+        } else {
+          ketQua += `• ${nhanDep}: ${giaTri}\n`;
+        }
+      }
+      return ketQua.trim();
+    }
+
+    function hienThiDanhSach(danhSach) {
+      const khung = document.getElementById("danh-sach-bai");
+      const trangThai = document.getElementById("trang-thai");
+      khung.innerHTML = "";
+
+      trangThai.textContent = `Đang hiển thị ${danhSach.length} / ${toanBoBaiViet.length} tài liệu tinh hoa`;
+
+      danhSach.forEach((bai, index) => {
+        const the = document.createElement("article");
+        the.className = "the-bai";
+        the.innerHTML = `
+          <div class="dau-the">
+            <span class="nhan-chuyen-muc">${bai.chuyenMuc}</span>
+            <span class="ten-file">Mã lưu trữ: ${bai.tenFile}</span>
+          </div>
+          <div class="noi-dung-bai" id="bai-${index}"></div>
+          <div class="chan-the">
+            <button class="nut-sao-chep" onclick="saoChepBai(${index}, this)">📋 Sao chép nội dung</button>
+          </div>
+        `;
+        the.querySelector(`#bai-${index}`).textContent = bai.noiDung;
+        khung.appendChild(the);
+      });
+    }
+
+    function chonBoMon(boMon, nutBam) {
+      boMonHienTai = boMon;
+      document.querySelectorAll(".nut-loc").forEach(btn => btn.classList.remove("dang-chon"));
+      nutBam.classList.add("dang-chon");
+      locDuLieu();
+    }
+
+    function locDuLieu() {
+      const tuKhoa = document.getElementById("o-tim-kiem").value.toLowerCase().trim();
+      const ketQuaLoc = toanBoBaiViet.filter(bai => {
+        const khopBoMon = (boMonHienTai === "TAT_CA") || (bai.chuyenMuc === boMonHienTai);
+        const khopTuKhoa = !tuKhoa || bai.noiDung.toLowerCase().includes(tuKhoa);
+        return khopBoMon && khopTuKhoa;
+      });
+      hienThiDanhSach(ketQuaLoc);
+    }
+
+    function saoChepBai(index, nut) {
+      const noiDung = document.getElementById(`bai-${index}`).textContent;
+      navigator.clipboard.writeText(noiDung);
+      nut.textContent = "✅ Đã sao chép!";
+      setTimeout(() => { nut.textContent = "📋 Sao chép nội dung"; }, 2000);
+    }
+
+    taiDuLieuMinhTriet();
+  </script>
+</body>
+</html>
