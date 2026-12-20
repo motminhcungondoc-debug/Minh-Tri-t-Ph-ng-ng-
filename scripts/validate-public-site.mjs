@@ -183,9 +183,12 @@ const forbiddenTerms = [
   /source_id|source_url|source_name|reference_sources|shelfmark|witness_id/iu
 ];
 const allowedExternal = [
+  /^https:\/\/(?:beacons\.ai|www\.beacons\.ai|youtube\.com|www\.youtube\.com|m\.youtube\.com|youtu\.be|tiktok\.com|www\.tiktok\.com|facebook\.com|www\.facebook\.com|m\.facebook\.com)(?:[/:?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
-  /^https:\/\/schema\.org(?:\/|$)/i
+  /^https:\/\/schema\.org(?:\/|$)/i,
+  /^https:\/\/fonts\.googleapis\.com(?:\/|$)/i,
+  /^https:\/\/fonts\.gstatic\.com(?:\/|$)/i
 ];
 for (const file of publicHtml) {
   const content = await readFile(resolve(root, file), 'utf8');
@@ -251,8 +254,48 @@ assert.match(publicNotice, /MIT License/u);
 assert.match(publicNotice, /Copyright \(c\) 2026 guan/u);
 assert.doesNotMatch(publicNotice, /github\.com\/qingshano|85479622197efde01d98199ded59a91871e12660/u);
 
+assert.ok(!files.some(path => /source-register\\.json|so-register-extended\\.json|ritual-evidence-register\\.json|data\\/schemas\\/|snapshot-manifest\\.json/i.test(path)),
+  'Internal source registries, schemas, or snapshot manifests must not be published.');
+
+const previewThoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
+assert.match(previewThoMai, /Bản đọc công khai sẽ được bổ sung/u);
+assert.doesNotMatch(previewThoMai, /Tài liệu tham khảo|Nguồn tham khảo|DOI|ISBN|source_id|source_url|shelfmark/iu);
+const previewApp = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
+assert.doesNotMatch(previewApp, /Tài liệu tham khảo|Nguồn tham khảo|xem nguồn|nguồn tham khảo|e\\.attestation|source-register\\.json/iu);
+const familyGuide = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
+assert.doesNotMatch(familyGuide, /Tài liệu tham khảo|Nguồn tham khảo|Thư viện Quốc gia Việt Nam|source_url|DOI|ISBN/iu);
+
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
-for (const file of jsonFiles) JSON.parse(await readFile(resolve(root, file), 'utf8'));
+const forbiddenJsonKeys = /^(?:source|sources|source_id|source_ids|source_url|source_name|source_refs|reference_sources|references|bibliography|citation|citations|provenance|rights_status|rights|license|witness_id|witnesses|shelfmark|locator|attestation|evidence|manuscript_register|source_register|source_policy|doi|isbn)$/iu;
+const hasPayload = value => Array.isArray(value) ? value.length > 0
+  : value && typeof value === 'object' ? Object.keys(value).length > 0
+  : typeof value === 'string' ? value.trim().length > 0
+  : Boolean(value);
+const findForbiddenJsonKey = (value, path) => {
+  if (Array.isArray(value)) {
+    for (let i = 0; i < value.length; i++) {
+      const found = findForbiddenJsonKey(value[i], path + '[' + i + ']');
+      if (found) return found;
+    }
+    return null;
+  }
+  if (value && typeof value === 'object') {
+    for (const [key, child] of Object.entries(value)) {
+      if (forbiddenJsonKeys.test(key) && hasPayload(child)) return path + '.' + key;
+      const found = findForbiddenJsonKey(child, path + '.' + key);
+      if (found) return found;
+    }
+  }
+  return null;
+};
+for (const file of jsonFiles) {
+  const data = JSON.parse(await readFile(resolve(root, file), 'utf8'));
+  const leak = findForbiddenJsonKey(data, file);
+  assert.equal(leak, null, 'Public JSON contains internal source/reference metadata: ' + leak);
+  const serialized = JSON.stringify(data);
+  assert.doesNotMatch(serialized, /https?:\\/\\/|\\bDOI\\s*[:：]?\\s*10\\.|\\bISBN\\b|Tài liệu tham khảo|Nguồn tham khảo|References|Bibliography|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\\.\\d+|VHt\\.\\d+|Paris\\.SA\\.PD\\.\\d+/iu,
+    'Public JSON contains a source link, citation, or archive identifier: ' + file);
+}
 
 console.log('PASS: original app and standalone Hán-Nôm preview are packaged with their required runtime assets.');
 console.log('PASS: Phật Số Học 001–003, Xưởng Sớ, Kinh Dịch, pricing and seven approved research pages are present.');
