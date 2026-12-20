@@ -1,4 +1,4 @@
-import { cp, mkdir, rm, writeFile, readFile, access } from 'node:fs/promises';
+import { cp, mkdir, rm, writeFile, readFile, access, readdir } from 'node:fs/promises';
 import { dirname, resolve, relative, sep } from 'node:path';
 
 const root = process.cwd();
@@ -9,11 +9,6 @@ const copyFile = async (source, target) => {
   const sourcePath = resolve(root, source);
   const targetPath = resolve(out, target);
   await mkdir(dirname(targetPath), { recursive: true });
-  if (source.startsWith('public-site/') && source.endsWith('.html')) {
-    const html = (await readFile(sourcePath, 'utf8')).replaceAll('09885599920', '0988559920');
-    await writeFile(targetPath, html, 'utf8');
-    return;
-  }
   await cp(sourcePath, targetPath, { force: true });
 };
 
@@ -26,6 +21,10 @@ const isPrivateOrInternal = path => {
     parts.includes('dist-public') ||
     parts.includes('seed') ||
     parts.includes('source-register.json') ||
+    rel === 'minh-triet-phuong-dong/khoa-nghi-so-sach.html' ||
+    rel === 'preview-site/tho-mai-gia-le.html' ||
+    rel === 'preview-site/data/snapshot-manifest.json' ||
+    (parts[0] === 'preview-site' && parts[1] === 'data' && parts[2] === 'schemas') ||
     ['tien-do.html', 'so-sach-thu-vien.html'].includes(parts.at(-1));
 };
 
@@ -85,47 +84,18 @@ await copyTree('src', 'src');
  // Export public title-only indexes. Original source registers and rights ledgers remain untouched.
  const publicCatalogDir = resolve(out, 'data/catalog');
  await mkdir(publicCatalogDir, { recursive: true });
- const soRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
- const soPublic = {
-   schema_version: soRaw.schema_version,
-   status: 'public_title_index_not_full_text',
-   record_count: (soRaw.records || []).length,
-   records: (soRaw.records || []).map(record => ({
-     title: record.title || '',
-     tradition_label: record.tradition_label || record.tradition || '',
-     status_label: 'Tên mục tra cứu; chưa phải toàn văn đã thẩm định',
-     public_note: 'Tên mục được giữ để tra cứu; cần đối chiếu bản văn và truyền thống trước khi sử dụng.'
-   }))
- };
- await writeFile(resolve(publicCatalogDir, 'so-register-extended.json'), JSON.stringify(soPublic, null, 2) + '\n', 'utf8');
-
- const ritualEvidenceRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
- const ritualEvidencePublic = {
-   schema_version: ritualEvidenceRaw.schema_version,
-   status: 'public_title_index_not_source_register',
-   ritual_entries: (ritualEvidenceRaw.ritual_entries || []).map(entry => ({
-     title: entry.title || '',
-     han_title: entry.han_title || '',
-     kind: entry.kind || '',
-     tradition: entry.tradition || ''
-   })),
-   work_witnesses: []
- };
- await writeFile(resolve(publicCatalogDir, 'ritual-evidence-register.json'), JSON.stringify(ritualEvidencePublic, null, 2) + '\n', 'utf8');
-
  const ritualCollectionsRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
- const ritualCollectionsPublic = {
-   schema_version: ritualCollectionsRaw.schema_version,
-   status: 'public_title_index_not_source_register',
-   collections: (ritualCollectionsRaw.collections || []).map(entry => ({
-     title: entry.title || '',
-     han_title: entry.han_title || '',
-     aliases: Array.isArray(entry.aliases) ? entry.aliases : [],
-     tradition: entry.tradition || ''
-   }))
- };
- await writeFile(resolve(publicCatalogDir, 'ritual-collections.json'), JSON.stringify(ritualCollectionsPublic, null, 2) + '\n', 'utf8');
-
+const ritualCollectionsPublic = {
+  schema_version: ritualCollectionsRaw.schema_version,
+  status: 'public_title_index_only',
+  collections: (ritualCollectionsRaw.collections || []).map(entry => ({
+    title: entry.title || '',
+    han_title: entry.han_title || '',
+    aliases: Array.isArray(entry.aliases) ? entry.aliases : [],
+    tradition: entry.tradition || ''
+  }))
+};
+await writeFile(resolve(publicCatalogDir, 'ritual-collections.json'), JSON.stringify(ritualCollectionsPublic, null, 2) + '\n', 'utf8');
 
 // Publish a clean app shell without the internal progress report.
 const publicAppIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
