@@ -180,7 +180,8 @@ const forbiddenTerms = [
   /Bibliography/iu, /References\b/iu, /Footnotes?\b/iu,
   /\bDOI\s*[:：]?\s*10\./iu, /\bISBN\b/iu,
   /trích dẫn/iu, /tham khảo tại/iu, /nguồn bên thứ ba/iu,
-  /source_id|source_url|source_name|reference_sources|shelfmark|witness_id/iu
+  /dự thảo/iu, /bản nháp/iu, /đang tiếp tục đối chiếu/iu, /chưa thẩm định/iu,
+  /source_id|source_ids|source_url|source_name|source_refs|reference_sources|shelfmark|witness_id|provenance|rights_status|citation|bibliography/iu
 ];
 const allowedExternal = [
   /^https:\/\/(?:beacons\.ai|www\.beacons\.ai|youtube\.com|www\.youtube\.com|m\.youtube\.com|youtu\.be|tiktok\.com|www\.tiktok\.com|facebook\.com|www\.facebook\.com|m\.facebook\.com)(?:[/:?#]|$)/i,
@@ -265,6 +266,9 @@ assert.doesNotMatch(previewApp, /Tài liệu tham khảo|Nguồn tham khảo|xem
 const familyGuide = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
 assert.doesNotMatch(familyGuide, /Tài liệu tham khảo|Nguồn tham khảo|Thư viện Quốc gia Việt Nam|source_url|DOI|ISBN/iu);
 
+assert.ok(!files.some(path => /source-register\\.json|so-register-extended\\.json|ritual-evidence-register\\.json/i.test(path)),
+  'No public source-register or research-register endpoint is permitted.');
+
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
 const forbiddenJsonKeys = /^(?:source|sources|source_id|source_ids|source_url|source_name|source_refs|reference_sources|references|bibliography|citation|citations|provenance|rights_status|rights|license|witness_id|witnesses|shelfmark|locator|attestation|evidence|manuscript_register|source_register|source_policy|doi|isbn)$/iu;
 const hasPayload = value => Array.isArray(value) ? value.length > 0
@@ -293,7 +297,7 @@ for (const file of jsonFiles) {
   const leak = findForbiddenJsonKey(data, file);
   assert.equal(leak, null, 'Public JSON contains internal source/reference metadata: ' + leak);
   const serialized = JSON.stringify(data);
-  assert.doesNotMatch(serialized, /https?:\/\/|\bDOI\s*[:：]?\s*10\.|\bISBN\b|Tài liệu tham khảo|Nguồn tham khảo|References|Bibliography|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+/iu,
+  assert.doesNotMatch(serialized, /https?:\/\/|\bDOI\s*[:：]?\s*10\.|\bISBN\b|Tài liệu tham khảo|Nguồn tham khảo|References|Bibliography|trích dẫn|tham khảo tại|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|0988559920/iu,
     'Public JSON contains a source link, citation, or archive identifier: ' + file);
 }
 
