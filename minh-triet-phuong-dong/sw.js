@@ -11,12 +11,12 @@ const FILES=[
   './khong-gian-chua.html',
   './tro-ly.html',
   './an-sinh-tang-ni.html',
-  './tien-do.html',
+
   './bang-gia.html',
   './khoa-nghi-so-sach.html',
   './cam-nang-gia-dinh.html',
   './thu-vien-tri-thuc.html',
-  '../research/vi-sao-co-so-sach.html',
+
   '../src/calendar/sexagenary-day-hour.js',
   '../src/human-understanding/adaptive-interview.js',
   '../src/human-understanding/preliminary-report.js',
