@@ -266,7 +266,7 @@ assert.doesNotMatch(previewApp, /Tài liệu tham khảo|Nguồn tham khảo|xem
 const familyGuide = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
 assert.doesNotMatch(familyGuide, /Tài liệu tham khảo|Nguồn tham khảo|Thư viện Quốc gia Việt Nam|source_url|DOI|ISBN/iu);
 
-assert.ok(!files.some(path => /source-register\\.json|so-register-extended\\.json|ritual-evidence-register\\.json/i.test(path)),
+assert.ok(!files.some(path => /source-register\.json|so-register-extended\\.json|ritual-evidence-register\\.json/i.test(path)),
   'No public source-register or research-register endpoint is permitted.');
 
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
