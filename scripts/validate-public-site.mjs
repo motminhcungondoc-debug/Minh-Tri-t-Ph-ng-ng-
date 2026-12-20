@@ -177,8 +177,8 @@ const forbiddenTerms = [
   /source-register/iu, /thư viện nguồn/iu,
   /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,
   /Tài liệu tham khảo/iu, /Nguồn tham khảo/iu, /Tài liệu định hướng/iu,
-  /Bibliography/iu, /References\\b/iu, /Footnotes?\\b/iu,
-  /\\bDOI\\s*[:：]?\\s*10\\./iu, /\\bISBN\\b/iu,
+  /Bibliography/iu, /References\b/iu, /Footnotes?\b/iu,
+  /\bDOI\s*[:：]?\s*10\./iu, /\bISBN\b/iu,
   /trích dẫn/iu, /tham khảo tại/iu, /nguồn bên thứ ba/iu,
   /source_id|source_url|source_name|reference_sources|shelfmark|witness_id/iu
 ];
@@ -195,7 +195,7 @@ for (const file of publicHtml) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
   }
-  assert.doesNotMatch(content, /09885599920|0988559920|0988[\\s-]?559[\\s-]?920/u, 'Forbidden unverified legacy Zalo number found in ' + file);
+  assert.doesNotMatch(content, /09885599920|0988559920|0988[\s-]?559[\s-]?920/u, 'Forbidden unverified legacy Zalo number found in ' + file);
   const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
   for (const url of urls) {
     assert.ok(allowedExternal.some(rule => rule.test(url)),
@@ -254,14 +254,14 @@ assert.match(publicNotice, /MIT License/u);
 assert.match(publicNotice, /Copyright \(c\) 2026 guan/u);
 assert.doesNotMatch(publicNotice, /github\.com\/qingshano|85479622197efde01d98199ded59a91871e12660/u);
 
-assert.ok(!files.some(path => /source-register\\.json|so-register-extended\\.json|ritual-evidence-register\\.json|data\\/schemas\\/|snapshot-manifest\\.json/i.test(path)),
+assert.ok(!files.some(path => /source-register\.json|so-register-extended\.json|ritual-evidence-register\.json|data\/schemas\/|snapshot-manifest\.json/i.test(path)),
   'Internal source registries, schemas, or snapshot manifests must not be published.');
 
 const previewThoMai = await readFile(resolve(root, 'preview-site/tho-mai-gia-le.html'), 'utf8');
 assert.match(previewThoMai, /Bản đọc công khai sẽ được bổ sung/u);
 assert.doesNotMatch(previewThoMai, /Tài liệu tham khảo|Nguồn tham khảo|DOI|ISBN|source_id|source_url|shelfmark/iu);
 const previewApp = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
-assert.doesNotMatch(previewApp, /Tài liệu tham khảo|Nguồn tham khảo|xem nguồn|nguồn tham khảo|e\\.attestation|source-register\\.json/iu);
+assert.doesNotMatch(previewApp, /Tài liệu tham khảo|Nguồn tham khảo|xem nguồn|nguồn tham khảo|e\.attestation|source-register\.json/iu);
 const familyGuide = await readFile(resolve(root, 'minh-triet-phuong-dong/cam-nang-gia-dinh.html'), 'utf8');
 assert.doesNotMatch(familyGuide, /Tài liệu tham khảo|Nguồn tham khảo|Thư viện Quốc gia Việt Nam|source_url|DOI|ISBN/iu);
 
@@ -293,7 +293,7 @@ for (const file of jsonFiles) {
   const leak = findForbiddenJsonKey(data, file);
   assert.equal(leak, null, 'Public JSON contains internal source/reference metadata: ' + leak);
   const serialized = JSON.stringify(data);
-  assert.doesNotMatch(serialized, /https?:\\/\\/|\\bDOI\\s*[:：]?\\s*10\\.|\\bISBN\\b|Tài liệu tham khảo|Nguồn tham khảo|References|Bibliography|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\\.\\d+|VHt\\.\\d+|Paris\\.SA\\.PD\\.\\d+/iu,
+  assert.doesNotMatch(serialized, /https?:\/\/|\bDOI\s*[:：]?\s*10\.|\bISBN\b|Tài liệu tham khảo|Nguồn tham khảo|References|Bibliography|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+/iu,
     'Public JSON contains a source link, citation, or archive identifier: ' + file);
 }
 
