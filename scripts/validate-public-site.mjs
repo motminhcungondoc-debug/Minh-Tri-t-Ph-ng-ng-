@@ -49,7 +49,8 @@ for (const file of files) {
   if (!['.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest', '.svg'].includes(ext)) continue;
   const content = await readFile(resolve(root, file), 'utf8');
   const visibleContent = content.replace(/<script\b[\s\S]*?<\/script>/giu, '').replace(/<style\b[\s\S]*?<\/style>/giu, '');
-  for (const term of forbiddenTerms) assert.doesNotMatch(visibleContent, term, 'Public source/reference text or internal draft metadata found in ' + file);\n  assert.doesNotMatch(content, /zalo\\.me/iu, 'Unverified contact destination must not be public.');
+  for (const term of forbiddenTerms) assert.doesNotMatch(visibleContent, term, 'Public source/reference text or internal draft metadata found in ' + file);
+  assert.doesNotMatch(content, /zalo\\.me/iu, 'Unverified contact destination must not be public.');
   const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
   for (const url of urls) assert.ok(allowedExternal.some(rule => rule.test(url)), 'Unapproved external URL in ' + file + ': ' + url);
 }
@@ -83,5 +84,6 @@ assert.ok(sitemap.includes('/thu-vien-tu-dong.html'), 'Library missing from site
 assert.ok(sw.includes('/thu-vien-tu-dong.html'), 'Library missing from service worker cache.');
 assert.ok(sw.includes('/icon-192.svg') && sw.includes('/icon-512.svg'), 'PWA icons missing from service worker cache.');
 
-const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');\nassert.doesNotMatch(intake, /zalo\\.me/iu, 'Unverified contact destination must not be public.');
+const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
+assert.doesNotMatch(intake, /zalo\\.me/iu, 'Unverified contact destination must not be public.');
 console.log('PASS: exact public allowlist, no-source scan, sanitized library gate, PWA manifest/icons and install flow.');
