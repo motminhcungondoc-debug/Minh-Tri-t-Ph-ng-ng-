@@ -21,7 +21,7 @@ const pages = [
   ['public-site/approved-pricing.html', 'bang-gia.html'],
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
   ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
-  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html']
+  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],\n  ['thu-vien-tu-dong.html', 'thu-vien-tu-dong.html'],\n  ['public-site/icon-192.svg', 'icon-192.svg'],\n  ['public-site/icon-512.svg', 'icon-512.svg']
 ];
 for (const [source, target] of pages) await copy(source, target);
 
@@ -46,7 +46,7 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
   start_url: '/', display: 'standalone',
   background_color: '#f5f1e8', theme_color: '#203b30', lang: 'vi'
 }, null, 2) + '\n', 'utf8');
-const cache = urls.concat(['/robots.txt', '/sitemap.xml', '/manifest.webmanifest']);
+const cache = urls.concat(['/robots.txt', '/sitemap.xml', '/manifest.webmanifest', '/icon-192.svg', '/icon-512.svg']);
 const sw = [
   "const CACHE = 'minh-triet-approved-public-v2';",
   'const CORE = ' + JSON.stringify(cache) + ';',
