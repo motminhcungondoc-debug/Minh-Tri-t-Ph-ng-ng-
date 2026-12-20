@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#7a2018">\n  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#7a2018">
+  <link rel="manifest" href="/manifest.webmanifest">
   <title>Thư Viện Minh Triết Phương Đông - Kho Tri Thức Tự Động</title>
   <style>
     :root {
@@ -157,6 +158,11 @@
       background: var(--vang-dong);
       color: #fff;
     }
+    .pwa-row{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:14px}
+    .nut-cai-app{background:var(--do-son);color:#fffdf9;border-color:var(--do-son)}
+    .pwa-help{background:var(--bg-the);border:2px solid var(--vang-dong);border-radius:8px;padding:16px;margin:0 0 20px;text-align:left}
+    .pwa-help[hidden]{display:none}
+    .pwa-status{font-size:.9rem;color:var(--chu-phu);text-align:center;margin-top:8px}
   </style>
 </head>
 <body>
@@ -164,7 +170,14 @@
   <header>
     <h1>📜 Thư Viện Số Minh Triết Phương Đông</h1>
     <p>Tinh hoa Tam Giáo (Nho - Phật - Đạo) & Khoa học Hành vi Ứng dụng</p>
+    <div class="pwa-row"><button class="nut-loc nut-cai-app" id="mtp-install-app" type="button">📲 Cài đặt App về điện thoại</button></div>
+    <div id="mtp-install-status" class="pwa-status" aria-live="polite"></div>
   </header>
+  <section id="mtp-install-help" class="pwa-help" hidden>
+    <strong>Hướng dẫn cài đặt Minh Triết Phương Đông</strong>
+    <p><b>iPhone/iPad:</b> mở trang bằng Safari → bấm Chia sẻ → chọn “Thêm vào Màn hình chính” → bấm Thêm.</p>
+    <p><b>Android:</b> mở menu Chrome/Edge → chọn “Cài đặt ứng dụng” hoặc “Thêm vào màn hình chính” nếu trình duyệt cung cấp tùy chọn này.</p>
+  </section>
 
   <div class="thanh-cong-cu">
     <input type="text" id="o-tim-kiem" placeholder="🔍 Nhập từ khóa cần tra cứu (ví dụ: Đạo Đức Kinh, Quẻ Càn, Vô Vi, Nhân Quả...)" oninput="locDuLieu()">
@@ -269,23 +282,8 @@
     function hienThiDanhSach(danhSach) {
       const khung = document.getElementById("danh-sach-bai");
       const trangThai = document.getElementById("trang-thai");
-      khung.innerHTML = "";
-
-      trangThai.textContent = `Đang hiển thị ${danhSach.length} / ${toanBoBaiViet.length} tài liệu tinh hoa`;
-
-      danhSach.forEach((bai, index) => {
-        const the = document.createElement("article");
-        the.className = "the-bai";
-        the.innerHTML = `
-          <div class="dau-the">
-            <span class="nhan-chuyen-muc">${bai.chuyenMuc}</span>
-            <span class="ten-file">Mã lưu trữ: ${bai.tenFile}</span>
-     function hienThiDanhSach(danhSach) {
-      const khung = document.getElementById("danh-sach-bai");
-      const trangThai = document.getElementById("trang-thai");
       khung.replaceChildren();
       trangThai.textContent = "Đang hiển thị " + danhSach.length + " / " + toanBoBaiViet.length + " tài liệu đã được kiểm duyệt.";
-
       danhSach.forEach((bai, index) => {
         const card = document.createElement("article");
         card.className = "the-bai";
