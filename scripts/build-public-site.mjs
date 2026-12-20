@@ -320,8 +320,8 @@ const scrubPublicText = value => String(value)
   .replace(/\bISBN\b[\s:#-]*[0-9Xx-]{10,17}/giu, '')
   .replace(/\b(?:SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+)\b/giu, '')
   .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?|trích dẫn|nguồn trích dẫn|nguồn đối chiếu|nguồn bên thứ ba|thư viện nguồn|tham khảo tại)/giu, '')
-  .replace(/(?:xem|mở)\\s+(?:nguyên mục\\s+)?nguồn[^.;]*/giu, '')
-  .replace(/\\(\\s*[A-Z][A-Za-z'-]+(?:\\s+et al\\.)?,?\\s+(?:19|20)\\d{2}\\s*\\)/gu, '')
+  .replace(/(?:xem|mở)\s+(?:nguyên mục\s+)?nguồn[^.;]*/giu, '')
+  .replace(/\(\s*[A-Z][A-Za-z'-]+(?:\s+et al\.)?,?\s+(?:19|20)\d{2}\s*\)/gu, '')
   .trim();
 const sanitizePublicValue = value => {
   if (Array.isArray(value)) return value
@@ -332,7 +332,7 @@ const sanitizePublicValue = value => {
     for (const [key, child] of Object.entries(value)) {
       if (blockedPublicKeys.test(key)) continue;
       if (key === 'data_sources' && Array.isArray(child)) {
-        clean[key] = child.filter(path => !/source-register|schemas\\//iu.test(String(path)));
+        clean[key] = child.filter(path => !/source-register|schemas\//iu.test(String(path)));
       } else {
         clean[key] = sanitizePublicValue(child);
       }
@@ -353,7 +353,6 @@ const sanitizePublicDirectory = async dir => {
     }
   }
 };
-await sanitizePublicDirectory(out);
 
 
 
@@ -380,6 +379,9 @@ await writeFile(publicNoticePath, publicNotice, 'utf8');
 
 // Publish the approved author metadata alongside the public editorial content.
 await copyFile('config/author-metadata.json', 'metadata/author-metadata.json');
+
+// Final pass: scrub every public JSON artifact, including app catalogues and imported text data.
+await sanitizePublicDirectory(out);
 
 // Filter the app precache after the public allowlist has been written.
 const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
@@ -446,7 +448,7 @@ const cache = urls.concat([
   '/tools/minh-triet-all-in-one-offline.html'
 ]);
 const sw = [
-  "const CACHE = 'minh-triet-approved-public-v3';",
+  "const CACHE = 'minh-triet-approved-public-v4';",
   'const CORE = ' + JSON.stringify(cache) + ';',
   "self.addEventListener('install', event => event.waitUntil((async () => {",
   '  const cache = await caches.open(CACHE);',
