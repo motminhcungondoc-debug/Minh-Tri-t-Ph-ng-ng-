@@ -1,0 +1,12 @@
+{
+  "tênMục": "Tên ngắn gọn của từ hoặc câu kinh",
+  "nguồnTiếngHán": "Bản gốc in Hán Nôm/Hán Việt (câu, từ, hoặc đoạn ngắn)",
+  "phienAmViet": "Bản dịch ngữ âm Việt (đọc to, có dấu), dùng để người Việt dễ nhớ cách phát âm",
+  "dịchNghĩa": "Dịch nghĩa tiếng Việt, giải thích ngắn gọn ý nghĩa cốt lõi",
+  "bìnhGiảng": {
+    "nhu": "Giải thích theo góc độ Nho (Nhân giáo Confucian)",
+    "phật": "Giải thích theo góc độ Phật (Phật giáo)",
+    "đạo": "Giải thích theo góc độ Đạo (Triết Đạo, Tào giáo)"
+  },
+  "ứngDụngHiệnĐại": "Cách áp dụng ý nghĩa trong đời sống hiện đại, ví dụ trong công nghệ, quản lý, giáo dục, sức khỏe…"
+}
