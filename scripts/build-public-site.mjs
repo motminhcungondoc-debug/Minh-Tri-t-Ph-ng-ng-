@@ -295,28 +295,28 @@ const makePlaceholder = (name, arrayKeys, note) => {
     await writeFile(path, JSON.stringify(data, null, 2) + '\n', 'utf8');
   });
 };
-await makePlaceholder('assessment-catalog.json', ['assessments', 'instruments', 'questionnaires', 'tests', 'items'],
+await makePlaceholder('assessment-catalog.json', ['measures', 'assessments', 'instruments', 'questionnaires', 'tests', 'items'],
   'Bộ công cụ sẽ được mở sau khi hoàn tất kiểm tra nội dung và quyền sử dụng.');
-await makePlaceholder('reading-library.json', ['books', 'items', 'records', 'entries'],
+await makePlaceholder('reading-library.json', ['books', 'items', 'records', 'entries', 'rules'],
   'Thư viện sẽ được bổ sung theo từng chủ đề sau khi hoàn tất biên tập và kiểm duyệt.');
 await makePlaceholder('calligraphy-collection.json', ['works', 'items', 'entries'],
   'Bộ sưu tập sẽ chỉ hiển thị các mẫu đã hoàn tất kiểm tra nội dung.');
-await makePlaceholder('traditions-timeline.json', ['events', 'timeline', 'entries', 'records'],
+await makePlaceholder('traditions-timeline.json', ['buddhism', 'christianity', 'events', 'timeline', 'entries', 'records'],
   'Dòng thời gian sẽ được bổ sung sau khi hoàn tất kiểm chứng nội dung.');
 await makePlaceholder('algorithm-registry.json', ['algorithms', 'items', 'records'],
   'Các công cụ sẽ được mở sau khi hoàn tất kiểm thử và kiểm duyệt phương pháp.');
-await makePlaceholder('intake-v1.json', ['questions', 'items', 'sections'],
+await makePlaceholder('intake-v1.json', ['questions', 'items', 'sections', 'stages', 'adaptive_rules', 'principles'],
   'Bộ câu hỏi sẽ được mở sau khi hoàn tất chuẩn hóa và kiểm duyệt.');
 
 // Strip source, citation, rights, and archive metadata from every remaining public JSON payload.
-const blockedPublicKeys = /^(?:source|sources|source_id|source_ids|source_url|source_name|source_refs|reference_sources|research_references|source_register|source_policy|references|bibliography|citation|citations|provenance|rights_status|rights|license|witness_id|witnesses|shelfmark|locator|attestation|evidence|manuscript_register|record_id|editorial_status|editorial_principles|next_editorial_tasks|research_status|editorial_method_updates|publication_year|publisher|translator|edition|doi|isbn)$/iu;
+const blockedPublicKeys = /^(?:source|sources|source_id|source_ids|source_url|source_name|source_refs|source_count|reference_count|reference_sources|research_references|source_register|source_policy|references|bibliography|citation|citations|provenance|rights_status|rights|license|witness_id|witnesses|shelfmark|locator|attestation|evidence|manuscript_register|record_id|editorial_status|editorial_principles|next_editorial_tasks|research_status|editorial_method_updates|publication_year|publisher|translator|edition|doi|isbn|collection_rule|editorial_policy|editorial_note|governance_note|privacy)$/iu;
 const blockedFieldLabels = /^(?:source_url|source_id|source_ids|rights_status|shelfmark|witness_id|provenance|citation|bibliography|references|edition|translator|publisher|publication_year)$/iu;
 const scrubPublicText = value => String(value)
   .replace(/https?:\/\/\S+/giu, '')
   .replace(/\bDOI\s*[:：]?\s*10\.\d{4,9}\/\S+/giu, '')
   .replace(/\bISBN\b[\s:#-]*[0-9Xx-]{10,17}/giu, '')
   .replace(/\b(?:SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+)\b/giu, '')
-  .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?)/giu, '')
+  .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?|trích dẫn|nguồn trích dẫn|tham khảo tại)/giu, '')
   .trim();
 const sanitizePublicValue = value => {
   if (Array.isArray(value)) return value
