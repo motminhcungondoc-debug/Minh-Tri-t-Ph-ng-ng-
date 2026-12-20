@@ -316,7 +316,9 @@ const scrubPublicText = value => String(value)
   .replace(/\bDOI\s*[:：]?\s*10\.\d{4,9}\/\S+/giu, '')
   .replace(/\bISBN\b[\s:#-]*[0-9Xx-]{10,17}/giu, '')
   .replace(/\b(?:SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+)\b/giu, '')
-  .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?|trích dẫn|nguồn trích dẫn|tham khảo tại)/giu, '')
+  .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?|trích dẫn|nguồn trích dẫn|nguồn đối chiếu|nguồn bên thứ ba|thư viện nguồn|tham khảo tại)/giu, '')
+  .replace(/(?:xem|mở)\\s+(?:nguyên mục\\s+)?nguồn[^.;]*/giu, '')
+  .replace(/\\(\\s*[A-Z][A-Za-z'-]+(?:\\s+et al\\.)?,?\\s+(?:19|20)\\d{2}\\s*\\)/gu, '')
   .trim();
 const sanitizePublicValue = value => {
   if (Array.isArray(value)) return value
@@ -337,13 +339,18 @@ const sanitizePublicValue = value => {
   if (typeof value === 'string') return scrubPublicText(value);
   return value;
 };
-const previewDataDir = resolve(out, 'preview-site/data');
-for (const entry of await readdir(previewDataDir, { withFileTypes: true })) {
-  if (!entry.isFile() || !entry.name.endsWith('.json') || entry.name === 'source-register.json') continue;
-  const path = resolve(previewDataDir, entry.name);
-  const parsed = JSON.parse(await readFile(path, 'utf8'));
-  await writeFile(path, JSON.stringify(sanitizePublicValue(parsed), null, 2) + '\n', 'utf8');
-}
+const sanitizePublicDirectory = async dir => {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const path = resolve(dir, entry.name);
+    if (entry.isDirectory()) {
+      await sanitizePublicDirectory(path);
+    } else if (entry.isFile() && entry.name.endsWith('.json')) {
+      const parsed = JSON.parse(await readFile(path, 'utf8'));
+      await writeFile(path, JSON.stringify(sanitizePublicValue(parsed), null, 2) + '\n', 'utf8');
+    }
+  }
+};
+await sanitizePublicDirectory(out);
 
 
 
