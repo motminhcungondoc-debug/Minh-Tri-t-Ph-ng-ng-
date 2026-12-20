@@ -67,7 +67,7 @@ assert.match(home, /phat-so-hoc-002\.html/u);
 assert.match(home, /phat-so-hoc-003\.html/u);
 
 const library = await readFile(resolve(root, 'thu-vien-tu-dong.html'), 'utf8');
-assert.match(library, /tong-hop\.json/u);
+assert.match(library, /public-library\.json/u);
 assert.match(library, /FOUNDER_APPROVED/u);
 assert.match(library, /public_content/u);
 assert.doesNotMatch(library, /contents["']?,\s*["']data/u, 'Library must never enumerate the data directory.');
