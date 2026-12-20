@@ -227,43 +227,124 @@ await writeFile(translationPublicPath, JSON.stringify(translationPublic, null, 2
 const prayerPublicPath = resolve(out, 'preview-site/data/prayer-library.json');
 const prayerPublic = JSON.parse(await readFile(prayerPublicPath, 'utf8'));
 for (const key of ['record_id', 'editorial_status', 'editorial_principles', 'next_editorial_tasks', 'research_status', 'research_references', 'editorial_method_updates']) delete prayerPublic[key];
-for (const prayer of prayerPublic.prayers || []) {
-  delete prayer.id;
-  delete prayer.composition_status;
-  delete prayer.source_status;
-  delete prayer.review_status;
-  prayer.public_note = 'Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ.';
-}
+prayerPublic.status = 'public_placeholder';
+prayerPublic.prayers = [];
+prayerPublic.public_note = 'Nội dung sẽ được bổ sung sau khi hoàn tất biên tập và kiểm duyệt.';
 await writeFile(prayerPublicPath, JSON.stringify(prayerPublic, null, 2) + '\n', 'utf8');
 
 const ritualResearchPath = resolve(out, 'preview-site/data/ritual-research.json');
-const ritualResearchPublic = JSON.parse(await readFile(ritualResearchPath, 'utf8'));
-ritualResearchPublic.status = 'Public editorial framework';
-if (ritualResearchPublic.sample_case) {
-  for (const key of ['id', 'source_text', 'earliest_attestation', 'manuscripts', 'variants', 'evidence_level', 'rights_status', 'next_action']) delete ritualResearchPublic.sample_case[key];
-}
+const ritualResearchRaw = JSON.parse(await readFile(ritualResearchPath, 'utf8'));
+const ritualResearchPublic = {
+  schema_version: ritualResearchRaw.schema_version,
+  status: 'public_placeholder',
+  public_note: 'Nội dung sẽ được bổ sung sau khi hoàn tất biên tập và kiểm duyệt.',
+  sample_case: null,
+  quality_rules: []
+};
 await writeFile(ritualResearchPath, JSON.stringify(ritualResearchPublic, null, 2) + '\n', 'utf8');
 
-// Publish only a reader-facing Thủy Lục summary, never the internal dossier, shelfmarks or rights ledger.
+// Keep the Thủy Lục space visible without publishing its unfinished internal dossier.
 const ritualPublicPath = resolve(out, 'preview-site/data/ritual-monograph-thuy-luc.json');
 const ritualRaw = JSON.parse(await readFile(ritualPublicPath, 'utf8'));
-const redactPublicText = value => String(value ?? '')
-  .replace(/\b(?:AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+)\b/gu, 'một bản tư liệu')
-  .replace(/https?:\/\/\S+/gu, '')
-  .replace(/\s{2,}/gu, ' ')
-  .trim();
 const ritualPublic = {
   schema_version: ritualRaw.schema_version,
   title: ritualRaw.title,
-  status: 'Bản tóm lược nghiên cứu đang tiếp tục đối chiếu',
-  scope: redactPublicText(ritualRaw.scope),
-  tradition: redactPublicText(ritualRaw.tradition),
-  region: redactPublicText(ritualRaw.region),
-  period: redactPublicText(ritualRaw.period),
-  primary_questions: (ritualRaw.primary_questions || []).map(redactPublicText),
-  provisional_findings: (ritualRaw.provisional_findings || []).map(redactPublicText)
+  status: 'public_placeholder',
+  public_note: 'Nội dung sẽ được bổ sung sau khi hoàn tất biên tập và kiểm duyệt.',
+  primary_questions: [],
+  provisional_findings: []
 };
 await writeFile(ritualPublicPath, JSON.stringify(ritualPublic, null, 2) + '\n', 'utf8');
+
+// Public data is an allowlist, not a copy of internal research records.
+const moduleRegistryPath = resolve(out, 'preview-site/data/module-registry.json');
+const moduleRegistry = JSON.parse(await readFile(moduleRegistryPath, 'utf8'));
+moduleRegistry.status = 'public_navigation';
+for (const screen of moduleRegistry.screens || []) {
+  screen.stage = undefined;
+  screen.data_sources = (screen.data_sources || []).filter(path =>
+    !/source-register|schemas\\//iu.test(path)
+  );
+  const messages = {
+    home: 'Đã nạp danh mục 27 lĩnh vực để khám phá.',
+    understand: 'Bộ câu hỏi sẽ được mở sau khi hoàn tất chuẩn hóa và kiểm duyệt.',
+    library: 'Danh mục giúp định hướng tìm hiểu; nội dung chuyên sâu sẽ được bổ sung theo từng chủ đề.',
+    lookup: 'Đã nạp hai bộ từ điển mẫu độc lập. Hán và Nôm được trình bày riêng; không tự gán Pinyin cho chữ Nôm.',
+    digitize: 'Xưởng số hóa sẽ mở các công cụ nhập liệu sau khi hoàn tất kiểm thử.',
+    calligraphy: 'Bộ sưu tập thư pháp sẽ được bổ sung theo từng mẫu đã qua kiểm duyệt.',
+    research: 'Nội dung nghi lễ chỉ hiển thị sau khi hoàn tất biên tập và kiểm duyệt.',
+    reading: 'Thư viện sách đọc sẽ được bổ sung theo từng chủ đề sau khi hoàn tất biên tập.',
+    tools: 'Mỗi công cụ sẽ hiển thị phương pháp, điều kiện áp dụng và giới hạn sau khi được kiểm thử.',
+    modules: 'Danh mục lĩnh vực giúp định hướng khám phá; nội dung chuyên sâu sẽ được bổ sung theo từng chủ đề.',
+    profile: 'Tùy chọn đọc và hiển thị được lưu trên thiết bị này.'
+  };
+  if (messages[screen.id]) screen.ready_message = messages[screen.id];
+}
+await writeFile(moduleRegistryPath, JSON.stringify(moduleRegistry, null, 2) + '\n', 'utf8');
+
+// Unreviewed or rights-uncertain modules remain visible as empty public placeholders.
+const makePlaceholder = (name, arrayKeys, note) => {
+  const path = resolve(out, 'preview-site/data', name);
+  return readFile(path, 'utf8').then(async raw => {
+    const data = JSON.parse(raw);
+    data.status = 'public_placeholder';
+    for (const key of arrayKeys) if (Array.isArray(data[key])) data[key] = [];
+    if ('sample_case' in data) data.sample_case = null;
+    if ('public_note' in data) data.public_note = note;
+    else data.public_note = note;
+    await writeFile(path, JSON.stringify(data, null, 2) + '\n', 'utf8');
+  });
+};
+await makePlaceholder('assessment-catalog.json', ['assessments', 'instruments', 'questionnaires', 'tests', 'items'],
+  'Bộ công cụ sẽ được mở sau khi hoàn tất kiểm tra nội dung và quyền sử dụng.');
+await makePlaceholder('reading-library.json', ['books', 'items', 'records', 'entries'],
+  'Thư viện sẽ được bổ sung theo từng chủ đề sau khi hoàn tất biên tập và kiểm duyệt.');
+await makePlaceholder('calligraphy-collection.json', ['works', 'items', 'entries'],
+  'Bộ sưu tập sẽ chỉ hiển thị các mẫu đã hoàn tất kiểm tra nội dung.');
+await makePlaceholder('traditions-timeline.json', ['events', 'timeline', 'entries', 'records'],
+  'Dòng thời gian sẽ được bổ sung sau khi hoàn tất kiểm chứng nội dung.');
+await makePlaceholder('algorithm-registry.json', ['algorithms', 'items', 'records'],
+  'Các công cụ sẽ được mở sau khi hoàn tất kiểm thử và kiểm duyệt phương pháp.');
+await makePlaceholder('intake-v1.json', ['questions', 'items', 'sections'],
+  'Bộ câu hỏi sẽ được mở sau khi hoàn tất chuẩn hóa và kiểm duyệt.');
+
+// Strip source, citation, rights, and archive metadata from every remaining public JSON payload.
+const blockedPublicKeys = /^(?:source|sources|source_id|source_ids|source_url|source_name|source_refs|reference_sources|research_references|source_register|source_policy|references|bibliography|citation|citations|provenance|rights_status|rights|license|witness_id|witnesses|shelfmark|locator|attestation|evidence|manuscript_register|record_id|editorial_status|editorial_principles|next_editorial_tasks|research_status|editorial_method_updates|publication_year|publisher|translator|edition|doi|isbn)$/iu;
+const blockedFieldLabels = /^(?:source_url|source_id|source_ids|rights_status|shelfmark|witness_id|provenance|citation|bibliography|references|edition|translator|publisher|publication_year)$/iu;
+const scrubPublicText = value => String(value)
+  .replace(/https?:\\/\\/\\S+/giu, '')
+  .replace(/\\bDOI\\s*[:：]?\\s*10\\.\\d{4,9}\\/\\S+/giu, '')
+  .replace(/\\bISBN\\b[\\s:#-]*[0-9Xx-]{10,17}/giu, '')
+  .replace(/\\b(?:SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+|AC\\.\\d+|VHt\\.\\d+|Paris\\.SA\\.PD\\.\\d+|R\\.\\d+)\\b/giu, '')
+  .replace(/(?:Tài liệu tham khảo|Nguồn tham khảo|Tài liệu định hướng|References|Bibliography|Footnotes?)/giu, '')
+  .trim();
+const sanitizePublicValue = value => {
+  if (Array.isArray(value)) return value
+    .filter(item => !(typeof item === 'string' && blockedFieldLabels.test(item.trim())))
+    .map(sanitizePublicValue);
+  if (value && typeof value === 'object') {
+    const clean = {};
+    for (const [key, child] of Object.entries(value)) {
+      if (blockedPublicKeys.test(key)) continue;
+      if (key === 'data_sources' && Array.isArray(child)) {
+        clean[key] = child.filter(path => !/source-register|schemas\\//iu.test(String(path)));
+      } else {
+        clean[key] = sanitizePublicValue(child);
+      }
+    }
+    return clean;
+  }
+  if (typeof value === 'string') return scrubPublicText(value);
+  return value;
+};
+const previewDataDir = resolve(out, 'preview-site/data');
+for (const entry of await readdir(previewDataDir, { withFileTypes: true })) {
+  if (!entry.isFile() || !entry.name.endsWith('.json') || entry.name === 'source-register.json') continue;
+  const path = resolve(previewDataDir, entry.name);
+  const parsed = JSON.parse(await readFile(path, 'utf8'));
+  await writeFile(path, JSON.stringify(sanitizePublicValue(parsed), null, 2) + '\n', 'utf8');
+}
+
 
 
 // Only the data files actually consumed by the original app are copied.
@@ -290,23 +371,7 @@ await writeFile(publicNoticePath, publicNotice, 'utf8');
 // Publish the approved author metadata alongside the public editorial content.
 await copyFile('config/author-metadata.json', 'metadata/author-metadata.json');
 
-// The apps expect a source-register endpoint. Publish an explicit empty stub,
-// not the internal source register or its rights/provenance ledger.
-const publicSourceStub = JSON.stringify({
-  schema_version: '1.0.0',
-  sources: [],
-  metadata_policy: 'Internal source registers and rights ledgers are not included in the public package.'
-}, null, 2) + '\n';
-for (const path of [
-  'data/catalog/source-register.json',
-  'preview-site/data/source-register.json'
-]) {
-  const target = resolve(out, path);
-  await mkdir(dirname(target), { recursive: true });
-  await writeFile(target, publicSourceStub, 'utf8');
-}
-
-// Filter the app precache only after every approved public data file and compatibility stub exists.
+// Filter the app precache after the public allowlist has been written.
 const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
 let appSw = await readFile(appSwPath, 'utf8');
 const appFilesMatch = appSw.match(/const FILES=\[([\s\S]*?)\];/u);
@@ -365,7 +430,6 @@ const cache = urls.concat([
   '/data/catalog/knowledge-domains.json',
   '/data/catalog/phat-so-hoc-profile-modules-v2.json',
   '/data/questionnaires/intake-v1.json',
-  '/data/catalog/source-register.json',
   '/metadata/author-metadata.json',
   '/data/zhouyi/received-text-mit.json',
   '/data/zhouyi/NOTICE.md',
@@ -399,4 +463,4 @@ const sw = [
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
 
-console.log('PASS: original app, Hán-Nôm preview, approved samples, Xưởng Sớ, Kinh Dịch, pricing and research pages packaged; research-private and internal source registers excluded.');
+console.log('PASS: public package built with internal source workspaces excluded, placeholders in place, and source metadata stripped.');
