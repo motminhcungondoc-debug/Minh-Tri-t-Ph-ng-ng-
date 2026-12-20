@@ -33,7 +33,7 @@ footer{max-width:1100px;margin:auto;padding:0 20px 24px;color:var(--muted);font-
 <main id="app-main">
 <section class="screen" id="screen-psh" role="tabpanel" aria-labelledby="tab-psh">
 <div class="hero"><div class="eyebrow">BẮT ĐẦU TỪ VIỆC HIỂU MÌNH</div><h1>Phật Số Học<br><em>và Duyên Khởi Số Học</em></h1><p class="lead">Minh Triết Phương Đông kết nối việc tìm hiểu truyền thống Á Đông với câu hỏi của đời sống hôm nay. Các con số được dùng như chất liệu chiêm nghiệm và tự quan sát, không định đoạt con người, không thay thế bằng chứng khoa học hay quyết định của chính bạn.</p>
-<div class="actions"><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-001.html">Mẫu 01</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-002.html">Mẫu 02</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-003.html">Mẫu 03</a><a class="btn" href="/dat-dich-vu/">Trao đổi về bản luận giải</a></div></div>
+<div class="actions"><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-001.html">Mẫu 01</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-002.html">Mẫu 02</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-003.html">Mẫu 03</a><a class="btn" href="/dat-dich-vu/">Trao đổi về bản luận giải</a><button class="btn alt" id="mtp-install-app" type="button">📲 Cài đặt App</button></div><div id="mtp-install-help" class="pwa-help" hidden><b>Hướng dẫn cài đặt:</b><p><b>iPhone/iPad:</b> mở bằng Safari → Chia sẻ → Thêm vào Màn hình chính → Thêm.</p><p><b>Android:</b> mở menu Chrome/Edge → Cài đặt ứng dụng hoặc Thêm vào màn hình chính.</p><p id="mtp-install-status" aria-live="polite"></p></div></div>
 <div class="panel"><div class="eyebrow">BẢN ĐỌC KHỞI ĐIỂM · MIỄN PHÍ</div><h2>Khám phá cấu trúc ngày sinh</h2><p class="muted">Nhập ngày sinh để xem phép cộng chữ số cơ bản và tần suất các chữ số xuất hiện. Kết quả chỉ là phép tính minh họa, không suy ra tính cách hoặc dự báo tương lai.</p>
 <form id="birth-form" class="birth-form"><label for="birth-date">Ngày sinh dương lịch</label><div class="birth-controls"><input id="birth-date" type="date" required max="2026-12-17"><button class="btn" type="submit">Lập bản đọc khởi điểm</button></div></form>
 <div id="birth-result" class="result" aria-live="polite"></div><p class="note">Ngày sinh được xử lý ngay trên thiết bị trong phiên này; trang không gửi hoặc lưu ngày sinh lên máy chủ.</p></div>
@@ -76,5 +76,47 @@ tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>activateTab(tab.data
 const hash=location.hash.slice(1);if(tabs.some(tab=>tab.dataset.tab===hash))activateTab(hash);
 document.getElementById('birth-form').addEventListener('submit',event=>{event.preventDefault();const value=document.getElementById('birth-date').value;const result=document.getElementById('birth-result');if(!value)return;const digits=value.replace(/\D/g,'').split('').map(Number);const sum=digits.reduce((a,b)=>a+b,0);let reduced=sum;while(reduced>9)reduced=String(reduced).split('').reduce((a,b)=>a+Number(b),0);const counts=Array.from({length:9},(_,i)=>digits.filter(n=>n===i+1).length);result.innerHTML='<strong>Phép tính ngày sinh cơ bản</strong><p>Chuỗi chữ số: '+digits.join(' + ')+' = '+sum+' → '+reduced+'.</p><p>Bản đồ tần suất chữ số (không tính số 0):</p><div class="number-row">'+counts.map((count,i)=>'<span class="number-chip">'+(i+1)+'<small>'+count+' lần</small></span>').join('')+'</div><p class="note">Đây chỉ là phép tính số học theo chữ số ngày sinh, chưa phải bản luận giải cá nhân hoàn chỉnh. Hãy đọc phần phương pháp và giới hạn trong bản mẫu.</p>'});
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+
+let mtpDeferredInstallPrompt = null;
+const mtpInstallButton = document.getElementById("mtp-install-app");
+const mtpInstallHelp = document.getElementById("mtp-install-help");
+const mtpInstallStatus = document.getElementById("mtp-install-status");
+const mtpIsIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const mtpIsStandalone = window.matchMedia("(display-mode: standalone)").matches ||
+  window.navigator.standalone === true;
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  mtpDeferredInstallPrompt = event;
+});
+window.addEventListener("appinstalled", () => {
+  mtpDeferredInstallPrompt = null;
+  if (mtpInstallStatus) mtpInstallStatus.textContent = "Ứng dụng đã được cài đặt.";
+  if (mtpInstallHelp) mtpInstallHelp.hidden = true;
+});
+if (mtpInstallButton) mtpInstallButton.addEventListener("click", async () => {
+  if (mtpInstallHelp) mtpInstallHelp.hidden = false;
+  if (mtpIsStandalone) {
+    if (mtpInstallStatus) mtpInstallStatus.textContent = "Ứng dụng đang chạy ở chế độ đã cài đặt.";
+    return;
+  }
+  if (mtpIsIOS) {
+    if (mtpInstallStatus) mtpInstallStatus.textContent = "Trên iPhone/iPad, hãy dùng Safari và làm theo hướng dẫn.";
+    return;
+  }
+  if (mtpDeferredInstallPrompt) {
+    const promptEvent = mtpDeferredInstallPrompt;
+    mtpDeferredInstallPrompt = null;
+    await promptEvent.prompt();
+    const choice = await promptEvent.userChoice;
+    if (mtpInstallStatus) mtpInstallStatus.textContent =
+      choice && choice.outcome === "accepted" ? "Đã chấp nhận cài đặt. Hoàn tất theo thông báo của trình duyệt." :
+      "Bạn chưa cài đặt ứng dụng. Có thể thử lại từ menu trình duyệt.";
+    return;
+  }
+  if (mtpInstallStatus) mtpInstallStatus.textContent =
+    "Nếu trình duyệt chưa hiện nút cài đặt, mở menu Chrome/Edge và chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính.";
+});
+
 </script>
 </body></html>
