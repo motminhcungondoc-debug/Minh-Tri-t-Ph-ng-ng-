@@ -40,7 +40,7 @@ const forbiddenTerms = [
 const allowedExternal = [
   /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
-  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
+  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,\n  /^http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,\n  /^http:\/\/www\.w3\.org\/2000\/svg$/i,
   /^https:\/\/schema\.org$/i
 ];
 for (const file of files) {
