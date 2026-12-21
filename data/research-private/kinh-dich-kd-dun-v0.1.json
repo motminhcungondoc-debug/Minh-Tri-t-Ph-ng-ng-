@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Độn 遯",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DUN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯",
+      "classical_text": "遯：亨，小利貞。",
+      "content": "Quẻ Độn nói về rút lui đúng thời điểm để bảo toàn điều chính đáng. Rút lui trong văn bản không đồng nghĩa hèn nhát; đó có thể là lựa chọn chiến lược khi tiếp tục đối đầu chỉ làm tăng tổn hại. Bản diễn giải dự án nhấn mạnh ranh giới, an toàn và giữ khả năng quay lại khi điều kiện thay đổi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯 — Sơ Lục 初六",
+      "classical_text": "初六：遯尾，厲，勿用有攸往。",
+      "content": "Hào đầu mô tả người rút lui chậm, còn vướng ở phía sau nên gặp nguy. Cách đọc hiện đại nhấn mạnh không trì hoãn việc rời khỏi tình huống nguy hiểm; cần chuẩn bị đường lui an toàn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯 — Lục Nhị 六二",
+      "classical_text": "六二：執之用黃牛之革，莫之勝說。",
+      "content": "Hào hai dùng hình ảnh dây da bò vàng buộc chặt, khó tháo. Cách đọc dự án nhấn mạnh cam kết vững chắc với điều cốt lõi, nhưng không được dùng để biện minh cho sự ràng buộc hoặc kiểm soát con người.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯 — Cửu Tam 九三",
+      "classical_text": "九三：係遯，有疾厲，畜臣妾吉。",
+      "content": "Hào ba mô tả việc rút lui nhưng vẫn bị ràng buộc và có nguy cơ. Câu cuối dùng trật tự chủ-tớ trong xã hội cổ; cần chú giải lịch sử, không áp dụng quan hệ sở hữu con người hiện đại. Cách đọc an toàn nhấn mạnh tháo gỡ các ràng buộc cản trở rút lui.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯 — Cửu Tứ 九四",
+      "classical_text": "九四：好遯，君子吉，小人否。",
+      "content": "Hào bốn nói đến rút lui thuận lợi theo cách đọc truyền thống. Không dùng nhãn quân tử/tiểu nhân để đánh giá khách hàng; cách đọc hiện đại nhấn mạnh rời đi trong hòa khí và giữ phẩm giá.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯 — Cửu Ngũ 九五",
+      "classical_text": "九五：嘉遯，貞吉。",
+      "content": "Hào năm mô tả sự rút lui đáng khen và giữ chính đáng. Cách đọc dự án nhấn mạnh biết dừng đúng lúc mà không phá hoại quan hệ hoặc nguyên tắc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Độn 遯 — Thượng Cửu 上九",
+      "classical_text": "上九：肥遯，无不利。",
+      "content": "Hào cuối nói đến sự rút lui nhẹ nhàng, không bị vướng bận. Cách đọc hiện đại nhấn mạnh tự do nội tâm sau khi đã quyết định; không phải lời khuyên bỏ mặc trách nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-40"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
