@@ -510,10 +510,11 @@ const digitizeStatus=document.getElementById('digitizeStatus');
 if(digitizeForm){
  digitizeForm.addEventListener('submit',event=>{
   event.preventDefault();
+  if(digitizeStatus)digitizeStatus.textContent='';
   if(!digitizeForm.reportValidity())return;
   const values=Object.fromEntries(digitizeFields.map(id=>[id.replace(/^digitize/, '').replace(/^./,c=>c.toLowerCase()),document.getElementById(id)?.value?.trim()||'']));
-  const pinyin=values.pinyin||'';
-  if(values.script==='nom'&&pinyin){
+  const script=values.script;const pinyin=values.pinyin||'';
+  if(script==='nom'&&pinyin){
    digitizeStatus.textContent='Lưu ý: Pinyin Quan thoại không phải âm đọc Hán-Nôm; hãy giữ riêng trường âm Hán-Việt và không dùng Pinyin thay thế.';
   }
   const record={id:'MT-HN-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),created_at:new Date().toISOString(),...values};
