@@ -7,6 +7,7 @@ on:
       - release/public-review-2026-12-11-v2
     paths:
       - 'public-site/approved-home.html'
+      - 'public-site/phong-thuy/**'
       - 'public-site/concierge/**'
       - 'public-site/xuong-so/**'
       - 'tools/minh-triet-all-in-one-offline.html'
@@ -25,6 +26,7 @@ on:
   pull_request:
     paths:
       - 'public-site/approved-home.html'
+      - 'public-site/phong-thuy/**'
       - 'public-site/concierge/**'
       - 'public-site/xuong-so/**'
       - 'tools/minh-triet-all-in-one-offline.html'
