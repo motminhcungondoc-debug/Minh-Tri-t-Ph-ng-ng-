@@ -21,6 +21,7 @@ const expected = [
   'index.html',
   'manifest.webmanifest',
   'minh-triet-phuong-dong/index.html',
+  'phong-thuy/index.html',
   'robots.txt',
   'sitemap.xml',
   'sw.js',
@@ -59,8 +60,19 @@ for (const id of ['001','002','003']) {
 }
 assert.match(home, /phat-so-hoc-002\.html/u);
 assert.match(home, /phat-so-hoc-003\.html/u);
+const phongThuy = await readFile(resolve(root, 'phong-thuy/index.html'), 'utf8');
+assert.match(phongThuy, /Hồ sơ gia chủ/u);
+assert.match(phongThuy, /Không gian Thầy/u);
+assert.match(phongThuy, /Học viện/u);
+assert.match(phongThuy, /localStorage/u);
+assert.match(phongThuy, /Bát Trạch/u);
+assert.match(phongThuy, /Huyền Không/u);
+assert.match(phongThuy, /In \/ Lưu PDF/u);
+assert.doesNotMatch(phongThuy, /zalo\.me|checkout|payment intent/iu);
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+assert.ok(sitemap.includes('/phong-thuy/'), 'Missing Phong Thuy app from sitemap.');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
+assert.ok(sw.includes('/phong-thuy/'), 'Missing Phong Thuy app from service worker cache.');
 for (const id of ['001','002','003']) {
   const path = '/ban-doc-mau/phat-so-hoc-' + id + '.html';
   assert.ok(sitemap.includes(path), 'Missing sample from sitemap: ' + path);
