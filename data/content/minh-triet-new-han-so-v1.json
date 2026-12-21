@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "library_id": "MT-NEW-HAN-SO-LIBRARY-001",
+  "title": "Minh Triết tân biên — Hán văn",
+  "language": "Classical Chinese / Traditional Han characters",
+  "status": "internal_editorial_corpus_not_approved_for_ritual_use",
+  "editorial_identity": {
+    "principles": [
+      "敬本",
+      "明理",
+      "行善"
+    ],
+    "style": "Trang nghiêm, tiết chế, đề cao trách nhiệm và thực hành; không hứa hẹn kết quả siêu hình."
+  },
+  "policy": {
+    "quoc_ngu_sow_text": "forbidden",
+    "historical_claim": "forbidden",
+    "canonical_ritual_claim": "forbidden",
+    "machine_translation_of_quoc_ngu_as_source": "forbidden",
+    "public_release": "blocked_until_expert_review_and_founder_approval"
+  },
+  "print_gate": {
+    "required_fields": [
+      "text_han",
+      "language_reviewer",
+      "ritual_reviewer",
+      "rights_status",
+      "founder_approval"
+    ],
+    "required_status": "founder_approved",
+    "reject_latin_and_quoc_ngu": true
+  },
+  "records": [
+    {
+      "id": "MT-SO-NEW-001",
+      "title_han": "安居祈安疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — an cư, cầu an",
+      "category": "an_cu_gia_dinh",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "安居在德，和親為本；敬本、明理、行善。",
+      "fields": [
+        "drafter",
+        "household",
+        "residence",
+        "date",
+        "place"
+      ],
+      "text_han": "伏以天地有序，四時有常；人居其間，貴在敬天愛物、和親睦鄰。今有立疏人【立疏人】，居於【居處】，值【年月日】，於【行禮處所】，因念家門和順、長幼康寧，謹陳所願。伏願所居清寧，家人相敬；老者得養，幼者得教；病者得醫，困者得助；凡所行事，明辨是非，遠離妄信、貪競與傷害。更願一家敬本明理，以誠立身，以善待人，以勤修業，以儉持家。所祈非求無勞之福，實願因正行而得安穩；所願非免一切艱難，惟願遇事有智、有勇、有助。謹具此疏，敬申微願。",
+      "internal_translation_vi": "Văn bản mới nhấn mạnh an cư không chỉ là cầu mong bình an mà còn là xây dựng nếp nhà hòa kính, chăm sóc người già, giáo dưỡng trẻ nhỏ, hỗ trợ người bệnh tiếp cận y tế và giúp người khó khăn. Không hứa hẹn phúc lộc hay kết quả siêu hình.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-002",
+      "title_han": "追思先人疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — truy niệm tiên nhân",
+      "category": "tuong_niem_gia_tien",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản tưởng niệm, không đại diện nghi thức tang lễ hay khoa siêu độ của Phật giáo",
+      "thesis": "木有本，水有源；慎終追遠，貴在承德。",
+      "fields": [
+        "drafter",
+        "household",
+        "ancestor_name",
+        "date",
+        "place"
+      ],
+      "text_han": "伏以木有本，水有源；人有祖德，家有承傳。今有立疏人【立疏人】等，於【年月日】在【行禮處所】，追思先人【先人名諱】，謹陳追遠之誠。凡先人勤勞持家、教養後昆之恩，所知者敬存其實；未詳者不敢妄增。伏願存者敦親睦族，善待長幼，承先人之善而改己之過；以正業奉家，以誠信待人，以公益報恩。若有遺憾，當以行善修德自勉，不以空言代實行。謹具此疏，敬申追思之意。",
+      "internal_translation_vi": "Văn bản tưởng niệm đặt trọng tâm vào ký ức có căn cứ, không thêm thắt tiểu sử hoặc công đức chưa biết. Người còn sống thể hiện lòng nhớ ơn bằng chăm sóc gia đình, sửa mình và làm việc thiện.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-003",
+      "title_han": "謝恩報德疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — tạ ân, báo đức",
+      "category": "ta_an_bao_duc",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; văn bản tri ân, không tự nhận là nghi lễ truyền thống",
+      "thesis": "受恩當記，知德當報；恩不徒言，貴在踐行。",
+      "fields": [
+        "drafter",
+        "gratitude_subject",
+        "gratitude_reason",
+        "date",
+        "place"
+      ],
+      "text_han": "伏以受恩當記，知德當報；恩不徒言，貴在踐行。今有立疏人【立疏人】，因念【受恩對象】於【受恩事由】之中，曾以誠意、勞力或善行相助，於【年月日】在【行禮處所】，謹陳感念之心。所受之恩，當明其實，不妄增飾；所承之助，當記其源，不忘本始。伏願立疏人常存感謝，量力回報；於親友則以信相待，於師長則以敬相承，於社會則以善相助。若力有未逮，先守本分，不以虛言代行。謹具此疏，敬申謝意，並立報德之願。",
+      "internal_translation_vi": "Văn bản tri ân yêu cầu ghi đúng người, việc và sự giúp đỡ đã nhận; báo đáp trong khả năng thực tế, không phóng đại công trạng hoặc hứa điều vượt quá khả năng.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-004",
+      "title_han": "歲首立願疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — đầu năm lập nguyện",
+      "category": "dau_nam_le_tiet",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản tự tỉnh và lập nguyện đầu năm, không phải khoa nghi giao thừa truyền thống",
+      "thesis": "歲序更新，立願自新；以明理定志，以實行成德。",
+      "fields": [
+        "drafter",
+        "household",
+        "year",
+        "date",
+        "place",
+        "annual_commitment"
+      ],
+      "text_han": "伏以歲序更新，四時肇始；往者可鑒，來者可修。今有立疏人【立疏人】，偕【家戶】於【年月日】在【行禮處所】，回顧既往，省察得失，謹立新歲之願。伏願所立之志，合於正理；所定之事，量力而行；對親友以誠，對職事以責，對財物以節，對眾人以善。凡所未能，不以妄言自飾；凡所已過，知改而不復。今歲所願【年度立願】，當分期踐履，逐事檢省。敬本、明理、行善，願為一年之綱。謹具此疏，以誌自新。",
+      "internal_translation_vi": "Văn bản đầu năm không cầu thành công vô điều kiện; yêu cầu lập mục tiêu vừa sức, chia kỳ thực hiện, kiểm tra tiến độ, nhận lỗi và sửa đổi.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-005",
+      "title_han": "開業立信疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — khai nghiệp, lập tín",
+      "category": "khai_truong_nghe_nghiep",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại; lời trình bạch khai nghiệp phi tông phái, không thay thế nghi thức địa phương",
+      "thesis": "業由勤立，信以久成；利當取正，財當取義。",
+      "fields": [
+        "drafter",
+        "enterprise_name",
+        "business_place",
+        "date",
+        "business_commitment"
+      ],
+      "text_han": "伏以業由勤立，信以久成；利當取正，財當取義。今有立疏人【立疏人】，於【年月日】在【營業處所】，為【事業名稱】啟業之始，謹陳所志。伏願經營有度，交易以誠；所售之物，明其品質；所行之事，守其法度；待人以信，不欺不詐；用財有節，不貪不奪。遇競爭而不失正道，逢困難而能檢討改進；所得之利，先盡責任，再圖發展，並以所能回饋社會。此願不求暴利，不許必成；惟願勤勞有序，決策有據，眾人各安其職。謹具此疏，敬申開業立信之願。",
+      "internal_translation_vi": "Văn bản khai nghiệp nhấn mạnh chất lượng, minh bạch, tuân thủ pháp luật, cạnh tranh chính đáng, trách nhiệm với người lao động và xã hội; không cầu lợi bất chính hay hứa chắc thành công.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-006",
+      "title_han": "入宅告遷疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — nhập trạch, cáo thiên cư",
+      "category": "nhap_trach_an_cu",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại; lời cáo thiên cư phi tông phái, không thay thế nghi thức nhập trạch của địa phương",
+      "thesis": "安居在德，立業在勤；新居為所，和敬為本。",
+      "fields": [
+        "drafter",
+        "household",
+        "old_residence",
+        "new_residence",
+        "date",
+        "place"
+      ],
+      "text_han": "伏以居有其所，家有其責；遷居之際，當念安定之難，尤重和敬之本。今有立疏人【立疏人】暨【家戶】，於【年月日】由【舊居】遷入【新居】，在【行禮處所】謹陳告遷之意。伏願新居清潔安全，出入有序；家人相敬，鄰里相和；用火用電，常守規範；財物收納，務求妥善；長幼起居，各得其宜。居此新所，當勤修本業，愛惜物力，尊重鄰里，不擾他人。若有未備，循序整理；若有不便，依法改善。謹具此疏，敬告遷居，並立安居守善之願。",
+      "internal_translation_vi": "Văn bản nhập trạch coi trọng an toàn nhà ở, điện nước, phòng cháy, nếp sống hòa thuận và tôn trọng hàng xóm; không thay thế quy tắc nghi lễ riêng của địa phương.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-007",
+      "title_han": "掃墓追遠疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — tảo mộ, truy viễn",
+      "category": "ta_mo_tuong_niem",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản tưởng niệm tại mộ phần, không đại diện khoa tang chế hay chẩn tế",
+      "thesis": "慎終追遠，思源敦本；敬親之道，貴在存者盡心。",
+      "fields": [
+        "drafter",
+        "household",
+        "ancestor_name",
+        "grave_location",
+        "date",
+        "place"
+      ],
+      "text_han": "伏以慎終追遠，思源敦本；先人雖遠，恩德常存。今有立疏人【立疏人】暨【家戶】，於【年月日】至【墓所】，追念先人【先人名諱】，謹陳敬思之意。凡祭掃之事，務求潔淨、安寧與合宜；不焚危物，不棄雜物，不妨行人，不損山林。伏願後昆敦親睦族，互相扶持；記先人勤儉誠信之德，去自身怠惰失信之過。墓園修護，依法而行；追思之情，化為日常孝敬與公益善行。謹具此疏，敬申追遠之意。",
+      "internal_translation_vi": "Văn bản tảo mộ kết hợp tưởng niệm với vệ sinh, an toàn, phòng cháy, bảo vệ môi trường và tuân thủ quy định nghĩa trang; không đưa lời khẳng định siêu hình.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    },
+    {
+      "id": "MT-SO-NEW-008",
+      "title_han": "勤學修業疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — cần học, tu nghiệp",
+      "category": "hoc_tap_nghe_nghiep",
+      "record_type": "minh_triet_new_han_composition",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản lập chí học tập và nghề nghiệp, phi tông phái",
+      "thesis": "學以明理，業以濟世；知行相資，日進有功。",
+      "fields": [
+        "drafter",
+        "learning_goal",
+        "study_place",
+        "date",
+        "practice_commitment"
+      ],
+      "text_han": "伏以學以明理，業以濟世；知行相資，日進有功。今有立疏人【立疏人】，因志於【學業所願】，於【年月日】在【行禮處所】，謹陳修學之願。伏願求知有恆，讀書有法；遇疑則考，遇異則辨；不以傳聞為定論，不以一得而自滿。於師友知所敬，於同學知所助，於所學知所用；既明其理，復驗於事；既得其能，願以正道服務眾人。所立之志，當列為課程；所定之期，當按時檢核；遇挫不妄棄，遇成不自矜。謹具此疏，以誌勤學修業之願。",
+      "internal_translation_vi": "Văn bản học tập đề cao phương pháp, kiểm chứng, phân biệt tin đồn với kết luận, hợp tác, ứng dụng kiến thức và đánh giá tiến độ; không hứa đỗ đạt hay thành công.",
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "review_status": "ai_authored_pending_language_and_ritual_review"
+    }
+  ],
+  "rights_status": "project_original_pending_rights_and_editorial_review",
+  "global_review_status": "AI_first_composition_pending_Han_text_and_ritual_specialist_review",
+  "han_viet_reading_status": "awaiting_han_nom_specialist_for_all_records",
+  "public_allowed": false,
+  "notes": "Các văn bản là sáng tác mới bằng Hán văn của dự án, không phải bản cổ, không phải nghi quỹ được truyền thừa, không được dùng hành lễ trước khi được chuyên gia ngôn ngữ và nghi lễ phù hợp thẩm định."
+}
