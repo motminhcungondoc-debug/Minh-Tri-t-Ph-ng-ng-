@@ -1,0 +1,155 @@
+{
+  "module_id": "NHAN_TUONG",
+  "module_name": "Nhân tướng học",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "NT-001",
+      "module_id": "NHAN_TUONG",
+      "title": "Nhân tướng là đối tượng nghiên cứu lịch sử",
+      "content": "Các truyền thống nhân tướng học từng sử dụng đặc điểm khuôn mặt và cơ thể để diễn giải phẩm chất hoặc vận mệnh. Nghiên cứu hiện đại có thể khảo sát lịch sử, văn bản và tác động xã hội của các quan niệm này mà không xác nhận chúng là đúng.",
+      "key_points": [
+        "Tách lịch sử khỏi hiệu lực dự báo",
+        "Ghi rõ bối cảnh văn hóa"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-002",
+      "module_id": "NHAN_TUONG",
+      "title": "Không suy tính cách từ gương mặt",
+      "content": "Không được kết luận một người trung thực, nguy hiểm, thông minh, lười biếng hoặc có đạo đức thấp chỉ từ hình dạng mặt. Các suy luận như vậy có nguy cơ tạo định kiến và phân biệt đối xử.",
+      "key_points": [
+        "Cấm gán tính cách cố định",
+        "Không dùng trong tuyển dụng/đánh giá"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-003",
+      "module_id": "NHAN_TUONG",
+      "title": "Không chẩn đoán sức khỏe",
+      "content": "Đặc điểm khuôn mặt không được dùng trong ứng dụng này để chẩn đoán bệnh, dự đoán tuổi thọ hoặc thay thế khám lâm sàng. Nếu nội dung liên quan dấu hiệu bệnh lý, phải dùng nguồn y khoa và quy trình chuyên môn riêng.",
+      "key_points": [
+        "Không chẩn đoán qua ảnh",
+        "Không thay thế bác sĩ"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-004",
+      "module_id": "NHAN_TUONG",
+      "title": "Thiên lệch và hiệu ứng hào quang",
+      "content": "Người quan sát có thể gán phẩm chất tích cực hoặc tiêu cực dựa trên ngoại hình, dẫn đến thiên lệch xác nhận và hiệu ứng hào quang. Nội dung giáo dục cần chỉ ra cơ chế này thay vì củng cố nó.",
+      "key_points": [
+        "Nhận diện bias",
+        "Không củng cố định kiến ngoại hình"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-005",
+      "module_id": "NHAN_TUONG",
+      "title": "Ảnh chân dung là dữ liệu cá nhân",
+      "content": "Ảnh khuôn mặt có thể nhận dạng một cá nhân. Thu thập phải có đồng thuận, mục đích giới hạn, chính sách lưu trữ và xóa; không tái sử dụng ảnh cho mô hình hoặc mục đích quảng cáo khi chưa được phép.",
+      "key_points": [
+        "Xin phép trước khi xử lý",
+        "Không lưu mặc định"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-006",
+      "module_id": "NHAN_TUONG",
+      "title": "Phân biệt đo đạc và diễn giải",
+      "content": "Các phép đo hình thái có thể mô tả khoảng cách hoặc tỷ lệ trên ảnh, nhưng việc chuyển các số đo ấy thành kết luận đạo đức hay số phận là bước diễn giải khác, chưa được chứng minh. Giao diện phải tách hai lớp.",
+      "key_points": [
+        "Số đo không đồng nghĩa ý nghĩa",
+        "Nêu rõ giới hạn đo ảnh"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-007",
+      "module_id": "NHAN_TUONG",
+      "title": "Ngôn ngữ trung tính",
+      "content": "Nếu nghiên cứu một nhận định cổ, hãy ghi “văn bản/trường phái này cho rằng…” thay vì “người có đặc điểm này là…”. Cách viết trung tính giúp bảo tồn tư liệu mà không biến định kiến lịch sử thành lời khẳng định hiện đại.",
+      "key_points": [
+        "Quy thuộc lời nhận định cho nguồn",
+        "Không nói như sự thật phổ quát"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "NT-008",
+      "module_id": "NHAN_TUONG",
+      "title": "Trạng thái module",
+      "content": "Nhân tướng học hiện chỉ được phép là module nghiên cứu văn hóa và lịch sử. Chưa có corpus nguồn, quy tắc được thẩm định hoặc bằng chứng đủ để phát hành công cụ luận đoán cá nhân.",
+      "key_points": [
+        "Hold phần luận đoán",
+        "Không bật bán báo cáo"
+      ],
+      "internal_provenance": [
+        "SRC-NT-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
