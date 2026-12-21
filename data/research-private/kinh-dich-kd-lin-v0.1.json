@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Lâm 臨",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-LIN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨",
+      "classical_text": "臨：元亨。利貞。至于八月有凶。",
+      "content": "Quẻ Lâm nói về sự đến gần, tiếp cận và trách nhiệm của người ở vị trí cao đối với người bên dưới. Quái từ có cảnh báo về chu kỳ thịnh suy; mốc tháng tám thuộc cấu trúc lịch tượng truyền thống, không phải dự báo tai họa cá nhân. Bản diễn giải dự án nhấn mạnh lãnh đạo có trách nhiệm và cảnh giác khi thuận lợi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LIN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨 — Sơ Cửu 初九",
+      "classical_text": "初九：咸臨，貞吉。",
+      "content": "Hào đầu mô tả sự tiếp cận có tính tương hỗ. Cách đọc hiện đại nhấn mạnh bước đầu hợp tác cần giữ chính trực và lắng nghe cả hai phía.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LIN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨 — Cửu Nhị 九二",
+      "classical_text": "九二：咸臨，吉无不利。",
+      "content": "Hào hai tiếp tục hình ảnh tiếp cận và phối hợp, với lời đánh giá thuận lợi trong văn bản. Không diễn thành cam kết mọi việc đều có lợi; cần xem điều kiện và người chịu ảnh hưởng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LIN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨 — Lục Tam 六三",
+      "classical_text": "六三：甘臨，无攸利。既憂之，无咎。",
+      "content": "Hào ba cảnh báo sự tiếp cận quá dễ dãi hoặc chỉ dựa vào lời ngọt ngào. Khi nhận ra vấn đề và điều chỉnh, lỗi có thể được tránh; không dùng hào để gán người khác là giả dối.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LIN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨 — Lục Tứ 六四",
+      "classical_text": "六四：至臨，无咎。",
+      "content": "Hào bốn nói đến sự tiếp cận đúng mức và không có lỗi theo cấu trúc quẻ. Cách đọc dự án nhấn mạnh hiện diện thực chất, không chỉ nói lời quan tâm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LIN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨 — Lục Ngũ 六五",
+      "classical_text": "六五：知臨，大君之宜，吉。",
+      "content": "Hào năm nói đến sự tiếp cận bằng trí tuệ, phù hợp với trách nhiệm của người đứng đầu trong xã hội cổ. Cách đọc hiện đại nhấn mạnh lãnh đạo cần hiểu hoàn cảnh và trao quyền cho người có năng lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LIN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lâm 臨 — Thượng Lục 上六",
+      "classical_text": "上六：敦臨，吉无咎。",
+      "content": "Hào cuối nói đến sự tiếp cận chân thành và hậu hậu. Cách đọc dự án nhấn mạnh sự chăm sóc bền bỉ, không chỉ xuất hiện khi có lợi ích; không biến thành yêu cầu hy sinh vô hạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-25"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
