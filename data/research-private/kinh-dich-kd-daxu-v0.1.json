@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Đại Súc 大畜",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DAXU-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜",
+      "classical_text": "大畜：利貞。不家食吉，利涉大川。",
+      "content": "Quẻ Đại Súc nói về tích lũy lớn, nuôi dưỡng đức hạnh và khả năng kiềm giữ sức mạnh. Hình tượng chứa sức mạnh trong núi nhấn mạnh học hỏi và chuẩn bị trước khi hành động. Không diễn thành lời khuyên tích trữ tài sản vô hạn; trọng tâm là dùng nguồn lực có trách nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAXU-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜 — Sơ Cửu 初九",
+      "classical_text": "初九：有厲，利已。",
+      "content": "Hào đầu cảnh báo nguy cơ khi tiến quá sớm và khuyên dừng lại đúng lúc. Cách đọc hiện đại nhấn mạnh nhận biết giới hạn và không coi mọi cơ hội là phải nắm lấy.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAXU-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜 — Cửu Nhị 九二",
+      "classical_text": "九二：輿說輹。",
+      "content": "Hào hai mô tả xe tháo rời bộ phận nối trục, không thể tiếp tục đi. Cách đọc dự án nhấn mạnh chủ động tự kiềm chế và sửa phương tiện trước khi đi tiếp; không phải thất bại vĩnh viễn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAXU-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜 — Cửu Tam 九三",
+      "classical_text": "九三：良馬逐，利艱貞。日閑輿衛，利有攸往。",
+      "content": "Hào ba mô tả ngựa tốt tiến lên, nhưng vẫn cần luyện tập và chuẩn bị phương tiện bảo vệ hằng ngày. Cách đọc hiện đại nhấn mạnh năng lực cần được rèn luyện liên tục trước khi nhận việc lớn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAXU-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜 — Lục Tứ 六四",
+      "classical_text": "六四：童牛之牿，元吉。",
+      "content": "Hào bốn dùng hình ảnh đặt thanh gỗ ngăn sừng cho bò non trước khi nó gây hại. Cách đọc hiện đại nhấn mạnh phòng ngừa sớm và thiết kế điều kiện an toàn, thay vì chỉ trừng phạt sau khi sự cố xảy ra.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAXU-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜 — Lục Ngũ 六五",
+      "classical_text": "六五：豶豕之牙，吉。",
+      "content": "Hào năm dùng hình ảnh làm giảm khả năng gây hại của nanh lợn đực. Cách đọc hiện đại nhấn mạnh xử lý nguyên nhân và điều chỉnh hệ thống, không chỉ đối đầu trực diện với biểu hiện bên ngoài.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAXU-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Súc 大畜 — Thượng Cửu 上九",
+      "classical_text": "上九：何天之衢，亨。",
+      "content": "Hào cuối mô tả con đường trời rộng mở sau quá trình tích lũy và kiềm giữ. Cách đọc dự án nhấn mạnh năng lực được chuẩn bị kỹ có thể tạo điều kiện hành động; không phải lời hứa chắc chắn thành công.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-33"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
