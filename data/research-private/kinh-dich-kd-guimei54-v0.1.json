@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Quy Muội 歸妹",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-GUIMEI54-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹",
+      "classical_text": "歸妹：征凶，无攸利。",
+      "content": "Quẻ Quy Muội phản ánh hôn nhân và thứ bậc gia đình trong xã hội cổ, đặc biệt vị trí của người em gái đi theo chị trong hôn phối. Đây là tư liệu lịch sử có cấu trúc gia trưởng; không dùng làm lời khuyên kết hôn, phán xét phụ nữ hoặc quy tắc quan hệ hiện đại. Bản diễn giải dự án nhấn mạnh sự đồng thuận, quyền bình đẳng và trách nhiệm rõ ràng trong mọi quan hệ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUIMEI54-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹 — Sơ Cửu 初九",
+      "classical_text": "初九：歸妹以娣，跛能履，征吉。",
+      "content": "Hào đầu mô tả người em gái đi theo trong trật tự hôn phối cổ và hình ảnh người đi khập khiễng vẫn bước được. Cần chú giải thứ bậc hôn nhân lịch sử; không áp dụng mô hình thiếp/thứ thất vào chuẩn mực hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUIMEI54-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹 — Cửu Nhị 九二",
+      "classical_text": "九二：眇能視，利幽人之貞。",
+      "content": "Hào hai dùng hình ảnh người nhìn bằng một mắt và người sống kín đáo. Không dùng để đánh giá người khuyết tật; cách đọc hiện đại nhấn mạnh giữ nguyên tắc dù hoàn cảnh hạn chế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUIMEI54-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹 — Lục Tam 六三",
+      "classical_text": "六三：歸妹以須，反歸以娣。",
+      "content": "Hào ba nói đến một vị trí hôn phối thấp hơn trong xã hội cổ. Cần trình bày như tư liệu lịch sử, không phán xét giá trị của người phụ nữ hoặc dùng làm lời dự báo tình duyên.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUIMEI54-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹 — Cửu Tứ 九四",
+      "classical_text": "九四：歸妹愆期，遲歸有時。",
+      "content": "Hào bốn nói đến việc hôn phối bị trễ và chờ thời điểm thích hợp. Mốc thời gian không phải lời dự báo kết hôn; cách đọc hiện đại nhấn mạnh không bị ép buộc quyết định quan hệ khi chưa sẵn sàng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUIMEI54-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹 — Lục Ngũ 六五",
+      "classical_text": "六五：帝乙歸妹。其君之袂，不如其娣之袂良。月幾望，吉。",
+      "content": "Hào năm dùng câu chuyện hoàng gia và trang phục của các phụ nữ trong trật tự cổ. Không lấy thứ bậc hoặc vẻ ngoài làm tiêu chuẩn quan hệ hiện đại; cách đọc dự án nhấn mạnh sự khiêm nhường và giá trị không nằm ở phô trương.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUIMEI54-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quy Muội 歸妹 — Thượng Lục 上六",
+      "classical_text": "上六：女承筐无實，士刲羊无血，无攸利。",
+      "content": "Hào cuối mô tả nghi lễ hôn phối/tế lễ chỉ còn hình thức mà thiếu thực chất. Đây là hình ảnh văn hóa cổ, không phải hướng dẫn nghi lễ; cách đọc hiện đại nhấn mạnh cam kết rỗng không thể tạo nên quan hệ bền vững.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-61"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
