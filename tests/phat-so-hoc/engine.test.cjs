@@ -12,6 +12,7 @@ assert.equal(analysis.digits.length,8);
 assert.equal(analysis.zero_count,4);
 assert.equal(analysis.digit_sum,15);
 assert.equal(analysis.reduced_digit_sum,6);
+assert.deepEqual([analysis.S,analysis.R,analysis.D,analysis.M,analysis.Y],[15,6,2,2,2]);
 assert.equal(analysis.frequency.reduce((sum,item)=>sum+item.count,0),8);
 const grid=engine.buildLoShuGrid(analysis.frequency);
 assert.deepEqual(grid.map(item=>item.digit),[4,9,2,3,5,7,8,1,6]);
