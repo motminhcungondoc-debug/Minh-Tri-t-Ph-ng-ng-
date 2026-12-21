@@ -1,0 +1,44 @@
+{
+  "de_tai": "I Ching Hexagram 24 Fu Returning and Cycle Psychology: Cross-referencing Richard Wilhelm commentary James Legge translation and Thomas Cleary insights with Carl Jung theory of return and behavioral science on habit cycling and organizational reset, based on Han-Nom hexagram traditions",
+  "loai": "Nghiên cứu tổng hợp từ nhiều góc nhìn quốc tế",
+  "cau_hinh": {
+    "nguyen_tac": {
+      "tai_viet": "Trong Hán Nôm, Hexagram 24 được gọi là 'Đoái' (復). Từ 'Đoái' có nghĩa là quay trở lại, sửa sai, làm lại. Tên này xuất phát từ chữ Hán '復' (fù), chỉ sự quay ngược hoặc sửa chữa.",
+      "nguon_tham_kha": "Kinh Thánh Kinh (I Ching), các bản Hán Nôm như 'Đoái' hoặc 'Tuất' (có thể khác nhau theo vùng miền). Ngoài ra còn có thể gọi là 'Sự trở về' trong các dịch tiếng Việt hiện đại.",
+      "phi_en": "Tên tiếng Anh: 'Returning' hoặc 'Fu'. 'Fu' trong tiếng Hán nghĩa là 'hồi khắc' hoặc 'tái diễn'.",
+      "y_nghia_chung": "Thể hiện quy luật vòng tuần hoàn: sau một chu kỳ, cần quay trở lại để khắc phục, sửa sai và hướng tới sự cân bằng."
+    },
+    "dich_sy": {
+      "richard_wilhelm": {
+        "ban_bi": "Richard Wilhelm, trong 'The I Ching as a Way of Life' và 'Understanding the I Ching'",
+        "tro_ve": "Ông miêu tả Hexagram 24 là biểu tượng của sự trở về, của việc lùi lại để bắt đầu lại, và nhấn mạnh rằng việc nhận thức sai lầm và sửa đổi là chìa khóa để vượt qua khó khăn.",
+        "trich_chu": "Trích dẫn: 'The twenty-fourth hexagram, Returning, is a symbol of return, of going back to the beginning, of renewal.'"
+      },
+      "james_legge": {
+        "ban_bi": "James Legge, trong bản dịch tiếng Anh của 'The Sacred Books of the East'",
+        "tro_ve": "Legge trích dẫn chú giải kinh điển và giải thích rằng 'Returning' nghĩa là sau thời kỳ hưng thịnh có thể đến thời kỳ hỗn loạn, nhưng bằng cách trở về nguyên thủy có thể khắc phục.",
+        "trich_chu": "Trích dẫn: 'The twenty-fourth hexagram, Returning, signifies that after a period of order and prosperity, there may come a period of disorder and misfortune, and that this may be remedied by returning to the principles of the former time.'"
+      },
+      "thomas_cleary": {
+        "ban_bi": "Thomas Cleary, nhà nghiên cứu I Ching người Mỹ",
+        "tro_ve": "Cleary nhấn mạnh rằng Hexagram 24 thể hiện quy luật vòng tuần hoàn của tâm lý, là sự khôi phục sau cú sốc, và là cơ hội để thay đổi một cách có hệ thống.",
+        "trich_chu": "Không có trích dẫn cụ thể nhưng phân tích về tính biểu tượng."
+      }
+    },
+    "phan_tich": {
+      "carl_jung": {
+        "ban_bi": "Carl Jung, tâm lý học",
+        "tro_ve": "Jung coi Hexagram 24 là biểu tượng của sự trở lại của cái tôi, nhu cầu hồi sinh, và sự hòa hợp giữa các cực. Ông liên hệ với khái niệm 'returning' như sự chữa lành của tâm hồn.",
+        "phuong_dan": "Jung nhấn mạnh rằng I Ching là một biểu tượng tâm lý, và Hexagram 24 cho thấy cách thức vòng tuần hoàn của tâm hồn, phản ánh sự cần thiết phải chấp nhận quá khứ và hành động mới."
+      },
+      "han_ly_hieu_hieu_doi": {
+        "ban_bi": "Khoa học hành vi hiện đại",
+        "tro_ve": "Hành vi học cho thấy Hexagram 24 trùng khớp với việc nhận ra chu kỳ thói quen (cue-routine-reward) và việc reset tổ chức sau giai đoạn tăng trưởng mất kiểm soát.",
+        "phuong_dan": "Trong hành vi, 'returning' có thể được hiểu là việc duy trì hoặc thay đổi thói quen thông qua việc quay trở lại nguyên lý ban đầu, hoặc là việc tổ chức lại trạng thái tổ chức sau giai đoạn bùng nổ."
+      },
+      "ung_dung": {
+        "dien_han": "Ứng dụng thực tế: trong quản lý, đàn hồi phục sau thất bại, trong đời sống cá nhân, sửa sai và bắt đầu lại, với chiến lược khoa học thay vì dựa vào tín đồ."
+      }
+    }
+  }
+}
