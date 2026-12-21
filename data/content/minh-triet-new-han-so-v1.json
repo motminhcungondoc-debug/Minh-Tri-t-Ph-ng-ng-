@@ -41,7 +41,6 @@
       "thesis": "安居在德，和親為本；敬本、明理、行善。",
       "fields": [
         "drafter",
-        "household",
         "residence",
         "date",
         "place"
@@ -58,14 +57,6 @@
           "required": true,
           "max_length": 300,
           "internal_help_vi": "Tên người lập sớ"
-        },
-        {
-          "key": "household",
-          "han_label": "家戶",
-          "input_type": "text",
-          "required": true,
-          "max_length": 300,
-          "internal_help_vi": "Tên hộ/gia đình"
         },
         {
           "key": "residence",
@@ -104,7 +95,6 @@
       "thesis": "木有本，水有源；慎終追遠，貴在承德。",
       "fields": [
         "drafter",
-        "household",
         "ancestor_name",
         "date",
         "place"
@@ -121,14 +111,6 @@
           "required": true,
           "max_length": 300,
           "internal_help_vi": "Tên người lập sớ"
-        },
-        {
-          "key": "household",
-          "han_label": "家戶",
-          "input_type": "text",
-          "required": true,
-          "max_length": 300,
-          "internal_help_vi": "Tên hộ/gia đình"
         },
         {
           "key": "ancestor_name",
@@ -422,8 +404,7 @@
         "household",
         "ancestor_name",
         "grave_location",
-        "date",
-        "place"
+        "date"
       ],
       "text_han": "伏以慎終追遠，思源敦本；先人雖遠，恩德常存。今有立疏人【立疏人】暨【家戶】，於【年月日】至【墓所】，追念先人【先人名諱】，謹陳敬思之意。凡祭掃之事，務求潔淨、安寧與合宜；不焚危物，不棄雜物，不妨行人，不損山林。伏願後昆敦親睦族，互相扶持；記先人勤儉誠信之德，去自身怠惰失信之過。墓園修護，依法而行；追思之情，化為日常孝敬與公益善行。謹具此疏，敬申追遠之意。",
       "internal_translation_vi": "Văn bản tảo mộ kết hợp tưởng niệm với vệ sinh, an toàn, phòng cháy, bảo vệ môi trường và tuân thủ quy định nghĩa trang; không đưa lời khẳng định siêu hình.",
@@ -469,14 +450,6 @@
           "required": true,
           "max_length": 300,
           "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
-        },
-        {
-          "key": "place",
-          "han_label": "行禮處所",
-          "input_type": "text",
-          "required": true,
-          "max_length": 300,
-          "internal_help_vi": "Địa điểm thực hiện"
         }
       ],
       "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render."
@@ -496,7 +469,7 @@
         "date",
         "practice_commitment"
       ],
-      "text_han": "伏以學以明理，業以濟世；知行相資，日進有功。今有立疏人【立疏人】，因志於【學業所願】，於【年月日】在【行禮處所】，謹陳修學之願。伏願求知有恆，讀書有法；遇疑則考，遇異則辨；不以傳聞為定論，不以一得而自滿。於師友知所敬，於同學知所助，於所學知所用；既明其理，復驗於事；既得其能，願以正道服務眾人。所立之志，當列為課程；所定之期，當按時檢核；遇挫不妄棄，遇成不自矜。謹具此疏，以誌勤學修業之願。",
+      "text_han": "伏以學以明理，業以濟世；知行相資，日進有功。今有立疏人【立疏人】，因志於【學業所願】，於【年月日】在【求學處所】，謹陳修學之願。伏願求知有恆，讀書有法；遇疑則考，遇異則辨；不以傳聞為定論，不以一得而自滿。於師友知所敬，於同學知所助，於所學知所用；既明其理，復驗於事；既得其能，願以正道服務眾人。所立之志【修學之志】，當列為課程；所定之期，當按時檢核；遇挫不妄棄，遇成不自矜。謹具此疏，以誌勤學修業之願。",
       "internal_translation_vi": "Văn bản học tập đề cao phương pháp, kiểm chứng, phân biệt tin đồn với kết luận, hợp tác, ứng dụng kiến thức và đánh giá tiến độ; không hứa đỗ đạt hay thành công.",
       "han_viet_reading_status": "awaiting_han_nom_specialist",
       "review_status": "ai_authored_pending_language_and_ritual_review",
@@ -535,7 +508,7 @@
         },
         {
           "key": "practice_commitment",
-          "han_label": "practice_commitment",
+          "han_label": "修學之志",
           "input_type": "text",
           "required": true,
           "max_length": 300,
