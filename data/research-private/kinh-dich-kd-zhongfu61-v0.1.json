@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Trung Phu 中孚",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-ZHONGFU61-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚",
+      "classical_text": "中孚：豚魚吉。利涉大川。利貞。",
+      "content": "Quẻ Trung Phu nói về lòng tin chân thật phát xuất từ bên trong và lan đến cả những đối tượng nhỏ bé. Văn bản cũng nhắc đến việc xét xử và hoãn tử hình trong tượng truyện; đây là tư liệu đạo đức-pháp lý cổ, không thay thế luật hiện hành. Bản diễn giải dự án nhấn mạnh chân thành, công bằng và thận trọng khi phán xét.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHONGFU61-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚 — Sơ Cửu 初九",
+      "classical_text": "初九：虞吉。有它不燕。",
+      "content": "Hào đầu nói đến sự chuẩn bị thì thuận, nhưng có ý đồ khác sẽ khiến lòng không yên. Cách đọc hiện đại nhấn mạnh nhất quán giữa lời nói và mục đích; không tự suy diễn người dùng có bí mật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHONGFU61-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚 — Cửu Nhị 九二",
+      "classical_text": "九二：鳴鶴在陰，其子和之。我有好爵，吾與爾靡之。",
+      "content": "Hào hai dùng hình ảnh chim hạc kêu trong bóng râm và chim con đáp lại, cùng lời mời chia sẻ chén rượu. Cách đọc dự án nhấn mạnh ảnh hưởng chân thành có thể lan tỏa mà không cần phô trương.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHONGFU61-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚 — Lục Tam 六三",
+      "classical_text": "六三：得敵，或鼓或罷，或泣或歌。",
+      "content": "Hào ba mô tả trạng thái dao động giữa đánh trống và dừng lại, khóc và hát khi gặp đối thủ. Cách đọc hiện đại nhấn mạnh cảm xúc bất ổn khi thiếu lòng tin; không dự đoán xung đột cụ thể.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHONGFU61-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚 — Lục Tứ 六四",
+      "classical_text": "六四：月幾望，馬匹亡，无咎。",
+      "content": "Hào bốn dùng hình ảnh trăng gần tròn và ngựa tách khỏi bạn đồng hành. Cách đọc dự án nhấn mạnh có lúc cần tách khỏi phe nhóm để giữ sự sáng suốt; không dự báo mất ngựa hoặc quan hệ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHONGFU61-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚 — Cửu Ngũ 九五",
+      "classical_text": "九五：有孚攣如，无咎。",
+      "content": "Hào năm nói đến lòng tin gắn kết chặt chẽ. Cách đọc hiện đại nhấn mạnh sự tin cậy phải dựa trên hành động và trách nhiệm, không phải sự phụ thuộc hoặc kiểm soát.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHONGFU61-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Trung Phu 中孚 — Thượng Cửu 上九",
+      "classical_text": "上九：翰音登于天。貞凶。",
+      "content": "Hào cuối mô tả tiếng gà gáy vang lên trời, nhưng cố duy trì như thế lại bất lợi. Cách đọc dự án nhấn mạnh lời nói phô trương không thể thay thế hành động và năng lực; không dùng để phán người hay nói.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-68"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
