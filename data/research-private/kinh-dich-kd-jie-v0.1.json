@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Giải 解",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JIE-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解",
+      "classical_text": "解：利西南。无所往，其來復吉。有攸往，夙吉。",
+      "content": "Quẻ Giải nói về tháo gỡ và giải phóng sau thời kỳ khó khăn. Quái từ phân biệt khi không còn việc cần tiến thì trở về trạng thái ổn định, còn khi có việc cần làm thì nên hành động sớm. Bản diễn giải dự án nhấn mạnh xử lý nguyên nhân, không kéo dài xung đột và không dùng hình ảnh quân sự để cổ vũ bạo lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIE-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解 — Sơ Lục 初六",
+      "classical_text": "初六：无咎。",
+      "content": "Hào đầu chỉ nêu không có lỗi trong trạng thái giải tỏa. Cách đọc dự án không tự thêm lời phán; nhấn mạnh khi khó khăn đã qua, cần nghỉ ngơi và củng cố ổn định.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIE-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解 — Cửu Nhị 九二",
+      "classical_text": "九二：田獲三狐，得黃矢，貞吉。",
+      "content": "Hào hai dùng hình ảnh bắt ba con cáo và tìm được mũi tên vàng. Cách đọc hiện đại xem đây là việc loại bỏ những nguyên nhân gây rối và giữ công cụ/phương pháp chính đáng; không khuyến khích săn bắt hoặc bạo lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIE-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解 — Lục Tam 六三",
+      "classical_text": "六三：負且乘，致寇至，貞吝。",
+      "content": "Hào ba mô tả người mang vác nhưng lại ngồi xe, dễ gây chú ý và kéo đến kẻ cướp trong xã hội cổ. Cách đọc hiện đại nhấn mạnh sự không tương xứng giữa quyền lực, trách nhiệm và hành vi; không đổ lỗi cho nạn nhân bị cướp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIE-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解 — Cửu Tứ 九四",
+      "classical_text": "九四：解而拇，朋至斯孚。",
+      "content": "Hào bốn nói đến việc tháo bỏ điều vướng víu nhỏ để bạn bè đến và tin cậy. Cách đọc dự án nhấn mạnh giải quyết ràng buộc cản trở hợp tác; không ép người khác phải theo mình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIE-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解 — Lục Ngũ 六五",
+      "classical_text": "六五：君子維有解，吉。有孚于小人。",
+      "content": "Hào năm nói đến người có trách nhiệm giải tỏa và tạo được lòng tin ngay cả với người bình thường/đối lập theo ngôn ngữ cổ. Không dùng quân tử/tiểu nhân để phân loại người dùng; cách đọc hiện đại nhấn mạnh giải quyết bằng sự chân thành và công bằng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIE-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Giải 解 — Thượng Lục 上六",
+      "classical_text": "上六：公用射隼于高墉之上，獲之，无不利。",
+      "content": "Hào cuối dùng hình ảnh bắn chim ưng trên tường cao để loại bỏ trở ngại. Đây là biểu tượng quân sự cổ, không phải hướng dẫn dùng vũ khí; cách đọc an toàn nhấn mạnh xử lý nguyên nhân gây hại bằng biện pháp hợp pháp, tương xứng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-47"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
