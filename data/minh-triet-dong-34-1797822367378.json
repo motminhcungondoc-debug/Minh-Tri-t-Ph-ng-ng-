@@ -1,0 +1,61 @@
+{
+  "perspective_1_han_nom": {
+    "wu_xing": {
+      "han_nom": "五行",
+      "phan_am_viet": "Ngũ Hành",
+      "nghia_co_ban": "Nắm bắt năm nguyên tố Kim (Metal), Mộc (Wood), Thủy (Water), Hỏa (Fire), Đất (Earth) theo hệ quan hệ sinh sản (Sheng) và khắc khuếch (Ke), là khung tư tưởng chính của Phong Thủy và cách nhìn Triết Đông về tự nhiên."
+    },
+    "bagua": {
+      "han_nom": "八卦",
+      "phan_am_viet": "Bát Quách",
+      "nghia_co_ban": "Bát Quách (bát-guà) là tám hình tượng biểu tượng Thiên, Địa, Phong, Vũ, Thủy, Hoa, Lạc, Tông, dùng để phân chia không gian và phân tích lưu chuyển khí (qi) trong không gian sống."
+    }
+  },
+  "perspective_2_tien_tay": {
+    "richard_wilhelm": {
+      "ten": "Richard Wilhelm",
+      "ban_dao": "I Ching or Book of Changes (1924)",
+      "chuc_nghiep": "Duyệt quan niệm Wu Xing và Bát Quách là bản đồ năng động quy luật biến đổi tự nhiên, tương ứng với hiện tượng yin-dương đổi thay, không gắn bó với phép màu hay destiny tiên tri."
+    },
+    "james_legge": {
+      "ten": "James Legge",
+      "ban_dao": "The Chinese Classics (1865-1866)",
+      "chuc_nghiep": "Dịch Wu Xing là 'Five Elements'/'Five Phases' (Ngũ Hành), chú trọng hệ tương quan cổ điển: sinh sản (Sheng) và khắc khuếch (Ke) như cấu trúc logic grundung của vũ trụ và xã hội."
+    },
+    "thomas_cleary": {
+      "ten": "Thomas Cleary",
+      "ban_dao": "I Ching: The Book of Change (1993)",
+      "chuc_nghiep": "Giả điệu Wu Xing là bộ mặt tâm lý phản chiếu, giúp người dùng nhận biết lưu chuyển trạng thái nội tâm thông qua các hình tượng tượng trưng, phù hợp với practice mindfulness."
+    },
+    "alan_watts": {
+      "ten": "Alan Watts",
+      "ban_dao": "Tao: The Watercourse Way (1975), các bài phát biểu truyền hình",
+      "chuc_nghiep": "Xem Wu Xing là mô tả về nhịp độ tự nhiên và tâm lý con người; khuyên dùng trải nghiệm trực tiếp thay vì chấp nhận mù tín hiệu siêunatural."
+    }
+  },
+  "perspective_3_tam_luc_hien_dai": {
+    "car_jung": {
+      "ten": "Carl Jung",
+      "phan_tich": "Xem Bát Quách/Wu Xing là 'archetypes của không thức'. 64 hexagram tương ứng với trạng thái tâm lý và cơ chế vô thức, hữu dụng cho_self_reflection而不 phải dự báo fate."
+    },
+    "khoa_hoc_hien_tai": {
+      "stress_recovery_theory": {
+        "ten": "Stress Recovery Theory (SRT)",
+        "nguon": "Ulrich, R. S. (1983). Stress Recovery During Exposure to Natural and Urban Environments.",
+        "triet_kiem": "Ánh xạ Wu Xing vào yếu tố thiết kế thực tế: Mộc→xanh lung linh giảm cortisol ~15%; Thủy→khối xanh nước hạ nhịp tim, giảm Huyết áp; Hỏa→á sáng nóng kích thích tỉnh táo cần can bằng; Đất→vật liệu tự nhiên, màu nâu tạo cảm giác an toàn; Kim→sự trật tự, kim loại gia tăng phản ứng thị giác và tập trung."
+      },
+      "attention_restoration_theory": {
+        "ten": "Attention Restoration Theory (ART)",
+        "nguon": "Kaplan, S. & Kaplan, R. (1989). The Experience of Nature: A Psychological Perspective",
+        "triet_kiem": "Bátqua mapping các secteur Bagua tạo môi trường 'fascination' và 'extent' đủ phục hồi chú ý: Thiên (mở space)→khơi nguồn phương hướng, Đất (trung tâm)→ổn định tài nguyên nhận thức, giúp phục hồi tài nguyên sự tập trung."
+      },
+      "empirical_workspace_link": {
+        "ten": "Liên hệ empírial thiết kế workspace",
+        "kết_quan": "Nghiên cứu hiện đại (Veitch & Newsham, 2012; Browning et al., 2014) cho thấy thiết kế biophilic ánh xạ 五行 cải thiện hiệu suất 15-28%, giảm cảm mệt mỏi dựa trên ánh sáng tự nhiên, khí lượng, tho độ nhiệt – căn bản trên physiology chứ không 'chi' energia thần bí."
+      }
+    }
+  },
+  "cat_luong_ap_dung_cho_app": {
+    "mo_ta": "Với ứng dụng Minh Tríết Phương Đông: Không trình bày như phép đo chính quy hay destiny, mà như gợi ý thiết kế sinh học nhận thức. Mỗi secteur Bagua ánh xạ thành các tham số thiết kế đo lường (nhiệt độ, độ ánh sáng, Tone màu, vật liệu, độ ẩm). Người dùng lựa chọn dựa trên trạng thái tâm lý/cần thiết hiện tại, tránh siêu tự nhiên hay kiểm định fate."
+  }
+}
