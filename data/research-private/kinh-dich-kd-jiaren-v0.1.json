@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Gia Nhân 家人",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JIAREN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人",
+      "classical_text": "家人：利女貞。",
+      "content": "Quẻ Gia Nhân bàn về trật tự và trách nhiệm trong gia đình theo xã hội cổ. Văn bản mang dấu ấn phân công giới và thứ bậc gia trưởng; phải trình bày như tư liệu lịch sử, không biến thành chuẩn mực pháp lý hoặc đạo đức hiện đại. Bản diễn giải dự án nhấn mạnh lời nói có nội dung, hành động nhất quán và sự an toàn của mọi thành viên.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAREN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人 — Sơ Cửu 初九",
+      "classical_text": "初九：閑有家，悔亡。",
+      "content": "Hào đầu nói đến việc thiết lập giới hạn và nề nếp trong gia đình từ sớm. Cách đọc hiện đại nhấn mạnh thỏa thuận rõ ràng, tôn trọng lẫn nhau và không dùng kỷ luật để kiểm soát hoặc bạo hành.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAREN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人 — Lục Nhị 六二",
+      "classical_text": "六二：无攸遂，在中饋，貞吉。",
+      "content": "Hào hai dùng hình ảnh người phụ nữ đảm trách việc trong nhà theo phân công cổ. Không coi đây là quy định vai trò giới hiện đại; cách đọc an toàn nhấn mạnh giá trị của công việc chăm sóc và sự công bằng trong phân chia trách nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAREN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人 — Cửu Tam 九三",
+      "classical_text": "九三：家人嗃嗃，悔厲吉；婦子嘻嘻，終吝。",
+      "content": "Hào ba đặt hai thái cực: nghiêm khắc quá mức và buông lỏng hoàn toàn. Cách đọc hiện đại nhấn mạnh ranh giới rõ nhưng không bạo lực, sự ấm áp nhưng không bỏ mặc; không lấy lời hào làm lý do trừng phạt trẻ em.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAREN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人 — Lục Tứ 六四",
+      "classical_text": "六四：富家，大吉。",
+      "content": "Hào bốn nói đến việc làm cho gia đình sung túc. Cách đọc dự án nhấn mạnh quản trị nguồn lực, công việc chăm sóc và sự đóng góp của các thành viên; không quy toàn bộ trách nhiệm kinh tế cho một giới.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAREN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人 — Cửu Ngũ 九五",
+      "classical_text": "九五：王假有家，勿恤，吉。",
+      "content": "Hào năm dùng hình ảnh người đứng đầu đến với gia đình và không phải lo lắng. Cách đọc hiện đại nhấn mạnh người có trách nhiệm cần hiện diện, đáng tin và không dùng quyền lực để gây sợ hãi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAREN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Gia Nhân 家人 — Thượng Cửu 上九",
+      "classical_text": "上九：有孚威如，終吉。",
+      "content": "Hào cuối kết hợp lòng tin với uy nghiêm đúng mực. Cách đọc dự án nhấn mạnh uy tín đến từ sự nhất quán và trách nhiệm, không phải đe dọa hoặc áp đặt.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-44"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
