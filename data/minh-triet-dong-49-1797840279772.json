@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "app_name": "Minh Triết Phương Đông",
+    "module": "Kinh Dịch Nghiên Cứu",
+    "topic": "Quẻ 1: Thuần Càn (The Creative)",
+    "academic_focus": "Comparative Translation & Psychological Archetypes",
+    "language": "Vietnamese",
+    "methodology": "Comparative Analysis (Wilhelm, Legge, Cleary) x Jungian Psychology x Behavioral Science"
+  },
+  "content": {
+    "philology": {
+      "original_text": {
+        "han_nom": "乾 ䷀",
+        "pinyin": "Qián",
+        "hán_việt": "Thuần Càn",
+        "meaning": "Trời / Sáng tạo / Sự khởi đầu mạnh mẽ",
+        "symbolism": "6 hào Dương (⚊), đại diện cho năng lượng thuần khiết, sự vận động không ngừng và ý chí tối cao."
+      },
+      "judgment": {
+        "original": "乾：元，亨，利，貞。",
+        "pinyin": "Qián: Yuán, hēng, lì, zhēn.",
+        "translation_han_viet": "Càn: Nguyên, Hanh, Lợi, Chính."
+      }
+    },
+    "comparative_analysis": {
+      "scholar_perspectives": [
+        {
+          "scholar": "Richard Wilhelm",
+          "focus": "Mysticism & Spiritual Intuition",
+          "interpretation": "Wilhelm nhấn mạnh vào 'Sức mạnh Sáng tạo' (The Creative). Ông xem Càn là nguồn năng lượng tâm linh vũ trụ, thúc đẩy con người đạt đến sự tự hoàn thiện thông qua sự kiên trì và kỷ luật nội tâm.",
+          "key_term": "Creative Force"
+        },
+        {
+          "scholar": "James Legge",
+          "focus": "Philological & Confucianism",
+          "interpretation": "Legge tiếp cận dưới góc độ học thuật Hán học nghiêm ngặt. Ông dịch 'Nguyên, Hanh, Lợi, Chính' là các phẩm chất của sự cai trị lý tưởng: Sự khởi đầu vĩ đại, sự hanh thông, sự thích hợp và sự chính trực.",
+          "key_term": "Moral Governance"
+        },
+        {
+          "scholar": "Thomas Cleary",
+          "focus": "Taoist Alchemy & Energy Flow",
+          "interpretation": "Cleary nhìn nhận Càn như một trạng thái năng lượng (Energy state). Ông tập trung vào việc vận hành 'Chi' (Qi) và cách một cá nhân điều hướng sức mạnh ý chí mà không gây ra sự xung đột hoặc kiệt sức.",
+          "key_term": "Dynamic Energy"
+        }
+      ],
+      "synthesis": "Trong khi Legge nhìn Càn như một chuẩn mực đạo đức xã hội, Wilhelm thấy đó là một tiếng gọi tâm linh, còn Cleary xem đó là kỹ thuật điều phối năng lượng. Điểm chung là cả ba đều thừa nhận Càn là 'Động lực gốc' (Prime Mover) của mọi sự biến đổi."
+    },
+    "psychological_framework": {
+      "jungian_perspective": {
+        "archetype": "The Hero (Nguyên mẫu Anh hùng)",
+        "analysis": "Theo Carl Jung, Quẻ Càn tương ứng với hành trình của 'Anh hùng'. Đó là quá trình cá nhân hóa (Individuation), nơi cái Tôi (Ego) phải đối mặt với sức mạnh của Vô thức để trở thành một bản thể toàn vẹn. Sáu hào của quẻ Càn mô tả chu kỳ của người anh hùng: từ khi mới hình thành (Tiềm long) cho đến khi đạt đỉnh cao (Phi long) và nguy cơ sụp đổ nếu quá ngạo mạn (Hàng long).",
+        "shadow_aspect": "Mặt tối của Càn là sự độc đoán, kiêu ngạo (Inflation of Ego), dẫn đến sự cô lập."
+      },
+      "behavioral_science": {
+        "modern_leadership": {
+          "concept": "Growth Mindset & Strategic Agility",
+          "application": "Áp dụng 'Nguyên, Hanh, Lợi, Chính' vào quản trị hiện đại: \n1. Nguyên (Vision): Tầm nhìn chiến lược rõ ràng.\n2. Hanh (Execution): Khả năng triển khai linh hoạt.\n3. Lợi (Value): Tạo ra giá trị bền vững cho cộng đồng.\n4. Chính (Integrity): Đạo đức nghề nghiệp và tính chính trực.",
+          "behavioral_tip": "Tránh 'bẫy quyền lực' bằng cách thực hành tư duy phản biện và lắng nghe (cân bằng tính Dương bằng tính Âm)."
+        }
+      }
+    },
+    "practical_application": {
+      "scenario": "Khi đối mặt với một khởi đầu mới (khởi nghiệp, dự án mới).",
+      "action_steps": [
+        {
+          "phase": "Tiềm Long (Hidden Dragon)",
+          "advice": "Tích lũy nội lực, học tập, không vội vã phô trương. Giai đoạn chuẩn bị nền móng."
+        },
+        {
+          "phase": "Hiện Long (Appearing Dragon)",
+          "advice": "Xác lập vị thế, xây dựng mạng lưới kết nối (Networking) và tìm kiếm người cố vấn (Mentor)."
+        },
+        {
+          "phase": "Phi Long (Flying Dragon)",
+          "advice": "Tối ưu hóa hiệu suất, lãnh đạo bằng tầm nhìn nhưng phải giữ sự khiêm tốn để tránh rủi ro."
+        }
+      ],
+      "anti_superstition_note": "Không coi quẻ Càn là lời tiên tri định mệnh, mà là một 'mô hình tư duy' (Mental Model) để phân tích trạng thái năng lượng và điều chỉnh hành vi cho phù hợp với thực tại."
+    }
+  }
+}
