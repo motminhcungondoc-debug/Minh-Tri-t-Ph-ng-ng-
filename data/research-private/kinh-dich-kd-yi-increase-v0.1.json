@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Ích 益",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-YI-INCREASE-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益",
+      "classical_text": "益：利有攸往，利涉大川。",
+      "content": "Quẻ Ích nói về tăng ích, đặc biệt là nguyên tắc giảm phần trên để tăng phần dưới trong chú giải cổ. Trọng tâm không chỉ là tăng tài sản mà là phân phối nguồn lực và tạo lợi ích thực chất cho người chịu ảnh hưởng. Không biến quẻ thành dự báo giàu sang hoặc cam kết đầu tư.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-INCREASE-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益 — Sơ Cửu 初九",
+      "classical_text": "初九：利用為大作，元吉，无咎。",
+      "content": "Hào đầu nói đến việc có thể thực hiện công việc lớn khi điều kiện tăng ích đã mở ra. Cách đọc hiện đại nhấn mạnh dùng nguồn lực mới cho việc có ích và có trách nhiệm, không phải mở rộng vô hạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-INCREASE-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益 — Lục Nhị 六二",
+      "classical_text": "六二：或益之十朋之龜，弗克違，永貞吉。王用享于帝，吉。",
+      "content": "Hào hai dùng hình ảnh nhận được vật quý và nghi lễ dâng tế trong trật tự cổ. Cần giữ rõ đây là biểu tượng và văn cảnh nghi lễ, không phải hướng dẫn cúng tế hoặc dự báo được ban tài sản.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-INCREASE-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益 — Lục Tam 六三",
+      "classical_text": "六三：益之用凶事，无咎。有孚中行，告公用圭。",
+      "content": "Hào ba nói đến việc dùng tăng ích để xử lý việc khó, với lòng tin và cách làm trung chính. Cách đọc hiện đại nhấn mạnh nguồn lực bổ sung cần được ưu tiên cho tình huống cấp thiết; không dùng làm lời khuyên đầu tư.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-INCREASE-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益 — Lục Tứ 六四",
+      "classical_text": "六四：中行告公從，利用為依遷國。",
+      "content": "Hào bốn mô tả việc trình bày chính đáng với người có thẩm quyền và chuyển đổi nơi cư trú/quốc gia trong bối cảnh cổ. Cách đọc dự án nhấn mạnh thay đổi lớn cần tham vấn, kế hoạch và đồng thuận; không khuyên di cư chỉ dựa vào quẻ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-INCREASE-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益 — Cửu Ngũ 九五",
+      "classical_text": "九五：有孚惠心，勿問元吉。有孚惠我德。",
+      "content": "Hào năm nhấn mạnh lòng tin và ý hướng ban lợi ích. Cách đọc hiện đại nhấn mạnh giúp người khác không chỉ để đổi lấy sự biết ơn; không biến thành lời hứa chắc chắn được người đời công nhận.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-INCREASE-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ích 益 — Thượng Cửu 上九",
+      "classical_text": "上九：莫益之，或擊之，立心勿恆，凶。",
+      "content": "Hào cuối cảnh báo người không tạo ích lợi cho ai và thiếu nhất quán có thể mất sự ủng hộ. Không dùng để dọa người dùng bị tấn công; cách đọc hiện đại nhấn mạnh trách nhiệm của người có quyền lực đối với cộng đồng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-49"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
