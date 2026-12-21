@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Bí 賁",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-BI-22-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁",
+      "classical_text": "賁：亨。小利有攸往。",
+      "content": "Quẻ Bí nói về hình thức, trang sức và vẻ đẹp bên ngoài trong quan hệ với nội dung bên trong. Văn bản không khuyên loại bỏ hình thức, nhưng nhắc rằng hình thức chỉ có giá trị khi phục vụ điều cốt yếu. Bản diễn giải dự án dùng để phân biệt trình bày đẹp với nội dung có căn cứ; không đồng nhất thẩm mỹ với sự thật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-22-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁 — Sơ Cửu 初九",
+      "classical_text": "初九：賁其趾，舍車而徒。",
+      "content": "Hào đầu mô tả trang sức ở chân nhưng bỏ xe để đi bộ. Cách đọc hiện đại nhấn mạnh đôi khi sự giản dị và tự mình làm việc có giá trị hơn vẻ tiện nghi; không phải lời khuyên từ chối mọi phương tiện hỗ trợ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-22-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁 — Lục Nhị 六二",
+      "classical_text": "六二：賁其須。",
+      "content": "Hào hai nói đến việc trang sức râu, một bộ phận phụ thuộc vào khuôn mặt. Cách đọc dự án nhấn mạnh hình thức chỉ có ý nghĩa khi gắn với nội dung; không dùng hình tượng này để đánh giá ngoại hình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-22-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁 — Cửu Tam 九三",
+      "classical_text": "九三：賁如濡如，永貞吉。",
+      "content": "Hào ba mô tả vẻ đẹp mềm mại, óng ánh và yêu cầu giữ chính đáng lâu dài. Cách đọc hiện đại nhấn mạnh vẻ ngoài có thể hấp dẫn nhưng cần được nâng đỡ bởi nguyên tắc và sự chân thật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-22-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁 — Lục Tứ 六四",
+      "classical_text": "六四：賁如皤如，白馬翰如，匪寇婚媾。",
+      "content": "Hào bốn dùng hình ảnh ngựa trắng và cuộc gặp ban đầu có thể bị hiểu lầm là cướp nhưng thực ra là cầu hôn. Cần đặt ngôn ngữ hôn nhân trong bối cảnh cổ, không dùng để dự báo tình duyên hoặc đánh giá phụ nữ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-22-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁 — Lục Ngũ 六五",
+      "classical_text": "六五：賁于丘園，束帛戔戔，吝，終吉。",
+      "content": "Hào năm mô tả món lễ vật ít ỏi trong vườn đồi, ban đầu có vẻ thiếu thốn nhưng cuối cùng thuận. Cách đọc dự án nhấn mạnh thành ý quan trọng hơn sự phô trương; không khuyến khích bỏ qua nghĩa vụ vật chất thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-22-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bí 賁 — Thượng Cửu 上九",
+      "classical_text": "上九：白賁，无咎。",
+      "content": "Hào cuối nói đến vẻ đẹp trắng giản dị, không cần trang sức thêm. Cách đọc hiện đại nhấn mạnh sự trong sáng và phù hợp của hình thức; không khẳng định mọi trang trí đều xấu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-29"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
