@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tốn 巽",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-XUN57-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽",
+      "classical_text": "巽：小亨。利有攸往。利見大人。",
+      "content": "Quẻ Tốn nói về sự thấm vào, ảnh hưởng nhẹ nhàng và việc truyền đạt mệnh lệnh. Sự mềm dẻo ở đây không phải yếu đuối hoặc thao túng; cần kết hợp kiên định với cách tiếp cận phù hợp. Bản diễn giải dự án nhấn mạnh giao tiếp rõ ràng và điều chỉnh liên tục.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XUN57-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽 — Sơ Lục 初六",
+      "classical_text": "初六：進退，利武人之貞。",
+      "content": "Hào đầu mô tả sự tiến lui do dự và nhắc đến sự chính trực của người võ sĩ trong xã hội cổ. Cách đọc hiện đại nhấn mạnh cần xác định nguyên tắc trước khi thay đổi hướng; không cổ vũ quân sự hóa.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XUN57-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽 — Cửu Nhị 九二",
+      "classical_text": "九二：巽在牀下，用史巫紛若，吉，无咎。",
+      "content": "Hào hai dùng hình ảnh ở dưới giường và nhiều người ghi chép/thầy tế trong nghi lễ cổ. Không biến thành hướng dẫn bói hoặc cúng; cách đọc dự án nhấn mạnh sự khiêm nhường và kiểm tra thông tin từ nhiều phía.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XUN57-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽 — Cửu Tam 九三",
+      "classical_text": "九三：頻巽，吝。",
+      "content": "Hào ba cảnh báo sự nhún nhường hoặc thay đổi liên tục đến mức mất ổn định. Cách đọc hiện đại nhấn mạnh mềm dẻo phải có giới hạn; không thay đổi ý kiến chỉ để làm vừa lòng mọi người.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XUN57-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽 — Lục Tứ 六四",
+      "classical_text": "六四：悔亡，田獲三品。",
+      "content": "Hào bốn nói đến việc thu được ba loại sản vật khi đi săn trong xã hội cổ. Cách đọc dự án nhấn mạnh sự thích ứng đúng cách có thể đem lại kết quả đa dạng; không phải dự báo săn bắn hoặc lợi nhuận.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XUN57-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽 — Cửu Ngũ 九五",
+      "classical_text": "九五：貞吉悔亡，无不利。无初有終。先庚三日，後庚三日，吉。",
+      "content": "Hào năm nhấn mạnh sự chính đáng và chuẩn bị trước/sau khi thay đổi. Các mốc ba ngày là cấu trúc thời gian cổ, không phải lịch dự báo; cách đọc hiện đại nhấn mạnh lập kế hoạch chuyển đổi và theo dõi sau triển khai.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XUN57-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tốn 巽 — Thượng Cửu 上九",
+      "classical_text": "上九：巽在牀下，喪其資斧，貞凶。",
+      "content": "Hào cuối cảnh báo sự nhún nhường quá mức làm mất công cụ và khả năng tự chủ. Cách đọc hiện đại nhấn mạnh cần giữ nguồn lực và ranh giới; không phải lời phán mất tài sản.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-64"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
