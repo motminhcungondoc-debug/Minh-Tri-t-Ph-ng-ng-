@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Hằng 恆",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-HENG-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆",
+      "classical_text": "恒：亨，无咎，利貞。利有攸往。",
+      "content": "Quẻ Hằng nói về tính bền vững và khả năng tiếp tục mà vẫn thích ứng. Bền vững không có nghĩa đứng yên hoặc lặp lại bất kể hoàn cảnh; quái từ gắn sự lâu dài với chính đáng và khả năng đi tới. Các hào có ngôn ngữ giới tính cổ, cần chú giải phê bình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-HENG-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆 — Sơ Lục 初六",
+      "classical_text": "初六：浚恒，貞凶，无攸利。",
+      "content": "Hào đầu cảnh báo muốn kéo dài hoặc đào sâu sự bền vững quá sớm. Cách đọc hiện đại nhấn mạnh xây nền theo nhịp phù hợp; không ép một cam kết dài hạn khi điều kiện chưa rõ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-HENG-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆 — Cửu Nhị 九二",
+      "classical_text": "九二：悔亡。",
+      "content": "Hào hai rất ngắn, nói đến việc hối tiếc được tiêu trừ. Cách đọc dự án nhấn mạnh giữ vững điều đúng mực và biết điều chỉnh, không tự tạo thêm lời phán ngoài văn bản.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-HENG-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆 — Cửu Tam 九三",
+      "classical_text": "九三：不恒其德，或承之羞，貞吝。",
+      "content": "Hào ba cảnh báo thiếu nhất quán trong phẩm chất và hành động. Cách đọc hiện đại nhấn mạnh trách nhiệm với cam kết; không dùng để kết luận một người có bản chất xấu chỉ vì từng thay đổi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-HENG-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆 — Cửu Tứ 九四",
+      "classical_text": "九四：田无禽。",
+      "content": "Hào bốn nói đến việc săn ở nơi không có con mồi. Cách đọc dự án nhấn mạnh chọn đúng môi trường và phương pháp; kiên trì ở sai chỗ không tạo ra kết quả.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-HENG-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆 — Lục Ngũ 六五",
+      "classical_text": "六五：恒其德，貞，婦人吉，夫子凶。",
+      "content": "Hào năm dùng phân biệt vai trò nữ/nam theo trật tự xã hội cổ. Không coi đó là chuẩn mực giới hiện đại hoặc lời khuyên hôn nhân; cần trình bày như dấu tích lịch sử của văn bản và nêu rõ cách chú giải được chọn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-HENG-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hằng 恆 — Thượng Lục 上六",
+      "classical_text": "上六：振恒，凶。",
+      "content": "Hào cuối cảnh báo sự xao động hoặc thay đổi liên tục trong điều vốn cần bền vững. Cách đọc hiện đại nhấn mạnh phân biệt điều cốt lõi cần giữ với phương thức có thể đổi; không cổ vũ cố chấp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-39"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
