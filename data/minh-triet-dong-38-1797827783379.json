@@ -1,0 +1,188 @@
+{
+  "thong_tin_tai_lieu": {
+    "ung_dung": "MINH TRIẾT PHƯƠNG ĐÔNG",
+    "loai_tai_lieu": "Hồ sơ nghiên cứu chuẩn học thuật quốc tế (International Academic Research Dossier)",
+    "ma_tai_lieu": "MTĐ-ACAD-001-LUNYU-BA",
+    "ngay_soan": "2025",
+    "tieu_de": "Lunyu 'Học nhi' (學而) và CBT hiện đại: Chuyển dịch logic lễ nghi Nho giáo thành kỹ thuật Behavioral Activation qua bản James Legge",
+    "ngon_ngu_soan_thao": "Tiếng Việt (thuật ngữ gốc Latin/Anh/Trung giữ nguyên trong ngoặc đơn)"
+  },
+  "de_tai_goc": {
+    "topic": "Lunyu's 'Xue Zi' and Modern CBT: Translating Confucian Ritual Logic into Behavioral Activation Techniques Using James Legge's Edition",
+    "giai_thich_de_tai": "Chuẩn hóa: 'Xue Zi' được xác định là thiên 'Học nhi' (學而第一, Xue Er pian di yi) trong Luận ngữ (Lunyu/Analects), mở đầu bằng câu 1.1. Nhiệm vụ học thuật: dùng bản dịch của James Legge làm bản đối chiếu chính, chuyển logic lễ nghi (ritual logic) của Nho giáo thành kỹ thuật Behavioral Activation (BA) trong CBT."
+  },
+  "quy_tac_hoc_thuat": {
+    "tieu_chuan_trich_dan": "APA 7 (sách) / Chicago Notes-Bibliography (tài liệu cổ)",
+    "quy_tac_trich_dan": "Nguyên văn (verbatim) phải gắn thẻ trich_dan_nguyen_van; đại ý phải gắn thẻ dai_y de tranh nham lan",
+    "quy_tac_thuat_ngu": "Giữ nguyên thuật ngữ gốc: Behavioral Activation (BA), Cognitive Behavioral Therapy (CBT), Li (禮), Junzi (君子)",
+    "quy_tac_chong_me_tin": "Mọi tuyên bố hiệu quả phải giải thích qua cơ chế tâm lý/hành vi học; cấm khẳng định linh khí, phong thủy, bói toán, cầu cúng"
+  },
+  "phan_1_nguyen_tac_han_nom": {
+    "thong_tin_van_ban": {
+      "kinh_dien": "Luận ngữ (Lunyu, Analects of Confucius)",
+      "thien": "Học nhi đệ nhất (學而第一)",
+      "so_cau": "1.1",
+      "luu_y_han_nom": "Nguyên tác là chữ Hán cổ (Hán văn), không tồn tại dị bản chữ Nôm; 'Hán Nôm' ở đây chỉ lớp chữ Hán gốc kèm phiên âm Hán Việt chuẩn",
+      "ban_chu_dung": "Đối chiếu bản James Legge, The Chinese Classics Vol. I (bản rev. 1893) và bản Harvard-Yenching Concordance"
+    },
+    "van_ban_chinh": {
+      "chu_han": "子曰：學而時習之，不亦說乎？有朋自遠方來，不亦樂乎？人不知而不慍，不亦君子乎？",
+      "chu_thich_dich_tu": "說 đọc là duyệt (悅), nghĩa vui vẻ"
+    },
+    "phien_am_chuan": {
+      "pinyin": "Zǐ yuē: Xué ér shí xí zhī, bù yì yuè hū? Yǒu péng zì yuǎnfāng lái, bù yì lè hū? Rén bù zhī ér bù yùn, bù yì jūnzǐ hū?",
+      "han_viet": "Tử viết: Học nhi thời tập chi, bất di duyệt hồ? Hữu bằng tự viễn phương lai, bất di lạc hồ? Nhân bất tri nhi bất uẩn, bất di quân tử hồ?",
+      "luu_y_han_viet": "自 phiên âm tự nhưng ngữ pháp cổ văn mang nghĩa 'từ' (pinyin zì = from)"
+    },
+    "dich_nghia_viet_tham_khao": "Thầy nói: Học mà thường ôn luyện, thực hành đúng lúc, chẳng cũng vui sao? Bạn bè từ phương xa đến, chẳng cũng mừng sao? Người ta không hiểu mình mà mình không oán giận, chẳng cũng là quân tử sao?",
+    "chu_giai_tu_vung": [
+      { "tu": "學", "han_viet": "học", "nghia": "bắt chước (效), học tập và tu dưỡng; không chỉ tiếp thu tri thức mà còn chuyển hóa hành vi", "nguon": "Legge gloss: learning with application" },
+      { "tu": "時習", "han_viet": "thời tập", "nghia": "tranh luận học thuật: (a) ôn luyện đúng thời điểm/đúng lúc (Wilhelm: zur rechten Zeit); (b) thường xuyên liên tục (Zhu Xi: 時時習之; Legge: constant perseverance)", "nguon": "Legge 1893, note 1.1" },
+      { "tu": "習", "han_viet": "tập", "nghia": "gốc chữ 羽 (lông cánh), nghĩa nguyên là chim tập bay; hàm ý học phải lặp lại như vỗ cánh", "nguon": "Thuyết văn giải tự" },
+      { "tu": "說", "han_viet": "duyệt", "nghia": "giả tá cho 悅 (yuè): niềm vui nội tại từ chính hành vi học tập", "nguon": "Legge note: read as 悅" },
+      { "tu": "朋", "han_viet": "bằng", "nghia": "bạn đồng học, người cùng chí hướng (同門曰朋 theo chú giải cổ)", "nguon": "Legge note: friends/companions, disciples coming to study" },
+      { "tu": "遠方", "han_viet": "viễn phương", "nghia": "phương xa; Legge: distant quarters" },
+      { "tu": "樂", "han_viet": "lạc", "nghia": "niềm vui mang tính xã hội, khác với 說 là vui nội tại của thực hành" },
+      { "tu": "人不知", "han_viet": "nhân bất tri", "nghia": "người khác không hiểu/không ghi nhận mình; Legge: men may take no note of him" },
+      { "tu": "慍", "han_viet": "uẩn", "nghia": "oán giận âm thầm trong lòng, bực dọc không bộc lộ; Legge: discomposure", "pinyin": "yùn" },
+      { "tu": "君子", "han_viet": "quân tử", "nghia": "nguyên nghĩa con nhà quý tộc/con vua; ở đây chỉ người đức hạnh hoàn thiện, tự chủ nội tại", "nguon": "Legge: man of complete virtue / superior man tùy ngữ cảnh" }
+    ]
+  },
+  "phan_2_doi_chieu_phuong_tay": {
+    "james_legge": {
+      "hoc_gia": "James Legge (1815-1897), Scottish missionary-sinologist",
+      "tac_pham": "The Chinese Classics, Vol. I: Confucian Analects, the Great Learning, and the Doctrine of the Mean (Hong Kong: London Missionary Society's Printing Office, 1861; revised 2nd ed. Oxford: Clarendon Press, 1893)",
+      "phuong_phap": "Literal, character-by-character fidelity; annotated; comparative lens Protestant missionary; cites Zhu Xi and Qing commentators",
+      "trich_dan_nguyen_van_11": "The Master said, 'Is it not pleasant to learn with a constant perseverance and application? Is it not delightful to have friends coming from distant quarters? Is he not a man of complete virtue, who feels no discomposure though men may take no note of him?'",
+      "muc_do_trich_dan": "trich_dan_nguyen_van (public domain)",
+      "chu_giai_dai_y": [
+        "Legge đọc 時習 là tính liên tục (constant perseverance and application), nhấn mạnh kỷ luật ôn luyện hơn tính 'đúng mùa'",
+        "Legge dịch 君子 linh hoạt: man of complete virtue ở câu này, superior man ở nhiều chương khác",
+        "Legge chú 朋 là bạn đồng học từ xa đến cầu học, gắn với môi trường đào tạo đệ tử",
+        "Legge chú 慍 là discomposure: không dao động dù không được người đời ghi nhận"
+      ],
+      "gia_tri_cho_app": "Lớp văn bản trung thành làm bản đối chiếu chuẩn (base text) theo đúng yêu cầu đề tài"
+    },
+    "richard_wilhelm": {
+      "hoc_gia": "Richard Wilhelm (1873-1930), German sinologist",
+      "tac_pham": "Kungfutse: Gespräche (Lun Yü) (Jena: Eugen Diederichs)",
+      "phuong_phap": "Humanist-idealist German rendering; emphasizes joy (Freude) and ritual as living culture, not dogma; crucially: bridge to Carl Jung (Wilhelm-Jung collaboration, Das Geheimnis der goldenen Blüte with Jung's commentary)",
+      "trich_dan_dai_y_duc": "Đại ý bản dịch: học mà thực hành đúng thời điểm - chẳng phải niềm vui ư? Bạn từ xa đến - chẳng phải niềm vui ư? Không được hiểu mà không oán giận - chẳng phải phẩm cách người cao quý ư?",
+      "muc_do_trich_dan": "dai_y (không đảm bảo nguyên văn tuyệt đối)",
+      "chu_giai_dai_y": [
+        "Wilhelm phân biệt lớp vui nội tại của thực hành (說/Freude) và vui xã hội của hội ngộ (樂)",
+        "Wilhelm đọc 時習 theo hướng 'đúng thời điểm' (zur rechten Zeit), gắn logic lễ nghi với nhịp điệu - điểm tựa cho mapping sang time-based scheduling trong BA",
+        "Vai trò cầu nối: bản dịch của Wilhelm là một trong những con đường đưa tư tưởng Đông Á vào tâm lý học chiều sâu Jung"
+      ]
+    },
+    "thomas_cleary": {
+      "hoc_gia": "Thomas Cleary (1949-2021), American translator",
+      "tac_pham": "The Essential Confucius (HarperSanFrancisco) và các bản dịch kinh điển Đông Á",
+      "phuong_phap": "Zen-saturated practical psychology; ritual (禮) as training of attention and character; learning = self-transformation, not accumulation",
+      "trich_dan_dai_y": "Đại ý: học là thực hành chuyển hóa bản thân đúng lúc - niềm vui tự tại; bạn từ xa đến - niềm vui gắn kết; không được công nhận mà không oán trách - đó là người tự chủ",
+      "muc_do_trich_dan": "dai_y",
+      "chu_giai_dai_y": [
+        "Cleary nhấn mạnh 習 là practice như kỹ thuật rèn chú tâm, không phải ghi nhớ sách vở",
+        "Cleary đọc 君子 là người tự chủ (self-possessed), gần với khái niệm self-regulation trong tâm lý học hiện đại"
+      ]
+    },
+    "alan_watts": {
+      "hoc_gia": "Alan Watts (1915-1973), philosopher-commentator (không phải dịch giả Luận ngữ; dùng làm góc phê bình đối chiếu)",
+      "tac_pham": "The Way of Zen (1957); Tao: The Watercourse Way (1975)",
+      "phuong_phap": "Contrastive critique: Confucianism = art of social form/ritual role; Daoism = spontaneous nature",
+      "trich_dan_dai_y": "Watts cảnh báo: logic lễ nghi (form) mà thiếu spontaneity nội tại sẽ thành biểu diễn rỗng; người tuân lễ chỉ vì sợ chê trách thì chưa phải quân tử",
+      "muc_do_trich_dan": "dai_y",
+      "chu_giai_dai_y": [
+        "Dùng Watts làm lớp kiểm định ngược cho app: kỹ thuật BA hóa từ lễ nghi không được biến thành nghi thức máy móc",
+        "Yêu cầu app phải giữ yếu tố playful/spontaneous để tránh rigidity"
+      ]
+    },
+    "bang_doi_chieu_thuat_ngu": [
+      { "nguyen_ngu": "時習", "legge": "constant perseverance and application (trich_dan_nguyen_van)", "wilhelm_dai_y": "practice at the right time", "cleary_dai_y": "practice at proper time as self-transformation", "dac_diem": "Legge = tính liên tục; Wilhelm/Cleary = tính đúng lúc" },
+      { "nguyen_ngu": "說", "legge": "pleasant", "wilhelm_dai_y": "Freude (inner joy)", "cleary_dai_y": "pleasure of practice itself" },
+      { "nguyen_ngu": "樂", "legge": "delightful", "wilhelm_dai_y": "social joy of gathering", "cleary_dai_y": "joy of connection" },
+      { "nguyen_ngu": "慍", "legge": "discomposure (trich_dan_nguyen_van)", "wilhelm_dai_y": "Unmut/resentment", "cleary_dai_y": "resentment" },
+      { "nguyen_ngu": "君子", "legge": "man of complete virtue (trich_dan_nguyen_van)", "wilhelm_dai_y": "der Edle (the noble)", "cleary_dai_y": "self-possessed person" }
+    ]
+  },
+  "phan_3_tam_ly_chieu_sau_va_khoa_hoc_hanh_vi": {
+    "jung_tam_ly_chieu_sau": {
+      "cau_noi_wilhelm_jung": "Bản Wilhelm là cầu nối lịch sử: Jung viết bình chú cho The Secret of the Golden Flower do Wilhelm dịch; do đó lớp đọc Jung ở đây không phải áp đặt mà là mạch học thuật đã tồn tại",
+      "phan_tich_1_le_nghi_nhu_temenos": "Lễ nghi (禮) đọc theo Jung là cấu trúc archetypal chứa đựng (containment): nghi thức lặp lại tạo 'vòng bảo hộ' tâm lý giúp bản ngã tiếp xúc vô thức mà không bị ngập lụt. 學而時習 = hành vi biểu tượng lặp lại có chủ đích, tương tự chức năng mandala/temenos",
+      "phan_tich_2_archetype": "Confucius = hình ảnh archetype Wise Old Man / psychopomp; 君子 = image của individuation: con người lấy Selbst (Self) làm trung tâm thay vì ego, hành động theo tiêu chí nội tại",
+      "phan_tich_3_shadow_va_uon": "慍 (oán giận khi không được ghi nhận) = phản ứng shadow khi persona không được xã hội phản chiếu. Mệnh đề 'nhân bất tri nhi bất uẩn' không phải đè nén cảm xúc mà là rút projections: hành vi không phụ thuộc persona-approval, ego được tương đối hóa bởi Self",
+      "phan_tich_4_persona": "Người chỉ hành lễ vì sợ chê trách = sống bằng persona; quân tử theo Jung = individuation vượt khỏi đồng nhất persona; điểm này trùng Watts",
+      "canh_bao_jung": "Jung từng cảnh báo người Tây phương không nên bắt chước Đông phương một cách hời hợt (xem Psychological Types, 1921; Man and His Symbols, 1964); app phải giữ đúng tinh thần: vay mượn cấu trúc, không vay mượn huyền học"
+    },
+    "khoa_hoc_hanh_vi_cbt_ba": {
+      "dinh_nghia_ba": "Behavioral Activation: kỹ thuật CBT lên lịch hành vi tiếp xúc nguồn củng cố (reinforcement), phá vỡ vòng tránh né (avoidance cycle); mô hình TRAP (Trigger-Response-Avoidance Pattern) chuyển thành TRAC (coping)",
+      "bang_chung": [
+        "Jacobson và cộng sự (1996): phân tích thành phần CBT, thành phần hành vi đủ để tạo hiệu quả (dai_y, trich_dan_muc_do_thap)",
+        "Martell, Addis & Jacobson (2001): Depression in Context - sách gốc BA",
+        "Dimidjian và cộng sự (2006): RCT so sánh BA với cognitive therapy và thuốc, BA hiệu quả không kém, đặc biệt trầm cảm nặng (dai_y)"
+      ],
+      "co_che_hanh_vi": "Hoạt động theo lịch → tiếp xúc củng cố mastery/pleasure → cải thiện tâm trạng → giảm tránh né. Lặp lại có tín hiệu (cue) hình thành habit (Lally và cộng sự, 2010: hình thành thói quen trung vị khoảng 66 ngày); implementation intentions if-then (Gollwitzer & Sheeran, 2006 meta-analysis) giúp chuyển ý định thành hành vi đúng thời điểm"
+    },
+    "ma_tran_chuyen_dich_logic_le_nghi_sang_ba": [
+      {
+        "menh_de_kinh": "學而時習之，不亦說乎",
+        "logic_le_nghi": "Lễ = hành vi chuẩn mực lặp lại đúng nhịp, củng cố nội tại (duyệt) không cần phần thưởng ngoài",
+        "chuyen_dich_ba": "Activity scheduling dạng ritualized practice: gắn cue thời gian (thời), hành vi lặp (tập), tự đánh giá mastery/pleasure 0-10 (說 = intrinsic reinforcement)",
+        "ky_thuat_cu_the": ["Time-based scheduling", "Spaced repetition / deliberate practice framing", "Mastery-pleasure rating log", "If-then implementation intentions"]
+      },
+      {
+        "menh_de_kinh": "有朋自遠方來，不亦樂乎",
+        "logic_le_nghi": "Lễ mang tính xã hội: hội ngộ, đón tiếp, đồng hành là củng cố xã hội (lạc)",
+        "chuyen_dich_ba": "Social activation: behavioral experiments chống social avoidance; nghi thức giao tiếp định kỳ (chào hỏi, gặp mặt theo lịch) như cue-routine-reward chuỗi xã hội",
+        "ky_thuat_cu_the": ["Social rhythm scheduling", "Behavioral experiment: dự đoán vs kết quả khi chủ động kết nối", "Shared-activity ritual (ăn chung, đi bộ chung) theo lịch"]
+      },
+      {
+        "menh_de_kinh": "人不知而不慍，不亦君子乎",
+        "logic_le_nghi": "Quân tử hành lễ theo tiêu chí nội tại; không oán khi không được ghi nhận = tự chủ cảm xúc",
+        "chuyen_dich_ba": "Values-based activation independent of approval: hành vi theo giá trị dù không ai công nhận; exposure vi mô 'hành động mà không tìm validation'; distress tolerance thay vì phản ứng oán giận",
+        "ky_thuat_cu_the": ["Distress tolerance (DBT framing)", "Cognitive defusion khỏi approval-seeking (ACT framing)", "Graded exposure: act unnoticed micro-exercise", "Values card: hành vi theo giá trị không theo phần thưởng xã hội"]
+      }
+    ],
+    "khoa_hoc_nghien_thuc_phi_me_tin": [
+      "Hiệu quả nghi thức giải thích qua: (1) ordered action giảm lo âu (Norton & Gino, 2014, dai_y); (2) cue-routine-reward tạo tự động hóa (Duhigg, 2012, popular science framing); (3) củng cố operant (Skinner) qua mastery/pleasure",
+      "Phân biệt ritual lành mạnh vs compulsion: ritual healthy = linh hoạt, định hướng giá trị, ego-dystonic thấp; compulsion OCD = cứng nhắc, driven by anxiety, ego-dystonic cao (theo DSM-5-TR, dai_y). App gắn nhãn cảnh báo khi người dùng báo cáo hành vi ép buộc"
+    ],
+    "ung_dung_thuc_te_app": [
+      {
+        "tinh_nang": "Thẻ Tam tỉnh (曾子曰：吾日三省吾身 - Tăng Tử viết: Ngô nhật tam tỉnh ngô thân; Lunyu 1.4)",
+        "noi_dung": "Daily self-monitoring 3 câu CBT-hóa: (1) Hôm nay tôi đã thực hành điều học được chưa? (2) Tôi đã chủ động kết nối với ai? (3) Khi không được công nhận, tôi giữ được bình thản không?",
+        "co_so": "Self-monitoring là kỹ thuật lõi BA; 三省 là nguyên mẫu cổ"
+      },
+      {
+        "tinh_nang": "Ritual Logic Translator",
+        "noi_dung": "Nhập vấn đề hành vi (ví dụ: trì hoãn, né giao tiếp, nhạy cảm bị từ chối) → app xuất chuỗi BA 3 bước gắn nhãn kinh điển (thời tập / bằng hữu viễn phương / nhân bất tri bất uẩn) kèm Legge quote gốc"
+      },
+      {
+        "tinh_nang": "Lịch thực hành theo nhịp",
+        "noi_dung": "Time-based cue theo nguyên tắc 時習: gợi ý lặp lại theo spaced repetition, mastery/pleasure rating sau mỗi session"
+      },
+      {
+        "tinh_nang": "Thử thách xã hội vi mô",
+        "noi_dung": "Behavioral experiment 7 ngày: một hành vi kết nối nhỏ mỗi ngày, ghi dự đoán trước/kết quả sau (有朋自遠方來 clause)"
+      }
+    ]
+  },
+  "tich_hop_ba_goc_nhin": {
+    "luan_de_tong_hop": "Legge cung cấp lớp văn bản trung thành (base text); Wilhelm mở cầu nối sang Jung (archetype, temenos, shadow/persona); Cleary và Watts cung cấp lớp phê bình chống rigidity; khoa học hành vi hiện đại (BA) vận hành hóa logic lễ nghi thành cue-routine-reward + social activation + approval-independent action. Ba lớp: văn bản - ý nghĩa biểu tượng - kỹ thuật hành vi, không mê tín",
+    "tuyen_bo_gioi_han": "Nội dung giáo dục tâm lý, không thay thế trị liệu lâm sàng; người có trầm cảm nặng/rối loạn OCD cần chuyên gia"
+  },
+  "tai_lieu_tham_khao": [
+    "Legge, J. (1861/1893). The Chinese Classics, Vol. I. Hong Kong/Oxford.",
+    "Wilhelm, R. Kungfutse: Gespräche (Lun Yü). Jena: Eugen Diederichs.",
+    "Cleary, T. The Essential Confucius. HarperSanFrancisco.",
+    "Watts, A. (1957). The Way of Zen. / (1975). Tao: The Watercourse Way.",
+    "Jung, C. G. (1921). Psychological Types. / (1964). Man and His Symbols.",
+    "Jacobson, N. S., et al. (1996). Component analysis of CBT for depression.",
+    "Martell, C. R., Addis, M. E., & Jacobson, N. S. (2001). Depression in Context.",
+    "Dimidjian, S., et al. (2006). Randomized trial of behavioral activation...",
+    "Lally, P., et al. (2010). How are habits formed. European Journal of Social Psychology.",
+    "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions meta-analysis.",
+    "Norton, M. I., & Gino, F. (2014). Rituals research (dai_y)."
+  ],
+  "tuyen_bo_trai_nhiem": "Tài liệu chuẩn học thuật, phi mê tín; mọi dịch đại ý được gắn thẻ; bản Legge trích nguyên văn từ ấn bản công cộng 1893"
+}
