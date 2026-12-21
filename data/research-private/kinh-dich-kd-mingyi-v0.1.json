@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Minh Di 明夷",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-MINGYI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷",
+      "classical_text": "明夷：利艱貞。",
+      "content": "Quẻ Minh Di nói về ánh sáng bị che khuất trong hoàn cảnh bất lợi. Văn bản gợi cách bảo toàn sự sáng suốt khi môi trường bên ngoài không an toàn; không nên hiểu là phải im lặng trước mọi bất công. Bản diễn giải dự án nhấn mạnh bảo vệ an toàn, giữ chứng cứ và tìm hỗ trợ đáng tin trong giới hạn phù hợp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MINGYI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷 — Sơ Cửu 初九",
+      "classical_text": "初九：明夷于飛，垂其翼。君子于行，三日不食，有攸往，主人有言。",
+      "content": "Hào đầu mô tả con chim bay trong lúc ánh sáng bị che, phải hạ cánh và chịu thiếu thốn khi rời đi. Cách đọc hiện đại nhấn mạnh bảo toàn bản thân và mục tiêu trong môi trường bất lợi; không dự báo đói khát hoặc buộc người dùng phải chịu đựng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MINGYI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷 — Lục Nhị 六二",
+      "classical_text": "六二：明夷，夷于左股，用拯馬壯，吉。",
+      "content": "Hào hai dùng hình ảnh bị thương ở đùi trái và được ngựa khỏe giúp đỡ. Đây là biểu tượng văn bản, không phải dự báo chấn thương; cách đọc hiện đại nhấn mạnh tìm hỗ trợ kịp thời và tận dụng nguồn lực đáng tin.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MINGYI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷 — Cửu Tam 九三",
+      "classical_text": "九三：明夷于南狩，得其大首，不可疾貞。",
+      "content": "Hào ba mô tả cuộc săn phía Nam và tìm được người đứng đầu, nhưng cảnh báo không nên vội vã. Cách đọc dự án nhấn mạnh xử lý nguyên nhân gốc rễ cần thận trọng; không biến thành lời kêu gọi săn đuổi hoặc trừng phạt.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MINGYI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷 — Lục Tứ 六四",
+      "classical_text": "六四：入于左腹，獲明夷之心，于出門庭。",
+      "content": "Hào bốn nói đến việc đi sâu vào bên trong và hiểu được tâm điểm của sự che khuất, rồi rời khỏi cửa sân. Cách đọc hiện đại nhấn mạnh hiểu cơ chế gây hại và biết khi nào phải rời khỏi môi trường nguy hiểm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MINGYI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷 — Lục Ngũ 六五",
+      "classical_text": "六五：箕子之明夷，利貞。",
+      "content": "Hào năm nhắc đến Cơ Tử, nhân vật lịch sử/truyền thuyết trong bối cảnh nhà Thương, như hình tượng giữ chính đạo giữa hoàn cảnh tối tăm. Cần phân biệt lịch sử và truyền thuyết; không dùng để khuyên che giấu tội phạm hoặc chịu đựng bạo lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MINGYI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Minh Di 明夷 — Thượng Lục 上六",
+      "classical_text": "上六：不明晦，初登于天，後入于地。",
+      "content": "Hào cuối mô tả ánh sáng bị che hoàn toàn, từ vị trí cao rơi xuống thấp. Cách đọc dự án nhấn mạnh quyền lực thiếu sáng suốt có thể tự suy tàn; không dự báo tai họa cá nhân hoặc xã hội.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-43"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
