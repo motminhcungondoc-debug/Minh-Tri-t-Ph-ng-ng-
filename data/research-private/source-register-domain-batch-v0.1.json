@@ -312,6 +312,26 @@
       "url": "",
       "use": "Self-report reflection taxonomy; not canonical 12 căn cơ and not a psychological diagnostic",
       "status": "project_model"
+    },
+    {
+      "source_id": "SRC-KD-03",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Qian hexagram received text",
+      "creator": "Chinese Text Project",
+      "year": "classical text / digital transcription",
+      "url": "https://ctext.org/book-of-changes/qian",
+      "use": "Cross-check classical Chinese hexagram and line statements; verify against print edition before publication",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-04",
+      "module": "Kinh Dịch",
+      "title": "The Hexagram Statement of Qian",
+      "creator": "Edward L. Shaughnessy",
+      "year": 2022,
+      "url": "https://brill.com/display/book/9789004513945/BP000009.pdf",
+      "use": "Scholarly textual analysis; do not reproduce copyrighted translation",
+      "status": "open_access_academic_chapter"
     }
   ]
 }
