@@ -462,6 +462,56 @@
       "url": "https://bookofchanges.academy/hexagrams/12",
       "use": "Cross-check Pi hexagram and line statements; compare print witness",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-18",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Tong Ren hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-13",
+      "use": "Cross-check original Chinese; collate variants in lines 4 and 5",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-19",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da You hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-14",
+      "use": "Cross-check original Chinese; variant 亨/享 and 彭/尫 require print collation",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-20",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Qian (Modesty) hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-15",
+      "use": "Cross-check original Chinese; distinguish from Qian 乾 by ID and trigram",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-21",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Yu hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-16",
+      "use": "Cross-check original Chinese; line 4 variant needs print collation",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-22",
+      "module": "Kinh Dịch",
+      "title": "The Zhou Changes: Received Text and Early Manuscripts",
+      "creator": "Edward L. Shaughnessy",
+      "year": 2022,
+      "url": "https://brill.com/downloadpdf/book/9789004513945/BP000002.pdf",
+      "use": "Textual history and variants of the received text and early manuscripts",
+      "status": "open_access_academic_chapter"
     }
   ]
 }
