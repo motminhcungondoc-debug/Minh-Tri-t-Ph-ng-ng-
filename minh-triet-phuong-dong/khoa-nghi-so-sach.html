@@ -378,66 +378,33 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
 </div></section>
 </main><script>
 (function(){
- var input=document.getElementById("atlasSearchInput"),clear=document.getElementById("atlasSearchClear"),status=document.getElementById("atlasSearchStatus"),results=document.getElementById("atlasRecordResults");
- if(!input||!clear||!status||!results)return;
- var recordData=[],evidenceData={ritual_entries:[],work_witnesses:[]},sourceData=[],recordLoadError=false;
- var norm=function(s){return String(s||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim()};
- var searchable=Array.from(document.querySelectorAll(".atlas-section:not(.atlas-search-tools) .atlas-card, .atlas-section:not(.atlas-search-tools) .source, .atlas-section:not(.atlas-search-tools) .atlas-table tr"));
- function renderRecordResults(q){
-  results.replaceChildren();
-  if(recordLoadError){var err=document.createElement("p");err.className="atlas-record-note";err.textContent="Sổ tra cứu bổ sung chưa tải được. Danh mục chính vẫn dùng bình thường.";results.append(err);return 0}
-  if(!recordData.length){var loading=document.createElement("p");loading.className="atlas-record-note";loading.textContent="Đang nạp sổ tra cứu bổ sung…";results.append(loading);return 0}
-  if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Sổ tra cứu công khai có "+recordData.length+" tên đầu mục. Đây là chỉ mục tra cứu, không phải toàn văn văn bản nghi lễ.";results.append(note);return 0}
-  var found=recordData.filter(function(r){return norm([r.title,r.tradition_label,r.status_label].join(" ")).includes(q)});
-  if(!found.length){var empty=document.createElement("p");empty.className="atlas-record-note";empty.textContent="Sổ bổ sung chưa có mục phù hợp với từ khóa này.";results.append(empty);return 0}
-  var heading=document.createElement("p");heading.className="atlas-record-note";heading.textContent="Sổ tra cứu bổ sung: "+found.length+" / "+recordData.length+" mục phù hợp.";results.append(heading);
-  found.forEach(function(r){
-   var card=document.createElement("article");card.className="atlas-record-card";
-   var title=document.createElement("h4");title.textContent=r.title||"Chưa có tên";
-   var group=document.createElement("p");group.textContent=r.tradition_label||"Chưa phân nhóm";
-   var note=document.createElement("p");note.textContent=r.public_note||"Tên mục tham khảo; chưa phải toàn văn đã thẩm định.";
-   var tag=document.createElement("span");tag.className="atlas-record-status";tag.textContent=r.status_label||"Mục lục tham khảo";
-   card.append(title,group,note,tag);results.append(card);
-  });
-  return found.length;
- }
- function renderEvidenceResults(q){
-  var target=document.getElementById("atlasEvidenceResults");if(!target)return 0;target.replaceChildren();
-  if(recordLoadError){var error=document.createElement("p");error.className="atlas-record-note";error.textContent="Danh mục nghi lễ chưa tải được; hãy thử tải lại trang.";target.append(error);return 0}
-  var entries=evidenceData.ritual_entries||[];
-  if(!q){var note=document.createElement("p");note.className="atlas-record-note";note.textContent="Danh mục công khai có "+entries.length+" tên mục nghi lễ. Bản chứng và hồ sơ nguồn được quản lý riêng, không hiển thị trong chỉ mục này.";target.append(note);return 0}
-  var hits=entries.filter(function(x){return norm([x.title,x.han_title,x.kind,x.tradition].join(" ")).includes(q)});
-  var heading=document.createElement("p");heading.className="atlas-record-note";heading.textContent="Danh mục nghi lễ: "+hits.length+" kết quả.";target.append(heading);
-  if(!hits.length){var empty=document.createElement("p");empty.className="atlas-record-note";empty.textContent="Không có mục nghi lễ phù hợp.";target.append(empty);return 0}
-  hits.slice(0,120).forEach(function(x){var card=document.createElement("article");card.className="atlas-record-card";var title=document.createElement("h4");title.textContent=(x.title||"Chưa có tên")+(x.han_title?" · "+x.han_title:"");var group=document.createElement("p");group.textContent=[x.kind,x.tradition].filter(Boolean).join(" · ");var note=document.createElement("p");note.textContent="Mục lục tham khảo; chưa phải toàn văn văn bản nghi lễ.";card.append(title,group,note);target.append(card)});
-  return hits.length;
- }
+ var input=document.getElementById("atlasSearchInput"),clear=document.getElementById("atlasSearchClear"),status=document.getElementById("atlasSearchStatus"),results=document.getElementById("atlasRecordResults"),evidence=document.getElementById("atlasEvidenceResults");
+ if(!input||!clear||!status)return;
+ var norm=function(value){return String(value||"").toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim()};
+ var searchable=Array.from(document.querySelectorAll(".atlas-section:not(.atlas-search-tools) .atlas-card, .atlas-section:not(.atlas-search-tools) .atlas-table tr"));
+ if(results)results.textContent="Danh mục nội dung đang được biên tập và kiểm tra theo từng nhóm.";
+ if(evidence)evidence.textContent="Các nhóm nghi lễ được trình bày riêng; không ghép bản khác truyền thống thành một văn bản chung.";
  function apply(){
-  var q=norm(input.value),matches=0;
+  var query=norm(input.value),matches=0;
   searchable.forEach(function(node){
-   var text=norm(node.textContent),hit=!q||text.includes(q);
+   var hit=!query||norm(node.textContent).includes(query);
    node.classList.toggle("atlas-search-hidden",!hit);
-   if(hit&&q)matches++;
-   node.querySelectorAll("li").forEach(function(li){
-    var itemHit=!q||norm(li.textContent).includes(q);
-    li.classList.toggle("atlas-search-hidden",!itemHit);
-    if(itemHit&&q)matches++;
+   if(hit&&query)matches++;
+   node.querySelectorAll("li").forEach(function(item){
+    var itemHit=!query||norm(item.textContent).includes(query);
+    item.classList.toggle("atlas-search-hidden",!itemHit);
+    if(itemHit&&query)matches++;
    });
   });
   document.querySelectorAll(".atlas-section:not(.atlas-search-tools)").forEach(function(section){
-   var units=section.querySelectorAll(".atlas-card:not(.atlas-search-hidden),.source:not(.atlas-search-hidden),.atlas-table tr:not(.atlas-search-hidden)");
-   section.classList.toggle("atlas-search-hidden",!!q&&units.length===0);
+   var units=section.querySelectorAll(".atlas-card:not(.atlas-search-hidden),.atlas-table tr:not(.atlas-search-hidden)");
+   section.classList.toggle("atlas-search-hidden",!!query&&units.length===0);
   });
-  var recordMatches=renderRecordResults(q),evidenceMatches=renderEvidenceResults(q);
-  status.textContent=q?("Nội dung trang: "+matches+" mục/nhóm; sổ sớ: "+recordMatches+" / "+recordData.length+"; bằng chứng/nguồn: "+evidenceMatches+" kết quả."):("Tra cứu toàn trang, "+recordData.length+" đầu mục sớ, "+(evidenceData.ritual_entries||[]).length+" mục nghi lễ, "+(evidenceData.work_witnesses||[]).length+" bản chứng và "+sourceData.length+" nguồn.");
+  status.textContent=query?("Nội dung trang: "+matches+" mục/nhóm phù hợp."):("Tìm kiếm trong các nội dung đang hiển thị trên trang.");
  }
  input.addEventListener("input",apply);
  clear.addEventListener("click",function(){input.value="";apply();input.focus()});
  apply();
- Promise.all(["../data/catalog/so-register-extended.json","../data/catalog/ritual-evidence-register.json","../data/catalog/source-register.json"].map(function(url){return fetch(url).then(function(r){if(!r.ok)throw new Error("catalogue");return r.json()})})).then(function(data){
-  if(!data[0]||!Array.isArray(data[0].records)||!data[1]||!Array.isArray(data[1].ritual_entries)||!Array.isArray(data[1].work_witnesses)||!data[2]||!Array.isArray(data[2].sources))throw new Error("schema");
-  recordData=data[0].records;evidenceData=data[1];sourceData=data[2].sources;apply();
- }).catch(function(){recordLoadError=true;apply()});
 })();
 </script>
 <script>
