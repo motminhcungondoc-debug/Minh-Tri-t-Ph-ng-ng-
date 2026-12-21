@@ -39,7 +39,7 @@ await writeFile(resolve(out, 'robots.txt'),
   'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n', 'utf8');
 await writeFile(resolve(out, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n' +
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+  '<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">' +
   urls.map(path => '<url><loc>' + origin + path + '</loc></url>').join('') +
   '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
@@ -75,4 +75,4 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
-console.log('PASS: 9 approved HTML routes copied; internal seed, templates and research drafts excluded.');
+console.log('PASS: 10 approved HTML routes copied; internal seed, templates and research drafts excluded.');
