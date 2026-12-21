@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v49';
+const CACHE='minh-triet-app-shell-v50';
 const FILES=[
   './',
   './index.html',
@@ -22,10 +22,6 @@ const FILES=[
   '../src/human-understanding/preliminary-report.js',
   '../src/phat-so-hoc/birth-reading.js',
   '../data/catalog/knowledge-domains.json',
-  '../data/catalog/source-register.json',
-  '../data/catalog/so-register-extended.json',
-  '../data/catalog/ritual-evidence-register.json',
-  '../data/catalog/ritual-collections.json',
   '../data/catalog/phat-so-hoc-profile-modules-v2.json',
   './images/psh-profile-map.svg',
   './images/psh-bazi-calendar.svg',
