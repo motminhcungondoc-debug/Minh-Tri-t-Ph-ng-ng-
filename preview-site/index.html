@@ -323,6 +323,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <nav class="bottom" aria-label="Điều hướng chính trên điện thoại" role="navigation"><button class="active" data-screen="home" aria-current="page" title="Tổng quan"><b>⌂</b>Tổng quan</button><button data-screen="understand" title="Thấu hiểu bản thân"><b>◉</b>Thấu hiểu</button><button data-screen="library" title="Thư viện tri thức"><b>▤</b>Tri thức</button><button data-screen="lookup" title="Tra chữ Hán và Hán Nôm"><b>文</b>Tra chữ</button><button data-screen="digitize" title="Xưởng số hóa văn bản"><b>▧</b>Số hóa</button><button data-screen="calligraphy" title="Thư pháp"><b>筆</b>Thư pháp</button><button data-screen="research" title="Khoa nghi và biên khảo"><b>卷</b>Biên khảo</button><button data-screen="reading" title="Sách đọc nhẹ"><b>📖</b>Sách</button><button data-screen="tools" title="Công cụ tính"><b>⌘</b>Công cụ</button><button data-screen="modules" title="Các mô-đun"><b>✧</b>Mô-đun</button><button data-screen="profile" title="Hồ sơ và cài đặt"><b>⚙</b>Hồ sơ</button></nav>
 </div>
 <script>
+function safeText(v){
+ return String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function safeHref(v){
+ try{
+  const url=new URL(String(v),window.location.href);
+  if((url.protocol==='https:'||url.protocol==='http:')&&url.origin===window.location.origin)return url.href;
+ }catch{}
+ return '#';
+}
 const screens=[...document.querySelectorAll('.screen')],nav=[...document.querySelectorAll('[data-screen]')];
 function go(id){const target=document.getElementById(id);if(!target)return;screens.forEach(s=>s.classList.toggle('active',s.id===id));nav.forEach(b=>{const active=b.dataset.screen===id;b.classList.toggle('active',active);b.setAttribute('aria-controls',b.dataset.screen);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});document.querySelector('.bottom .active')?.scrollIntoView({block:'nearest',inline:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 nav.forEach(b=>b.addEventListener('click',()=>go(b.dataset.screen)));
