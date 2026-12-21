@@ -29,6 +29,6 @@ test('rejects invalid Gregorian and lunar inputs',()=>{
  assert.throws(()=>lunar.convertSolar2Lunar(29,2,2025),RangeError);
  assert.throws(()=>lunar.convertSolar2Lunar(1,1,1799),RangeError);
  assert.throws(()=>lunar.convertSolar2Lunar(1,1,2026,15),RangeError);
- assert.throws(()=>lunar.convertLunar2Solar(1,2,2023,1,7),RangeError);
+ assert.throws(()=>lunar.convertLunar2Solar(1,2,2024,1,7),RangeError);
  assert.throws(()=>lunar.convertLunar2Solar(31,1,2026,0,7),RangeError);
 });
