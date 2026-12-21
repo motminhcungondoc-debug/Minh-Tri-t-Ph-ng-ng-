@@ -28,6 +28,7 @@ for (const [source, target] of pages) await copy(source, target);
 
 const urls = [
   '/', '/minh-triet-phuong-dong/',
+  '/phong-thuy/',
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
