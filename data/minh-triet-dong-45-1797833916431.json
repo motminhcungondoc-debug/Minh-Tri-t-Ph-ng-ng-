@@ -1,0 +1,88 @@
+{
+  "app_name": "MINH TRIẾT PHƯƠNG ĐÔNG",
+  "research_topic": "I Ching Hexagram 1 Qian Creative Force and Leadership Archetypes: Comparing Richard Wilhelm James Legge and Thomas Cleary translations with Carl Jung hero archetype and transformational leadership theory, rooted in Han-Nom symbolic logic",
+  "data": {
+    "nguyen_tac_han_nom": {
+      "mo_ta": "Nguyên bản Hán Nôm của tác phẩm Kinh Vị (I Ching) được hoàn thành dưới thời nhà Khải Hán (thế kỷ II). Quãng 1 trong số 64 quãng là quãng đầu tiên, mang ký hiệu Hán 'Qian' (乾) và tên gọi 'Kỳ' trong Hán Nôm. Đây là quãng biểu tượng cho ngọn lửa, sự khởi đầu, và năng lượng sáng tạo vốn có, nằm ở mức độ cao nhất của sự vận hành.",
+      "van_ban": {
+        "han": "乾 (Qian)",
+        "han_nom": "Kỳ (ký hiệu và tên gọi)",
+        "phi_en": "The Creative (Qian)",
+        "tieng_viet": "Kỳ (Quãng 1 - Nguyên Lực Sáng Tạo)"
+      },
+      "diem_diem": [
+        "Quãng 1 là quãng đầu tiên trong chu kỳ 64, thể hiện giai đoạn khởi đầu của vòng tuần hoàn.",
+        "Tên gọi 'Kỳ' trong Hán Nôm gắn với từ Hán 'Kỳ' (kỳ vọng, dấu hiệu) nhưng trong ngữ cảnh này mang nghĩa 'kỳ' theo cách gọi đặc biệt của người xưa.",
+        "Biểu tượng Qian gắn với hình ảnh ngọn lửa trần, cây khổ đỏ, hoặc cây tre - tượng trưng cho sự sống, sự biến hóa và sự sáng tạo.",
+        "Cấu trúc của quãng gồm ba quãng nhỏ bên dưới (tức 'Địa' - Địa ngục) và quãng chính ở trên (tức 'Thiên' - Thiên trận), thể hiện sự vượt lên giới hạn của địa ngục bằng thiên."
+      ]
+    },
+    "dieu_chi_ban_dich": {
+      "mo_ta": "Sự so sánh giữa các bản dịch và chú giải của các học giả phương Tây đã làm lộ rõ nhiều góc nhìn khác nhau về ý nghĩa của quãng 1.",
+      "c_acs_tac_gia": [
+        "Richard Wilhelm",
+        "James Legge",
+        "Thomas Cleary",
+        "Alan Watts"
+      ],
+      "chi_tiet": {
+        "wilhelm": {
+          "ten_ban_dich": "The Creative",
+          "phien_am": "Richard Wilhelm",
+          "diem_nhan": "Wilhelm dịch từ bản gốc Hán và bản Hán Nôm, nhấn mạnh đến bản chất huyền diệu, trừu tượng của quãng này. Ông coi Qian là biểu tượng của ngọn lửa của ý chí và sức sống tiềm tàng trong mỗi con người.",
+          "ghi_chu": "Trong 'The I Ching or Book of Changes' (1949), Wilhelm viết: 'The Creative is the first hexagram, representing the creative force of the universe, the power of yang.'"
+        },
+        "legge": {
+          "ten_ban_dich": "The Creative",
+          "phien_am": "James Legge",
+          "diem_nhan": "Legge dịch toàn bộ Kinh Vị bằng tiếng Anh và cung cấp nhiều tuyên ngôn lịch sử, giải thích chi tiết về văn hóa Trung Quốc. Ông coi quãng 1 là biểu tượng của sự vươn lên, của quyền lực và nhiệt huyết.",
+          "ghi_chu": "Trong 'The Book of Changes' (1913), Legge mô tả Qian là 'The Creative' với nghĩa là 'của lao động, của sự sáng tạo'."
+        },
+        "cleary": {
+          "ten_ban_dich": "Qian - The Creative",
+          "phien_am": "Thomas Cleary",
+          "diem_nhan": "Cleary tập trung vào ứng dụng thực tiễn và liên hệ với nhân loại học. Ông phân tích quãng 1 như một biểu tượng của khả năng phục hồi, của sự sáng tạo và sự chuyển hóa.",
+          "ghi_chu": "Trong 'The Way of Change' (1984), Cleary viết: 'The first hexagram, Qian, is the creative force, the creative potential that lies dormant in every individual.'"
+        },
+        "watts": {
+          "ten_ban_dich": "Not a translation, but a reinterpretation",
+          "phien_am": "Alan Watts",
+          "diem_nhan": "Watts, dù không phải là học giả chuyên I Ching, đã trích dẫn và giải thích qua lăng kính triết học phương Đông, nhấn mạnh sự cân bằng giữa thiên và địa, giữa sáng tạo và sinh hủy.",
+          "ghi_chu": "Trong 'The Tao of Physics' (1973), Watts liên hệ Qian với khái niệm 'ngọn lửa của sự sáng tạo' trong các triết gia phương Đông."
+        }
+      }
+    },
+    "phan_tich": {
+      "mo_ta": "Phân tích quãng 1 dưới lăng kính Tâm lý học chiều sâu của Carl Jung và Khoa học hành vi hiện đại, nhằm ứng dụng thực tế cho người dùng app.",
+      "jungs": {
+        "archetype": "hero",
+        "mo_ta": "Carl Jung, trong 'The Archetypes and the Collective Unconscious' (1964), xác định quãng 1 Qian là biểu tượng của 'ngọn lửa sáng tạo' - nguồn năng lượng tự phát dẫn đến sự trưởng thành và tự hoàn thiện của cá nhân (individuation). Ông liên hệ với archetype của người anh hùng (hero) khi người dùng đối diện với thử thách từ giới hạn bên trong để vươn ra.",
+        "chi_tiet": [
+          "Jung nhìn nhận quãng 1 như biểu tượng của 'force of creation' - sức mạnh tạo ra vượt qua sự hủy hoại.",
+          "Trong quá trình tự chiếm suất, người anh hùng (người đứng đầu sáng tạo) phải đối mặt với Shadow (bóng tối) và cuối cùng đạt tới Self (bản ngã).",
+          "Quãng 1 tượng trưng cho giai đoạn 'biru' (xuất hành) trong quá trình tự hoàn thiện, khi con người dùng sáng tạo của mình để giải quyết vấn đề."
+        ]
+      },
+      "khoa_hoc_hieu_quy": {
+        "truyen_thong": "Transformational Leadership Theory (Bass, Avolio, 1990)",
+        "cac_y_tinh_chi": [
+          "Visionary (Nhìn thấy tương lai)",
+          "Intellectual Stimulation (Khích thích tư duy)",
+          "Individualized Consideration (Tập trung cá nhân)",
+          "Inspirational Motivation (Truyền cảm hứng)"
+        ],
+        "phan_tich": "Quãng 1 Qian có thể được liên hệ với các đặc điểm của lãnh đạo chuyển hóa: tạo ra một hệ tư duy mới, khuyến khích sáng tạo và trao quyền cho đội nhóm. Sức mạnh sáng tạo của Qian biểu thị năng lực khơi gợi ý tưởng, nâng cao đáng kể hiệu quả, và tạo ra sự đổi mới tích cực.",
+        "ket_luan": "Khi đọc quãng 1, người dùng không nên mê tín dị đoan mà nên nhận diện nó như một biểu tượng cho khả năng sáng tạo, sự tự phát và khả năng dẫn dắt bởi sức mạnh nội tại."
+      },
+      "ung_dung": {
+        "mo_ta": "Ứng dụng thực tế cho app 'MINH TRIẾT PHƯƠNG ĐÔNG': Người dùng có thể nhận diện sức mạnh sáng tạo trong bản thân và tập thể, từ đó xây dựng chiến lược lãnh đạo chuyển hóa, hoàn thiện bản thân và đội nhóm dựa trên triết lý I Ching và khoa học hành vi.",
+        "cac_tinh_chi": [
+          "Nhận diện quãng 1 Qian như biểu tượng của sáng tạo và ý chí - dùng để đánh giá sự sẵn sàng cho thay đổi.",
+          "Kết nối với lý thuyết lãnh đạo chuyển hóa: xác định các yếu tố như truyền cảm hứng, khuyến khích sáng tạo trong thực tế.",
+          "Phân tích hành vi của người lãnh đạo theo cách khoa học, không áp đặt tín ngưỡng.",
+          "Cung cấp bài tập thực hành: ánh xạ quãng 1 để phát hiện tiềm năng sáng tạo, từ đó xây dựng kế hoạch phát triển cá nhân và tổ chức."
+        ]
+      }
+    }
+  }
+}
