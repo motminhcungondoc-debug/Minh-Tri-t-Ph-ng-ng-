@@ -1,0 +1,154 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Kinh Dịch — Quẻ Càn 乾",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-QIAN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Càn — 乾",
+      "classical_text": "乾：元亨利貞",
+      "content": "Quẻ Càn gồm sáu hào dương, thường được đọc qua hình tượng trời và sức vận động mạnh. Trong bản văn, bốn chữ nguyên–hanh–lợi–trinh tạo thành lời quẻ cô đọng; các truyền thống chú giải không hoàn toàn đồng nhất về cách hiểu từng chữ. Bản diễn giải của dự án xem đây là lời mời suy xét sức khởi đầu, khả năng thông suốt, lợi ích chính đáng và sự bền vững đúng mực — không phải lời bảo đảm thành công.",
+      "textual_note": "Giữ riêng quái từ, Tượng truyện, Văn ngôn và lời bình hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-03",
+        "SRC-KD-04"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-02",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Sơ Cửu 初九",
+      "classical_text": "初九：潛龍勿用",
+      "content": "Hào đầu mô tả rồng còn ẩn, chưa đến lúc sử dụng sức mạnh. Cách đọc thực hành của dự án nhấn vào thời điểm: năng lực hoặc cơ hội chưa đủ điều kiện để đưa ra hành động công khai. “Chưa dùng” không có nghĩa phủ nhận năng lực hay cam chịu; cần xem điều kiện nào còn thiếu và chuẩn bị điều gì.",
+      "textual_note": "Không biến hào thành dự báo rằng người hỏi chắc chắn thất bại nếu hành động.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-03",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Cửu Nhị 九二",
+      "classical_text": "九二：見龍在田，利見大人",
+      "content": "Hình tượng rồng xuất hiện nơi đồng nội cho thấy năng lực đã bắt đầu được nhận ra trong một môi trường cụ thể. Lời hào nhắc đến việc gặp bậc đại nhân; trong cách diễn giải hiện đại, có thể đặt câu hỏi về người cố vấn, môi trường học hỏi và cơ hội hợp tác. Không được biến câu này thành cam kết rằng một nhân vật quyền lực sẽ xuất hiện.",
+      "textual_note": "Các bản có dị văn/khác biệt chữ; phải đối chiếu ấn bản trước khi chốt văn bản Hán.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-04",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Cửu Tam 九三",
+      "classical_text": "九三：君子終日乾乾，夕惕若；厲，无咎",
+      "content": "Hào ba mô tả người quân tử siêng năng suốt ngày và vẫn thận trọng vào buổi tối; hoàn cảnh có nguy cơ nhưng có thể tránh lỗi nhờ tỉnh táo. Trọng tâm không phải làm việc không nghỉ, mà là duy trì nỗ lực cùng khả năng tự kiểm tra. Khi áp dụng, cần phân biệt tinh tấn với kiệt sức.",
+      "textual_note": "Không dùng lời hào để cổ vũ lao động quá sức hoặc bỏ qua sức khỏe.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-05",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Cửu Tứ 九四",
+      "classical_text": "九四：或躍在淵，无咎",
+      "content": "Hào bốn đặt hình tượng ở ngưỡng chuyển động: có thể vươn lên nhưng vẫn ở vực sâu. Cách đọc của dự án xem đây là giai đoạn thử bước, đánh giá rủi ro và chưa cần tự ép mình phải tiến hoặc lùi tuyệt đối. Quyết định cần dựa trên dữ kiện thực tế, không dựa riêng vào quẻ.",
+      "textual_note": "Từ “hoặc” gợi tính chưa xác định; không ép thành một kết luận duy nhất.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-06",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Cửu Ngũ 九五",
+      "classical_text": "九五：飛龍在天，利見大人",
+      "content": "Hào năm đặt hình tượng rồng ở vị trí cao, gắn với khả năng hành động có ảnh hưởng. Lời hào vẫn nhắc đến việc gặp bậc đại nhân; cách đọc có trách nhiệm nhấn mạnh năng lực đi cùng nghĩa vụ, tham vấn và lợi ích chung. Không diễn giải thành lời hứa chắc chắn về quyền lực, danh tiếng hoặc giàu có.",
+      "textual_note": "Không biến vị trí hào thành xếp hạng giá trị con người.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-03",
+        "SRC-KD-04"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-07",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Thượng Cửu 上九",
+      "classical_text": "上九：亢龍有悔",
+      "content": "Hào trên cùng mô tả rồng lên quá cao và có điều đáng hối tiếc. Đây là cảnh báo về sự quá mức, không biết giới hạn hoặc tiếp tục tiến khi điều kiện đã đổi. Bản diễn giải của dự án đặt câu hỏi: dấu hiệu nào cho thấy cần điều chỉnh, chia sẻ quyền lực hoặc dừng lại?",
+      "textual_note": "Không dùng hào để đe dọa người hỏi rằng tai họa chắc chắn xảy ra.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-08",
+      "module_id": "KINH_DICH",
+      "title": "Càn — Dụng Cửu 用九",
+      "classical_text": "用九：見羣龍无首，吉",
+      "content": "Dụng Cửu là lời đặc biệt gắn với quẻ thuần Càn, không phải một hào thứ bảy trong cấu trúc sáu hào. Văn bản nói đến hình ảnh nhiều rồng mà không có một đầu mối độc tôn; cách đọc hiện đại có thể gợi suy nghĩ về phối hợp và tránh độc đoán. Phải ghi rõ đây là lời đặc biệt của quẻ, không cộng vào 384 hào.",
+      "textual_note": "Giữ riêng Dụng Cửu trong schema; không tính thành hào thứ bảy.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
