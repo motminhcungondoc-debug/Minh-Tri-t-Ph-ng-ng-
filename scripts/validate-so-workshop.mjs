@@ -110,7 +110,7 @@ assert.equal(hanSowLibrary.public_allowed, false, 'Unreviewed original Han-text 
 assert.equal(new Set(hanSowLibrary.records.map(record => record.id)).size, hanSowLibrary.records.length, 'Every original Han-text sớ must have a unique stable ID');
 for (const record of hanSowLibrary.records) {
   assert.equal(record.record_type, 'minh_triet_new_han_composition', 'New texts must never be mislabeled as historical witnesses');
-  assert.match(record.text_han, /[\\u3400-\\u9FFF]/u, 'Every sớ body must contain Han characters');
+  assert.match(record.text_han, /[\u3400-\u9FFF]/u, 'Every sớ body must contain Han characters');
   assert.doesNotMatch(record.text_han, /[A-Za-zÀ-ỹ]/u, 'The sớ body must not contain Latin or Quốc ngữ characters');
   assert.ok(record.internal_translation_vi && record.han_viet_reading_status === 'awaiting_han_nom_specialist', 'Internal translation and reading review must remain separate from the sớ body');
   assert.equal(record.fields.length, record.field_map.length, 'Each form field must have one Han label and mapping');
