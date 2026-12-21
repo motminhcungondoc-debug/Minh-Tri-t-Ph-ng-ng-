@@ -138,7 +138,28 @@ Không chốt giá hoặc mở thanh toán ở phiên bản này. Giá chỉ l�
 - Validator build chỉ cho phép đúng route đã duyệt; không xuất tài liệu nghiên cứu nội bộ.
 - Mọi engine phong thủy truyền thống phải có test vectors được chuyên gia phản biện trước khi gắn nhãn "đã tính".
 
-## 9. Trạng thái v0.1
+
+## 10. Benchmark đối thủ — rà soát công khai ngày 21/12/2026
+
+| Sản phẩm | Năng lực công khai được mô tả | Bài học / yêu cầu cạnh tranh |
+|---|---|---|
+| KiDoSo — La Bàn Phong Thủy & Lỗ Ban | Công bố đo phương vị, nhiều công cụ đo, thước Lỗ Ban, lưu hồ sơ khảo sát, xuất PDF, offline và lưu dữ liệu tại thiết bị. | Minh Triết không thể chỉ có một mặt la bàn. Phải nối hồ sơ nhà → mặt bằng → đo đạc → ghi chú → so sánh trường phái → báo cáo; quyền riêng tư local-first là điểm cần giữ. |
+| La Bàn Việt | Công bố la kinh nhiều vòng: 24 sơn, 60 long, 72 xuyên sơn, 120 phân kim, vòng quẻ và tiết khí; hiệu chỉnh theo vùng địa lý. | Cần nghiên cứu la kinh theo từng lớp và kiểm chứng thuật toán; không tuyên bố có la kinh chuyên nghiệp nếu chưa có dữ liệu và test vector. |
+| Phùng Gia FengShui | Công bố la bàn số, la bàn 24 sơn, hiệu chỉnh cảm biến, lưu ảnh số đo; nội dung kiến thức và một số tiện ích mở rộng. | Cần cảm biến có quyền, hướng dẫn hiệu chuẩn, lưu biên bản đo và cảnh báo sai số; không nói chính xác tuyệt đối. |
+| Phong Thủy Việt — La Bàn 360 | Công bố la bàn, nhiều vòng đo, các loại thước Lỗ Ban và thư viện kiến thức. | Cần tách kiến thức với công cụ đo; mọi thước phải hiển thị đúng hệ và mục đích. |
+| Tường Minh Feng Shui | Video giới thiệu ứng dụng có đo 24 sơn/Đại Quái, GPS/bản đồ, tinh bàn Huyền Không, phối Du Niên Bát Trạch và lưu hồ sơ. | Tính năng cao cấp đã có đối thủ mô tả; Minh Triết cần rule registry có thể kiểm tra, so sánh trường phái và báo cáo giải thích từng bước thay vì chỉ thêm nút. |
+
+Nguồn tham khảo nội bộ:
+- KiDoSo: https://kidoso.vn/compass?lang=vi
+- La Bàn Việt: https://thuvienphongthuy.vn/apps/3/null
+- Phùng Gia: https://phongthuyphunggia.com/la-ban-phong-thuy-phung-gia
+- Google Play — La Bàn Phong Thủy Fansipan: https://play.google.com/store/apps/details?hl=vi&id=vn.azizion.labanphongthuy
+- Google Play — Phong Thủy Việt La Bàn 360: https://play.google.com/store/apps/details?hl=vi&id=com.iceteaencode.phongthuyviet
+- Tường Minh: https://www.youtube.com/watch?v=Ny9KwcTZX3k
+
+Đây là rà soát mô tả công khai, không phải kiểm thử thiết bị hay kiểm chứng độ chính xác thuật toán của đối thủ. Không sao chép giao diện, nội dung, mã nguồn hoặc cơ sở dữ liệu. Phải kiểm thử trực tiếp các tác vụ cốt lõi trước khi tuyên bố vượt đối thủ.
+
+## 11. Trạng thái v0.1
 
 Đã có: hồ sơ gia chủ cục bộ, mô hình 3D khái niệm có thể xoay, nhập góc phương vị, phân cung địa lý 8 hướng, ghi chú khu vực, checklist hành nghề, nội dung học viện cơ bản, báo cáo in và xuất JSON.
 
