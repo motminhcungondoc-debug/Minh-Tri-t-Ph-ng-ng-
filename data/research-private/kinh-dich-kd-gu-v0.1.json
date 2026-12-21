@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Cổ 蠱",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-GU-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱",
+      "classical_text": "蠱：元亨。利涉大川。先甲三日，後甲三日。",
+      "content": "Quẻ Cổ nói về tình trạng hư hỏng, trì trệ hoặc vấn đề được tích tụ qua thời gian và nhu cầu sửa chữa có tính toán. Quái từ nhấn mạnh việc chuẩn bị trước và theo dõi sau khi bắt đầu thay đổi. Các hào dùng hình ảnh cha/mẹ trong trật tự gia đình cổ; không áp đặt vai trò giới hoặc đổ lỗi cho cha mẹ hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GU-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱 — Sơ Lục 初六",
+      "classical_text": "初六：幹父之蠱，有子考，无咎，厲終吉。",
+      "content": "Hào đầu mô tả việc sửa chữa vấn đề được truyền lại từ thế hệ trước. Cách đọc hiện đại nhấn mạnh nhận diện di sản của một sai sót và sửa nó có trách nhiệm; không quy mọi vấn đề gia đình cho cha mẹ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GU-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱 — Cửu Nhị 九二",
+      "classical_text": "九二：幹母之蠱，不可貞。",
+      "content": "Hào hai dùng hình tượng “sửa việc của mẹ” và cảnh báo không nên cứng nhắc. Đây là ngôn ngữ gia đình cổ cần chú giải phê bình; cách đọc hiện đại là chọn cách điều chỉnh mềm dẻo, không làm tổn thương thêm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GU-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱 — Cửu Tam 九三",
+      "classical_text": "九三：幹父之蠱，小有悔，无大咎。",
+      "content": "Hào ba nói đến sửa chữa sai sót có thể gây chút hối tiếc nhưng không thành lỗi lớn. Cách đọc dự án nhấn mạnh cải cách có thể tạo khó chịu ngắn hạn; cần có kế hoạch và đánh giá hệ quả.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GU-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱 — Lục Tứ 六四",
+      "classical_text": "六四：裕父之蠱，往見吝。",
+      "content": "Hào bốn cảnh báo dung túng hoặc để vấn đề cũ tiếp tục mà không sửa. Cách đọc hiện đại nhấn mạnh phân biệt bao dung với né tránh trách nhiệm; không kết luận mọi sự nhẫn nhịn đều xấu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GU-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱 — Lục Ngũ 六五",
+      "classical_text": "六五：幹父之蠱，用譽。",
+      "content": "Hào năm nói đến việc sửa chữa có thể nhận được sự ghi nhận. Cách đọc dự án nhấn mạnh cải tổ cần có năng lực, người hỗ trợ và sự minh bạch; không hứa hẹn danh tiếng hoặc thành công.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GU-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cổ 蠱 — Thượng Cửu 上九",
+      "classical_text": "上九：不事王侯，高尚其事。",
+      "content": "Hào cuối mô tả người không phụng sự vương hầu mà giữ công việc cao quý của mình. Cách đọc hiện đại nhấn mạnh có thể chọn con đường độc lập, nhưng không đồng nghĩa với quyền đứng ngoài mọi trách nhiệm cộng đồng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-24"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
