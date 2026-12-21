@@ -73,7 +73,7 @@ function convertSolar2Lunar(day,month,year,timeZone=7){
  let monthStart=newMoonDay(k+1,timeZone);
  if(monthStart>dayNumber)monthStart=newMoonDay(k,timeZone);
  let a11=lunarMonth11(year,timeZone),b11=a11,lunarYear;
- if(a11>=monthStart){lunarYear=year;b11=lunarMonth11(year-1,timeZone);}
+ if(a11>=monthStart){lunarYear=year;b11=a11;a11=lunarMonth11(year-1,timeZone);}
  else{lunarYear=year+1;b11=lunarMonth11(year+1,timeZone);}
  const lunarDay=dayNumber-monthStart+1;
  const diff=int((monthStart-a11)/29);
