@@ -96,7 +96,7 @@ function guiBaoCaoSangHangNgay() {
     });
 
     var topFive = completedExamples.slice(-5);
-    var subject = '[MINH TRIẾT] Báo cáo điều hành Founder — ' + today;
+    var subject = 'Báo cáo sáng nay — MINH TRIẾT — ' + today;
     var body = [
       'MINH TRIẾT PHƯƠNG ĐÔNG — BÁO CÁO ĐIỀU HÀNH',
       'Ngày: ' + today + ' (Asia/Ho_Chi_Minh)',
