@@ -1,0 +1,60 @@
+{
+  "1_nguon_han_nom": {
+    "van_ban_goc": "Analects 12.22: \"子曰：「仁者愛人。」\" / Analects 2.3: \"夫子曰：「不仁者不可以久處約，不可以長處立。」",
+    "ma_han_tu": "仁 / 礼",
+    "doc_am_viet": "Nhân / Lệ",
+    "doc_am_mandarin": "Rén / Lǐ",
+    "chi_tiet_van_ban": "Nhẫn (Ren) biểu thị lòng nhân ái, bi trì và tình tình tỉ mỉ với mọi sinh linh. Lǐ (Li) biểu thị hệ thống lễ nghi, quy tắc đạo đức, trật tự xã hội và phong nghi thức điều chỉnh mối quan hệ con người."
+  },
+  "2_trans_tay_quoc_te": {
+    "frame_so_sieu": {
+      "james_legge": {
+        "phien_dan": "The Chinese Classics (1861–1893, Sacred Books of the East)",
+        "doi_tuong_ren": "Benevolence – ái chính đức tính nhân hậu làm cốt lõi của đời sống đạo đức.",
+        "doi_tuong_li": "Propriety – hệ thống lễ nghi và rắc rối đạo đức xã hội keeping con người trong đường nên.",
+        "chu_ghi": "Legge coi Nhẫn là phẩm chất tích cực cần tuân luyện, Li là hình thức kiến tạo đạo đức bền vững."
+      },
+      "richard_wilhelm": {
+        "phien_dan": "I Ching & Confucian Commentaries (1920s German edition)",
+        "doi_tuong_ren": "Nhân ái nội tại, điều chỉnh với lực lượng khuân khuân của vũ trụ, không đơn thuần là quy tắc xã hội.",
+        "doi_tuong_li": "Lễ nghi làm mượt đồng bộ cá nhân với tôn giáo/kỷ luật tự nhiên, là \"cơ chế đàm phán\" giữa bản năng và văn minh.",
+        "chu_ghi": "Wilhelm nhấn mạnh Nhẫn là thái độ tâm hồn, Li là hình thức phát biểu củaDao trong đời sống konkret."
+      },
+      "thomas_cleary": {
+        "phien_dan": "The Analects (1990s English translation, mindfulness/management focus)",
+        "doi_tuong_ren": "Human-heartedness – đạo đức khởi nguồn từ tâm hồn, áp dụng trong quản trị và tương tác xã hội.",
+        "doi_tuong_li": "Ritual propriety – nghi thức tạo dựng lòng tự trọng và khuynh hướng hành vi có hệ thống.",
+        "chu_ghi": "Cleary dịch Nhẫn là \"tình nhân ái\", Li là \"khổ đàm / nghi thức tạo lòng tự trọng\"."
+      },
+      "alan_watts": {
+        "phien_dan": "The Book: On the Taboo Against Knowing Who You Are; essays on Eastern thought",
+        "doi_tuong_ren": "The humane heart – sự tự nhận biết đối tác xã hội một cách thái cực, không tuân theo kỹ luật cứng.",
+        "doi_tuong_li": "Proper behavior – nghệ thuật lưu lữ với cơ cấu xã hội/cosmic một cách linh hoạt, không để nó trở thành cái bẫy tôn giáo.",
+        "chu_ghi": "Watts giải mã Nhẫn/Li dưới lăng kính nhận thức thái cực, chống thiên về tuân đoán kỹ luật."
+      }
+    },
+    "bieu_do_chenh_lech": "Legge thiên về nghĩa vụ đạo đức hệ thống, Wilhelm thiên về căn biến phiên bản liên quan đến thiên nhiên, Cleary thiên về tâm lýSelf-discipline, Watts thiên về giải phóng nhận thức thái cực và tương tác sinh động."
+  },
+  "3_ph_analyze_jung_thuc_han": {
+    "jung": {
+      "ren": "Nhẫn đại diện cho khuynh hướng tâm lý hướng tới Self-trục, tương đương với quá trình \"cân trái/xanh\" trong individuation. Là nội dung giá trị tự cần làm cho 'Tâm lý Định ngữ' (Persona) không cứng nhắc.",
+      "li": "Lǐ đóng vai 'Cái xác' (Persona) khung khổ cấu, nếu cứng nhắc gây neurotic, nhưng khi hòa nhập hỗ trợ 'tự xác định' và 'sắp xếp ý thức'. Jung liên kết Lǐ với hàm năng 'Nhận thức' (Thinking) và Nhân văn với hàm 'Cảm nhận' (Feeling)."
+    },
+    "hoc_vi_phong_cach_cbt": {
+      "cognitive_restructuring": "Nhẫn dùng làm tâm từ tự phúc lành trong ghi chú tư duy: \"Tôi hành động với lòng Nhân, không vì áp đặt xã hội.\" Giúp tái khung lại định nhận về bản thân và người khác.",
+      "behavioral_activation": "Lǐ đóng vai kế hoạch hoạt động hàng ngày, luân lý thói quen (habit stacking), kích hoạt hành vi có hệ thống để giảm căng thẳng và duy trì trật tự nhận thức.",
+      "values_clarification": "Lǐ làm rõ giá trị cốt lõi, Nhẫn làm rõ hướng đi hành xử, kết hợp ACT (Acceptance and Commitment Therapy): \"Cam kết hành động có tính nhân ái (Ren) có khuôn mẫu có tổ chức (Li)\"."
+    },
+    "ap_dung_cho_cau_truc_ap": {
+      "puc_nhat_nhat": {
+        "prompt": "Mỗi buổi sáng: Nhập 1 điều thể hiện 'Nhẫn' với chính bạn hoặc người khác (ví dụ: tự từ bi, lắng nghe tích cực).",
+        "kpi": "Số liệu thói quen nhân ái/ ngày."
+      },
+      "ke_hoach_ke_quan": {
+        "prompt": "Theo dõi các quy tắc 'Lǐ' cá nhân: giờ ngủ, ăn uống, làm việc, time-blocking. Ghi nhận cảm xúc khi tuân theo hoặc vi phạm.",
+        "mục_đích": "Tăng cảm giác có tổ chức, giảm tâm lý hỗn loạn, cải thiện độ tin cậy bản thân."
+      },
+      "cai_tien_tam_linh": "Sử dụng cặp Nhẫn-Lǐ làm khung đối thoại nội tâm trong khủng hoảng: \"Tôi cảm nhận như thế nào (Nhẫn) và tôi nên xử lý như thế nào có chể chuộc (Lǐ)?\" Giúp cân bằng cảm xúc và hành vi thực tế."
+    }
+  }
+}
