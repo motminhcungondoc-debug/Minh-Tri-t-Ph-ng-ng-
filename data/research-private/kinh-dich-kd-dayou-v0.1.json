@@ -1,0 +1,138 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Đại Hữu 大有",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DAYOU-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有",
+      "classical_text": "大有：元亨。",
+      "content": "Quẻ Đại Hữu nói về sự sở hữu lớn hoặc nguồn lực dồi dào. Văn bản không chỉ ca ngợi sự giàu có; các hào nhấn mạnh cách sử dụng, phân phối, khiêm nhường và trách nhiệm khi có nhiều quyền lực. Bản diễn giải dự án không chuyển quẻ thành dự báo giàu sang.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAYOU-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有 — Sơ Cửu 初九",
+      "classical_text": "初九：无交害，匪咎，艱則无咎。",
+      "content": "Hào đầu khuyên tránh những liên hệ gây hại khi nguồn lực mới hình thành. Cách đọc hiện đại nhấn mạnh thận trọng, quản trị rủi ro và không để lợi ích ban đầu làm lu mờ nguyên tắc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAYOU-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有 — Cửu Nhị 九二",
+      "classical_text": "九二：大車以載，有攸往，无咎。",
+      "content": "Hào hai dùng hình ảnh xe lớn có thể chuyên chở và có nơi để đi. Cách đọc dự án nhấn mạnh năng lực và phương tiện phải tương xứng với trách nhiệm; không phải dự báo chắc chắn có tài sản lớn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAYOU-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有 — Cửu Tam 九三",
+      "classical_text": "九三：公用亨于天子，小人弗克。",
+      "content": "Hào ba có dị bản chữ 亨/享 trong các bản truyền; cần giữ văn bản theo ấn bản đã chọn. Nội dung nói đến việc dâng hiến hoặc trình bày với người đứng đầu trong trật tự cổ; không áp dụng nguyên xi thứ bậc đó vào xã hội hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAYOU-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有 — Cửu Tứ 九四",
+      "classical_text": "九四：匪其彭，无咎。",
+      "content": "Hào bốn thường được đọc như lời cảnh báo không phô trương hoặc không vượt quá vị trí. Một số bản số hóa có dạng chữ khác; phải đối chiếu bản in trước khi khóa văn bản. Cách đọc hiện đại nhấn mạnh tiết chế khi ở gần quyền lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAYOU-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有 — Lục Ngũ 六五",
+      "classical_text": "六五：厥孚交如，威如，吉。",
+      "content": "Hào năm kết hợp sự chân thành trong giao tiếp với uy nghiêm đúng mực. Cách đọc dự án nhấn mạnh tin cậy đi cùng trách nhiệm và ranh giới; không đồng nhất uy nghiêm với đe dọa.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAYOU-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Hữu 大有 — Thượng Cửu 上九",
+      "classical_text": "上九：自天祐之，吉无不利。",
+      "content": "Hào cuối nói đến sự trợ giúp từ trời trong ngôn ngữ biểu tượng cổ. Không được diễn thành bảo đảm thần linh sẽ ban tiền bạc hoặc mọi việc đều thuận; bản diễn giải nhấn mạnh hành động phù hợp và sự khiêm nhường.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-19",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
