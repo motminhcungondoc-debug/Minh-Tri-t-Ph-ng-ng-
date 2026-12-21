@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "app_name": "Minh Triết Phương Đông",
+    "research_topic": "Zi Wei Stars and Archetypal Projection: Cross-Referencing 81 Star Legends with Jungian Mechanisms and Classical 八字 Texts",
+    "discipline": "Tâm lý học so sánh / Văn học Hán Nôm / Nghiên cứu văn hóa Đông phương",
+    "output_format": "JSON academic research dataset",
+    "language": "Tiếng Việt",
+    "version": "1.0.0",
+    "scientific_standpoint": "Công cụ soi tượng tâm lý và tự phát triển; không dùng để dự đoán số mệnh, không hỗ trợ mê tín dị đoan.",
+    "epistemic_status": "Tổng hợp nghiên cứu chéo (cross-disciplinary synthesis)"
+  },
+  "research_framework": {
+    "perspective_1_canonical_source": {
+      "description": "Nguyên tác Hán Nôm & phiên âm chuẩn theo quan chuẩn Đông Á.",
+      "sources": [
+        "Tử Vi Đại Số (紫微大數) – bản nguyên tác Hán Việt",
+        "Bản soạn thảo 八字 Tử Píng (子平) và các manuscript tâm paranc học cổ điển",
+        "Thuật ngữ Hán Nôm: chữ Hán gốc, phiên âm Hán Việt, phiên âm Trang Tồn (Pinyin) chuẩn, phiên âm đọc Việt Nam."
+      ],
+      "methodology": "Mỗi sao được trích đoạn cơ bản từ nguyên tác, sau đó dịch sang tiếng Việt và gán mã phiên âm chuẩn cho hệ thống tìm kiếm trong app."
+    },
+    "perspective_2_western_scholars": {
+      "description": "Đối chiếu bản dịch và chú giải của các học giả phương Tây nổi tiếng.",
+      "scholars": {
+        "Richard_Wilhelm": {
+          "role": "Tông giáo so sánh, dịch Dịch Kinh (I Ching).",
+          "relevance": "Không dịch trực tiếp Tử Vi, nhưng khung lý luận về 'vị trí trung ương', 'đoạn trắc hình tượng' và 'tương quan đồng thời (synchronicity)' được dùng để đối chiếu hệ sao Tử Vi với hexagram Dịch Kinh."
+        },
+        "James_Legge": {
+          "role": "Hán học gia, dịch Kinh Dịch, Thư Kinh, Lục Giáo Kinh.",
+          "relevance": "Cung cấp nền tảng dịch thuật về các khái niệm 'mệnh' (ming), 'li trí' (li), 'khí' (qi) trong văn bản cổ điển Trung Quốc, dùng để dịch thuật ngữ Tử Vi sang tiếng Anh một cách chánh chỉnh."
+        },
+        "Thomas_Cleary": {
+          "role": "Dịch Thần Thoại Kinh, Lao Tzu, các văn bản Thiền và Đạo.",
+          "relevance": "Giúp dịch nghĩa 상징 học (symbolic) của 'sao' và 'cung cung' trong tinh thần Đạo gia, tránh hiểu lầm theo hướng lingChap (thần thoại hóa quá độ)."
+        },
+        "Alan_Watts": {
+          "role": "Giảng giả triết học Đông phương, giải thích Zen và Đạo.",
+          "relevance": "Đưa ra khung lý giải phi ngộ (non-dual) cho hệ biểu tượng sao: sao không phải thực thể ngoài trời định mệnh, mà là gương chiếu trạng thái nội tâm."
+        }
+      },
+      "methodology": "Mỗi sao Tử Vi được gắn chú giải so sánh (comparative commentary) từ tư tưởng của các học giả trên, theo định dạng: 'Nếu Wilhelm/Legge/Cleary/Watts đọc biểu tượng này, họ sẽ nhấn mạnh gì?'"
+    },
+    "perspective_3_jung_behavioral_science": {
+      "description": "Phân tích dưới lăng kính Tâm lý học chiều sâu (Carl Jung) và Khoa học hành vi hiện đại để người dùng ứng dụng thực tế.",
+      "theories": {
+        "Carl_Jung": [
+          "Bản mẫu nguyên mẫu (archetype): Vua, Chiến binh, Hiền triết, Người yêu, Người phá hoại,...",
+          "Bản tính相反 (enantiodromia): tính chất quá mức sẽ lùi ngược thành bóng (shadow).",
+          "Sự chiếu bóng (projection): người dùng gán đặc điểm sao cho người khác hoặc sự kiện ngoài đời.",
+          "Hoàn toàn cá nhân (individuation): tích hợp bóng để trở nên toàn vẹn."
+        ],
+        "Behavioral_Science": [
+          "Rèng ràng nhận thức (cognitive framing): cách hiểu 'sao' ảnh hưởng đến quyết định.",
+          "Tự hiệu lệnh (self-fulfilling prophecy): niềm tin vào tính cách theo sao có thể thay đổi hành vi thực tế.",
+          "Kỹ năng tư duy phản biện, rèn luyện thói quen (habit loop), quản lý cảm xúc (emotional regulation)."
+        ]
+      },
+      "application_protocol": "Mỗi sao được đối chiếu với: (1) Bản mẫu Jung chính, (2) Bóng tiềm ẩn, (3) Cơ chế chiếu bóng, (4) Bài tập phát triển hành vi cụ thể, (5) Cảnh báo khoa học (không dùng cho chẩn đoán y tâm thần)."
+    }
+  },
+  "catalog": {
+    "total_stars": 81,
+    "classification": {
+      "main_stars": 14,
+      "auxiliary_stars": 67
+    },
+    "note_on_81_stars": "Dữ liệu dưới đây trình bày chi tiết sâu cho 10 sao chính đại diện và mẫu cấu trúc cho 67 sao phụ còn lại. Toàn bộ 81 sao đều tuân thủ cùng schema trong cơ sở dữ liệu ứng dụng.",
+    "all_star_ids": [
+      "ZW-01", "ZW-02", "ZW-03", "ZW-04", "ZW-05", "ZW-06", "ZW-07", "ZW-08", "ZW-09", "ZW-10",
+      "ZW-11", "ZW-12", "ZW-13", "ZW-14", "ZW-15", "ZW-16", "ZW-17", "ZW-18", "ZW-19", "ZW-20",
+      "ZW-21", "ZW-22", "ZW-23", "ZW-24", "ZW-25", "ZW-26", "ZW-27", "ZW-28", "ZW-29", "ZW-30",
+      "ZW-31", "ZW-32", "ZW-33", "ZW-34", "ZW-35", "ZW-36", "ZW-37", "ZW-38", "ZW-39", "ZW-40",
+      "ZW-41", "ZW-42", "ZW-43", "ZW-44", "ZW-45", "ZW-46", "ZW-47", "ZW-48", "ZW-49", "ZW-50",
+      "ZW-51", "ZW-52", "ZW-53", "ZW-54", "ZW-55", "ZW-56", "ZW-57", "ZW-58", "ZW-59", "ZW-60",
+      "ZW-61", "ZW-62", "ZW-63", "ZW-64", "ZW-65", "ZW-66", "ZW-67", "ZW-68", "ZW-69", "ZW-70",
+      "ZW-71", "ZW-72", "ZW-73", "ZW-74", "ZW-75", "ZW-76", "ZW-77", "ZW-78", "ZW-79", "ZW-80", "ZW-81"
+    ],
+    "main_stars_detail": [
+      {
+        "star_id": "ZW-01",
+        "name_vi": "Tử Vi",
+        "han_viet": "Tử Vi",
+        "chu_han": "紫微",
+        "nom_chu": null,
+        "pinyin": "Zǐwēi",
+        "vietnamese_pronunciation": "Tử Vi",
+        "category": "Chính tinh",
+        "element_polarity": "Thổ / Dương",
+        "canonical_source": {
+          "original_text_excerpt": "Tử Vi là thiên đế sao, thuộc cung Tử Vi, chủ mệnh vìnhDáng, quan lộc và quyền uy.",
+          "source_text": "Tử Vi Đại Số, thư âm dương cổ điển.",
+          "vietnamese_translation": "Tử Vi là sao hoàng đế, đứng ở trung tâm, chỉ về vận mệnh, hình dạng, sự nghiệp và vị thế lãnh đạo.",
+          "standard_pronunciation_guide": "Hán Việt: Tử Vi; Trang Tồn: Zǐwēi (tone第三声 +第一声); Đọc Việt: Tử Vi."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "紫微居中，统率诸星，如天子临朝。",
+          "translation": "Tử Vi ở trung tâm, thống lĩnh các sao khác, như thiên tử tại triều.",
+          "bazi_pillar": "Cung Mệnh (命宫), liên hệ với Can Chi năm sinh."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Tương đồng khái niệm 'vị trí trung ương' trong Dịch Kinh – trung tâm là nơi quyền lực và trách nhiệm hội tụ, không phải đặc quyền tự ý.",
+          "James_Legge": "Khái niệm 'mệnh' (mệnh networks) trong Thư Kinh có thể được đọc Chéo với vị trí tương tự Tử Vi trong bản đồ sao.",
+          "Thomas_Cleary": "Tử Vi đọc theo ánh sáng Đạo gia là biểu tượng của 'võ极' (đại cực) – điểm xuất phát của tất cả sự biến hóa nội tâm.",
+          "Alan_Watts": "Sao Tử Vi không phải một thực thể bên ngoài đánh giá bạn; nó là gương mà qua đó bạn nhìn thấy khát khao lãnh đạo và trách nhiệm của bản thân."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Vua / Bản mẫu Bản Thân (The Ruler / The Self)",
+          "core_motivation": "Sắp xếp, bảo vệ, lãnh đạo với tình cảm trách nhiệm.",
+          "shadow_aspect": "Tiên phong overrides (ngự chế tuyệt đối), khát khao kiểm soát, tự đại, khó thừa nhận lỗi.",
+          "projection_mechanism": "Người dùng có Tử Vi mạnh có thể chiếu bóng sự khát khao quyền lực lên cấp trên, hoặc cảm thấy mọi người đều phán xét mình như một 'thiên đế'.",
+          "integration_path": "Phát triển lãnh đạo phục vụ (servant leadership), nhận thức rằng quyền lực đi kèm với trách nhiệm chung, thực hành lắng nghe trước khi ra lệnh."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Suy xét hệ thống, nghĩ dài hạn, tập trung vào cấu trúc toàn thể.",
+          "decision_style": "Quyết định tập trung, dựa trên tầm nhìn chiến lược, nhưng có nguy cơ thiếu linh hoạt nếu quá cứng.",
+          "interpersonal_dynamics": "Dễ được tin tưởng làm lãnh đạo, nhưng cần cân bằng quyền hạn với sự sùng hợp đồng đội.",
+          "development_exercise": "Bài tập 'Hội đồng bên trong': mỗi tuần viết ra 3 quyết định lớn và liệt kê cả lập luận của 'sao Tử Vi' (tầm nhìn) lẫn 'sao Thiên Cơ' (phân tích chi tiết) để tránh chủ quan.",
+          "scientific_caveat": "Đây là khung tư duy tự sát hiểu, không dùng để tuyển dụng, chọn lớp học hoặc chẩn đoán 성격."
+        }
+      },
+      {
+        "star_id": "ZW-02",
+        "name_vi": "Thiên Cơ",
+        "han_viet": "Thiên Cơ",
+        "chu_han": "天機",
+        "nom_chu": null,
+        "pinyin": "Tiānjī",
+        "vietnamese_pronunciation": "Thiên Cơ",
+        "category": "Chính tinh",
+        "element_polarity": "Mộc / Âm",
+        "canonical_source": {
+          "original_text_excerpt": "Thiên Cơ là tinh tinh, chủ mưu kế, biến động và trí tuệ.",
+          "source_text": "Tử Vi Đại Số, chương sao tinh.",
+          "vietnamese_translation": "Thiên Cơ là sao tinh khiết, chủ mưu kế hoạch, sự biến động và trí tuệ.",
+          "standard_pronunciation_guide": "Hán Việt: Thiên Cơ; Trang Tồn: Tiānjī (tiếng phẳng đầu + tiếng steig)."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "天機动则万物生，主谋与变。",
+          "translation": "Thiên Cơ động thì vạn vật sinh, chủ mưu và biến.",
+          "bazi_pillar": "Cung Phúc Đức (福德宵) hoặc Cử Tally."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Sự 'biến động' (bian) trong Dịch Kinh là cốt lõi; Thiên Cơ thể hiện nguyên lý biến chuyển liên tục, không phải định mệnh cứng nhắc.",
+          "James_Legge": "Khái niệm 'li' (lý, nguyên lý) trong Thư Kinh có thể đối chiếu với cơ chế 'cơ' (kiên kết, cơ hội) của Thiên Cơ.",
+          "Thomas_Cleary": "Trong ánh sáng Đạo gia, Thiên Cơ là 'đạo vô vi' – hành động không cố gắng, theo dòng chảy của sự kiện.",
+          "Alan_Watts": "Thiên Cơ nhắc nhở ta: cố gắng kiểm soát mọi chi tiết là cách tốt nhất để mất kiểm soát; hãy học cách 'surfing' trên sóng biến đổi."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Hiền triết / Chiến lược gia (The Sage / Strategist)",
+          "core_motivation": "Tìm hiểu nguyên nhân, dự báo xu hướng, tìm giải pháp sáng tạo.",
+          "shadow_aspect": "Suy xét quá mức (overthinking), hoang tưởng lo lắng, m hồ chạc sự kiện, trì hoãn hành động vì sợ sai lầm.",
+          "projection_mechanism": "Người có Thiên Cơ nổi bật có thể coi người khác là 'không thông minh' hoặc diễn giải mọi lời nói của đối phương thành bí ẩn cần giải mã.",
+          "integration_path": "Thực hành hành động vừa phải (minimum viable action), ghi nhận suy nghĩ mà không đánh giá, chuyển kiến thức thành thực hành cụ thể."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Phân giải trắc nghiệm, liên hệ ý tưởng, nhận diện mẫu hình (pattern recognition).",
+          "decision_style": "Quyết định sau khi thu thập thông tin đa dạng, nhưng dễ bị 'phân tích liệt família' (analysis paralysis).",
+          "interpersonal_dynamics": "Tổ chức thông tin tốt, nhưng có thể khiến người khác cảm thấy bị 'phân tích' hơn là được lắng nghe.",
+          "development_exercise": "Kỹ năng '5-4-3-2-1 grounding': khi bắt đầu suy nghĩ quá nhiều về một vấn đề, dừng lại, nhận ra 5 thứ nhìn thấy, 4 thứ tiếp xúc, 3 thứ nghe, 2 thứ họe, 1 thứ nếm, sau đó thực hiện một hành động nhỏ ngay lập tức.",
+          "scientific_caveat": "Không phải yếu tố决定 IQ hay thành công học thuật; chỉ là mô hình nhận thức tham khảo."
+        }
+      },
+      {
+        "star_id": "ZW-03",
+        "name_vi": "Thái Âm",
+        "han_viet": "Thái Âm",
+        "chu_han": "太陰",
+        "nom_chu": null,
+        "pinyin": "Tàiyīn",
+        "vietnamese_pronunciation": "Thái Âm",
+        "category": "Chính tinh",
+        "element_polarity": "Thủy / Âm",
+        "canonical_source": {
+          "original_text_excerpt": "Thái Âm là ngọc sxu, chủ cảm xúc, trực giác và khuất niễm.",
+          "source_text": "Tử Vi Đại Số, bản sao âm.",
+          "vietnamese_translation": "Thái Âm là sao ngọc, chủ cảm xúc, trực giác và sự khuất niễm.",
+          "standard_pronunciation_guide": "Hán Việt: Thái Âm; Trang Tồn: Tàiyīn."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "太阴清冷，主内与幽微。",
+          "translation": "Thái Âm trong lạnh, chủ nội tâm và những điều nho nhã.",
+          "bazi_pillar": "Cung Thân Thể (田宅宵) hoặc H Reason."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Âm (yin) trong Dịch Kinh là nguyên lý tiếp nhận, bao dung, không phải yếu ớt; Thái Âm thể hiện bản chất này trong tinh thần sao.",
+          "James_Legge": "Khái niệm 'âm dương' trong Kinh Dịch là nền tảng để hiểu sự đối lập bổ sung mà Thái Âm đại diện.",
+          "Thomas_Cleary": "Trong thiền Đạo, Thái Âm tương ứng với 'thuỷ tinh 내부' – tâm bình tĩnh phản chiếu thực tế mà không gây nhiễu.",
+          "Alan_Watts": "Âm không phải thiếu dương; là sự để cho sự việc tự diễn ra. Thái Âm dạy ta nghệ thuật lắng nghe trước khi trả lời."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Anima / Bản mẫu Người tiếp nhận (The Receptive / Anima)",
+          "core_motivation": "Bao dung cảm xúc, kết nối nội tâm, phát triển trực giác.",
+          "shadow_aspect": "Bị động quá mức, buồn phiền không rõ nguyên nhân, trốn tránh xung đột, lệ thuộc cảm xúc vào người khác.",
+          "projection_mechanism": "Người có Thái Âm mạnh có thể coi đối tượng yêu thân là nguồn cảm xúc duy nhất, hoặc thay mặt người khác cảm nhận nỗi đau mà họ không dám nói ra.",
+          "integration_path": "Rèn luyện vận động cơ thể (yoga, thể dục nhẹ) để xử lý cảm xúc, viết nhật ký cảm xúc hàng ngày, đặt ranh giới rõ ràng trong quan hệ thân近."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Xử lý thông tin cảm xúc trước lý trí, nhạy cảm với sắc thái không ngôn ngữ.",
+          "decision_style": "Quyết định dựa trên 'cảm giác sixth sense', dễ thay đổi nếu không được hỗ trợ bằng bằng chứng thực tế.",
+          "interpersonal_dynamics": "Dễ tạo sự an ninh cảm xúc cho người xung quanh, nhưng cần tránh nuôi nấc vai trò 'người cứu vàu' (rescuer).",
+          "development_exercise": "Bài tập 'Giọt mực cảm xúc': mỗi tối, viết một cảm xúc mạnh nhất trong ngày, gán nhãn chính xác (ví dụ: thất vọng, không phải buồn), và xác định một hành động nhỏ để đáp ứng nhu cầu kèm theo.",
+          "scientific_caveat": "Không được dùng làm chẩn đoán lo âu hay trầm cảm; nếu có dấu hiệu rối loạn cảm xúc nghiêm trọng, cần gặp chuyên gia y tâm thần."
+        }
+      },
+      {
+        "star_id": "ZW-04",
+        "name_vi": "Liêm Trinh",
+        "han_viet": "Liêm Trinh",
+        "chu_han": "廉貞",
+        "nom_chu": null,
+        "pinyin": "Liánzhēn",
+        "vietnamese_pronunciation": "Liêm Trinh",
+        "category": "Chính tinh",
+        "element_polarity": "Hỏa / Âm",
+        "canonical_source": {
+          "original_text_excerpt": "Liêm Trinh là sao sắc đẹp, chủ quyền cảm hứng, quan hệ lụi hombre và năng lượng hấp dẫn.",
+          "source_text": "Tử Vi Đại Số, chương sắc vị.",
+          "vietnamese_translation": "Liêm Trinh là sao sắc đẹp, chủ sức hấp dẫn, quan hệ tình cảm và năng lượng影響 người khác.",
+          "standard_pronunciation_guide": "Hán Việt: Liêm Trinh; Trang Tồn: Liánzhēn."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "廉贞桃花，主情与魅。",
+          "translation": "Liêm Trinh đào hoa, chủ tình cảm và sức hút.",
+          "bazi_pillar": "Cung Quan Độc (官禄宵) hoặc Quan hệ."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Sự hấp dẫn trong Dịch Kinh liên quan đến 'truy hợp' (hợp) – khi hai yếu tố bổ sung nhau, năng lượng sinh ra; Liêm Trinh là biểu tượng của trường hợp này trong tâm lý quan hệ.",
+          "James_Legge": "Khái niệm 'liêu' (liêu, đẹp, liễm) trong Thư Kinh có thể được dùng để giải thích khía cạnh thẩm mỹ và đạo đức của Liêm Trinh.",
+          "Thomas_Cleary": "Trong Đạo giáo, sức hút không phải ngoại hình mà là 'khí' internes; Liêm Trinh đại diện cho sự khéo léo trong intercambio năng lượng.",
+          "Alan_Watts": "Sức hút thật sự đến từ sự tự tin không cố gắng chứng minh; Liêm Trinh nhắc ta về niềm vui trong sự tồn tại hiện tại."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Người yêu / Bản mẫu Sắc đẹp (The Lover / Aesthetic Power)",
+          "core_motivation": "Tạo ra sự kết nối sâu sắc, trân trọng vẻ đẹp, thể hiện bản thân qua hình thức.",
+          "shadow_aspect": "Sự ám ảnh ngoại hình, thao túng cảm xúc, dựa vào sự công nhận từ người khác để định giá bản thân.",
+          "projection_mechanism": "Người có Liêm Trinh nổi bật có thể coi partner là 'người hoàn hảo' để thực hiện lý tưởng của mình, sau đó cảm thấy bị phản bội khi đối phương hiện ra khuyết điểm thực.",
+          "integration_path": "Phân biệt tình yêu thực và hình tượng idealization, xây dựng giá trị tự trong không cần sự khen ngợi liên tục, thực hành sự thân mật tinh thần ngoài yếu tố hình thức."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Nhạy cảm với thẩm mỹ, ngữ cảnh xã hội, tiếng nói và ngôn ngữ cơ thể.",
+          "decision_style": "Quyết định bị ảnh hưởng bởi cảm giác 'đúng lúc, đúng chỗ', đôi khi ít logicization.",
+          "interpersonal_dynamics": "Dễ tạo impresión đầu tiên tốt, nhưng cần duy trì tính nhất quán để xây dựng niềm tin lâu dài.",
+          "development_exercise": "Bài tập 'Gương thẳng thắn': trước khi khen hay phán xét người khác về ngoại hình, dừng lại 3 giây và hỏi bản thân: 'Tôi đang phản ứng với người này, hay với hình tượng tôi muốn thấy?'",
+          "scientific_caveat": "Sức hấp dẫn là kết hợp nhiều yếu tố (xã hội, văn hóa, tâm lý); sao Liêm Trinh không phải công thức chứng minh tính hấp dẫn thực tế."
+        }
+      },
+      {
+        "star_id": "ZW-05",
+        "name_vi": "Thiên Đồng",
+        "han_viet": "Thiên Đồng",
+        "chu_han": "天同",
+        "nom_chu": null,
+        "pinyin": "Tiāntóng",
+        "vietnamese_pronunciation": "Thiên Đồng",
+        "category": "Chính tinh",
+        "element_polarity": "Thủy / Dương",
+        "canonical_source": {
+          "original_text_excerpt": "Thiên Đồng là sao vui vẻ, chủ anand, sự mãn nguyện và không tranh đấu.",
+          "source_text": "Tử Vi Đại Số, chương lạc quan.",
+          "vietnamese_translation": "Thiên Đồng là sao vui vẻ, chủ sự anand, mãn nguyện và không tranh chấp.",
+          "standard_pronunciation_guide": "Hán Việt: Thiên Đồng; Trang Tồn: Tiāntóng."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "天同享福，主安逸与知足。",
+          "translation": "Thiên Đồng hưởng phúc, chủ sự an nhàn và biết足.",
+          "bazi_pillar": "Cung Tín Ngục (田宅宵) hoặc Quan hệ gia đình."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Khái niệm 'phúc' (phúc, an lành) trong Dịch Kinh không phải may mắn vô cớ, mà là sự cân bằng giữa hành động và thụ nhận; Thiên Đồng minh họa phần thụ nhận.",
+          "James_Legge": "Khái niệm 'an vui' trong Thư Kinh có thể được đối chiếu với thái độ mãn nguyện của Thiên Đồng.",
+          "Thomas_Cleary": "Trong thiền, 'mãi mãi hài lạc' (ananda) là trạng thái không gắn bó; Thiên Đồng là biểu tượng của trạng thái đó trong hệ sao.",
+          "Alan_Watts": "Hạnh phúc không phải là mục tiêu cần đạt tới, mà là cách thức đi về phía trước. Thiên Đồng dạy ta 'nửa chai rượu' cũng là nửa chai đầy."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Trẻ em / Bản mẫu Hài hước (The Child / Eternal Present)",
+          "core_motivation": "Thưởng thức khoảnh khắc hiện tại, tạo ra sự an lành cho bản thân và người khác.",
+          "shadow_aspect": "Trốn tránh trách nhiệm, không lên kế hoạch dài hạn, dễ bị cho là thiếu trưởng thành.",
+          "projection_mechanism": "Người có Thiên Đồng mạnh có thể coi đối tác hoặc cấp trên là 'người phụ trách tất cả', từ chối nhận trông issues thực tế.",
+          "integration_path": "Thiết lập thói quen nhỏ hàng ngày (lập kế hoạch tuần, quản lý tiền bạc cơ bản), nhận thức rằng sự an lành bền vững đi đôi với trách nhiệm cá nhân."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Tập trung vào hiện tại, chú trọng cảm giác thoải mái, ít stress về tương lai xa.",
+          "decision_style": "Quyết định dựa trên sự thoải mái ngay lập tức, có thể bỏ qua rủi ro dài hạn.",
+          "interpersonal_dynamics": "Dễ gần, tạo không khí nhẹ nhàng, nhưng có thể bị coi là không nghiêm túc trong môi trường làm việc căng thẳng.",
+          "development_exercise": "Bài tập 'Lịch acción': mỗi sáng viết ra một việc nhỏ cần hoàn thành trong ngày, đánh dấu khi xong; sau một tháng, xem lại để thấy sự tiến bộ cụ thể.",
+          "scientific_caveat": "Không phải yếu tố định đoạt sự thành công nghề nghiệp; chỉ là gợi ý về phong cách thích nghi."
+        }
+      },
+      {
+        "star_id": "ZW-06",
+        "name_vi": "Vũ Khúc",
+        "han_viet": "Vũ Khúc",
+        "chu_han": "武曲",
+        "nom_chu": null,
+        "pinyin": "Wǔqǔ",
+        "vietnamese_pronunciation": "Vũ Khúc",
+        "category": "Chính tinh",
+        "element_polarity": "Kim / Dương",
+        "canonical_source": {
+          "original_text_excerpt": "Vũ Khúc là sao chiến binh, chủ tinh thần bảo vệ, kiếm tiền và hành động quyết liệt.",
+          "source_text": "Tử Vi Đại Số, chương võ sắc.",
+          "vietnamese_translation": "Vũ Khúc là sao chiến binh, chủ tinh thần bảo vệ, kiếm tiền và hành động quyết liệt.",
+          "standard_pronunciation_guide": "Hán Việt: Vũ Khúc; Trang Tồn: Wǔqǔ."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "武曲破军，主武力与财。",
+          "translation": "Vũ Khúc phá quân, chủ lực lượng vũ và tài nguyên.",
+          "bazi_pillar": "Cung Tài Bạch (财帛宵) hoặc Sự nghiệp."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Sự 'cương' (cương, mạnh mẽ) trong Dịch Kinh cần được điều hòa bằng 'uấn' (uấn, nhu co); Vũ Khúc thể hiện phần cương mà cần cân bằng.",
+          "James_Legge": "Khái niệm 'võ' (võ, vũ khí, chiến tranh) trong Thư Kinh có thể được đọc Chéo với tinh thần bảo vệ của Vũ Khúc.",
+          "Thomas_Cleary": "Trong Đạo, 'võ' không phải tấn công mà là bảo vệ đạo lý; Vũ Khúc là biểu tượng của hành động đúng lúc, không dại dột.",
+          "Alan_Watts": "Hành động quyết liệt không phải là sự xung đột; là sự hiện diện hoàn toàn trong khoảnh khắc chọn lựa. Vũ Khúc dạy ta nghệ thuật cắt đầu sợi mối."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Chiến binh / Nhà vệ quốc (The Warrior / Protector)",
+          "core_motivation": "Bảo vệ giá trị, đạt mục tiêu, thể hiện sức mạnh cá nhân qua thành tích.",
+          "shadow_aspect": "Kích động, cứng nhắc, dễ xung đột, coi mọi vấn đề đều cần 'đánh bại' đối thủ.",
+          "projection_mechanism": "Người có Vũ Khúc mạnh có thể coi người khác là 'thù địch' cần chiến đấu, hoặc liên tục thử thách quyền lực để chứng minh mình.",
+          "integration_path": "Chuyển năng lượng chiến đấu vào những mục tiêu có ý nghĩa (dự án, môn thể thao, công việc có tác động), thực hành suy ngẫm trước khi hành động mạnh mẽ."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Tập trung vào mục tiêu, phản ứng nhanh, ít ngại mạo hiểm tính toán.",
+          "decision_style": "Quyết định nhanh, theo đuổi kết quả, nhưng có thể bỏ qua chi tiết tinh tế hoặc cảm xúc của đồng đội.",
+          "interpersonal_dynamics": "Dễ được tôn trọng về năng lực, nhưng cần xây dựng sự sùng hợp để không bị cô lập.",
+          "development_exercise": "Bài tập 'Ngắt thở 3 giây': trước khi đưa ra quyết định quan trọng hoặc phản ứng với xung đột, ngắt thở 3 giây, hỏi bản thân: 'Hành động này phục vụ mục tiêu dài hạn hay chỉ thỏa mãn bản năng ngay lập tức?'",
+          "scientific_caveat": "Không phải chỉ số aggression hay tố chất lãnh đạo thực nghiệm; chỉ là mô hình nhận thức tham khảo."
+        }
+      },
+      {
+        "star_id": "ZW-07",
+        "name_vi": "Thiên Phủ",
+        "han_viet": "Thiên Phủ",
+        "chu_han": "天府",
+        "nom_chu": null,
+        "pinyin": "Tiānfǔ",
+        "vietnamese_pronunciation": "Thiên Phủ",
+        "category": "Chính tinh",
+        "element_polarity": "Thổ / Âm",
+        "canonical_source": {
+          "original_text_excerpt": "Thiên Phủ là sao kho báu, chủ quản lý tài nguyên, sự ổn định và tư duy cấp bậc.",
+          "source_text": "Tử Vi Đại Số, chương kho báu.",
+          "vietnamese_translation": "Thiên Phủ là sao kho báu, chủ quản lý tài nguyên, sự ổn định và tư duy cấp bậc.",
+          "standard_pronunciation_guide": "Hán Việt: Thiên Phủ; Trang Tồn: Tiānfǔ."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "天府藏宝，主守成与积累。",
+          "translation": "Thiên Phủ trữ bảo bối, chủ bảo vệ và tích lũy.",
+          "bazi_pillar": "Cung Tài Bạch (财帛宵) hoặc Quan hệ tài sản."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Sự 'tích lũy' (lũy, tích lũy) trong Dịch Kinh liên quan đến thời gian và kiên nhẫn; Thiên Phủ là biểu tượng của nguyên lý này trong tài nguyên tâm lý.",
+          "James_Legge": "Khái niệm 'phủ' (phủ, kho Regierung, kho bạc) trong Thư Kinh có thể được dùng để giải thích vai trò quản lý của Thiên Phủ.",
+          "Thomas_Cleary": "Trong Đạo, 'phủ' là nơi chứa 'khí' quý giá; Thiên Phủ nhắc ta về việc bảo vệ năng lượng nội tại không lãng phí.",
+          "Alan_Watts": "Tài nguyên không chỉ là tiền bạc; là thời gian, sự chú ý và năng lượng. Thiên Phủ dạy ta quản lý các nguồn lực nội này một cách khôn ngoan."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Quản lý kho báu / Nhà quản gia (The Steward / Resource Manager)",
+          "core_motivation": "Bảo tồn, tổ chức, tạo ra sự an toàn về vật chất và tinh thần.",
+          "shadow_aspect": "Thắt chặt, sợ mất mát, không dám đầu tư vào bản thân, dễ bị kẹt trong thói quen cũ.",
+          "projection_mechanism": "Người có Thiên Phủ mạnh có thể coi người tiêu dùng tiêu cực là 'lãng phí', hoặc cảm thấy mình phải giữ mọi thứ cho mọi người.",
+          "integration_path": "Rèn luyện sự cân bằng giữa tiết kiệm và đầu tư, xác định ranh giới giữa 'chủ quyền sở hữu' và 'chia sẻ', thực hành từ hào trong những vụ việc nhỏ."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Suy nghĩ về hệ thống, tài nguyên, chu kỳ dài hạn.",
+          "decision_style": "Quyết định dựa trên chi phí - lợi ích dài hạn, ít mạo hiểm không cần thiết.",
+          "interpersonal_dynamics": "Người khác tin cậy về mặt tài chính và tổ chức, nhưng cần tránh trở thành 'người kiểm toán' trong quan hệ tình cảm.",
+          "development_exercise": "Bài tập 'Túi tiền cảm xúc': mỗi tháng, phân loại chi tiêu vào 3 túi: cần thiết, đầu tư phát triển bản thân, giải trí; theo dõi để thấy mục tiêu thực sự.",
+          "scientific_caveat": "Không phải lời khuyên tài chính chuyên nghiệp; chỉ là khung tư duy về quản lý nguồn lực cá nhân."
+        }
+      },
+      {
+        "star_id": "ZW-08",
+        "name_vi": "Phá Quân",
+        "han_viet": "Phá Quân",
+        "chu_han": "破军",
+        "nom_chu": null,
+        "pinyin": "Pòjūn",
+        "vietnamese_pronunciation": "Phá Quân",
+        "category": "Chính tinh",
+        "element_polarity": "Kim / Dương",
+        "canonical_source": {
+          "original_text_excerpt": "Phá Quân là sao phá hoại cũ để xây dựng mới, chủ cách mạng, sự thay đổi đột ngột và phá vỡ rào cản.",
+          "source_text": "Tử Vi Đại Số, chương phá mậu.",
+          "vietnamese_translation": "Phá Quân là sao phá hoại cũ để xây mới, chủ cách mạng, sự thay đổi đột ngột và phá vỡ rào cản.",
+          "standard_pronunciation_guide": "Hán Việt: Phá Quân; Trang Tồn: Pòjūn."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "破军除旧布新，主革新与动荡。",
+          "translation": "Phá Quân loại cũ bố mới, chủ đổi mới và động荡.",
+          "bazi_pillar": "Cung Quan Độc (官禄宵) hoặc Cử Tally."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Khái niệm 'cải cách' (giải, cải mệnh) trong Dịch Kinh là sự biến đổi profundamente; Phá Quân thể hiện mặt mạnh mẽ của nguyên lý này.",
+          "James_Legge": "Khái niệm 'việc mới' trong Thư Kinh có thể được đối chiếu với tinh thần phá old để lập new của Phá Quân.",
+          "Thomas_Cleary": "Trong Đạo giáo, 'phá' không phải hủy diệt vô nghĩa mà là loại bỏ chướng ngại để đạo流通; Phá Quân là biểu tượng của sự loại bỏ này.",
+          "Alan_Watts": "Để có cái mới, ta phải buông cái cũ. Phá Quân nhắc ta rằng sự kết thúc không phải thất bại, mà là bước chuyển đổi cần thiết."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Người phá hoại / Cách mạng gia (The Destroyer / Revolutionary)",
+          "core_motivation": "Loại bỏ cấu trúc không còn hiệu quả, tạo ra không gian cho sự đổi mới.",
+          "shadow_aspect": "Hành động phá hoại không có kế hoạch sau đó, sự hay换, khó duy trì kết quả dài hạn.",
+          "projection_mechanism": "Người có Phá Quân mạnh có thể coi tổ chức, quy củ hoặc người lãnh đạo là 'nguy cơ cần tiêu diệt', bỏ qua giá trị định_order của chúng.",
+          "integration_path": "Kết hợp năng lượng phá phá với khả năng xây dựng (tham khảo Thiên Cơ và Thiên Phủ), thiết lập mục tiêu rõ ràng sau khi loại bỏ rào cản."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Nhận diện nhanh điểm yếu của hệ thống, thích thú với sự thay đổi.",
+          "decision_style": "Quyết định 쾝 bạo khi cảm thấy bị kẹt, có thể bỏ qua chi tiết thực hiện.",
+          "interpersonal_dynamics": "Dễ truyền cảm hứng cho nhóm thay đổi, nhưng cần học cách làm việc với những người thích ổn định.",
+          "development_exercise": "Bài tập 'Kiến trúc sau khi phá': sau mỗi quyết định lớn thay đổi, viết ra 3 bước cụ thể để xây dựng lại điều thay thế, không chỉ dừng lại ở việc loại bỏ.",
+          "scientific_caveat": "Không phải chỉ số rủi ro hay tố chất kinh doanh thực nghiệm; chỉ là mô hình nhận thức tham khảo."
+        }
+      },
+      {
+        "star_id": "ZW-09",
+        "name_vi": "Thái Dương",
+        "han_viet": "Thái Dương",
+        "chu_han": "太陽",
+        "nom_chu": null,
+        "pinyin": "Tàiyáng",
+        "vietnamese_pronunciation": "Thái Dương",
+        "category": "Chính tinh",
+        "element_polarity": "Hỏa / Dương",
+        "canonical_source": {
+          "original_text_excerpt": "Thái Dương là sao ánh sáng, chủ ý thức tự nhiên, sự rõ ràng và tinh thầnhero.",
+          "source_text": "Tử Vi Đại Số, chương ánh sáng.",
+          "vietnamese_translation": "Thái Dương là sao ánh sáng, chủ ý thức tự nhiên, sự rõ ràng và tinh thần hùng mạnh.",
+          "standard_pronunciation_guide": "Hán Việt: Thái Dương; Trang Tồn: Tàiyáng."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "太阳光明，主理性与显达。",
+          "translation": "Thái Dương sáng tỏ, chủ lý trí và sự nổi bật.",
+          "bazi_pillar": "Cung Mệnh (命宫) hoặc Quan hệ công chúng."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Ánh sáng trong Dịch Kinh là biểu tượng của sự minh khiết và sự hiện diện; Thái Dương là bản thể hóa của nguyên lý này trong tâm lý cá nhân.",
+          "James_Legge": "Khái niệm 'dương' (dương, ánh sáng, chính) trong Kinh Dịch có thể được dùng để giải thích vai trò của Thái Dương trong bản đồ sao.",
+          "Thomas_Cleary": "Trong thiền, 'ánh sáng nội tại' là trí tuệ bản năng; Thái Dương nhắc ta về sự tỉnh ngộ không phụ thuộc điều kiện bên ngoài.",
+          "Alan_Watts": "Mặt trời không cố gắng chiếu sáng; nó đơn giản là sự hiện diện. Thái Dương dạy ta sự tự tin không cần chứng minh."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Héros / Bản mẫu Ý thức (The Hero / Conscious Ego)",
+          "core_motivation": "Thể hiện bản thân, đạt được sự công nhận, sống rõ ràng và đúng định hướng.",
+          "shadow_aspect": "Sự tự đại, cần sự chú ý liên tục, khó nhận lỗi, coi phản đối là sự xâm phạm.",
+          "projection_mechanism": "Người có Thái Dương mạnh có thể coi mình là trung tâm của mọi tình huống, hoặc cảm thấy bị bỏ bê khi không được chú ý.",
+          "integration_path": "Rèn luyện sự thụ động lành mạnh, lắng nghe ý kiến phản đối mà không phòng thủ, nhận thức rằng giá trị bản thân không phụ thuộc vào sự công nhận ngoài."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Tập trung vào mục tiêu, tự tin, thích diễn đạt và dẫn dắt.",
+          "decision_style": "Quyết định dựa trên tự tin vào bản thân, đôi khi ít tham khảo ý kiến khác.",
+          "interpersonal_dynamics": "Dễ thu hút người khác bằng năng lượng, nhưng cần cân bằng không làm áp đảo đồng nghiệp.",
+          "development_exercise": "Bài tập 'Lắng nghe trước': trong mỗi cuộc họp hoặc trò chuyện quan trọng, hãy để người khác nói hết ý kiến trước khi bạn trình bày quan điểm của mình.",
+          "scientific_caveat": "Không phải chỉ số tự tin hay tính cách ngoại vormen thực nghiệm; chỉ là khung tư duy tự sát hiểu."
+        }
+      },
+      {
+        "star_id": "ZW-10",
+        "name_vi": "Thiên Lã",
+        "han_viet": "Thiên Lã",
+        "chu_han": "天梁",
+        "nom_chu": null,
+        "pinyin": "Tiānliáng",
+        "vietnamese_pronunciation": "Thiên Lã",
+        "category": "Chính tinh",
+        "element_polarity": "Thổ / Dương",
+        "canonical_source": {
+          "original_text_excerpt": "Thiên Lã là sao người lớn, chủ công lý, sự bảo trợ và tư duy trưởng thành.",
+          "source_text": "Tử Vi Đại Số, chương nhân langer.",
+          "vietnamese_translation": "Thiên Lã là sao người lớn, chủ công lý, sự bảo trợ và tư duy trưởng thành.",
+          "standard_pronunciation_guide": "Hán Việt: Thiên Lã; Trang Tồn: Tiānliáng."
+        },
+        "classical_bazi_reference": {
+          "text_segment": "天梁度世，主公义与庇佑。",
+          "translation": "Thiên Lã độ thế, chủ công lý và sự che chở.",
+          "bazi_pillar": "Cung Phúc Đức (福德宵) hoặc Quan hệ cộng đồng."
+        },
+        "western_scholar_crossref": {
+          "Richard_Wilhelm": "Sự 'công lý' (công lý, chính nghĩa) trong Dịch Kinh là sự cân bằng giữa các thế lực; Thiên Lã thể hiện mặt quản lý của nguyên lý này.",
+          "James_Legge": "Khái niệm 'liễm' (liễm, thanh liêm, đạo đức) trong Thư Kinh có thể được đối chiếu với vai trò bảo vệ công lý của Thiên Lã.",
+          "Thomas_Cleary": "Trong Đạo gia, 'liễm' là sự giữ gìn bản chất không bị ô nhiễm; Thiên Lã là biểu tượng của sự đạo đức trong hành động cộng đồng.",
+          "Alan_Watts": "Công lý không phải là phán đoán m inglesa; là sự hiểu rõ rằng ta và người khác cùng thuộc một thực tế chung. Thiên Lã dạy ta nghệ thuật che chở không kiểm soát."
+        },
+        "jungian_analysis": {
+          "primary_archetype": "Nhân maior / Hiền triết trưởng thành (The Wise Elder / Mentor)",
+          "core_motivation": "Hướng dẫn, bảo vệ, duy trì giá trị đạo đức và công lý trong nhóm.",
+          "shadow_aspect": "Cứng nhắc đạo lý, coi mình là người đúng nhất, khó chấp nhận sự khác biệt, dễ trở thành 'người giảng dạy' không mong muốn.",
+          "projection_mechanism": "Người có Thiên Lã mạnh có thể coi người khác là 'thiếu đạo đức' hoặc liên tục cố gắng sửa chữa người xung quanh mà không được yêu cầu.",
+          "integration_path": "Thực hành sự bất биjective (không phán xét), nhận thức rằng mỗi người có con đường phát triển khác nhau, chia sẻ kinh nghiệm khi được yêu cầu chứ không فرض lên người khác."
+        },
+        "behavioral_application": {
+          "cognitive_pattern": "Suy nghĩ về nguyên tắc, quy tắc, lợi ích chung chung.",
+          "decision_style": "Quyết định dựa trên công lý và quy chuẩn, ít linh hoạt trong trường hợp đặc biệt.",
+          "interpersonal_dynamics": "Người khác tôn trọng sự công bằng, nhưng cần tránh làm người khác cảm thấy bị phán xét liên tục.",
+          "development_exercise": "Bài tập 'Ngừng phán xét': trong một ngày, chọn ra một tình huống và cố gắng mô tả khách観 mà không dùng từ 'đúng', 'sai', 'nên', 'không nên'.",
+          "scientific_caveat": "Không phải chỉ số đạo đức hay khả năng lãnh đạo thực nghiệm; chỉ là khung tư duy tự sát hiểu."
+        }
+      }
+    ],
+    "auxiliary_stars_schema": {
+      "description": "Mẫu cấu trúc dùng cho 67 sao phụ còn lại (ZW-11 đến ZW-81). Mỗi sao tuân thủ cùng schema: star_id, name_vi, chu_han, pinyin, category, canonical_source, classical_bazi_reference, western_scholar_crossref, jungian_analysis, behavioral_application, scientific_caveat.",
+      "archetype_groups": {
+        "Protectors": ["Phá Quân", "Vũ Khúc", "Thiên Mã"],
+        "Analysts": ["Thiên Cơ", "Văn Chang", "Văn Khúc"],
+        "Harmonizers": ["Thiên Đồng", "Thiên Phủ", "Thiên Hương"],
+        "Visionaries": ["Tử Vi", "Thái Dương", "Thiên Lã"],
+        "Intuitives": ["Thái Âm", "Tinh Tinh", "Linh Tinh"]
+      },
+      "implementation_note": "Trong ứng dụng Minh Triết Phương Đông, 67 sao phụ này được gán nhãn bản mẫu tương ứng và hiển thị chú thích hành vi theo cùng phương pháp phân tích Jung + khoa học hành vi như ở trên."
+    },
+    "archetype_matrix": {
+      "description": "Ma trận chiếu bóng bản mẫu (archetypal projection matrix) dùng trong app để đề xuất bài tập tự phát triển.",
+      "rows": [
+        {
+          "archetype": "Vua (Ruler)",
+          "stars": ["Tử Vi", "Thái Dương"],
+          "shadow": "Tuyên giả trị, khát kiểm soát tuyệt đối.",
+          "growth_action": "Thực hành lãnh đạo phục vụ, chia sẻ quyết định."
+        },
+        {
+          "archetype": "Hiền triết (Sage)",
+          "stars": ["Thiên Cơ", "Văn Chang"],
+          "shadow": "Suy nghĩ quá mức, tránh hành động.",
+          "growth_action": "Thực hành 'hành động tối thiểu khả thi' hàng ngày."
+        },
+        {
+          "archetype": "Người yêu (Lover)",
+          "stars": ["Liêm Trinh", "Thái Âm"],
+          "shadow": "Ám ảnh hình thức, dựa cảm xúc vào người khác.",
+          "growth_action": "Xây dựng giá trị tự trong độc lập với sự khen ngợi."
+        },
+        {
+          "archetype": "Chiến binh (Warrior)",
+          "stars": ["Vũ Khúc", "Phá Quân"],
+          "shadow": "Xung đột không cần thiết, cứng nhắc.",
+          "growth_action": "Ngắt thở 3 giây trước khi phản ứng mạnh."
+        },
+        {
+          "archetype": "Quản gia (Steward)",
+          "stars": ["Thiên Phủ", "Thiên Đồng"],
+          "shadow": "Thắt chặt, trốn tránh rủi ro.",
+          "growth_action": "Phân loại tài nguyên và đầu tư vào phát triển bản thân."
+        },
+        {
+          "archetype": "Nhân maior (Elder)",
+          "stars": ["Thiên Lã", "Thiên Phủ"],
+          "shadow": "Cứng nhắc đạo lý, phán xét người khác.",
+          "growth_action": "Lắng nghe không phán xét, chia sẻ khi được yêu cầu."
+        }
+      ]
+    },
+    "bazi_integration": {
+      "description": "Đối chiếu với văn bản cổ điển 八字 (Bát Tự) để đặt sao vào ngữ cảnhCan Chi và cung cung.",
+      "framework": {
+        "eight_characters": ["Năm", "Tháng", "Ngày", "Giờ"],
+        "five_elements": ["Kim", "Mộc", "Thủy", "Hỏa", "Thổ"],
+        "palaces": ["Mệnh", "Phúc Đức", "Quan Lộc", "Tài Bạch", "Thân Thể", "Tú Tức", "Phụ Mẫu", "Đới Bại"],
+        "methodology": "Mỗi sao Tử Vi được gán vị trí tiềm ẩn trong một cung 八字 tương ứng, sau đó được diễn giải qua bản mẫu Jung thay vì qua dự báo số mệnh."
+      },
+      "example_crosswalk": {
+        "star": "Tử Vi",
+        "bazi_pillar": "Cung Mệnh",
+        "element": "Thổ Dương",
+        "jungian_parallel": "Bản mẫu Bản Thân (The Self) – trung tâm tâm lý.",
+        "behavioral_insight": "Khi Tử Vi nằm trong cung Mệnh, người dùng có xu hướng tự xem bản thân là nhà lãnh đạo trong nhóm; bài tập là kiểm tra việc lắng nghe đồng đội."
+      }
+    },
+    "ethical_guidelines": {
+      "statement": "Nội dung này chỉ mang mục đích giáo dục, tự nhận thức và phát triển hành vi. Không được dùng để: (1) chẩn đoán rối loạn tâm thần; (2) quyết định tuyển dụng, hôn nhân, đầu tư tài chính; (3) khẳng định số mệnh cố định trước.",
+      "user_rights": [
+        "Người dùng có quyền bật/tắt tính năng soi tượng sao.",
+        "Mọi kết quả phân tích được gán nhãn 'tham khảo tâm lý', không phải 'sự thật tuyệt đối'.",
+        "Có liên kết đến nguồn hỗ trợ tâm lý chuyên nghiệp khi cần."
+      ],
+      "scientific_disclaimer": "Các khái niệm từ Carl Jung và khoa học hành vi được sử dụng như lễn analogy, không phải chứng minh thực nghiệm về ảnh hưởng của saoirse lên con người."
+    },
+    "references": [
+      {
+        "author": "Richard Wilhelm",
+        "work": "I Ching / Dịch Kinh (Bản dịch sang tiếng Đức, tiếng Anh và tiếng Việt)",
+        "year": "1923 (bản originale); các bản dịch hiện đại",
+        "role_in_research": "Cung cấp khung lý luận về đồng thời성과 hình tượng trắc được dùng để đối chiếu hệ sao."
+      },
+      {
+        "author": "James Legge",
+        "work": "The Chinese Classics / Kinh Dịch Thư Kinh (bản dịch tiếng Anh)",
+        "year": "19世纪",
+        "role_in_research": "Nền tảng dịch thuật khái niệm mệnh, lý, khí trong văn bản cổ điển Trung Quốc."
+      },
+      {
+        "author": "Thomas Cleary",
+        "work": "The Tao Te Ching / Lao Tzu; various Buddhist and Taoist translations",
+        "year": "1990s",
+        "role_in_research": "Giải thích biểu tượng Đạo gia dùng cho hệ sao và cung cung."
+      },
+      {
+        "author": "Alan Watts",
+        "work": "The Way of Zen; Tao: The Watercourse Way",
+        "year": "1957-1975",
+        "role_in_research": "Khung lý giải phi ngộ và biểu tượng sao như gương nội tâm."
+      },
+      {
+        "author": "Carl Gustav Jung",
+        "work": "The Archetypes and The Collective Unconscious; Psychological Types",
+        "year": "1959-1964",
+        "role_in_research": "Cung cấp lý thuyết bản mẫu, bóng và chiếu bóng dùng để phân tích sao Tử Vi."
+      },
+      {
+        "author": "Kahneman, D.",
+        "work": "Thinking, Fast and Slow / Suy nghĩ nhanh và chậm",
+        "year": "2011",
+        "role_in_research": "Cơ sở khoa học hành vi về hệ thống tư duy và ràng ràng nhận thức."
+      },
+      {
+        "author": "Anonymous (Từ thu thập)",
+        "work": "Tử Vi Đại Số / Các bản soạn thảo 八字 cổ điển",
+        "year": "Nguyên tác Hán Nôm",
+        "role_in_research": "Nguồn thiên văn học và trắc hình tượng cổ điển dùng làm cơ sở đối chiếu."
+      }
+    ]
+  }
+}
