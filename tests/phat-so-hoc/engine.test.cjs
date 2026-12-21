@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const engine=require('../../src/phat-so-hoc/engine.js');
 
-assert.equal(engine.version,'0.1.0');
+assert.equal(engine.version,'0.2.0');
 assert.deepEqual(engine.parseISODate('2000-02-29'),{year:2000,month:2,day:29});
 assert.throws(()=>engine.parseISODate('2001-02-29'),/không hợp lệ/);
 assert.throws(()=>engine.parseISODate('2000-2-09'),/YYYY-MM-DD/);
