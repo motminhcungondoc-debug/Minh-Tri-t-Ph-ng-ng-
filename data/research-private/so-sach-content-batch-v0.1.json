@@ -1,0 +1,155 @@
+{
+  "module_id": "SO_SACH",
+  "module_name": "Sớ sách",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "SO-001",
+      "module_id": "SO_SACH",
+      "title": "Sớ và văn khấn không đồng nghĩa",
+      "content": "Sớ là một dạng văn bản dâng trình theo nghi thức và có cấu trúc riêng; văn khấn có chức năng và cách trình bày khác. Ứng dụng phải phân loại theo mục đích nghi lễ, không dùng một mẫu chung rồi thay tiêu đề.",
+      "key_points": [
+        "Sớ và văn khấn có schema riêng",
+        "Không nhập nhằng với bài khấn"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-002",
+      "module_id": "SO_SACH",
+      "title": "Mục đích và đối tượng",
+      "content": "Mỗi loại sớ cần ghi mục đích, đối tượng dâng trình, thời điểm, người chủ lễ và các trường dữ liệu bắt buộc. Nếu một nghi thức có nhiều dị bản, phải giữ các biến thể thay vì tự chọn một bản.",
+      "key_points": [
+        "Form theo từng loại sớ",
+        "Kiểm tra trường dữ liệu"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-003",
+      "module_id": "SO_SACH",
+      "title": "Cấu trúc văn bản",
+      "content": "Bố cục sớ có thể gồm phần kính trình, thông tin chủ lễ, địa điểm, thời gian, nội dung cầu trình và phần kết theo truyền thống cụ thể. Các mục này phải được xác nhận trên bản chứng, không tự gán mọi mẫu vào một cấu trúc cổ duy nhất.",
+      "key_points": [
+        "Có template/version riêng",
+        "Không tự gọi là cổ"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-004",
+      "module_id": "SO_SACH",
+      "title": "Hán văn, âm Hán Việt và dịch nghĩa",
+      "content": "Bản Hán, âm Hán Việt, bản dịch nghĩa và bản diễn giải hiện đại là bốn lớp khác nhau. Mỗi lớp cần được lưu riêng để người đọc có thể đối chiếu; không lấy bản dịch nghĩa rồi trình bày như nguyên văn Hán.",
+      "key_points": [
+        "Tách bốn lớp văn bản",
+        "Giữ liên kết từng đoạn"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-005",
+      "module_id": "SO_SACH",
+      "title": "Dữ liệu tên và ngày tháng",
+      "content": "Tên người, pháp danh, địa chỉ, ngày tháng và thông tin nghi lễ cần được kiểm tra trước khi tạo sớ. Ứng dụng phải cảnh báo trường thiếu hoặc định dạng sai, không tự bịa thông tin để lấp chỗ trống.",
+      "key_points": [
+        "Validate dữ liệu trước in",
+        "Không tự sinh tên/ngày"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-006",
+      "module_id": "SO_SACH",
+      "title": "Bản mẫu hiện đại",
+      "content": "Tám mẫu Sớ hiện có là bản mẫu do dự án soạn mới. Chúng không phải tám bản sớ cổ được phiên chép; phải ghi tác giả biên soạn, ngày tạo và reviewer trước khi đưa vào kho dùng chính thức.",
+      "key_points": [
+        "Nhãn draft rõ ràng",
+        "Không giả làm bản cổ"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-007",
+      "module_id": "SO_SACH",
+      "title": "Định dạng in",
+      "content": "Xưởng Sớ cần kiểm soát khổ giấy, lề, font, hướng chữ, khoảng cách dòng, số trang và khả năng in từ điện thoại. Bản PDF phải được kiểm tra hiển thị chữ Hán-Nôm, không chỉ kiểm tra văn bản trích xuất.",
+      "key_points": [
+        "A4/A3 theo mẫu",
+        "Kiểm tra font nhúng và bản in"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SO-008",
+      "module_id": "SO_SACH",
+      "title": "Quyền và riêng tư",
+      "content": "Thông tin người dâng sớ có thể là dữ liệu cá nhân; không tự gửi lên dịch vụ bên ngoài nếu chưa có đồng thuận. Mọi mẫu văn bản bên thứ ba cần kiểm tra quyền trước khi sao chép hoặc phát hành.",
+      "key_points": [
+        "Local-first nếu có thể",
+        "Không lưu dữ liệu quá mức"
+      ],
+      "internal_provenance": [
+        "SRC-SO-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
