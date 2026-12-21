@@ -75,4 +75,4 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
-console.log('PASS: 9 approved HTML routes copied; internal seed, templates and research drafts excluded.');
+console.log('PASS: 10 approved HTML routes copied; internal seed, templates and research drafts excluded.');
