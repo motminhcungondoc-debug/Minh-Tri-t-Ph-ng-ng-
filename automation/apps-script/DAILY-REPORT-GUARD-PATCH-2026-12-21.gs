@@ -80,8 +80,8 @@ function guiBaoCaoSangHangNgay() {
       var hasContent = finalText.length > 0 && !/^(lỗi|error|❌)/i.test(finalText);
       var notionError = /❌|lỗi|error/i.test(notionStatus);
       var githubError = /❌|lỗi|error/i.test(githubStatus);
-      var notionOk = /DRAFT_OK\\s*\\||đã đẩy sang notion|notion.*(?:success|đã đẩy)/i.test(notionStatus) && !notionError;
-      var githubOk = /DRAFT_GITHUB_OK\\s*\\||đã đẩy github|github.*(?:success|đã đẩy)/i.test(githubStatus) && !githubError;
+      var notionOk = /DRAFT_OK\s*\||đã đẩy sang notion|notion.*(?:success|đã đẩy)/i.test(notionStatus) && !notionError;
+      var githubOk = /DRAFT_GITHUB_OK\s*\||đã đẩy github|github.*(?:success|đã đẩy)/i.test(githubStatus) && !githubError;
 
       if (hasContent) hasFinalContent++;
       if (notionOk) notionMarked++;
