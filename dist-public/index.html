@@ -151,4 +151,386 @@ window.addEventListener("message",event=>{
  dlg.addEventListener("close",()=>{if(timer){clearInterval(timer);timer=null;}});
 })();
 </script><a href="https://github.io" target="_blank" style="position:fixed; bottom:20px; right:20px; z-index:9999; padding:12px 20px; background:#7a2018; color:#fffdf9; text-decoration:none; border-radius:30px; font-family:serif; font-weight:bold; box-shadow:0 4px 12px rgba(0,0,0,0.25); border:1px solid #d4af37;">📜 Thư Viện Minh Triết Tự Động</a>
- </body></html>
+ <!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư Viện Minh Triết Phương Đông - App Tri Thức Số</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#7a2018">
+  <style>
+    :root {
+      --bg-chinh: #f7f3e9;
+      --bg-the: #fffdf9;
+      --chu-chinh: #2c221e;
+      --chu-phu: #6e5d4f;
+      --do-son: #7a2018;
+      --vang-dong: #b8860b;
+      --vien: #dfd3be;
+      --co-chu: 16.5px;
+    }
+    body.che-do-toi {
+      --bg-chinh: #181512;
+      --bg-the: #24201c;
+      --chu-chinh: #e8dfd1;
+      --chu-phu: #a89b8c;
+      --do-son: #d96b52;
+      --vang-dong: #e0b04b;
+      --vien: #3d352e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+      background-color: var(--bg-chinh);
+      color: var(--chu-chinh);
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 70px;
+      line-height: 1.8;
+      font-size: var(--co-chu);
+      transition: background-color 0.25s, color 0.25s;
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--vien);
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      color: var(--do-son);
+      font-size: 1.85rem;
+      margin: 0 0 6px;
+    }
+    header p {
+      color: var(--chu-phu);
+      margin: 0 0 14px;
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+    .thanh-tien-ich {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nut-tien-ich {
+      padding: 7px 14px;
+      border-radius: 20px;
+      border: 1px solid var(--vien);
+      background: var(--bg-the);
+      color: var(--chu-chinh);
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: bold;
+    }
+    .nut-cai-app {
+      background: var(--do-son);
+      color: #fffdf9;
+      border-color: var(--do-son);
+    }
+    .thanh-cong-cu {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--bg-the);
+      border: 1px solid var(--vien);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 22px;
+    }
+    #o-tim-kiem {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 1rem;
+      font-family: inherit;
+      border: 1px solid var(--vien);
+      border-radius: 6px;
+      background: var(--bg-chinh);
+      color: var(--chu-chinh);
+    }
+    .nhom-bo-loc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .nut-loc {
+      padding: 6px 14px;
+      border: 1px solid var(--vien);
+      background: var(--bg-chinh);
+      color: var(--chu-chinh);
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+    .nut-loc.dang-chon {
+      background: var(--do-son);
+      color: #fff;
+      border-color: var(--do-son);
+    }
+    .trang-thai {
+      text-align: center;
+      font-style: italic;
+      color: var(--chu-phu);
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+    .the-bai {
+      background: var(--bg-the);
+      border: 1px solid var(--vien);
+      border-left: 5px solid var(--do-son);
+      border-radius: 8px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+    .dau-the {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px dashed var(--vien);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .nhan-chuyen-muc {
+      background: rgba(122, 32, 24, 0.12);
+      color: var(--do-son);
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: bold;
+    }
+    .ten-file { font-size: 0.8rem; color: var(--chu-phu); }
+    .noi-dung-bai { white-space: pre-wrap; }
+    .chan-the {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--vien);
+      display: flex;
+      justify-content: flex-end;
+    }
+    .nut-sao-chep {
+      background: transparent;
+      border: 1px solid var(--vang-dong);
+      color: var(--vang-dong);
+      padding: 5px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+    #hop-huong-dan-ios {
+      display: none;
+      background: var(--bg-the);
+      border: 2px solid var(--vang-dong);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📜 Thư Viện Số Minh Triết Phương Đông</h1>
+    <p>Tinh hoa Tam Giáo (Nho - Phật - Đạo) & Khoa học Hành vi Quốc tế</p>
+    <div class="thanh-tien-ich">
+      <button class="nut-tien-ich nut-cai-app" id="nut-tai-app" onclick="caiDatApp()">📲 Tải App Về Điện Thoại</button>
+      <button class="nut-tien-ich" onclick="doiCheDoDoc()">🌙 Đọc Ban Đêm</button>
+      <button class="nut-tien-ich" onclick="doiCoChu(-1.5)">A-</button>
+      <button class="nut-tien-ich" onclick="doiCoChu(1.5)">A+</button>
+    </div>
+  </header>
+
+  <div id="hop-huong-dan-ios">
+    <strong>📲 Cách cài đặt App Minh Triết Phương Đông lên iPhone / iPad (Miễn phí):</strong><br>
+    1. Bấm vào biểu tượng <strong>Chia sẻ (ô vuông có mũi tên hướng lên)</strong> ở thanh dưới cùng trình duyệt Safari.<br>
+    2. Cuộn xuống và chọn <strong>"Thêm vào Màn hình chính" (Add to Home Screen)</strong> → bấm <strong>Thêm</strong>.<br><br>
+    <button class="nut-tien-ich" onclick="document.getElementById('hop-huong-dan-ios').style.display='none'">Đã hiểu</button>
+  </div>
+
+  <div class="thanh-cong-cu">
+    <input type="text" id="o-tim-kiem" placeholder="🔍 Nhập từ khóa cần tra cứu (ví dụ: Đạo Đức Kinh, Quẻ Càn, Carl Jung, Nhân Quả...)" oninput="locDuLieu()">
+    <div class="nhom-bo-loc">
+      <button class="nut-loc dang-chon" onclick="chonBoMon('TAT_CA', this)">Tất cả tài liệu</button>
+      <button class="nut-loc" onclick="chonBoMon('KINH DỊCH', this)">Kinh Dịch</button>
+      <button class="nut-loc" onclick="chonBoMon('PHẬT', this)">Phật Số Học & Phật Pháp</button>
+      <button class="nut-loc" onclick="chonBoMon('ĐẠO ĐỨC KINH', this)">Đạo Đức Kinh</button>
+      <button class="nut-loc" onclick="chonBoMon('LUẬN NGỮ', this)">Luận Ngữ & Nho Gia</button>
+      <button class="nut-loc" onclick="chonBoMon('TỬ VI', this)">Tử Vi & Phong Thủy</button>
+    </div>
+  </div>
+
+  <div id="trang-thai" class="trang-thai">Đang đồng bộ kho tri thức từ hệ thống lưu trữ...</div>
+  <div id="danh-sach-bai"></div>
+
+  <script>
+    let toanBoBaiViet = [];
+    let boMonHienTai = "TAT_CA";
+    let coChuHienTai = 16.5;
+    let suKienCaiApp = null;
+
+    // Lắng nghe sự kiện cài đặt PWA trên Android/Chrome
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      suKienCaiApp = e;
+    });
+
+    function caiDatApp() {
+      if (suKienCaiApp) {
+        suKienCaiApp.prompt();
+        suKienCaiApp = null;
+      } else {
+        document.getElementById("hop-huong-dan-ios").style.display = "block";
+      }
+    }
+
+    function doiCheDoDoc() {
+      document.body.classList.toggle("che-do-toi");
+    }
+
+    function doiCoChu(thayDoi) {
+      coChuHienTai = Math.min(24, Math.max(13, coChuHienTai + thayDoi));
+      document.documentElement.style.setProperty("--co-chu", coChuHienTai + "px");
+    }
+
+    async function taiDuLieuMinhTriet() {
+      const chuKho = "motminhcungondoc-debug";
+      const tenKho = "Minh-Tri-t-Ph-ng-ng-";
+      const trangThai = document.getElementById("trang-thai");
+
+      // Ưu tiên 1: Tải siêu tốc từ tệp tổng hợp (không tốn lượt gọi API GitHub)
+      try {
+        const hRaw = "raw" + ".githubusercontent.com";
+        const urlTongHop = ["https:", "", hRaw, chuKho, tenKho, "main", "data", "tong-hop.json"].join("/");
+        const resTong = await fetch(urlTongHop);
+        if (resTong.ok) {
+          const mangTong = await resTong.json();
+          toanBoBaiViet = mangTong.map(item => {
+            const text = dinhDangJsonDep(item.du_lieu);
+            return { tenFile: "Mục #" + item.dong, chuyenMuc: nhanDienBoMon(text), noiDung: text };
+          });
+          localStorage.setItem("cache_minh_triet", JSON.stringify(toanBoBaiViet));
+          hienThiDanhSach(toanBoBaiViet);
+          return;
+        }
+      } catch (e) {}
+
+      // Ưu tiên 2: Quét từng tệp lẻ trong thư mục data/
+      try {
+        const hGh = "api" + ".github.com";
+        const urlDanhSach = ["https:", "", hGh, "repos", chuKho, tenKho, "contents", "data"].join("/");
+        const res = await fetch(urlDanhSach);
+        if (!res.ok) throw new Error("Offline");
+
+        const danhSachFile = await res.json();
+        const cacFileJson = danhSachFile.filter(f => f.name.endsWith(".json") && f.name !== "tong-hop.json").reverse();
+
+        for (const file of cacFileJson) {
+          try {
+            const resFile = await fetch(file.download_url);
+            const textGoc = await resFile.text();
+            let noiDungHienThi = textGoc;
+            try { noiDungHienThi = dinhDangJsonDep(JSON.parse(textGoc)); } catch (e) {}
+            toanBoBaiViet.push({ tenFile: file.name, chuyenMuc: nhanDienBoMon(noiDungHienThi), noiDung: noiDungHienThi });
+          } catch (err) {}
+        }
+        localStorage.setItem("cache_minh_triet", JSON.stringify(toanBoBaiViet));
+        hienThiDanhSach(toanBoBaiViet);
+      } catch (loi) {
+        // Ưu tiên 3: Đọc từ bộ nhớ Offline nếu điện thoại đang mất mạng
+        const duLieuOffline = localStorage.getItem("cache_minh_triet");
+        if (duLieuOffline) {
+          toanBoBaiViet = JSON.parse(duLieuOffline);
+          hienThiDanhSach(toanBoBaiViet);
+          trangThai.textContent += " (Đang đọc ở chế độ Offline không cần mạng)";
+        } else {
+          trangThai.textContent = "Kho dữ liệu đang được AI biên soạn, vui lòng quay lại sau ít phút.";
+        }
+      }
+    }
+
+    function nhanDienBoMon(vanBan) {
+      const chuHoa = vanBan.toUpperCase();
+      if (chuHoa.includes("KINH DỊCH") || chuHoa.includes("QUẺ")) return "KINH DỊCH";
+      if (chuHoa.includes("PHẬT") || chuHoa.includes("CHÁNH NIỆM") || chuHoa.includes("NHÂN QUẢ")) return "PHẬT";
+      if (chuHoa.includes("ĐẠO ĐỨC KINH") || chuHoa.includes("LÃO TỬ") || chuHoa.includes("VÔ VI")) return "ĐẠO ĐỨC KINH";
+      if (chuHoa.includes("LUẬN NGỮ") || chuHoa.includes("KHỔNG TỬ") || chuHoa.includes("TRUNG DUNG")) return "LUẬN NGỮ";
+      if (chuHoa.includes("TỬ VI") || chuHoa.includes("PHONG THỦY")) return "TỬ VI";
+      return "MINH TRIẾT QUỐC TẾ";
+    }
+
+    function dinhDangJsonDep(obj) {
+      if (typeof obj !== "object" || obj === null) return String(obj);
+      if (Array.isArray(obj)) {
+        return obj.map(item => dinhDangJsonDep(item)).join("\n\n────────────────────\n\n");
+      }
+      let ketQua = "";
+      for (const [khoa, giaTri] of Object.entries(obj)) {
+        const nhanDep = khoa.replace(/_/g, " ").toUpperCase();
+        if (typeof giaTri === "object" && giaTri !== null) {
+          ketQua += `\n【${nhanDep}】\n${dinhDangJsonDep(giaTri)}\n`;
+        } else {
+          ketQua += `• ${nhanDep}: ${giaTri}\n`;
+        }
+      }
+      return ketQua.trim();
+    }
+
+    function hienThiDanhSach(danhSach) {
+      const khung = document.getElementById("danh-sach-bai");
+      const trangThai = document.getElementById("trang-thai");
+      khung.innerHTML = "";
+      trangThai.textContent = `Đang hiển thị ${danhSach.length} / ${toanBoBaiViet.length} tài liệu tinh hoa`;
+
+      danhSach.forEach((bai, index) => {
+        const the = document.createElement("article");
+        the.className = "the-bai";
+        the.innerHTML = `
+          <div class="dau-the">
+            <span class="nhan-chuyen-muc">${bai.chuyenMuc}</span>
+            <span class="ten-file">${bai.tenFile}</span>
+          </div>
+          <div class="noi-dung-bai" id="bai-${index}"></div>
+          <div class="chan-the">
+            <button class="nut-sao-chep" onclick="saoChepBai(${index}, this)">📋 Sao chép nội dung</button>
+          </div>
+        `;
+        the.querySelector(`#bai-${index}`).textContent = bai.noiDung;
+        khung.appendChild(the);
+      });
+    }
+
+    function chonBoMon(boMon, nutBam) {
+      boMonHienTai = boMon;
+      document.querySelectorAll(".nut-loc").forEach(btn => btn.classList.remove("dang-chon"));
+      nutBam.classList.add("dang-chon");
+      locDuLieu();
+    }
+
+    function locDuLieu() {
+      const tuKhoa = document.getElementById("o-tim-kiem").value.toLowerCase().trim();
+      const ketQuaLoc = toanBoBaiViet.filter(bai => {
+        const khopBoMon = (boMonHienTai === "TAT_CA") || (bai.chuyenMuc === boMonHienTai);
+        const khopTuKhoa = !tuKhoa || bai.noiDung.toLowerCase().includes(tuKhoa);
+        return khopBoMon && khopTuKhoa;
+      });
+      hienThiDanhSach(ketQuaLoc);
+    }
+
+    function saoChepBai(index, nut) {
+      const noiDung = document.getElementById(`bai-${index}`).textContent;
+      navigator.clipboard.writeText(noiDung);
+      nut.textContent = "✅ Đã sao chép!";
+      setTimeout(() => { nut.textContent = "📋 Sao chép nội dung"; }, 2000);
+    }
+
+    taiDuLieuMinhTriet();
+  </script>
+<section id="module-thu-vien-mo-rong"...</body>
+</html>
+
