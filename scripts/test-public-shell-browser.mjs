@@ -42,8 +42,8 @@ try {
     assert.ok(await page.locator('#screen-so a[href^="/tro-ly/?module=han_nom"]').count()>=1,'Sớ screen must deep-link to the Han-text assistant');
     await page.locator('#tab-price').click();
     await page.locator('#screen-price').waitFor({state:'visible'});
-    await page.locator('#screen-price a[href="/bang-gia.html"]').click();
-    await page.waitForURL('**/bang-gia.html');
+    assert.equal(await page.locator('#screen-price .price-item').count(),8,'The existing price tab must show all eight tiers');
+    await page.goto(base+'/bang-gia.html',{waitUntil:'networkidle'});
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
