@@ -3,7 +3,7 @@
   "module_name": "Kinh Dịch — Quẻ Càn 乾",
   "version": "0.1.0",
   "target_blocks": 500,
-  "block_count": 8,
+  "block_count": 7,
   "publication_status": "internal_only",
   "review_status": "needs_independent_review",
   "edition_profile": "Received Zhouyi text; final print witness not yet selected",
@@ -25,7 +25,17 @@
       "review_status": "needs_independent_review",
       "version": "0.1.0",
       "created_at": "2026-12-21",
-      "public_ready": false
+      "public_ready": false,
+      "special_line": {
+        "title": "Càn — Dụng Cửu 用九",
+        "classical_text": "用九：見羣龍无首，吉",
+        "editorial_note": "Dụng Cửu là lời đặc biệt gắn với quẻ thuần Càn, không phải một hào thứ bảy trong cấu trúc sáu hào. Văn bản nói đến hình ảnh nhiều rồng mà không có một đầu mối độc tôn; cách đọc hiện đại có thể gợi suy nghĩ về phối hợp và tránh độc đoán. Phải ghi rõ đây là lời đặc biệt của quẻ, không cộng vào 384 hào.",
+        "textual_note": "Giữ riêng Dụng Cửu trong schema; không tính thành hào thứ bảy.",
+        "internal_provenance": [
+          "SRC-KD-01",
+          "SRC-KD-03"
+        ]
+      }
     },
     {
       "block_id": "KD-QIAN-02",
@@ -132,23 +142,7 @@
       "version": "0.1.0",
       "created_at": "2026-12-21",
       "public_ready": false
-    },
-    {
-      "block_id": "KD-QIAN-08",
-      "module_id": "KINH_DICH",
-      "title": "Càn — Dụng Cửu 用九",
-      "classical_text": "用九：見羣龍无首，吉",
-      "content": "Dụng Cửu là lời đặc biệt gắn với quẻ thuần Càn, không phải một hào thứ bảy trong cấu trúc sáu hào. Văn bản nói đến hình ảnh nhiều rồng mà không có một đầu mối độc tôn; cách đọc hiện đại có thể gợi suy nghĩ về phối hợp và tránh độc đoán. Phải ghi rõ đây là lời đặc biệt của quẻ, không cộng vào 384 hào.",
-      "textual_note": "Giữ riêng Dụng Cửu trong schema; không tính thành hào thứ bảy.",
-      "internal_provenance": [
-        "SRC-KD-01",
-        "SRC-KD-03"
-      ],
-      "source_status": "source_checked_needs_edition_collation",
-      "review_status": "needs_independent_review",
-      "version": "0.1.0",
-      "created_at": "2026-12-21",
-      "public_ready": false
     }
-  ]
+  ],
+  "special_line_policy": "Use of the Nines/Sixes is stored as a special hexagram-level note, not counted as a seventh line among the 384 line records."
 }
