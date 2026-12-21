@@ -682,6 +682,46 @@
       "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/32-heng",
       "use": "Cross-check Heng judgment and line statements; inspect classical Chinese only",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-40",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Dun hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/33-dun",
+      "use": "Cross-check Dun judgment and line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-41",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da Zhuang hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/34",
+      "use": "Cross-check Da Zhuang six lines; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-42",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jin hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/35-jin",
+      "use": "Cross-check Jin judgment and six lines; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-43",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ming Yi hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/36",
+      "use": "Cross-check Ming Yi judgment and six lines; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
