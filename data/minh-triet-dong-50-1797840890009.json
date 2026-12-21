@@ -1,0 +1,45 @@
+{
+  "tua_nguyen_tac": {
+    "viên_ngôn": "Kỳ 2 (Kun) – HỆN THUỐC, Thoát Nham, Nữ Thượng, Đạo Duyên. Đây là hexagram toàn âm, thể hiện sự thụ nhận, hòa nhập và tuân theo quy luật tự nhiên; các dòng khuyên khích ‘thoát nham’ (không gây trở ngại), ‘nữ Thượng’ (tinh tế, dịu dàng) và ‘đạo duyên’ (theo đạo, công bằng).",
+    "phien_am_chuan": "Kỳ hai – Chủ: HỆN THUỐC, Thoát Nham, Nữ Thượng, Đạo Duyên",
+    "noidung_chinh": "Hexagram 2 (Kun) biểu đại diện cho nguyên tắc Yin, đất, mẹ, và nguyên tắc wu‑wei (hành động vô vi). Nó nhấn mạnh việc “nghe” và “đón” thay vì “đánh” và “căng”, tạo ra sự ổn định, hòa hợp và khả năng chứa đựng mọi hiện tượng."
+  },
+  "xet_đoan_tuyen_phien": {
+    "Richard_Wilhelm": {
+      "translation": "The Receptive, the subtle, the gentle, the correct way.",
+      "commentary": "Wilhelm nhấn mạnh tính “thụ nhập” và “động dự” của hexagram, liên hệ tới hình ảnh của đất mẹ, cho rằng người dẫn đạo nên “đón nhận” while “không cản trở”. Ông xem đây là biểu tượng của sự ẩn náu, của sức chứa đựng và cho phép sự phát triển tự nhiên."
+    },
+    "James_Legge": {
+      "translation": "The Receptive, the modest, the gentle, the right course.",
+      "commentary": "Legge dịch tương tự nhưng chú giải ‘modest’ (kín nhường) và ‘right course’ (đạo đúng). Ông cho rằng hexagram 2 mô tả “sự khiêm nhường” và “độ dịu dàng” – một phong cách lãnh đạo dựa trên sự phục vụ và hỗ trợ."
+    },
+    "Thomas_Cleary": {
+      "translation": "The Receptive, the subtle, the gentle, the proper way.",
+      "commentary": "Cleary gắn liền hexagram với “the mother of all things” và “the principle of non‑action”. Ông giải thích rằng “thuật” (kỹ năng) của hexagram 2 là “đưa ra” (đưa ra) thay vì “đưa ra” (đưa vào) – một cách làm việc không ép buộc."
+    },
+    "Alan_Watts": {
+      "translation": "The Receptive is the art of doing nothing, of allowing the Tao to flow.",
+      "commentary": "Watts dịch và giải thích hexagram 2 như một “công nghệ tâm linh” – không cố gắng kiểm soát, mà để “điều hòa” với dòng chảy tự nhiên của sự sống. Ông nhấn mạnh sự hiện tại, sự chấp nhận và “wu‑wei” như một dạng hành động vô vi."
+    }
+  },
+  "phân_tích_tâm_lý_và_hành_vi": {
+    "carl_jung": {
+      "archetype": "Mẹ (Mother Archetype) – biểu tượng của sự nhét nhịp, bảo vệ, và sự cho phép sự phát triển nội tại.",
+      "integrative_insight": "Trong khung Jungian, hexagram 2 là hiện diện của Archetype Mẹ: một power không chủ động, cho phép nội dung vô hình (các khát vọng, cảm xúc) tự hình thành và hội nhập. Điều này tạo ra “sự hòa hợp” giữa consciente và unconscious, một yếu tố then chốt cho quá trình individuation.",
+      "practical_application": "Áp dụng trong quản lý: 1) Tạo môi trường an toàn tâm lý (psychological safety) cho team; 2) Khuyến khích người team “đón nhận” ý kiến, cảm xúc mà không phán xét; 3) Sử dụng “wu‑wei” – lắng nghe tín hiệu nội tại và hành động khi dấu hiệu cho thấy nó là thời điểm tự nhiên."
+    },
+    "khoa_học_hành_vi_hiện_dài": {
+      "behavioral_principles": [
+        "Acceptance‑Commitment Theory (ACT): tăng tính chấp nhận hiện tại và tính linh hoạt hành vi",
+        "Self‑Determination Theory (SDT): đáp ứng nhu cầu tự chủ, thành thạo, và liên hệ",
+        "Model of Flow (Csíkszentmihályi): tối ưu hoá trạng thái “điều hòa” giữa thách thức và kỹ năng"
+      ],
+      "implementation_guide": [
+        "1️⃣ Thực hành mindfulness 5‑10 phút mỗi ngày – chú trọng hơi thở, để rèn luyện khả năng “thu nhận” mà không phán xét.",
+        "2️⃣ Áp dụng wu‑wei trong quyết định quan trọng: đặt câu hỏi “Nếu tôi không can thiệp, hệ quả sẽ như thế nào?” – cho phép quyết định tự nhiên xuất hiện.",
+        "3️⃣ Xây dựng “Mẹ” trong lãnh đạo: tạo các “vùng an toàn” (psychological safety) cho đồng nghiệp chia sẻ ý tưởng, học hỏi từ sai sót mà không sợ bị phán xét.",
+        "4️⃣ Đo lường hiệu quả: ghi nhận tần suất thực hành mindfulness, mức độ cảm xúc tích cực (self‑report), và chỉ số hiệu suất công việc (KPIs) để đánh giá mức độ “hòa hợp” và “sự tuân theo” đạo."
+      ]
+    }
+  }
+}
