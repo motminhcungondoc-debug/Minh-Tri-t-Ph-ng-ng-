@@ -38,7 +38,8 @@ assert.doesNotMatch(html, /source-register\.json|sourceData|Nom Foundation|VNPF 
 assert.doesNotMatch(internalApp, /zalo\.me|0988559920|class="source-panel"|id="sourceList"|ncbi\.nlm|motivationalinterviewing|hannom\.vass|dazangjing|quangduc|commons\.wikimedia|research\/thien-mon/u, 'The main app must not expose source links or unverified Zalo destinations');
 assert.doesNotMatch(internalAppJs, /zalo|gemini|chatgpt|copilot|deepseek|sourceList|sourceUrl|sourceData|rightsUrlByStatus|ritual-source-list/iu, 'The main app must not hand users to external AI providers or source-link rendering');
 assert.match(internalApp, /href="\.\/tro-ly\.html"/u, 'The existing navigation must lead to the internal AI assistant');
-assert.doesNotMatch(publicWorkshop, /Quốc ngữ|Kính dâng|Tín chủ|LỜI TRÌNH BÀY/u, 'The public workshop must not render a Quốc ngữ sớ');
+assert.doesNotMatch(publicWorkshop, /LỜI TRÌNH BÀY|Kính dâng trước án|Bản mẫu phổ thông|CÚI XIN CHỨNG GIÁM/u, 'The public workshop must not render a Quốc ngữ sớ body');
+assert.doesNotMatch(publicWorkshop, /https?:\/\//u, 'The public workshop must not expose external source links');
 assert.match(publicWorkshop, /漢|Hán văn|Hán Nôm/u, 'The public workshop must identify the Han/Nom-only mode');
 
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(match => match[1]).filter(source => source.trim());
