@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Lữ 旅",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-LU56-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅",
+      "classical_text": "旅：小亨，旅貞吉。",
+      "content": "Quẻ Lữ nói về người lữ hành ở nơi xa lạ, không có nền tảng và mạng lưới quen thuộc. Quái từ nhấn mạnh khiêm nhường, cẩn trọng và giữ chính đáng trong hoàn cảnh tạm trú. Không dùng quẻ làm hướng dẫn an toàn du lịch hoặc dự báo chuyến đi; bản diễn giải dự án tập trung vào thích nghi và giữ phẩm giá.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LU56-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅 — Sơ Lục 初六",
+      "classical_text": "初六：旅瑣瑣，斯其所取災。",
+      "content": "Hào đầu cảnh báo người lữ hành quá vụn vặt hoặc cư xử thiếu phẩm giá có thể tự chuốc rắc rối. Cách đọc hiện đại nhấn mạnh giữ lòng tự trọng và ứng xử phù hợp ở nơi xa lạ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LU56-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅 — Lục Nhị 六二",
+      "classical_text": "六二：旅即次，懷其資，得童僕貞。",
+      "content": "Hào hai mô tả người lữ hành tìm được chỗ nghỉ, giữ tài sản và có người giúp việc trung thành trong xã hội cổ. Cách đọc hiện đại nhấn mạnh chuẩn bị chỗ ở, quản lý nguồn lực và xây dựng quan hệ hỗ trợ đáng tin.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LU56-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅 — Cửu Tam 九三",
+      "classical_text": "九三：旅焚其次，喪其童僕，貞厲。",
+      "content": "Hào ba mô tả nơi nghỉ bị cháy và mất người hầu trong văn cảnh cổ. Không dự báo hỏa hoạn hoặc mất người; cách đọc hiện đại nhấn mạnh thái độ kiêu căng và can thiệp sai chỗ có thể làm mất nơi nương tựa.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LU56-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅 — Cửu Tứ 九四",
+      "classical_text": "九四：旅于處，得其資斧，我心不快。",
+      "content": "Hào bốn nói đến có nơi ở và phương tiện nhưng lòng vẫn không yên. Cách đọc dự án nhấn mạnh có tài sản chưa chắc đã có cảm giác thuộc về; cần nhận diện điều kiện an toàn và hỗ trợ tinh thần.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LU56-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅 — Lục Ngũ 六五",
+      "classical_text": "六五：射雉，一矢亡，終以譽命。",
+      "content": "Hào năm dùng hình ảnh săn chim trĩ bằng một mũi tên và được ghi nhận trong xã hội cổ. Không khuyến khích săn bắt hoặc dùng vũ khí; cách đọc hiện đại nhấn mạnh giới thiệu năng lực đúng cách và tạo được uy tín.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-LU56-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Lữ 旅 — Thượng Cửu 上九",
+      "classical_text": "上九：鳥焚其巢。旅人先笑後號咷。喪牛于易，凶。",
+      "content": "Hào cuối mô tả tổ chim bị cháy, người lữ hành ban đầu cười rồi khóc, và mất con bò do bất cẩn. Không dự báo cháy nhà hoặc mất gia súc; cách đọc hiện đại nhấn mạnh không quên hoàn cảnh tạm bợ và phải bảo vệ nền tảng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-63"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
