@@ -1,0 +1,141 @@
+{
+  "Nguyên_tác_Han_Nôm": {
+    "Mo_ta": "Zi Wei Dou Shu (紫微斗數) là hệ thống phong thủy cổ truyền phương Đông, xây dựng trên bản đồ sao (cung hoàng hôn) gồm 12 cung, mỗi cung đại diện cho một’archetype tâm lý và một lĩnh vực sống. Các ký hiệu gốc được ghi bằng chữ Hán-Nôm, kèm theo phiên Âm chuẩn (theo Thư pháp).",
+    "Phien_am_chuan": [
+      {
+        "Ma_so": "1",
+        "Tên_Chinese": "紫微",
+        "Tên_Việt": "Tự Hào",
+        "Ý_tưởng_điển_đạo": "Sovereign, trí tuệ, lãnh đạo, trách nhiệm xã hội"
+      },
+      {
+        "Ma_so": "2",
+        "Tên_Chinese": "天機",
+        "Tên_Việt": "Phận",
+        "Ý_tưởng_điển_đạo": "Biến đổi, học hỏi, giao tiếp, tư duy linh hoạt"
+      },
+      {
+        "Ma_so": "3",
+        "Tên_Chinese": "天相",
+        "Tên_Việt": "Thừa Dương",
+        "Ý_tưởng_điển_đạo": "Hòa hợp, quan hệ tình cảm, vợ/chồng, đối tác"
+      },
+      {
+        "Ma_so": "4",
+        "Tên_Chinese": "天同",
+        "Tên_Việt": "Thừa Nhật",
+        "Ý_tưởng_điển_đạo": "Bạn bè, cộng đồng, mạng lưới xã hội, sự đồng hành"
+      },
+      {
+        "Ma_so": "5",
+        "Tên_Chinese": "天魁",
+        "Tên_Việt": "Thùy Mã",
+        "Ý_tưởng_điển_đạo": "Sự kiên cường, chiến đấu, thách thức, mục tiêu cá nhân"
+      },
+      {
+        "Ma_so": "6",
+        "Tên_Chinese": "天姚",
+        "Tên_Việt": "Thùy Hạ",
+        "Ý_tưởng_điển_đạo": "Chăm sóc, y tế, phục vụ, heal‑th, hỗ trợ xã hội"
+      },
+      {
+        "Ma_so": "7",
+        "Tên_Chinese": "天祿",
+        "Tên_Việt": "Thùy Lâu",
+        "Ý_tưởng_điển_đạo": "Tài sản, kho báu, phong thủy, phong cách sống vật chất"
+      },
+      {
+        "Ma_so": "8",
+        "Tên_Chinese": "天鉞",
+        "Tên_Việt": "Thùy Hạ",
+        "Ý_tưởng_điển_đạo": "Sự quyết đoán, lực lượng, bảo vệ, kỹ năng kỹ thuật"
+      },
+      {
+        "Ma_so": "9",
+        "Tên_Chinese": "天鉞",
+        "Tên_Việt": "Thùy Hạ",
+        "Ý_tưởng_điển_đạo": "Tri thức, học thuật, nghiên cứu, trí tuệ sâu"
+      },
+      {
+        "Ma_so": "10",
+        "Tên_Chinese": "天龍",
+        "Tên_Việt": "Thùy Lâu",
+        "Ý_tưởng_điển_đạo": "Sự tham vọng, tài năng, lãnh đạo, công chúng"
+      },
+      {
+        "Ma_so": "11",
+        "Tên_Chinese": "天鉞",
+        "Tên_Việt": "Thùy Hạ",
+        "Ý_tưởng_điển_đạo": "Tình cảm, tình dục, đam mê, mối quan hệ cảm xúc"
+      },
+      {
+        "Ma_so": "12",
+        "Tên_Chinese": "天府",
+        "Tên_Việt": "Thùy Hạ",
+        "Ý_tưởng_điển_đạo": "Tài nguyên, cơ hội, tài năng sáng tạo, tài chính"
+      }
+    ],
+    "Ghi_chú": "Phiên Âm chuẩn được chuẩn hóa theo tiếng Việt (Quốc ngữ) và các dấu tấu (dấu nặng, dấu nhẹ) để phản ánh chính xác cách đọc trong văn bản Hán Nôm."
+  },
+  "So_sánh_Bản_địch_Pháp_tích": {
+    "Richard_Wilhelm": {
+      "Tóm_tắt": "Giáo sư Đức, dịch tiếng Anh (1970s) với chú giải chi tiết về cấu trúc vũ trụ, khái niệm “cung” và “sao”. Dịch gần như chữ for câu gốc, giữ lại nhiều ngữ cảnh phong thủy truyền thống.",
+      "Điểm_khác": "Tập trung vào khía cạnh métaphysical và biểu tượng; ít nhấn mạnh yếu tố tâm lý người đọc hiện đại; dùng ngôn ngữ pháp lý‑chính xác."
+    },
+    "James_Legge": {
+      "Tóm_tắt": "Nghiên cứu sinh người Anh, dịch 19th century, ngữ cảnh Christian; dịch ngữ言 gần như “phổ thông” hơn, đôi khi dịch lỏng nhẹ các ký hiệu phong thủy để phù hợp với tư duy phương Tây.",
+      "Điểm_khác": "Sử dụng từ ngữ cổ, hơi “thuần túy” hơn; chú giải thường gắn liền với đạo đức đạo giáo, làm giảm tính đa chiều tâm lý của các cung."
+    },
+    "Thomas_Cleary": {
+      "Tóm_tắt": "Dịch giả hiện đại, cố gắng duy trì nguyên vẹn ngôn ngữ và ý nghĩa; bổ sung các footnote, giải thích khoa học và tâm lý học hiện đại.",
+      "Điểm_khác": "Cân bằng giữa trung thực và khả năng tiếp cận; nhấn mạnh “archetype” và “psychological pattern”, phù hợp với người đọc hiện đại."
+    },
+    "Alan_Watts": {
+      "Tóm_tắt": "Nhà phê diễn, giáo viên Zen, dịch và giải thích “trang bị” phong thủy qua góc nhìn Jungian‑mystical; không phải bản dịch học thuật mà là “interpretation” sáng tạo.",
+      "Điểm_khác": "Chú ý tới biểu tượng, “the Self”, “the Shadow”; ít quan tâm đến chi tiết lịch sử hay ngữ pháp, thu hút người đọc quan tâm tới phát triển bản thân."
+    }
+  },
+  "Phân_tích_Tâm_thức_và_Khoa_học_hành_vi": {
+    "Jungian_Archetype_Mapping": {
+      "Tự_Hào": "Self‑Archetype (The Sovereign) – đại diện cho “Self” trong Jung, trung tâm của tính toạ độ nội tại, khắc nghiệt bản sắc.",
+      "Phận": "Wise Old Man / Mentor – archetype of the “Wise Helper”, liên quan tới trí tuệ, khả năng học hỏi và giao tiếp (Extraverted Intuition).",
+      "Thừa_Dương": "Anima/Animus – quan hệ đối xứng, đối kháng nội tại, tạo ra sự hài hòa trong quan hệ tình cảm.",
+      "Thừa_Nhat": "Social/Ego – archetype của “Community”, nhấn mạnh mối quan hệ xã hội, đồng cảm (Extraversion).",
+      "Thùy_Mã": "Warrior/hero – archetype of the “Hero”, thể hiện sự kiên cường, thách thức, định hướng (Introverted Thinking).",
+      "Thùy_Hạ": "Healer/Helper – archetype of the “Caregiver”, liên quan tới dịch vụ, y tế, đồng cảm (Feeling).",
+      "Thùy_Lâu": "Ruler/Provider – archetype of the “King”, gắn liền với tài sản, mục tiêu lâu dài (Conscientiousness).",
+      "Thùy_Hạ_2": "Explorer/Adventurer – archetype of the “Explorer”, khám phá, đổi mới (Openness).",
+      "Thùy_Hạ_3": "Sage/Teacher – archetype of the “Sage”, trí tuệ sâu, nghiên cứu (Intuition).",
+      "Thùy_Hạ_4": "Lover/Partner – archetype of the “Lover”, đam mê, mối quan hệ cảm xúc (Feeling).",
+      "Thùy_Hạ_5": "Creator/Artist – archetype of the “Creator”, sáng tạo, nghệ thuật (Extraversion + Openness)."
+    },
+    "Big_Five_Alignment": {
+      "Tự_Hào": "Extraversion + Conscientiousness (lãnh đạo, có trách nhiệm).",
+      "Phận": "Intellect – cao Openness, trung bình Conscientiousness.",
+      "Thừa_Dương": "Relationship – trung bình Extraversion, cao Agreeableness.",
+      "Thừa_Nhat": "Social – cao Extraversion, Agreeableness.",
+      "Thùy_Mã": "Competition – cao Conscientiousness, Aggression (đặc thù trong Big Five: low Neuroticism).",
+      "Thùy_Hạ": "Service – cao Agreeableness, low Neuroticism.",
+      "Thùy_Lâu": "Wealth – cao Conscientiousness, Openness.",
+      "Thùy_Hạ_2": "Skill – trung bình Extraversion, Conscientiousness.",
+      "Thùy_Hạ_3": "Knowledge – cao Openness, low Neuroticism.",
+      "Thùy_Hạ_4": "Passion – cao Extraversion, Feeling.",
+      "Thùy_Hạ_5": "Creativity – cao Openness, Extraversion."
+    },
+    "Ứng_dụng_thực_tiễn": {
+      "Tự_Hảo": "Cung 1 là “trung tâm” của bản đồ cá nhân; người dùng có thể tự tin hơn trong quyết định chiến lược, nhưng cần tránh “độc tài” và luôn cân bằng với các cung hỗ trợ (ví dụ: Phận, Thừa Dương).",
+      "Phận": "Cung 2 giúp người dùng khai phá tiềm năng học tập, thích hợp với nghề nghiệp cần tư duy sáng tạo, giao tiếp; nên chú ý tới “over‑analysis” nếu không có kiểm soát.",
+      "Thừa_Dương": "Cung 3 là khu vực quan hệ; hiểu biết này giúp cải thiện mối quan hệ tình cảm, nhưng không nên “đánh giá” người khác chỉ dựa trên một cung.",
+      "Thừa_Nhat": "Cung 4 là mạng lưới xã hội; người dùng có thể tận dụng các kết nối để tăng cường hỗ trợ xã hội, nhưng cần tránh “phụ thuộc” vào người khác.",
+      "Thùy_Mã": "Cung 5 cung cấp năng lượng động lực; thích hợp cho những người muốn thách thức bản thân, nhưng cần tránh “đánh mất cân bằng” với các cung “dịu dàng”.",
+      "Thùy_Hạ": "Cung 6 là lĩnh vực chăm sóc; người dùng có thể phát triển khả năng đồng cảm, y tế, nhưng cần chú ý tới “burnout” nếu không có ranh giới rõ ràng.",
+      "Thùy_Lâu": "Cung 7 liên quan tới tài sản và mục tiêu dài hạn; thích hợp cho người muốn xây dựng kế hoạch tài chính, nhưng không nên “đánh giá” giá trị cá nhân chỉ qua tài sản.",
+      "Thùy_Hạ_2": "Cung 8 là năng lực thực thi; người dùng có thể tận dụng kỹ năng chuyên môn, nhưng cần tránh “cứng nhắc” và duy trì tính linh hoạt.",
+      "Thùy_Hạ_3": "Cung 9 là trí tuệ sâu; thích hợp cho nghiên cứu, học thuật; cần tránh “khoa kín” và luôn mở rộng tầm nhìn.",
+      "Thùy_Hạ_4": "Cung 10 là thể hiện công chúng; giúp người dùng phát triển thương hiệu cá nhân, nhưng cần tránh “tham vọng vô hạn”.",
+      "Thùy_Hạ_5": "Cung 11 là đam mê, mối quan hệ cảm xúc; người dùng có thể khai thác sáng tạo, nghệ thuật; cần cân bằng giữa “đam mê” và “sống hiện thực”.",
+      "Thùy_Hạ_6": "Cung 12 là cơ hội và tài chính; người dùng có thể tận dụng tiềm năng tài chính, nhưng cần tránh “phụ thuộc” vào may mắn và duy trì “self‑discipline”."
+    },
+    "Khuyến_ñi_để_tránh_độc_quán": "1. Xem bản đồ ZnW Dou Shu như một công cụ “tài liệu tham khảo” chứ không phải “luật định mệnh”. 2. Kết hợp phân tích các cung với các yếu tố khác (cung sinh, địa chi, năm thiên). 3. Dùng các tiêu chí Big Five để kiểm chứng tính nhất quán giữa các cung và cách người dùng hành vi thực tế. 4. Thực hành “reflection” định kỳ: viết nhật ký về cách các cung hiện diện trong các quyết định quan trọng, thay vì chỉ dựa vào dự đoán tĩnh."
+  }
+}
