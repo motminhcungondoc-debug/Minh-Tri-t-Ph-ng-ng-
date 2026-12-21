@@ -206,7 +206,7 @@ const forbiddenTerms = [
 ];
 const allowedExternal = [
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
-  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
+  /^http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org(?:\/|$)/i
 ];
 for (const file of publicHtml) {
