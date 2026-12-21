@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tổn 損",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-SUN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損",
+      "classical_text": "損：有孚，元吉，无咎，可貞，利有攸往。曷之用？二簋可用享。",
+      "content": "Quẻ Tổn nói về giảm bớt điều dư thừa để giữ phần cốt yếu. Quái từ nhấn mạnh thành tín và lễ vật giản dị; không đồng nghĩa tự làm nghèo, hy sinh nhu cầu thiết yếu hoặc chịu thiệt thòi bất công. Bản diễn giải dự án nhấn mạnh tiết chế có mục tiêu và phân biệt giảm dư thừa với tước bỏ quyền lợi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損 — Sơ Cửu 初九",
+      "classical_text": "初九：已事遄往，无咎。酌損之。",
+      "content": "Hào đầu nói đến việc kết thúc công việc và nhanh chóng đi giúp người khác, nhưng cần cân nhắc mức giảm bớt. Cách đọc hiện đại nhấn mạnh hỗ trợ kịp thời mà vẫn xem xét nguồn lực của mình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損 — Cửu Nhị 九二",
+      "classical_text": "九二：利貞，征凶。弗損益之。",
+      "content": "Hào hai cảnh báo không nên tiến lên bằng cách tự làm suy yếu phần cốt lõi. Cách đọc dự án nhấn mạnh có lúc giữ nguyên năng lực là tốt hơn tự cắt giảm quá mức; không biến “tổn” thành tự phủ nhận.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損 — Lục Tam 六三",
+      "classical_text": "六三：三人行，則損一人；一人行，則得其友。",
+      "content": "Hào ba mô tả sự thay đổi trong quan hệ khi số người cùng đi thay đổi. Cách đọc hiện đại nhấn mạnh nhóm cần điều chỉnh vai trò để hợp tác; không diễn thành phép tính số người quyết định số phận tình bạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損 — Lục Tứ 六四",
+      "classical_text": "六四：損其疾，使遄有喜，无咎。",
+      "content": "Hào bốn nói đến việc giảm điều gây hại để niềm vui đến sớm. Không dùng từ “bệnh” trong hào như chẩn đoán y tế; cách đọc hiện đại nhấn mạnh xử lý nguyên nhân gây suy yếu và tìm hỗ trợ phù hợp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損 — Lục Ngũ 六五",
+      "classical_text": "六五：或益之十朋之龜，弗克違，元吉。",
+      "content": "Hào năm dùng hình ảnh nhận được mai rùa quý như một biểu tượng giá trị. Không diễn thành dự báo tiền tài hoặc lời hứa được tặng của; cách đọc dự án nhấn mạnh sự hỗ trợ đến từ tín nhiệm và quan hệ tốt.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tổn 損 — Thượng Cửu 上九",
+      "classical_text": "上九：弗損益之，无咎，貞吉，利有攸往，得臣无家。",
+      "content": "Hào cuối nói đến việc không tiếp tục giảm bớt mà chuyển sang tăng ích, có thể đem lợi cho cộng đồng. Cụm “được bề tôi không nhà” thuộc trật tự chính trị cổ; không áp dụng thành quan hệ sở hữu con người.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-48"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
