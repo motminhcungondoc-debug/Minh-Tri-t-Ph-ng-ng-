@@ -87,5 +87,6 @@ for (const id of ['001','002','003']) {
   assert.ok(sw.includes(path), 'Missing sample from service worker cache: ' + path);
 }
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
-assert.ok(intake.includes('https://zalo.me/09885599920'));
-console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and Zalo CTA.');
+assert.ok(!intake.includes('zalo.me'));
+assert.ok(!home.includes('zalo.me'));
+console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and verified-contact boundary.');
