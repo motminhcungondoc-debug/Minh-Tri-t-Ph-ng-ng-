@@ -1,4 +1,4 @@
-const CACHE='minh-triet-app-shell-v53';
+const CACHE='minh-triet-app-shell-v54';
 const FILES=[
   './',
   './index.html',
@@ -21,6 +21,8 @@ const FILES=[
   '../src/human-understanding/adaptive-interview.js',
   '../src/human-understanding/preliminary-report.js',
   '../src/calendar/sexagenary-day-hour.js',
+  '../src/vendor/astronomy-engine.browser.min.js',
+  '../src/calendar/solar-terms.js',
   '../src/calendar/vietnamese-lunar.js',
   '../src/phat-so-hoc/engine.js',
   '../src/phat-so-hoc/birth-reading.js',
