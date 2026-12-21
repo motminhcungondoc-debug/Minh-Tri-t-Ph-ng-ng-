@@ -163,12 +163,12 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
 </style>
 <div class="so-no-print"><span class="atlas-tag">CÔNG CỤ SOẠN THẢO · BẢN 0.1</span><h2>Xưởng soạn sớ Minh Triết</h2>
 <p class="so-lead">Soạn bản nháp nhiều lớp, lưu cục bộ trên thiết bị, lập danh sách nhiều hộ và in theo lô bằng một lần gọi lệnh in của trình duyệt. Không cần tài khoản, không gửi thông tin lên máy chủ, không dùng API trả phí.</p>
-<div class="so-warning"><b>Giới hạn học thuật:</b> Bản 0.1 cho phép nhập các lớp Quốc ngữ, nguyên văn Hán/Nôm, âm Hán–Việt và dịch nghĩa khi người biên tập đã có bản chứng. Công cụ không tự sinh Hán văn, âm đọc, ngày âm, Can Chi, sao hạn hoặc tháng nhuận. Chỉ mở các lớp này sau khi có bản chứng, quy tắc từng truyền thống và bộ kiểm thử độc lập.</div></div>
+<div class="so-warning"><b>Quy chuẩn Minh Triết:</b> Cấm dùng Quốc ngữ làm nội dung văn sớ. Lòng sớ phải là Hán văn/Hán Nôm đã biên soạn hoặc hiệu đính và được kiểm tra. Nguyên văn bản chứng, bản soạn mới, âm Hán–Việt, Pinyin và dịch nghĩa là các lớp tách biệt. Không tự sinh chữ, âm đọc, ngày âm, Can Chi hay danh xưng nghi lễ khi chưa có căn cứ.</div></div>
 <div class="so-workshop-grid">
 <section class="so-panel so-editor"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:0 0 12px">1. Thông tin bản sớ</h3><div class="so-fields">
 <label class="wide">Nhóm nghi lễ<select id="soGroup"><option>Phật giáo · cầu an, cầu siêu, hiếu sự</option><option>Tứ Phủ · Thánh Mẫu · Trần Triều</option><option>Lễ tiết · gia tiên · dân gian</option><option>Đạo giáo · khoa nghi công văn</option><option>Nghi lễ địa phương · cần xác minh</option></select></label>
 <label class="wide">Tên đầu sớ<select id="soType"></select></label><p class="so-status">Danh sách đầu sớ là đầu mối biên mục theo nhóm; từng tên cần đối chiếu truyền thống, địa phương và bản chứng, không mặc nhiên là mẫu chuẩn đã được xác minh.</p>
-<label>Ngôn ngữ<select id="soLanguage"><option>Quốc ngữ</option><option>Hán văn / Hán Nôm (nhập bản đã đối chiếu)</option><option>Song ngữ (nhập từng lớp đã đối chiếu)</option></select></label>
+<label>Ngôn ngữ văn bản<select id="soLanguage"><option selected>Hán văn / Hán Nôm</option></select></label>
 <label>Khổ giấy in<select id="soPaperSize"><option>A0</option><option>A1</option><option>A2</option><option>A3</option><option selected>A4</option><option>A5</option></select></label>
 <label class="wide">Kính dâng / đối tượng thờ phụng<input id="soRecipient" placeholder="Danh xưng theo bản nghi và truyền thống"></label>
 <label>Họ tên tín chủ<input id="soName" autocomplete="name" placeholder="Họ và tên"></label>
@@ -176,9 +176,9 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
 <label class="wide">Địa chỉ cư trú<input id="soAddress" autocomplete="street-address" placeholder="Số nhà, thôn/xóm, xã/phường, tỉnh/thành"></label>
 <label>Ngày lập sớ<input id="soDate" type="date"></label><label>Địa điểm hành lễ<input id="soPlace" placeholder="Tên chùa, đền, phủ hoặc tại gia"></label>
 <label class="wide">Duyên sự / mục đích lập sớ<textarea id="soPurpose" placeholder="Nêu việc cầu an, cầu siêu, lễ tiết hoặc sự việc cụ thể"></textarea></label>
-<label class="wide">Lời trình bày bổ sung<textarea id="soRequest" placeholder="Chỉ ghi điều đã được xác nhận"></textarea></label>\n<label class="wide">LÒNG SỚ · nội dung văn sớ<textarea id="soContent" rows="8" placeholder="Nhập nội dung đã biên tập; ghi rõ đây là bản cổ hay bản soạn mới. Không gán bản soạn mới thành văn bản cổ."></textarea></label>
-<label class="wide">Nguyên văn Hán / Nôm theo bản chứng<textarea id="soHanText" placeholder="Chỉ nhập nguyên văn đã có bản chứng; giữ nguyên dị thể và chỗ khuyết"></textarea></label><label class="wide">Pinyin Quan thoại (chỉ áp dụng cho chữ Hán phù hợp; không áp dụng cho chữ Nôm)<textarea id="soPinyin" placeholder="Nhập Pinyin có dấu thanh đã kiểm tra theo ngữ cảnh; không tự sinh"></textarea></label>
-<label class="wide">Âm Hán–Việt / phiên âm đã kiểm tra<textarea id="soReading" placeholder="Nhập âm đọc đã kiểm tra; không tự động suy đoán"></textarea></label><label class="wide">Dịch nghĩa / chú giải<textarea id="soTranslation" placeholder="Bản dịch do người biên tập kiểm tra"></textarea></label><label>Ngày âm lịch (nhập tay)<input id="soLunarDate" placeholder="Ví dụ: ngày… tháng… năm…"></label><label>Can Chi (nhập theo bản đối chiếu)<input id="soCanChi" placeholder="Can Chi ngày/giờ nếu đã xác minh"></label><label class="wide">Ấn bản / bản chứng / vị trí trang tờ<input id="soEdition" placeholder="Tên bản, niên đại, ký hiệu lưu trữ, quyển, tờ/trang, dòng"></label>
+<label class="wide">Lời trình bày bổ sung<textarea id="soRequest" placeholder="Chỉ ghi điều đã được xác nhận"></textarea></label>\n<label class="wide">LÒNG SỚ · HÁN VĂN MINH TRIẾT / BẢN ĐÃ HIỆU ĐÍNH<textarea id="soContent" rows="8" placeholder="Chỉ nhập Hán văn/Hán Nôm đã được biên soạn hoặc hiệu đính. Không nhập bản sớ Quốc ngữ."></textarea></label>
+<label class="wide">NGUYÊN VĂN HÁN / NÔM THEO BẢN CHỨNG<textarea id="soHanText" placeholder="Chỉ nhập phiên chép từ bản chứng; giữ nguyên dị thể, xuống dòng và chỗ khuyết."></textarea></label><label class="wide">Pinyin Quan thoại (chỉ áp dụng cho chữ Hán phù hợp; không áp dụng cho chữ Nôm)<textarea id="soPinyin" placeholder="Nhập Pinyin có dấu thanh đã kiểm tra theo ngữ cảnh; không tự sinh"></textarea></label>
+<label class="wide">Âm Hán–Việt / phiên âm đã kiểm tra<textarea id="soReading" placeholder="Nhập âm đọc đã kiểm tra; không tự động suy đoán"></textarea></label><label class="wide">DỊCH NGHĨA / CHÚ GIẢI · LỚP BIÊN TẬP, KHÔNG IN THÀNH SỚ<textarea id="soTranslation" placeholder="Bản dịch nghĩa và chú giải riêng; không đưa vào bản sớ in."></textarea></label><label>Ngày âm lịch (nhập tay)<input id="soLunarDate" placeholder="Ví dụ: ngày… tháng… năm…"></label><label>Can Chi (nhập theo bản đối chiếu)<input id="soCanChi" placeholder="Can Chi ngày/giờ nếu đã xác minh"></label><label class="wide">Ấn bản / bản chứng / vị trí trang tờ<input id="soEdition" placeholder="Tên bản, niên đại, ký hiệu lưu trữ, quyển, tờ/trang, dòng"></label>
 <label class="wide">Mã nguồn / liên kết thư mục<input id="soSourceId" placeholder="Mã nguồn nội bộ hoặc URL thư viện/cơ quan lưu trữ"></label>
 <label>Tình trạng quyền sử dụng<select id="soRights"><option value="unknown">Chưa xác định</option><option value="metadata_only">Chỉ metadata và liên kết nguồn</option><option value="permission_pending">Đang chờ xin phép</option><option value="licensed">Đã có giấy phép / chấp thuận</option><option value="public_domain_verified">Đã xác minh tác phẩm gốc thuộc phạm vi công cộng</option><option value="third_party_restricted">Nguồn bên thứ ba hạn chế sử dụng</option></select></label>
 <label>Người hiệu đính<input id="soEditor" placeholder="Tên người đọc và kiểm tra bản thảo"></label>
@@ -195,7 +195,7 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
  </div>
  <p id="soProfileStatus" class="so-status" role="status" aria-live="polite">Chưa có hồ sơ được lưu. Dữ liệu chỉ nằm trong trình duyệt hiện tại.</p>
 </div>
-<div class="so-toolbar"><label class="so-status" for="soLibrarySelect">Thư viện nội dung đã biên soạn</label><select id="soLibrarySelect" aria-label="Chọn mẫu sớ hoặc khung nghi thức"><option value="">Đang tải thư viện…</option></select><button class="so-btn" id="soLibraryLoad" type="button">Nạp nội dung đã chọn</button><button class="so-btn" id="soLoadModernSample" type="button">Nạp bản mẫu Quốc ngữ hiện đại</button><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
+<div class="so-toolbar"><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước Hán văn</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
 <div class="so-sync-panel">
 <h4>GÓI ĐỒNG BỘ MÃ HÓA GIỮA CÁC THIẾT BỊ</h4>
 <p>Xuất toàn bộ bản nháp, hồ sơ tín chủ và danh sách in thành một tệp AES-GCM mã hóa. Chuyển tệp sang thiết bị khác rồi nhập bằng cùng cụm mật khẩu. Dữ liệu không được gửi lên máy chủ. Đây là đồng bộ thủ công bằng tệp, chưa phải đồng bộ đám mây tự động.</p>
@@ -211,14 +211,9 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
 <p class="so-status" id="soStatus" role="status" aria-live="polite">Bản nháp tự lưu trên thiết bị hiện tại. Có thể chuyển dữ liệu thủ công giữa thiết bị bằng gói mã hóa AES-GCM; chưa có đồng bộ đám mây tự động. Nguyên văn, âm đọc, bản dịch và metadata bản chứng phải được biên tập và kiểm tra; công cụ không tự xác nhận quyền sử dụng.</p>
 <div class="so-no-print"><h4 style="margin:16px 0 6px;color:#31513e">Danh sách in nhiều hộ</h4><div id="soBatch" class="so-batch"><p class="so-status">Chưa có bản nào.</p></div><div class="so-toolbar"><button class="so-btn primary" id="soPrintBatch" type="button">In toàn bộ danh sách</button><button class="so-btn" id="soClearBatch" type="button">Xóa danh sách in</button><label class="so-btn">Nhập JSON<input id="soImport" type="file" accept="application/json,.json" hidden></label><button class="so-btn" id="soCsvTemplate" type="button">Tải mẫu CSV hộ</button><label class="so-btn">Nhập danh sách hộ CSV<input id="soCsvImport" type="file" accept=".csv,text/csv" hidden></label></div><p class="so-status">CSV dùng các cột: name, household, address, recipient, purpose, request, place, date. Mỗi dòng tạo một bản trong danh sách in; kiểm tra lại trước khi in.</p></div>
 </section>
-<section class="so-panel so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:0 0 12px">2. Xem trước và đọc sớ</h3><div id="soPreviewMount" class="so-paper"><h3>MINH TRIẾT PHƯƠNG ĐÔNG</h3><div class="so-kind">BẢN NHÁP SOẠN THẢO · CHƯA HIỆU ĐÍNH NGHI LỄ</div><div class="so-body">Điền thông tin rồi bấm “Tạo bản xem trước”.</div></div><div id="soReader" class="so-reader" style="display:none"><div class="so-reader-head"><b>Thư phòng lật trang</b><span id="soPageCount">Trang 1/1</span></div><div class="so-reader-tools"><label>Lớp văn bản<select id="soReaderLayer"><option value="quocngu">Bản Quốc ngữ biên tập</option><option value="reading">Âm Hán–Việt đã nhập</option><option value="pinyin">Pinyin Quan thoại đã nhập</option><option value="translation">Bản dịch nghĩa đã nhập</option><option value="han">Nguyên văn Hán/Nôm</option></select></label><label>Giọng đọc<select id="soVoice"><option value="">Giọng mặc định của thiết bị</option></select></label><button class="so-btn" id="soFontDown" type="button">A−</button><button class="so-btn" id="soFontUp" type="button">A+</button></div><div id="soReaderPage" class="so-reader-page" tabindex="0" aria-label="Trang sớ; vuốt ngang để lật"><div id="soReaderPageBody" class="so-reader-page-body">Bản xem trước sẽ xuất hiện tại đây.</div><div class="so-reader-page-foot"><span>MINH TRIẾT PHƯƠNG ĐÔNG</span><span id="soPageNumber">1</span></div></div><div class="so-reader-controls"><button class="so-btn" id="soPrevPage" type="button">← Trang trước</button><button class="so-btn primary" id="soNextPage" type="button">Trang sau →</button><button class="so-btn" id="soReadAloud" type="button">▶ Đọc thành tiếng</button><button class="so-btn" id="soPause" type="button">Ⅱ Tạm dừng</button><button class="so-btn" id="soStop" type="button">■ Dừng</button></div><p class="so-status" id="soReaderStatus" aria-live="polite">Vuốt ngang trang để lật. Giọng đọc sử dụng bộ máy có sẵn trên thiết bị.</p></div></section>
+<section class="so-panel so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:0 0 12px">2. Xem trước và đọc sớ</h3><div id="soPreviewMount" class="so-paper"><h3>MINH TRIẾT PHƯƠNG ĐÔNG</h3><div class="so-kind">BẢN NHÁP SOẠN THẢO · CHƯA HIỆU ĐÍNH NGHI LỄ</div><div class="so-body">Điền thông tin rồi bấm “Tạo bản xem trước”.</div></div><div id="soReader" class="so-reader" style="display:none"><div class="so-reader-head"><b>Thư phòng lật trang</b><span id="soPageCount">Trang 1/1</span></div><div class="so-reader-tools"><label>Lớp văn bản<select id="soReaderLayer"><option value="han">Lòng sớ Hán văn Minh Triết</option><option value="witness">Nguyên văn bản chứng</option><option value="reading">Âm Hán–Việt đã hiệu đính</option><option value="pinyin">Pinyin Quan thoại đã kiểm tra</option><option value="translation">Dịch nghĩa / chú giải nội bộ</option></select></label><label>Giọng đọc<select id="soVoice"><option value="">Giọng mặc định của thiết bị</option></select></label><button class="so-btn" id="soFontDown" type="button">A−</button><button class="so-btn" id="soFontUp" type="button">A+</button></div><div id="soReaderPage" class="so-reader-page" tabindex="0" aria-label="Trang sớ; vuốt ngang để lật"><div id="soReaderPageBody" class="so-reader-page-body">Bản xem trước sẽ xuất hiện tại đây.</div><div class="so-reader-page-foot"><span>MINH TRIẾT PHƯƠNG ĐÔNG</span><span id="soPageNumber">1</span></div></div><div class="so-reader-controls"><button class="so-btn" id="soPrevPage" type="button">← Trang trước</button><button class="so-btn primary" id="soNextPage" type="button">Trang sau →</button><button class="so-btn" id="soReadAloud" type="button">▶ Đọc thành tiếng</button><button class="so-btn" id="soPause" type="button">Ⅱ Tạm dừng</button><button class="so-btn" id="soStop" type="button">■ Dừng</button></div><p class="so-status" id="soReaderStatus" aria-live="polite">Vuốt ngang trang để lật. Giọng đọc sử dụng bộ máy có sẵn trên thiết bị.</p></div></section>
 </div>
 <div id="soPrintStack" class="so-print-stack" style="display:none"></div>
-<div class="so-no-print"><h3 style="font:600 18px Georgia,serif;color:#31513e;margin:20px 0 8px">3. Cơ sở văn bản và thuật ngữ nghi lễ</h3><div class="so-sources">
-<p><b>Phân loại văn thư:</b> Từ điển Phật học trực tuyến phân biệt sớ, biểu, trạng, điệp và ghi nhận nhiều loại điệp trong thực hành Phật giáo Việt Nam. <a href="https://phatgiao.org.vn/tu-dien-phat-hoc-online/so-k5136.html" target="_blank" rel="noopener">Từ điển – Sớ</a> · <a href="https://phatgiao.org.vn/tu-dien-phat-hoc-online/diep-k3895.html" target="_blank" rel="noopener">Từ điển – Điệp</a>.</p>
-<p><b>Văn bản và truyền bản:</b> Viện Nghiên cứu Hán Nôm, Thư viện Quốc gia và Hội Bảo tồn Di sản chữ Nôm là đầu mối thư mục/số hóa; quyền sao chép vẫn phải kiểm tra từng tài liệu. <a href="https://hannom.vass.gov.vn/dan-luan" target="_blank" rel="noopener">Viện Nghiên cứu Hán Nôm</a> · <a href="https://nomfoundation.org/nom-project/Digital-Library-of-Han-Nom?uiLang=vn" target="_blank" rel="noopener">Thư viện số Hán Nôm</a>.</p>
-<p><b>Khoa nghi Phật giáo:</b> nghiên cứu về lịch sử nghi lễ, Mông Sơn, Thủy Lục và Giải Oan cần được đọc theo từng bản, không ghép thành một nghi quỹ chung. <a href="https://phatgiao.org.vn/phat-huy-nhung-gia-tri-tam-linh-va-xa-hoi-trong-nghi-le-phat-giao-d53971.html" target="_blank" rel="noopener">Nghi lễ Phật giáo</a> · <a href="https://tapchinghiencuuphathoc.vn/nguon-goc-y-nghia-va-cong-duc-cua-le-mong-son-thi-thuc.html" target="_blank" rel="noopener">Nghiên cứu Mông Sơn</a>.</p>
-</div><div class="so-warning"><b>Quy tắc biên khảo:</b> giữ ảnh scan và bản chép nguyên văn riêng; ghi thư viện/ký hiệu/ấn bản/trang/tờ; ghi dị bản, chữ chưa đọc được, người hiệu đính và quyền sử dụng. Không sao chép mẫu độc quyền, không tự bịa chữ Hán hoặc tên khoa nghi.</div></div>
 <script>
 (function(){
 var types=[
@@ -240,38 +235,32 @@ var current=null,queue=read(batchKey,[]);
 function say(t){$("soStatus").textContent=t}
 function data(){return {id:current?current.id:"draft-"+Date.now(),group:$("soGroup").value,type:$("soType").value,language:$("soLanguage").value,paper:$("soPaperSize").value,content:$("soContent").value.trim(),han:$("soHanText").value.trim(),pinyin:$("soPinyin").value.trim(),reading:$("soReading").value.trim(),translation:$("soTranslation").value.trim(),edition:$("soEdition").value.trim(),sourceId:$("soSourceId").value.trim(),rights:$("soRights").value,editor:$("soEditor").value.trim(),lunar:$("soLunarDate").value.trim(),canChi:$("soCanChi").value.trim(),recipient:$("soRecipient").value.trim(),name:$("soName").value.trim(),household:$("soHousehold").value.trim(),address:$("soAddress").value.trim(),date:$("soDate").value,place:$("soPlace").value.trim(),purpose:$("soPurpose").value.trim(),request:$("soRequest").value.trim(),source:$("soSource").value.trim()}}
 function textBody(d){return ["KÍNH DÂNG: "+(d.recipient||"[Chưa điền đối tượng kính dâng]"),"","Nhóm nghi lễ: "+d.group,"Tên đầu sớ: "+d.type,"","Tín chủ: "+(d.name||"[Chưa điền họ tên]"),"Đại diện hộ: "+(d.household||"[Không ghi]"),"Cư trú tại: "+(d.address||"[Chưa điền địa chỉ]"),"","Nay nhân việc: "+(d.purpose||"[Chưa điền duyên sự]"),"Địa điểm hành lễ: "+(d.place||"[Chưa điền địa điểm]"),"Ngày lập bản nháp: "+(d.date||"[Chưa ghi ngày]"),"Ngày âm lịch: "+(d.lunar||"[Chưa đối chiếu]"),"Can Chi: "+(d.canChi||"[Chưa đối chiếu]"),"","Nguyên văn Hán/Nôm:",""+(d.han||"[Chưa nhập bản chứng]"),"","Pinyin Quan thoại (nếu áp dụng):",""+(d.pinyin||"[Không áp dụng hoặc chưa nhập Pinyin đã kiểm tra]"),"","Âm Hán–Việt / phiên âm:",""+(d.reading||"[Chưa nhập âm đọc đã kiểm tra]"),"","Dịch nghĩa / chú giải:",""+(d.translation||"[Chưa nhập bản dịch]"),"","Lời trình bày: "+(d.request||"[Chưa có lời trình bày bổ sung]"),"","LÒNG SỚ:",d.content||"[Chưa nhập nội dung lòng sớ đã đối chiếu]","","Ấn bản/bản chứng: "+(d.edition||"[Chưa khai báo]"),"Mã nguồn: "+(d.sourceId||"[Chưa khai báo]"),"Tình trạng quyền: "+(d.rights||"unknown"),"Người hiệu đính: "+(d.editor||"[Chưa khai báo]"),"","Thành tâm kính trình. Lời thỉnh, tán, phát nguyện và kết văn phải được bổ sung theo đúng bản nghi đã đối chiếu; không dùng khung này thay văn bản nghi lễ chính thức."].join("\n")}
+function isHanSowText(value){var s=String(value||"").trim();return /[\u3400-\u9FFF]/.test(s)&&!/[A-Za-zÀ-ỹ]/.test(s)}
 function makeSowPages(d,layer){
  var pages=[];
- var intro=["KÍNH DÂNG: "+(d.recipient||"[Chưa điền đối tượng kính dâng]"),"Tên đầu sớ: "+d.type,"Nhóm nghi lễ: "+d.group,"","Tín chủ: "+(d.name||"[Chưa điền họ tên]"),"Đại diện hộ: "+(d.household||"[Không ghi]"),"Địa chỉ: "+(d.address||"[Chưa điền địa chỉ]"),"Địa điểm hành lễ: "+(d.place||"[Chưa điền địa điểm]"),"Ngày lập: "+(d.date||"[Chưa ghi]"),"Ngày âm lịch: "+(d.lunar||"[Chưa đối chiếu]"),"Can Chi: "+(d.canChi||"[Chưa đối chiếu]"),"","Duyên sự: "+(d.purpose||"[Chưa điền duyên sự]"),"Lời trình bày: "+(d.request||"[Không có]")].join("\n");
- pages.push({title:"I · ĐẦU SỚ",body:intro});
- pages.push({title:"II · LÒNG SỚ",body:d.content||"CHƯA CÓ NỘI DUNG LÒNG SỚ\n\nHãy nhập phần văn sớ đã có bản chứng và được đối chiếu vào ô “LÒNG SỚ · nội dung văn sớ”. Phần này được dành riêng thành một trang, không bị ẩn trong phần thông tin tín chủ."});
- if(layer==="quocngu"||layer==="reading"){
-  if(d.han)pages.push({title:"NGUYÊN VĂN HÁN / NÔM",body:d.han});
-  if(d.reading)pages.push({title:"ÂM HÁN–VIỆT",body:d.reading});
-  if(d.pinyin)pages.push({title:"IV · PINYIN QUAN THOẠI",body:d.pinyin});
-  if(d.translation)pages.push({title:"V · DỊCH NGHĨA & CHÚ GIẢI",body:d.translation});
- }else if(layer==="han"&&d.han)pages.push({title:"III · NGUYÊN VĂN HÁN / NÔM",body:d.han});
- else if(layer==="pinyin"&&d.pinyin)pages.push({title:"III · PINYIN QUAN THOẠI",body:d.pinyin});
- else if(layer==="translation"&&d.translation)pages.push({title:"III · DỊCH NGHĨA & CHÚ GIẢI",body:d.translation});
- if(d.edition||d.source||d.sourceId||d.editor)pages.push({title:"THƯ MỤC & HIỆU ĐÍNH",body:["Ấn bản/bản chứng: "+(d.edition||"Chưa khai báo"),"Nguồn: "+(d.source||"Chưa khai báo"),"Mã nguồn: "+(d.sourceId||"Chưa khai báo"),"Người hiệu đính: "+(d.editor||"Chưa khai báo"),"Tình trạng quyền sử dụng: "+(d.rights||"Chưa xác định")].join("\n")});
+ if(layer==="han"&&d.content)pages.push({title:"謹疏",body:d.content});
+ else if(layer==="witness"&&d.han)pages.push({title:"原文",body:d.han});
+ else if(layer==="reading"&&d.reading)pages.push({title:"漢越音",body:d.reading});
+ else if(layer==="pinyin"&&d.pinyin)pages.push({title:"普通話拼音",body:d.pinyin});
+ else if(layer==="translation"&&d.translation)pages.push({title:"譯義與箋注",body:d.translation});
  return pages;
 }
 function sheetMarkup(d,p,index,total){
- return '<article class="so-paper so-sheet" data-paper="'+esc(d.paper||"A4")+'" style="page:'+esc(d.paper||"A4")+'"><header class="so-sheet-head"><div class="so-sheet-brand">東方明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</div><div class="so-sheet-title">'+esc(p.title)+'</div><div class="so-sheet-type">'+esc(d.type||"SỚ VĂN")+'</div></header><div class="so-sheet-body">'+esc(p.body)+'</div><footer class="so-sheet-foot"><span>'+esc(d.name||d.household||"Tín chủ")+'</span><span>'+String(index+1)+' / '+String(total)+'</span></footer></article>';
+ return '<article class="so-paper so-sheet" data-paper="'+esc(d.paper||"A4")+'" style="page:'+esc(d.paper||"A4")+'"><header class="so-sheet-head"><div class="so-sheet-brand">東方明哲</div><div class="so-sheet-title">謹疏</div></header><div class="so-sheet-body">'+esc(p.body)+'</div><footer class="so-sheet-foot"><span>東方明哲</span><span>'+String(index+1)+' / '+String(total)+'</span></footer></article>';
 }
-function paper(d){var pages=makeSowPages(d,"quocngu");return '<div class="so-sheet-stack">'+pages.map(function(p,i){return sheetMarkup(d,p,i,pages.length)}).join("")+'</div><div class="so-meta">Bản nháp biên tập · '+esc(d.language)+' · Khổ '+esc(d.paper)+' · Nguồn/bản nghi: '+esc(d.source||"Chưa khai báo")+'<br>Chưa phải bản nghi lễ đã được người có thẩm quyền hiệu đính.</div>'}
+function paper(d){if(!isHanSowText(d.content))return '<div class="so-warning">BLOCKED · Chưa có lòng sớ Hán văn/Hán Nôm hợp lệ. Không thể tạo bản in từ nội dung Quốc ngữ hoặc nội dung chưa có chữ Hán/Nôm.</div>';var pages=makeSowPages(d,"han");return '<div class="so-sheet-stack">'+pages.map(function(p,i){return sheetMarkup(d,p,i,pages.length)}).join("")+'</div>'}
 
 var readerPages=[],readerIndex=0,readerFont=18,readerSpeaking=false;
 function readerText(d,layer){return makeSowPages(d,layer).map(function(p){return p.title+"\\n\\n"+p.body}).join("\\n\\n──────────────\\n\\n")}
 function paginateReader(t){return String(t||"").split(/\\n\\n──────────────\\n\\n/).filter(Boolean)}
 function stopReaderSpeech(){if("speechSynthesis"in window)window.speechSynthesis.cancel();readerSpeaking=false}
-function renderReaderPage(){var layer=$("soReaderLayer").value;$("soReaderPageBody").textContent=readerPages[readerIndex]||"";$("soReaderPageBody").style.fontSize=readerFont+"px";$("soReaderPage").setAttribute("data-paper",current&&current.paper||"A4");$("soPageNumber").textContent=String(readerIndex+1);$("soPageCount").textContent="Trang "+(readerIndex+1)+"/"+Math.max(1,readerPages.length);$("soPrevPage").disabled=readerIndex===0;$("soNextPage").disabled=readerIndex>=readerPages.length-1;var raw=layer==="han"||layer==="pinyin";$("soReadAloud").disabled=raw||!("speechSynthesis"in window);$("soPause").disabled=!("speechSynthesis"in window);$("soStop").disabled=!("speechSynthesis"in window);$("soReaderStatus").textContent=raw?(layer==="pinyin"?"Không dùng giọng đọc tiếng Việt cho Pinyin Quan thoại; hãy đối chiếu Pinyin bằng nguồn phát âm phù hợp.":"Không bật giọng đọc máy cho nguyên văn Hán/Nôm vì có thể đọc sai âm. Chọn âm Hán–Việt đã kiểm chứng hoặc bản dịch."):!("speechSynthesis"in window)?"Trình duyệt này chưa hỗ trợ đọc thành tiếng; có thể dùng trợ năng của thiết bị.":"Vuốt ngang để lật. Giọng đọc và cách phát âm phụ thuộc trình duyệt, hệ điều hành và giọng đã cài."}
+function renderReaderPage(){var layer=$("soReaderLayer").value;$("soReaderPageBody").textContent=readerPages[readerIndex]||"";$("soReaderPageBody").style.fontSize=readerFont+"px";$("soReaderPage").setAttribute("data-paper",current&&current.paper||"A4");$("soPageNumber").textContent=String(readerIndex+1);$("soPageCount").textContent="Trang "+(readerIndex+1)+"/"+Math.max(1,readerPages.length);$("soPrevPage").disabled=readerIndex===0;$("soNextPage").disabled=readerIndex>=readerPages.length-1;var raw=layer==="han"||layer==="witness"||layer==="pinyin";$("soReadAloud").disabled=raw||!("speechSynthesis"in window);$("soPause").disabled=!("speechSynthesis"in window);$("soStop").disabled=!("speechSynthesis"in window);$("soReaderStatus").textContent=raw?(layer==="pinyin"?"Không dùng giọng đọc tiếng Việt cho Pinyin Quan thoại; hãy đối chiếu Pinyin bằng nguồn phát âm phù hợp.":"Không bật giọng đọc máy cho nguyên văn Hán/Nôm vì có thể đọc sai âm. Chọn âm Hán–Việt đã kiểm chứng hoặc bản dịch."):!("speechSynthesis"in window)?"Trình duyệt này chưa hỗ trợ đọc thành tiếng; có thể dùng trợ năng của thiết bị.":"Vuốt ngang để lật. Giọng đọc và cách phát âm phụ thuộc trình duyệt, hệ điều hành và giọng đã cài."}
 function loadReader(d){stopReaderSpeech();readerIndex=0;readerPages=makeSowPages(d,$("soReaderLayer").value).map(function(p){return p.title+"\\n\\n"+p.body});$("soReader").style.display="block";renderReaderPage()}
 function flipReader(n){var next=readerIndex+n;if(next<0||next>=readerPages.length)return;stopReaderSpeech();var page=$("soReaderPage");page.classList.add("is-turning");setTimeout(function(){readerIndex=next;renderReaderPage();page.classList.remove("is-turning")},110)}
-function speakReaderPage(){if(!("speechSynthesis"in window)||$("soReaderLayer").value==="han")return;var u=new SpeechSynthesisUtterance(readerPages[readerIndex]||"");u.lang="vi-VN";var voices=window.speechSynthesis.getVoices(),selected=$("soVoice").value;u.voice=voices.find(function(v){return v.name===selected})||voices.find(function(v){return /^vi(-|_)/i.test(v.lang)})||null;u.rate=.92;u.onend=function(){if(readerSpeaking&&readerIndex<readerPages.length-1){readerIndex++;renderReaderPage();speakReaderPage()}else{readerSpeaking=false;$("soReaderStatus").textContent="Đã đọc hết phần văn bản đang chọn."}};window.speechSynthesis.speak(u)}
+function speakReaderPage(){if(!("speechSynthesis"in window)||["han","witness","pinyin"].includes($("soReaderLayer").value))return;var u=new SpeechSynthesisUtterance(readerPages[readerIndex]||"");u.lang="vi-VN";var voices=window.speechSynthesis.getVoices(),selected=$("soVoice").value;u.voice=voices.find(function(v){return v.name===selected})||voices.find(function(v){return /^vi(-|_)/i.test(v.lang)})||null;u.rate=.92;u.onend=function(){if(readerSpeaking&&readerIndex<readerPages.length-1){readerIndex++;renderReaderPage();speakReaderPage()}else{readerSpeaking=false;$("soReaderStatus").textContent="Đã đọc hết phần văn bản đang chọn."}};window.speechSynthesis.speak(u)}
 function refreshReaderVoices(){if(!("speechSynthesis"in window))return;var s=$("soVoice"),v=s.value,voices=window.speechSynthesis.getVoices();s.innerHTML='<option value="">Giọng mặc định của thiết bị</option>'+voices.map(function(x){return '<option value="'+esc(x.name)+'">'+esc(x.name+' · '+x.lang)+'</option>'}).join('');if(v)s.value=v}
 function initSReader(){$("soPrevPage").onclick=function(){flipReader(-1)};$("soNextPage").onclick=function(){flipReader(1)};$("soReaderLayer").onchange=function(){if(current)loadReader(current)};$("soFontDown").onclick=function(){readerFont=Math.max(14,readerFont-1);$("soReaderPageBody").style.fontSize=readerFont+"px"};$("soFontUp").onclick=function(){readerFont=Math.min(26,readerFont+1);$("soReaderPageBody").style.fontSize=readerFont+"px"};$("soReadAloud").onclick=function(){stopReaderSpeech();readerSpeaking=true;speakReaderPage()};$("soPause").onclick=function(){if(!("speechSynthesis"in window))return;if(window.speechSynthesis.paused)window.speechSynthesis.resume();else window.speechSynthesis.pause()};$("soStop").onclick=stopReaderSpeech;var sx=null,surface=$("soReaderPage");surface.addEventListener("touchstart",function(e){sx=e.changedTouches[0].clientX},{passive:true});surface.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>48)flipReader(dx<0?1:-1)},{passive:true});if("speechSynthesis"in window){refreshReaderVoices();window.speechSynthesis.onvoiceschanged=refreshReaderVoices}}
-function preview(){current=data();$("soPreviewMount").innerHTML=paper(current);loadReader(current);say("Đã tạo bản xem trước. Có thể vuốt để lật trang hoặc nghe đọc bằng giọng trên thiết bị.")}
+function preview(){current=data();$("soPreviewMount").innerHTML=paper(current);loadReader(current);say(isHanSowText(current.content)?"Đã tạo bản xem trước Hán văn. Các lớp dịch và chú giải không được in thành sớ.":"BLOCKED: chỉ nhận lòng sớ có chữ Hán/Nôm; không sử dụng sớ Quốc ngữ.")}
 
 function refreshProfiles(){var profiles=read(profileKey,[]);$("soProfileSelect").innerHTML='<option value="">Chọn tín chủ / hộ gia đình</option>'+profiles.map(function(p){return '<option value="'+esc(p.id)+'">'+esc(p.name||p.household||"Chưa ghi tên")+(p.address?" · "+esc(p.address):"")+'</option>'}).join("");}
 function saveProfile(){var d=data();if(!d.name&&!d.household){$("soProfileStatus").textContent="Điền họ tên hoặc tên hộ gia đình trước khi ghi nhớ.";return}var profiles=read(profileKey,[]),match=profiles.find(function(p){return p.id===$("soProfileSelect").value});var profile={id:match?match.id:"profile-"+Date.now(),name:d.name,household:d.household,address:d.address,recipient:d.recipient,place:d.place,updatedAt:new Date().toISOString()};if(match){profiles=profiles.map(function(p){return p.id===match.id?profile:p})}else profiles.unshift(profile);try{localStorage.setItem(profileKey,JSON.stringify(profiles));refreshProfiles();$("soProfileSelect").value=profile.id;$("soProfileStatus").textContent="Đã ghi nhớ hồ sơ trên thiết bị này. Có thể chọn lại ở lần soạn sau."}catch(e){$("soProfileStatus").textContent="Không lưu được. Hãy kiểm tra dung lượng bộ nhớ trình duyệt và xuất bản sao lưu."}}
@@ -319,7 +308,7 @@ $("soSyncImport").onchange=async function(e){
  e.target.value="";
 };
 
-$("soPrint").onclick=function(){printDocs([data()])};$("soPrintBatch").onclick=function(){if(!queue.length){say("Danh sách in đang trống.");return}printDocs(queue)};
+$("soPrint").onclick=function(){var d=data();if(!isHanSowText(d.content)){say("BLOCKED: không in được. Lòng sớ phải là Hán văn/Hán Nôm, không phải Quốc ngữ.");return}printDocs([d])};$("soPrintBatch").onclick=function(){if(!queue.length){say("Danh sách in đang trống.");return}if(queue.some(function(d){return !isHanSowText(d.content)})){say("BLOCKED: danh sách có bản không phải Hán văn/Hán Nôm. Hãy rà soát từng bản trước khi in.");return}printDocs(queue)};
 $("soClearBatch").onclick=function(){if(confirm("Xóa toàn bộ danh sách in trên thiết bị này?")){queue=[];renderQueue();say("Đã xóa danh sách in.")}};
 $("soBatch").addEventListener("click",function(e){var b=e.target.closest("[data-remove]");if(b){queue.splice(Number(b.dataset.remove),1);renderQueue();say("Đã bỏ mục khỏi danh sách.")}});
 $("soLoad").onclick=function(){var d=read(key,[]).find(function(x){return x.id===$("soSavedSelect").value});if(d)load(d)};
@@ -448,183 +437,6 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
   if(!data[0]||!Array.isArray(data[0].records)||!data[1]||!Array.isArray(data[1].ritual_entries)||!Array.isArray(data[1].work_witnesses)||!data[2]||!Array.isArray(data[2].sources))throw new Error("schema");
   recordData=data[0].records;evidenceData=data[1];sourceData=data[2].sources;apply();
  }).catch(function(){recordLoadError=true;apply()});
-})();
-</script>
-<script>
-(function(){
- const home=document.getElementById('atlas-map-home');
- const grid=document.getElementById('atlas-map-grid');
- const search=document.querySelector('.atlas-search-tools');
- if(!home||!grid)return;
- const panels=Array.from(document.querySelectorAll('main.atlas-wrap>.atlas-section:not(.atlas-search-tools)'));
- const back=document.createElement('button');
- back.type='button';back.className='atlas-map-back';back.textContent='← Trở về Bản đồ Khoa nghi';
- let activePanel=null;
- function showHome(){
-  panels.forEach(p=>{p.hidden=true;p.classList.remove('atlas-map-panel')});
-  if(activePanel){const sub=activePanel.querySelector('.atlas-subnav');if(sub)sub.remove();activePanel.querySelectorAll('.atlas-grid>.atlas-card').forEach(c=>c.classList.remove('atlas-sub-hidden','atlas-sub-active'))}
-  activePanel=null;home.hidden=false;if(search)search.hidden=false;
-  window.scrollTo({top:home.offsetTop-16,behavior:'smooth'});
- }
- function openPanel(panel){
-  panels.forEach(p=>p.hidden=p!==panel);
-  home.hidden=true;if(search)search.hidden=true;
-  activePanel=panel;panel.hidden=false;panel.classList.add('atlas-map-panel');
-  if(!panel.querySelector('.atlas-map-back'))panel.insertBefore(back,panel.firstChild);
-  back.onclick=showHome;
-  const cards=Array.from(panel.querySelectorAll(':scope>.atlas-grid>.atlas-card'));
-  if(cards.length){
-   cards.forEach(c=>c.classList.add('atlas-sub-hidden'));
-   let sub=panel.querySelector(':scope>.atlas-subnav');
-   if(!sub){sub=document.createElement('div');sub.className='atlas-subnav';const h=document.createElement('h3');h.textContent='Các mục con trong nhóm này';const sg=document.createElement('div');sg.className='atlas-subnav-grid';sub.append(h,sg);panel.insertBefore(sub,cards[0].parentElement)}
-   const sg=sub.querySelector('.atlas-subnav-grid');sg.replaceChildren();
-   cards.forEach((card,i)=>{
-    const title=card.querySelector('h3')?.textContent?.trim()||('Mục '+(i+1));
-    const b=document.createElement('button');b.type='button';b.textContent=title;b.setAttribute('aria-pressed','false');
-    b.addEventListener('click',()=>{
-     cards.forEach(c=>{c.classList.add('atlas-sub-hidden');c.classList.remove('atlas-sub-active')});
-     sg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));
-     card.classList.remove('atlas-sub-hidden');card.classList.add('atlas-sub-active');b.setAttribute('aria-pressed','true');
-     card.scrollIntoView({behavior:'smooth',block:'start'});
-    });sg.append(b);
-   });
-  }
-  window.scrollTo({top:panel.offsetTop-12,behavior:'smooth'});
- }
- panels.forEach((panel,i)=>{
-  const h=panel.querySelector('h2');if(!h)return;
-  const title=h.textContent.trim();const lead=panel.querySelector('.atlas-lead, p');
-  const cards=panel.querySelectorAll(':scope>.atlas-grid>.atlas-card');
-  const b=document.createElement('button');b.type='button';b.className='atlas-map-card';
-  const no=document.createElement('span');no.className='map-no';no.textContent='BỘ SƯU TẬP '+String(i+1).padStart(2,'0');
-  const name=document.createElement('strong');name.textContent=title;
-  const desc=document.createElement('small');desc.textContent=(lead?.textContent||'Mở danh mục và hồ sơ nghiên cứu.').trim().slice(0,145);
-  const count=document.createElement('span');count.className='map-count';count.textContent=cards.length?cards.length+' NHÓM MỤC CON':'MỞ HỒ SƠ VÀ NGUỒN';
-  b.append(no,name,desc,count);b.addEventListener('click',()=>openPanel(panel));grid.append(b);
-  panel.hidden=true;
- });
- showHome();
-})();
-
-/* Original Vietnamese drafts for demonstration; never label these as historical sớ texts. */
-(function(){
-var button=document.getElementById("soLoadModernSample");
-if(!button)return;
-var samples={
-peace:{
-type:"Sớ cầu an",
-purpose:"Thành kính cầu nguyện bình an, sức khỏe và sự hòa thuận cho gia đình; nguyện thực hành điều thiện.",
-request:"Nguyện cho mỗi thành viên biết chăm sóc sức khỏe, sống chân chính, biết nhường nhịn và tìm sự trợ giúp y tế phù hợp khi cần.",
-content:[
-"Nam mô Bổn Sư Thích Ca Mâu Ni Phật. (Chỉ giữ câu niệm này nếu phù hợp pháp môn và nghi thức nơi hành lễ.)",
-"",
-"Hôm nay, ngày [ngày tháng năm], tại [địa điểm], tín chủ [họ tên], đại diện gia đình [tên hộ], thành kính dâng lời trình bạch.",
-"",
-"Vì lòng kính tin và nguyện hướng thiện, chúng con xin tưởng nhớ ân đức Tam Bảo, các bậc tiền nhân và những người đã nâng đỡ gia đình. Chúng con tự nhắc mình giữ gìn thân tâm, nói lời chân thật, làm việc ngay lành và tôn trọng mọi người.",
-"",
-"Chúng con nguyện cho các thành viên trong gia đình được bình an trong khả năng và nhân duyên của mình; người cao tuổi được chăm nom, trẻ nhỏ được dưỡng dục, người đang gặp khó khăn có thêm nghị lực và sự trợ giúp thích hợp.",
-"",
-"Nếu có người đau ốm, nguyện cho người ấy được tiếp cận thầy thuốc và phương pháp chăm sóc phù hợp; gia đình biết lắng nghe hướng dẫn chuyên môn, không mê tín, không bỏ điều trị cần thiết.",
-"",
-"Chúng con nguyện lấy việc sống thiện, giữ hòa khí, giúp đỡ người khác và sửa đổi điều chưa tốt làm nền tảng cho lời cầu nguyện hôm nay.",
-"",
-"Kính trình và hồi hướng các điều lành đã thực hành. Lời nguyện này là bản soạn mới bằng Quốc ngữ, không phải nguyên văn một bản sớ cổ."
-].join("\n")
-},
-memorial:{
-type:"Sớ cầu siêu",
-purpose:"Tưởng niệm người thân đã mất và nhắc nhở con cháu sống hiếu kính, làm điều thiện.",
-request:"Nguyện gia đình giữ sự tưởng nhớ trong sáng, chăm lo người còn sống và thực hành việc thiện phù hợp với hoàn cảnh.",
-content:[
-"Nam mô Bổn Sư Thích Ca Mâu Ni Phật. (Điều chỉnh theo pháp môn và nghi thức của nơi hành lễ.)",
-"",
-"Hôm nay, ngày [ngày tháng năm], tại [địa điểm], gia đình [tên hộ] thành kính tưởng niệm [họ tên người đã mất], pháp danh nếu có: [thông tin đã xác nhận].",
-"",
-"Chúng con tưởng nhớ công ơn, tình cảm và những điều tốt đẹp người đã để lại. Những thiếu sót trong đời sống, chúng con xin tự nhắc mình học cách cảm thông, sửa đổi và sống có trách nhiệm hơn.",
-"",
-"Nguyện đem những việc thiện lành mà gia đình đã và sẽ thực hành để hồi hướng theo niềm tin và truyền thống của gia đình. Nguyện cho người còn sống biết thương yêu, chăm sóc nhau, không vì nghi lễ mà gây tốn kém hoặc tranh chấp.",
-"",
-"Chúng con hiểu đây là lời tưởng niệm và lời nguyện theo niềm tin; không dùng bản văn này để khẳng định một kết quả siêu hình chắc chắn.",
-"",
-"Kính trình. Bản văn Quốc ngữ mới biên soạn, cần được người phụ trách nghi lễ xem xét trước khi sử dụng."
-].join("\n")
-},
-vuLan:{
-type:"Sớ Vu Lan",
-purpose:"Bày tỏ lòng hiếu kính và tri ân cha mẹ, người dưỡng dục; nhắc nhở trách nhiệm chăm sóc gia đình.",
-request:"Nguyện cho người còn cha mẹ biết quan tâm, chăm sóc thiết thực; người đã mất được con cháu tưởng niệm bằng việc thiện và nếp sống có trách nhiệm.",
-content:[
-"Nam mô Đại Hiếu Mục Kiền Liên Bồ Tát. (Chỉ sử dụng danh hiệu và lời niệm theo nghi thức được cơ sở hành lễ chấp thuận.)",
-"",
-"Hôm nay, nhân mùa Vu Lan, tại [địa điểm], tín chủ [họ tên], đại diện gia đình [tên hộ], thành kính dâng lời tưởng niệm và tri ân.",
-"",
-"Chúng con ghi nhớ công ơn sinh thành, dưỡng dục và sự nâng đỡ của cha mẹ, ông bà, thầy tổ cùng những người đã chăm nom mình. Chúng con tự nhắc phải thể hiện lòng hiếu kính bằng lời nói hòa nhã, sự chăm sóc thiết thực và trách nhiệm trong đời sống.",
-"",
-"Nguyện cho cha mẹ và người thân còn hiện tiền được quan tâm, thăm hỏi, chăm sóc sức khỏe và có đời sống an ổn trong điều kiện thực tế. Nguyện cho người đã khuất được con cháu tưởng nhớ bằng việc thiện, sự đoàn kết và nếp sống ngay lành.",
-"",
-"Chúng con không lấy lễ vật lớn nhỏ làm thước đo hiếu nghĩa; tùy khả năng mà thực hành tiết kiệm, không vay mượn hoặc gây áp lực cho gia đình.",
-"",
-"Kính trình. Bản văn Quốc ngữ mới biên soạn, không phải nguyên văn một bản sớ cổ; cần rà soát theo nghi thức địa phương trước khi dùng."
-].join("\n")
-}
-};
-button.addEventListener("click",function(){
-var existing=document.getElementById("soContent").value.trim()||document.getElementById("soPurpose").value.trim();
-if(existing&&!window.confirm("Nạp mẫu sẽ thay thế phần mục đích, lời trình bày và lòng sớ hiện tại. Tiếp tục?"))return;
-var type=document.getElementById("soType").value;
-var sample=type.indexOf("cầu siêu")>=0? samples.memorial : type.toLowerCase().indexOf("vu lan")>=0? samples.vuLan : samples.peace;
-document.getElementById("soGroup").value="Phật giáo · cầu an, cầu siêu, hiếu sự";
-document.getElementById("soType").value=sample.type;
-document.getElementById("soLanguage").value="Quốc ngữ";
-document.getElementById("soRecipient").value="Tam Bảo / đối tượng kính dâng theo nghi thức nơi hành lễ";
-document.getElementById("soPurpose").value=sample.purpose;
-document.getElementById("soRequest").value=sample.request;
-document.getElementById("soContent").value=sample.content;
-document.getElementById("soHanText").value="";
-document.getElementById("soPinyin").value="";
-document.getElementById("soReading").value="";
-document.getElementById("soTranslation").value="";
-document.getElementById("soEdition").value="Bản Quốc ngữ hiện đại · 13/12/2026 · bản nháp";
-document.getElementById("soSourceId").value="MT-DRAFT-MODERN-2026-12-13";
-document.getElementById("soRights").value="unknown";
-document.getElementById("soEditor").value="Dự thảo AI · chờ Founder duyệt";
-document.getElementById("soSource").value="Bản soạn mới cho mục đích minh họa; không trích nguyên văn từ văn bản cổ.";
-document.getElementById("soPreview").click();
-document.getElementById("soStatus").textContent="Đã nạp bản mẫu Quốc ngữ hiện đại. Đây là bản soạn mới, chưa được Founder/chuyên gia duyệt và không phải nguyên văn Hán Nôm cổ.";
-});
-})();
-</script>
-<script>
-/* Structured original content library. It is separate from historical source transcriptions. */
-(function(){
- const select=document.getElementById('soLibrarySelect');
- const load=document.getElementById('soLibraryLoad');
- if(!select||!load)return;
- let library=null;
- const addOption=(id,label)=>{const el=document.getElementById(id);if(!el)return;let opt=Array.from(el.options).find(x=>x.value===label||x.textContent===label);if(!opt){opt=document.createElement('option');opt.value=label;opt.textContent=label;el.appendChild(opt);}el.value=label;};
- const fill=(item,kind)=>{
-  const current=(document.getElementById('soContent')?.value||'').trim();
-  if(current&&!window.confirm('Nạp nội dung sẽ thay thế phần duyên sự, lời trình bày và lòng sớ hiện tại. Tiếp tục?'))return;
-  addOption('soGroup',item.group||item.classification||'Nội dung biên soạn mới');
-  if(kind==='so'){addOption('soType',item.title);document.getElementById('soType').value=item.title;}
-  document.getElementById('soLanguage').value='Quốc ngữ';
-  document.getElementById('soPurpose').value=item.purpose||item.classification||'';
-  document.getElementById('soRequest').value=item.request||((item.safety||[]).join('\\n'));
-  document.getElementById('soContent').value=item.content||(item.sequence||[]).map((x,i)=>(i+1)+'. '+x).join('\\n\\n');
-  ['soHanText','soPinyin','soReading','soTranslation'].forEach(id=>document.getElementById(id).value='');
-  document.getElementById('soEdition').value='Thư viện nội dung Minh Triết v1 · văn bản soạn mới · không phải cổ bản';
-  document.getElementById('soSourceId').value=item.id;
-  document.getElementById('soRights').value='permission_pending';
-  document.getElementById('soEditor').value='Biên tập nội bộ · chờ reviewer chuyên ngành';
-  document.getElementById('soSource').value='Tác phẩm soạn mới của dự án; không sao chép nguyên văn tư liệu cổ. Trạng thái: '+(item.review_status||'ritual_specialist_review_required');
-  document.getElementById('soPreview').click();
-  document.getElementById('soStatus').textContent='Đã nạp '+item.title+'. Nội dung Quốc ngữ soạn mới; chưa được xác nhận là nghi thức truyền thống, cần reviewer và Founder duyệt trước khi phát hành.';
- };
- fetch('../data/content/so-khoa-nghi-original-library-v1.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(data=>{
-  library=data;select.innerHTML='<optgroup label="Sớ sách · văn bản Quốc ngữ soạn mới">'+data.so_templates.map(x=>'<option value="so:'+x.id+'">'+x.title+'</option>').join('')+'</optgroup><optgroup label="Khoa nghi · khung vận hành soạn mới">'+data.khoa_nghi_modules.map(x=>'<option value="kn:'+x.id+'">'+x.title+'</option>').join('')+'</optgroup>';
-  document.getElementById('soStatus').textContent='Đã nạp thư viện nội dung: '+data.so_templates.length+' văn bản sớ và '+data.khoa_nghi_modules.length+' khung nghi thức. Đây là nội dung soạn mới, không phải cổ bản.';
- }).catch(err=>{select.innerHTML='<option value="">Không tải được thư viện nội dung</option>';document.getElementById('soStatus').textContent='Không tải được thư viện nội dung: '+err.message;});
- load.addEventListener('click',()=>{if(!library||!select.value)return;const [kind,id]=select.value.split(':');const list=kind==='so'?library.so_templates:library.khoa_nghi_modules;const item=list.find(x=>x.id===id);if(item)fill(item,kind);});
 })();
 </script>
 </body></html>
