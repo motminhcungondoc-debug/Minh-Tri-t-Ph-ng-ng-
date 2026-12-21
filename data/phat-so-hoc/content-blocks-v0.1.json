@@ -1,0 +1,268 @@
+{
+  "schema_version": "0.1.0",
+  "title": "Kho nội dung Phật Số Học — bộ khối khởi tạo",
+  "status": "internal_draft_needs_independent_review",
+  "publication_status": "internal_only",
+  "policy": "Không suy tính cách, năng lực, bệnh lý, nghiệp hoặc số phận từ ngày sinh, tên gọi hay dữ liệu sinh trắc. Tách giáo lý có văn bản, quy ước truyền thống, mô hình dự án và dữ liệu tự khai.",
+  "blocks": [
+    {
+      "block_id": "PSH-FND-001",
+      "title": "Phật Số Học là gì?",
+      "domain": "foundation",
+      "topic": "definition",
+      "claim_type": "project_definition",
+      "body": "Phật Số Học là tên gọi cho một phương pháp nghiên cứu và tự quán do Minh Triết Phương Đông xây dựng. Phương pháp này khảo sát biểu tượng số trong bối cảnh văn hóa và Phật học, đồng thời tổ chức các hệ quy chiếu truyền thống thành những mô-đun riêng để người dùng hiểu cách tính, cách diễn giải và giới hạn của từng hệ. Đây không phải ngành số học dự báo vận mệnh được kinh điển Phật giáo xác lập, cũng không phải công cụ đo lường giá trị hay phẩm chất của một con người.",
+      "questions": [
+        "Tôi muốn tìm hiểu điều gì ở bản thân hoặc đời sống?",
+        "Tôi đang tìm kiến thức văn hóa, một cách tự phản tư hay một phép tính truyền thống?",
+        "Tôi có đang kỳ vọng con số quyết định thay mình không?"
+      ],
+      "action_steps": [
+        "Chọn một câu hỏi cụ thể mà tôi muốn tìm hiểu.",
+        "Đọc phần phương pháp và giới hạn trước khi xem kết quả."
+      ],
+      "exclusions": [
+        "Không giới thiệu như giáo lý do Đức Phật truyền dạy.",
+        "Không hứa dự báo tương lai hoặc đọc vị người dùng."
+      ],
+      "internal_provenance": [
+        "Đặc tả Phật Số Học Minh Triết v1.0"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-FND-002",
+      "title": "Con số không đại diện toàn bộ con người",
+      "domain": "foundation",
+      "topic": "non_determinism",
+      "claim_type": "project_principle",
+      "body": "Ngày sinh, tên gọi hoặc một kết quả tính toán chỉ là một phần dữ liệu được xử lý theo một quy ước nhất định. Đời sống con người còn chịu ảnh hưởng của thân thể, gia đình, giáo dục, quan hệ, văn hóa, môi trường, điều kiện kinh tế, cơ hội và lựa chọn. Vì vậy, báo cáo không dùng một con số để kết luận một người tốt hay xấu, thành công hay thất bại, giàu hay nghèo, hợp hay khắc. Kết quả chỉ nên mở ra câu hỏi để người dùng tự đối chiếu với trải nghiệm thực tế.",
+      "questions": [
+        "Những điều kiện nào đang ảnh hưởng đến tình huống của tôi?",
+        "Điều gì tôi có thể thay đổi, điều gì cần hỗ trợ, điều gì nằm ngoài khả năng kiểm soát?"
+      ],
+      "action_steps": [
+        "Viết ra ba điều kiện thực tế đang ảnh hưởng đến vấn đề.",
+        "Chọn một bước nhỏ có thể chủ động thực hiện."
+      ],
+      "exclusions": [
+        "Không gán nhãn định mệnh.",
+        "Không dùng lời phán tuyệt đối."
+      ],
+      "internal_provenance": [
+        "Đặc tả Phật Số Học Minh Triết v1.0"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-BUD-001",
+      "title": "Những cấu trúc số trong Phật học",
+      "domain": "buddhist",
+      "topic": "numbered_frameworks",
+      "claim_type": "textual_context_pending_citation",
+      "body": "Trong lịch sử Phật học, nhiều cấu trúc có số lượng xác định được dùng để trình bày, ghi nhớ và thực hành giáo pháp, chẳng hạn Tứ diệu đế, Bát chánh đạo, Ngũ uẩn và Thập nhị nhân duyên. Trước khi diễn giải một cấu trúc, cần xác định văn bản, truyền thống, thuật ngữ và bối cảnh của nó. Việc một giáo pháp được trình bày theo số lượng không tự động tạo thành phép tính ngày sinh hoặc hệ thống dự báo số mệnh.",
+      "questions": [
+        "Cấu trúc này xuất hiện trong văn bản hoặc truyền thống nào?",
+        "Con số đang giúp tổ chức giáo pháp hay đang bị diễn giải thành một phép dự báo?"
+      ],
+      "action_steps": [
+        "Tra cứu thuật ngữ và bối cảnh văn bản trước khi sử dụng.",
+        "Ghi riêng phần văn bản có chứng cứ và phần diễn giải hiện đại."
+      ],
+      "exclusions": [
+        "Không gán phát minh một hệ số học ngày sinh cho Đức Phật.",
+        "Không diễn giải biểu tượng số tách khỏi bối cảnh."
+      ],
+      "internal_provenance": [
+        "Phật học căn bản; cần bổ sung nguồn sơ cấp và ấn bản cụ thể trước public"
+      ],
+      "review_status": "needs_source_verification",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-BUD-002",
+      "title": "Duyên khởi như một cách đặt câu hỏi",
+      "domain": "buddhist",
+      "topic": "dependent_origination_reflection",
+      "claim_type": "reflective_framework",
+      "body": "Khi một vấn đề xuất hiện, thay vì vội quy nó về một nguyên nhân duy nhất, người thực hành có thể quan sát các điều kiện đang cùng tác động: hoàn cảnh, thói quen, quan hệ, thông tin, sức khỏe, nguồn lực và thời điểm. Câu hỏi hữu ích không phải là 'số nào khiến tôi gặp chuyện này?', mà là 'những điều kiện nào đang góp phần tạo nên tình huống, điều gì đang duy trì nó và điều kiện nào có thể thay đổi?'. Đây là bài tập phản tư lấy cảm hứng từ tư tưởng duyên khởi, không phải phép đo hay chẩn đoán.",
+      "questions": [
+        "Vấn đề bắt đầu trong hoàn cảnh nào?",
+        "Những điều kiện nào đang duy trì nó?",
+        "Điều kiện nào tôi có thể thay đổi hoặc tìm người hỗ trợ?"
+      ],
+      "action_steps": [
+        "Vẽ sơ đồ ba cột: điều kiện, tác động, khả năng thay đổi.",
+        "Chọn một điều kiện nhỏ để thử thay đổi trong bảy ngày."
+      ],
+      "exclusions": [
+        "Không quy khổ đau thành nghiệp xấu của cá nhân.",
+        "Không thay thế tư vấn chuyên môn khi có nguy cơ an toàn."
+      ],
+      "internal_provenance": [
+        "Khái niệm duyên khởi; cần reviewer Phật học đối chiếu cách diễn đạt"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-BUD-003",
+      "title": "Ngũ uẩn và quan sát kinh nghiệm",
+      "domain": "buddhist",
+      "topic": "five_aggregates_reflection",
+      "claim_type": "reflective_framework",
+      "body": "Ngũ uẩn có thể được dùng như một khung học tập để quan sát kinh nghiệm sống qua năm phương diện: sắc, thọ, tưởng, hành và thức. Trong bài tập tự quán, người dùng có thể mô tả điều kiện thân thể và môi trường; cảm giác dễ chịu, khó chịu hoặc trung tính; cách mình nhận diện sự việc; thói quen phản ứng; và điều mình đang biết hoặc chưa biết. Đây là cách đặt câu hỏi chiêm nghiệm, không phải bảng điểm tâm lý và không cho phép suy ra năm uẩn của một người từ ngày sinh.",
+      "questions": [
+        "Thân thể và môi trường đang ảnh hưởng tôi thế nào?",
+        "Cảm giác nào đang nổi bật?",
+        "Tôi đang diễn giải sự việc qua ký ức hay giả định nào?",
+        "Thói quen phản ứng nào đang lặp lại?",
+        "Tôi chưa biết điều gì?"
+      ],
+      "action_steps": [
+        "Dành năm phút ghi nhận năm phương diện mà không tự phán xét.",
+        "Chọn một phản ứng để quan sát trong tình huống tiếp theo."
+      ],
+      "exclusions": [
+        "Không chấm điểm giác ngộ hoặc phẩm chất tâm linh.",
+        "Không gọi đây là công cụ đánh giá lâm sàng."
+      ],
+      "internal_provenance": [
+        "Khung Ngũ uẩn trong Phật học; cần nguồn và truyền thống cụ thể"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-DATA-001",
+      "title": "Dữ liệu người dùng tự khai",
+      "domain": "data",
+      "topic": "self_report",
+      "claim_type": "user_reported_data_policy",
+      "body": "Những thông tin về khó khăn, niềm vui, tài chính, quan hệ, mục tiêu và nguồn lực chỉ được đưa vào báo cáo khi người dùng chủ động cung cấp và đồng ý sử dụng cho mục đích đã nêu. Câu trả lời phản ánh góc nhìn tại thời điểm trả lời; chúng không phải sự thật khách quan đã được xác minh. Người dùng có quyền bỏ qua câu hỏi, sửa câu trả lời và yêu cầu không đưa một nội dung vào báo cáo.",
+      "questions": [
+        "Tôi có muốn chia sẻ thông tin này không?",
+        "Thông tin này có thật sự cần cho câu hỏi đang tìm hiểu không?",
+        "Tôi có hiểu dữ liệu sẽ được dùng và lưu như thế nào không?"
+      ],
+      "action_steps": [
+        "Chỉ trả lời những câu hỏi cần thiết cho mục tiêu đã chọn.",
+        "Không nhập thông tin định danh hoặc hồ sơ nhạy cảm nếu không cần."
+      ],
+      "exclusions": [
+        "Không suy đoán nội dung người dùng chưa kể.",
+        "Không sử dụng dữ liệu cho quảng cáo hoặc mục đích khác ngoài phạm vi đồng ý."
+      ],
+      "internal_provenance": [
+        "Nguyên tắc tối thiểu hóa dữ liệu và consent trong đặc tả sản phẩm"
+      ],
+      "review_status": "needs_privacy_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-ACT-001",
+      "title": "Từ suy ngẫm đến một hành động nhỏ",
+      "domain": "action",
+      "topic": "decision_practice",
+      "claim_type": "practical_exercise",
+      "body": "Một bản luận giải chỉ có ích khi giúp người dùng nhìn rõ câu hỏi và lựa chọn tiếp theo, thay vì tạo cảm giác lệ thuộc vào kết quả. Với một vấn đề cụ thể, hãy tách điều đã biết, điều đang giả định, người bị ảnh hưởng, các phương án ít gây hại hơn và bước nhỏ có thể thử. Nếu quyết định liên quan sức khỏe, pháp luật, tài chính lớn hoặc an toàn, cần tìm nguồn hỗ trợ chuyên môn phù hợp thay vì dựa vào con số.",
+      "questions": [
+        "Điều gì là dữ kiện, điều gì chỉ là suy đoán?",
+        "Ai chịu ảnh hưởng từ quyết định này?",
+        "Bước thử nghiệm nhỏ và an toàn nhất là gì?"
+      ],
+      "action_steps": [
+        "Viết ba dữ kiện đã kiểm tra và ba giả định cần xác minh.",
+        "Chọn một hành động nhỏ có thể đánh giá lại sau bảy ngày."
+      ],
+      "exclusions": [
+        "Không đưa lời khuyên chuyên môn vượt phạm vi.",
+        "Không hứa kết quả chắc chắn."
+      ],
+      "internal_provenance": [
+        "Khung thực hành ra quyết định của dự án"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-LIMIT-001",
+      "title": "Phân biệt phép tính và diễn giải",
+      "domain": "method",
+      "topic": "calculation_vs_interpretation",
+      "claim_type": "methodology_rule",
+      "body": "Một phép tính có thể đúng theo công thức đã định nghĩa nhưng điều đó không chứng minh phần diễn giải là đúng với đời sống của mọi người. Báo cáo phải trình bày riêng dữ liệu đầu vào, quy tắc tính, kết quả số học, diễn giải theo truyền thống hoặc trường phái và câu hỏi phản tư. Người đọc cần có khả năng kiểm tra lại phép tính và nhận ra phần nào là quy ước, phần nào là giả thuyết hoặc lời gợi mở.",
+      "questions": [
+        "Công thức nào tạo ra kết quả này?",
+        "Diễn giải thuộc trường phái nào?",
+        "Có bằng chứng nào xác nhận nhận định áp dụng cho cá nhân này không?"
+      ],
+      "action_steps": [
+        "Hiển thị công thức và bước tính ở phần giải thích.",
+        "Gắn nhãn rõ cho từng loại nhận định."
+      ],
+      "exclusions": [
+        "Không dùng độ chính xác số học để tuyên bố độ chính xác dự báo.",
+        "Không trình bày giả thuyết như dữ kiện."
+      ],
+      "internal_provenance": [
+        "Đặc tả phương pháp Phật Số Học Minh Triết"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-ETH-001",
+      "title": "Không khai thác nỗi đau để bán hàng",
+      "domain": "ethics",
+      "topic": "non_manipulative_sales",
+      "claim_type": "product_ethics",
+      "body": "Một sản phẩm tự hiểu bản thân không được tạo cảm giác rằng hệ thống biết bí mật hoặc nỗi đau mà người dùng chưa từng chia sẻ. Nội dung cần dùng câu hỏi mở, ngôn ngữ tôn trọng và cho phép người đọc không đồng ý. Không dùng sợ hãi, lời phán tai họa, gán nghiệp hoặc hứa hẹn đổi vận để thúc ép mua báo cáo. Mọi dịch vụ trả phí phải công khai phạm vi, giá, thời hạn, giới hạn và chính sách hỗ trợ.",
+      "questions": [
+        "Người dùng có thể từ chối mà không bị gây áp lực không?",
+        "Lời giới thiệu có tạo ra nỗi sợ hoặc sự lệ thuộc không?"
+      ],
+      "action_steps": [
+        "Thay câu khẳng định đọc vị bằng câu hỏi tự nguyện.",
+        "Công khai giá và phạm vi trước khi nhận đơn."
+      ],
+      "exclusions": [
+        "Không dùng dark patterns, urgency giả hoặc lời phán dọa.",
+        "Không tự động nhắn tin tiếp thị khi chưa có đồng ý."
+      ],
+      "internal_provenance": [
+        "Nguyên tắc đạo đức sản phẩm Minh Triết"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    },
+    {
+      "block_id": "PSH-QA-001",
+      "title": "Khi nào một bản luận giải được xem là hoàn thành?",
+      "domain": "quality",
+      "topic": "definition_of_done",
+      "claim_type": "quality_standard",
+      "body": "Một báo cáo chỉ được coi là hoàn thành khi dữ liệu đầu vào đã được xác nhận, phép tính chạy đúng bộ kiểm thử, phương pháp và phiên bản được ghi rõ, nội dung đã qua biên tập, reviewer độc lập đã kiểm tra, quyền sử dụng được xác minh và người dùng có thể nhận ra giới hạn của kết quả. Có đủ số trang hoặc có nhiều đoạn văn không đồng nghĩa với chất lượng. Một báo cáo ngắn, đúng và hữu ích tốt hơn một báo cáo dài nhưng lặp ý hoặc suy diễn.",
+      "questions": [
+        "Dữ liệu có đủ và đúng không?",
+        "Phép tính có thể tái lập không?",
+        "Có reviewer độc lập và cổng duyệt Founder chưa?"
+      ],
+      "action_steps": [
+        "Dùng checklist nghiệm thu cho từng báo cáo.",
+        "Giữ trạng thái draft nếu còn thiếu nguồn, quyền, test hoặc reviewer."
+      ],
+      "exclusions": [
+        "Không tính nội dung AI chưa kiểm tra là hoàn thành.",
+        "Không công bố bản thử nội bộ như sản phẩm đã nghiệm thu."
+      ],
+      "internal_provenance": [
+        "Definition of Done trong kế hoạch điều hành Phật Số Học"
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.1.0"
+    }
+  ]
+}
