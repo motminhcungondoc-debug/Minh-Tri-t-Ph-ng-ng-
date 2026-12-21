@@ -58,7 +58,7 @@ Quota 500 khối Kinh Dịch được chia theo cấu trúc không trùng lặp:
 - 52 khối phương pháp, văn bản học, dị bản, phép lập quẻ và hướng dẫn diễn giải.
 - Dụng Cửu/Dụng Lục là ghi chú đặc biệt ở cấp quẻ, không tính thành hào thứ bảy.
 
-Hiện có **176/500 khối nháp**: 8 khối phương pháp, 24 tổng quan quẻ và 144 hào cho 24 quẻ đầu (Càn, Khôn, Truân, Mông, Nhu, Tụng, Sư, Tỷ, Tiểu Súc, Lý, Thái, Bĩ, Đồng Nhân, Đại Hữu, Khiêm, Dự, Tùy, Cổ, Lâm, Quán, Thị Hạp, Bí, Bác, Phục). Các batch mới đã kiểm tra ID duy nhất, source ID có trong source register và không có URL trong thân nội dung. Còn 40 quẻ tổng quan, 240 hào và 44 khối phương pháp để hoàn thiện. Chưa có chuyên gia Dịch học duyệt.
+Hiện có **204/500 khối nháp**: 8 khối phương pháp, 28 tổng quan quẻ và 168 hào cho 28 quẻ đầu (Càn, Khôn, Truân, Mông, Nhu, Tụng, Sư, Tỷ, Tiểu Súc, Lý, Thái, Bĩ, Đồng Nhân, Đại Hữu, Khiêm, Dự, Tùy, Cổ, Lâm, Quán, Thị Hạp, Bí, Bác, Phục, Vô Vọng, Đại Súc, Di, Đại Quá). Các batch mới đã kiểm tra ID duy nhất, source ID có trong source register và không có URL trong thân nội dung. Còn 36 quẻ tổng quan, 216 hào và 44 khối phương pháp để hoàn thiện. Chưa có chuyên gia Dịch học duyệt.
 
 ## 3. Snapshot nội dung đã kiểm chứng
 
@@ -73,8 +73,8 @@ Hiện có **176/500 khối nháp**: 8 khối phương pháp, 24 tổng quan qu�
 - Batch nội bộ mới: **128 khối nháp**, 8 khối/module cho 16 module độc lập (Tử Vi, Bát Tự, Bát Trạch, Huyền Không, Tả Ao, vân tay, chỉ tay, nhân tướng, Pythagoras, Chaldean, Kinh Dịch, Quẻ Quan Âm, Khoa nghi, Sớ, Hán Việt, Hán Nôm). 128/128 ID duy nhất, 100% internal-only, không có URL trong thân nội dung; mọi source ID đều có trong source register.
 - Duyên Khởi Số Học: 16 khối nội dung về 12 chi và ranh giới diễn giải; 37 Phẩm Trợ Đạo: 44 khối theo profile Pāli/Theravāda. Cả hai là module độc lập, internal-only.
 - Phật Số Học: 32 khối mới về S/R/D/M/Y, Lạc Thư và 12 trục phản tư. Tổng **101 khối nháp** (69 cũ + 32 mới); 69 khối cũ còn 47 ghi chú provenance dạng văn bản tự do, chưa chuẩn hóa thành source ID — đã lập audit riêng, chưa coi là nguồn đã xác minh.
-- Kinh Dịch: **176 khối nháp** (8 phương pháp + 24 tổng quan quẻ + 144 hào), tương ứng 24/64 quẻ và 144/384 hào.
-- Tổng batch hiện kiểm kê: **457 khối nội bộ** (101 Phật Số Học + 128 khối cho 16 module + 16 Duyên Khởi + 44 Phẩm Trợ Đạo + 168 khối quẻ/hào Kinh Dịch). Đây là số khối nháp có ID, không phải số đã duyệt. **Số được chuyên gia duyệt: 0; số production-ready: 0.**
+- Kinh Dịch: **204 khối nháp** (8 phương pháp + 28 tổng quan quẻ + 168 hào), tương ứng 28/64 quẻ và 168/384 hào.
+- Tổng batch hiện kiểm kê: **485 khối nội bộ** (101 Phật Số Học + 128 khối cho 16 module + 16 Duyên Khởi + 44 Phẩm Trợ Đạo + 196 khối quẻ/hào Kinh Dịch). Đây là số khối nháp có ID, không phải số đã duyệt. **Số được chuyên gia duyệt: 0; số production-ready: 0.**
 
 ## 4. Schema bắt buộc cho mỗi khối
 
