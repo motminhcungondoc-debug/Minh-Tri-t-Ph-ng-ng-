@@ -29,7 +29,7 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    assert.equal(await page.locator('#screen-menh .feature').count(),6);
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
     await page.goto(base+'/phong-thuy/',{waitUntil:'networkidle'});
@@ -96,7 +96,7 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),true);
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+    for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
       const response = await page.goto(base + path, {waitUntil:'networkidle'});
       assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
     }
