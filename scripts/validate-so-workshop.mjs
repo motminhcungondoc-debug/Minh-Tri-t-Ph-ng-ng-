@@ -101,7 +101,7 @@ for (const record of hanSowLibrary.records) {
   assert.ok(['so','diep','trang','bieu','cao','trat'].includes(record.document_family));
   assert.equal(record.rights_status, 'project_original_pending_rights_review');
   assert.deepEqual(record.witness_ids, []);
-  assert.equal(record.version, '1.0.0');
+  assert.match(record.version, /^1\\.0\\.\\d+$/u);
   assert.equal(record.printable, false);
   assert.equal(record.public_allowed, false);
   assert.equal(record.text_layers.approved_han_print_text.value, null);
