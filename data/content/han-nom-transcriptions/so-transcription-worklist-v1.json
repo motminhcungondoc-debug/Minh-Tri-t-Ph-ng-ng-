@@ -17,6 +17,8 @@
   "summary": {
     "title_records": 181,
     "witness_records": 21,
+    "ritual_evidence_entries": 50,
+    "source_records": 65,
     "transcribed_records": 0,
     "publication_eligible": 0
   },
@@ -6079,5 +6081,812 @@
     "founder_approval",
     "publication_eligibility"
   ],
-  "notes": "Đây là danh sách công việc, không phải toàn văn. 181 nhan đề thư mục không đồng nghĩa 181 văn bản đã có bản chứng. Không tự gán witness cho nhan đề chỉ vì cùng tên hoặc cùng source_ref."
+  "notes": "Đây là danh sách công việc, không phải toàn văn. 181 nhan đề thư mục không đồng nghĩa 181 văn bản đã có bản chứng. Không tự gán witness cho nhan đề chỉ vì cùng tên hoặc cùng source_ref. Danh mục nguồn có 65 mã nguồn nội bộ; chỉ liên kết bằng source_ref, không chép URL vào giao diện khách hàng.",
+  "ritual_evidence_entries": [
+    {
+      "entry_id": "RIT-EV-001",
+      "title": "Cúng Phật khoa",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-002",
+      "title": "Phát tấu khoa",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-003",
+      "title": "Phát đại quan đan khoa",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-004",
+      "title": "Tiếp linh khoa",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-VNPF-THUY-LUC-1529"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-005",
+      "title": "Triệu linh khoa",
+      "source_refs": [
+        "SRC-VNPF-CUNG-PHAT-1526",
+        "SRC-VNPF-THUY-LUC-1529"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-006",
+      "title": "Tam phủ đối khám khoa",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004",
+        "SRC-VNPF-THUY-LUC-1529"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-007",
+      "title": "Khoa cúng Tổ",
+      "source_refs": [
+        "SRC-PHATHOC-CUNGTO-001"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-008",
+      "title": "Mông Sơn, Du Già, Phát tấu, Phá ngục, Giải oan, Cắt kết, Thập cúng",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-009",
+      "title": "Tạp Tiếu chư khoa — Liễu Chàng",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-010",
+      "title": "Tạp Tiếu chư khoa — Yên Viên",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-011",
+      "title": "Tạp Tiếu chư khoa — Xuân Lôi",
+      "source_refs": [
+        "SRC-HUEQUANG-TAP-TIEU-001"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-012",
+      "title": "Pháp Sự Khoa Nghi",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-013",
+      "title": "Nghi Di Kim quan",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "witness_ids": [],
+      "notes": "Không đồng nhất với một văn bản mang tên Sớ Di quan.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-014",
+      "title": "Văn sớ cúng Phật lễ cải táng",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-015",
+      "title": "Sớ Tiếp linh, Sớ Phật âm, Sớ Trạng mã, Sớ Biểu âm, Sớ Cấp vong",
+      "source_refs": [
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-016",
+      "title": "Thủy Lục chư khoa — mô tả 6 quyển/36 khoa",
+      "source_refs": [
+        "SRC-HANNOM-JOURNAL-2004"
+      ],
+      "witness_ids": [],
+      "notes": "Không chuyển 36 khoa sang mọi truyền bản Thủy Lục.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-017",
+      "title": "Khoa Cúng Phương Tiện — nhóm 52 cuốn",
+      "source_refs": [
+        "SRC-APP-NEUNGIAN-052"
+      ],
+      "witness_ids": [],
+      "notes": "Đã có đầu mối số lượng 52; chưa có kiểm kê tên đủ 52 cuốn và bản chứng từng cuốn.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-018",
+      "title": "Uy nghi Thiền môn — đầu mối thầy Tiến ở Hà Đông",
+      "source_refs": [],
+      "witness_ids": [],
+      "notes": "Chưa xác minh được tên đầy đủ, pháp danh, nhan đề trên trang tên sách, nhà xuất bản, năm in hoặc nơi lưu trữ. Không thay bằng sách tên gần giống.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-019",
+      "title": "Sớ Di quan",
+      "source_refs": [
+        "SRC-PHASU-KHOANGHI-2002",
+        "SRC-PHATTUVN-RITUAL-2009-003"
+      ],
+      "witness_ids": [],
+      "notes": "Chưa tìm thấy bản văn độc lập có nhan đề chính xác Sớ Di quan trong các nguồn đã đối chiếu. Pháp Sự Khoa Nghi có Nghi Di Kim quan; nghiên cứu khác có các nghi Khiển điện/Di quan/Phát hành, nhưng không được đồng nhất các nghi lễ này với một bản sớ.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-020",
+      "title": "Tạp Tiếu công văn yếu tập",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "witness_ids": [],
+      "notes": "Nhan đề Hán trong metadata ghi 攻文; chưa tự sửa thành 公文. Mục lục nêu nhiều thể sớ, điệp, hịch, trạng, trát, cáo, biểu, từ.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-021",
+      "title": "Nghênh sư sớ 迎師疏; Thánh tăng sớ 聖僧疏",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-022",
+      "title": "Khải phù sứ tổng trạng 啟符使總狀; Sám tạ Thành Hoàng điệp 懺謝城隍牒; Hoàng tuyền cáo 黄泉告",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-CONG-VAN-1758"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-023",
+      "title": "Cúng Phật khoa — bản số hóa tnvnpf-134",
+      "source_refs": [
+        "SRC-DVN-CUNG-PHAT-KHOA-001"
+      ],
+      "witness_ids": [],
+      "notes": "Cùng shelfmark tnvnpf-134: Việt Điển đếm 185 trang; Digitizing Việt Nam mô tả 193 trang. Bản số hóa ghi thiếu trang 2, 4 và 67; giữ cả hai cách đếm, không tự bổ sung trang.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-024",
+      "title": "Tạp Tiếu công văn yếu tập 雜醮公文要集",
+      "source_refs": [
+        "SRC-NLV-TAP-TIEU-GONG-1040"
+      ],
+      "witness_ids": [],
+      "notes": "Tóm tắt thư mục ghi 503 bài mẫu gồm sớ, điệp, hịch, trạng, trát, cáo, biểu, từ. 503 là tổng số mẫu thuộc nhiều thể, không phải 503 đầu sớ.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-025",
+      "title": "Tấu Sớ Cúng Văn 奏疏供文",
+      "source_refs": [
+        "SRC-NLV-TAU-SO-CUNG-VAN-3233"
+      ],
+      "witness_ids": [],
+      "notes": "Tóm tắt thư mục ghi tấu, sớ, văn cúng, kinh, hịch, sắc, biểu. Viện chưa đưa bản scan lên web.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-026",
+      "title": "Tam giáo sớ văn hợp lục 三教疏文合錄",
+      "source_refs": [
+        "SRC-CHUNOM-TAM-GIAO-SO-VAN-HOP-LUC"
+      ],
+      "witness_ids": [],
+      "notes": "Mô tả có các bài: Kiến từ cáo bạch, Phổ khuyến văn, Đầu thành quy y, Khất thiết hương lư, Khất lập đường đàn, Khai quang an vị, Khánh hạ chân hương, Tạ tế văn, Xuân tế văn. Không phải mọi mục đều là sớ.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-027",
+      "title": "Đặng Hoàng Trung văn sao 鄧黃中文抄",
+      "source_refs": [
+        "SRC-HANNOM-DANG-HOANG-TRUNG-VAN-SAO"
+      ],
+      "witness_ids": [],
+      "notes": "Quyển 1 có thiếp, biển, điệp, sớ, văn tế; 266 là tổng số bài thuộc nhiều thể loại.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-028",
+      "title": "Công văn tâm nang diệu ngữ 攻文心囊妙語",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-75"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata nêu các sớ cúng Phật, tiến tôn sư, tiến phụ mẫu, giỗ chạp, vợ tiến chồng. Cần đối chiếu từng mục; không coi 75 là số của mọi truyền bản.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-029",
+      "title": "Công văn tâm nang diệu ngữ q2 攻文心囊妙語",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-TAM-NANG-Q2-33"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata ghi bản q.02 trùng bản đã số hóa tại Thư viện Quốc gia R.1197; cần đối chiếu trước khi cộng với 75 bài của hồ sơ q.02–03.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-030",
+      "title": "Công văn sớ 攻文疏",
+      "source_refs": [
+        "SRC-VIETDIEN-CONG-VAN-SO-105"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata ghi Cầu an sớ, Sớ lễ đình, Sớ lễ thiên địa, Thiên quan sớ, Bảo đồng sớ, Sám hối sớ. Chữ 攻 trong nhan đề giữ theo bản ghi.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-031",
+      "title": "Công văn độ âm 攻文度音",
+      "source_refs": [
+        "SRC-HANNOM-CONG-VAN-DO-AM-592"
+      ],
+      "witness_ids": [],
+      "notes": "Gồm văn chầu thỉnh Phật, lập đàn chay, siêu độ vong hồn, sớ cúng tiên linh và phụ mẫu trong tuần tiết.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-032",
+      "title": "Các khoa cúng thông dụng 各科供通用",
+      "source_refs": [
+        "SRC-VIETDIEN-CAC-KHOA-CUNG-THONG-DUNG"
+      ],
+      "witness_ids": [],
+      "notes": "Ghi 4 khoa: Sám tạ phần mộ, An địa mạch thổ, Lễ Táo quân, Thí thực.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-033",
+      "title": "Cúng Thánh khoa 供聖科",
+      "source_refs": [
+        "SRC-VIETDIEN-CUNG-THANH-25"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata ghi khoa lễ Đức Thánh Trần dùng trong lễ hội hằng năm.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-034",
+      "title": "Cúng Tôn sư khoa 供尊師科",
+      "source_refs": [
+        "SRC-VIETDIEN-CUNG-TON-SU-32"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata ghi cúng tôn sư (gia tiên) vào ngày sóc vọng cho người đã mất; không đồng nhất mọi khoa cúng Tổ.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-035",
+      "title": "Chúc thực khoa 祝食科",
+      "source_refs": [
+        "SRC-VIETDIEN-CHUC-THUC-15"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata dẫn Quy sơn sớ 皈山疏 trong nhóm khoa cúng Phật thông dụng.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-036",
+      "title": "Tống thần khoa 送神科",
+      "source_refs": [
+        "SRC-VIETDIEN-TONG-THAN-93"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata dẫn Giải tống hung thần khoa, Tam xa khoa, Chúc thực khoa và Quy sơn sớ.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-037",
+      "title": "Tào Động chính tông lịch đại Tổ sư khoa 漕洞正宗歷代祖師科",
+      "source_refs": [
+        "SRC-VIETDIEN-TAO-DONG-TO-SU-52"
+      ],
+      "witness_ids": [],
+      "notes": "Metadata dẫn sắc phong các Tổ sư đời thứ 2, 4, 5 vào Chính Hòa 24 (1703) và Cảnh Hưng 11 (1750).",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-038",
+      "title": "Thủy Lục chư khoa — bản Thắng Nghiêm ba quyển",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-430"
+      ],
+      "witness_ids": [],
+      "notes": "Bản Thắng Nghiêm 3 quyển: q1 152, q2 132, q3 148 trang; tổng bộ đếm 430, trong khi tổng từng quyển là 432. Ghi nhận chênh lệch, không tự hiệu chỉnh.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-039",
+      "title": "Thủy Lục chư khoa — bản Hồng Phúc Tự R.584",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-74"
+      ],
+      "witness_ids": [],
+      "notes": "Không đồng nhất với Thủy Lục toàn tập 1887.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-040",
+      "title": "Thủy Lục chư khoa — bản Phổ Nhân ba quyển",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-434"
+      ],
+      "witness_ids": [],
+      "notes": "Bản Phổ Nhân 3 quyển: bộ đếm 434 trang, mô tả từng quyển 136/158/148 (tổng 442). Giữ riêng cả hai số liệu.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-041",
+      "title": "Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "source_refs": [
+        "SRC-VIETDIEN-THUY-LUC-TAPTU-118"
+      ],
+      "witness_ids": [],
+      "notes": "Bản tập tứ Phổ Nhân: 118 trang theo bộ đếm, 122 trang theo mô tả vật lý. Metadata ghi Tịnh Trinh, hiệu Từ Sĩ thọ trì; không tự gán là tác giả soạn.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-042",
+      "title": "Các loại sớ cần phải thu thập",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "Liệt kê 63 tên sớ và một danh sách riêng các thể văn khác. Trang Scribd ghi © All Rights Reserved; chỉ dùng làm đầu mối, không sao chép toàn văn.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-043",
+      "title": "Chẩn tế cô hồn sớ (sớ chúng sinh)",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-044",
+      "title": "Sám hối trung thiên sớ",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-045",
+      "title": "Di cung hoán số sớ",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-046",
+      "title": "Sớ Sơn Trang",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-047",
+      "title": "Thổ công sớ",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-048",
+      "title": "Tam phủ trạng",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-049",
+      "title": "Lễ kỳ thiên Đế Thích biểu",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63"
+      ],
+      "witness_ids": [],
+      "notes": "",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    },
+    {
+      "entry_id": "RIT-EV-050",
+      "title": "Nhóm văn thư phát tấu",
+      "source_refs": [
+        "SRC-SCRIBD-SO-LEAD-63",
+        "SRC-VNPF-CUNG-PHAT-1526"
+      ],
+      "witness_ids": [],
+      "notes": "Danh sách thứ cấp nêu Khải phù sứ quan, Phát tấu tổng quan, Phát tấu tổng điệp, Sứ giả đơn, Kì thiên quan, Đương niên/đương cảnh tráp, Thiết tướng hịch. Đây là nhiều thể văn thư, không phải bảy đầu sớ. Bản Cúng Phật khoa còn ghi Phát tấu khoa và Phát đại quan đan khoa.",
+      "transcription_status": "not_started",
+      "reading_status": "blocked_until_transcription_reviewed",
+      "translation_status": "blocked_until_transcription_reviewed",
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_step": "Lấy đúng bản scan/ấn bản hoặc bản chụp được phép truy cập; định danh witness_id, trang/tờ và quyền trước khi phiên chép."
+    }
+  ],
+  "source_register_ref": "data/catalog/source-register.json"
 }
