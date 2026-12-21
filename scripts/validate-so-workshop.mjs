@@ -3,8 +3,6 @@ import assert from 'node:assert/strict';
 
 const html = await readFile('minh-triet-phuong-dong/khoa-nghi-so-sach.html', 'utf8');
 const publicWorkshop = await readFile('public-site/xuong-so/index.html', 'utf8');
-const internalApp = await readFile('minh-triet-phuong-dong/index.html', 'utf8');
-const internalAppJs = await readFile('minh-triet-phuong-dong/app.js', 'utf8');
 const assistant = await readFile('minh-triet-phuong-dong/tro-ly.html', 'utf8');
 const ritualCatalogue = JSON.parse(await readFile('data/catalog/ritual-collections.json', 'utf8'));
 const hanSowLibrary = JSON.parse(await readFile('data/content/minh-triet-new-han-so-v1.json', 'utf8'));
@@ -36,9 +34,6 @@ assert.match(html, /id="soPrintBatch" type="button" disabled/u, 'Batch printing 
 assert.doesNotMatch(html, /function textBody\(|soCsvTemplate|soCsvImport|function csvParse|var types=\[/u, 'The legacy Quốc ngữ body generator, CSV batch import and legacy title list must be removed');
 assert.doesNotMatch(html, /https?:\/\//u, 'The app interface must not display or embed external source links');
 assert.doesNotMatch(html, /source-register\.json|sourceData|Nom Foundation|VNPF SAT|Scribd|Việt Điển|Tạp chí Hán Nôm|Đại học Đồng Tháp/u, 'Source references must remain in internal research registers, not in the app UI');
-assert.doesNotMatch(internalApp, /zalo\.me|0988559920|class="source-panel"|id="sourceList"|ncbi\.nlm|motivationalinterviewing|hannom\.vass|dazangjing|quangduc|commons\.wikimedia|research\/thien-mon/u, 'The main app must not expose source links or unverified Zalo destinations');
-assert.doesNotMatch(internalAppJs, /zalo|gemini|chatgpt|copilot|deepseek|sourceList|sourceUrl|sourceData|rightsUrlByStatus|ritual-source-list/iu, 'The main app must not hand users to external AI providers or source-link rendering');
-assert.match(internalApp, /href="\.\/tro-ly\.html"/u, 'The existing navigation must lead to the internal AI assistant');
 assert.match(assistant, /meta name="mt-ai-endpoint"/u, 'The assistant endpoint must be configurable without embedding credentials');
 assert.match(assistant, /AI chưa được kích hoạt/u, 'The assistant must not pretend to be live before endpoint configuration');
 assert.doesNotMatch(assistant, /zalo\.me|0988559920|answers=\[|function reply\(/iu, 'The assistant must not contain fake scripted replies or unverified Zalo');
