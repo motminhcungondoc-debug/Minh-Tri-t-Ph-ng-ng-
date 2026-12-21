@@ -195,7 +195,7 @@ body,.atlas-wrap,.atlas-wrap p,.atlas-wrap li,.atlas-wrap label,.atlas-wrap inpu
  </div>
  <p id="soProfileStatus" class="so-status" role="status" aria-live="polite">Chưa có hồ sơ được lưu. Dữ liệu chỉ nằm trong trình duyệt hiện tại.</p>
 </div>
-<div class="so-toolbar"><button class="so-btn" id="soLoadModernSample" type="button">Nạp bản mẫu Quốc ngữ hiện đại</button><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
+<div class="so-toolbar"><label class="so-status" for="soLibrarySelect">Thư viện nội dung đã biên soạn</label><select id="soLibrarySelect" aria-label="Chọn mẫu sớ hoặc khung nghi thức"><option value="">Đang tải thư viện…</option></select><button class="so-btn" id="soLibraryLoad" type="button">Nạp nội dung đã chọn</button><button class="so-btn" id="soLoadModernSample" type="button">Nạp bản mẫu Quốc ngữ hiện đại</button><button class="so-btn primary" id="soPreview" type="button">Tạo bản xem trước</button><button class="so-btn" id="soSave" type="button">Lưu bản nháp</button><button class="so-btn" id="soQueue" type="button">Thêm vào danh sách in</button><button class="so-btn" id="soCopy" type="button">Sao chép nội dung</button><button class="so-btn" id="soExport" type="button">Xuất JSON</button><button class="so-btn" id="soPrint" type="button">In / lưu PDF</button></div>
 <div class="so-sync-panel">
 <h4>GÓI ĐỒNG BỘ MÃ HÓA GIỮA CÁC THIẾT BỊ</h4>
 <p>Xuất toàn bộ bản nháp, hồ sơ tín chủ và danh sách in thành một tệp AES-GCM mã hóa. Chuyển tệp sang thiết bị khác rồi nhập bằng cùng cụm mật khẩu. Dữ liệu không được gửi lên máy chủ. Đây là đồng bộ thủ công bằng tệp, chưa phải đồng bộ đám mây tự động.</p>
@@ -593,4 +593,38 @@ document.getElementById("soPreview").click();
 document.getElementById("soStatus").textContent="Đã nạp bản mẫu Quốc ngữ hiện đại. Đây là bản soạn mới, chưa được Founder/chuyên gia duyệt và không phải nguyên văn Hán Nôm cổ.";
 });
 })();
-</script></body></html>
+</script>
+<script>
+/* Structured original content library. It is separate from historical source transcriptions. */
+(function(){
+ const select=document.getElementById('soLibrarySelect');
+ const load=document.getElementById('soLibraryLoad');
+ if(!select||!load)return;
+ let library=null;
+ const addOption=(id,label)=>{const el=document.getElementById(id);if(!el)return;let opt=Array.from(el.options).find(x=>x.value===label||x.textContent===label);if(!opt){opt=document.createElement('option');opt.value=label;opt.textContent=label;el.appendChild(opt);}el.value=label;};
+ const fill=(item,kind)=>{
+  const current=(document.getElementById('soContent')?.value||'').trim();
+  if(current&&!window.confirm('Nạp nội dung sẽ thay thế phần duyên sự, lời trình bày và lòng sớ hiện tại. Tiếp tục?'))return;
+  addOption('soGroup',item.group||item.classification||'Nội dung biên soạn mới');
+  if(kind==='so'){addOption('soType',item.title);document.getElementById('soType').value=item.title;}
+  document.getElementById('soLanguage').value='Quốc ngữ';
+  document.getElementById('soPurpose').value=item.purpose||item.classification||'';
+  document.getElementById('soRequest').value=item.request||((item.safety||[]).join('\\n'));
+  document.getElementById('soContent').value=item.content||(item.sequence||[]).map((x,i)=>(i+1)+'. '+x).join('\\n\\n');
+  ['soHanText','soPinyin','soReading','soTranslation'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('soEdition').value='Thư viện nội dung Minh Triết v1 · văn bản soạn mới · không phải cổ bản';
+  document.getElementById('soSourceId').value=item.id;
+  document.getElementById('soRights').value='permission_pending';
+  document.getElementById('soEditor').value='Biên tập nội bộ · chờ reviewer chuyên ngành';
+  document.getElementById('soSource').value='Tác phẩm soạn mới của dự án; không sao chép nguyên văn tư liệu cổ. Trạng thái: '+(item.review_status||'ritual_specialist_review_required');
+  document.getElementById('soPreview').click();
+  document.getElementById('soStatus').textContent='Đã nạp '+item.title+'. Nội dung Quốc ngữ soạn mới; chưa được xác nhận là nghi thức truyền thống, cần reviewer và Founder duyệt trước khi phát hành.';
+ };
+ fetch('../data/content/so-khoa-nghi-original-library-v1.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(data=>{
+  library=data;select.innerHTML='<optgroup label="Sớ sách · văn bản Quốc ngữ soạn mới">'+data.so_templates.map(x=>'<option value="so:'+x.id+'">'+x.title+'</option>').join('')+'</optgroup><optgroup label="Khoa nghi · khung vận hành soạn mới">'+data.khoa_nghi_modules.map(x=>'<option value="kn:'+x.id+'">'+x.title+'</option>').join('')+'</optgroup>';
+  document.getElementById('soStatus').textContent='Đã nạp thư viện nội dung: '+data.so_templates.length+' văn bản sớ và '+data.khoa_nghi_modules.length+' khung nghi thức. Đây là nội dung soạn mới, không phải cổ bản.';
+ }).catch(err=>{select.innerHTML='<option value="">Không tải được thư viện nội dung</option>';document.getElementById('soStatus').textContent='Không tải được thư viện nội dung: '+err.message;});
+ load.addEventListener('click',()=>{if(!library||!select.value)return;const [kind,id]=select.value.split(':');const list=kind==='so'?library.so_templates:library.khoa_nghi_modules;const item=list.find(x=>x.id===id);if(item)fill(item,kind);});
+})();
+</script>
+</body></html>
