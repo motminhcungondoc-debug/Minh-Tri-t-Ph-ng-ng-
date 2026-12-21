@@ -922,6 +922,46 @@
       "url": "https://bookofchanges.academy/hexagrams/56",
       "use": "Cross-check Lü judgment and six line statements; inspect original Chinese only",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-64",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xun hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-57",
+      "use": "Cross-check Xun judgment and six line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-65",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Dui hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/58",
+      "use": "Cross-check Dui judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-66",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Huan hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/59",
+      "use": "Cross-check Huan judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-67",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jie (Limitation) hexagram and lines",
+      "creator": "Wikisource / Chinese classic transcription",
+      "year": "classical text / digital transcription",
+      "url": "https://zh.wikisource.org/wiki/周易/節",
+      "use": "Cross-check Jie received text and six lines; compare print witness",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
