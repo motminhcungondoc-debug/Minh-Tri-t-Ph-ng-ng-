@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Vị Tế 未濟",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-WEIJI64-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟",
+      "classical_text": "未濟：亨。小狐汔濟，濡其尾，无攸利。",
+      "content": "Quẻ Vị Tế nói về việc chưa hoàn tất và còn ở giai đoạn chuyển tiếp. Hình ảnh cáo nhỏ gần qua sông nhưng ướt đuôi nhắc rằng gần xong không có nghĩa đã xong. Bản diễn giải dự án nhấn mạnh kiểm tra bước cuối, không vội công bố thành công và xem mỗi kết thúc là điểm mở đầu mới.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-WEIJI64-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟 — Sơ Lục 初六",
+      "classical_text": "初六：濡其尾，吝。",
+      "content": "Hào đầu mô tả cáo làm ướt đuôi khi chưa qua được sông. Cách đọc hiện đại nhấn mạnh thiếu chuẩn bị ở bước cuối có thể làm hỏng tiến trình; không dự báo tai nạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-WEIJI64-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟 — Cửu Nhị 九二",
+      "classical_text": "九二：曳其輪，貞吉。",
+      "content": "Hào hai nói đến việc hãm bánh xe và giữ chính đáng thì thuận. Cách đọc dự án nhấn mạnh kiểm soát tốc độ và giữ nguồn lực cho thời điểm thích hợp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-WEIJI64-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟 — Lục Tam 六三",
+      "classical_text": "六三：未濟，征凶。利涉大川。",
+      "content": "Hào ba nói rằng tiến lên trong tình trạng chưa sẵn sàng có thể bất lợi, nhưng vượt sông lớn vẫn có thể có lợi khi điều kiện đủ. Cách đọc hiện đại nhấn mạnh phân biệt thời điểm chưa phù hợp với việc từ bỏ mục tiêu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-WEIJI64-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟 — Cửu Tứ 九四",
+      "classical_text": "九四：貞吉，悔亡。震用伐鬼方，三年有賞于大國。",
+      "content": "Hào bốn nhắc đến việc chinh phạt Quỷ Phương và được thưởng sau ba năm trong văn cảnh cổ. Không dùng để cổ vũ bạo lực hoặc dự báo thời gian; cách đọc hiện đại nhấn mạnh công việc khó cần kiên trì và được ghi nhận theo kết quả.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-WEIJI64-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟 — Lục Ngũ 六五",
+      "classical_text": "六五：貞吉，无悔。君子之光，有孚，吉。",
+      "content": "Hào năm nói đến ánh sáng của người quân tử và lòng tin. Cách đọc dự án nhấn mạnh sự rõ ràng và đáng tin có thể giúp hoàn tất việc còn dang dở; không gán nhãn đạo đức cho người dùng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-WEIJI64-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Vị Tế 未濟 — Thượng Cửu 上九",
+      "classical_text": "上九：有孚于飲酒，无咎。濡其首，有孚失是。",
+      "content": "Hào cuối mô tả niềm vui và sự tin cậy nhưng cảnh báo quá chén làm mất đúng mực. Cách đọc hiện đại nhấn mạnh vui mừng sau thành quả cần có giới hạn; không cổ vũ uống rượu hoặc xem đây là lời tiên đoán.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-71"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
