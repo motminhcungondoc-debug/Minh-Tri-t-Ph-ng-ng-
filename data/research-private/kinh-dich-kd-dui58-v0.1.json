@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Đoài 兌",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DUI58-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌",
+      "classical_text": "兌：亨。利貞。",
+      "content": "Quẻ Đoài nói về niềm vui, sự trao đổi và quan hệ giữa các cá nhân. Văn bản nhấn mạnh niềm vui cần có nền tảng vững và chân thật; nếu chỉ chạy theo giải trí hoặc lời ngọt ngào thì dễ mất phương hướng. Bản diễn giải dự án nhấn mạnh niềm vui có trách nhiệm và học hỏi qua đối thoại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUI58-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌 — Sơ Cửu 初九",
+      "classical_text": "初九：和兌，吉。",
+      "content": "Hào đầu nói đến niềm vui hòa nhã. Cách đọc hiện đại nhấn mạnh sự thân thiện không ép buộc và không cần phô trương; không coi vui vẻ là phải chiều lòng tất cả.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUI58-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌 — Cửu Nhị 九二",
+      "classical_text": "九二：孚兌，吉，悔亡。",
+      "content": "Hào hai nói đến niềm vui có lòng tin. Cách đọc dự án nhấn mạnh sự chân thành trong quan hệ và lời nói; không dùng để bảo đảm người khác sẽ đáp lại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUI58-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌 — Lục Tam 六三",
+      "classical_text": "六三：來兌，凶。",
+      "content": "Hào ba cảnh báo niềm vui đến từ bên ngoài và sự chiều chuộng thiếu nền tảng. Cách đọc hiện đại nhấn mạnh tự chủ trước cám dỗ và không đánh đổi nguyên tắc để được yêu thích.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUI58-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌 — Cửu Tứ 九四",
+      "classical_text": "九四：商兌未寧。介疾有喜。",
+      "content": "Hào bốn mô tả sự cân nhắc giữa các lựa chọn niềm vui, chưa thể yên ổn cho đến khi loại bỏ điều gây hại. Cách đọc dự án nhấn mạnh phân biệt thỏa mãn ngắn hạn với lợi ích lâu dài.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUI58-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌 — Cửu Ngũ 九五",
+      "classical_text": "九五：孚于剝。有厲。",
+      "content": "Hào năm cảnh báo đặt lòng tin vào yếu tố đang làm suy yếu mình. Cách đọc hiện đại nhấn mạnh kiểm tra động cơ và ảnh hưởng của mối quan hệ; không dùng để gán nhãn người khác.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DUI58-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đoài 兌 — Thượng Lục 上六",
+      "classical_text": "上六：引兌。",
+      "content": "Hào cuối nói đến niềm vui bị dẫn dắt hoặc lôi kéo. Cách đọc dự án nhấn mạnh tránh lệ thuộc vào kích thích và sự tán thưởng bên ngoài; không quy kết người dùng có tính cách yếu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-65"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
