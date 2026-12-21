@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tiểu Quá 小過",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-XIAOGUO62-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過",
+      "classical_text": "小過：亨。利貞。可小事，不可大事。飛鳥遺之音，不宜上，宜下，大吉。",
+      "content": "Quẻ Tiểu Quá nhấn mạnh việc nhỏ có thể làm tốt nhưng không thích hợp gánh việc quá lớn trong hoàn cảnh hiện tại. Hình ảnh chim bay cao và lời khuyên hướng xuống là ẩn dụ về khiêm nhường và chú ý chi tiết. Không dùng để hạ thấp năng lực người hỏi; cách đọc dự án tập trung vào quy mô phù hợp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOGUO62-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過 — Sơ Lục 初六",
+      "classical_text": "初六：飛鳥以凶。",
+      "content": "Hào đầu cảnh báo chim bay quá sớm hoặc quá cao sẽ gặp bất lợi. Cách đọc hiện đại nhấn mạnh không vượt quá khả năng chuẩn bị; không phải dự báo tai nạn chim hoặc con người.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOGUO62-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過 — Lục Nhị 六二",
+      "classical_text": "六二：過其祖，遇其妣。不及其君，遇其臣，无咎。",
+      "content": "Hào hai dùng hình ảnh nghi lễ tổ tiên và thứ bậc gia đình cổ. Cần chú giải văn cảnh lịch sử, không áp đặt trật tự gia trưởng; cách đọc hiện đại nhấn mạnh tìm đúng người hỗ trợ trong phạm vi thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOGUO62-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過 — Cửu Tam 九三",
+      "classical_text": "九三：弗過防之，從或戕之，凶。",
+      "content": "Hào ba cảnh báo không phòng bị khi nguy cơ đến gần có thể dẫn đến tổn hại. Cách đọc dự án nhấn mạnh phòng ngừa tương xứng, không hoảng sợ hoặc suy đoán âm mưu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOGUO62-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過 — Cửu Tứ 九四",
+      "classical_text": "九四：无咎。弗過遇之。往厲必戒，勿用永貞。",
+      "content": "Hào bốn nhấn mạnh không vượt quá giới hạn và cần cảnh giác khi tiến lên. Cách đọc hiện đại phân biệt nguyên tắc với cố chấp; đôi khi cần điều chỉnh cách làm thay vì giữ nguyên hình thức.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOGUO62-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過 — Lục Ngũ 六五",
+      "classical_text": "六五：密雲不雨，自我西郊。公弋取彼在穴。",
+      "content": "Hào năm dùng hình ảnh mây dày chưa mưa và săn bắt con vật trong hang theo trật tự cổ. Không dùng để dự báo thời tiết hoặc hướng dẫn săn bắn; cách đọc dự án nhấn mạnh điều kiện đã tích tụ nhưng kết quả chưa xuất hiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOGUO62-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Quá 小過 — Thượng Lục 上六",
+      "classical_text": "上六：弗遇過之。飛鳥離之，凶，是謂災眚。",
+      "content": "Hào cuối cảnh báo vượt quá giới hạn và bị cuốn khỏi vị trí thích hợp. Cách đọc hiện đại nhấn mạnh biết dừng đúng lúc; không biến thành lời đe dọa tai họa.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-69"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
