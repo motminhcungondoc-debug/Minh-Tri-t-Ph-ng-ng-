@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "appName": "Minh Triết Phương Đông",
+    "documentType": "Yêu cầu nghiên cứu chuẩn học thuật quốc tế",
+    "topic": "Buddhist Numerology of 108: Mapping the 108 Defilements to CBT Exposure Protocols, Cross-Referencing Pali Sutras and Three Academic Versions",
+    "version": "1.0.0",
+    "language": "vi",
+    "lastUpdated": "2024-06-01"
+  },
+  "researchFramework": {
+    "perspective1_HanNom": {
+      "title": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+      "primarySources": [
+        "Tạng Nguyêntheravāda (Pali Canon): các kinh về phiền não (kilesa) và tuệ trí",
+        "Bản dịch Hán Việt kinh Phật giáo về số bách bát phiền não"
+      ],
+      "keyTerms": {
+        "so108_Han": "百八",
+        "phienAmHanViet": "Bách bát",
+        "phienNoi": "phiền não",
+        "paliTerm": "klesa / kilesa",
+        "nguyenTacHan": "百八煩惱"
+      },
+      "numerologyDerivation": "Công thức biểu tượng Phật giáo Đông Á: 6 entrada cảm giác (lục nhập) × 3 loại cảm thọ (tâm thụ: lạc, khổ, bất lá khổ) × 2 hướng (ý nội, ý ngoại) × 3 thời gian (quá khứ, hiện tại, tương lai) = 108 phiền não.",
+      "scholarlyNote": "Số 108 là công thức tính toán tượng trưng, không phải danh sách 108 con quỷ có tên riêng trong Tạng Nguyêntheravāda. Ứng dụng cần trình bày rõ điểm này để tránh hiểu lầm mê tín."
+    },
+    "perspective2_WesternScholars": {
+      "title": "Đối chiếu bản dịch và chú giải của các học giả phương Tây",
+      "scholars": [
+        {
+          "name": "Thomas Cleary",
+          "keyWorks": [
+            "The Buddhist Bible",
+            "Các bản dịch kinh điển Phật giáo"
+          ],
+          "relevance": "Cung cấp khung dịch thuật học thuật cho thuật ngữ kleśa/phiền não và các bản dịch kinh Pali, Mahayana sang tiếng Anh.",
+          "contributionToTopic": "Nhấn mạnh tính đoạn diệt của phiền não qua tuệ trí (prajna), tạo nền tảng để ánh xạ sang quy trình nhận thức trong CBT.",
+          "limitation": "Tập trung dịch văn bản kinh điển hơn là ánh xạ vào giao thức xâm nhập hành vi hiện đại."
+        },
+        {
+          "name": "Alan Watts",
+          "keyWorks": [
+            "The Way of Zen",
+            "Psychotherapy East and West"
+          ],
+          "relevance": "Kết nối triết học Phật/Zên với tư vấn tâm lý học phương Tây; trước gương cho việc nhìn phiền não là dạng ràng buộc nhận thức.",
+          "contributionToTopic": "Hỗ trợ phần giải thích cho người dùng ứng dụng về bản chất phi siêu nhiên của phiền não, giống như các komplex trong tâm lý học.",
+          "limitation": "Đây là triết học phổ biến, không phải bản dịch trực tiếp kinh điển Pali; cần đối chiếu cẩn thận trước khi dùng làm cơ sở y học."
+        },
+        {
+          "name": "Richard Wilhelm",
+          "keyWorks": [
+            "I Ching / Dịch Kinh",
+            "The Secret of the Golden Flower"
+          ],
+          "relevance": "Nghiên cứu hệ thống số và biểu tượng triết học Đông Á, bao gồm ý nghĩa số thập bát trong văn hóa phương Đông.",
+          "contributionToTopic": "Cung cấp góc nhìn về cấu trúc biểu tượng của số 108, giúp ứng dụng thiết kế trải nghiệm số liệu mà không claims siêu linh thiêng.",
+          "limitation": "Góc nhìn chủ yếu là Đạo giáo/Nho giáo, không phải chú giải kinh Phật Pali; cần phân biệt rõ nguồn gốc."
+        }
+      ],
+      "synthesis": "Ba học giả này cùng nhau hỗ trợ ba tầng: dịch thuật kinh điển (Cleary), liên kết tâm lý–Phật học phổ biến (Watts), và cấu trúc biểu tượng số (Wilhelm). Người dùng ứng dụng nên đọc chúng như tài liệu tham khảo triết học, chứ không phải chỉ định y khoa."
+    },
+    "perspective3_JungBehavioral": {
+      "title": "Phân tích dưới lăng kính Tâm lý học chiều sâu (Carl Jung) và Khoa học hành vi hiện đại",
+      "jungianLens": {
+        "keyConcepts": [
+          "Bóng (Shadow): các phiền não bị ngăn chặn vào ý thức inconscient",
+          "Komplex (Nhóm tâm): các khu biệt cảm xúc gắn liền với tham, sân, si",
+          "Biểu tượng nguyên mẫu (Archetype): thể hiện qua các mẫu hành vi lặp lại",
+          "Hoàn thiện cá nhân (Individuation): quá trình nhận thức và tích hợp các phiền não thay vì phản ứng trực tiếp"
+        ],
+        "mappingPrinciple": "Mỗi phiền não trong hệ 108 có thể được hiểu là một complesso cảm xúc không nhận thức. Việc xâm nhập (exposure) trong CBT tương đương với trực diện với bóng một cách có kiểm soát."
+      },
+      "modernBehavioralScience": {
+        "theories": [
+          "Điều kiện cổ điển (Pavlov): kích thích cố định gây ra phản ứng phiền não",
+          "Điều kiện thao tác (Skinner): hành tránh né cưỡng lực phiền não",
+          "Phản xạ nội cảm (Interoceptive sensation): cảm giác thể xác kèm theo lo âu",
+          "Thu hồi thói quen (Habit reversal): thay thế phản ứng tự động bằng hành động ý thức"
+        ],
+        "cbtProtocols": [
+          "Xâm nhập dần (Graduated Exposure)",
+          "Xâm nhập nội cảm (Interoceptive Exposure)",
+          "Phản ứng phòng ngừa (Exposure and Response Prevention - ERP)",
+          "Tái cấu trúc nhận thức (Cognitive Restructuring)",
+          "Bịt kén nhận thức (Cognitive Defusion - ACT)"
+        ]
+      },
+      "applicationProtocol": {
+        "stage1": "Giáo dục tâm lý: giải thích 108 phiền não là công thức tượng trưng, không phải ma quái",
+        "stage2": "Ánh xạ cá nhân: người dùng xác định top 5-10 phiền não gây rối loạn nhất (ví dụ: tham lam, giận dữ, mê muội)",
+        "stage3": "Xây dựng thang xâm nhập: từ mức nhẹ đến mức nặng cho từng phiền não",
+        "stage4": "Thực hành xâm nhập: đối mặt kích thích trong thực tế hoặc tưởng tượng, ghi nhật ký phản ứng",
+        "stage5": "Tích hợp: ứng dụng nhận thức Jung để nhận bóng và tiến tới individuation"
+      },
+      "ethicalGuidelines": [
+        "Không khẳng định có lực lượng siêu nhiên hay ma quái liên quan đến số 108",
+        "Không thay thế chẩn đoán hay điều trị của bác sĩ, tâm lý sĩ chuyên nghiệp",
+        "Yêu cầu người dùng cân nhắc sức khỏe tâm thần trước khi thực hiện giao thức xâm nhập",
+        "Bảo mật dữ liệu nhật ký cảm xúc theo tiêu chuẩn GDPR / PDPD"
+      ]
+    }
+  },
+  "coreMapping": {
+    "numerology108": {
+      "symbolicFormula": "6 × 3 × 2 × 3 = 108",
+      "components": {
+        "6": "Lục nhập (mắt, tai, mũi, lưỡi, thân, ý)",
+        "3": "Tam thụ (lạc, khổ, bất lá khổ)",
+        "2": "Nhị phân (ý nội, ý ngoại / nội, ngoại)",
+        "3": "Tam thời (quá khứ, hiện tại, tương lai)"
+      },
+      "rootDefilements": [
+        "Tham (lobha) - tham lam, tham dục",
+        "Sân (dosa) - hận thù, căm hờn",
+        "Si (moha) - mê muội, vô minh"
+      ]
+    },
+    "cbtMappingExamples": [
+      {
+        "id": "EX-001",
+        "defilement": "Tham lam về vật chất",
+        "pali": "lobha",
+        "hanNom": "貪",
+        "category": "Tham",
+        "cbtProtocol": "Xâm nhập dần đến môi trường khuyến khích tiêu dùng",
+        "exposureLevel": 2,
+        "jungsianArchetype": "Nhóm tâm thiếu hụt (Lack complex)",
+        "behavioralTechnique": "Tách biệt kích thích–trả lời (stimulus-response decoupling)"
+      },
+      {
+        "id": "EX-002",
+        "defilement": "Phẫn nộ khi bị chỉ trích",
+        "pali": "dosa",
+        "hanNom": "瞋",
+        "category": "Sân",
+        "cbtProtocol": "Xâm nhập nội cảm đến cảm giác nóng trong ngực",
+        "exposureLevel": 3,
+        "jungsianArchetype": "Bóng kích động (Aggressive shadow)",
+        "behavioralTechnique": "Phản ứng phòng ngừa (ERP): không hành động theo cơn giận"
+      },
+      {
+        "id": "EX-003",
+        "defilement": "Vô minh về bản chất vô thường",
+        "pali": "moha / avijja",
+        "hanNom": "癡",
+        "category": "Si",
+        "cbtProtocol": "Tái cấu trúc nhận thức về sự thay đổi",
+        "exposureLevel": 1,
+        "jungsianArchetype": "Người nói dối bản thân (Self-deception archetype)",
+        "behavioralTechnique": "Ghi nhật ký thực tế vs giả định"
+      }
+    ]
+  },
+  "dataSchemaForApp": {
+    "collections": [
+      {
+        "name": "users",
+        "fields": [
+          "userId",
+          "consentVersion",
+          "mentalHealthScreening"
+        ]
+      },
+      {
+        "name": "defilementMap",
+        "fields": [
+          "defilementId",
+          "nameVi",
+          "pali",
+          "hanNom",
+          "category",
+          "rootDefilement",
+          "cbtProtocol",
+          "exposureLevel",
+          "jungianArchetype",
+          "userNotes"
+        ]
+      },
+      {
+        "name": "exposureSession",
+        "fields": [
+          "sessionId",
+          "userId",
+          "defilementId",
+          "level",
+          "durationSec",
+          "subjectiveUnitsOfDistress",
+          "notes",
+          "timestamp"
+        ]
+      }
+    ],
+    "privacy": "Dữ liệu nhật ký cảm xúc được mã hóa end-to-end, không chia sẻ với bên thứ ba."
+  },
+  "conclusion": "Tài liệu này định hướng xây dựng ứng dụng 'Minh Triết Phương Đông' dựa trên bằng chứng học thuật (evidence-based), kết hợp nguyên tác Hán Nôm, so sánh ba phiên bản học thuật phương Tây, và phân tích qua tâm lý học chiều sâu Jung cùng khoa học hành vi hiện đại. Mục tiêu là giúp người dùng nhận thức và xử lý phiền não một cách khoa học, tránh mê tín dị đoan."
+}
