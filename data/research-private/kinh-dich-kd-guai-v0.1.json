@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Quải 夬",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-GUAI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬",
+      "classical_text": "夬：揚于王庭。孚號有厲。告自邑。不利即戎。利有攸往。",
+      "content": "Quẻ Quải nói về quyết đoán và công khai xử lý điều gây hại. Quái từ vừa yêu cầu tuyên bố rõ ràng vừa cảnh báo nguy hiểm và không nên vội dùng binh. Bản diễn giải dự án nhấn mạnh minh bạch, quy trình và biện pháp không bạo lực; không dùng quẻ để kích động đối đầu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUAI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬 — Sơ Cửu 初九",
+      "classical_text": "初九：壯于前趾，往不勝為咎。",
+      "content": "Hào đầu cảnh báo bước tiến quá mạnh khi chưa đủ khả năng. Cách đọc hiện đại nhấn mạnh đánh giá năng lực và phương án trước khi công khai đối đầu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUAI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬 — Cửu Nhị 九二",
+      "classical_text": "九二：惕號，莫夜有戎，勿恤。",
+      "content": "Hào hai nói đến tiếng báo động và nguy cơ xuất hiện ban đêm. Đây là hình tượng cảnh giác, không phải dự báo chiến sự; cách đọc dự án nhấn mạnh chuẩn bị trước rủi ro nhưng không hoảng loạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUAI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬 — Cửu Tam 九三",
+      "classical_text": "九三：壯于頄，有凶。君子夬夬，獨行遇雨，若濡有慍，无咎。",
+      "content": "Hào ba mô tả quyết đoán biểu lộ ra mặt và nguy cơ bị hiểu lầm khi hành động một mình. Cách đọc hiện đại nhấn mạnh kiên định nhưng cần giao tiếp rõ ràng và tránh tự cô lập.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUAI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬 — Cửu Tứ 九四",
+      "classical_text": "九四：臀无膚，其行次且。牽羊悔亡，聞言不信。",
+      "content": "Hào bốn dùng hình ảnh đau đớn khi ngồi và bước đi chậm, cùng lời khuyên nghe lời nhắc. Cách đọc dự án nhấn mạnh khi đang khó chịu, cần tiếp nhận phản hồi có căn cứ; không diễn thành thương tích thật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUAI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬 — Cửu Ngũ 九五",
+      "classical_text": "九五：莧陸夬夬，中行无咎。",
+      "content": "Hào năm dùng hình ảnh cây rau dại bị loại bỏ và nhấn mạnh hành động trung chính. Các chú giải khác nhau về thực vật và nghĩa tượng; phải ghi rõ ấn bản. Không biến thành hướng dẫn loại bỏ người bị coi là xấu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GUAI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Quải 夬 — Thượng Lục 上六",
+      "classical_text": "上六：无號，終有凶。",
+      "content": "Hào cuối cảnh báo khi không còn lời cảnh báo hoặc không ai lên tiếng, hậu quả có thể đến. Cách đọc hiện đại nhấn mạnh duy trì kênh phản hồi và không bỏ qua dấu hiệu nhỏ; không dự báo tai họa.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-50"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
