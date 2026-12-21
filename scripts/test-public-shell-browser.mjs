@@ -6,7 +6,7 @@ import { chromium } from 'playwright';
 
 const root = resolve('dist-public');
 await mkdir('test-artifacts', {recursive:true});
-const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.webmanifest':'application/manifest+json'};
+const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.webmanifest':'application/manifest+json','.svg':'image/svg+xml'};
 const server = createServer(async (req,res)=>{
   try {
     const url = new URL(req.url || '/', 'http://127.0.0.1');
@@ -29,15 +29,23 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    assert.equal(await page.locator('.tab').count(),5,'Approved classic home must retain its five original tabs');
+    assert.equal(await page.locator('.tab[aria-selected="true"]').count(),1);
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
-    await page.locator('a[href="/bang-gia.html"]').click();
+
+    await page.locator('#tab-intake').click();
+    assert.ok(await page.locator('#screen-intake a[href^="/tro-ly/"]').count()>=1,'Intake screen must link to the internal AI assistant');
+    await page.locator('#tab-so').click();
+    assert.ok(await page.locator('#screen-so a[href^="/tro-ly/?module=han_nom"]').count()>=1,'Sớ screen must deep-link to the Han-text assistant');
+    await page.locator('#tab-price').click();
+    await page.locator('a[href="/bang-gia.html"]').first().click();
     await page.waitForURL('**/bang-gia.html');
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Pricing horizontal overflow at '+width+': '+JSON.stringify(metrics));
+
     await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Bạn muốn bắt đầu ở không gian nào/u);
     assert.equal(await page.locator('#screen .choice').count(),4);
@@ -52,19 +60,40 @@ try {
     await page.locator('#next').click();
     await page.locator('#answer').fill('Khách thử nghiệm');
     await page.locator('#next').click();
+    await page.locator('#birthdate').fill('1985-04-12');
+    await page.locator('#birthtime').fill('09:00');
     await page.locator('#next').click();
     await page.locator('.tier[data-value="t1"]').click();
     await page.locator('#next').click();
     assert.match(await page.locator('h1').innerText(),/Đơn của bạn đã sẵn sàng/u);
+    assert.equal(await page.locator('#send').isDisabled(),true,'Order copy requires explicit consent');
+    await page.locator('#consent').check();
+    assert.equal(await page.locator('#send').isEnabled(),true);
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Intake horizontal overflow at '+width+': '+JSON.stringify(metrics));
+
     await page.goto(base+'/xuong-so/',{waitUntil:'networkidle'});
-    await page.locator('#owner').fill('Nguyễn Văn An');
-    await page.locator('#ritualDate').fill('2026-12-20');
-    await page.locator('#ritualTime').fill('09:00');
+    assert.match(await page.locator('h1').innerText(),/Biên tập lòng sớ Hán văn/u);
+    await page.locator('#hanText').fill('謹疏\n伏願明理行善。');
     await page.locator('#generate').click();
-    assert.ok(await page.locator('#doc').innerText().then(t=>t.includes('Can Chi ngày')));
-    assert.equal(await page.locator('#print').isEnabled(),true);
+    assert.match(await page.locator('#doc').innerText(),/謹疏/u);
+    assert.equal(await page.locator('#copy').isEnabled(),true);
+    assert.equal(await page.locator('#print').isDisabled(),true,'Public official printing must stay locked pending internal review');
+    await page.locator('#hanText').fill('Kính dâng Tam Bảo, cúi xin chứng giám.');
+    await page.locator('#generate').click();
+    assert.match(await page.locator('#status').innerText(),/BLOCKED/u);
+    assert.equal(await page.locator('#copy').isDisabled(),true);
+    assert.equal(await page.locator('#print').isDisabled(),true);
+    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(metrics.scroll<=metrics.client+1,'Han-only sớ editor horizontal overflow at '+width+': '+JSON.stringify(metrics));
+
+    await page.goto(base+'/tro-ly/?module=han_nom&task=draft_new_han_text',{waitUntil:'networkidle'});
+    assert.match(await page.locator('#aiModeLabel').innerText(),/Biên tập Hán văn/u);
+    assert.match(await page.locator('#aiStatus').innerText(),/AI chưa được kích hoạt/u);
+    assert.equal(await page.locator('#sendButton').isDisabled(),true,'AI send must remain disabled until the server endpoint is configured');
+    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(metrics.scroll<=metrics.client+1,'AI assistant horizontal overflow at '+width+': '+JSON.stringify(metrics));
+
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
     for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
@@ -76,8 +105,10 @@ try {
       await page.goto(base+'/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-home-390.png',fullPage:true});
       await page.goto(base+'/bang-gia.html',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-pricing-390.png',fullPage:true});
       await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-intake-390.png',fullPage:true});
+      await page.goto(base+'/xuong-so/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-so-390.png',fullPage:true});
+      await page.goto(base+'/tro-ly/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-ai-390.png',fullPage:true});
     }
     await page.close();
   }
-  console.log('PASS: desktop and 360/390/412px customer homepage, pricing, one-question intake, Sớ PDF preview and biographical essay; no overflow or JS errors.');
+  console.log('PASS: approved five-tab classic UI, pricing, consent-based intake, Han-only sớ preview, disabled-until-configured AI assistant and research essay; no overflow or JS errors.');
 } finally { await browser.close(); await new Promise(resolveClose=>server.close(resolveClose)); }
