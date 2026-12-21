@@ -50,8 +50,8 @@ try {
     assert.match(await page.locator('#room-area').innerText(),/12\.00 m²/u);
     await page.locator('[data-tab="report"]').click();
     assert.ok(await page.locator('#report').innerText().then(t=>t.includes('12 m²')));
-    await page.locator('#consent-save').check();
     await page.locator('[data-tab="owner"]').click();
+    await page.locator('#consent-save').check();
     await page.locator('#profile-form button[type="submit"]').click();
     assert.ok(await page.evaluate(()=>localStorage.getItem('mt-phong-thuy-v1')!==null));
     await page.locator('#clear').click();
