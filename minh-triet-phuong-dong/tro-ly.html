@@ -19,7 +19,7 @@ const answers=[
  {keys:['liên hệ','zalo','tư vấn'],reply:'Nếu cậu muốn trao đổi với người phụ trách, có thể mở Zalo chính thức của dự án. Tớ sẽ không tự gửi thông tin cá nhân hoặc nội dung trò chuyện đi đâu.'}
 ];
 function add(text,kind='bot'){const el=document.createElement('div');el.className='msg'+(kind==='user'?' user':'');el.textContent=text;messages.append(el);messages.scrollTop=messages.scrollHeight}
-function reply(text){const q=text.toLocaleLowerCase('vi');const found=answers.find(a=>a.keys.some(k=>q.includes(k)));if(found){add(found.reply);return}add('Tớ đã ghi nhận điều cậu hỏi. Trong phiên bản hiện tại, tớ chỉ trả lời các nhóm nội dung đã được biên soạn và kiểm tra. Cậu có thể nói rõ hơn cậu muốn tìm hiểu thư viện, nghi lễ, dịch vụ, không gian chiêm bái hay chương trình an sinh. Nếu cần người phụ trách trao đổi trực tiếp, cậu có thể dùng liên kết Zalo chính thức ở đây: https://zalo.me/0988559920')}
+function reply(text){const q=text.toLocaleLowerCase('vi');const found=answers.find(a=>a.keys.some(k=>q.includes(k)));if(found){add(found.reply);return}add('Tớ đã ghi nhận điều cậu hỏi. Trong phiên bản hiện tại, tớ chỉ trả lời các nhóm nội dung đã được biên soạn và kiểm tra. Cậu có thể nói rõ hơn cậu muốn tìm hiểu thư viện, nghi lễ, dịch vụ, không gian chiêm bái hay chương trình an sinh. Nếu cần người phụ trách trao đổi trực tiếp, cậu có thể mở phiếu tiếp nhận chính thức trong ứng dụng Minh Triết.')}
 function send(v){const t=v.trim();if(!t)return;add(t,'user');reply(t)}
 $('#composer').addEventListener('submit',e=>{e.preventDefault();send($('#question').value);$('#question').value=''});
 $('#quick').addEventListener('click',e=>{const b=e.target.closest('[data-ask]');if(b)send(b.dataset.ask)});
