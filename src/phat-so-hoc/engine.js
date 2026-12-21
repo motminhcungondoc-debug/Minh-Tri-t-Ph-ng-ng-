@@ -33,6 +33,7 @@
     return Object.freeze({
       method_version:VERSION,date:value,digits:digits.split("").map(Number),
       digit_sum:sum,reduced_digit_sum:reduceToDigit(sum),
+      S:sum,R:reduceToDigit(sum),D:reduceToDigit(date.day),M:reduceToDigit(date.month),Y:reduceToDigit(date.year),
       year_digit_sum:digitSum(String(date.year)),month_digit_sum:digitSum(String(date.month)),day_digit_sum:digitSum(String(date.day)),
       frequency,zero_count:frequency[0].count,
       limitations:["Phép đếm mô tả chữ số của ngày nhập; không đo tính cách, trí tuệ, sức khỏe hoặc số phận.","Không có bằng chứng cho thấy tần suất chữ số dự báo kết quả đời sống.","Không gộp phép tính này với Pythagoras, Chaldean, Tử Vi hoặc Bát Tự."]
