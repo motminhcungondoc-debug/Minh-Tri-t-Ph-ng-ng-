@@ -104,7 +104,7 @@ assert.equal(hanGate.canPrintHanSow({content:'謹疏',editor:'Reviewer Hán văn
 assert.equal(hanGate.canPrintHanSow({content:'Kính dâng',editor:'Reviewer Hán văn',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'founder_approved',rights:'project_original'}), false);
 
 
-const hanSowLibrary = JSON.parse(await readFile(resolve('data/content/minh-triet-new-han-so-v1.json'), 'utf8'));
+const hanSowLibrary = JSON.parse(await readFile(new URL('../data/content/minh-triet-new-han-so-v1.json', import.meta.url), 'utf8'));
 assert.equal(hanSowLibrary.records.length, 8, 'The first Minh Triết original Han-text sớ collection must contain eight complete compositions');
 assert.equal(hanSowLibrary.public_allowed, false, 'Unreviewed original Han-text sớ must not be published');
 assert.equal(new Set(hanSowLibrary.records.map(record => record.id)).size, hanSowLibrary.records.length, 'Every original Han-text sớ must have a unique stable ID');
