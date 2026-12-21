@@ -48,7 +48,7 @@ assert.match(pricing, /199\.000đ[\s\S]*?03 đơn hàng đầu tiên/u);
 assert.match(pricing, /Gói Sơ Tâm/u);
 assert.ok(pricing.includes('href="/dat-dich-vu/"'));
 assert.match(intake, /BƯỚC /u);
-assert.match(intake, /Sao chép đơn/u);
+assert.match(intake, /Sao chép nội dung đơn/u);
 assert.doesNotMatch(intake, /zalo\.me|Mở Zalo/iu);
 assert.match(so, /function ganzhi/u);
 assert.match(so, /window\.print\(\)/u);
