@@ -445,18 +445,21 @@ function renderLookup(){
  document.querySelector('#lookupHelp').textContent=dictMode==='han'?'Ví dụ: 天 · thiên · tiān · trời':'Ví dụ: U+215F6 · trời; U+2029B · người';
  queryEl.placeholder=dictMode==='han'?'Nhập chữ, âm Hán-Việt, Pinyin hoặc nghĩa...':'Nhập chữ Nôm hoặc mã Unicode, ví dụ U+215F6...';
  if(!data){statusEl.textContent='Không tải được dữ liệu. Hãy kết nối mạng một lần rồi tải lại.';resultsEl.innerHTML='<div class="empty">Dữ liệu chưa sẵn sàng. Nếu đang offline, hãy mở lại khi có mạng để lưu bộ dữ liệu vào thiết bị.</div>';return}
- statusEl.textContent=dictMode==='han'?data.entries.length+' mục chữ Hán mẫu':' '+data.entries.length+' mục chữ Nôm mẫu';
+ statusEl.textContent=dictMode==='han'?data.entries.length+' mục chữ Hán mẫu':data.entries.length+' mục chữ Nôm mẫu';
  const q=normalizeText(queryEl.value);
  const rows=q?data.entries.filter(e=>normalizeText([e.char,e.unicode,...(e.pinyin||[]),...(e.han_viet||[]),...(e.meanings||[]),...(e.readings||[]),e.note,e.attestation].join(' ')).includes(q)):data.entries.slice(0,8);
- if(!rows.length){resultsEl.innerHTML='<div class="empty">Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc. Cậu có thể tra cứu nguồn tham khảo bên dưới.</div>';return}
+ if(!rows.length){resultsEl.innerHTML='<div class="empty">Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc.</div>';return}
  resultsEl.innerHTML=rows.map(e=>{
   const reading=dictMode==='han'?(e.han_viet||[]).join(' · ')+' / '+(e.pinyin||[]).join(' · '):(e.readings||[]).join(' · ');
   const meanings=(e.meanings||[]).join('; ');
   const note=e.note||'';
   const glyphAvailable=hasGlyph(e.char);
   const displayedChar=glyphAvailable?safeText(e.char):safeText(e.unicode||'Mã Unicode chưa xác định');
-  const fallbackNote=glyphAvailable?'':'<p class="tiny muted">'+safeText(p.public_note||'Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ.')+'</p>'</article>').join('');
- const cat=document.querySelector('#readingCategories');
+  const fallbackNote=glyphAvailable?'':'<p class="font-fallback-note">Thiết bị chưa có font hiển thị ký tự này. Mã Unicode, âm đọc và dữ liệu gốc vẫn được giữ nguyên.</p>';
+  return '<article class="entry"><div class="glyph '+(glyphAvailable?'':'missing-glyph')+'" data-glyph-available="'+String(glyphAvailable)+'" aria-label="Ký tự '+safeText(e.char)+' · '+safeText(e.unicode)+'" lang="'+(dictMode==='han'?'zh-Hant':'vi')+'">'+displayedChar+'</div><div><h3 class="'+(glyphAvailable?'':'missing-glyph-title')+'" lang="'+(dictMode==='han'?'zh-Hant':'vi')+'">'+displayedChar+'</h3><div class="meta">'+safeText(e.unicode)+' · '+safeText(reading)+'</div>'+fallbackNote+'<p><b>Nghĩa:</b> '+safeText(meanings)+'</p><p>'+safeText(note)+'</p></div></article>';
+ }).join('');
+}
+const cat=document.querySelector('#readingCategories');
  const renderReading=(q='')=>{cat.innerHTML=r.categories.filter(x=>(x.title+' '+x.description).toLocaleLowerCase('vi').includes(q)).map(x=>'<article class="card"><div class="eyebrow">THƯ VIỆN · '+safeText(x.id)+'</div><h3>'+safeText(x.title)+'</h3><p>'+safeText(x.description)+'</p><span class="tag dev">ĐANG TUYỂN CHỌN</span></article>').join('')||'<div class="empty">Chưa có thể loại phù hợp.</div>'};renderReading();
  document.querySelector('#readingSearch').addEventListener('input',e=>renderReading(e.target.value.toLocaleLowerCase('vi')));
 }).catch(()=>{document.querySelector('#calligraphyStyles').innerHTML='<div class="empty">Chưa tải được danh mục.</div>'});
