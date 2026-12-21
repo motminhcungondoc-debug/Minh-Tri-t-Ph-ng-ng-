@@ -1,0 +1,155 @@
+{
+  "module_id": "TA_AO_DIA_LY",
+  "module_name": "Địa lý Tả Ao",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "TA-001",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Tả Ao là corpus riêng",
+      "content": "Tả Ao cần được nghiên cứu như một truyền thống địa lý phong thủy Việt Nam với văn bản, dị bản, cách truyền và bối cảnh riêng. Không gom mọi câu truyền miệng hoặc sách địa lý phổ thông thành một hệ thống thống nhất mang tên Tả Ao.",
+      "key_points": [
+        "Tách khỏi Bát Trạch và Huyền Không",
+        "Mỗi bản chứng có ID"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-002",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Xác minh văn bản gốc",
+      "content": "Trước khi diễn giải một câu được gán cho Tả Ao, phải xác định bản sách, người chép/in, niên đại, nơi lưu trữ, số tờ và đối chiếu dị bản. Nếu chưa có bản chứng, chỉ được ghi là truyền tụng/chưa xác minh.",
+      "key_points": [
+        "Không tự tạo câu cổ",
+        "Ghi rõ mức độ xác thực"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-003",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Thuật ngữ địa hình",
+      "content": "Các thuật ngữ như long, huyệt, sa, thủy và hướng cần được giải nghĩa trong đúng văn cảnh văn bản. Không dịch máy móc một thuật ngữ thành khái niệm địa chất hiện đại nếu hai phạm trù không tương đương.",
+      "key_points": [
+        "Giữ chữ Hán/Nôm gốc nếu có",
+        "Có chú giải ngữ cảnh"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-004",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Đọc địa hình và bản đồ",
+      "content": "Mọi mô tả thực địa cần phân biệt quan sát địa hình, bản đồ địa chính, thủy hệ, độ dốc và thuật ngữ truyền thống. Không dùng một ảnh vệ tinh làm bằng chứng duy nhất cho kết luận về long mạch hoặc huyệt vị.",
+      "key_points": [
+        "Lưu tọa độ và nguồn bản đồ",
+        "Phân biệt quan sát và diễn giải"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-005",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Dị bản và trường phái",
+      "content": "Một thuật ngữ có thể được giải thích khác nhau giữa bản sách và người truyền dạy. Cần lập bảng dị bản song song thay vì chọn một câu thuận tiện rồi xóa các cách đọc khác.",
+      "key_points": [
+        "Không hòa trộn dị bản",
+        "Ghi rõ người chú giải"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-006",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Không bịa truyền thừa",
+      "content": "Không gán lời dạy cho Tả Ao, vua chúa hoặc danh sư nếu không có chứng cứ văn bản. Nội dung hiện đại phải ghi là diễn giải của biên soạn viên, không giả làm nguyên văn cổ.",
+      "key_points": [
+        "Tách nguyên văn và lời bình",
+        "Không tạo nguồn giả"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-007",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Ranh giới pháp lý và an toàn",
+      "content": "Tư vấn địa hình không thay thế khảo sát địa chất, thủy văn, quy hoạch, quyền sử dụng đất hoặc kiểm định xây dựng. Không khuyên khách đào bới, di dời mồ mả hoặc thay đổi đất đai trái quy định.",
+      "key_points": [
+        "Ưu tiên pháp luật và an toàn",
+        "Không thay chuyên gia địa kỹ thuật"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TA-008",
+      "module_id": "TA_AO_DIA_LY",
+      "title": "Cổng mở khóa nội dung",
+      "content": "Module Tả Ao chưa được phép phát hành luận giải cho khách cho đến khi có tối thiểu một corpus bản chứng được kiểm kê, quy tắc phiên âm/hiệu đính và reviewer chuyên môn độc lập. Các khối hiện tại chỉ là yêu cầu nghiên cứu.",
+      "key_points": [
+        "Status hold",
+        "Không tạo kết quả tính toán giả"
+      ],
+      "internal_provenance": [
+        "SRC-TA-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
