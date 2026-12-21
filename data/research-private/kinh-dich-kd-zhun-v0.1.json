@@ -1,0 +1,138 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Truân 屯",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-ZHUN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯",
+      "classical_text": "屯：元亨利貞。勿用有攸往。利建侯。",
+      "content": "Quẻ Truân mô tả khó khăn ở buổi đầu khi các yếu tố mới bắt đầu giao hội. Quái từ vừa nêu khả năng hanh thông vừa khuyên không vội tiến xa; hình ảnh lập người đứng đầu gợi nhu cầu có tổ chức và người chịu trách nhiệm. Bản diễn giải dự án xem đây là giai đoạn dựng nền, phân vai và ổn định điều kiện trước khi mở rộng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHUN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯 — Sơ Cửu 初九",
+      "classical_text": "初九：磐桓，利居貞，利建侯。",
+      "content": "Hào đầu diễn tả sự chần chừ hoặc quanh quẩn trước khi hình thành hướng đi. Cách đọc thực hành là giữ nền tảng và thiết lập trách nhiệm rõ ràng thay vì lao vào mở rộng khi chưa có tổ chức. Không biến “lập hầu” thành lời khuyên xây dựng quyền lực độc đoán.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHUN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯 — Lục Nhị 六二",
+      "classical_text": "六二：屯如邅如，乘馬班如。匪寇婚媾，女子貞不字，十年乃字。",
+      "content": "Hào hai dùng hình ảnh đoàn ngựa dừng lại và một cuộc gặp bị hiểu nhầm là xâm phạm nhưng thực ra liên quan hôn phối. Đây là văn cảnh xã hội cổ, có yếu tố hôn nhân và vai trò giới lịch sử; không được dùng để dự đoán hôn nhân hoặc áp đặt lựa chọn kết đôi hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHUN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯 — Lục Tam 六三",
+      "classical_text": "六三：即鹿无虞，惟入于林中，君子幾不如舍，往吝。",
+      "content": "Hình ảnh đuổi theo hươu mà không có người dẫn đường cảnh báo việc tiến vào vùng chưa hiểu rõ. Cách đọc hiện đại nhấn mạnh việc thiếu thông tin và chuyên môn; đôi khi dừng lại tốt hơn tiếp tục vì đã lỡ đầu tư. Không diễn thành điềm xấu chắc chắn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHUN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯 — Lục Tứ 六四",
+      "classical_text": "六四：乘馬班如，求婚媾，往吉，无不利。",
+      "content": "Hào bốn tiếp tục hình ảnh đoàn ngựa nhưng nêu khả năng tiến tới khi đã tìm được mối liên kết phù hợp. Cách đọc của dự án đặt trọng tâm vào hợp tác có sự đồng thuận và đúng thời điểm. Không biến câu hôn phối thành dự báo cưới hỏi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHUN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯 — Cửu Ngũ 九五",
+      "classical_text": "九五：屯其膏，小貞吉，大貞凶。",
+      "content": "Hào năm nói đến việc nguồn lực hoặc ân trạch chưa thể phân bố rộng; việc nhỏ có thể thuận nhưng cố làm việc lớn có thể gặp bất lợi. Cách đọc hiện đại nhấn mạnh giới hạn nguồn lực và quy mô phù hợp. Không khuyên người hỏi bỏ cơ hội chỉ dựa trên quẻ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHUN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Truân 屯 — Thượng Lục 上六",
+      "classical_text": "上六：乘馬班如，泣血漣如。",
+      "content": "Hào cuối mô tả sự đình trệ kéo dài và nỗi đau lớn. Đây là hình tượng văn bản, không phải dự báo tai nạn, bệnh tật hay mất mát. Bản diễn giải dự án xem đây là lời nhắc nhận diện khi một tiến trình đã bế tắc và cần hỗ trợ thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-07",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
