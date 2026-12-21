@@ -36,7 +36,7 @@ for (const { name, data } of records) {
       if (!sourceIds.has(sourceId)) errors.push(`${name}/${block.block_id}: unknown source ID ${sourceId}`);
     }
     const searchable = [block.title, block.classical_text, block.content].filter(Boolean).join(" ");
-    if (/https?:\\/\\//i.test(searchable)) errors.push(`${name}/${block.block_id}: URL must not appear in content`);
+    if (searchable.includes("http://") || searchable.includes("https://")) errors.push(`${name}/${block.block_id}: URL must not appear in content`);
   }
   for (const block of data.blocks) {
     const special = block.special_line;
