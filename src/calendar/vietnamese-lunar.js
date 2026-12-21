@@ -1,6 +1,6 @@
 (function(root){
 "use strict";
-const VERSION="0.1.0";
+const VERSION="0.2.0",DAY_MS=86400000,JD_UNIX=2440587.5,BOUNDARY_UNCERTAINTY_MS=120000;
 const SYNODIC_MONTH=29.530588853;
 const BASE_JDN=2415021.076998695;
 const DEG=Math.PI/180;
@@ -19,7 +19,7 @@ function jdToDate(jd){
  const day=e-int((153*m+2)/5)+1,month=m+3-12*int(m/10),year=b*100+d-4800+int(m/10);
  return {day,month,year};
 }
-function newMoon(k){
+function approximateNewMoon(k){
  const t=k/1236.85,t2=t*t,t3=t2*t;
  const jd1=2415020.75933+SYNODIC_MONTH*k+0.0001178*t2-0.000000155*t3+0.00033*Math.sin((166.56+132.87*t-0.009173*t2)*DEG);
  const m=359.2242+29.10535608*k-0.0000333*t2-0.00000347*t3;
@@ -35,7 +35,29 @@ function newMoon(k){
  else deltaT=-0.000278+0.000265*t+0.000262*t2;
  return jd1+c1-deltaT;
 }
-function newMoonDay(k,timeZone){return int(newMoon(k)+0.5+timeZone/24);}
+function astronomyApi(){
+ if(root&&root.Astronomy&&typeof root.Astronomy.SearchMoonPhase==="function")return root.Astronomy;
+ if(typeof require==="function"){
+  try{require("../vendor/astronomy-engine.browser.min.js");}catch{}
+  if(typeof globalThis!=="undefined"&&globalThis.Astronomy&&typeof globalThis.Astronomy.SearchMoonPhase==="function")return globalThis.Astronomy;
+ }
+ throw new Error("Thiếu Astronomy Engine; không được dùng phép xấp xỉ để chốt ngày Sóc.");
+}
+function newMoon(k){
+ const approximateJd=approximateNewMoon(k),approximateMs=(approximateJd-JD_UNIX)*DAY_MS;
+ const event=astronomyApi().SearchMoonPhase(0,new Date(approximateMs-2*DAY_MS),4);
+ if(!event||!event.date)throw new Error("Không xác định được thời điểm Sóc bằng ephemeris.");
+ return event.date.getTime()/DAY_MS+JD_UNIX;
+}
+function newMoonEvent(k,timeZone){
+ validateTimeZone(timeZone);
+ const jd=newMoon(k),utcMs=(jd-JD_UNIX)*DAY_MS,localMs=utcMs+timeZone*3600000;
+ const millisOfLocalDay=((localMs%DAY_MS)+DAY_MS)%DAY_MS,distance=Math.min(millisOfLocalDay,DAY_MS-millisOfLocalDay);
+ const localDate=new Date(localMs),pad=n=>String(n).padStart(2,"0");
+ const localIso=localDate.getUTCFullYear()+"-"+pad(localDate.getUTCMonth()+1)+"-"+pad(localDate.getUTCDate())+"T"+pad(localDate.getUTCHours())+":"+pad(localDate.getUTCMinutes())+":"+pad(localDate.getUTCSeconds());
+ return {jdn:int(jd+0.5+timeZone/24),utc_ms:utcMs,utc_iso:new Date(utcMs).toISOString(),local_iso:localIso,time_zone:timeZone,distance_to_midnight_ms:distance,boundary_status:distance<=BOUNDARY_UNCERTAINTY_MS?"needs_high_precision_verification":"outside_uncertainty_window"};
+}
+function newMoonDay(k,timeZone){return newMoonEvent(k,timeZone).jdn;}
 function sunLongitudeSector(jdn,timeZone){
  const t=(jdn-2451545.5-timeZone/24)/36525,t2=t*t;
  const m=357.52910+35999.05030*t-0.0001559*t2-0.00000048*t*t2;
@@ -70,8 +92,9 @@ function convertSolar2Lunar(day,month,year,timeZone=7){
  validateTimeZone(timeZone);
  const dayNumber=validateGregorian(day,month,year);
  const k=int((dayNumber-BASE_JDN)/SYNODIC_MONTH);
- let monthStart=newMoonDay(k+1,timeZone);
- if(monthStart>dayNumber)monthStart=newMoonDay(k,timeZone);
+ let monthStartEvent=newMoonEvent(k+1,timeZone);
+ if(monthStartEvent.jdn>dayNumber)monthStartEvent=newMoonEvent(k,timeZone);
+ const monthStart=monthStartEvent.jdn;
  let a11=lunarMonth11(year,timeZone),b11=a11,lunarYear;
  if(a11>=monthStart){lunarYear=year;b11=a11;a11=lunarMonth11(year-1,timeZone);}
  else{lunarYear=year+1;b11=lunarMonth11(year+1,timeZone);}
@@ -84,7 +107,7 @@ function convertSolar2Lunar(day,month,year,timeZone=7){
  }
  if(lunarMonth>12)lunarMonth-=12;
  if(lunarMonth>=11&&diff<4)lunarYear-=1;
- return {day:lunarDay,month:lunarMonth,year:lunarYear,leap:lunarLeap,time_zone:timeZone,calendar:"Vietnamese astronomical lunisolar calendar",method_version:VERSION};
+ return {day:lunarDay,month:lunarMonth,year:lunarYear,leap:lunarLeap,time_zone:timeZone,calendar:"Vietnamese astronomical lunisolar calendar",method_version:VERSION,new_moon_utc_iso:monthStartEvent.utc_iso,new_moon_boundary_status:monthStartEvent.boundary_status};
 }
 function convertLunar2Solar(lunarDay,lunarMonth,lunarYear,leap=0,timeZone=7){
  validateTimeZone(timeZone);
@@ -99,12 +122,12 @@ function convertLunar2Solar(lunarDay,lunarMonth,lunarYear,leap=0,timeZone=7){
   if(leap&&lunarMonth!==leapMonth)throw new RangeError("Tháng nhuận không khớp năm âm lịch đã chọn.");
   if(leap||off>=leapOff)off++;
  }else if(leap)throw new RangeError("Năm âm lịch này không có tháng nhuận theo quy tắc đã chọn.");
- const monthStart=newMoonDay(k+off,timeZone),solar=jdToDate(monthStart+lunarDay-1);
+ const monthEvent=newMoonEvent(k+off,timeZone),monthStart=monthEvent.jdn,solar=jdToDate(monthStart+lunarDay-1);
  const roundTrip=convertSolar2Lunar(solar.day,solar.month,solar.year,timeZone);
  if(roundTrip.day!==lunarDay||roundTrip.month!==lunarMonth||roundTrip.year!==lunarYear||roundTrip.leap!==leap)throw new RangeError("Ngày âm không tồn tại trong tháng đã chọn.");
- return {...solar,time_zone:timeZone,calendar:"Vietnamese astronomical lunisolar calendar",method_version:VERSION};
+ return {...solar,time_zone:timeZone,calendar:"Vietnamese astronomical lunisolar calendar",method_version:VERSION,new_moon_utc_iso:monthEvent.utc_iso,new_moon_boundary_status:monthEvent.boundary_status};
 }
-const api={version:VERSION,jdFromDate,jdToDate,newMoon,newMoonDay,sunLongitudeSector,lunarMonth11,leapMonthOffset,convertSolar2Lunar,convertLunar2Solar};
+const api={version:VERSION,jdFromDate,jdToDate,newMoon,approximateNewMoon,newMoonEvent,newMoonDay,sunLongitudeSector,lunarMonth11,leapMonthOffset,convertSolar2Lunar,convertLunar2Solar};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 if(root)root.MinhTrietVietnameseLunar=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
