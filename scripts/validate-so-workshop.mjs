@@ -107,12 +107,21 @@ assert.equal(hanGate.canPrintHanSow({content:'Kính dâng',editor:'Reviewer Hán
 const hanSowLibrary = JSON.parse(await readFile(new URL('../data/content/minh-triet-new-han-so-v1.json', import.meta.url), 'utf8'));
 assert.equal(hanSowLibrary.records.length, 8, 'The first Minh Triết original Han-text sớ collection must contain eight complete compositions');
 assert.equal(hanSowLibrary.public_allowed, false, 'Unreviewed original Han-text sớ must not be published');
-assert.equal(new Set(hanSowLibrary.records.map(record => record.id)).size, hanSowLibrary.records.length, 'Every original Han-text sớ must have a unique stable ID');
+assert.equal(new Set(hanSowLibrary.records.map(record => record.record_id)).size, hanSowLibrary.records.length, 'Every original Han-text sớ must have a unique stable ID');
 for (const record of hanSowLibrary.records) {
   assert.equal(record.record_type, 'minh_triet_new_han_composition', 'New texts must never be mislabeled as historical witnesses');
-  assert.match(record.text_han, /[\u3400-\u9FFF]/u, 'Every sớ body must contain Han characters');
+
+  assert.equal(record.rights_status, 'project_original_pending_rights_review', 'Original authorship does not bypass rights and editorial review');
+  assert.deepEqual(record.witness_ids, [], 'New compositions must not invent historical witnesses');
+  assert.equal(record.version, '1.0.0');
+  assert.equal(record.printable, false);
+  assert.equal(record.public_allowed, false);
+  assert.equal(record.text_layers.approved_han_print_text.value, null, 'No unreviewed draft may be an approved print layer');
+  assert.equal(record.reviewers.founder_approval, false, 'AI must not approve its own output');
+
+  assert.match(record.draft_han_text, /[\u3400-\u9FFF]/u, 'Every sớ body must contain Han characters');
   assert.doesNotMatch(record.text_han, /[A-Za-zÀ-ỹ]/u, 'The sớ body must not contain Latin or Quốc ngữ characters');
-  assert.ok(record.internal_translation_vi && record.han_viet_reading_status === 'awaiting_han_nom_specialist', 'Internal translation and reading review must remain separate from the sớ body');
+  assert.ok(record.meaning_translation_vi && record.text_layers.han_viet_reading.status === 'awaiting_han_nom_specialist', 'Internal translation and reading review must remain separate from the sớ body');
   assert.equal(record.fields.length, record.field_map.length, 'Each form field must have one Han label and mapping');
   const placeholders = [...record.text_han.matchAll(/【([^】]+)】/gu)].map(match => match[1]).sort();
   const mapped = record.field_map.map(field => field.han_label).sort();
