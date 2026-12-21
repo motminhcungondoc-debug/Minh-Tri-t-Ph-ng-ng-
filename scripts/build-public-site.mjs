@@ -54,12 +54,12 @@ await writeFile(ritualPagePath, ritualPage, 'utf8');
 const appIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
 let appIndex = await readFile(appIndexPath, 'utf8');
 appIndex = makeIndexable(appIndex);
-const contactPattern = /<div class="contact-card">[\s\S]*?<\/section>/i;
-if (!contactPattern.test(appIndex)) throw new Error('Public safety check: contact block was not found; refusing to publish without a verified contact block.');
-if (!appIndex.includes('0988 559 9920') || !appIndex.includes('https://zalo.me/09885599920')) {
-  throw new Error('Public safety check: verified Zalo contact details are missing; refusing to publish an unverified contact link.');
+if (/zalo\.me|09885599920|0988\s*559\s*9920/i.test(appIndex)) {
+  throw new Error('Public safety check: an unverified Zalo destination or phone number remains in the main app. Use the first-party intake route until Founder verifies the official contact.');
 }
-// The project owner previously approved this exact public Zalo number and link. Preserve the source block.
+if (!appIndex.includes('./?space=dich-vu')) {
+  throw new Error('Public safety check: the first-party intake route is missing from the main app.');
+}
 await writeFile(appIndexPath, appIndex, 'utf8');
 
 const researchIndexPath = resolve(out, 'preview-site/index.html');
