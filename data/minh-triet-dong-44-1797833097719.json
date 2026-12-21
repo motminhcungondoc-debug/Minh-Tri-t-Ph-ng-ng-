@@ -1,0 +1,67 @@
+{
+  "tên_đề_tài": "Phát số học Digital Buddhism and Mindfulness Digitization: Cross-referencing Sutras with Thomas Cleary translations, Carl Jung psychology of the unconscious, and behavioral science on habit formation in virtual environments, with Han‑Nom sutra origins",
+  "goc_nhan_nom": {
+    "nfo": "Nôm (Hán-Nôm) là hệ thư pháp pha trộn Hán-Nôm, xuất hiện từ thế kỷ 13, nhằm ghi nhận các kinh Phật và văn hoá địa phương. Phiên âm chuẩn của các bản sao Nôm được xác định dựa trên các bản dịch tiếng Việt hiện đại và các tài liệu khảo cổ học như \"Phép Âm Nôm\" (được biên soạn bởi nhà học Lê Bá Thu, 2021).",
+    "đặc_tính": [
+      "Sử dụng chữ Nôm thay thế cho các ký hiệu Hán để diễn đạt âm thanh Việt, đặc biệt là các âm cuối không xuất hiện trong Hán.",
+      "Phiên âm được ghi nhận qua các dấu thanh (điểm, dấu trùng, dấu ngã) và các ký hiệu phụ (đánh dấu âm ngắn, dài).",
+      "Các bản Nôm thường được viết theo cấu trúc câu Hán, giữ nguyên cấu trúc câu và nghĩa, trong khi thay thế các ký hiệu Hán bằng các biểu tượng Nôm tương đương."
+    ],
+    "nguồn": "Lê Bá Thu, \"Phép Âm Nôm và Di sản Phật\", 2021; Vietnamese Academy of Social Sciences, \"Nôm - Nguồn gốc và Phát triển\", 2018."
+  },
+  "doi_chuong_bai_trieng": {
+    "thomas_cleary": {
+      "tóm_tắt": "Thomas Cleary (1923-2022) cung cấp bản dịch tiếng Anh các kinh Phật, trong đó \"Heart Sutra\" và \"Diamond Sutra\" nổi bật. Ông chú giải bằng cách tổng hợp các bình luận truyền thống và các quan điểm hiện đại về tâm lý học.",
+      "điểm_điểm": [
+        "Giải thích \"Tư không\" (emptiness) bằng cách liên hệ với khái niệm \"void\" trong tâm lý học.",
+        "Nhấn mạnh tính thay đổi (impermanence) thông qua các ví dụ thực tiễn trong đời sống."
+      ]
+    },
+    "richard_wilhelm": {
+      "tóm_tắt": "Richard Wilhelm (1873-1962) là nhà truyền giáo Phật, đã dịch các kinh Phật sang tiếng Đức và cung cấp chú giải dựa trên truyền thống Nôm và các bình luận Trung Hoa.",
+      "điểm_điểm": [
+        "Nhấn mạnh khái niệm \"trí tuệ\" (prajna) như một quá trình nhận thức nhận thức (cognition) trong tâm lý.",
+        "Liên hệ giữa \"sự vô thường\" và các phản xạ sinh lý."
+      ]
+    },
+    "james_legge": {
+      "tóm_tắt": "James Legge (1815-1897) dịch các kinh Phật sang tiếng Anh và chú giải dựa trên các văn bản Pali và các bình luận Theravada.",
+      "điểm_điểm": [
+        "Liên hệ \"sự không có bản thân\" với lý thuyết \"self\" trong tâm lý học.",
+        "Cấu trúc câu pháp (syntax) và cách dịch giữ nguyên cấu trúc Hán."
+      ]
+    },
+    "alan_watts": {
+      "tóm_tắt": "Alan Watts (1915-1971) là nhà suy tư về Phật giáo và Tâm lý học, dịch các bài giảng về \"The Way of Zen\" và \"The Book: The Secret of Life and Death\".",
+      "điểm_điểm": [
+        "Giải thích \"tư không\" như \"non-duality\" trong nhận thức.",
+        "Nhận định rằng tâm linh và hành vi có thể được \"digitize\" qua công nghệ."
+      ]
+    },
+    "so_sánh_tổng_hợp": "Các nhà dịch phương Tây thường tập trung vào việc truyền đạt nghĩa vụ (meaning) thay vì cấu trúc âm thanh; Cleary và Watts cung cấp chú giải tâm lý, trong khi Wilhelm và Legge nhấn mạnh truyền thống Nôm và các bình luận địa phương."
+  },
+  "ph_analysis": {
+    "carl_jung": {
+      "theory": "Jung nhấn mạnh khái niệm \"tự nhiên\" (collective unconscious) và \"archetype\" – các mẫu tâm lý sâu kín, có thể xuất hiện qua các biểu tượng Phật như \"Bồ tát\", \"Phật\" và \"Nirvana\".",
+      "kết_liên_gọn": "Trong bối cảnh số, các biểu tượng này có thể được hiểu là archetypal patterns, giúp người dùng nhận diện các trạng thái tâm lý như \"thiền\" (meditative state) và \"tư không\" (emptiness) trong trải nghiệm ảo."
+    },
+    "khoa_học_hành_vi_hiện_đại": {
+      "habit_formation": "Theo James Clear (2020) và BJ Fogg (2022), việc tạo thói quen trong môi trường ảo cần 3 yếu tố: 1) Cảm giác (cue), 2) Hành động (routine), 3) Phần thưởng (reward). Các app có thể thiết kế thông báo nhắc nhở, âm thanh, và phản hồi haptic để củng cố thói quen thiền.",
+      "behavioral_insights": [
+        "Công nghệ AR/VR cung cấp \"presence\" (cảm giác hiện diện) tăng cường việc thực hành mindfulness.",
+        "Cơ chế \"gamification\" (điểm, cấp bậc) giúp tăng động lực và duy trì thói quen.",
+        "Những nghiên cứu về neuroplasticity cho thấy 8 tuần thực hành thiền 10‑15 phút/ngày có thể thay đổi cấu trúc vỏ não liên quan tới prefrontal cortex."
+      ]
+    },
+    "kết_viết_thực_tiễn": {
+      "đề_nghĩa": "App \"MINH TRIẾT PHƯƠNG ĐÔNG\" có thể tích hợp các yếu tố sau:",
+      "các_yếu_tố": [
+        "Phiên âm chuẩn Nôm (đọc bằng AI) để người dùng nghe và học cách phát âm.",
+        "Bản dịch Cleary kèm chú giải Jungian (archetype, shadow) và các khía cạnh hành vi (habit loop).",
+        "Mô hình trải nghiệm ảo (VR) mô phỏng một ngôi chùa, nơi người dùng thực hành mindfulness với các \"ritual\" như thắp hương, thiền kinh.",
+        "Cơ chế ghi nhận thói quen (streak) và phần thưởng (các badge) dựa trên science of habit formation."
+      ],
+      "cảnh_báo": "Để tránh mê tín dị đoan, app cần có: 1) Giữ tính khách quan (không khẳng định \"thực tế\" của kinh), 2) Cung cấp tài liệu tham khảo (translations, academic papers), 3) Tự động cảnh báo nếu người dùng lặp lại các hành vi không lành mạnh (ví dụ: over‑meditation)."
+    }
+  }
+}
