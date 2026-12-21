@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tỉnh 井",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JING-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井",
+      "classical_text": "井：改邑不改井。无喪无得。往來井井。汔至亦未繘井，羸其瓶，凶。",
+      "content": "Quẻ Tỉnh dùng hình ảnh giếng nước như nguồn lực chung của cộng đồng. Làng có thể thay đổi nhưng giếng vẫn cần được giữ gìn; nước chỉ có ích khi được kéo lên và phân phối. Bản diễn giải dự án nhấn mạnh hạ tầng bền vững, tiếp cận công bằng và hoàn thành công việc đến cùng; không dùng làm hướng dẫn khai thác nước thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JING-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井 — Sơ Lục 初六",
+      "classical_text": "初六：井泥不食。舊井无禽。",
+      "content": "Hào đầu mô tả giếng bùn không thể uống và giếng cũ không còn sinh vật đến. Cách đọc hiện đại nhấn mạnh nguồn lực bị bỏ quên sẽ mất giá trị; cần làm sạch và bảo dưỡng, không chỉ giữ tên gọi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JING-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井 — Cửu Nhị 九二",
+      "classical_text": "九二：井谷射鮒。甕敝漏。",
+      "content": "Hào hai nói đến nước giếng bị dùng sai cách và vò bị nứt rò. Cách đọc dự án nhấn mạnh công cụ hỏng hoặc quy trình sai có thể làm thất thoát nguồn lực; không phải hướng dẫn đánh bắt cá.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JING-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井 — Cửu Tam 九三",
+      "classical_text": "九三：井渫不食。為我心惻。可用汲。王明，並受其福。",
+      "content": "Hào ba mô tả giếng đã được làm sạch nhưng chưa ai dùng, khiến người quan tâm đau lòng. Cách đọc hiện đại nhấn mạnh năng lực tốt cần được nhận ra và sử dụng vì lợi ích chung; không phải lời tiên đoán được vua trọng dụng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JING-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井 — Lục Tứ 六四",
+      "classical_text": "六四：井甃，无咎。",
+      "content": "Hào bốn nói đến việc xây/gia cố thành giếng. Cách đọc dự án nhấn mạnh đầu tư vào bảo trì nền tảng, dù trong lúc sửa chữa nguồn lực tạm thời chưa dùng được.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JING-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井 — Cửu Ngũ 九五",
+      "classical_text": "九五：井冽，寒泉食。",
+      "content": "Hào năm mô tả nước giếng trong và mát có thể uống. Cách đọc hiện đại nhấn mạnh chất lượng thật của nguồn lực và sự cần thiết đưa nó đến người cần; không suy ra tính chất an toàn của nguồn nước thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JING-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỉnh 井 — Thượng Lục 上六",
+      "classical_text": "上六：井收勿幕，有孚元吉。",
+      "content": "Hào cuối nói đến giếng được dùng mà không bị che đậy, đáng tin cậy và có ích cho mọi người. Cách đọc dự án nhấn mạnh nguồn lực chung cần minh bạch và tiếp cận công bằng; không khuyến khích mở giếng thật khi chưa kiểm định an toàn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-55"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
