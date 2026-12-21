@@ -54,7 +54,7 @@ const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'),
 assert.equal(alias, home, 'The legacy route must match the root app shell exactly.');
 for (const id of ['001','002','003']) {
   const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
-  assert.match(page, /Dữ liệu:?\\s*hoàn toàn giả lập/u);
+  assert.match(page, /Dữ liệu:?.*hoàn toàn giả lập/u);
   assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
   assert.match(page, /199\.000đ/u);
   assert.match(page, /canonical/u);
