@@ -1,5 +1,6 @@
 name: Build public Minh Triet site
 # Pull requests assemble and validate the allowlisted public output; only release-branch pushes publish via the connected host.
+# The Han-Nom sớ validator enforces script-only text, rights, specialist review and Founder approval gates.
 permissions:
   contents: read
 concurrency:
