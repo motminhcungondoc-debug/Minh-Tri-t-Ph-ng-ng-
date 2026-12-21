@@ -49,6 +49,7 @@ on:
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
       - 'scripts/validate-so-workshop.mjs'
+      - 'scripts/validate-han-nom-soworkshop.mjs'
       - '.github/workflows/public-site-build.yml'
   workflow_dispatch:
 jobs:
