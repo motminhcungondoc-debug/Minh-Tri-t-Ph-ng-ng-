@@ -232,6 +232,56 @@
       "url": "https://www.mdpi.com/2409-9287/10/3/61",
       "use": "A modern scholarly interpretation of conditionality; not a universal consensus",
       "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-PH-01",
+      "module": "Phật học",
+      "title": "DN 22 Mahāsatipaṭṭhāna Sutta",
+      "creator": "Dīgha Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/dn22/en/bodhi",
+      "use": "Four establishments of mindfulness; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-02",
+      "module": "Phật học",
+      "title": "SN 45.8 Magga-vibhaṅga Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn45.8/en/bodhi",
+      "use": "Eight factors of the noble path; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-03",
+      "module": "Phật học",
+      "title": "SN 46.1 Himavanta Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn46.1/en/bodhi",
+      "use": "Seven awakening factors; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-04",
+      "module": "Phật học",
+      "title": "SN 51.1 Pubba Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn51.1/en/bodhi",
+      "use": "Four bases of spiritual power; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-05",
+      "module": "Phật học",
+      "title": "SN 48.9 Vibhaṅga Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn48.9/en/bodhi",
+      "use": "Five faculties; compare with five powers",
+      "status": "primary_text_translation_rights_restricted"
     }
   ]
 }
