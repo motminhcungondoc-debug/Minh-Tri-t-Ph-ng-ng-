@@ -59,10 +59,8 @@ document.querySelectorAll("[data-guide]").forEach(button=>button.addEventListene
 }));
 const params=new URLSearchParams(location.search);
 const initialModule=params.get("module"),initialTask=params.get("task");
-if(initialModule&&initialTask&&document.querySelector('[data-module="'+initialModule+'"][data-task="'+initialTask+'"]')){
- const selected=document.querySelector('[data-module="'+initialModule+'"][data-task="'+initialTask+'"]');
- setMode(initialModule,initialTask,selected.textContent.trim());
-}
+const initialButton=Array.from(document.querySelectorAll("[data-module]")).find(button=>button.dataset.module===initialModule&&button.dataset.task===initialTask);
+if(initialButton){setMode(initialModule,initialTask,initialButton.textContent.trim());}
 if(endpoint){$("#question").disabled=false;$("#sendButton").disabled=false;setStatus("Đã cấu hình địa chỉ máy chủ AI. Mỗi phản hồi vẫn cần kiểm tra.");}
 else{setStatus("AI chưa được kích hoạt. Giao diện không giả lập câu trả lời; cần cấu hình API an toàn trước khi sử dụng.");}
 </script>
