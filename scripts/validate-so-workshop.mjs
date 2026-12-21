@@ -94,10 +94,13 @@ assert.match(html, /Đàn Mông Sơn · Sớ Mông Sơn · Khoa nghi liên quan/
 for (const id of ['RIT-CAO-LINH-TPTHN-001','RIT-TPTHN-001','RIT-CUNG-NGO-BAC-001','RIT-UY-NGHI-TIEN-MON-001','RIT-DAN-MONG-SON-001','RIT-SO-MONG-SON-001','RIT-CAO-LINH-KHOA-CUNG-052']) {
   assert.ok(ritualCatalogue.collections.some(item => item.id === id), 'Research catalogue must include ' + id);
 }
-assert.match(html, /Video Chùa Cao Linh · Trung Phong Thời 1/, 'Cao Linh primary video reference must be discoverable');
+assert.match(html, /Trung Phong Tam Thời Hệ Niệm/, 'Trung Phong content must remain discoverable without exposing source links');
 assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cung Ngo research must be separately discoverable');
-assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
+assert.doesNotMatch(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified private lead must not be exposed in the public app');
 
-assert.match(html, /Khoa Cúng Phương Tiện có 52 cuốn/, 'Cao Linh 52-book Khoa Cung collection must be discoverable');
-assert.ok(html.includes('https://apps.apple.com/us/app/nh'), 'Cao Linh collection must link to its App Store source');
-assert.ok(html.includes('https://lib.nomfoundation.org/collection/2/volume/1328/page/1'), 'Primary digitized book page viewer must be linked');
+assert.match(html, /Khoa Cúng Phương Tiện/, 'Khoa Cúng Phương Tiện topic must remain discoverable');
+const internalEvidence = ritualCatalogue.collections.flatMap(item => item.evidence || []).join('\n');
+assert.ok(internalEvidence.includes('https://apps.apple.com/us/app/nh'), 'Cao Linh App Store provenance must remain in the internal catalogue');
+assert.ok(internalEvidence.includes('https://lib.nomfoundation.org/collection/2/volume/1328/'), 'Nom Foundation provenance must remain in the internal catalogue');
+assert.doesNotMatch(html, /href=["']https?:\/\//i, 'Public Sớ/Khoa nghi page must not expose external source links');
+assert.doesNotMatch(html, /apps\.apple\.com|lib\.nomfoundation\.org|phatgiao\.org\.vn|source-register\.json|ritual-evidence-register\.json|ritual-sources\.html/i, 'Public Sớ/Khoa nghi page must not expose source URLs or internal source registers');
