@@ -74,7 +74,7 @@ try {
 
     await page.goto(base+'/xuong-so/',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Biên tập lòng sớ Hán văn/u);
-    await page.locator('#hanText').fill('謹疏\n伏願明理行善。');
+    await page.locator('#hanText').fill('謹疏\n伏願明理行善，家門和順，長幼康寧。');
     await page.locator('#generate').click();
     assert.match(await page.locator('#doc').innerText(),/謹疏/u);
     assert.equal(await page.locator('#copy').isEnabled(),true);
