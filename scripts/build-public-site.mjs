@@ -9,11 +9,6 @@ const copyFile = async (source, target) => {
   const sourcePath = resolve(root, source);
   const targetPath = resolve(out, target);
   await mkdir(dirname(targetPath), { recursive: true });
-  if (source.startsWith('public-site/') && source.endsWith('.html')) {
-    const html = (await readFile(sourcePath, 'utf8')).replaceAll('09885599920', '0988559920');
-    await writeFile(targetPath, html, 'utf8');
-    return;
-  }
   await cp(sourcePath, targetPath, { force: true });
 };
 
