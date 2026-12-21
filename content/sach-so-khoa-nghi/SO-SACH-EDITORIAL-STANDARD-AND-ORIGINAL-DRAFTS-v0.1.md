@@ -1,100 +1,63 @@
-# XƯỞNG SỚ SÁCH MINH TRIẾT — QUY CHUẨN BIÊN TẬP VÀ BẢN THẢO MẪU v0.1
-Ngày: 21/12/2026
-Trạng thái: Bản thảo nội bộ; chưa phải cổ bản, chưa phải nghi thức phổ quát, chưa được Founder duyệt xuất bản.
+# XƯỞNG SỚ HÁN VĂN MINH TRIẾT — QUY CHUẨN BIÊN SOẠN VÀ HIỆU ĐÍNH v0.2
 
-## I. Nguyên tắc biên tập
-1. Mỗi văn bản phải ghi đúng loại: nguyên bản có chứng bản / bản phiên chép / bản hiệu đính / bản dịch / bản phục dựng / bản soạn mới.
-2. Không tự đặt niên đại, tác giả, tự viện, pháp phái, địa phương hoặc xuất xứ.
-3. Không ghép các đoạn thuộc nhiều truyền thống thành một văn bản rồi gọi là cổ truyền thống thống nhất.
-4. Bản Hán Nôm phải có ảnh/bản nền hợp pháp, phiên tự, âm đọc, dấu câu biên tập, dịch nghĩa và người hiệu đính. Chỗ không đọc được phải đánh dấu [khuyết] hoặc [chưa định chữ], không đoán.
-5. Mỗi mẫu phải có phiên bản Quốc ngữ dễ hiểu; phần Hán văn chỉ được thêm sau khi có người đọc Hán văn Phật giáo kiểm tra.
-6. Không hứa hẹn nghi lễ chắc chắn đem lại tài lộc, chữa bệnh, đổi vận hoặc giải quyết tranh chấp.
-7. Tôn trọng nghi thức và hướng dẫn của vị chủ lễ/tự viện mà gia chủ lựa chọn; đây là tài liệu hỗ trợ biên tập, không thay thế truyền thừa hay sự hướng dẫn tại chỗ.
+Ngày cập nhật: 21/12/2026  
+Trạng thái: Quy chuẩn nội bộ; chưa phải văn bản nghi lễ đã được thẩm định hoặc phê duyệt phát hành.
 
-## II. Cấu trúc chuẩn của một bài sớ
-- Mã văn bản, tên gọi, phiên bản, trạng thái quyền.
-- Mục đích và trường hợp sử dụng.
-- Truyền thống/pháp phái/địa phương áp dụng (nếu đã xác minh).
-- Thành phần thông tin gia chủ: chỉ thu thập tối thiểu, có sự đồng ý.
-- Phần kính lễ/xưng niệm (chỉ dùng khi được truyền thống xác nhận).
-- Phần trình bạch: lý do, sự việc, nguyện vọng.
-- Phần hồi hướng/phát nguyện: ngôn ngữ khiêm cung, không cam kết kết quả.
-- Phần ngày tháng, người chủ lễ, nơi hành lễ.
-- Hướng dẫn đọc/điền, trường bắt buộc và trường tùy chọn.
-- Bản kiểm tra: chính tả, thuật ngữ, quyền, reviewer.
+## 1. Quyết định ngôn ngữ bắt buộc
 
-## III. Bản thảo mẫu A — Sớ cầu an (Quốc ngữ, soạn mới)
-**Mã:** SO-CAU-AN-QN-001  
-**Phân loại:** Văn bản soạn mới theo lối trình bạch trang nghiêm; không phải cổ bản.
+- **Cấm tuyệt đối dùng Quốc ngữ làm nội dung sớ.** Không tạo mẫu sớ Quốc ngữ, không nạp sớ Quốc ngữ, không in hoặc xuất PDF sớ Quốc ngữ.
+- Giao diện quản trị có thể dùng tiếng Việt để hướng dẫn người biên tập; phần văn bản sớ được in phải là Hán văn/Hán Nôm đã được biên soạn hoặc hiệu đính.
+- Bản dịch nghĩa tiếng Việt, ghi chú, metadata và hướng dẫn chỉ là lớp nghiên cứu nội bộ; không được ghép vào lòng sớ hay bản in.
+- Không dịch máy một văn bản Quốc ngữ cũ sang Hán văn rồi gọi đó là sớ cổ hoặc bản truyền thống.
+- Tác phẩm mới phải ghi nội bộ là Minh Triết tân biên; tuyệt đối không gán niên đại, tác giả cổ, tự viện, pháp phái hoặc truyền thừa không có chứng cứ.
 
-Kính lễ Tam Bảo.
+## 2. Ba loại văn bản không được nhập nhằng
 
-Hôm nay, ngày [ngày] tháng [tháng] năm [năm], tại [địa điểm], chúng con là [họ tên người đại diện], cùng gia đình thành tâm sắm sửa hương hoa, phẩm vật thanh tịnh, đối trước Tam Bảo và chư vị hiện tiền, kính dâng lời trình bạch.
+1. **Minh Triết tân biên:** văn bản mới do dự án biên soạn bằng Hán văn/Hán Nôm; phải có tuyên bố tác phẩm mới, mục đích, thể thức, trường dữ liệu và thẩm định ngôn ngữ/nghi lễ.
+2. **Sớ cổ và văn thư Hán Nôm:** phiên chép từ đúng bản chứng; bảo toàn nguyên dạng, dị thể, khuyết trang, lỗi khắc và dấu hiệu vật chất. Không được lấy tên đầu mục làm bằng chứng có toàn văn.
+3. **Văn bản thuộc khoa nghi:** chỉ biên tập theo đúng bản nghi và truyền thống xác định; không tách một đoạn rời rồi gắn nhãn Mông Sơn, Thủy Lục, Du Già hoặc Trung Phong Tam Thời.
 
-Gia đình chúng con hiện cư trú tại [địa chỉ ở mức cần thiết]. Nay vì mong cầu thân tâm an ổn, gia đạo hòa thuận, biết nương điều thiện, tránh điều dữ, chúng con thành kính thiết lễ [tên nghi lễ theo hướng dẫn của vị chủ lễ].
+## 3. Cấu trúc hồ sơ bắt buộc
 
-Cúi xin chứng minh cho lòng thành và lời phát nguyện của chúng con. Nguyện cho mỗi thành viên biết giữ gìn thân khẩu ý, chăm sóc sức khỏe đúng cách, cư xử hòa ái, làm việc chân chính, biết giúp đỡ người khó khăn và cùng nhau tháo gỡ những điều bất an bằng phương cách thiện lành, hợp tình hợp lý.
+- document_id, title_han, title_catalogue, genre, tradition, lineage_scope, region_scope.
+- authorship_type: minh_triet_new_composition | historical_witness_transcription | critical_edition | ritual_text.
+- witness_ids, edition, date_assertion, repository, shelfmark, volume, folio, column, line.
+- diplomatic_transcription, normalized_text, han_viet_reading, mandarin_pinyin, nom_reading.
+- literal_translation, meaning_translation, commentary, variant_readings.
+- rights_image, rights_ocr, rights_transcription, rights_translation, rights_derivative, rights_commercial.
+- language_reviewer, ritual_reviewer, review_status, founder_status, version, checksum, change_log.
 
-Nếu trong lời nói, việc làm có điều thiếu sót, chúng con xin nhận lỗi và nguyện sửa đổi. Nguyện đem công đức lành (nếu nghi lễ và truyền thống áp dụng có phần hồi hướng) hướng về mọi người, mọi loài, cùng được an ổn và lợi ích.
+Mỗi lớp là một trường riêng; không dùng một trường văn bản để chứa lẫn nguyên văn, phiên âm, dịch nghĩa và chú giải.
 
-Lời trình bạch có điều gì chưa được đầy đủ, cúi xin lượng thứ. Chúng con xin thành kính đảnh lễ.
+## 4. Quy trình học thuật
 
-[Người đại diện] — [Người chủ lễ] — [Ngày lập sớ]
+1. Định danh đúng bản chứng/ấn bản và quyền tiếp cận.
+2. Lưu ảnh gốc bất biến, checksum, cấu trúc tờ/trang/cột; không ghi đè.
+3. Phiên chép ngoại giao: giữ nguyên chữ, dị thể, lỗi, xuống dòng và chỗ khuyết.
+4. Lập bản đọc chuẩn; mọi hiệu đính phải có apparatus và lý do.
+5. Phiên âm Hán-Việt theo âm đọc đã xác định; Pinyin Quan thoại là trường độc lập, chỉ áp dụng khi phù hợp.
+6. Chữ Nôm phải có cách đọc riêng; không áp dụng máy móc âm Hán-Việt/Pinyin.
+7. Dịch sát, dịch nghĩa và chú giải tách lớp; ghi rõ phần diễn giải của biên tập viên.
+8. Đối chiếu dị bản từng chữ/từng câu; không âm thầm hợp nhất.
+9. Hai vòng phản biện độc lập: người đọc Hán văn/Hán Nôm và người am hiểu đúng truyền thống nghi lễ.
+10. Founder duyệt phiên bản, quyền và phạm vi công bố.
 
-**Ghi chú biên tập:** Không đưa thông tin bệnh án, số định danh, số điện thoại hoặc dữ liệu người thân không liên quan vào bản sớ. Không ghi lời hứa chữa khỏi bệnh hay bảo đảm tai nạn không xảy ra.
+## 5. Chuẩn riêng cho Minh Triết tân biên
 
-## IV. Bản thảo mẫu B — Sớ cầu siêu/tưởng niệm (Quốc ngữ, soạn mới)
-**Mã:** SO-TUONG-NIEM-QN-001  
-**Phân loại:** Văn bản tưởng niệm soạn mới; nội dung nghi lễ cần vị chủ lễ xác nhận.
+- Chọn thể văn theo công năng và truyền thống được xác định; không mặc định mọi văn bản đều dùng cùng một khuôn.
+- Lập bảng thuật ngữ và danh xưng được phép dùng; mọi danh hiệu, thần vị, Phật hiệu, địa danh, niên hiệu, Can Chi phải có căn cứ.
+- Xác định phần mở, trình sự, thỉnh/khẩn, phát nguyện/hồi hướng và kết văn chỉ khi thể thức đó phù hợp; không ghép công thức giữa các tông phái.
+- Văn phong trang nghiêm, cô đọng, có nhạc tính và nhất quán; tránh lời hứa chắc chắn về tài lộc, sức khỏe, số phận hoặc kết quả siêu hình.
+- Bản đầu tiên là bản thảo học thuật Hán văn, chưa được dùng trong hành lễ cho đến khi đủ reviewer và Founder approval.
 
-Kính lễ Tam Bảo.
+## 6. Trường dữ liệu và in ấn
 
-Hôm nay, ngày [ngày] tháng [tháng] năm [năm], tại [địa điểm], gia đình chúng con là [họ tên người đại diện], thành kính tưởng niệm [họ tên người quá cố hoặc cách xưng gọi gia đình lựa chọn], pháp danh [nếu có và được gia đình xác nhận], hưởng thọ [nếu gia đình muốn ghi].
+- Tách dữ liệu người lập sớ khỏi nội dung văn bản; chỉ thu thập thông tin thật sự cần thiết.
+- Bộ render chỉ nhận approved_han_text; không nhận bản dịch nghĩa hay ghi chú.
+- Hỗ trợ A3/A4/A5, căn lề, font CJK/Hán Nôm, dàn dòng dọc/ngang theo từng thể thức đã duyệt, ngắt trang, xem trước và kiểm tra font.
+- Nếu thiếu chữ Hán/Nôm, còn ký tự Latin/Quốc ngữ, thiếu reviewer hoặc chưa được duyệt: BLOCK xuất bản/in chính thức.
+- Bản đọc điện thoại có thể hiển thị từng lớp; lớp dịch nghĩa phải ghi rõ là chú giải nội bộ và không được nhập vào bản in.
 
-Trước sự vô thường của đời sống, chúng con tưởng nhớ ân nghĩa, tình thân và những điều tốt đẹp mà người đã khuất để lại. Gia đình nguyện sống chân thành, hòa thuận, chăm lo người còn sống, giữ gìn những điều thiện lành và làm các việc có ích.
+## 7. Cổng nghiệm thu
 
-Nếu nghi lễ tại nơi hành trì có phần cầu nguyện/hồi hướng, xin vị chủ lễ hướng dẫn cách diễn đạt và thực hiện phù hợp truyền thống. Gia đình không tự khẳng định trạng thái tái sinh hay cảnh giới của người đã mất.
-
-Chúng con thành kính dâng lời tưởng niệm, nguyện lấy việc thiện và tình thương làm phương tiện tiếp nối những giá trị tốt đẹp.
-
-[Người đại diện] — [Người chủ lễ] — [Ngày lập sớ]
-
-**Ghi chú:** Không dùng ngôn ngữ đe dọa gia đình rằng người mất sẽ chịu khổ nếu không mua lễ, không nộp tiền hoặc không làm theo một gói dịch vụ.
-
-## V. Bản thảo mẫu C — Sớ tạ ơn/tạ lễ (Quốc ngữ, soạn mới)
-**Mã:** SO-TA-ON-QN-001  
-**Phân loại:** Văn bản trình bạch soạn mới; tên đối tượng được kính lễ phải theo truyền thống cụ thể.
-
-Hôm nay, ngày [ngày] tháng [tháng] năm [năm], tại [địa điểm], chúng con là [họ tên người đại diện], thành kính dâng lời tạ ơn và trình bạch.
-
-Trong thời gian qua, gia đình đã nhận được sự giúp đỡ, nâng đỡ và những điều kiện thuận lợi từ nhiều người, nhiều nhân duyên. Chúng con xin ghi nhận, tri ân và nguyện sống có trách nhiệm, biết báo đáp bằng việc làm thiết thực.
-
-Nay gia đình thành tâm thực hiện [tên nghi lễ đã được vị chủ lễ xác nhận]. Kính mong buổi lễ được tiến hành trang nghiêm, tiết kiệm, không phô trương, không gây tổn hại đến người khác và môi trường.
-
-Chúng con xin phát nguyện tiếp tục làm việc chân chính, giữ lời hứa, sửa điều chưa tốt và chia sẻ điều kiện mình có thể chia sẻ.
-
-[Người đại diện] — [Người chủ lễ] — [Ngày lập sớ]
-
-## VI. Bản thảo mẫu D — Sớ cầu nguyện cho việc học và công việc (Quốc ngữ, soạn mới)
-**Mã:** SO-HOC-NGHIEP-QN-001  
-**Phân loại:** Văn bản phát nguyện soạn mới; không phải lời bảo đảm thành công.
-
-Hôm nay, ngày [ngày] tháng [tháng] năm [năm], tại [địa điểm], con là [họ tên], thành kính trình bạch về việc học tập/công việc hiện tại: [mô tả ngắn gọn, không đưa bí mật cá nhân].
-
-Con nguyện học tập chuyên cần, làm việc trung thực, tôn trọng pháp luật, biết lắng nghe góp ý, rèn luyện năng lực và chịu trách nhiệm về lựa chọn của mình. Kính mong được nhắc nhở để giữ tâm sáng, trí bền, không vì mong cầu thành đạt mà làm điều tổn hại người khác.
-
-Con hiểu rằng kết quả còn tùy thuộc nỗ lực, hoàn cảnh và nhiều điều kiện thực tế; không lấy lời cầu nguyện thay cho học tập, lao động, tư vấn chuyên môn hoặc hành động cần thiết.
-
-[Người trình bạch] — [Ngày lập sớ]
-
-## VII. Bộ trường dữ liệu cho phần mềm viết sớ
-- document_id, title, version, text_type, tradition_scope, language, script, rights_status.
-- required_fields, optional_fields, validation_rules.
-- privacy_classification, consent_text, retention_rule.
-- reviewer_required, reviewer_status, approval_status.
-- render_profiles: A4 / A3 / bản đọc trên điện thoại.
-- Không mặc định lưu vĩnh viễn họ tên, ngày sinh, địa chỉ hoặc dữ liệu gia đình.
-- Cho phép xem trước, sửa, xóa dữ liệu đầu vào trước khi xuất; không tự gửi cho bên thứ ba.
-
-## VIII. Cổng nghiệm thu
-BLOCK nếu: gán nhầm cổ bản; không rõ quyền; chữ Hán/Nôm chưa được kiểm tra; trộn pháp phái; có lời hứa chắc chắn; thu thập dữ liệu quá mức; lỗi mẫu điền; hoặc thiếu reviewer khi nội dung yêu cầu chuyên môn.
+Không được đánh dấu hoàn thành nếu chỉ có tên mục lục, dàn ý, văn bản mẫu, bản OCR chưa kiểm tra hoặc bản dịch chưa phản biện. Mỗi đầu sớ phải có bản văn hoàn chỉnh, trường điền, quy tắc kiểm tra, kiểm thử in, quyền rõ ràng, người hiệu đính và trạng thái Founder.
