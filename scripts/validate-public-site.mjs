@@ -54,7 +54,7 @@ for (const file of files) {
 const assistant = await readFile(resolve(root, 'tro-ly/index.html'), 'utf8');
 assert.match(assistant, /meta name="mt-ai-endpoint"/u, 'AI assistant endpoint must be configurable without embedding credentials');
 assert.match(assistant, /AI chưa được kích hoạt/u, 'The public assistant must not pretend to be live before configuration');
-assert.doesNotMatch(assistant, /zalo\\.me|0988559920|answers=\\[|function reply\\(/iu, 'No unverified contact or scripted fake AI replies may be published');
+assert.doesNotMatch(assistant, /zalo\.me|0988559920|answers=\[|function reply\(/iu, 'No unverified contact or scripted fake AI replies may be published');
 assert.match(assistant, /draft_new_han_text/u, 'Assistant must support the Han-text mode');
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
