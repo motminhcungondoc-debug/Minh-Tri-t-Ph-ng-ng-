@@ -62,7 +62,7 @@ Hiện có **500/500 khối nháp** theo cấu trúc đã định: 64 tổng qua
 
 ## 3. Snapshot nội dung đã kiểm chứng
 
-- Phật Số Học: 69 JSON records có ID duy nhất trên nhánh tích hợp; tất cả còn internal draft/needs independent review. **Số được chuyên gia duyệt: 0.**
+- Phật Số Học: PR #96 hiện chứa 32 khối nháp. Có thêm 49 khối cũ trên nhánh riêng `work/psh-project-director-plan-2026-12-21`; tổng 81 khối nếu cộng chéo nhánh, nhưng 49 khối đó chưa được tích hợp vào PR #96. Hai file catalog/matrix không được tính là khối nội dung. **Số được chuyên gia duyệt: 0.**
 - Sớ: 8 bản mẫu nguyên tác đã soạn; không đồng nghĩa 8 bản sớ cổ đã phiên chép hoặc có quyền.
 - Khoa nghi: 5 khung nghi thức đã soạn; không đồng nghĩa 5 bộ khoa nghi cổ đã phiên chép.
 - Thư mục Sớ: 181 bản ghi tiêu đề là catalogue, không phải 181 nội dung hoàn chỉnh.
@@ -72,9 +72,9 @@ Hiện có **500/500 khối nháp** theo cấu trúc đã định: 64 tổng qua
 - Engine lịch âm/tiết khí vừa xây là nền tảng tính toán, không phải 500 khối nội dung và không phải luận giải production.
 - Batch nội bộ mới: **128 khối nháp**, 8 khối/module cho 16 module độc lập (Tử Vi, Bát Tự, Bát Trạch, Huyền Không, Tả Ao, vân tay, chỉ tay, nhân tướng, Pythagoras, Chaldean, Kinh Dịch, Quẻ Quan Âm, Khoa nghi, Sớ, Hán Việt, Hán Nôm). 128/128 ID duy nhất, 100% internal-only, không có URL trong thân nội dung; mọi source ID đều có trong source register.
 - Duyên Khởi Số Học: 16 khối nội dung về 12 chi và ranh giới diễn giải; 37 Phẩm Trợ Đạo: 44 khối theo profile Pāli/Theravāda. Cả hai là module độc lập, internal-only.
-- Phật Số Học: 32 khối mới về S/R/D/M/Y, Lạc Thư và 12 trục phản tư. Tổng **101 khối nháp** (69 cũ + 32 mới); 69 khối cũ còn 47 ghi chú provenance dạng văn bản tự do, chưa chuẩn hóa thành source ID — đã lập audit riêng, chưa coi là nguồn đã xác minh.
+- Phật Số Học: 32 khối mới trên nhánh PR #96 về S/R/D/M/Y, Lạc Thư và 12 trục phản tư. Nhánh riêng có 49 khối cũ (10 + 22 + 17); tổng chéo nhánh là **81 khối nháp**, không phải 101. Trong 49 khối cũ có 47 ghi chú provenance dạng văn bản tự do, chưa chuẩn hóa thành source ID; đã lập audit riêng, chưa coi là nguồn đã xác minh.
 - Kinh Dịch: **500 khối nháp** (52 phương pháp + 64 tổng quan quẻ + 384 hào), tương ứng 64/64 quẻ và 384/384 hào.
-- Tổng batch hiện kiểm kê: **781 khối nội bộ** (101 Phật Số Học + 120 khối cho 15 module còn lại trong batch 16 module + 16 Duyên Khởi + 44 Phẩm Trợ Đạo + 500 khối Kinh Dịch). Đây là số khối nháp có ID, không phải số đã duyệt. **Số được chuyên gia duyệt: 0; số production-ready: 0.**
+- Tổng trên nhánh PR #96: **712 khối nội bộ** (32 Phật Số Học + 120 khối cho 15 module còn lại trong batch 16 module + 16 Duyên Khởi + 44 Phẩm Trợ Đạo + 500 Kinh Dịch). Có thêm 49 khối Phật Số Học ở nhánh riêng; cộng chéo nhánh là **761 khối**, nhưng chưa nằm trong một nhánh tích hợp duy nhất. Đây đều là bản nháp có ID, không phải số đã duyệt. **Số được chuyên gia duyệt: 0; số production-ready: 0.**
 
 ## 4. Schema bắt buộc cho mỗi khối
 
