@@ -722,6 +722,46 @@
       "url": "https://bookofchanges.academy/hexagrams/36",
       "use": "Cross-check Ming Yi judgment and six lines; inspect original Chinese only",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-44",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jia Ren hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/37-jiaren",
+      "use": "Cross-check Jia Ren judgment and line statements; annotate historical gender hierarchy",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-45",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kui hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/38-kui",
+      "use": "Cross-check Kui judgment and line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-46",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jian hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/39",
+      "use": "Cross-check Jian judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-47",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jie hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/40",
+      "use": "Cross-check Jie judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
