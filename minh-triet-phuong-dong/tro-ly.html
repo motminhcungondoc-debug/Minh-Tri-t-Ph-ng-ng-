@@ -60,7 +60,7 @@ document.querySelectorAll("[data-guide]").forEach(button=>button.addEventListene
 const params=new URLSearchParams(location.search);
 const initialModule=params.get("module"),initialTask=params.get("task");
 const initialButton=Array.from(document.querySelectorAll("[data-module]")).find(button=>button.dataset.module===initialModule&&button.dataset.task===initialTask);
-if(initialButton){setMode(initialModule,initialTask,initialButton.textContent.trim());}
+if(initialButton){const labels={reception:"Trợ lý tiếp đón",research:"Trợ lý nghiên cứu",han_nom:"Biên tập Hán văn",phat_so_hoc:"Trợ lý Phật Số Học",kinh_dich:"Trợ lý Kinh Dịch"};setMode(initialModule,initialTask,labels[initialModule]||initialButton.textContent.trim());}
 if(endpoint){$("#question").disabled=false;$("#sendButton").disabled=false;setStatus("Đã cấu hình địa chỉ máy chủ AI. Mỗi phản hồi vẫn cần kiểm tra.");}
 else{setStatus("AI chưa được kích hoạt. Giao diện không giả lập câu trả lời; cần cấu hình API an toàn trước khi sử dụng.");}
 </script>
