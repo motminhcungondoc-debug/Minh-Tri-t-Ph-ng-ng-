@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tỷ 比",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-BI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比",
+      "classical_text": "比：吉。原筮，元永貞，无咎。不寧方來，後夫凶。",
+      "content": "Quẻ Tỷ nói về sự gần gũi, liên kết và hình thành cộng đồng. Quái từ nhấn mạnh nền tảng bền vững và thời điểm tham gia; cần đọc cùng các hào để phân biệt liên kết chân thành với quan hệ sai lệch. Không biến quẻ thành phép đo độ tương hợp tình cảm hoặc lời khuyên phải gia nhập một nhóm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比 — Sơ Lục 初六",
+      "classical_text": "初六：有孚比之，无咎。有孚盈缶，終來有它吉。",
+      "content": "Hào đầu nhấn mạnh sự chân thành làm nền cho liên kết. Hình ảnh bình chứa đầy gợi sự chân thật không rỗng; cách đọc hiện đại là xây dựng lòng tin bằng hành động nhất quán, không bằng lời hứa suông.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比 — Lục Nhị 六二",
+      "classical_text": "六二：比之自內，貞吉。",
+      "content": "Liên kết xuất phát từ bên trong, từ nền tảng đã có, được xem là thuận khi giữ đúng mực. Cách đọc dự án nhấn mạnh động cơ và sự nhất quán; không phải lời khuyên khép kín hoặc chỉ kết nối với người giống mình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比 — Lục Tam 六三",
+      "classical_text": "六三：比之匪人。",
+      "content": "Hào ba cảnh báo việc liên kết với người hoặc nhóm không phù hợp theo cách đọc truyền thống. Không dùng để gán nhãn ai là người xấu; hãy xem xét hành vi cụ thể, sự tôn trọng ranh giới và mức độ an toàn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比 — Lục Tứ 六四",
+      "classical_text": "六四：外比之，貞吉。",
+      "content": "Hào bốn nói đến việc mở rộng liên kết ra bên ngoài nhưng vẫn giữ chính đáng. Cách đọc hiện đại là hợp tác với cộng đồng rộng hơn mà không đánh mất nguyên tắc; không phải yêu cầu công khai mọi quan hệ riêng tư.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比 — Cửu Ngũ 九五",
+      "classical_text": "九五：顯比。王用三驅，失前禽。邑人不誡，吉。",
+      "content": "Hào năm dùng hình ảnh nhà vua săn bắn theo cách chừa lối cho con mồi thoát. Một cách đọc truyền thống nhấn mạnh liên kết không cưỡng ép và quyền lựa chọn; không diễn thành luật quản trị hiện đại đã được chứng minh.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tỷ 比 — Thượng Lục 上六",
+      "classical_text": "上六：比之无首，凶。",
+      "content": "Hào cuối cảnh báo một mối liên kết thiếu nền tảng hoặc không có điểm khởi đầu/chủ thể dẫn dắt rõ ràng. Các chú giải có thể khác nhau; không kết luận mọi nhóm không có lãnh đạo đều xấu. Cần nêu rõ bản chú giải được chọn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-13"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
