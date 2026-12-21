@@ -602,6 +602,46 @@
       "url": "https://bookofchanges.academy/hexagrams/24",
       "use": "Cross-check received Chinese text and line statements; compare print edition",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-32",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Wu Wang hexagram and lines",
+      "creator": "Mouseia / Cercle-Yijing Chinese text",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-25",
+      "use": "Cross-check Wu Wang original text and line statements; compare print witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-33",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da Xu hexagram and lines",
+      "creator": "Cercle-Yijing Chinese text / Zhu Xi Zhouyi Benyi",
+      "year": "digital transcription",
+      "url": "https://cercle-yijing.net/wp/wp-content/uploads/2021/10/Texte-chinois-YiJing.pdf",
+      "use": "Cross-check Da Xu judgment and six line statements; inspect page 26-27",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-34",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Yi hexagram and lines",
+      "creator": "Bagua.info / received Zhouyi text",
+      "year": "digital transcription",
+      "url": "https://bagua.info/en/hexagrams/27-yi-nourishment/",
+      "use": "Cross-check Yi judgment and six line statements; compare alternate line 4/5 readings",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-35",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da Guo hexagram and lines",
+      "creator": "Mouseia / Cercle-Yijing Chinese text",
+      "year": "digital transcription",
+      "url": "https://mouseia.org/texts/i-ching/section-28",
+      "use": "Cross-check Da Guo original text and six line statements; compare print witness",
+      "status": "digital_text_secondary"
     }
   ]
 }
