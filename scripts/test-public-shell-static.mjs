@@ -16,7 +16,7 @@ assert.ok(guanyinSeed.records.every(record => record.source_text === null && rec
 assert.doesNotMatch(JSON.stringify(guanyinSeed), /ctc\.org|Hong Kong Chinese Temples Committee/iu, 'independent Quan Am seed must not reuse restricted-source witness data');
 assert.match(home, /Minh Triết Phương Đông/u);
 assert.match(home, /Mệnh Lý &amp; Dịch Lý/u);
-assert.match(intake, /Kinh Dịch &amp; Biến Dịch Học/u);
+assert.match(intake, /Kinh Dịch & Biến Dịch Học/u);
 assert.match(intake, /Quẻ Quan Âm/u);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
