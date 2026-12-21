@@ -21,6 +21,7 @@ on:
       - 'scripts/validate-content.mjs'
       - 'scripts/validate-public-site.mjs'
       - 'scripts/validate-so-workshop.mjs'
+      - 'scripts/validate-han-nom-soworkshop.mjs'
       - 'scripts/test-main-app-navigation.mjs'
       - 'scripts/windows/**'
       - 'GEMINI.md'
@@ -64,6 +65,8 @@ jobs:
         run: node scripts/validate-content.mjs
       - name: Validate sớ workshop and CSV batch import
         run: node scripts/validate-so-workshop.mjs
+      - name: Validate Han-Nom-only sớ and expert approval gates
+        run: node scripts/validate-han-nom-soworkshop.mjs
       - name: Assemble allowlisted public output
         run: node scripts/build-public-site.mjs
       - name: Verify public output and privacy boundary
