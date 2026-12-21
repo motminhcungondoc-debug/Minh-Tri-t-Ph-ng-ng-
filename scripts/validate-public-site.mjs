@@ -145,6 +145,7 @@ for (const path of [
 ]) assert.match(await readFile(resolve(root, path), 'utf8'), /Kinh Dịch/u);
 
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+assert.match(sitemap, /^<\?xml[^>]*>\\s*<urlset xmlns=\"http:\/\/www\\.sitemaps\\.org\/schemas\/sitemap\/0\\.9\">/u, 'Sitemap must use only the standard XML namespace.');
 const rootSw = await readFile(resolve(root, 'sw.js'), 'utf8');
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
@@ -184,7 +185,6 @@ const allowedPublicHosts = new Set([
   'beacons.ai', 'www.beacons.ai', 'youtube.com', 'www.youtube.com',
   'm.youtube.com', 'youtu.be', 'tiktok.com', 'www.tiktok.com',
   'facebook.com', 'www.facebook.com', 'm.facebook.com',
-  'zalo.me', 'www.zalo.me'
 ]);
 for (const path of linkCheckPaths) {
   const html = await readFile(resolve(root, path), 'utf8');
@@ -195,10 +195,10 @@ const forbiddenTerms = [
   /\bDRAFT\b/i, /\bTODO\b/i, /\bNOT VERIFIED\b/i,
   /Metadata nội bộ/iu, /Tự kiểm tra chất lượng/iu,
   /source-register/iu, /thư viện nguồn/iu,
-  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
+  /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,
+  /zalo\\.me/iu, /0988559920/u, /09885599920/u
 ];
 const allowedExternal = [
-  /^https:\/\/zalo\.me\/0988559920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org(?:\/|$)/i
