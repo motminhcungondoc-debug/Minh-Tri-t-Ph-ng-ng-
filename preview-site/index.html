@@ -314,7 +314,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <section id="profile" class="screen">
 <p id="status-profile" class="screen-status" data-status-for="profile" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">QUYỀN RIÊNG TƯ</div><h1>Hồ sơ & cài đặt</h1><p class="lead">Bạn kiểm soát dữ liệu của mình. Không bắt buộc đăng nhập để dùng các công cụ cơ bản.</p>
-<div class="card"><div class="listrow"><div><b>Hồ sơ cá nhân</b><br><span>Lưu cục bộ khi bạn chủ động đồng ý</span></div><span class="tag dev">CHƯA HOÀN THIỆN</span></div><div class="listrow"><div><b>Xuất / nhập dữ liệu</b><br><span>Sao lưu dữ liệu dạng JSON</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Xóa dữ liệu</b><br><span>Quyền xem, sửa và xóa hồ sơ</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Chế độ ngoại tuyến</b><br><span>Cache PWA có sẵn; đang kiểm thử trên trình duyệt và thiết bị</span></div><span class="tag dev">ĐANG KIỂM THỬ</span></div></div>
+<div class="card"><div class="listrow"><div><b>Hồ sơ cá nhân</b><br><span>Lưu cục bộ khi bạn chủ động đồng ý</span></div><span class="tag ready">ĐÃ CÓ LƯU CỤC BỘ</span></div><div class="listrow"><div><b>Xuất / nhập dữ liệu</b><br><span>Sao lưu dữ liệu dạng JSON</span></div><span class="tag ready">ĐÃ CÓ SAO LƯU / KHÔI PHỤC</span></div><div class="listrow"><div><b>Xóa dữ liệu</b><br><span>Quyền xem, sửa và xóa hồ sơ</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Chế độ ngoại tuyến</b><br><span>Cache PWA có sẵn; đang kiểm thử trên trình duyệt và thiết bị</span></div><span class="tag dev">ĐANG KIỂM THỬ</span></div></div>
 <div class="card"><div class="listrow"><div><b>Kết nối hiện tại</b><br><span id="connectionStatus" role="status" aria-live="polite">Đang kiểm tra…</span></div><span class="tag ready" id="connectionBadge">KIỂM TRA</span></div><div class="listrow"><div><b>Cài ứng dụng lên màn hình chính</b><br><span id="installStatus">Dùng menu trình duyệt nếu nút cài đặt chưa xuất hiện.</span></div><button class="btn" id="installApp" type="button" hidden>Cài ứng dụng</button></div></div>
 <div class="sectionhead"><div><div class="eyebrow">ÂM THANH THIỀN</div><h2>Âm thanh khi mở ứng dụng</h2></div></div><div class="sound-panel"><div><b>Chuông thiền nhẹ</b><div class="tiny muted">Mặc định tắt · chỉ phát khi cậu chủ động bật</div></div><button class="btn" id="soundToggle" aria-pressed="false">Bật thử một tiếng chuông</button></div><div class="notice">Đây là bản xem trước giao diện. Không nhập thông tin cá nhân thật vào bản này.</div>
 </section>
@@ -469,6 +469,88 @@ document.querySelector('#soundToggle').addEventListener('click',()=>{
   btn.textContent='Đã phát thử · phát lại';btn.setAttribute('aria-pressed','true');
  }catch(e){btn.textContent='Thiết bị chưa hỗ trợ âm thanh';}
 });
+
+
+const digitizeStorageKey='minh-triet-han-nom-records-v1';
+const digitizeFields=['digitizeTitle','digitizeScript','digitizeTradition','digitizeRights','digitizeOriginal','digitizeDiplomatic','digitizeNormalized','digitizeHanViet','digitizePinyin','digitizeLiteral','digitizeSmooth','digitizeSource','digitizeFolio','digitizeSourceUrl','digitizePeriod'];
+function readDigitizedRecords(){
+ try{
+  const raw=localStorage.getItem(digitizeStorageKey);
+  if(!raw)return [];
+  const parsed=JSON.parse(raw);
+  return Array.isArray(parsed)?parsed:[];
+ }catch{return []}
+}
+function writeDigitizedRecords(records){
+ localStorage.setItem(digitizeStorageKey,JSON.stringify(records));
+}
+function renderDigitizedRecords(){
+ const mount=document.getElementById('digitizeRecords');
+ if(!mount)return;
+ mount.replaceChildren();
+ const records=readDigitizedRecords();
+ if(!records.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='Chưa có hồ sơ. Hồ sơ chỉ lưu trong trình duyệt của thiết bị này.';mount.append(empty);return;}
+ records.slice().reverse().forEach(record=>{
+  const card=document.createElement('article');card.className='card';
+  const title=document.createElement('h3');title.textContent=record.title||'Hồ sơ chưa đặt tên';
+  const meta=document.createElement('p');meta.className='tiny muted';meta.textContent=[record.script,record.tradition,record.rights,record.created_at].filter(Boolean).join(' · ');
+  const source=document.createElement('p');source.className='tiny';source.textContent='Bản chứng: '+(record.source||'Chưa ghi');
+  const status=document.createElement('p');status.className='tiny muted';status.textContent='Lưu cục bộ trên thiết bị; chưa gửi lên máy chủ.';
+  const remove=document.createElement('button');remove.type='button';remove.className='btn';remove.textContent='Xóa hồ sơ này';
+  remove.addEventListener('click',()=>{
+   if(!confirm('Xóa hồ sơ này khỏi thiết bị?'))return;
+   writeDigitizedRecords(readDigitizedRecords().filter(item=>item.id!==record.id));
+   renderDigitizedRecords();
+  });
+  card.append(title,meta,source,status,remove);mount.append(card);
+ });
+}
+const digitizeForm=document.getElementById('classicalRecordForm');
+const digitizeStatus=document.getElementById('digitizeStatus');
+if(digitizeForm){
+ digitizeForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(!digitizeForm.reportValidity())return;
+  const values=Object.fromEntries(digitizeFields.map(id=>[id.replace(/^digitize/, '').replace(/^./,c=>c.toLowerCase()),document.getElementById(id)?.value?.trim()||'']));
+  const pinyin=values.pinyin||'';
+  if(values.script==='nom'&&pinyin){
+   digitizeStatus.textContent='Lưu ý: Pinyin Quan thoại không phải âm đọc Hán-Nôm; hãy giữ riêng trường âm Hán-Việt và không dùng Pinyin thay thế.';
+  }
+  const record={id:'MT-HN-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),created_at:new Date().toISOString(),...values};
+  try{
+   const records=readDigitizedRecords();records.push(record);writeDigitizedRecords(records);
+   renderDigitizedRecords();
+   digitizeForm.reset();
+   if(!digitizeStatus.textContent.startsWith('Lưu ý:'))digitizeStatus.textContent='Đã lưu hồ sơ trên thiết bị này. Chưa gửi dữ liệu lên máy chủ.';
+  }catch{
+   digitizeStatus.textContent='Không thể lưu trong bộ nhớ trình duyệt. Hãy sao lưu dữ liệu hiện có và kiểm tra dung lượng/quyền riêng tư của trình duyệt.';
+  }
+ });
+}
+const digitizeExport=document.getElementById('digitizeExport');
+if(digitizeExport)digitizeExport.addEventListener('click',()=>{
+ const records=readDigitizedRecords();
+ const blob=new Blob([JSON.stringify({schema_version:1,exported_at:new Date().toISOString(),records},null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);const link=document.createElement('a');
+ link.href=url;link.download='minh-triet-ho-so-han-nom-backup.json';document.body.append(link);link.click();link.remove();URL.revokeObjectURL(url);
+ if(digitizeStatus)digitizeStatus.textContent='Đã tạo tệp sao lưu JSON trên thiết bị. Hãy cất tệp ở nơi riêng tư.';
+});
+const digitizeImportFile=document.getElementById('digitizeImportFile');
+if(digitizeImportFile)digitizeImportFile.addEventListener('change',async event=>{
+ const file=event.target.files?.[0];if(!file)return;
+ try{
+  if(file.size>5*1024*1024)throw new Error('Tệp lớn hơn giới hạn 5 MB.');
+  const payload=JSON.parse(await file.text());
+  if(!payload||!Array.isArray(payload.records))throw new Error('Tệp không đúng cấu trúc sao lưu Minh Triết.');
+  const incoming=payload.records.filter(item=>item&&typeof item.id==='string'&&typeof item.title==='string');
+  const existing=readDigitizedRecords();const byId=new Map(existing.map(item=>[item.id,item]));
+  incoming.forEach(item=>byId.set(item.id,item));
+  writeDigitizedRecords([...byId.values()]);renderDigitizedRecords();
+  if(digitizeStatus)digitizeStatus.textContent='Đã khôi phục '+incoming.length+' hồ sơ hợp lệ; hồ sơ trùng ID được cập nhật từ tệp sao lưu.';
+ }catch(error){if(digitizeStatus)digitizeStatus.textContent='Không khôi phục được: '+error.message;}
+ finally{event.target.value='';}
+});
+renderDigitizedRecords();
 
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
 </script>
