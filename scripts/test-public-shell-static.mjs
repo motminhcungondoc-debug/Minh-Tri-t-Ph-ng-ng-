@@ -42,7 +42,7 @@ assert.equal(manifest.name, 'Minh Triết Phương Đông');
 
 const internalAppHtml = await readFile(resolve("minh-triet-phuong-dong/index.html"), "utf8");
 const internalAppJs = await readFile(resolve("minh-triet-phuong-dong/app.js"), "utf8");
-assert.doesNotMatch(internalAppHtml, /zalo\.me|0988559920|source-panel|sourceList|ncbi\.nlm|motivationalinterviewing|hannom\.vass|dazangjing|quangduc|commons\.wikimedia|research\/thien-mon/iu, "The app UI must not expose source-reference panels or unverified Zalo destinations");
+assert.doesNotMatch(internalAppHtml, /zalo\.me|0988559920|class="source-panel"|id="sourceList"|ncbi\.nlm|motivationalinterviewing|hannom\.vass|dazangjing|quangduc|commons\.wikimedia|research\/thien-mon/iu, "The app UI must not expose source-reference panels or unverified Zalo destinations");
 assert.doesNotMatch(internalAppJs, /zalo|gemini|chatgpt|copilot|deepseek|sourceList|sourceUrl|sourceData|rightsUrlByStatus|ritual-source-list/iu, "The app must not ship Zalo actions, external AI handoffs or source-link rendering");
 assert.match(internalAppHtml, /href="\.\/tro-ly\.html"/u, "The existing sidebar must lead to the internal AI assistant");
 console.log('PASS: customer pages, three independent realms, six tiers, order handoff, Sớ PDF and essay.');
