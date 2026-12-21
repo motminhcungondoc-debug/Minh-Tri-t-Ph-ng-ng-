@@ -842,6 +842,46 @@
       "url": "https://bookofchanges.academy/hexagrams/48",
       "use": "Cross-check Jing judgment and six line statements; inspect original Chinese only",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-56",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ge (Revolution) hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/49-ge",
+      "use": "Cross-check Ge judgment and six line statements; distinguish historical political revolution from modern activism",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-57",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ding (The Cauldron) hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/50-ding",
+      "use": "Cross-check Ding judgment and six line statements; ritual and gendered references require annotation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-58",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Zhen (The Arousing) hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://mouseia.org/texts/i-ching/section-51",
+      "use": "Cross-check original Chinese judgment and six line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-59",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gen (Keeping Still) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/52-gen",
+      "use": "Cross-check Gen judgment and six line statements; distinguish stopping from avoidance",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
