@@ -1,106 +1,64 @@
-# KHOA NGHI MINH TRIẾT — KHUNG BIÊN TẬP VÀ BẢN THẢO NGHI THỨC v0.1
-Ngày: 21/12/2026
-Trạng thái: Bản thảo nghiên cứu/biên tập nội bộ; chưa được xác nhận là nghi quỹ của bất kỳ tông phái hay tự viện nào.
+# THƯ VIỆN KHOA NGHI MINH TRIẾT — QUY CHUẨN KHẢO CỨU VÀ BIÊN TẬP v0.2
 
-## I. Phân loại kho khoa nghi
-Mỗi hồ sơ phải được gắn một trong các loại:
-1. **Chứng bản nguyên gốc:** có bản chụp/ấn bản hợp pháp và thông tin nhận diện.
-2. **Phiên chép:** chuyển chữ từ chứng bản, chưa hiệu đính nội dung.
-3. **Hiệu đính:** sửa lỗi hiển nhiên có ghi chú, không âm thầm thay văn bản.
-4. **Phiên âm:** Hán/Nôm sang âm đọc, có quy tắc nhất quán.
-5. **Dịch nghĩa:** chuyển nghĩa, giữ riêng với nguyên văn.
-6. **Nghi quỹ phục dựng:** chỉ dùng khi có nhiều chứng bản đối chiếu và chuyên gia chấp thuận.
-7. **Nghi thức soạn mới:** do dự án biên soạn, phải ghi rõ là mới, không giả danh cổ truyền.
+Ngày cập nhật: 21/12/2026  
+Trạng thái: Quy chuẩn nghiên cứu nội bộ; không phải nghi quỹ của bất kỳ tông phái/tự viện nào.
 
-## II. Hồ sơ khoa nghi tối thiểu
-- Mã, tên nghi thức, ngôn ngữ, truyền thống/pháp phái và phạm vi địa phương.
-- Mục đích, đối tượng, điều kiện tiến hành, trường hợp không áp dụng.
-- Người chủ lễ và yêu cầu chuyên môn/truyền thừa.
-- Trình tự từng phần, lời dẫn, hành động, vật dụng và thời điểm (nếu có căn cứ).
-- Văn bản gốc/phiên âm/dịch nghĩa tách riêng.
-- Biến thể được ghi nhận; không trộn các biến thể.
-- Cảnh báo an toàn: lửa, nến, hương, đồ ăn, sức khỏe, trẻ em, người cao tuổi, môi trường.
-- Tình trạng quyền, reviewer, lịch sử sửa đổi và phê duyệt.
+## 1. Nguyên tắc không thể vi phạm
 
-## III. Quy trình biên tập 9 bước
-1. Tiếp nhận tư liệu và xác minh quyền truy cập/số hóa.
-2. Định danh chứng bản: nơi lưu, ký hiệu, niên đại nếu xác minh được, tình trạng thiếu trang.
-3. Phiên chép ngoại giao: giữ nguyên lỗi, dị thể, xuống dòng và dấu hiệu bản gốc; đánh dấu phần khuyết.
-4. Lập bản đọc chuẩn: ghi rõ mọi hiệu đính và lý do.
-5. Phiên âm Hán-Việt/Hán-Nôm theo quy tắc đã chọn; không tự suy đoán chữ mờ.
-6. Dịch nghĩa từng đoạn, chú giải thuật ngữ riêng.
-7. Đối chiếu dị bản và lập bảng khác biệt.
-8. Reviewer chuyên ngành kiểm tra nội dung, ngữ âm, nghi lễ và quyền.
-9. Biên tập bản sử dụng, Founder duyệt; bản public không kèm hồ sơ nghiên cứu nội bộ theo chỉ thị của Founder.
+- Khoa nghi Phật giáo truyền thống phải đối chiếu đúng từng bản nghi, từng truyền bản, từng pháp phái và vùng thực hành.
+- Không sáng tác vài đoạn rồi gắn tên Mông Sơn, Thủy Lục, Du Già, Trung Phong Tam Thời hoặc bất kỳ nghi quỹ truyền thống nào.
+- Không ghép trình tự từ nhiều bản thành một nghi thức giả định.
+- Tên bộ sách, mục lục thư viện, video thực hành hoặc một đoạn trích không chứng minh đã có toàn văn.
+- Sớ sách và Khoa nghi là hai thư viện độc lập; quan hệ giữa chúng chỉ được ghi khi chứng bản xác nhận.
+- Không đưa source register, URL, shelfmark, scan hoặc metadata nghiên cứu lên giao diện khách hàng.
 
-## IV. Khung nghi thức mẫu 1 — Buổi thực hành hướng thiện tại gia
-**Mã:** KN-TG-HUONG-THIEN-001  
-**Phân loại:** Khung sinh hoạt đạo đức soạn mới, không phải khoa nghi cổ.
+## 2. Hồ sơ khoa nghi
 
-1. Chuẩn bị không gian sạch, thông thoáng, an toàn; không bắt buộc đốt hương/nến.
-2. Người tham dự ổn định chỗ ngồi, thống nhất thời lượng và mục đích.
-3. Người hướng dẫn nêu mục tiêu: tĩnh tâm, nhìn lại hành vi, phát nguyện làm việc thiện.
-4. Dành thời gian yên lặng; người tham dự có thể ngồi hoặc đứng tùy sức khỏe.
-5. Đọc lời phát nguyện ngắn: “Nguyện hôm nay biết nói lời chân thật, làm việc có ích, tránh gây tổn hại và biết sửa lỗi của mình.”
-6. Mỗi người tự chọn một hành động thiện cụ thể có thể thực hiện trong tuần.
-7. Kết thúc bằng lời cảm ơn; không ép buộc đóng góp tiền hoặc chia sẻ chuyện riêng.
+Mỗi collection và mỗi witness là một hồ sơ riêng:
+- ritual_id, title_original, title_variants, tradition, school_or_lineage, region, function.
+- witness_id, edition, date, creator_assertion, repository, shelfmark, volume, folio_range, page_count.
+- sequence_map, officiant_roles, ritual_actions, objects, spoken_text_ids, timing, preconditions, exclusions.
+- diplomatic_transcription, critical_text, reading, translation, commentary, variant_readings.
+- rights, reviewers, approval, version, checksum, change_log.
 
-## V. Khung nghi thức mẫu 2 — Lễ tưởng niệm gia đình
-**Mã:** KN-GD-TUONG-NIEM-001  
-**Phân loại:** Khung tưởng niệm gia đình soạn mới; nghi thức tôn giáo cụ thể cần vị chủ lễ xác nhận.
+Không sao chép metadata từ bản này sang bản khác; không gộp số trang, tác giả, niên đại hoặc số khoa khi các catalogue bất đồng.
 
-1. Gia đình thống nhất mục đích tưởng niệm và người đại diện.
-2. Chuẩn bị không gian an toàn, trang nghiêm, không phô trương.
-3. Người đại diện giới thiệu người được tưởng niệm bằng thông tin gia đình đã đồng ý công khai.
-4. Dành thời gian tưởng nhớ, đọc lời tri ân hoặc chia sẻ kỷ niệm.
-5. Nếu thực hiện phần tụng niệm/tôn giáo, sử dụng đúng bản văn đã được vị chủ lễ và truyền thống xác nhận; không tự chắp ghép.
-6. Gia đình chọn một việc thiện hoặc hành động chăm sóc người còn sống để tiếp nối điều tốt đẹp.
-7. Kết thúc, thu dọn vật phẩm an toàn và tôn trọng môi trường.
+## 3. Quy trình biên khảo
 
-## VI. Khung nghi thức mẫu 3 — Lễ tri ân và phát nguyện
-**Mã:** KN-TRI-AN-PHAT-NGUYEN-001  
-**Phân loại:** Nghi thức giáo dục/đạo đức soạn mới.
+1. Xác định chính xác tên tác phẩm, truyền thống và câu hỏi nghiên cứu.
+2. Lập danh sách witness; phân biệt bản in, thủ bản, bản số hóa, bản tái bản và bản diễn hành.
+3. Định danh quyền ảnh, OCR, phiên chép, dịch, phái sinh và thương mại.
+4. Lập bản đồ cấu trúc từ mục lục và ảnh; không suy diễn phần mất.
+5. Phiên chép ngoại giao theo từng trang/tờ/cột/dòng.
+6. Hiệu đính bản đọc và ghi apparatus; mọi chữ không rõ để [khuyết] hoặc [chưa định chữ].
+7. Phiên âm, dịch sát, dịch nghĩa và chú giải thành lớp riêng.
+8. Đối chiếu các dị bản; lập bảng khác biệt và giải thích quan hệ nếu có bằng chứng.
+9. Mời người am hiểu đúng pháp phái/nghi lễ phản biện; người đọc Hán Nôm kiểm tra văn bản.
+10. Founder duyệt bản biên tập, quyền và phạm vi sử dụng.
 
-1. Nêu rõ đối tượng tri ân: người thân, thầy cô, cộng đồng hoặc người đã giúp đỡ.
-2. Người tham dự viết ngắn điều mình biết ơn.
-3. Đọc lời tri ân không phóng đại, không gán công trạng sai.
-4. Mỗi người phát nguyện một hành động có thể kiểm chứng.
-5. Kết thúc bằng việc thực hiện hoặc lên lịch hành động cụ thể.
+## 4. Các nhánh cần lập hồ sơ riêng
 
-## VII. Những nhóm khoa nghi cần lập hồ sơ riêng, không tự gộp
-- Nghi thức tụng niệm thường nhật.
-- Nghi thức sám hối.
-- Nghi thức cầu an.
-- Nghi thức cầu siêu/tưởng niệm.
-- Nghi thức cúng thí thực (cần thẩm định nghi lễ và an toàn).
-- Nghi thức khai kinh/kết kinh.
-- Nghi thức an vị/khai quang (cần người có thẩm quyền nghi lễ xác nhận).
-- Nghi thức lễ tiết Phật giáo theo từng truyền thống.
-- Nghi thức dân gian theo vùng miền (ghi rõ bối cảnh, không gọi chung là nghi thức Phật giáo).
-- Nghi thức tại gia tối giản và hướng dẫn an toàn.
+- Mông Sơn: không đồng nhất mọi khoa thí thực hoặc mọi văn bản mang tên Mông Sơn.
+- Thủy Lục: tách Thủy Lục chư khoa, Thủy Lục toàn tập và từng bản/ấn bản; không chuyển số khoa từ bản này sang bản khác.
+- Du Già: ghi rõ văn bản, hệ truyền thừa và chức năng; không dùng tên gọi chung làm chứng cứ.
+- Trung Phong Tam Thời Hệ Niệm: xác định đúng văn bản, bản nghi, trình tự và truyền thống; một video một thời không đại diện toàn bộ nghi quỹ.
+- Khoa cúng Phật, Cúng Ngọ, sám hối, khai kinh, tang chế, chẩn tế và lễ tiết: mỗi hệ văn bản/địa phương là hồ sơ riêng.
+- Các nghi lễ Đạo giáo, Tứ phủ, Trần Triều và tín ngưỡng dân gian không được phân loại thành Phật giáo nếu không có căn cứ.
 
-Mỗi nhóm là một nhánh tư liệu riêng; chưa có chứng bản và reviewer thì chỉ được để ở trạng thái nghiên cứu, không phát hành như nghi thức chuẩn.
+## 5. Phân biệt trạng thái
 
-## VIII. Phân lớp dữ liệu phần mềm
-- source_witness: chứng bản và quyền — nội bộ.
-- transcription: phiên chép nguyên trạng — nội bộ/reviewer.
-- critical_text: bản đọc hiệu đính — nội bộ/reviewer.
-- reading: phiên âm — reviewer.
-- translation: dịch nghĩa — reviewer.
-- editorial_notes: ghi chú — nội bộ.
-- usable_text: bản sử dụng đã duyệt.
-- rights_manifest: quyền, giấy phép, giới hạn.
-- approval: reviewer và Founder gates.
+catalogued → witness_identified → rights_reviewed → transcribed → critically_edited → readings_reviewed → translated → ritual_reviewed → founder_approved → publication_eligible.
 
-Không đưa source_witness, editorial_notes, mã nguồn tư liệu hoặc metadata nghiên cứu vào public build. Tuyệt đối không dùng văn bản chưa duyệt làm dữ liệu mặc định của phần mềm viết sớ/khoa nghi.
+Mỗi trạng thái cần bằng chứng kiểm tra được. Không tự nhảy trạng thái; không gọi catalogued là complete.
 
-## IX. Danh sách kiểm tra trước phát hành
-- Đúng tên truyền thống/pháp phái/địa phương?
-- Có chứng bản và quyền nếu tuyên bố là văn bản cổ?
-- Có tách nguyên văn, phiên âm, dịch nghĩa và biên tập?
-- Có ghi rõ nội dung soạn mới?
-- Có reviewer phù hợp?
-- Có cảnh báo an toàn và quyền riêng tư?
-- Có kiểm tra PDF, font, ngắt dòng, trường điền và bản in?
-- Có Founder approval?
-Nếu bất kỳ mục bắt buộc nào chưa đạt: BLOCKED, không phát hành.
+## 6. Trải nghiệm AI và giao diện
+
+- Giữ bố cục, màu sắc, kiểu chữ và điều hướng cũ đã được Founder duyệt; nâng cấp theo hướng bổ sung chức năng trong khung cũ, không dựng một UI mới.
+- Tạo luồng làm việc theo hồ sơ: chọn truyền bản → xem bản đồ cấu trúc → mở ảnh/trang → đối chiếu phiên chép → xem dị bản → chuyển giữa nguyên văn/âm đọc/dịch/chú giải.
+- AI có thể OCR nháp, phân đoạn, gợi ý dị thể, tìm điểm bất nhất và tạo báo cáo đối chiếu; mọi gợi ý phải chỉ rõ vị trí và mức tin cậy.
+- AI không được tự điền chữ khuyết, tự đặt niên đại/tác giả, tự xác nhận truyền thừa, tự hợp nhất dị bản hoặc tự duyệt nội dung nghi lễ.
+- Giao diện phải hiển thị rõ trạng thái chứng cứ và trạng thái duyệt; nội dung chưa đủ điều kiện không có nút xuất bản/in dùng trong hành lễ.
+
+## 7. Cổng nghiệm thu
+
+Một khoa chỉ được đánh dấu hoàn thành khi có toàn văn trong phạm vi xác định, witness cụ thể, quyền rõ ràng, phiên chép/hiệu đính/phiên âm/dịch nghĩa, bảng dị bản, phản biện đúng chuyên môn, bộ test và Founder approval.
