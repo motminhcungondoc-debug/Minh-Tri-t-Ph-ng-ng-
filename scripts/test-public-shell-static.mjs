@@ -15,9 +15,9 @@ assert.equal(guanyinSeed.authorship, 'Biên soạn độc lập bởi Minh Tri�
 assert.ok(guanyinSeed.records.every(record => record.source_text === null && record.hanzi_original === null && record.historical_status === 'not_a_historical_lot' && record.public_allowed === false), 'original reflections must not be misrepresented as canonical ancient lots or published directly');
 assert.doesNotMatch(JSON.stringify(guanyinSeed), /ctc\.org|Hong Kong Chinese Temples Committee/iu, 'independent Quan Am seed must not reuse restricted-source witness data');
 assert.match(home, /Minh Triết Phương Đông/u);
-assert.match(home, /Mệnh Lý &amp; Thấu Hiểu Bản Thân/u);
-assert.match(home, /Kinh Dịch &amp; Biến Dịch Học/u);
-assert.match(home, /Quẻ Quan Âm/u);
+assert.match(home, /Mệnh Lý &amp; Dịch Lý/u);
+assert.match(intake, /Kinh Dịch &amp; Biến Dịch Học/u);
+assert.match(intake, /Quẻ Quan Âm/u);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
 for (const [price, pages] of [['500.000đ','06'],['1.000.000đ','11'],['1.500.000đ','16'],['2.000.000đ','22'],['2.500.000đ','27'],['3.000.000đ','32']]) {
@@ -34,8 +34,9 @@ assert.match(home, /Mở Trợ lý AI/u);
 const assistant = await readFile(resolve(root, "tro-ly/index.html"), "utf8");
 assert.match(assistant, /draft_new_han_text/u);
 assert.doesNotMatch(assistant, /zalo\.me|0988559920|answers=\[|function reply\(/iu);
-assert.match(so, /function ganzhi/u);
-assert.match(so, /window\.print\(\)/u);
+assert.match(so, /function isHanOnlyText/u);
+assert.match(so, /id="print" type="button" disabled/u);
+assert.doesNotMatch(so, /VĂN SỚ LỄ PHỔ THÔNG|BẢN MẪU PHỔ THÔNG/u);
 assert.match(essay, /Kinh Dịch và Triết học ra quyết định/u);
 assert.equal(manifest.name, 'Minh Triết Phương Đông');
 console.log('PASS: customer pages, three independent realms, six tiers, order handoff, Sớ PDF and essay.');
