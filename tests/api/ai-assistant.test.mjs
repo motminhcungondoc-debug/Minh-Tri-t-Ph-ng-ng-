@@ -10,6 +10,10 @@ function fakeDb() {
     sqlSeen,
     prepare(sql) {
       return {
+        async run() {
+          sqlSeen.push({ sql, args: [] });
+          return { success: true };
+        },
         bind(...args) {
           return {
             async first() {
