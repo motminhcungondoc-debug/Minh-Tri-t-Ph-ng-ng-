@@ -1,0 +1,155 @@
+{
+  "module_id": "HAN_NOM",
+  "module_name": "Hán Nôm",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "HN-001",
+      "module_id": "HAN_NOM",
+      "title": "Hán và Nôm là hai lớp chữ",
+      "content": "Hán Nôm là thuật ngữ bao gồm văn bản dùng chữ Hán và chữ Nôm; chữ Nôm ghi tiếng Việt bằng hệ thống ký tự hình thành qua lịch sử. Cần ghi rõ một tài liệu là Hán văn, Nôm văn hay văn bản hỗn hợp, không gộp chung thành “chữ cổ”.",
+      "key_points": [
+        "Phân loại Hán/Nôm/hỗn hợp",
+        "Ghi ngôn ngữ văn bản"
+      ],
+      "internal_provenance": [
+        "SRC-HN-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-002",
+      "module_id": "HAN_NOM",
+      "title": "Dị thể trong bản chép",
+      "content": "Chữ Nôm có nhiều dạng tự và biến thể, đôi khi khác nhau ngay trong cùng một bản chép. Chuẩn hóa mã Unicode giúp nhận diện và trao đổi dữ liệu, nhưng không cho phép tự sửa văn bản gốc mà không lưu dấu vết.",
+      "key_points": [
+        "Lưu dạng nguyên bản",
+        "Chuẩn hóa là lớp riêng"
+      ],
+      "internal_provenance": [
+        "SRC-HN-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-003",
+      "module_id": "HAN_NOM",
+      "title": "Phiên chép ngoại giao và bản chuẩn hóa",
+      "content": "Bản phiên chép ngoại giao giữ nguyên đặc điểm bản chứng, kể cả chữ khó và lỗi sao chép; bản chuẩn hóa dùng quy ước đã công bố để phục vụ tìm kiếm. Hai lớp phải lưu song song, không ghi đè lên nhau.",
+      "key_points": [
+        "Hai lớp dữ liệu riêng",
+        "Không overwrite bản gốc"
+      ],
+      "internal_provenance": [
+        "SRC-HN-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-004",
+      "module_id": "HAN_NOM",
+      "title": "Phiên âm và dịch nghĩa",
+      "content": "Phiên âm Hán-Nôm, dịch nghĩa tiếng Việt hiện đại và chú giải là các sản phẩm biên tập khác nhau. Mỗi lớp phải liên kết tới đúng ký tự/vị trí văn bản, để người đọc biết đâu là âm đọc, đâu là cách hiểu.",
+      "key_points": [
+        "Tách transcription, translation, annotation",
+        "Có liên kết theo vị trí"
+      ],
+      "internal_provenance": [
+        "SRC-HN-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-005",
+      "module_id": "HAN_NOM",
+      "title": "Chuẩn hóa Unicode",
+      "content": "Hướng dẫn chuẩn hóa Hán-Nôm cho Unicode giúp lựa chọn dạng mã ưu tiên và nhận diện biến thể thành phần chữ. Đây là hướng dẫn kỹ thuật mã hóa, không phải quyết định duy nhất về cách đọc, nghĩa hoặc hiệu đính văn bản lịch sử.",
+      "key_points": [
+        "Không đồng nhất encoding với philology",
+        "Lưu variant forms"
+      ],
+      "internal_provenance": [
+        "SRC-HN-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-006",
+      "module_id": "HAN_NOM",
+      "title": "OCR và HTR",
+      "content": "OCR/HTR có thể gợi ý nhận dạng chữ trên ảnh scan nhưng dễ nhầm chữ gần hình, chữ hiếm, mực mờ và bố cục dọc. Mọi kết quả phải có confidence, ảnh gốc và bước người đọc xác nhận; không đưa bản OCR thô thành bản văn đã hiệu đính.",
+      "key_points": [
+        "AI chỉ là bản nháp",
+        "Bắt buộc đối chiếu ảnh"
+      ],
+      "internal_provenance": [
+        "SRC-HN-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-007",
+      "module_id": "HAN_NOM",
+      "title": "Bản chứng và quyền",
+      "content": "Mỗi bản cần metadata về nơi lưu, ký hiệu, niên đại, chất liệu, tình trạng và quyền truy cập. Quyền ảnh scan, bản phiên âm, bản dịch và chú giải có thể khác nhau; cần kiểm tra riêng trước khi phát hành.",
+      "key_points": [
+        "Lưu provenance",
+        "Rights status theo từng lớp"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HN-008",
+      "module_id": "HAN_NOM",
+      "title": "Hiệu đính và đạo đức học thuật",
+      "content": "Tạp chí Hán Nôm yêu cầu trung thực dữ liệu, dẫn nguồn chính xác và bảo đảm quyền sử dụng nội dung bên thứ ba. Khi dùng AI hỗ trợ ngôn ngữ, người biên tập vẫn chịu trách nhiệm về độ chính xác; không ghi AI là chuyên gia hoặc tác giả học thuật.",
+      "key_points": [
+        "Không ngụy tạo văn bản",
+        "Người hiệu đính chịu trách nhiệm"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
