@@ -1,0 +1,37 @@
+{
+  "1_ngu_van_han_quoc_te": {
+    "ma_hexagram": "64",
+    "ten_han_nom": "未濟",
+    "xu_at_pinyin": "Wèi Jì",
+    "nghia_ban_chuan": "Dịch字面: \"Chưa hoàn thành, chưa vượt qua cửa ngõ\". Trình tượng nước chảy dài dòng nhưng chưa đến đại dương; hỏa cháy nhiệt nhưng chưa đập phá đỉnh cao. Đại diện cho trạng thái chuyển tiếp ở cuối chu kỳ kì mở, kết quả sắp tới nhưng vẫn chưa chắc chắn, đòi hỏi sự kiên nhẫn, thời điểm phù hợp và điều độ thay vì sức mạnh bạo lực hay tương tự.",
+    "cau_truc_trigram": {
+      "duoi": "坎 Kan (Thủy - Lưu thông, không định, vô thức)",
+      "tren": "離 Li (Hỏa - Ánh sáng trong nội, thức thức)"
+    },
+    "bo_cung_tien_ich": "Lõi trực quan (từ dưới lên trên): 6 - 9 - 6 - 9 - 6 - 6. Biểu thị quá trình từ hỗn loạn đầu入り (lộ), dần dần có khuôn mẫu, đến giai đoạn gần như hoàn thành cần gìn giữ cảnh giác để vượt qua cưỡng over渡 (liminal) an toàn."
+  },
+  "2_doi_chuoi_tay_quoc_te": {
+    "richard_wilhelm": {
+      "ten_ban_phieu": "I Ching / The Book of Changes (1924, bản tiếng Đức)",
+      "phan_tich_64": "Wei Ji – \"Trước hoàn thành\". Wilhelm chú giải đây là giai đoạn nguy hiểm nhất khi mọi thứ đã gần như hoàn tất nhưng vẫn chưa chắc. Ông cảnh báo không nên tự tin quá cao (có thể dẫn đến overconfidence, đánh mất lỡ mục tiêu) cũng như không nên放弃 (放弄 / bỏ cuộc). Nhấn mạnh vào tính thời điểm, kiên trì theo chân đạo và lòng trung dung khi đối mặt với cơn ác mộng \"gần tới nhưng không đạt\"."
+    },
+    "james_legge": {
+      "ten_ban_phieu": "The I Ching or Book of Changes (1899, bản tiếng Anh)",
+      "phan_tich_64": "Wei Ji nghĩa \"chưa hoàn thành\". Thủy chảy nhưng chưa đới đại dương. Tiên gentleman coi trọng giáo dục và tuân đạo chú giải khái niệm chinh phục chính mình tại khâu cuối cùng, không để thanh xuân lãng phí và tôn trọng quy luật tự nhiên của sự thay đổi."
+    },
+    "thomas_cleary": {
+      "ten_ban_phieu": "The I Ching: The Classic of Changes (1993, bản tiếng Anh)",
+      "chu_giai_64": "Cleary chú giải Wei Ji như trạng thái tâm lý \"gần đích nhưng chưa tới\". Ông nhấn mạnh vào rủi ro tự sa tạo khi ở điểm mù này: tâm lý thoải mái có thể khiến cơ hội trôi qua, hoặc lòng hoảng loạn có thể làm phá vỡ kết quả sắp đạt. Commentary của Cleary định hình hexagram là một bài tập về nhận thức cảnh giác và kỷ luật tiếp cận mục tiêu, phù hợp với cận Triết tâm lý và thay đổi hành vi có cơ sở nhận thức."
+    }
+  },
+  "3_tam_linh_tin_hoc_va_cong_nghiep_he_thong": {
+    "carl_jung": {
+      "synchronicity": "Jung coi Hexagram 64 là biểu tượng đồng bộ hóa (synchronicity) của bộ não tại cưỡng over渡 (liminal) khu vực giữa hai vòng đời tâm lý. Đối tượng 水 (thủy - lưu thông vô thức) đặt trên 火 (hỏa - ánh sáng trong nội, thức thức) tạo ra căng thẳng sáng tạo - symbol cho tâm đang chuyển đổi từ quyến'hab cũ sang cấu trúc mới. Trạng thái \"Wei Ji\" tương đương với khái Jung \"víia negativa\" hoặc giai đoạn nỗi lo \"sắp hoàn thành\" nhưng chưa thể ép. Đồng bộ hóa xảy ra khi người dùng dừng lại, quan sát thay vì phản ứng bạo lỡ.",
+      "phan_tich_buoc_di": "Trong proses riêng hóa (individuation), hexagram 64 xuất hiện khi cá nhân sắp vượt qua giai đoạn càn cù nhưng vẫn cần tích hợp nhận thức mới. Jung cảnh báo hai sa tệ: \"inflation\" (tự nghĩ đã xong, bỏ lơ) hoặc \"depressio\" (yêu cầu quá cao dẫn đến thất bại). Đồng bộ hóa sering kích hoạt khi người nhận thức được quá trình thay đổi thay vì coi nó là định mệnh vô thức."
+    },
+    "khoa_hoc_hanh_vi_hien_dai": {
+      "model_thay_doi": "Transtheoretical Model (Prochaska & Di Clemente) – giai đoạn Maintenance và Termination; Lewin's Change Model (Unfreeze‑Change‑Refreeze); Goal Gradient Effect; Completion Bias.",
+      "phan_tich_ap_dung_cho_ung_dung": "Hexagram 64 tương ứng với giai đoạn \"gần như hoàn thành\" trong thay đổi hành vi ứng dụng. Nghiên cứu về Goal Gradient Effect cho thấy người ta gia tăngNorChiêu nhưng cũng dễ rớt bỏ nếu cảm giác \"anticipated anticlimax\". Model nudge design có thể dùng khái niệm Wei Ji để: (1) cảnh báo người dùng tại điểm mù 80-90% tiến độ; (2) gợi ý micro-habits \"vượt cửa ngõ\" an toàn thay vì ép buộc kết quả; (3) khung nhận thức \"chưa hoàn thành\" giúp tránh Completion Bias (tự nghĩ xong dẫn đến bỏ lơ chi tiết quan trọng). Cú pháp ứng dụng thực tế: đồng bộ nhật ký nhận thức, đặt mục tiêu \"bước cuối\" nhỏ hơn, và sử dụng lời nhắc \"chưa chắc chắn\" để duy trì trạng thái cảnh giác thay vì thái stagnație. Nguyên tắc từ Cleary & Jung: duy trì nhận thức cảnh giác, không bỏ cuộc ở 90% tiến độ, và tôn trọng quá trình thiên về thời điểm chứ không ép buộc."
+    }
+  }
+}
