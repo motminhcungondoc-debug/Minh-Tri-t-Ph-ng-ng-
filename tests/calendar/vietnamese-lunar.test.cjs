@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-require('../../src/vendor/astronomy-engine.browser.min.js');
+globalThis.Astronomy=require('../vendor/astronomy-engine.node.min.js');
 const lunar=require('../../src/calendar/vietnamese-lunar.js');
 
 test('Vietnamese lunar new year dates for recent years',()=>{
