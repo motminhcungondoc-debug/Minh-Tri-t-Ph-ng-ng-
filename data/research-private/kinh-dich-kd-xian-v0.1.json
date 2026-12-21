@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Hàm 咸",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-XIAN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸",
+      "classical_text": "咸：亨，利貞，取女吉。",
+      "content": "Quẻ Hàm nói về cảm ứng và ảnh hưởng qua lại giữa các bên. Quái từ dùng hình ảnh hôn phối trong xã hội cổ; không được biến thành phép đo tương hợp tình yêu hoặc lời dự báo kết hôn. Bản diễn giải dự án nhấn mạnh ảnh hưởng cần có sự tự nguyện, tôn trọng và khả năng tự chủ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸 — Sơ Lục 初六",
+      "classical_text": "初六：咸其拇。",
+      "content": "Hào đầu mô tả cảm ứng ở ngón chân cái, biểu tượng cho sự khởi động rất nhỏ trước khi hành động rõ rệt. Cách đọc hiện đại nhấn mạnh nhận ra tín hiệu ban đầu và không vội phản ứng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸 — Lục Nhị 六二",
+      "classical_text": "六二：咸其腓，凶，居吉。",
+      "content": "Hào hai nói đến ảnh hưởng ở bắp chân và cảnh báo chuyển động thiếu tự chủ. Cách đọc dự án nhấn mạnh không chạy theo thôi thúc hoặc áp lực của người khác; đôi khi dừng lại giúp giữ quyền lựa chọn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸 — Cửu Tam 九三",
+      "classical_text": "九三：咸其股，執其隨，往吝。",
+      "content": "Hào ba mô tả đùi chuyển động theo điều mình bị cuốn hút. Cách đọc hiện đại nhấn mạnh cần phân biệt mong muốn nhất thời với quyết định có suy xét; không phán xét ham muốn cá nhân.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸 — Cửu Tứ 九四",
+      "classical_text": "九四：貞吉悔亡，憧憧往來，朋從爾思。",
+      "content": "Hào bốn nói đến ảnh hưởng qua lại và tâm trí dao động. Cách đọc dự án nhấn mạnh ảnh hưởng tốt đến từ sự nhất quán và chân thành, không phải thao túng người khác bằng suy tính liên tục.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸 — Cửu Ngũ 九五",
+      "classical_text": "九五：咸其脢，无悔。",
+      "content": "Hào năm nói đến cảm ứng ở vùng lưng trên, ít biểu lộ hơn. Cách đọc hiện đại nhấn mạnh sự vững vàng và không phô trương; không diễn thành một điểm huyệt hoặc chẩn đoán cơ thể.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Hàm 咸 — Thượng Lục 上六",
+      "classical_text": "上六：咸其輔頰舌。",
+      "content": "Hào cuối mô tả ảnh hưởng ở hàm, má và lưỡi — phần dễ biểu hiện qua lời nói. Cách đọc dự án nhấn mạnh lời nói không đủ nếu thiếu hành động thật; không khuyến khích thao túng bằng ngôn từ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-38"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
