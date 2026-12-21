@@ -60,6 +60,7 @@ Các miền nghiên cứu bổ trợ trong inventory (khoa học nhân cách, h�
 - Hán Việt/Pinyin/Hán Nôm: 1.012 Hán-Việt, 1.012 Pinyin, 66 Hán Nôm, 43 dị thể là dữ liệu từ điển khởi đầu; không quy đổi trực tiếp thành 500 khối nội dung.
 - Tử Vi, Bát Tự, Phong thủy, Tả Ao, Sinh trắc vân tay, Chỉ tay, Nhân tướng, Thần số học, Kinh Dịch và Quẻ Quan Âm: hiện chưa có bộ 500 khối độc lập nào được kiểm kê là hoàn chỉnh và được nghiệm thu.
 - Engine lịch âm/tiết khí vừa xây là nền tảng tính toán, không phải 500 khối nội dung và không phải luận giải production.
+- Batch nội bộ mới: **128 khối nháp**, 8 khối/module cho 16 module độc lập (Tử Vi, Bát Tự, Bát Trạch, Huyền Không, Tả Ao, vân tay, chỉ tay, nhân tướng, Pythagoras, Chaldean, Kinh Dịch, Quẻ Quan Âm, Khoa nghi, Sớ, Hán Việt, Hán Nôm). 128/128 ID duy nhất, 100% internal-only, không có URL trong thân nội dung; mọi source ID đều có trong source register. **Số được chuyên gia duyệt: 0.**
 
 ## 4. Schema bắt buộc cho mỗi khối
 
