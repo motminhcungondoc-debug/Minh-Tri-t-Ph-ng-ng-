@@ -1,0 +1,155 @@
+{
+  "module_id": "BAT_TU_TU_TRU",
+  "module_name": "Bát Tự / Tứ Trụ",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "BT-001",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Cấu trúc bốn trụ",
+      "content": "Bát Tự tổ chức dữ liệu thời điểm sinh thành bốn trụ năm, tháng, ngày và giờ; mỗi trụ gồm một thiên can và một địa chi. Tên gọi tám chữ mô tả cấu trúc ký hiệu, không tự chứng minh rằng tám chữ dự báo được tương lai.",
+      "key_points": [
+        "Bốn trụ phải có nguồn lịch pháp rõ",
+        "Tách phép lập trụ khỏi phần luận giải"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-002",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Tháng tiết khí, không phải tháng âm",
+      "content": "Trong cách lập Bát Tự phổ biến, trụ tháng dựa trên các tiết Jie theo kinh độ Mặt Trời, không lấy số tháng âm lịch làm tháng trụ. Lịch âm vẫn có thể được hiển thị cho mục đích tham khảo, nhưng không được dùng thay ranh giới tiết khí.",
+      "key_points": [
+        "Tách lịch âm và tiết khí",
+        "Ghi chính xác thời điểm ranh giới"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-003",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Hai mươi bốn tiết khí",
+      "content": "Hai mươi bốn tiết khí là các mốc cách nhau 15 độ kinh độ biểu kiến của Mặt Trời. Trong Bát Tự, mười hai tiết Jie là ranh giới chuyển tháng; mười hai mốc còn lại là Zhongqi. Engine phải phân biệt hai nhóm này thay vì chỉ tra ngày gần đúng.",
+      "key_points": [
+        "Tính thời điểm thiên văn, không chỉ ngày lịch",
+        "Lưu UTC và giờ địa phương"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-004",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Ranh giới năm tại Lập Xuân",
+      "content": "Theo quy tắc đang triển khai, trụ năm đổi tại thời điểm Lập Xuân 315 độ, không tự đổi vào giao thừa âm lịch. Người sinh sát thời điểm này cần cảnh báo vùng bất định và kiểm tra ephemeris độc lập.",
+      "key_points": [
+        "Lập Xuân là ranh giới của profile này",
+        "Không áp dụng ngầm cho trường phái khác"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-005",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Trụ tháng và Ngũ Hổ Độn",
+      "content": "Trụ tháng lấy địa chi theo tiết Jie gần nhất đã qua; thiên can tháng được suy từ thiên can năm theo quy tắc Ngũ Hổ Độn. Phải lưu cả tiết Jie cuối, chỉ số tháng tính từ Dần và bảng can-chi đã dùng để người kiểm toán tái lập kết quả.",
+      "key_points": [
+        "Lưu tiết Jie cuối cùng",
+        "Test 12 tháng và ranh giới"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-006",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Trụ ngày và vòng lục thập hoa giáp",
+      "content": "Trụ ngày cần một mốc Can Chi ngày đã được kiểm tra độc lập và phép chuyển Julian Day Number chính xác. Không dùng một bảng tra không rõ nguồn hoặc tự suy từ ngày âm. Mốc neo, công thức và chính sách đổi ngày Tý phải được version hóa.",
+      "key_points": [
+        "Có anchor date độc lập",
+        "Kiểm thử liên tục qua ngày nhuận"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-007",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Trụ giờ và giờ Tý",
+      "content": "Địa chi giờ được xác định theo các khoảng hai giờ địa phương; thiên can giờ phụ thuộc thiên can ngày. Một số trường phái đổi ngày từ đầu giờ Tý, số khác theo nửa đêm; người dùng phải thấy chính sách được chọn, không được trộn hai cách.",
+      "key_points": [
+        "Lưu local standard time và offset",
+        "Boundary policy phải hiện rõ"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "BT-008",
+      "module_id": "BAT_TU_TU_TRU",
+      "title": "Ngũ hành và thập thần",
+      "content": "Ngũ hành, tàng can, thập thần và vượng suy là các lớp diễn giải truyền thống, không chỉ là phép đếm số lượng can-chi. Không kết luận dụng thần bằng một phép đếm đơn giản nếu chưa định nghĩa mùa sinh, nguyệt lệnh, căn khí, hợp-xung-hình-hại và trường phái luận.",
+      "key_points": [
+        "Không đếm hành rồi kết luận máy móc",
+        "Tách engine lịch pháp khỏi engine luận"
+      ],
+      "internal_provenance": [
+        "SRC-BT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
