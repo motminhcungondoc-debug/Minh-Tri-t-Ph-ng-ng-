@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Thái 泰",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-TAI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰",
+      "classical_text": "泰：小往大來，吉亨。",
+      "content": "Quẻ Thái mô tả sự giao thông giữa trời và đất, với hình tượng điều nhỏ đi và điều lớn đến. Trong truyền thống chú giải, đây là thời kỳ thông suốt nhưng vẫn có nguy cơ mất chừng mực khi mọi việc quá thuận. Không dùng quẻ để hứa hẹn thịnh vượng hoặc kết luận xã hội chắc chắn hòa bình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-TAI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰 — Sơ Cửu 初九",
+      "classical_text": "初九：拔茅茹，以其彙，征吉。",
+      "content": "Hình ảnh nhổ cỏ kéo theo cả rễ và các cây cùng nhóm gợi sức lan tỏa của hành động tập thể. Cách đọc hiện đại nhấn mạnh hợp tác và tác động dây chuyền; cần xem nhóm cùng hành động có chung mục tiêu và trách nhiệm hay không.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-TAI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰 — Cửu Nhị 九二",
+      "classical_text": "九二：包荒，用馮河，不遐遺，朋亡，得尚于中行。",
+      "content": "Hào hai nêu khả năng bao dung điều chưa hoàn chỉnh, dám vượt khó và không bỏ quên người ở xa. Các cụm “朋亡” và “中行” có cách chú giải khác nhau; không ép thành một khẩu hiệu quản trị duy nhất.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-TAI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰 — Cửu Tam 九三",
+      "classical_text": "九三：无平不陂，无往不復，艱貞无咎，勿恤其孚，于食有福。",
+      "content": "Hào ba nhắc rằng không có mặt phẳng nào không có dốc và không có tiến trình nào không có lúc quay lại. Cách đọc dự án nhấn mạnh chuẩn bị cho biến động ngay trong thời kỳ thuận lợi; không biến thành dự báo suy thoái.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-TAI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰 — Lục Tứ 六四",
+      "classical_text": "六四：翩翩，不富以其鄰，不戒以孚。",
+      "content": "Hào bốn mô tả sự chuyển động cùng hàng xóm và tín nhiệm không cần phòng bị quá mức. Cách đọc hiện đại nhấn mạnh chia sẻ và quan hệ cộng đồng; không khuyên bỏ qua kiểm soát rủi ro hoặc giao hết tài sản cho người khác.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-TAI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰 — Lục Ngũ 六五",
+      "classical_text": "六五：帝乙歸妹，以祉元吉。",
+      "content": "Hào năm dùng câu chuyện hôn phối hoàng gia trong bối cảnh xã hội cổ. Cần giữ nguyên văn cảnh lịch sử, không biến thành lời tiên đoán cưới hỏi hoặc chuẩn mực giới. Cách đọc dự án chỉ ghi nhận chủ đề liên kết giữa các bên có vị thế khác nhau.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-TAI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Thái 泰 — Thượng Lục 上六",
+      "classical_text": "上六：城復于隍，勿用師，自邑告命，貞吝。",
+      "content": "Hào cuối mô tả thành lũy sụp xuống hào và khuyên không dùng quân đội. Cách đọc hiện đại nhấn mạnh nhận biết cấu trúc đã suy yếu và tránh leo thang bằng cưỡng chế; không dự báo chiến tranh hoặc sụp đổ thật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-16"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
