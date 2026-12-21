@@ -332,6 +332,26 @@
       "url": "https://brill.com/display/book/9789004513945/BP000009.pdf",
       "use": "Scholarly textual analysis; do not reproduce copyrighted translation",
       "status": "open_access_academic_chapter"
+    },
+    {
+      "source_id": "SRC-KD-05",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kun hexagram received text",
+      "creator": "Chinese Text Project",
+      "year": "classical text / digital transcription",
+      "url": "https://ctext.org/book-of-changes/kun",
+      "use": "Cross-check Kun hexagram and line statements; verify against print edition before publication",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-06",
+      "module": "Kinh Dịch",
+      "title": "Xiang Zhuan — Kun",
+      "creator": "Chinese Text Project; Zhouyi Zhengyi base text",
+      "year": "classical commentary / digital transcription",
+      "url": "https://ctext.org/book-of-changes/kun4/ens",
+      "use": "Cross-check image commentary; do not copy modern translation",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
