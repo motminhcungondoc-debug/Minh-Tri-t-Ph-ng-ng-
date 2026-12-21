@@ -196,7 +196,7 @@ const forbiddenTerms = [
   /Metadata nội bộ/iu, /Tự kiểm tra chất lượng/iu,
   /source-register/iu, /thư viện nguồn/iu,
   /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu,
-  /zalo\\.me/iu, /0988559920/u, /09885599920/u
+  /zalo\.me/iu, /\bZalo\b/iu, /0988559920/u, /09885599920/u
 ];
 const allowedExternal = [
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
