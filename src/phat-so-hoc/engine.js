@@ -1,6 +1,6 @@
 (function(root){
   "use strict";
-  const VERSION="0.1.0";
+  const VERSION="0.2.0";
   const LAYOUT=Object.freeze([4,9,2,3,5,7,8,1,6]);
   const LENSES=Object.freeze([
     {id:"mindfulness",label:"Chánh niệm",question:"Tôi có nhận biết rõ điều đang diễn ra trước khi phản ứng không?",description:"Nhận diện trải nghiệm hiện tại và phản ứng của mình."},
