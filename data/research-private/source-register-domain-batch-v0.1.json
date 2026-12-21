@@ -642,6 +642,46 @@
       "url": "https://mouseia.org/texts/i-ching/section-28",
       "use": "Cross-check Da Guo original text and six line statements; compare print witness",
       "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-36",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kan hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/29-kan",
+      "use": "Cross-check Kan judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-37",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Li hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/30-li",
+      "use": "Cross-check Li judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-38",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xian hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/31-xian",
+      "use": "Cross-check Xian judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-39",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Heng hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/32-heng",
+      "use": "Cross-check Heng judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
