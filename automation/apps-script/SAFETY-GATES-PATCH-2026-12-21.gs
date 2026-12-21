@@ -147,7 +147,7 @@ function daySangNotion(dongChiDinh) {
     payload: JSON.stringify({
       parent: { page_id: parentId },
       properties: {
-        title: [{ text: { content: "[BẢN NHÁP] " + topic.substring(0, 180) } }]
+        title: { title: [{ text: { content: "[BẢN NHÁP] " + topic.substring(0, 180) } }] }
       },
       children: chunks
     }),
