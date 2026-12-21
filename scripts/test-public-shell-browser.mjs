@@ -67,9 +67,12 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),true);
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+    const aliasResponse = await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
+    assert.equal(aliasResponse.status(),200,'The preserved legacy app alias must remain reachable at '+width);
+    assert.match(await page.title(),/Minh Triết/u,'The legacy app alias must serve the approved app shell');
+    for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
       const response = await page.goto(base + path, {waitUntil:'networkidle'});
-      assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
+      assert.equal(response.status(),404,'Internal-only path must return 404: '+path+' at '+width);
     }
     assert.equal(errors.length,0,'Browser JS errors at width '+width+': '+errors.join('; '));
     if(width===390){
