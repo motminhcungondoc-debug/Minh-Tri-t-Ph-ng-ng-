@@ -16,6 +16,39 @@
  * G GitHub draft-branch status | H Founder approval (exact word DUYET)
  */
 
+function mtCallFreeAi_(apiKey, prompt) {
+  if (!apiKey) throw new Error("Thiếu OPENROUTER_API_KEY trong Script Properties.");
+  var url = "https://openrouter.ai/api/v1/chat/completions";
+  var response = UrlFetchApp.fetch(url, {
+    method: "post",
+    contentType: "application/json",
+    headers: {
+      "Authorization": "Bearer " + apiKey,
+      "Accept": "application/json",
+      "HTTP-Referer": "https://minh-triet-phuong-dong-public.onrender.com/",
+      "X-Title": "Minh Triet Phuong Dong"
+    },
+    payload: JSON.stringify({
+      model: "openrouter/free",
+      messages: [{ role: "user", content: String(prompt || "") }],
+      temperature: 0.2,
+      max_tokens: 5000
+    }),
+    muteHttpExceptions: true
+  });
+  var code = response.getResponseCode();
+  if (code !== 200) {
+    // Free-only: fail closed. Never retry against a paid model or a paid fallback.
+    throw new Error("OpenRouter free route HTTP " + code + ". Dừng tại đây; không tự chuyển sang model trả phí. " + response.getContentText().substring(0, 240));
+  }
+  var data = JSON.parse(response.getContentText());
+  var message = data && data.choices && data.choices[0] && data.choices[0].message;
+  if (!message || typeof message.content !== "string" || !message.content.trim()) {
+    throw new Error("OpenRouter trả về phản hồi rỗng/không đúng cấu trúc.");
+  }
+  return message.content.trim();
+}
+
 function mtSafeProperty_(key) {
   return PropertiesService.getScriptProperties().getProperty(key) || "";
 }
@@ -75,10 +108,7 @@ function xuLyMotDong(dong) {
       "Tách dữ kiện, quy ước truyền thống, giả thuyết dự án và câu hỏi cần xác minh.",
       "Không bịa nguồn, không gán diễn giải huyền học thành khoa học thực nghiệm."
     ].join("\n");
-    var research = goiAIThongMinh(apiKey, researchPrompt, [
-      "openai/gpt-oss-120b:free",
-      "meta-llama/llama-3.3-70b-instruct:free"
-    ]);
+    var research = mtCallFreeAi_(apiKey, researchPrompt);
     sheet.getRange(row, 4).setValue("OPENROUTER — BẢN NGHIÊN CỨU NỘI BỘ\n" + research);
 
     var finalPrompt = [
@@ -91,10 +121,7 @@ function xuLyMotDong(dong) {
       "Tách rõ dữ kiện, diễn giải truyền thống, giả thuyết và câu hỏi phản tư.",
       "Nếu thiếu căn cứ, ghi rõ giới hạn thay vì tự lấp chỗ trống."
     ].join("\n");
-    var raw = goiAIThongMinh(apiKey, finalPrompt, [
-      "google/gemma-3-27b-it:free",
-      "meta-llama/llama-3.3-70b-instruct:free"
-    ]);
+    var raw = mtCallFreeAi_(apiKey, finalPrompt);
     var parsed = mtSafeParseJson_(raw);
     var cleaned = mtSafeStripPublicReferences_(parsed);
     var finalJson = JSON.stringify(cleaned, null, 2);
@@ -297,10 +324,7 @@ function aiTuLenKeHoach() {
   var prompt = "Đề xuất tối đa 10 đề tài nghiên cứu Minh Triết mới, không trùng các đề tài sau:\n" +
     history.slice(-30).map(function(x) { return "- " + x; }).join("\n") +
     "\nMỗi dòng một đề tài, tiếng Việt, không lời dẫn. Không tự tạo công thức chưa được thẩm định.";
-  var raw = goiAIThongMinh(apiKey, prompt, [
-    "google/gemma-3-27b-it:free",
-    "meta-llama/llama-3.3-70b-instruct:free"
-  ]);
+  var raw = mtCallFreeAi_(apiKey, prompt);
   var lines = raw.split(/\r?\n/);
   var row = sheet.getLastRow() + 1;
   var added = 0;
