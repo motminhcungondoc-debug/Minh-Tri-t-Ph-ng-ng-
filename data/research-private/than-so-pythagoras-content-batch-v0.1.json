@@ -1,0 +1,155 @@
+{
+  "module_id": "THAN_SO_PYTHAGORAS",
+  "module_name": "Thần số học Pythagoras",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "PY-001",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Phân biệt số học và thần số học",
+      "content": "Số học là toán học nghiên cứu cấu trúc và tính chất của số; thần số học là hệ thống diễn giải biểu tượng gán ý nghĩa cho số. Không dùng uy tín của toán học để làm cho các diễn giải thần số học có vẻ đã được khoa học chứng minh.",
+      "key_points": [
+        "Tách phép cộng khỏi diễn giải",
+        "Không gọi biểu tượng là định luật"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-002",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Bảng chữ cái Pythagoras",
+      "content": "Các bảng thần số học Pythagoras thường quy đổi chữ cái sang số theo chu kỳ 1–9. Trước khi tính, phải chốt bảng chữ cái, cách xử lý dấu tiếng Việt, tên khai sinh/tên đang dùng và ký tự đặc biệt; nếu không, kết quả không thể tái lập.",
+      "key_points": [
+        "Công khai bảng mapping",
+        "Không tự bỏ dấu âm thầm"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-003",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Ngày sinh và tổng chữ số",
+      "content": "Phép cộng chữ số ngày sinh là một phép toán xác định, nhưng ý nghĩa gán cho kết quả là quy ước của hệ thống. Báo cáo phải cho người dùng xem từng bước cộng và không biến con số thành kết luận chắc chắn về tương lai.",
+      "key_points": [
+        "Hiển thị phép tính",
+        "Không dự báo số phận"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-004",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Số chủ đạo và số đặc biệt",
+      "content": "Một số trường phái giữ 11, 22 hoặc 33 như các trường hợp đặc biệt, trong khi trường phái khác rút gọn tiếp. Engine phải ghi rõ profile, không âm thầm thay đổi quy tắc giữa các phiên bản.",
+      "key_points": [
+        "Mỗi quy tắc có version",
+        "Không trộn các trường phái"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-005",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Kiểm định dự báo",
+      "content": "Một nghiên cứu năm 2017 kiểm tra số ngày sinh của người đoạt Nobel và không tìm thấy phân phối khác biệt có ý nghĩa so với ngẫu nhiên. Nghiên cứu này không kiểm định mọi khẳng định thần số học, nhưng không hỗ trợ tuyên bố rằng birth number dự báo thành tựu.",
+      "key_points": [
+        "Không khái quát quá nghiên cứu",
+        "Không quảng cáo khả năng dự báo"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-006",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Không gộp với Phật học",
+      "content": "Các nhóm pháp có số lượng trong kinh điển Phật giáo có ngữ cảnh giáo lý riêng. Không được dùng một bảng số Pythagoras để giải thích Tứ Diệu Đế, Ngũ Uẩn hoặc Thập Nhị Nhân Duyên như thể hai hệ có chung nguồn gốc.",
+      "key_points": [
+        "Tách nguồn và phương pháp",
+        "Không mượn danh kinh điển"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-007",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Ngôn ngữ báo cáo",
+      "content": "Nên dùng “theo quy ước Pythagoras của module…” và “câu hỏi tự phản tư” thay cho “bạn chắc chắn là…”. Không đưa ra quyết định nghề nghiệp, tài chính, tình cảm hoặc y tế thay người dùng.",
+      "key_points": [
+        "Dùng ngôn ngữ không định mệnh",
+        "Không tư vấn rủi ro cao"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PY-008",
+      "module_id": "THAN_SO_PYTHAGORAS",
+      "title": "Kiểm thử tái lập",
+      "content": "Mỗi phép quy đổi tên cần golden vectors gồm chữ có dấu, không dấu, khoảng trắng, tên ghép, ký tự đặc biệt và tên nhiều ngôn ngữ. Hai phiên bản phải lưu bảng mapping để khách có thể tái lập kết quả cũ.",
+      "key_points": [
+        "Test dữ liệu tiếng Việt",
+        "Lưu mapping version"
+      ],
+      "internal_provenance": [
+        "SRC-NS-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
