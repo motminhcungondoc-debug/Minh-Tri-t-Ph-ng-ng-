@@ -94,7 +94,7 @@ const hanGateStart = source.indexOf('function isHanSowText(value){');
 const hanGateEnd = source.indexOf('function makeSowPages(d,layer){', hanGateStart);
 assert.ok(hanGateStart >= 0 && hanGateEnd > hanGateStart, 'Han/Nom print gate helpers must be extractable');
 const hanGate = new Function(source.slice(hanGateStart, hanGateEnd) + '; return {isHanSowText, canPrintHanSow};')();
-assert.equal(hanGate.isHanSowText('謹疏\\n伏願慈悲鑒察。'), true);
+assert.equal(hanGate.isHanSowText('謹疏\n伏願慈悲鑒察。'), true);
 assert.equal(hanGate.isHanSowText('Kính dâng Tam Bảo, cúi xin chứng giám.'), false);
 assert.equal(hanGate.isHanSowText('謹疏 MINH TRIẾT'), false);
 assert.equal(hanGate.isHanSowText(''), false);
