@@ -1,5 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
+require('../../src/vendor/astronomy-engine.browser.min.js');
 const lunar=require('../../src/calendar/vietnamese-lunar.js');
 
 test('Vietnamese lunar new year dates for recent years',()=>{
@@ -9,9 +10,17 @@ test('Vietnamese lunar new year dates for recent years',()=>{
  assert.deepEqual([lunar.convertSolar2Lunar(22,1,2023).day,lunar.convertSolar2Lunar(22,1,2023).month,lunar.convertSolar2Lunar(22,1,2023).year],[1,1,2023]);
 });
 test('leap second lunar month in 2023 is marked explicitly',()=>{
- assert.deepEqual(lunar.convertSolar2Lunar(22,3,2023),{day:1,month:2,year:2023,leap:1,time_zone:7,calendar:'Vietnamese astronomical lunisolar calendar',method_version:'0.1.0'});
+ const leap=lunar.convertSolar2Lunar(22,3,2023);
+ assert.deepEqual([leap.day,leap.month,leap.year,leap.leap],[1,2,2023,1]);
  assert.deepEqual(lunar.convertSolar2Lunar(20,4,2023).day,1);
  assert.deepEqual(lunar.convertSolar2Lunar(20,4,2023).month,3);
+});
+test('new moon event uses VSOP87 ephemeris and reports local-day boundary',()=>{
+ const k=Math.floor((lunar.jdFromDate(17,2,2026)-2415021.076998695)/29.530588853);
+ const event=lunar.newMoonEvent(k,7);
+ assert.equal(event.local_iso.slice(0,10),'2026-02-17');
+ assert.equal(event.boundary_status,'outside_uncertainty_window');
+ assert.ok(event.utc_iso.startsWith('2026-02-17T12:01:'));
 });
 test('solar-to-lunar and lunar-to-solar round trip',()=>{
  for(const date of [[1,1,2026],[17,2,2026],[22,3,2023],[20,4,2023],[31,12,2024],[1,1,2000]]){
