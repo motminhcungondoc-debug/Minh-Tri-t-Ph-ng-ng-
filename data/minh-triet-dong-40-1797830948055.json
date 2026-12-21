@@ -1,0 +1,55 @@
+{
+  "de_tai": "Dao De Jing và Quản trị hiện đại: Ẩn đồ, đối chiếu bản dịch Legge và Wilhelm với lý thuyết đa nguyên của Carl Jung và Khoa học hành vi",
+  "nguyen_tac_han_nom": {
+    "ten_tac": "Đạo giáo (Dao De Jing)",
+    "nguoi_ban_nhat": "Lão Tử (Lao Tzu)",
+    "loai_tac_phan": "Đạo giáo, triết lý cổ đại Trung Quốc",
+    "nguon_ung_tuong": "Truyền tụng dưới dạng Hán Nôm tại Việt Nam và các nước Đông Á",
+    "dac_diem": [
+      "Tác phẩm không có chữ Hán nguyên bản mà được lưu truyền dưới hình thức Hán Nôm, sau đó phiên âm thành chữ Quốc ngữ",
+      "Nhấn mạnh tính đa nguyên, sự tương phản giữa các cặp đối tượng (ví dụ: cái nhỏ và cái lớn, trời và đất, thần và vật)",
+      "Thể hiện triết lý về cân bằng, không ngã ngược, và sự hòa hợp giữa lý tưởng và hiện thực"
+    ],
+    "phi_van_am": "Hán Nôm (tên cổ của chữ Việt), sau đó chuyển sang Quốc ngữ",
+    "cung_trung": "Văn hóa Đông Á, ảnh hưởng sâu rộng đến các nền văn minh hiện đại"
+  },
+  "duoc_chi_so_sach_nguoi_tay": {
+    "richard_wilhelm": {
+      "tu_dich": "Tao Te Ching (1934)",
+      "dac_diem_ban_dich": "Dùng 'Dao' (道) và 'De' (德) để thể hiện sự tương phản, không dịch nghĩa quá cụ thể",
+      "chu_giami": "Wilhelm nhấn mạnh tính phi nghĩa đen của 'Dao' và 'De'; tác phẩm là lời giáo về cách hành xử và cấu trúc vận hành của vũ trụ",
+      "phan_tich": "Bản dịch này là cơ sở cho các học giả về đa nguyên, và được Carl Jung tiếp nhận như một biểu tượng của sự kết hợp giữa hai thái cực của tâm hồn"
+    },
+    "james_legge": {
+      "tu_dich": "Tao Te Ching (1895)",
+      "dac_diem_ban_dich": "Dùng 'The Way' và 'The Virtue' (hoặc 'Tao' và 'De') với cấu trúc dịch thuật rõ ràng, sát nghĩa Hán",
+      "chu_giami": "Legge dịch sát nghĩa, nhấn mạnh tính biểu tượng của các cặp từ đối lập, và cung cấp phụ lục từ Hán",
+      "phan_tich": "Bản dịch của Legge cho thấy cách tiếp cận dịch thuật khác, có cấu trúc phân tích chi tiết hơn, hỗ trợ đối chiếu với các học giả khác"
+    },
+    "thomas_cleary": {
+      "tu_dich": "The Tao Te Ching (2004)",
+      "dac_diem_ban_dich": "Dựa trên bản dịch của Legge, bổ sung chú giải về đối tượng và bối cảnh",
+      "chu_giami": "Cleary nhấn mạnh tính ứng dụng thực tế của các quy tắc trong Đạo giáo cho quản trị và tổ chức",
+      "phan_tich": "Bản dịch hiện đại nhấn mạnh tính tương tác giữa các yếu tố đối lập, phù hợp với phân tích hành vi"
+    },
+    "alan_watts": {
+      "tu_dich": "The Wisdom of the Tao (sau khi mất)",
+      "dac_diem_ban_dich": "Không phải bản dịch chính thống mà là nhà phân tích, diễn giải theo hướng tâm lý học và truyền thống",
+      "chu_giami": "Watts nhấn mạnh tính đa nguyên như biểu tượng của sự đối lập giữa lý tưởng và hiện thực, giữa thế giới con người và thế giới tự nhiên",
+      "phan_tich": "Watts giúp người dùng thấy được sức mạnh của triết lý dưới lăng kính tâm lý học chiều sâu"
+    }
+  },
+  "phan_tich_tam_ly_hoc_va_khoa_hoc_hieu_duc": {
+    "carl_jung": {
+      "triet_luan": "Tính đa nguyên là biểu tượng của sự kết hợp giữa hai thái cực của tâm hồn: ý thức (conscious) và vô hình (unconscious), persona và animus",
+      "phat_tan": "Jung coi 'Dao' và 'De' như hai mặt của cùng một hiện tượng, cần hòa hợp để đạt tới sự thống nhất (individuation)",
+      "ap_dung_cho_quan_tri": "Tổ chức cần tôn trọng sự đa dạng trong các bên, không ép một chiều, tạo điều kiện cho các quan chức (persona) và tiềm thức (unconscious) đối thoại"
+    },
+    "khoa_hoc_hieu_duc": {
+      "triet_luan": "Ra quyết định dựa trên các quy tắc, mẫu lặp, phản hồi môi trường, và các mô hình hành vi được kiểm chứng",
+      "phat_tan": "Hành vi tổ chức tuân theo các mô hình: Tâm lý học học đường (classical) và học hành vi (behavioral) - tập trung vào hệ quả và điều kiện ảnh hưởng đến quyết định",
+      "ap_dung_cho_quan_tri": "Người dùng cần phân tích quy trình ra quyết định, xác định các yếu tố tác động (ví dụ: động lực, khuôn mẫu, môi trường), và thiết kế hệ thống phù hợp, tránh dựa vào tín hiệu tâm linh hoặc quan niệm mê tín"
+    },
+    "ket_qua_tong_hop": "Tổng hợp từ 3 góc nhìn: Nguyên tác Hán Nôm cung cấp nền tảng văn học, bản dịch và chú giải cung cấp bối cảnh học thuật, phân tích tâm lý và hành vi cung cấp cách vận dụng thực tế cho quản trị, nhấn mạnh tính đa nguyên như một khái niệm khoa học và thực tiễn."
+  }
+}
