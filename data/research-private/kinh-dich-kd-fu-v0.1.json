@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Phục 復",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-FU-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復",
+      "classical_text": "復：亨。出入无疾，朋來无咎。反復其道，七日來復。利有攸往。",
+      "content": "Quẻ Phục nói về sự trở lại và phục hồi sau một giai đoạn đi xa hoặc suy giảm. Câu “bảy ngày trở lại” thuộc hình thức thời gian biểu tượng của văn bản, không phải công thức dự báo một sự kiện sẽ xảy ra đúng bảy ngày. Bản diễn giải dự án nhấn mạnh nhận ra sai lệch sớm, sửa hướng và tạo điều kiện cho phục hồi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FU-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復 — Sơ Cửu 初九",
+      "classical_text": "初九：不遠復，无祗悔，元吉。",
+      "content": "Hào đầu nói đến việc quay lại khi chưa đi quá xa, nên không phải hối tiếc lớn. Cách đọc hiện đại nhấn mạnh sửa sai sớm trước khi thói quen xấu bén rễ; không dùng để dự báo bệnh tật hoặc sự kiện trong một ngày cụ thể.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FU-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復 — Lục Nhị 六二",
+      "classical_text": "六二：休復，吉。",
+      "content": "Hào hai mô tả sự trở lại yên ổn và thuận. Cách đọc dự án nhấn mạnh phục hồi có hỗ trợ, không cần phô trương; không biến thành lời khuyên trì hoãn điều trị hoặc tìm kiếm trợ giúp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FU-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復 — Lục Tam 六三",
+      "classical_text": "六三：頻復，厲，无咎。",
+      "content": "Hào ba nói đến việc trở lại nhiều lần và có nguy cơ. Cách đọc hiện đại nhấn mạnh quá trình sửa đổi có thể không thẳng; cần nhận diện nguyên nhân tái diễn và điều chỉnh điều kiện, không kết tội người đang cố thay đổi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FU-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復 — Lục Tứ 六四",
+      "classical_text": "六四：中行獨復。",
+      "content": "Hào bốn mô tả một người trở lại một mình trong nhóm. Cách đọc dự án nhấn mạnh giữ nguyên tắc ngay cả khi số đông chưa đổi hướng; không khuyến khích cô lập hoặc đối đầu vô ích.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FU-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復 — Lục Ngũ 六五",
+      "classical_text": "六五：敦復，无悔。",
+      "content": "Hào năm nói đến sự trở lại chân thành và sâu sắc. Cách đọc hiện đại nhấn mạnh thay đổi có nền tảng và bền vững, không chỉ là lời hứa nhất thời.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FU-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phục 復 — Thượng Lục 上六",
+      "classical_text": "上六：迷復，凶。有災眚。用行師，終有大敗。以其國君凶，至于十年不克征。",
+      "content": "Hào cuối mô tả việc lạc đường và không thể trở lại đúng lúc, kéo theo hậu quả lớn trong ngôn ngữ quân sự cổ. Không dùng để dự báo chiến tranh hoặc tai họa; cách đọc hiện đại nhấn mạnh sự cố chấp có thể làm vấn đề lan rộng nếu bỏ qua cơ hội sửa sai.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-31"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
