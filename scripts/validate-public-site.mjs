@@ -62,6 +62,8 @@ const phongThuy = await readFile(resolve(root, 'phong-thuy/index.html'), 'utf8')
 assert.match(phongThuy, /Hồ sơ gia chủ/u);
 assert.match(phongThuy, /Không gian Thầy/u);
 assert.match(phongThuy, /Học viện/u);
+assert.match(phongThuy, /manifest\\.webmanifest/u);
+assert.match(phongThuy, /navigator\\.serviceWorker\\.register/u);
 assert.match(phongThuy, /localStorage/u);
 assert.match(phongThuy, /Bát Trạch/u);
 assert.match(phongThuy, /Huyền Không/u);
