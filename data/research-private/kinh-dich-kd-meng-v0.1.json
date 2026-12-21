@@ -1,0 +1,138 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Mông 蒙",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-MENG-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙",
+      "classical_text": "蒙：亨。匪我求童蒙，童蒙求我。初筮告，再三瀆，瀆則不告。利貞。",
+      "content": "Quẻ Mông nói về trạng thái non nớt/chưa sáng tỏ và quan hệ giữa người học với người hướng dẫn. Quái từ nhấn mạnh người học chủ động tìm đến sự chỉ dẫn và thái độ nghiêm túc khi hỏi. Không dùng hình tượng “đồng mông” để hạ thấp người mới học; cũng không lấy câu về hỏi nhiều lần làm lý do ngăn cản việc chất vấn hoặc tìm hiểu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MENG-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙 — Sơ Lục 初六",
+      "classical_text": "初六：發蒙，利用刑人，用說桎梏，以往吝。",
+      "content": "Hào đầu nói đến việc khai mở trạng thái chưa hiểu, có nhắc đến hình phạt và tháo bỏ xiềng xích trong văn cảnh cổ. Nội dung này phải được giải thích lịch sử, không phải khuyến nghị trừng phạt thân thể. Cách đọc hiện đại nên nhấn vào kỷ luật có giới hạn, sửa sai và tháo gỡ điều cản trở học tập.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MENG-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙 — Cửu Nhị 九二",
+      "classical_text": "九二：包蒙吉；納婦吉；子克家。",
+      "content": "Hào hai nói đến khả năng bao dung người chưa hiểu và hình ảnh gia đình theo trật tự xã hội cổ. Cần đặt các mô tả hôn nhân/gia đình trong bối cảnh lịch sử, không biến chúng thành chuẩn mực giới hoặc lời tiên đoán hôn nhân. Bản diễn giải dự án nhấn vào khả năng hướng dẫn và nâng đỡ người mới học.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MENG-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙 — Lục Tam 六三",
+      "classical_text": "六三：勿用取女，見金夫，不有躬，无攸利。",
+      "content": "Hào ba dùng ngôn ngữ hôn nhân và quan niệm nữ giới của xã hội cổ. Đây là văn bản lịch sử cần chú giải phê bình, không phải lời khuyên chọn vợ/chồng hoặc đánh giá đạo đức phụ nữ ngày nay. Không dùng hào này để phán xét người hỏi hoặc người thân.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MENG-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙 — Lục Tứ 六四",
+      "classical_text": "六四：困蒙，吝。",
+      "content": "Hào bốn mô tả tình trạng bị kẹt trong sự chưa hiểu, khó tiếp cận sự chỉ dẫn. Cách đọc hiện đại là nhận biết khi người học thiếu nền tảng hoặc thiếu người hướng dẫn phù hợp. Không quy mọi khó khăn học tập thành lỗi cá nhân.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MENG-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙 — Lục Ngũ 六五",
+      "classical_text": "六五：童蒙，吉。",
+      "content": "Hào năm mô tả người học ở vị trí trung tâm với thái độ mềm dẻo và biết tiếp nhận hướng dẫn. Cách đọc dự án nhấn mạnh sự khiêm tốn và khả năng học hỏi, không coi sự non trẻ là phẩm chất cố định hoặc thấp kém.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-MENG-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Mông 蒙 — Thượng Cửu 上九",
+      "classical_text": "上九：擊蒙，不利為寇，利禦寇。",
+      "content": "Hào cuối phân biệt việc ngăn điều gây hại với hành động xâm lấn. Cách đọc hiện đại có thể nhấn mạnh bảo vệ môi trường học tập và đặt ranh giới trước hành vi gây hại. Không diễn giải thành sự cho phép bạo lực hoặc trừng phạt người học.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-08",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
