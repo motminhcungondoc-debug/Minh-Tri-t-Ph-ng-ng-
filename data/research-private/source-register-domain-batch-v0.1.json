@@ -192,6 +192,46 @@
       "url": "",
       "use": "Do not borrow Pythagorean mappings or assert predictive validity",
       "status": "needs_source_research"
+    },
+    {
+      "source_id": "SRC-DY-01",
+      "module": "Duyên Khởi",
+      "title": "SN 12.1 Paṭiccasamuppāda Sutta",
+      "creator": "Saṃyutta Nikāya; translation by Bhikkhu Bodhi",
+      "year": "ancient text / modern translation",
+      "url": "https://suttacentral.net/sn12.1/en/bodhi",
+      "use": "Primary text for standard 12-link formula and cessation sequence; translation license must be checked before reuse",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-DY-02",
+      "module": "Duyên Khởi",
+      "title": "SN 22.59 Anattalakkhaṇa Sutta",
+      "creator": "Saṃyutta Nikāya; translation by Bhikkhu Bodhi",
+      "year": "ancient text / modern translation",
+      "url": "https://suttacentral.net/sn22.59/en/bodhi",
+      "use": "Primary text for five aggregates and non-self; translation rights to be checked",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-DY-03",
+      "module": "Duyên Khởi",
+      "title": "Dependent Arising and Interdependence",
+      "creator": "Bhikkhu Anālayo",
+      "year": 2021,
+      "url": "https://link.springer.com/article/10.1007/s12671-020-01544-x",
+      "use": "Academic discussion of dependent arising and interdependence",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-DY-04",
+      "module": "Duyên Khởi",
+      "title": "Conditionality (idappaccayatā) in the Pāli Discourses of the Buddha",
+      "creator": "Andrea Sangiacomo",
+      "year": 2025,
+      "url": "https://www.mdpi.com/2409-9287/10/3/61",
+      "use": "A modern scholarly interpretation of conditionality; not a universal consensus",
+      "status": "peer_reviewed"
     }
   ]
 }
