@@ -282,6 +282,36 @@
       "url": "https://suttacentral.net/sn48.9/en/bodhi",
       "use": "Five faculties; compare with five powers",
       "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PSH-01",
+      "module": "Phật Số Học",
+      "title": "Project-defined S/R/D/M/Y arithmetic engine v0.2 and unit tests",
+      "creator": "Minh Triết project",
+      "year": 2026,
+      "url": "",
+      "use": "Reproducible arithmetic definitions and test vectors; not evidence of predictive validity",
+      "status": "project_method"
+    },
+    {
+      "source_id": "SRC-PSH-02",
+      "module": "Phật Số Học",
+      "title": "Project-defined Lo Shu display convention",
+      "creator": "Minh Triết project",
+      "year": 2026,
+      "url": "",
+      "use": "Fixed 3x3 arrangement used only as a symbolic display; not a Buddhist canonical source",
+      "status": "project_convention"
+    },
+    {
+      "source_id": "SRC-PSH-03",
+      "module": "Phật Số Học",
+      "title": "Project-defined 12 reflection axes",
+      "creator": "Minh Triết project",
+      "year": 2026,
+      "url": "",
+      "use": "Self-report reflection taxonomy; not canonical 12 căn cơ and not a psychological diagnostic",
+      "status": "project_model"
     }
   ]
 }
