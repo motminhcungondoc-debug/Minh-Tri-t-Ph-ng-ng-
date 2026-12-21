@@ -231,7 +231,6 @@
       "fields": [
         "drafter",
         "household",
-        "year",
         "date",
         "place",
         "annual_commitment"
@@ -256,14 +255,6 @@
           "required": true,
           "max_length": 300,
           "internal_help_vi": "Tên hộ/gia đình"
-        },
-        {
-          "key": "year",
-          "han_label": "歲序",
-          "input_type": "text",
-          "required": true,
-          "max_length": 300,
-          "internal_help_vi": "Năm/niên thứ do người dùng xác nhận"
         },
         {
           "key": "date",
@@ -304,8 +295,7 @@
         "drafter",
         "enterprise_name",
         "business_place",
-        "date",
-        "business_commitment"
+        "date"
       ],
       "text_han": "伏以業由勤立，信以久成；利當取正，財當取義。今有立疏人【立疏人】，於【年月日】在【營業處所】，為【事業名稱】啟業之始，謹陳所志。伏願經營有度，交易以誠；所售之物，明其品質；所行之事，守其法度；待人以信，不欺不詐；用財有節，不貪不奪。遇競爭而不失正道，逢困難而能檢討改進；所得之利，先盡責任，再圖發展，並以所能回饋社會。此願不求暴利，不許必成；惟願勤勞有序，決策有據，眾人各安其職。謹具此疏，敬申開業立信之願。",
       "internal_translation_vi": "Văn bản khai nghiệp nhấn mạnh chất lượng, minh bạch, tuân thủ pháp luật, cạnh tranh chính đáng, trách nhiệm với người lao động và xã hội; không cầu lợi bất chính hay hứa chắc thành công.",
@@ -343,14 +333,6 @@
           "required": true,
           "max_length": 300,
           "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
-        },
-        {
-          "key": "business_commitment",
-          "han_label": "立業之志",
-          "input_type": "textarea",
-          "required": true,
-          "max_length": 2000,
-          "internal_help_vi": "Cam kết kinh doanh có trách nhiệm"
         }
       ],
       "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render."
