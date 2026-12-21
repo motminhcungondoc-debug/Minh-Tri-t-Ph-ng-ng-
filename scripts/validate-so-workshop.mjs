@@ -88,6 +88,9 @@ assert.doesNotMatch(html, /id="soLoadModernSample"/, 'The prohibited Quốc ng�
 assert.doesNotMatch(html, /Original Vietnamese drafts for demonstration/, 'No modern Quốc ngữ sớ sample script may remain');
 assert.doesNotMatch(html, /option value="quocngu"/, 'The sớ reader must not offer a Quốc ngữ sớ layer');
 assert.match(html, /function canPrintHanSow\(d\)/, 'Printing must require specialist and Founder approval');
+assert.match(html, /function canPrintHanSow\(d\)\{return false/u, 'Official printing must stay locked until server-side Founder authentication exists');
+assert.match(html, /id="soPrint" type="button" disabled/u, 'Single-document print control must remain disabled');
+assert.match(html, /id="soPrintBatch" type="button" disabled/u, 'Batch print control must remain disabled');
 assert.match(html, /function isHanSowText\(value\)/, 'The Han/Nom-only text validator must exist');
 assert.match(html, /navigator\.clipboard\.writeText\(isHanSowText\(d\.content\)\?d\.content:""\)/, 'Copy action must copy only Han/Nom sớ text');
 const hanGateStart = source.indexOf('function isHanSowText(value){');
@@ -98,7 +101,7 @@ assert.equal(hanGate.isHanSowText('謹疏\n伏願慈悲鑒察。'), true);
 assert.equal(hanGate.isHanSowText('Kính dâng Tam Bảo, cúi xin chứng giám.'), false);
 assert.equal(hanGate.isHanSowText('謹疏 MINH TRIẾT'), false);
 assert.equal(hanGate.isHanSowText(''), false);
-assert.equal(hanGate.canPrintHanSow({content:'謹疏',editor:'Reviewer Hán văn',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'founder_approved',rights:'project_original'}), true);
+assert.equal(hanGate.canPrintHanSow({content:'謹疏',editor:'Reviewer Hán văn',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'founder_approved',rights:'project_original'}), false, 'Client-supplied reviewer fields must never unlock official printing');
 assert.equal(hanGate.canPrintHanSow({content:'謹疏',editor:'',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'founder_approved',rights:'project_original'}), false);
 assert.equal(hanGate.canPrintHanSow({content:'謹疏',editor:'Reviewer Hán văn',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'draft',rights:'project_original'}), false);
 assert.equal(hanGate.canPrintHanSow({content:'Kính dâng',editor:'Reviewer Hán văn',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'founder_approved',rights:'project_original'}), false);
