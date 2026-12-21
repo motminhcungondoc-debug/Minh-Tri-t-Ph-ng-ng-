@@ -161,7 +161,7 @@ Nguồn tham khảo nội bộ:
 
 ## 11. Trạng thái v0.1
 
-Đã có: hồ sơ gia chủ cục bộ, mô hình 3D khái niệm có thể xoay, nhập góc phương vị, phân cung địa lý 8 hướng, ghi chú khu vực, checklist hành nghề, nội dung học viện cơ bản, báo cáo in và xuất JSON.
+Đã có: hồ sơ gia chủ cục bộ; mô hình 3D khái niệm có thể xoay; nhập phương vị thủ công và thử cảm biến thiết bị có cảnh báo sai số; phân cung địa lý 8 hướng; chọn tầng 1–5; nhập chiều dài/rộng từng khu vực và tính diện tích; ghi chú khu vực; checklist hành nghề; nội dung học viện cơ bản; báo cáo in/PDF và xuất JSON; manifest và cache offline. Các trang public trong build đã bỏ điểm đến Zalo chưa xác minh.
 
 Chưa có: mặt bằng tỷ lệ/đa tầng, upload ảnh/PDF, đo la bàn từ cảm biến đã hiệu chuẩn, 24 sơn, engine Bát Trạch, Tam Hợp, Huyền Không, CRM cloud, tài khoản, phân quyền, thanh toán, đồng bộ, đào tạo có chấm tự động và phản biện chuyên gia độc lập.
 
