@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tùy 隨",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-SUI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨",
+      "classical_text": "隨：元亨。利貞。无咎。",
+      "content": "Quẻ Tùy nói về sự theo, thích ứng và quan hệ giữa người dẫn dắt với người đi theo. Chú giải cổ nhấn mạnh theo điều chính đáng, không chạy theo phe nhóm hoặc điều sai. Bản diễn giải dự án xem đây là bài học về lắng nghe và thích ứng mà vẫn giữ nguyên tắc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨 — Sơ Cửu 初九",
+      "classical_text": "初九：官有渝，貞吉。出門交有功。",
+      "content": "Hào đầu nói đến việc thay đổi đối tượng hoặc cách theo đuổi, nhưng phải giữ chính đáng và mở rộng giao tiếp. Cách đọc hiện đại nhấn mạnh thay đổi có nguyên tắc và học hỏi từ người ngoài nhóm quen thuộc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨 — Lục Nhị 六二",
+      "classical_text": "六二：係小子，失丈夫。",
+      "content": "Hào hai mô tả sự gắn với điều nhỏ mà bỏ lỡ người trưởng thành/đáng tin hơn theo ngôn ngữ cổ. Không dùng “tiểu tử” để hạ thấp ai; cách đọc dự án là cân nhắc điều mình đang ưu tiên và cơ hội bị bỏ qua.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨 — Lục Tam 六三",
+      "classical_text": "六三：係丈夫，失小子。隨有求得，利居貞。",
+      "content": "Hào ba đảo chiều so với hào hai: chọn theo người có kinh nghiệm hơn và bỏ điều nhỏ, nhưng vẫn cần giữ chính đáng. Không diễn thành lời khuyên chọn bạn đời hoặc lệ thuộc vào người có quyền.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨 — Cửu Tứ 九四",
+      "classical_text": "九四：隨有獲，貞凶。有孚在道，以明，何咎。",
+      "content": "Hào bốn cảnh báo việc có được người theo mình có thể tạo nguy cơ nếu quyền lực và lòng tin không minh bạch. Cách đọc hiện đại nhấn mạnh trách nhiệm của người có ảnh hưởng và sự rõ ràng trong quan hệ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨 — Cửu Ngũ 九五",
+      "classical_text": "九五：孚于嘉，吉。",
+      "content": "Hào năm nói đến lòng tin đặt vào điều tốt đẹp. Cách đọc dự án nhấn mạnh chọn giá trị và hành động đáng tin cậy làm điểm tựa; không biến thành lời hứa rằng mọi quan hệ sẽ thành công.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SUI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tùy 隨 — Thượng Lục 上六",
+      "classical_text": "上六：拘係之，乃從維之。王用亨于西山。",
+      "content": "Hào cuối dùng hình ảnh ràng buộc và nghi lễ dâng tế ở Tây Sơn. Cần phân biệt chữ 亨/享 theo ấn bản; không biến nghi thức cổ thành hướng dẫn cúng lễ hiện đại hoặc lời bảo đảm linh ứng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-23"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
