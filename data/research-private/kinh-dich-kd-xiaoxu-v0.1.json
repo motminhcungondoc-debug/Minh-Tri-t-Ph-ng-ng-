@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tiểu Súc 小畜",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-XIAOXU-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜",
+      "classical_text": "小畜：亨。密雲不雨，自我西郊。",
+      "content": "Quẻ Tiểu Súc nói đến sự tích lũy và kiềm chế ở quy mô nhỏ: mây dày nhưng chưa thành mưa. Hình tượng nhấn mạnh việc có điều kiện nhưng chưa đủ để tạo kết quả hoàn chỉnh. Không dùng quẻ để dự báo thời tiết; cách đọc dự án tập trung vào tích lũy, giới hạn và thời điểm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOXU-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜 — Sơ Cửu 初九",
+      "classical_text": "初九：復自道，何其咎，吉。",
+      "content": "Hào đầu nói đến việc quay lại đúng đường của mình. Cách đọc hiện đại nhấn mạnh điều chỉnh sớm trước khi sai lệch tích tụ; không biến “quay lại” thành lời khuyên từ bỏ mọi thay đổi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOXU-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜 — Cửu Nhị 九二",
+      "classical_text": "九二：牽復，吉。",
+      "content": "Hào hai mô tả sự kéo nhau trở lại. Có thể đọc như sức mạnh của hỗ trợ và nhắc nhở lẫn nhau; không đồng nghĩa với việc gây áp lực buộc người khác phải theo mình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOXU-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜 — Cửu Tam 九三",
+      "classical_text": "九三：車說輹，夫妻反目。",
+      "content": "Hào ba dùng hình ảnh xe hỏng bộ phận nối bánh và vợ chồng bất hòa. Đây là biểu tượng về phối hợp bị đứt gãy; không dự đoán ly hôn hoặc khuyên người hỏi chịu đựng quan hệ bạo lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOXU-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜 — Lục Tứ 六四",
+      "classical_text": "六四：有孚，血去惕出，无咎。",
+      "content": "Hào bốn nhấn mạnh lòng tin và việc thoát khỏi tình trạng nguy hiểm/lo sợ. Cần ghi nhận dị bản chữ và cách chú giải; không diễn thành dự báo chảy máu hoặc bệnh tật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOXU-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜 — Cửu Ngũ 九五",
+      "classical_text": "九五：有孚攣如，富以其鄰。",
+      "content": "Hào năm mô tả sự gắn kết bằng tín nhiệm và chia sẻ lợi ích với người xung quanh. Cách đọc hiện đại nhấn mạnh thịnh vượng có tính cộng đồng, không phải chỉ tích lũy riêng mình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XIAOXU-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiểu Súc 小畜 — Thượng Cửu 上九",
+      "classical_text": "上九：既雨既處，尚得載，婦貞厲，月幾望，君子征凶。",
+      "content": "Hào cuối nói đến lúc mưa đã đến và sự tích lũy đã đủ, nhưng vẫn có cảnh báo về tiến bước quá mức. Câu chữ có hình ảnh giới tính và trăng gần tròn theo xã hội cổ; không dùng để áp đặt vai trò phụ nữ hoặc dự báo hôn nhân.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-14"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
