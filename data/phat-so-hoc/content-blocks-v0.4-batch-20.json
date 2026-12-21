@@ -1,0 +1,531 @@
+{
+  "schema_version": "0.4.0",
+  "title": "Phật Số Học — batch 20 khối về các nhóm pháp số trong Nikāya và truyền thống Phật giáo",
+  "status": "internal_draft_needs_independent_review",
+  "publication_status": "internal_only",
+  "policy": "Đây là nội dung biên soạn/diễn giải phục vụ giáo dục và tự quán. Các danh mục số trong kinh điển không phải phép tính ngày sinh, không dự báo vận mệnh và không được trình bày như công cụ khoa học đo lường cá nhân. Phân biệt Nikāya, Theravāda chú giải và Đại thừa. Không đưa provenance hoặc URL nguồn ra giao diện công khai.",
+  "blocks": [
+    {
+      "block_id": "PSH-BUD-032",
+      "title": "Tứ Chánh Cần: bốn hướng điều phục và nuôi dưỡng",
+      "domain": "buddhist",
+      "topic": "four_right_efforts",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Tứ Chánh Cần trình bày bốn nỗ lực có định hướng: ngăn điều bất thiện chưa sinh, đoạn trừ điều bất thiện đã sinh, làm phát sinh điều thiện chưa sinh và duy trì điều thiện đã sinh. Đây là khung thực hành, không phải bốn kiểu người hay bốn kết quả của ngày sinh. Khi biên soạn, cần phân biệt cách dịch giữa các truyền thống và giải thích hành động cụ thể thay vì biến danh mục thành khẩu hiệu.",
+      "questions": [
+        "Tôi đang muốn ngăn điều gì trước khi nó phát triển?",
+        "Điều bất thiện nào đã xuất hiện cần được xử lý?",
+        "Điều thiện nào tôi cần duy trì bằng hành động cụ thể?"
+      ],
+      "action_steps": [
+        "Viết một tình huống thực tế",
+        "Chọn một hành động phòng ngừa và một hành động nuôi dưỡng có thể đánh giá lại."
+      ],
+      "exclusions": [
+        "Không dùng bốn nỗ lực để phán xét người khác",
+        "Không suy ra năng lực tu tập từ ngày sinh hoặc tên gọi."
+      ],
+      "internal_provenance": [
+        "SN 49 — Sammappadhāna-saṃyutta; đối chiếu DN 22/MN 10 và bản dịch Pāli trước khi nghiệm thu."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-033",
+      "title": "Tứ Như Ý Túc: bốn nền tảng của sự thành tựu",
+      "domain": "buddhist",
+      "topic": "four_bases_of_spiritual_power",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Tứ Như Ý Túc gồm dục, tinh tấn, tâm và thẩm sát được tu tập cùng định và nỗ lực thích hợp. SN 51.1 mô tả bốn nền tảng này như các điều kiện tu tập dẫn từ bờ gần sang bờ xa. Trong nội dung phổ thông, cần giải thích nghĩa thực hành và tránh khai thác nghĩa thần thông để quảng cáo năng lực siêu nhiên. Không được đồng nhất “thành tựu” với thành công tài chính hay địa vị xã hội.",
+      "questions": [
+        "Tôi đang có động lực nào?",
+        "Nỗ lực của tôi có đều đặn và đúng hướng không?",
+        "Tôi đã kiểm tra giả định trước khi hành động chưa?"
+      ],
+      "action_steps": [
+        "Chia mục tiêu thành bước nhỏ",
+        "Theo dõi động lực, sự bền bỉ và khả năng tự điều chỉnh."
+      ],
+      "exclusions": [
+        "Không hứa hẹn thần thông",
+        "Không gán bốn nền tảng cho bốn con số cá nhân."
+      ],
+      "internal_provenance": [
+        "SN 51.1 Apārasutta; SN 51 — Iddhipāda-saṃyutta; cần reviewer xác định thuật ngữ Hán-Việt và cách dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-034",
+      "title": "Ngũ Căn: năm năng lực cần được nuôi dưỡng cân bằng",
+      "domain": "buddhist",
+      "topic": "five_faculties",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "SN 48.10 nêu năm căn: tín, tấn, niệm, định và tuệ. Đây là các năng lực tu tập cần được phát triển và phối hợp, không phải năm đặc điểm bẩm sinh có thể đọc ra từ ngày sinh. Khi trình bày, nên giải thích từng căn trong bối cảnh tu học và mối quan hệ cân bằng giữa chúng; không biến tín thành tin mù quáng hoặc tuệ thành trí thông minh đo bằng điểm số.",
+      "questions": [
+        "Tôi đang dựa vào niềm tin có kiểm chứng hay chỉ tin theo?",
+        "Nỗ lực của tôi có đi cùng tỉnh thức và hiểu biết không?"
+      ],
+      "action_steps": [
+        "Chọn một năng lực cần rèn",
+        "Ghi lại một hành vi cụ thể thể hiện năng lực ấy trong tuần."
+      ],
+      "exclusions": [
+        "Không xếp hạng căn cơ",
+        "Không suy IQ, phẩm chất hay trình độ tâm linh từ số học."
+      ],
+      "internal_provenance": [
+        "SN 48.10 Indriyavibhaṅga Sutta; đối chiếu SN 48 và các bản dịch khác."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-035",
+      "title": "Ngũ Lực: năm năng lực khi được củng cố",
+      "domain": "buddhist",
+      "topic": "five_powers",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Ngũ Lực thường được trình bày cùng năm căn: tín, tấn, niệm, định và tuệ. Cách gọi “lực” nhấn mạnh khả năng vững vàng, không dễ bị các trạng thái đối nghịch lấn át; tuy nhiên, cách giải thích chi tiết cần đặt trong văn cảnh kinh luận và truyền thống. Đây là cấu trúc giáo lý, không phải năm mức điểm để đánh giá khách hàng hay xác định người nào cao thấp.",
+      "questions": [
+        "Điều gì thường làm tôi mất niềm tin có căn cứ?",
+        "Tôi có thể duy trì chánh niệm trong hoàn cảnh nào?"
+      ],
+      "action_steps": [
+        "Đối chiếu một quyết định với dữ kiện",
+        "Lập kế hoạch rèn luyện đều đặn thay vì tìm kết quả tức thời."
+      ],
+      "exclusions": [
+        "Không dùng Ngũ Lực làm thang đo nhân cách",
+        "Không tuyên bố dự án có thể đo mức độ chứng ngộ."
+      ],
+      "internal_provenance": [
+        "SN 50 — Balasaṃyutta; đối chiếu SN 48.10 về năm căn; cần reviewer xác minh các bản song hành."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-036",
+      "title": "Thất Giác Chi: bảy yếu tố hỗ trợ giác ngộ",
+      "domain": "buddhist",
+      "topic": "seven_factors_of_awakening",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Thất Giác Chi gồm niệm, trạch pháp, tinh tấn, hỷ, khinh an, định và xả. SN 46.51 đặt các yếu tố này cạnh năm triền cái để nói về điều kiện nuôi dưỡng hoặc làm suy yếu chúng. Nội dung nên nhấn mạnh sự điều chỉnh phù hợp hoàn cảnh: không phải lúc nào tăng năng lượng cũng tốt, đôi khi cần khinh an và định; không phải lúc nào thư giãn cũng đủ, đôi khi cần tinh tấn và trạch pháp.",
+      "questions": [
+        "Tâm tôi đang tán loạn, trì trệ hay quá căng?",
+        "Yếu tố nào cần được nuôi dưỡng hoặc tiết chế?"
+      ],
+      "action_steps": [
+        "Nhận diện trạng thái hiện tại",
+        "Chọn một cách thực hành cân bằng, an toàn và phù hợp."
+      ],
+      "exclusions": [
+        "Không biến bảy yếu tố thành bảy cấp bậc cá nhân",
+        "Không chẩn đoán sức khỏe tâm thần bằng danh mục này."
+      ],
+      "internal_provenance": [
+        "SN 46 — Bojjhaṅga-saṃyutta; SN 46.51 Āhāra Sutta; cần đối chiếu thuật ngữ Pāli."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-037",
+      "title": "Ba mươi bảy Phẩm Trợ Đạo: cấu trúc bảy nhóm",
+      "domain": "buddhist",
+      "topic": "thirty_seven_factors",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Cách hệ thống hóa quen thuộc gồm bảy nhóm: Tứ Niệm Xứ (4), Tứ Chánh Cần (4), Tứ Như Ý Túc (4), Ngũ Căn (5), Ngũ Lực (5), Thất Giác Chi (7) và Bát Chánh Đạo (8), tổng cộng 37. Đây là cách nhóm các pháp tu tập, không phải 37 dấu hiệu để phân loại con người. Các nhóm có liên hệ và giao thoa về chức năng; không nên trình bày như 37 bước bắt buộc theo thứ tự tuyến tính.",
+      "questions": [
+        "Vì sao các nhóm có yếu tố lặp lại?",
+        "Tôi đang cần khung học tập tổng quan hay hướng dẫn thực hành chuyên sâu?"
+      ],
+      "action_steps": [
+        "Vẽ sơ đồ bảy nhóm và kiểm tra phép cộng",
+        "Đối chiếu từng nhóm với văn bản thuộc bộ Nikāya tương ứng."
+      ],
+      "exclusions": [
+        "Không dùng tổng 37 để tính số mệnh",
+        "Không khẳng định đây là một chương trình tuyến tính áp dụng giống nhau cho mọi người."
+      ],
+      "internal_provenance": [
+        "Các bộ SN 45–51 và hệ thống bodhipakkhiyā-dhammā; cần chuyên gia Phật học xác nhận lịch sử hệ thống hóa và dị bản."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-038",
+      "title": "Ngũ Triền Cái: năm chướng ngại cần nhận diện",
+      "domain": "buddhist",
+      "topic": "five_hindrances",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Năm triền cái thường được liệt kê là dục tham, sân, hôn trầm-thụy miên, trạo hối và nghi. SN 46.40 mô tả chúng là những yếu tố làm suy giảm khả năng thấy biết và phát triển trí tuệ. Nội dung ứng dụng chỉ nên hỗ trợ nhận diện trạng thái tâm trong một tình huống, không dán nhãn con người. Cần phân biệt thuật ngữ dịch và tránh coi cảm xúc bình thường là bệnh lý.",
+      "questions": [
+        "Tôi đang bị điều gì chi phối sự chú ý?",
+        "Có bằng chứng nào cho thấy tôi đang nghi ngờ hoặc phản ứng quá mức?"
+      ],
+      "action_steps": [
+        "Gọi tên trạng thái mà không tự kết tội",
+        "Tạm dừng và chọn một cách điều chỉnh phù hợp."
+      ],
+      "exclusions": [
+        "Không chẩn đoán trầm cảm, lo âu hoặc bệnh lý",
+        "Không kết luận một người có “nghiệp xấu” vì xuất hiện triền cái."
+      ],
+      "internal_provenance": [
+        "SN 46.40 Nīvaraṇa Sutta; MN 10 và các đoạn về triền cái trong Nikāya."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-039",
+      "title": "Tam Bất Thiện Căn: tham, sân và si",
+      "domain": "buddhist",
+      "topic": "three_unwholesome_roots",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Tham, sân và si thường được gọi là ba căn bất thiện trong giáo lý Phật giáo. Chúng mô tả những gốc rễ của hành vi và phản ứng bất thiện, không phải ba loại người cố định. Trong nội dung tự quán, nên giúp người đọc quan sát một hành vi hoặc quyết định cụ thể: có sự chiếm hữu, chống đối hay hiểu sai nào đang tác động không? Không được biến ba căn thành nhãn đạo đức để làm nhục hoặc thao túng khách hàng.",
+      "questions": [
+        "Trong việc này có sự bám chấp, chống đối hay thiếu hiểu biết nào?",
+        "Tôi có đang quy kết động cơ cho người khác mà thiếu dữ kiện?"
+      ],
+      "action_steps": [
+        "Mô tả hành vi thay vì gắn nhãn con người",
+        "Tìm một lựa chọn ít gây hại hơn."
+      ],
+      "exclusions": [
+        "Không chẩn đoán bản chất đạo đức",
+        "Không suy ra Tam Bất Thiện Căn từ ngày sinh, tên hoặc chỉ tay."
+      ],
+      "internal_provenance": [
+        "Các đoạn về akusala-mūla trong Aṅguttara Nikāya; reviewer xác nhận số kinh và dị bản trước khi công bố."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-040",
+      "title": "Tứ Thực: bốn loại dưỡng tố trong duyên khởi",
+      "domain": "buddhist",
+      "topic": "four_nutriments",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "SN 12.11 nêu bốn loại dưỡng tố: đoàn thực, xúc thực, tư niệm thực và thức thực. “Thực” ở đây không chỉ là thức ăn vật chất; các bản dịch có thể dùng “nutriment”, “food” hoặc “fuel”. Khi trình bày, cần giải thích trong bối cảnh duy trì đời sống và duyên khởi, không đánh đồng với chế độ dinh dưỡng y học. Đây là một cấu trúc giáo lý để suy xét điều gì đang nuôi dưỡng tiến trình sống và khổ đau.",
+      "questions": [
+        "Điều gì đang nuôi dưỡng thói quen tôi muốn thay đổi?",
+        "Tôi đang tiếp nhận thông tin và trải nghiệm theo cách nào?"
+      ],
+      "action_steps": [
+        "Phân biệt thức ăn vật chất với ba loại dưỡng tố còn lại",
+        "Ghi một nguồn nuôi dưỡng tích cực và một nguồn cần điều chỉnh."
+      ],
+      "exclusions": [
+        "Không đưa lời khuyên dinh dưỡng hoặc y khoa",
+        "Không diễn giải Tứ Thực thành bốn nhóm thực phẩm."
+      ],
+      "internal_provenance": [
+        "SN 12.11 Āhāra Sutta; đối chiếu SN 12.12 và các bản dịch khác."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-041",
+      "title": "Lục Nội Xứ và Lục Ngoại Xứ: mười hai nền tiếp xúc",
+      "domain": "buddhist",
+      "topic": "six_sense_bases",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Sáu nội xứ gồm mắt, tai, mũi, lưỡi, thân và ý; sáu ngoại xứ tương ứng gồm sắc, thanh, hương, vị, xúc và pháp. Khi tiếp xúc, nhận thức và cảm thọ phát sinh trong những điều kiện nhất định. Cần phân biệt “căn”, “trần”, “xứ” và “xúc” theo thuật ngữ từng bản dịch. Danh mục này không phải hệ phân loại giác quan theo sinh học hiện đại và không dùng để đo độ nhạy cảm của cá nhân.",
+      "questions": [
+        "Một trải nghiệm đang đi qua căn nào và đối tượng nào?",
+        "Tôi có đang phản ứng trước cảm thọ hay quan sát nó?"
+      ],
+      "action_steps": [
+        "Mô tả tình huống theo căn–trần–xúc",
+        "Không vội đồng nhất cảm thọ với sự thật về đối tượng."
+      ],
+      "exclusions": [
+        "Không thay thế kiến thức thần kinh học",
+        "Không suy tính cách hoặc năng lực giác quan từ phép số."
+      ],
+      "internal_provenance": [
+        "SN 35 — Saḷāyatana-saṃyutta; đối chiếu MN 148 và SN 12.1."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-042",
+      "title": "Lục Đại: sáu yếu tố cấu thành được quán sát",
+      "domain": "buddhist",
+      "topic": "six_elements",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Một số bài kinh phân tích sáu giới gồm địa, thủy, hỏa, phong, không và thức. MN 140 triển khai cách quán sát các yếu tố này để giảm chấp thủ vào một cái tôi cố định. Các thuật ngữ “đại”, “giới” và “yếu tố” không hoàn toàn đồng nhất với nguyên tố hóa học trong khoa học hiện đại. Nội dung phải ghi rõ đây là khung phân tích cổ điển và đặt trong ngữ cảnh thiền quán.",
+      "questions": [
+        "Tôi đang xem thân thể và trải nghiệm như một khối bất biến hay một tiến trình có điều kiện?",
+        "Cách phân tích này giúp giảm chấp thủ ra sao?"
+      ],
+      "action_steps": [
+        "Đọc phần giải thích từng giới trong văn bản",
+        "Ghi chú khác biệt giữa nghĩa Phật học và nghĩa khoa học hiện đại."
+      ],
+      "exclusions": [
+        "Không gán địa-thủy-hỏa-phong với nguyên tố hóa học",
+        "Không dùng để chẩn đoán cơ thể hoặc bệnh tật."
+      ],
+      "internal_provenance": [
+        "MN 140 Dhātuvibhaṅga Sutta; cần đối chiếu bản dịch thuật ngữ sáu giới."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-043",
+      "title": "Thập Bát Giới: phân tích căn, cảnh và thức",
+      "domain": "buddhist",
+      "topic": "eighteen_elements",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Thập Bát Giới là mô hình phân tích gồm sáu căn, sáu cảnh và sáu thức tương ứng. Đây là một cách phân tích kinh nghiệm nhận thức trong hệ thống Phật học, không phải 18 tầng năng lượng hay 18 chỉ số cá nhân. Khi biên soạn cần kiểm tra bảng tương ứng giữa từng căn, cảnh và thức; không lược bỏ ý nghĩa của ý căn và pháp cảnh. Các truyền thống A-tỳ-đàm có thể hệ thống hóa chi tiết khác nhau.",
+      "questions": [
+        "Một nhận thức cụ thể cần những điều kiện nào?",
+        "Tôi có đang nhầm đối tượng nhận thức với cách tâm nhận biết?"
+      ],
+      "action_steps": [
+        "Lập bảng 6 căn–6 cảnh–6 thức",
+        "Đối chiếu một ví dụ đời thường theo từng thành phần."
+      ],
+      "exclusions": [
+        "Không trình bày như cấu trúc sinh học",
+        "Không gắn 18 giới với 18 tính cách hoặc vận số."
+      ],
+      "internal_provenance": [
+        "MN 115 Bahudhātuka Sutta và các phân tích về dhātu trong Nikāya/A-tỳ-đàm; reviewer xác nhận bảng thuật ngữ."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-044",
+      "title": "Tứ Vô Lượng Tâm: từ bi hỷ xả trong thực hành",
+      "domain": "buddhist",
+      "topic": "four_immeasurables",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Tứ Vô Lượng Tâm thường được trình bày là từ, bi, hỷ và xả. Các phẩm chất này hướng đến sự mở rộng thái độ thiện lành, không thiên vị và không chiếm hữu. Cần phân biệt lòng từ với chiều chuộng, lòng bi với thương hại áp đặt, hỷ với ghen tị và xả với thờ ơ. Các truyền thống có cách diễn giải và bài tập khác nhau; phải nêu rõ phạm vi đang trình bày.",
+      "questions": [
+        "Tôi có thể mong điều tốt cho ai mà không đòi hỏi họ đáp lại?",
+        "Tôi có đang nhầm xả với vô cảm?"
+      ],
+      "action_steps": [
+        "Viết một lời chúc lành không áp đặt",
+        "Thực hành nhìn nhận lợi ích của người khác mà không so sánh."
+      ],
+      "exclusions": [
+        "Không hứa chữa lành sang chấn",
+        "Không thay thế hỗ trợ tâm lý hoặc quy trình an toàn."
+      ],
+      "internal_provenance": [
+        "DN 13 Tevijja Sutta; MN 7 và các bài kinh về mettā, karuṇā, muditā, upekkhā; reviewer xác nhận phạm vi truyền thống."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-045",
+      "title": "Lục Ba-la-mật: sáu hạnh tu trong truyền thống Đại thừa",
+      "domain": "buddhist",
+      "topic": "six_mahayana_paramitas",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Lục Ba-la-mật thường gồm bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định và trí tuệ trong các hệ thống Đại thừa. Đây là khung tu tập được triển khai trong văn học Bát-nhã và các luận giải Đại thừa; không nên nhập chung với danh sách mười ba-la-mật của truyền thống Theravāda. Nội dung cần ghi rõ truyền thống và bối cảnh văn bản, tránh trình bày như danh sách đồng nhất trong mọi trường phái Phật giáo.",
+      "questions": [
+        "Tôi đang học Lục Ba-la-mật theo truyền thống nào?",
+        "Một hạnh có thể được thực hành thế nào mà không phô trương?"
+      ],
+      "action_steps": [
+        "Chọn một hạnh và viết ví dụ thực hành nhỏ",
+        "Đối chiếu một văn bản Đại thừa có nguồn rõ."
+      ],
+      "exclusions": [
+        "Không trộn sáu và mười ba-la-mật",
+        "Không tuyên bố người dùng đạt cấp bậc Bồ-tát qua ngày sinh."
+      ],
+      "internal_provenance": [
+        "Văn học Bát-nhã và các luận giải Đại thừa về ṣaṭ-pāramitā; cần chuyên gia Đại thừa thẩm định."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-046",
+      "title": "Thập Ba-la-mật: danh mục trong truyền thống Theravāda",
+      "domain": "buddhist",
+      "topic": "ten_theravada_paramis",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Một danh sách mười pāramī quen thuộc trong truyền thống chú giải Theravāda gồm bố thí, trì giới, xuất ly, trí tuệ, tinh tấn, nhẫn nại, chân thật, quyết định, từ và xả. Danh sách này thuộc bối cảnh phát triển văn học và chú giải Theravāda; không được khẳng định mọi truyền thống Phật giáo đều dùng cùng một danh mục. Nội dung phải phân biệt văn bản kinh, chú giải và thực hành truyền thống.",
+      "questions": [
+        "Danh sách này thuộc truyền thống nào?",
+        "Tôi có đang lấy một hệ thống chú giải làm chuẩn duy nhất cho toàn Phật giáo?"
+      ],
+      "action_steps": [
+        "Ghi rõ xuất xứ truyền thống",
+        "Đối chiếu thuật ngữ Pāli và bản dịch trước khi biên tập."
+      ],
+      "exclusions": [
+        "Không gộp với Lục Ba-la-mật Đại thừa",
+        "Không xem đây là thước đo phẩm cấp khách hàng."
+      ],
+      "internal_provenance": [
+        "Buddhavaṃsa và truyền thống chú giải Theravāda về dasa-pāramī; cần học giả Theravāda xác nhận lịch sử văn bản."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-047",
+      "title": "Bát Phong: tám điều kiện thế gian",
+      "domain": "buddhist",
+      "topic": "eight_worldly_conditions",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "AN 8.6 liệt kê tám điều kiện thế gian: được và mất, danh tiếng và tiếng xấu, khen và chê, lạc và khổ. Các cặp này nhắc rằng biến động xã hội và cảm thọ là điều con người phải đối diện. Không nên dùng Bát Phong để khuyên người chịu đựng bạo lực hoặc bất công; sự bình thản không đồng nghĩa với từ bỏ quyền tự bảo vệ. Nội dung cần đặt trong ngữ cảnh đạo đức và thực tế.",
+      "questions": [
+        "Tôi đang phản ứng thế nào trước lời khen hoặc chê?",
+        "Điều gì cần chấp nhận và điều gì cần hành động để thay đổi?"
+      ],
+      "action_steps": [
+        "Tách sự kiện khỏi đánh giá",
+        "Chọn phản hồi bảo vệ phẩm giá và quyền lợi chính đáng."
+      ],
+      "exclusions": [
+        "Không cổ vũ cam chịu bạo lực",
+        "Không dùng Bát Phong để phủ nhận bất công hoặc trách nhiệm xã hội."
+      ],
+      "internal_provenance": [
+        "AN 8.6 Dutiyalokadhammasutta; đối chiếu các bản dịch gain/loss, fame/disrepute, praise/blame, pleasure/pain."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-048",
+      "title": "Tam Tướng: vô thường, khổ và vô ngã",
+      "domain": "buddhist",
+      "topic": "three_characteristics",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "Tam Tướng thường được hệ thống hóa thành vô thường, khổ và vô ngã. SN 22.59 trực tiếp triển khai vô ngã qua năm uẩn; nhiều văn bản khác triển khai vô thường và tính không thỏa mãn của các pháp hữu vi. Không được rút gọn thành câu “mọi thứ đều vô nghĩa” hoặc dùng vô ngã để phủ nhận trách nhiệm, nhân phẩm và quyền của cá nhân. Cần phân biệt thuật ngữ triết học với cách diễn giải đời thường.",
+      "questions": [
+        "Điều gì trong trải nghiệm đang thay đổi?",
+        "Tôi đang bám vào điều gì như thể nó hoàn toàn nằm trong quyền kiểm soát?"
+      ],
+      "action_steps": [
+        "Quan sát một thay đổi cụ thể mà không phán xét",
+        "Phân biệt buông chấp với bỏ mặc trách nhiệm."
+      ],
+      "exclusions": [
+        "Không dùng vô ngã để phủ nhận quyền con người",
+        "Không biến Tam Tướng thành dự báo tiêu cực."
+      ],
+      "internal_provenance": [
+        "SN 22.59 Anattalakkhaṇa Sutta; đối chiếu SN 22 và các văn bản về anicca, dukkha, anattā."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-049",
+      "title": "Tam Thọ: lạc, khổ và không khổ không lạc",
+      "domain": "buddhist",
+      "topic": "three_feelings",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "SN 36.6 phân biệt cảm thọ dễ chịu, khó chịu và trung tính. Bài kinh nhấn mạnh khác biệt nằm ở cách phản ứng và sự chồng thêm khổ tâm, chứ không phải một người tu tập sẽ không còn cảm thọ. Trong ứng dụng, đây có thể là khung giúp người đọc gọi tên trải nghiệm trước khi phản ứng. Không được dùng để chẩn đoán tâm trạng hoặc đánh giá khả năng chịu đau.",
+      "questions": [
+        "Tôi đang trải nghiệm cảm thọ nào?",
+        "Phản ứng thứ hai nào đang làm tình huống nặng hơn?"
+      ],
+      "action_steps": [
+        "Gọi tên cảm thọ bằng từ trung tính",
+        "Tạm dừng trước khi hành động nếu hoàn cảnh cho phép."
+      ],
+      "exclusions": [
+        "Không yêu cầu người dùng chịu đựng đau đớn hoặc nguy hiểm",
+        "Không thay thế chăm sóc y tế và sức khỏe tâm thần."
+      ],
+      "internal_provenance": [
+        "SN 36.6 Sallasutta; đối chiếu bản dịch Thanissaro, Nyanaponika và Bhikkhu Bodhi."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-050",
+      "title": "Tứ Thủ: bốn dạng chấp thủ",
+      "domain": "buddhist",
+      "topic": "four_clingings",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "MN 9 nêu bốn dạng thủ: dục thủ, kiến thủ, giới cấm thủ và ngã luận thủ. Đây là phân tích về chấp thủ trong tiến trình khổ đau, không phải bốn kiểu tính cách. Cần giải thích “giới cấm thủ” trong văn cảnh văn bản, tránh dùng để chế giễu nghi lễ hoặc thực hành tôn giáo; việc phê bình phải dựa vào nội dung và bối cảnh chứ không quy kết người hành trì.",
+      "questions": [
+        "Tôi đang bám chặt vào quan điểm nào?",
+        "Tôi có đang xem một nghi thức như bảo đảm tự động cho kết quả không?"
+      ],
+      "action_steps": [
+        "Ghi lại một niềm tin và căn cứ của nó",
+        "Đối chiếu giữa mục đích thực hành và sự chấp trước vào hình thức."
+      ],
+      "exclusions": [
+        "Không công kích tín ngưỡng",
+        "Không gắn nhãn người dùng là chấp thủ chỉ từ một câu trả lời."
+      ],
+      "internal_provenance": [
+        "MN 9 Sammādiṭṭhi Sutta; đối chiếu các cách dịch upādāna và bốn loại thủ."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-051",
+      "title": "Tam Lậu: dục lậu, hữu lậu và vô minh lậu",
+      "domain": "buddhist",
+      "topic": "three_taints",
+      "claim_type": "canonical_tradition_context_and_reflection",
+      "body": "MN 9 phân tích ba lậu gồm dục lậu, hữu lậu và vô minh lậu trong phần nói về chánh kiến; MN 2 trình bày các phương pháp đoạn trừ lậu hoặc. Các thuật ngữ có nhiều cách dịch như lậu hoặc, ô nhiễm hay dòng rỉ; cần thống nhất theo bộ thuật ngữ của dự án. Không được diễn giải “lậu” thành bệnh lý hoặc dấu hiệu xấu trong cơ thể.",
+      "questions": [
+        "Tôi đang bị cuốn vào ham muốn, sự tồn tại hay một điều chưa hiểu rõ?",
+        "Tôi cần thêm dữ kiện nào trước khi kết luận?"
+      ],
+      "action_steps": [
+        "Tra cứu thuật ngữ trong bảng thuật ngữ đã duyệt",
+        "Phân tích tình huống theo hành vi và điều kiện, không dán nhãn con người."
+      ],
+      "exclusions": [
+        "Không dùng để chẩn đoán bệnh",
+        "Không suy ra mức độ thanh tịnh hoặc nghiệp lực của khách hàng."
+      ],
+      "internal_provenance": [
+        "MN 9 Sammādiṭṭhi Sutta; MN 2 Sabbāsava Sutta; cần reviewer thống nhất thuật ngữ Pāli–Hán Việt."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.4.0",
+      "visibility": "internal_only"
+    }
+  ]
+}
