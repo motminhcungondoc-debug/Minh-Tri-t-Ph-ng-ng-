@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Đại Quá 大過",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DAGUO-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過",
+      "classical_text": "大過：棟橈，利有攸往，亨。",
+      "content": "Quẻ Đại Quá dùng hình ảnh xà nhà cong võng để mô tả gánh nặng vượt quá sức chịu đựng của cấu trúc. Quái từ không chỉ nói đến khủng hoảng mà còn mở khả năng hành động trong hoàn cảnh đặc biệt. Bản diễn giải dự án nhấn mạnh đánh giá tải trọng, hỗ trợ và thay đổi cấu trúc; không khuyến khích liều lĩnh.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAGUO-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過 — Sơ Lục 初六",
+      "classical_text": "初六：藉用白茅，无咎。",
+      "content": "Hào đầu mô tả dùng cỏ trắng làm lớp lót mềm trước khi đặt vật nặng. Cách đọc hiện đại nhấn mạnh chuẩn bị và bảo vệ nền tảng trước khi gánh trách nhiệm lớn; không coi chi tiết nghi lễ là hướng dẫn cúng tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAGUO-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過 — Cửu Nhị 九二",
+      "classical_text": "九二：枯楊生稊，老夫得其女妻，无不利。",
+      "content": "Hào hai dùng hình ảnh cây dương khô nảy chồi và hôn phối chênh lệch tuổi trong xã hội cổ. Cần giải thích như biểu tượng về sự hồi sinh và kết hợp khác biệt, không dùng để dự báo hôn nhân hoặc cổ vũ bất bình đẳng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAGUO-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過 — Cửu Tam 九三",
+      "classical_text": "九三：棟橈，凶。",
+      "content": "Hào ba lặp lại hình ảnh xà nhà cong võng và cảnh báo nguy cơ cấu trúc. Cách đọc hiện đại nhấn mạnh khi tải trọng vượt giới hạn, cần giảm tải và gia cố; không phải điềm báo sập nhà.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAGUO-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過 — Cửu Tứ 九四",
+      "classical_text": "九四：棟隆，吉。有它吝。",
+      "content": "Hào bốn mô tả xà nhà được nâng lên, nhưng có điều khác có thể gây tiếc nuối. Cách đọc dự án nhấn mạnh giải pháp gia cố có thể hiệu quả nhưng phải xem tác dụng phụ và các yếu tố liên quan.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAGUO-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過 — Cửu Ngũ 九五",
+      "classical_text": "九五：枯楊生華，老婦得其士夫，无咎无譽。",
+      "content": "Hào năm dùng hình ảnh cây khô nở hoa và hôn phối chênh lệch tuổi theo trật tự cổ. Không dùng làm lời phán tình duyên hoặc chuẩn mực giới; cách đọc hiện đại nhấn mạnh kết quả có thể xuất hiện nhưng chưa chắc bền lâu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAGUO-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Quá 大過 — Thượng Lục 上六",
+      "classical_text": "上六：過涉滅頂，凶，无咎。",
+      "content": "Hào cuối mô tả vượt nước quá sâu đến mức nước che đầu. Cách đọc hiện đại nhấn mạnh rủi ro khi gánh việc vượt quá năng lực; không dự báo chết đuối hoặc tai nạn, và không khuyến khích hy sinh an toàn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-35"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
