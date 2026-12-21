@@ -440,4 +440,62 @@ initSReader();refreshSaved();refreshProfiles();renderQueue();$("soProfileSave").
  }).catch(function(){recordLoadError=true;apply()});
 })();
 </script>
+<script>
+(function(){
+ const home=document.getElementById('atlas-map-home');
+ const grid=document.getElementById('atlas-map-grid');
+ const search=document.querySelector('.atlas-search-tools');
+ if(!home||!grid)return;
+ const panels=Array.from(document.querySelectorAll('main.atlas-wrap>.atlas-section:not(.atlas-search-tools)'));
+ const back=document.createElement('button');
+ back.type='button';back.className='atlas-map-back';back.textContent='← Trở về Bản đồ Khoa nghi';
+ let activePanel=null;
+ function showHome(){
+  panels.forEach(p=>{p.hidden=true;p.classList.remove('atlas-map-panel')});
+  if(activePanel){const sub=activePanel.querySelector('.atlas-subnav');if(sub)sub.remove();activePanel.querySelectorAll('.atlas-grid>.atlas-card').forEach(c=>c.classList.remove('atlas-sub-hidden','atlas-sub-active'))}
+  activePanel=null;home.hidden=false;if(search)search.hidden=false;
+  window.scrollTo({top:home.offsetTop-16,behavior:'smooth'});
+ }
+ function openPanel(panel){
+  panels.forEach(p=>p.hidden=p!==panel);
+  home.hidden=true;if(search)search.hidden=true;
+  activePanel=panel;panel.hidden=false;panel.classList.add('atlas-map-panel');
+  if(!panel.querySelector('.atlas-map-back'))panel.insertBefore(back,panel.firstChild);
+  back.onclick=showHome;
+  const cards=Array.from(panel.querySelectorAll(':scope>.atlas-grid>.atlas-card'));
+  if(cards.length){
+   cards.forEach(c=>c.classList.add('atlas-sub-hidden'));
+   let sub=panel.querySelector(':scope>.atlas-subnav');
+   if(!sub){sub=document.createElement('div');sub.className='atlas-subnav';const h=document.createElement('h3');h.textContent='Các mục con trong nhóm này';const sg=document.createElement('div');sg.className='atlas-subnav-grid';sub.append(h,sg);panel.insertBefore(sub,cards[0].parentElement)}
+   const sg=sub.querySelector('.atlas-subnav-grid');sg.replaceChildren();
+   cards.forEach((card,i)=>{
+    const title=card.querySelector('h3')?.textContent?.trim()||('Mục '+(i+1));
+    const b=document.createElement('button');b.type='button';b.textContent=title;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{
+     cards.forEach(c=>{c.classList.add('atlas-sub-hidden');c.classList.remove('atlas-sub-active')});
+     sg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));
+     card.classList.remove('atlas-sub-hidden');card.classList.add('atlas-sub-active');b.setAttribute('aria-pressed','true');
+     card.scrollIntoView({behavior:'smooth',block:'start'});
+    });sg.append(b);
+   });
+  }
+  window.scrollTo({top:panel.offsetTop-12,behavior:'smooth'});
+ }
+ panels.forEach((panel,i)=>{
+  const h=panel.querySelector('h2');if(!h)return;
+  const title=h.textContent.trim();const lead=panel.querySelector('.atlas-lead, p');
+  const cards=panel.querySelectorAll(':scope>.atlas-grid>.atlas-card');
+  const b=document.createElement('button');b.type='button';b.className='atlas-map-card';
+  const no=document.createElement('span');no.className='map-no';no.textContent='BỘ SƯU TẬP '+String(i+1).padStart(2,'0');
+  const name=document.createElement('strong');name.textContent=title;
+  const desc=document.createElement('small');desc.textContent=(lead?.textContent||'Mở danh mục và hồ sơ nghiên cứu.').trim().slice(0,145);
+  const count=document.createElement('span');count.className='map-count';count.textContent=cards.length?cards.length+' NHÓM MỤC CON':'MỞ HỒ SƠ VÀ NGUỒN';
+  b.append(no,name,desc,count);b.addEventListener('click',()=>openPanel(panel));grid.append(b);
+  panel.hidden=true;
+ });
+ showHome();
+})();
+
+</script>
+
 </body></html>
