@@ -40,4 +40,313 @@ $('todayLunar').addEventListener('click',()=>{const d=new Date(),l=solarToLunar(
 ['address','date','paper','script'].forEach(id=>$(id).addEventListener('input',renderPreview));$('verticalMode').addEventListener('change',renderPreview);document.querySelectorAll('[data-layer]').forEach(x=>x.addEventListener('change',renderPreview));
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('preview').textContent);$('copy').textContent='Đã sao chép — đang mở Zalo';window.open('https://zalo.me/0988559920','_blank','noopener');}catch{$('copy').textContent='Không sao chép tự động được; hãy chọn và sao chép nội dung rồi mở Zalo 0988559920.';}});
 $('print').addEventListener('click',()=>{let st=document.getElementById('dynamicPrintPage');if(!st){st=document.createElement('style');st.id='dynamicPrintPage';document.head.appendChild(st);}const size=$('paper').value==='A3s'?'A3':$('paper').value;st.textContent='@page{size:'+size+' portrait;margin:15mm}';document.body.classList.add('printing');window.print();document.body.classList.remove('printing');});renderList();})();
-</script></body></html>
+</script> <!-- BẮT ĐẦU MODULE CÔNG CỤ TÍNH TOÁN PHẬT SỐ HỌC & PHỄU 199K -->
+<section id="cong-cu-phat-so-hoc" style="max-width: 960px; margin: 36px auto; padding: 28px 18px; background: #fffdf9; color: #2c221e; border: 2px solid #b8860b; border-radius: 12px; font-family: 'Noto Serif', Georgia, serif; line-height: 1.8;">
+  <style>
+    #cong-cu-phat-so-hoc * { box-sizing: border-box; }
+    .psh-tieu-de { text-align: center; border-bottom: 1px solid #dfd3be; padding-bottom: 16px; margin-bottom: 22px; }
+    .psh-tieu-de h2 { color: #7a2018; font-size: 1.75rem; margin: 0 0 6px; }
+    .psh-tieu-de p { color: #6e5d4f; font-style: italic; margin: 0; font-size: 0.95rem; }
+    .psh-form { display: grid; grid-template-columns: 1fr; gap: 14px; background: #f7f3e9; padding: 20px; border-radius: 8px; border: 1px solid #dfd3be; }
+    @media (min-width: 680px) {
+      .psh-form { grid-template-columns: 2fr 2fr 1.2fr; align-items: end; }
+    }
+    .psh-nhom-nhap label { display: block; font-weight: bold; font-size: 0.9rem; margin-bottom: 6px; color: #2c221e; }
+    .psh-nhom-nhap input { width: 100%; padding: 11px 14px; border: 1px solid #cbbba0; border-radius: 6px; font-family: inherit; font-size: 1rem; background: #fff; }
+    .psh-nut-tinh { width: 100%; padding: 12px 18px; background: #7a2018; color: #fffdf9; border: none; border-radius: 6px; font-family: inherit; font-size: 1rem; font-weight: bold; cursor: pointer; }
+    .psh-nut-tinh:hover { background: #5e1711; }
+    #psh-ket-qua { display: none; margin-top: 26px; }
+    .psh-luoi-chi-so { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .psh-the-so { background: #f7f3e9; border: 1px solid #dfd3be; border-top: 4px solid #7a2018; border-radius: 8px; padding: 16px; text-align: center; }
+    .psh-the-so .nhan { font-size: 0.85rem; color: #6e5d4f; text-transform: uppercase; letter-spacing: 0.5px; }
+    .psh-the-so .con-so { font-size: 2.2rem; font-weight: bold; color: #7a2018; margin: 4px 0; }
+    .psh-the-so .ten-goi { font-weight: bold; font-size: 0.95rem; color: #2c221e; }
+    .psh-khung-phan-tich { display: grid; grid-template-columns: 1fr; gap: 20px; margin-bottom: 24px; }
+    @media (min-width: 720px) {
+      .psh-khung-phan-tich { grid-template-columns: 260px 1fr; }
+    }
+    .psh-lac-thu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #dfd3be; padding: 6px; border-radius: 8px; }
+    .psh-o-so { background: #fffdf9; height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 4px; }
+    .psh-o-so.co-so { background: #fdf3e7; border: 1px solid #b8860b; }
+    .psh-o-so .so-chinh { font-size: 1.25rem; font-weight: bold; color: #7a2018; }
+    .psh-o-so .so-trong { font-size: 1.1rem; color: #c4b7a3; }
+    .psh-o-so .chu-thich-o { font-size: 0.72rem; color: #6e5d4f; }
+    .psh-hop-luan-giai { background: #f7f3e9; border-left: 4px solid #b8860b; padding: 18px; border-radius: 6px; }
+    .psh-hop-luan-giai h3 { margin: 0 0 10px; color: #7a2018; font-size: 1.15rem; }
+    .psh-hop-luan-giai p { margin: 0 0 12px; font-size: 0.96rem; }
+    .psh-chot-don { background: linear-gradient(135deg, #2c221e 0%, #4a1812 100%); color: #fffdf9; padding: 24px; border-radius: 10px; border: 2px solid #b8860b; text-align: center; }
+    .psh-chot-don h3 { color: #f3c669; margin: 0 0 10px; font-size: 1.35rem; }
+    .psh-chot-don ul { text-align: left; max-width: 620px; margin: 14px auto 20px; padding-left: 20px; font-size: 0.95rem; line-height: 1.7; }
+    .psh-nut-mua { display: inline-block; background: #d49b27; color: #1c1410; font-weight: bold; padding: 13px 26px; border-radius: 30px; border: none; font-family: inherit; font-size: 1.02rem; cursor: pointer; }
+    .psh-nut-mua:hover { background: #eab443; }
+    #psh-thong-bao-copy { display: none; margin-top: 12px; color: #9be89b; font-size: 0.9rem; font-weight: bold; }
+  </style>
+
+  <div class="psh-tieu-de">
+    <h2>Hệ Thống Tính Toán & Khai Tâm Phật Số Học</h2>
+    <p>Soi chiếu Tập khí khởi điểm – Nhận diện Điểm mù hành vi – Định hướng Hành động tỉnh thức</p>
+  </div>
+
+  <div class="psh-form">
+    <div class="psh-nhom-nhap">
+      <label for="psh-ho-ten">Họ và tên khai sinh:</label>
+      <input type="text" id="psh-ho-ten" placeholder="Ví dụ: Nguyễn Văn An">
+    </div>
+    <div class="psh-nhom-nhap">
+      <label for="psh-ngay-sinh">Ngày tháng năm sinh (Dương lịch):</label>
+      <input type="date" id="psh-ngay-sinh">
+    </div>
+    <div>
+      <button type="button" class="psh-nut-tinh" onclick="tinhToanPhatSoHoc()">Lập Bản Đồ Số</button>
+    </div>
+  </div>
+
+  <div id="psh-ket-qua">
+    <div class="psh-luoi-chi-so">
+      <div class="psh-the-so">
+        <div class="nhan">Chỉ Số Căn Cơ (Đường Đời)</div>
+        <div class="con-so" id="kq-can-co">-</div>
+        <div class="ten-goi" id="kq-ten-can-co">-</div>
+      </div>
+      <div class="psh-the-so">
+        <div class="nhan">Chu Kỳ Năm Cá Nhân (2026)</div>
+        <div class="con-so" id="kq-nam-ca-nhan">-</div>
+        <div class="ten-goi" id="kq-ten-nam">-</div>
+      </div>
+      <div class="psh-the-so">
+        <div class="nhan">Quẻ Dịch Định Hướng Năm</div>
+        <div class="con-so" id="kq-que-dich" style="font-size: 1.45rem; padding: 8px 0;">-</div>
+        <div class="ten-goi" id="kq-loi-que">-</div>
+      </div>
+    </div>
+
+    <div class="psh-khung-phan-tich">
+      <div>
+        <div style="font-weight: bold; text-align: center; margin-bottom: 8px; color: #7a2018; font-size: 0.92rem;">Ma Trận Lạc Thư Ngày Sinh</div>
+        <div class="psh-lac-thu" id="kq-ma-tran"></div>
+        <div id="kq-truc-khuyet" style="margin-top: 10px; font-size: 0.85rem; color: #6e5d4f;"></div>
+      </div>
+
+      <div class="psh-hop-luan-giai">
+        <h3 id="kq-tieu-de-luan">Bản Đồ Hiện Trạng & Điểm Mù Hành Vi</h3>
+        <p id="kq-diem-manh"></p>
+        <p id="kq-diem-mu"></p>
+        <p id="kq-cat-lo" style="color: #7a2018; font-weight: bold;"></p>
+        <p id="kq-hanh-dong"></p>
+      </div>
+    </div>
+
+    <div class="psh-chot-don">
+      <h3>Mở Khóa Bản Báo Cáo Phật Số Học Chuyên Sâu & Lộ Trình 12 Tháng</h3>
+      <p style="margin: 0; font-size: 0.95rem; opacity: 0.92;">Bản đồ miễn phí trên mới chỉ giải mã 20% bề nổi. Để nhận trọn bộ hồ sơ cá nhân hóa dành riêng cho <strong id="ten-khach-chot">bạn</strong> (bao gồm Lịch phòng thủ tài chính từng tháng, Cảnh báo rủi ro pháp lý – quan hệ và Bài tập chuyển hóa 30 ngày):</p>
+      <ul>
+        <li><strong>Trọn gói Báo cáo Cá nhân hóa Chuyên sâu:</strong> Chỉ <strong>199.000đ</strong> (Gửi bản đầy đủ qua Zalo / Email).</li>
+        <li><strong>Tặng kèm quyền truy cập:</strong> Cẩm Nang Văn Khấn Gia Tiên & Nghi Lễ Truyền Thống Toàn Tập (Dùng trọn đời).</li>
+      </ul>
+      <button type="button" class="psh-nut-mua" onclick="saoChepThongTinDatBaoCao()">Sao Chép Hồ Sơ & Nhận Bản Đầy Đủ (199.000đ)</button>
+      <div id="psh-thong-bao-copy">Đã sao chép thông tin bản đồ số của bạn! Hãy dán gửi qua Zalo / Tin nhắn của Minh Triết Phương Đông để nhận bản đầy đủ.</div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      const DU_LIEU_CAN_CO = {
+        1: {
+          ten: "Hành Độc Lập & Tiên Phong",
+          manh: "Bạn có nội lực tự chủ cao, dám nghĩ dám làm và không thích dựa dẫm vào người khác.",
+          mu: "Điểm mù lớn nhất là cái tôi cố chấp, dễ cô độc và tự ôm hết áp lực tài chính vào thân mà không chịu chia sẻ.",
+          catLo: "Việc cần dừng ngay: Ngừng tự quyết các khoản đầu tư lớn trong lúc nóng giận hoặc muốn chứng tỏ bản thân.",
+          hanhDong: "Thực hành Hạnh Lắng Nghe: Mỗi ngày dành 15 phút tĩnh tâm rà soát lại các cam kết tài chính trước khi ký kết."
+        },
+        2: {
+          ten: "Hành Hòa Hợp & Thấu Cảm",
+          manh: "Bạn tinh tế, giàu lòng trắc ẩn, có khả năng kết nối con người và xoa dịu xung đột rất tốt.",
+          mu: "Điểm mù là sự cả nể, trọng tình hơn trọng lý, dễ bị người thân hoặc đối tác lợi dụng lòng tốt dẫn đến thiệt thòi tiền bạc.",
+          catLo: "Việc cần dừng ngay: Tuyệt đối không đứng tên vay hộ, không bảo lãnh tài chính bằng lời hứa miệng.",
+          hanhDong: "Thực hành Trí Tuệ Ranh Giới: Tách bạch rõ ràng giữa tình cảm cá nhân và quyền lợi kinh tế trong mọi giao dịch."
+        },
+        3: {
+          ten: "Hành Biểu Đạt & Sáng Tạo",
+          manh: "Bạn nhanh nhạy, hoạt ngôn, có khả năng truyền cảm hứng và nắm bắt cơ hội mới rất nhanh.",
+          mu: "Điểm mù là tâm lý dễ phân tán, cả thèm chóng chán và thường tiêu tiền để xoa dịu cảm xúc nhất thời.",
+          catLo: "Việc cần dừng ngay: Ngừng mở rộng cùng lúc nhiều việc khi dòng tiền lõi chưa ổn định.",
+          hanhDong: "Thực hành Chánh Niệm Tập Trung: Ghi chép sổ chi tiêu mỗi tối 5 phút và hoàn thành dứt điểm từng mục tiêu nhỏ."
+        },
+        4: {
+          ten: "Hành Kỷ Luật & Nền Tảng",
+          manh: "Bạn thực tế, cẩn trọng, có sức bền bỉ cao và khả năng xây dựng hệ thống vững chắc.",
+          mu: "Điểm mù là sự bảo thủ, lo âu quá mức về tương lai khiến bạn bỏ lỡ cơ hội chuyển mình hoặc tự gây căng thẳng thần kinh.",
+          catLo: "Việc cần dừng ngay: Ngừng ôm đồm công việc thay phần người khác và ngừng thức khuya làm kiệt sức thân thể.",
+          hanhDong: "Thực hành Buông Bỏ Kiểm Soát: Thiết lập lịch nghỉ ngơi cố định và phân quyền bớt các đầu việc nhỏ."
+        },
+        5: {
+          ten: "Hành Tự Do & Biến Dịch",
+          manh: "Bạn linh hoạt, thích nghi nhanh với thay đổi và có tư duy bứt phá khỏi lối mòn cũ.",
+          mu: "Điểm mù là sự thiếu kiên định, dễ bị cuốn vào các cơ hội kiếm tiền nhanh thiếu kiểm chứng hoặc thay đổi định hướng liên tục.",
+          catLo: "Việc cần dừng ngay: Cắt bỏ các khoản đầu tư lướt sóng theo đám đông và các cuộc vui tiêu hao năng lượng.",
+          hanhDong: "Thực hành Trì Giới & Kỷ Luật: Giữ cố định 1 quỹ dự phòng an toàn không bao giờ đụng tới."
+        },
+        6: {
+          ten: "Hành Trách Nhiệm & Gia Đạo",
+          manh: "Bạn sống có trách nhiệm, hết lòng chăm lo cho gia đình và luôn muốn tạo dựng sự bình yên cho người thân.",
+          mu: "Điểm mù là tâm lý bao bọc quá mức, tự biến mình thành người gánh nợ thay cho người thân khiến bản thân kiệt quệ.",
+          catLo: "Việc cần dừng ngay: Ngừng hy sinh mù quáng cho những người không chịu tự chịu trách nhiệm với cuộc đời họ.",
+          hanhDong: "Thực hành Từ Bi Có Trí Tuệ: Giúp người bằng cách trao phương pháp tự lập thay vì liên tục bù đắp tiền bạc."
+        },
+        7: {
+          ten: "Hành Chiêm Nghiệm & Trí Tuệ",
+          manh: "Bạn có chiều sâu tư duy, khả năng phân tích bản chất sự việc sắc bén và trực giác mạnh.",
+          mu: "Điểm mù là xu hướng khép mình, hoài nghi quá mức hoặc chìm đắm trong suy nghĩ mà chậm trễ hành động thực tế.",
+          catLo: "Việc cần dừng ngay: Ngừng tự cô lập bản thân khi gặp bế tắc và tránh tin vào các lời phán mê tín thiếu căn cứ.",
+          hanhDong: "Thực hành Tinh Tấn Hành Động: Biến mỗi suy ngẫm thành 1 hành động cụ thể kiểm chứng được trong đời sống."
+        },
+        8: {
+          ten: "Hành Quản Trị & Thành Tựu",
+          manh: "Bạn có tố chất điều hành, nhạy bén với dòng tiền, mục tiêu rõ ràng và bản lĩnh vượt nghịch cảnh.",
+          mu: "Điểm mù là dễ bị cuốn vào vòng xoáy quyền lực, vật chất, đánh đổi sức khỏe và sự bình yên gia đình để chạy theo con số.",
+          catLo: "Việc cần dừng ngay: Ngừng dùng đòn bẩy nợ quá mức và ngừng bỏ bê giấc ngủ, sức khỏe thể chất.",
+          hanhDong: "Thực hành Bố Thí & Cân Bằng: Quản trị rủi ro pháp lý chặt chẽ và dành thời gian tĩnh lặng tái tạo năng lượng."
+        },
+        9: {
+          ten: "Hành Phụng Sự & Viên Mãn",
+          manh: "Bạn bao dung, có tầm nhìn rộng, sống hướng thiện và dễ được mọi người kính trọng, tin cậy.",
+          mu: "Điểm mù là dễ ôm nỗi buồn của thiên hạ vào lòng, thiếu thực tế trong quản lý tài chính cá nhân và khó nói lời từ chối.",
+          catLo: "Việc cần dừng ngay: Ngừng cho vay tiền khi bản thân chưa đủ quỹ dự phòng sinh tồn 6 tháng.",
+          hanhDong: "Thực hành Tỉnh Thức Hiện Tại: Chăm lo vững vàng nền tảng gia đình mình trước khi mở rộng giúp đỡ bên ngoài."
+        },
+        11: {
+          ten: "Số Master 11 – Trực Giác & Khai Sáng",
+          manh: "Bạn sở hữu trực giác nhạy bén bậc cao, khả năng nhìn thấu tâm lý con người và truyền cảm hứng sâu sắc.",
+          mu: "Điểm mù là hệ thần kinh dễ căng thẳng, nội tâm giằng co giữa lý tưởng cao xa và áp lực cơm áo đời thường.",
+          catLo: "Việc cần dừng ngay: Ngừng tiếp nhận quá nhiều năng lượng tiêu cực từ người khác.",
+          hanhDong: "Thực hành Thiền Định & Giữ Tâm Quân Bình: Duy trì nếp sống giản dị, ngủ đủ giấc và giữ sự tỉnh táo thực tế."
+        },
+        22: {
+          ten: "Số Master 22 – Kiến Tạo Hệ Thống Lớn",
+          manh: "Bạn có tầm nhìn tổ chức vượt trội, khả năng biến ý tưởng lớn thành công trình thực tế có giá trị bền vững.",
+          mu: "Điểm mù là áp lực tự đặt lên vai quá nặng, dễ rơi vào trạng thái kiệt sức hoặc cố chấp khi mọi việc không theo ý muốn.",
+          catLo: "Việc cần dừng ngay: Ngừng ôm đồm toàn bộ khâu thực thi một mình.",
+          hanhDong: "Thực hành Lục Độ Quản Trị: Xây dựng quy trình chuẩn hóa và chia sẻ trách nhiệm đúng người."
+        },
+        33: {
+          ten: "Số Master 33 – Chữa Lành & Phụng Sự",
+          manh: "Bạn mang năng lượng của sự thấu hiểu, chữa lành nỗi đau tinh thần và nâng đỡ cộng đồng bằng sự chân thành.",
+          mu: "Điểm mù là dễ tự làm tổn thương chính mình vì quá đặt nặng nỗi khổ của người xung quanh.",
+          catLo: "Việc cần dừng ngay: Ngừng tự trách bản thân trước những biến cố nằm ngoài tầm kiểm soát.",
+          hanhDong: "Thực hành Tự Chủ Tâm Thức: Giữ tâm từ bi nhưng luôn sáng suốt bảo vệ bình an của chính mình."
+        }
+      };
+
+      const CHU_KY_NAM = {
+        1: { ten: "Năm Gieo Hạt & Khởi Đầu Mới", que: "Quẻ Thuần Càn", loi: "Tự cường bất tức — Chủ động mở hướng đi mới nhưng phải giữ nền tảng chắc chắn." },
+        2: { ten: "Năm Kết Nối & Kiên Nhẫn Chờ Thời", que: "Quẻ Thuần Khôn", loi: "Hậu đức tải vật — Nhu thuận, hợp tác, tránh đối đầu trực diện và rà soát kỹ giấy tờ." },
+        3: { ten: "Năm Mở Rộng & Lan Tỏa Giá Trị", que: "Quẻ Thủy Lôi Truân", loi: "Tích lũy năng lượng — Phát triển giao tiếp nhưng tránh phân tán nguồn lực vào việc vô bổ." },
+        4: { ten: "Năm Củng Cố Nền Tảng & Kỷ Luật", que: "Quẻ Sơn Thủy Mông", loi: "Thận trọng tối đa — Ưu tiên cắt lỗ, bảo toàn tài sản, chăm sóc sức khỏe, không đầu tư mạo hiểm." },
+        5: { ten: "Năm Chuyển Dịch & Bứt Phá", que: "Quẻ Phong Lôi Ích", loi: "Linh hoạt thích ứng — Nắm bắt cơ hội đổi mới nhưng giữ chặt kỷ luật tài chính." },
+        6: { ten: "Năm Gia Đạo & Trách Nhiệm", que: "Quẻ Phong Hỏa Gia Nhân", loi: "Yên ổn nội bộ — Chăm lo nếp nhà, giải quyết dứt điểm các vướng mắc tình cảm và gia đình." },
+        7: { ten: "Năm Chiêm Nghiệm & Phòng Thủ Sâu", que: "Quẻ Địa Sơn Khiêm", loi: "Thu mình tu dưỡng — Năm bản lề để học hỏi, rà soát điểm mù, tránh mở rộng kinh doanh lớn." },
+        8: { ten: "Năm Gặt Hái & Quản Trị Thành Quả", que: "Quẻ Hỏa Thiên Đại Hữu", loi: "Thuận thời hành động — Tối ưu dòng tiền, minh bạch pháp lý và mở rộng quy mô bền vững." },
+        9: { ten: "Năm Thanh Lọc & Khép Lại Chu Kỳ", que: "Quẻ Sơn Địa Bác", loi: "Buông bỏ cái cũ — Dọn dẹp nợ nần, kết thúc các mối quan hệ độc hại để chuẩn bị chu kỳ mới." }
+      };
+
+      function rutGonSo(n, giuMaster) {
+        while (n > 9) {
+          if (giuMaster && (n === 11 || n === 22 || n === 33)) return n;
+          n = String(n).split("").reduce((tong, chu) => tong + Number(chu), 0);
+        }
+        return n;
+      }
+
+      let hoSoHienTai = "";
+
+      window.tinhToanPhatSoHoc = function() {
+        const hoTen = document.getElementById("psh-ho-ten").value.trim() || "Quý tín chủ";
+        const ngaySinhStr = document.getElementById("psh-ngay-sinh").value;
+        if (!ngaySinhStr) {
+          alert("Vui lòng chọn Ngày tháng năm sinh của bạn để lập bản đồ số.");
+          return;
+        }
+
+        const parts = ngaySinhStr.split("-");
+        const nam = Number(parts[0]);
+        const thang = Number(parts[1]);
+        const ngay = Number(parts[2]);
+
+        // 1. Tính Chỉ số Căn cơ (Đường đời)
+        const tongNgay = rutGonSo(ngay, true);
+        const tongThang = rutGonSo(thang, true);
+        const tongNam = rutGonSo(nam, true);
+        const canCo = rutGonSo(tongNgay + tongThang + tongNam, true);
+
+        // 2. Tính Năm Cá Nhân 2026 (2+0+2+6 = 10 -> 1)
+        const namHienTai = 2026;
+        const namCaNhan = rutGonSo(rutGonSo(ngay, false) + rutGonSo(thang, false) + rutGonSo(namHienTai, false), false);
+
+        // 3. Lập Ma trận Lạc Thư 9 ô (3-6-9 / 2-5-8 / 1-4-7)
+        const chuoiSo = `${ngay}${thang}${nam}`.replace(/0/g, "");
+        const demSo = { 1: "", 2: "", 3: "", 4: "", 5: "", 6: "", 7: "", 8: "", 9: "" };
+        for (const ch of chuoiSo) {
+          if (demSo[ch] !== undefined) demSo[ch] += ch;
+        }
+
+        const thuTuLuoi = [3, 6, 9, 2, 5, 8, 1, 4, 7];
+        const tenTruc = {
+          3: "Trí nhớ", 6: "Sáng tạo", 9: "Lý tưởng",
+          2: "Trực giác", 5: "Cảm xúc", 8: "Trí tuệ",
+          1: "Thể chất", 4: "Thực tế", 7: "Trải nghiệm"
+        };
+        const khungMaTran = document.getElementById("kq-ma-tran");
+        khungMaTran.innerHTML = "";
+        thuTuLuoi.forEach(so => {
+          const co = demSo[so].length > 0;
+          khungMaTran.innerHTML += `
+            <div class="psh-o-so ${co ? "co-so" : ""}">
+              <div class="${co ? "so-chinh" : "so-trong"}">${co ? demSo[so] : so}</div>
+              <div class="chu-thich-o">${tenTruc[so]}</div>
+            </div>
+          `;
+        });
+
+        // Kiểm tra trục khuyết chính
+        const khuyet = [];
+        if (!demSo[1] && !demSo[4] && !demSo[7]) khuyet.push("Trục Thể chất & Thực tế (1-4-7)");
+        if (!demSo[2] && !demSo[5] && !demSo[8]) khuyet.push("Trục Tâm hồn & Cảm xúc (2-5-8)");
+        if (!demSo[3] && !demSo[6] && !demSo[9]) khuyet.push("Trục Trí tuệ & Lý tưởng (3-6-9)");
+        document.getElementById("kq-truc-khuyet").innerHTML = khuyet.length > 0
+          ? `<strong>Điểm khuyết cần tu tập:</strong> Trống ${khuyet.join(", ")}.`
+          : `<strong>Cân bằng năng lượng:</strong> Các trục cơ bản đều có điểm tựa.`;
+
+        // Hiển thị kết quả lên giao diện
+        const infoCanCo = DU_LIEU_CAN_CO[canCo] || DU_LIEU_CAN_CO[rutGonSo(canCo, false)];
+        const infoNam = CHU_KY_NAM[namCaNhan];
+
+        document.getElementById("kq-can-co").textContent = canCo;
+        document.getElementById("kq-ten-can-co").textContent = infoCanCo.ten;
+        document.getElementById("kq-nam-ca-nhan").textContent = namCaNhan;
+        document.getElementById("kq-ten-nam").textContent = infoNam.ten;
+        document.getElementById("kq-que-dich").textContent = infoNam.que;
+        document.getElementById("kq-loi-que").textContent = infoNam.loi;
+
+        document.getElementById("kq-tieu-de-luan").textContent = `Luận Giải Khai Tâm Dành Cho: ${hoTen}`;
+        document.getElementById("kq-diem-manh").innerHTML = `<strong>• Năng lực lõi:</strong> ${infoCanCo.manh}`;
+        document.getElementById("kq-diem-mu").innerHTML = `<strong>• Điểm mù hành vi:</strong> ${infoCanCo.mu}`;
+        document.getElementById("kq-cat-lo").textContent = `• ${infoCanCo.catLo}`;
+        document.getElementById("kq-hanh-dong").innerHTML = `<strong>• Hành động tỉnh thức:</strong> ${infoCanCo.hanhDong}`;
+        document.getElementById("ten-khach-chot").textContent = hoTen;
+
+        hoSoHienTai = `ĐĂNG KÝ BÁO CÁO PHẬT SỐ HỌC CHUYÊN SÂU (199.000đ)\n- Họ tên: ${hoTen}\n- Ngày sinh: ${ngay}/${thang}/${nam}\n- Chỉ số Căn cơ: ${canCo} (${infoCanCo.ten})\n- Năm cá nhân 2026: Số ${namCaNhan} (${infoNam.que})`;
+
+        document.getElementById("psh-ket-qua").style.display = "block";
+        document.getElementById("psh-ket-qua").scrollIntoView({ behavior: "smooth" });
+      };
+
+      window.saoChepThongTinDatBaoCao = function() {
+        if (!hoSoHienTai) return;
+        navigator.clipboard.writeText(hoSoHienTai);
+        document.getElementById("psh-thong-bao-copy").style.display = "block";
+      };
+    })();
+  </script>
+</section>
+<!-- KẾT THÚC MODULE CÔNG CỤ TÍNH TOÁN PHẬT SỐ HỌC -->
+ </body></html>
