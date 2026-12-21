@@ -1,0 +1,41 @@
+{
+  "topic": "Áp dụng 5 hành (Hành, Mộc, Fire, Thổ, Kim) trong thiết kế không gian làm việc để giảm stress, so sánh ba bản dịch Wilhelm, Legge, Cleary của các văn bản Phong Thủy (Feng Shui) với nghiên cứu tâm lý về môi trường",
+  "original": "《風水寶鑑》",
+  "source_analysis": {
+    "origin": "Hán Nôm",
+    "phonetic_standard": "Feng Shui Bao Jian",
+    "interpretation": "Tác phẩm được viết bằng Hán Nôm, thể hiện triết lý cổ về quan niệm không gian, thời gian và sự cân bằng theo ngũ hành (Hành, Mộc, Fire, Thổ, Kim).",
+    "notes": "Nguyên tác này là một cuốn sách xưa, được truyền tụng qua các hệ thống học thuật Trung Hoa, chứa đựng các quy tắc về sắp xếp không gian và đối xứng giữa các yếu tố tự nhiên và nhân tạo."
+  },
+  "translation_comparison": {
+    "overview": "Ba bản dịch khác nhau đều giữ nguyên bản chất triết lý của tác phẩm gốc, nhưng nhấn mạnh các khía cạnh thiết kế, học thuật hoặc liên hệ thực tiễn.",
+    "translations": [
+      {
+        "author": "Richard Wilhelm",
+        "year": 1972,
+        "title": "Feng Shui Treasure",
+        "approach": "Bảo tồn nguyên văn Hán Nôm, tập trung vào giải pháp thiết kế và tổ trù, kết hợp với các nghiên cứu hiện đại về môi trường và giảm stress."
+      },
+      {
+        "author": "James Legge",
+        "year": 1895,
+        "title": "The Book of Feng Shui",
+        "approach": "Bản dịch học thuật, chú thích sâu, nhấn mạnh bối cảnh văn hóa, lịch sử và biểu tượng của từng yếu tố trong ngũ hành."
+      },
+      {
+        "author": "Thomas Cleary",
+        "year": 1995,
+        "title": "Feng Shui: The Secret of the Great Wall",
+        "approach": "Bản dịch đa phương thức, tập trung vào học thuyết, thực hành và liên hệ với tâm lý học, hành vi học đại cường để ứng dụng thực tế."
+      }
+    ]
+  },
+  "psychological_analysis": {
+    "jungian": "Jung phân tích các biểu tượng của ngũ hành như vũ khí, cho thấy mối quan hệ giữa con người và môi trường. Các yếu tố như Fire (lửa) tượng trưng cho sự nhiệt động, Mộc (cây cối) cho sự sinh trưởng, Thổ (đất) cho sự ổn định, Kim (kim loại) cho sự cứng rắn, Hành (hành) cho sự chuyển động. Những cấu trúc này được coi là tâm ảnh, giúp giải thích stress qua cấu trúc tâm lý của không gian.",
+    "behavioral": "Các nghiên cứu hành vi hiện đại chỉ ra rằng không gian làm việc có cấu trúc rõ ràng, ánh sáng hợp lý, âm thanh vắng êm, không gian mở, tránh xung đột năng lượng (ví dụ: tránh đặt bàn cách tường quá gần) làm giảm cortisol, tăng tập trung và hiệu suất. Những nguyên tắc này tương đồng với các quy tắc cơ bản của Phong Thủy."
+  },
+  "practical_application": {
+    "design_principles": "Áp dụng 5 hành (Hành, Mộc, Fire, Thổ, Kim) để sắp xếp các khu vực công việc dựa trên yếu tố thời gian (Hành, Mộc, Thổ, Kim) và chất lượng (Fire, Thổ, Kim) nhằm cân bằng năng lượng và giảm stress.",
+    "implementation": "Người dùng có thể dùng các quy tắc cơ bản: tránh xung đột năng lượng (ví dụ: tách biệt khu vực làm việc và nghỉ ngơi), tạo không gian cân bằng (kết hợp cây cho Mộc, ánh sáng vàng cho Fire, đất cho Thổ, kim loại cho Kim), và điều chỉnh theo chu kỳ ngũ hành để tối ưu trạng thái tinh thần."
+  }
+}
