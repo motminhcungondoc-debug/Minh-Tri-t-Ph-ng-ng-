@@ -882,6 +882,46 @@
       "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/52-gen",
       "use": "Cross-check Gen judgment and six line statements; distinguish stopping from avoidance",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-60",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jian (Gradual Progress) hexagram and lines",
+      "creator": "Chinese Text Project / Mouseia",
+      "year": "classical text / digital transcription",
+      "url": "https://ctext.org/book-of-changes/jian1",
+      "use": "Cross-check Jian judgment and six line statements; note marriage language as historical context",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-61",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gui Mei hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/54",
+      "use": "Cross-check Gui Mei judgment and six line statements; annotate historical marriage hierarchy",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-62",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Feng (Abundance) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/55",
+      "use": "Cross-check Feng judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-63",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Lü (The Wanderer) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/56",
+      "use": "Cross-check Lü judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
