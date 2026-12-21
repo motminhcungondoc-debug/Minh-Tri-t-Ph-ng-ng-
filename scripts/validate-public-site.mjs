@@ -28,6 +28,7 @@ const requireFiles = [
   'src/calendar/sexagenary-day-hour.js',
   'src/human-understanding/adaptive-interview.js',
   'src/human-understanding/preliminary-report.js',
+  'src/phat-so-hoc/engine.js',
   'src/phat-so-hoc/birth-reading.js',
   'data/catalog/knowledge-domains.json',
   'data/catalog/phat-so-hoc-profile-modules-v2.json',
