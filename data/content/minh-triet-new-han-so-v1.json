@@ -1499,17 +1499,22 @@
         }
       ],
       "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
-      "draft_han_text": "具狀人【具狀人】，因【事由】，於【年月日】在【陳狀處所】謹具此狀。所陳各節，依親見、親聞及可查之記錄分別敘明；傳聞不作定論，推測不作事實，未能確認之處明記待核。若涉他人權益，先保留其陳述與申辯之餘地，不以片面文字定其是非。所請核查之事項，應列明時間、地點、相關文件及可聯絡之人。願以平實之言求明事理，以合法、和平之途處理爭議。謹狀。",
+      "draft_han_text": "具狀人【具狀人】，因【事由】，於【年月日】在【陳狀處所】謹具此狀。所陳事實【事實經過】，各節依親見、親聞及可查之記錄分別敘明；傳聞不作定論，推測不作事實，未能確認之處明記待核。若涉他人權益，先保留其陳述與申辯之餘地，不以片面文字定其是非。所請核查之事項，應列明時間、地點、相關文件及可聯絡之人。願以平實之言求明事理，以合法、和平之途處理爭議。謹狀。",
       "meaning_translation_vi": "Trạng trình bạch sự việc theo lối dữ kiện, không kết luận thay cơ quan có thẩm quyền, không biến lời đồn hoặc suy đoán thành sự thật.",
       "witness_ids": [],
       "rights_status": "project_original_pending_rights_review",
       "review_status": "ai_authored_pending_language_and_ritual_review",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "change_log": [
         {
           "version": "1.0.0",
           "date": "2026-12-21",
           "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21",
+          "action": "Add the mapped facts field placeholder; align body with field map"
         }
       ],
       "reviewers": {
