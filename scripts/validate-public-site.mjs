@@ -55,7 +55,6 @@ assert.equal(alias, home, 'The legacy route must match the root app shell exactl
 for (const id of ['001','002','003']) {
   const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
   assert.match(page, /Dữ liệu(?: hoàn toàn)? giả lập/u);
-  assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
   assert.match(page, /199\.000đ/u);
   assert.match(page, /canonical/u);
 }
@@ -89,4 +88,4 @@ for (const id of ['001','002','003']) {
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
 assert.ok(!intake.includes('zalo.me'));
 assert.ok(!home.includes('zalo.me'));
-console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and verified-contact boundary.');
+console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and no-unverified-contact boundary.');
