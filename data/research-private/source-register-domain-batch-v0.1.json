@@ -762,6 +762,46 @@
       "url": "https://bookofchanges.academy/hexagrams/40",
       "use": "Cross-check Jie judgment and six line statements; inspect original Chinese only",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-48",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Sun hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/41",
+      "use": "Cross-check Sun judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-49",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Yi (Increase) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/42",
+      "use": "Cross-check Yi judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-50",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Guai hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/43",
+      "use": "Cross-check Guai judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-51",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gou hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/44",
+      "use": "Cross-check Gou judgment and six line statements; annotate historical gender hierarchy",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
