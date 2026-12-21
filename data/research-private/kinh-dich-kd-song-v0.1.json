@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tụng 訟",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-SONG-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟",
+      "classical_text": "訟：有孚，窒，惕，中吉，終凶。利見大人，不利涉大川。",
+      "content": "Quẻ Tụng nói về tranh tụng/xung đột khi có điều tin là đúng nhưng bị cản trở. Quái từ nhấn mạnh sự thận trọng và nguy cơ khi kéo dài tranh chấp đến cùng; lời khuyên gặp người có thẩm quyền phải được hiểu trong bối cảnh cổ. Đây là văn bản Dịch học, không phải tư vấn pháp lý hoặc khuyến nghị từ bỏ quyền khởi kiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SONG-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟 — Sơ Lục 初六",
+      "classical_text": "初六：不永所事，小有言，終吉。",
+      "content": "Hào đầu khuyên không kéo dài việc tranh chấp; có thể có lời phê bình nhỏ nhưng kết cục thuận theo cách đọc truyền thống. Không được diễn thành khuyên người dùng bỏ quyền hợp pháp; quyết định pháp lý phải dựa trên hồ sơ và luật hiện hành.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SONG-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟 — Cửu Nhị 九二",
+      "classical_text": "九二：不克訟，歸而逋，其邑人三百戶无眚。",
+      "content": "Hào hai mô tả không thắng trong tranh tụng và rút về nơi mình có thể giữ an toàn. Cách đọc hiện đại nhấn mạnh nhận biết giới hạn và tránh leo thang khi tương quan lực lượng bất lợi; không dự đoán kết quả kiện tụng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SONG-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟 — Lục Tam 六三",
+      "classical_text": "六三：食舊德，貞厲，終吉。或從王事，无成。",
+      "content": "Hào ba nói đến việc giữ nền nếp cũ trong hoàn cảnh nguy hiểm và tham gia việc chung mà không tự nhận thành quả. Cách đọc dự án nhấn mạnh sự thận trọng và không phô trương; không dùng để khuyên người lao động từ bỏ quyền ghi nhận công sức.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SONG-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟 — Cửu Tứ 九四",
+      "classical_text": "九四：不克訟，復即命渝，安貞吉。",
+      "content": "Hào bốn mô tả việc không tiếp tục tranh tụng mà quay về điều chỉnh mệnh lệnh/đường lối và giữ sự chính đáng. Cần ghi rõ dị bản câu chữ giữa các ấn bản; diễn giải không phải lời khuyên pháp lý cho một vụ việc cụ thể.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SONG-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟 — Cửu Ngũ 九五",
+      "classical_text": "九五：訟，元吉。",
+      "content": "Hào năm đặt việc xử lý tranh chấp ở vị trí trung chính trong cấu trúc quẻ. Các chú giải truyền thống liên hệ với người có thẩm quyền phân xử công bằng. Không biến hào thành cam kết rằng người hỏi sẽ thắng kiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SONG-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tụng 訟 — Thượng Cửu 上九",
+      "classical_text": "上九：或錫之鞶帶，終朝三褫之。",
+      "content": "Hào cuối mô tả phần thưởng hoặc đai phục sức được ban rồi bị tước nhiều lần trong một buổi. Hình tượng nhấn mạnh danh dự có được từ tranh tụng có thể không bền; không dự báo một người sẽ bị tước chức hoặc mất tài sản.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-11"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
