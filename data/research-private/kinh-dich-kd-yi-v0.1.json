@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Di 頤",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-YI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤",
+      "classical_text": "頤：貞吉。觀頤，自求口實。",
+      "content": "Quẻ Di lấy hình tượng miệng và hàm để bàn về nuôi dưỡng: ta nuôi dưỡng điều gì và tự nuôi mình bằng cách nào. Văn bản có thể gợi cả thức ăn, lời nói và nguồn dưỡng chất tinh thần tùy lớp chú giải. Không dùng quẻ để chẩn đoán dinh dưỡng hoặc thay tư vấn y khoa.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤 — Sơ Cửu 初九",
+      "classical_text": "初九：舍爾靈龜，觀我朵頤，凶。",
+      "content": "Hào đầu mô tả bỏ khả năng tự nuôi dưỡng để nhìn theo miệng người khác. Cách đọc hiện đại nhấn mạnh không đánh mất năng lực tự chủ vì so sánh hoặc lệ thuộc; không phán xét người cần trợ giúp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤 — Lục Nhị 六二",
+      "classical_text": "六二：顛頤，拂經，于丘頤，征凶。",
+      "content": "Hào hai nói đến việc tìm nguồn nuôi dưỡng theo chiều đảo ngược hoặc trái với lẽ thường trong hệ chú giải. Cách đọc dự án nhấn mạnh xem xét nguồn hỗ trợ có phù hợp và bền vững không; không coi việc nhận trợ giúp là điều đáng xấu hổ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤 — Lục Tam 六三",
+      "classical_text": "六三：拂頤，貞凶，十年勿用，无攸利。",
+      "content": "Hào ba cảnh báo cách nuôi dưỡng đi ngược nguyên tắc. Mốc mười năm là ngôn ngữ thời gian trong văn bản, không phải thời hạn dự báo; cần xem xét thói quen hoặc nguồn lực đang gây hại và điều chỉnh.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤 — Lục Tứ 六四",
+      "classical_text": "六四：顛頤，吉。虎視眈眈，其欲逐逐，无咎。",
+      "content": "Hào bốn có dị bản về cấu trúc câu và cách chấm; một số bản ghi thêm hình ảnh hổ nhìn chăm chú. Phải chọn ấn bản trước khi khóa văn bản. Cách đọc hiện đại nhấn mạnh sự chú tâm và trách nhiệm khi cung cấp dưỡng nuôi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤 — Lục Ngũ 六五",
+      "classical_text": "六五：拂經，居貞吉，不可涉大川。",
+      "content": "Hào năm nói đến việc không thể tiến vào việc lớn, cần giữ ổn định và đúng mực. Cách đọc dự án nhấn mạnh biết giới hạn nguồn lực; không dùng để ngăn người dùng tìm cơ hội hoặc hỗ trợ cần thiết.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-YI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Di 頤 — Thượng Cửu 上九",
+      "classical_text": "上九：由頤，厲吉，利涉大川。",
+      "content": "Hào cuối nói đến người hoặc yếu tố làm nguồn nuôi dưỡng cho người khác, có trách nhiệm và rủi ro nhưng vẫn có thể hành động. Cách đọc hiện đại nhấn mạnh trách nhiệm của người cung cấp nguồn lực và tầm quan trọng của hỗ trợ bền vững.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-34"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
