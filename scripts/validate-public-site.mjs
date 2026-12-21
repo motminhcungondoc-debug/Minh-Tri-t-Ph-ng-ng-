@@ -38,6 +38,7 @@ const allowedExternal = [
   /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
+  /^http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org$/i
 ];
 for (const file of files) {
