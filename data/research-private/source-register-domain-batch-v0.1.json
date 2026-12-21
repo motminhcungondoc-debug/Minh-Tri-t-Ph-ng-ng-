@@ -382,6 +382,46 @@
       "url": "https://ctext.org/book-of-changes",
       "use": "Cross-check received text and parallel editions; not a substitute for print collation",
       "status": "digital_text_database"
+    },
+    {
+      "source_id": "SRC-KD-10",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xu hexagram and line statements",
+      "creator": "Zhouyi Reference / Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bagua.info/en/hexagrams/5-xu/",
+      "use": "Cross-check Xu hexagram and six line statements; collate with print witness",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-11",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Song hexagram and line statements",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-6",
+      "use": "Cross-check Song original Chinese line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-12",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Shi hexagram and line statements",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-7",
+      "use": "Cross-check Shi original Chinese line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-13",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Bi hexagram and line statements",
+      "creator": "Book of Changes Academy / Chinese Text Project",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/08-bi",
+      "use": "Cross-check Bi hexagram and six line statements; compare print witness",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
