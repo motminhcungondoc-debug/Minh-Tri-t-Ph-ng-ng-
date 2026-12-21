@@ -53,7 +53,8 @@ for (const html of [landing, app, research, design, thoMai, researchCenter]) {
   assert.match(html, /<meta name="robots" content="index,follow">/iu, 'public pages must be indexable');
   assert.doesNotMatch(html, /noindex,nofollow/i, 'noindex must not remain in public output');
 }
-assert.ok(app.includes('0988 559 9920') && app.includes('https://zalo.me/09885599920'), 'owner-approved public Zalo contact must remain in the app.');
+assert.doesNotMatch(app, /zalo\\.me|09885599920|0988\\s*559\\s*9920/i, 'main app must not route visitors to an unverified Zalo account or phone.');
+assert.ok(app.includes('./?space=dich-vu'), 'main app must provide a first-party intake route while Zalo is unverified.');
 assert.ok(app.includes('Khám phá các lĩnh vực') && landing.includes('Chọn lĩnh vực'));
 assert.doesNotMatch(landing, /\d[\d.,]*\s?đ(?!\p{L})|\b(?:VND|VNĐ)\b|cúng dường tự nguyện|Không gian chiêm bái trực tuyến/iu, 'public landing must not expose prices or imply a temple/offering service');
 assert.ok(landing.includes('/design-review/'));
@@ -62,8 +63,9 @@ assert.doesNotMatch(landing, /Phòng xem phương án thiết kế A · B · C|<
 assert.doesNotMatch(app, /Phòng xem phương án thiết kế A · B · C|QUICK TRANSLATE|Français|<button type="button" data-target-lang="fr">|<option value="fr">Français<\/option>/u, 'main app navigation must not expose internal design-review labels or unsupported language shortcuts.');
 assert.ok(design.includes('Giao diện Minh Triết Phương Đông') && design.includes('Thiết kế theo nội dung'), 'design page must present one unified interface direction.');
 assert.ok(appCss.includes('Final typography system') && landingCss.includes('Final public typography system'), 'app and public landing must include the final unified typography rules.');
-assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('approvedZaloUrl') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must use the page-approved Zalo link and Facebook sharing actions.');
-assert.ok(design.includes('zalo.me/09885599920'), 'unified interface page must provide the verified Zalo contact.');
+assert.ok(sharedToolbar.includes('Cộng đồng Minh Triết') && sharedToolbar.includes('communityActions.append(communityFacebook,communityCopy)') && sharedToolbar.includes('facebook.com/sharer/sharer.php'), 'shared community panel must retain Facebook sharing and copy actions without an unverified Zalo destination.');
+assert.doesNotMatch(sharedToolbar, /zalo\\.me|approvedZaloUrl\\?el\\('a'/i, 'shared toolbar must not create a Zalo destination without Founder verification.');
+assert.doesNotMatch(design, /zalo\\.me|09885599920|0988\\s*559\\s*9920/i, 'design review page must not link to an unverified Zalo destination.');
 assert.ok(research.includes('/shared/toolbar.js') && research.includes('data-community-contact') && research.includes('/shared/toolbar.css'), 'Hán-Nôm library must use shared navigation and community contact.');
 assert.ok(researchCenter.includes('/shared/toolbar.js') && researchCenter.includes('data-community-contact') && researchCenter.includes('/shared/toolbar.css'), 'research center must use shared navigation and community contact.');
 
