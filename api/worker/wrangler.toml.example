@@ -14,8 +14,8 @@ migrations_dir = "../migrations"
 # Payment endpoints remain disabled unless the owner explicitly approves activation.
 PAYMENTS_ENABLED = "false"
 AI_ENABLED = "false"
-AI_DAILY_REQUEST_CAP = "5"
-AI_PER_IP_DAILY_LIMIT = "2"
+AI_DAILY_REQUEST_CAP = "2"
+AI_PER_IP_DAILY_LIMIT = "1"
 PUBLIC_ORIGIN = "https://minh-triet-phuong-dong-public.onrender.com"
 # Never put real bank details or webhook secrets here.
 # Set secrets with the platform secret manager after owner approval.
