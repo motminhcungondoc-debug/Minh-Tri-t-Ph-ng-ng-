@@ -1,0 +1,149 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Kinh Dịch — Quẻ Khôn 坤",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-KUN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khôn — 坤",
+      "classical_text": "坤：元亨，利牝馬之貞。君子有攸往，先迷後得主，利。西南得朋，東北喪朋。安貞吉。",
+      "content": "Quẻ Khôn gồm sáu hào âm, thường được đọc qua hình tượng đất, khả năng tiếp nhận và nuôi dưỡng. Quái từ có nhiều cụm cần đối chiếu chú giải, đặc biệt hình tượng ngựa cái và hướng Tây Nam/Đông Bắc. Bản diễn giải dự án nhấn vào năng lực nâng đỡ, bền bỉ và biết chọn quan hệ phù hợp; không dùng hình tượng này để áp đặt vai trò giới hoặc khuyến khích phục tùng bất công.",
+      "textual_note": "Các chú giải cổ có thể dùng ẩn dụ xã hội mang tính thứ bậc; phải đặt trong lịch sử, không biến thành chuẩn mực giới hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-05"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-02",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Sơ Lục 初六",
+      "classical_text": "初六：履霜，堅冰至。",
+      "content": "Hình ảnh bước trên sương giá rồi băng cứng sẽ đến gợi ý sự tích lũy của điều kiện nhỏ thành hệ quả lớn. Cách đọc thực hành là nhận biết dấu hiệu sớm và điều chỉnh khi còn khả năng; không phải lời tiên đoán chắc chắn về tai họa.",
+      "textual_note": "Giải thích theo quan hệ điều kiện và tích lũy, không gieo sợ hãi.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-03",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Lục Nhị 六二",
+      "classical_text": "六二：直方大，不習无不利。",
+      "content": "Hào hai nêu các phẩm chất ngay thẳng, vuông vắn và rộng lớn. Một số chú giải liên hệ “trực” với chính trực bên trong và “phương” với hành xử đúng mực bên ngoài. Câu “không cần tập mà vẫn lợi” cần được giải thích theo bản chú giải, không diễn thành lời khuyên bỏ học hoặc không cần rèn luyện.",
+      "textual_note": "Không dùng hào để cổ vũ lười biếng hoặc khẳng định thành công tự đến.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-04",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Lục Tam 六三",
+      "classical_text": "六三：含章可貞。或從王事，无成有終。",
+      "content": "Hào ba nói đến việc giữ phẩm chất tốt bên trong và có thể tham gia công việc chung mà không nhận công trạng về mình, nhưng vẫn hoàn thành phần việc. Cách đọc hiện đại nhấn vào năng lực đóng góp và khiêm nhường; không đồng nghĩa phải để người khác bóc lột công sức hoặc tước quyền ghi nhận.",
+      "textual_note": "Tách lý tưởng khiêm nhường trong văn bản khỏi quan hệ lao động bất bình đẳng.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-05",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Lục Tứ 六四",
+      "classical_text": "六四：括囊，无咎无譽。",
+      "content": "Hình ảnh buộc kín túi gợi sự kín đáo và thận trọng trong thời điểm chưa thích hợp để phát ngôn hoặc hành động. “Không lỗi, không danh” có thể được đọc như lựa chọn tránh phô trương; không phải mệnh lệnh im lặng trước bất công hoặc nguy hiểm.",
+      "textual_note": "Luôn xét an toàn và quyền lên tiếng trong bối cảnh thực tế.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-06",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Lục Ngũ 六五",
+      "classical_text": "六五：黃裳，元吉。",
+      "content": "Hình ảnh áo vàng ở vị trí giữa được nhiều chú giải liên hệ với sự điều hòa, đúng mực và đức hạnh ở bên trong. Không được diễn thành dự báo người hỏi sẽ giàu sang, có chức quyền hoặc chắc chắn gặp may; ý nghĩa phải đặt trong cấu trúc toàn quẻ và hệ chú giải.",
+      "textual_note": "Không chuyển biểu tượng màu sắc thành dự báo vật chất.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-07",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Thượng Lục 上六",
+      "classical_text": "上六：龍戰於野，其血玄黃。",
+      "content": "Hào trên cùng mô tả hình ảnh rồng giao chiến ngoài đồng, máu mang sắc huyền và vàng. Các chú giải liên hệ đến sự xung đột khi âm-dương đối kháng hoặc vượt khỏi vị trí thích hợp. Bản diễn giải dự án xem đây là cảnh báo về căng thẳng tích tụ và xung đột quyền lực, không phải dự báo chiến tranh hoặc thương tích thật.",
+      "textual_note": "Không dùng hình ảnh bạo lực để dọa người hỏi.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-08",
+      "module_id": "KINH_DICH",
+      "title": "Khôn — Dụng Lục 用六",
+      "classical_text": "用六：利永貞。",
+      "content": "Dụng Lục là lời đặc biệt gắn với quẻ thuần Khôn, không phải hào thứ bảy. Câu này nhấn mạnh sự bền vững trong chính đạo theo cách đọc truyền thống. Cần trình bày cùng các dị bản và chú giải; không tự biến thành lời khuyên cố chấp trong mọi tình huống.",
+      "textual_note": "Giữ riêng Dụng Lục trong schema; không tính vào 384 hào.",
+      "internal_provenance": [
+        "SRC-KD-05",
+        "SRC-KD-06"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
