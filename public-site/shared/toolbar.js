@@ -40,12 +40,12 @@ communityHeader.append(el('strong',{},ct('title')));
 const communityClose=el('button',{type:'button',class:'mt-community-close','aria-label':t('close')},'×');
 communityHeader.append(communityClose);
 const communityActions=el('div',{class:'mt-community-actions'});
-const approvedZaloUrl=document.querySelector('a[href*="zalo.me"]')?.href;
-const communityZalo=approvedZaloUrl?el('a',{href:approvedZaloUrl,target:'_blank',rel:'noopener noreferrer',class:'mt-community-action mt-community-zalo'},ct('zalo')):null;
+const approvedZaloUrl=null; // Zalo remains disabled until Founder supplies and verifies the official destination.
+const communityZalo=null;
 const communityFacebook=el('a',{href:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href),target:'_blank',rel:'noopener noreferrer',class:'mt-community-action'},ct('facebook'));
 const communityCopy=el('button',{type:'button',class:'mt-community-action'},ct('copy'));
 const communityStatus=el('p',{class:'mt-community-note','aria-live':'polite'},ct('note'));
-if(communityZalo)communityActions.append(communityZalo);communityActions.append(communityFacebook,communityCopy);
+communityActions.append(communityFacebook,communityCopy);
 communityPanel.append(communityHeader,communityActions,communityStatus);
 document.body.append(communityPanel);
 if(hasSidebar){communityButton.classList.add('mt-community-sidebar');(document.querySelector('.mt-sidebar-bottom')||document.querySelector('.mt-sidebar')).append(communityButton)}
