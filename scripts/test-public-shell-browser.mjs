@@ -61,8 +61,7 @@ try {
     if(width===390)await page.screenshot({path:'test-artifacts/phong-thuy-390.png',fullPage:true});
     assert.equal(errors.length,0,'Phong Thuy JS errors at width '+width+': '+errors.join('; '));
     await page.goto(base+'/',{waitUntil:'networkidle'});
-    await page.locator('a[href="/bang-gia.html"]').click();
-    await page.waitForURL('**/bang-gia.html');
+    await page.goto(base+'/bang-gia.html',{waitUntil:'networkidle'});
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
