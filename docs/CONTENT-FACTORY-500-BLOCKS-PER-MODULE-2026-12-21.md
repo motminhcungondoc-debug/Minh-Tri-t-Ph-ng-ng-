@@ -60,7 +60,10 @@ Các miền nghiên cứu bổ trợ trong inventory (khoa học nhân cách, h�
 - Hán Việt/Pinyin/Hán Nôm: 1.012 Hán-Việt, 1.012 Pinyin, 66 Hán Nôm, 43 dị thể là dữ liệu từ điển khởi đầu; không quy đổi trực tiếp thành 500 khối nội dung.
 - Tử Vi, Bát Tự, Phong thủy, Tả Ao, Sinh trắc vân tay, Chỉ tay, Nhân tướng, Thần số học, Kinh Dịch và Quẻ Quan Âm: hiện chưa có bộ 500 khối độc lập nào được kiểm kê là hoàn chỉnh và được nghiệm thu.
 - Engine lịch âm/tiết khí vừa xây là nền tảng tính toán, không phải 500 khối nội dung và không phải luận giải production.
-- Batch nội bộ mới: **128 khối nháp**, 8 khối/module cho 16 module độc lập (Tử Vi, Bát Tự, Bát Trạch, Huyền Không, Tả Ao, vân tay, chỉ tay, nhân tướng, Pythagoras, Chaldean, Kinh Dịch, Quẻ Quan Âm, Khoa nghi, Sớ, Hán Việt, Hán Nôm). 128/128 ID duy nhất, 100% internal-only, không có URL trong thân nội dung; mọi source ID đều có trong source register. **Số được chuyên gia duyệt: 0.**
+- Batch nội bộ mới: **128 khối nháp**, 8 khối/module cho 16 module độc lập (Tử Vi, Bát Tự, Bát Trạch, Huyền Không, Tả Ao, vân tay, chỉ tay, nhân tướng, Pythagoras, Chaldean, Kinh Dịch, Quẻ Quan Âm, Khoa nghi, Sớ, Hán Việt, Hán Nôm). 128/128 ID duy nhất, 100% internal-only, không có URL trong thân nội dung; mọi source ID đều có trong source register.
+- Duyên Khởi Số Học: 16 khối nội dung về 12 chi và ranh giới diễn giải; 37 Phẩm Trợ Đạo: 44 khối theo profile Pāli/Theravāda. Cả hai là module độc lập, internal-only.
+- Phật Số Học: 32 khối mới về S/R/D/M/Y, Lạc Thư và 12 trục phản tư. Tổng **101 khối nháp** (69 cũ + 32 mới); 69 khối cũ còn 47 ghi chú provenance dạng văn bản tự do, chưa chuẩn hóa thành source ID — đã lập audit riêng, chưa coi là nguồn đã xác minh.
+- Tổng batch hiện kiểm kê: **289 khối nội bộ** (101 Phật Số Học + 128 khối cho 16 module + 16 Duyên Khởi + 44 Phẩm Trợ Đạo). Đây là số khối nháp có ID, không phải số đã duyệt. **Số được chuyên gia duyệt: 0; số production-ready: 0.**
 
 ## 4. Schema bắt buộc cho mỗi khối
 
