@@ -512,6 +512,56 @@
       "url": "https://brill.com/downloadpdf/book/9789004513945/BP000002.pdf",
       "use": "Textual history and variants of the received text and early manuscripts",
       "status": "open_access_academic_chapter"
+    },
+    {
+      "source_id": "SRC-KD-23",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Sui hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-17",
+      "use": "Cross-check received Chinese text for Sui; compare with Wikisource and Yijing print witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-24",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gu hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-18",
+      "use": "Cross-check received Chinese text for Gu; compare family terms and line variants",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-25",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Lin hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-19",
+      "use": "Cross-check received Chinese text for Lin; compare with independent Chinese text transcription",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-26",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Guan hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-20",
+      "use": "Cross-check received Chinese text for Guan; compare with Wikisource and National Diet Library witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-27",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi Guan hexagram — National Diet Library print witness",
+      "creator": "National Diet Library / Theosis Library",
+      "year": "1596 print witness",
+      "url": "https://theosislibrary.com/library/verified-yijing-20-guan",
+      "use": "Image-backed witness check for Guan lines; the site's received text is not a transcription of the print, inspect scan directly",
+      "status": "manuscript_print_witness"
     }
   ]
 }
