@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-require('../../src/vendor/astronomy-engine.browser.min.js');
+globalThis.Astronomy=require('../vendor/astronomy-engine.node.min.js');
 globalThis.MinTrietSexagenary=require('../../src/calendar/sexagenary-day-hour.js');
 const solar=require('../../src/calendar/solar-terms.js');
 
