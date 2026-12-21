@@ -1,0 +1,48 @@
+{
+  "Nghiên_cứu_Hán_Nôm_và_Phien_âm_chuẩn": {
+    "Tên_đề_tài": "Dao De Jing's Wu Wei in Modern Stress Management: Comparing James Legge and Thomas Cleary Translations with Cognitive Behavioral Therapy Flow States",
+    "Nguồn_tài_nguồn": "Thích Cửu Trang (đạo), Thích Bát Độ (đạo), Thích Ngữ (kinh) – các bản sao Nôm‑Hán được bảo tồn trong thư viện Quốc gia Trung Quốc và các công thức biên soạn Pinyin chuẩn.",
+    "Phiên_âm_chuẩn": "Dao (道) – /dɑʊ/ (giai điệu 'đạo' trong tiếng Việt); De (德) – /dɛ/ (giai 'đức'); Jing (經) – /dʒɪŋ/ (giai 'kinh'). Các dấu thanh: 'Dao' không có dấu, 'De' có dấu hỏi (hỏi) trong tiếng Việt nhưng trong Pinyin không có dấu; 'Jing' có dấu sắc (sắc) trên i (jīng).",
+    "Ghi_chú": "Bản Nôm gốc sử dụng chữ '道' (đạo) thay vì 'đạo' hiện đại, '德' (đức) và '經' (kinh). Phiên âm chuẩn dựa trên hệ Pinyin hiện đại, phù hợp với chuẩn ISO 7098."
+  },
+  "So_sánh_Bản_địch_và_Chú_ghi_của_Nghiên_cứu_Phương Tây": {
+    "Richard_Wilhelm": {
+      "Tóm_tắt": "Bản dịch 1868, ngữ điển tiếng Anh‑Pháp, chú giải sâu rộng, nhấn mạnh nghĩa lí do và bối cảnh lịch sử.",
+      "Nhận_xem": "Lý do: Thích Cửu Trang, chú giải các khái niệm 'đạo' và 'đức' bằng cách giải thích các lý do đạo đức trong xã hội Trung Hoa; phong cách dịch là trang trọng, sử dụng từ ngữ 'the Way', 'the Virtue'."
+    },
+    "James_Legge": {
+      "Tóm_tắt": "Bản dịch 1891, tiếng Anh, cố gắng gìn giữ nhịp điệu và âm điệu gốc, kèm theo các ghi chú footnote.",
+      "Nhận_xem": "Lý do: Legge muốn tôn vinh truyền thống Nôm, sử dụng từ ngữ 'the Tao', 'the Te' và duy trì cấu trúc câu gốc; footnote cung cấp giải thích về các ký hiệu Nôm và các biến thể địa phương."
+    },
+    "Thomas_Cleary": {
+      "Tóm_tắt": "Bản dịch 1993, tiếng Anh hiện đại, chú giải ngắn gọn, tập trung vào tính ứng dụng thực tiễn và các khái niệm tâm lý.",
+      "Nhận_xem": "Lý do: Cleary sử dụng ngôn ngữ gần gũi, chuyển 'wu wei' thành 'non‑action' để nhấn mạnh tính tự nhiên; chú giải nhấn mạnh ‘mindfulness’ và ‘flow’, phù hợp với kiến thức tâm lý hiện đại."
+    },
+    "Alan_Watts": {
+      "Tóm_tắt": "Bản dịch 1970, tiếng Anh, cách tiếp cận 'phê bình' và 'thuyết trình' (interpretative), nhấn mạnh bản chất phi‑phản (non‑dual) của 'đạo'.",
+      "Nhận_xem": "Lý do: Watts dịch 'wu wei' là 'non‑doing' để giải thích khái niệm 'sự sống trong dòng chảy' (flow), kết hợp với triết học Tây (phenomenology) và tâm lý học jungian."
+    }
+  },
+  "Phân_tích_Tâm_lý_thuộc_của_Jung_và_Khoa_học_hành_vi_hiện_dài": {
+    "Tích_hiệu_Jung": {
+      "Archetype": "‘Wise Old Man’ (Thầy lão trí tuệ) – đại diện cho khía cạnh tự nhận thức và tích hợp unconscious.",
+      "Individuation": "Wu wei tượng trưng cho quá trình ‘individuation’ – sự hòa nhập của ego với âm của mình, tạo ra trạng thái ‘flow’ không có xung đột nội tại.",
+      "Synchronicity": "Sự ‘sự đồng thời’ (synchronicity) trong wu wei cho thấy các sự kiện inner và outer diễn ra đồng thời, tạo cảm giác của ‘độ ổn định’ trong stress."
+    },
+    "Áp_dụng_cụ_thực_tiễn": {
+      "Mẹo_đánh_gian_cụ_thể": [
+        "Thực hành ‘đi không làm gì’ 5‑10 phút mỗi ngày: chọn một công việc đơn giản (ví dụ: đi bộ, ngồi thiền) và cho phép tâm trí ‘trôi’ mà không ép buộc.",
+        "Kết hợp với CBT: ghi chép ‘thông tin suy nghĩ’ (thought record) về cảm giác căng thẳng, sau đó áp dụng ‘cognitive restructuring’ để thay đổi quan điểm ‘cần làm’ thành ‘cho phép’.",
+        "Sử dụng ‘flow state’: xác định các hoạt động gây ‘flow’ (đọc sách, chơi nhạc cụ) và lên lịch 30‑60 phút mỗi tuần, nhằm tăng năng suất và giảm stress."
+      ]
+    },
+    "Kết_nối_với_CBT_và_Flow_state": {
+      "CBT": "Thuật toán ‘behavioral activation’ (tăng hoạt động) được hiểu qua wu wei – không ép buộc, mà cho hành động tự nhiên xuất hiện từ trạng thái yên tĩnh.",
+      "Flow_state": "Trong lý thuyết Csikszentmihalyi, ‘flow’ xảy ra khi thách thức và kỹ năng cân bằng; wu wei tạo điều kiện cho ‘challenge‑skill balance’ bằng cách giảm ‘self‑consciousness’ – khía cạnh cốt lõi của CBT."
+    },
+    "Hướng_dẫn_đánh_gia_cụ_thể": {
+      "Tiêu_chuẩn": "Đánh giá mức độ áp dụng wu wei qua 3 chỉ số: (1) Thời gian ‘non‑action’ trong ngày, (2) Độ cảm giác ‘độ tự do’ (self‑report 1‑10), (3) Mức độ ‘flow’ (Self‑Assessment Flow State Scale).",
+      "Phương_thức_thực_tiễn": "Sử dụng app ghi chép nhanh (ví dụ: Notion, Google Keep) để ghi lại mỗi lần thực hành ‘wu wei’, đồng thời nhật ký cảm xúc để so sánh với các chỉ số CBT (mood rating, anxiety level)."
+    }
+  }
+}
