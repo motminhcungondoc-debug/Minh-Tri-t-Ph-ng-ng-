@@ -56,6 +56,13 @@ assert.match(assistant, /meta name="mt-ai-endpoint"/u, 'AI assistant endpoint mu
 assert.match(assistant, /AI chưa được kích hoạt/u, 'The public assistant must not pretend to be live before configuration');
 assert.doesNotMatch(assistant, /zalo\.me|0988559920|answers=\[|function reply\(/iu, 'No unverified contact or scripted fake AI replies may be published');
 assert.match(assistant, /draft_new_han_text/u, 'Assistant must support the Han-text mode');
+
+const soworkshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
+assert.match(soworkshop, /function isHanOnlyText/u, 'Public Sớ workshop must reject Quốc ngữ and Latin sớ text');
+assert.match(soworkshop, /id="print" type="button" disabled/u, 'Public Sớ printing must remain locked pending internal review');
+assert.match(soworkshop, /Không nhập văn sớ Quốc ngữ/u, 'Public Sớ workshop must state the Han-only rule');
+assert.doesNotMatch(soworkshop, /VĂN SỚ LỄ PHỔ THÔNG|BẢN MẪU PHỔ THÔNG|function makeVietnameseSow/u, 'No Quốc ngữ sớ generator may be published');
+
 const home = await readFile(resolve(root, 'index.html'), 'utf8');
 const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 assert.equal(alias, home, 'The legacy route must match the root app shell exactly.');
