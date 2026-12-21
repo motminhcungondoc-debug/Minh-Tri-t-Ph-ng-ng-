@@ -145,7 +145,7 @@ for (const path of [
 ]) assert.match(await readFile(resolve(root, path), 'utf8'), /Kinh Dịch/u);
 
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
-assert.match(sitemap, /^<\?xml[^>]*>\\s*<urlset xmlns=\"http:\/\/www\\.sitemaps\\.org\/schemas\/sitemap\/0\\.9\">/u, 'Sitemap must use only the standard XML namespace.');
+assert.match(sitemap, /^<\?xml[^>]*>\s*<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/u, 'Sitemap must use the exact standard XML namespace.');
 const rootSw = await readFile(resolve(root, 'sw.js'), 'utf8');
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
