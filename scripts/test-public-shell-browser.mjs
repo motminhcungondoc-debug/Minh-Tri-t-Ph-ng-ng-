@@ -35,11 +35,14 @@ try {
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
 
     await page.locator('#tab-intake').click();
+    await page.locator('#screen-intake').waitFor({state:'visible'});
     assert.ok(await page.locator('#screen-intake a[href^="/tro-ly/"]').count()>=1,'Intake screen must link to the internal AI assistant');
     await page.locator('#tab-so').click();
+    await page.locator('#screen-so').waitFor({state:'visible'});
     assert.ok(await page.locator('#screen-so a[href^="/tro-ly/?module=han_nom"]').count()>=1,'Sớ screen must deep-link to the Han-text assistant');
     await page.locator('#tab-price').click();
-    await page.locator('a[href="/bang-gia.html"]').first().click();
+    await page.locator('#screen-price').waitFor({state:'visible'});
+    await page.locator('#screen-price a[href="/bang-gia.html"]').click();
     await page.waitForURL('**/bang-gia.html');
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
