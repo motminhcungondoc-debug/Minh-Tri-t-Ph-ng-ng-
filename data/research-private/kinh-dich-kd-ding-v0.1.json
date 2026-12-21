@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Đỉnh 鼎",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DING-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎",
+      "classical_text": "鼎：元吉，亨。",
+      "content": "Quẻ Đỉnh dùng hình ảnh chiếc đỉnh nấu thức ăn và tế lễ để nói về chuyển hóa, nuôi dưỡng và thiết lập trật tự mới sau thay đổi. Chú giải cổ liên hệ đến thể chế và nghi lễ; không biến thành hướng dẫn cúng tế hoặc áp đặt thứ bậc giới. Bản diễn giải dự án nhấn mạnh hệ thống mới cần có quy tắc, người phù hợp và khả năng phục vụ cộng đồng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DING-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎 — Sơ Lục 初六",
+      "classical_text": "初六：鼎顛趾，利出否。得妾以其子，无咎。",
+      "content": "Hào đầu mô tả chiếc đỉnh lật chân để đổ bỏ phần cũ không còn dùng được; câu sau dùng hình ảnh gia đình cổ có yếu tố thiếp và con. Cần chú giải phê bình quan hệ giới/thứ bậc, không dùng làm chuẩn mực gia đình hiện đại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DING-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎 — Cửu Nhị 九二",
+      "classical_text": "九二：鼎有實，我仇有疾，不我能即，吉。",
+      "content": "Hào hai nói đến chiếc đỉnh có thực phẩm và một đối thủ không thể gây hại. Cách đọc hiện đại nhấn mạnh nội dung thực chất và năng lực thật quan trọng hơn sự ganh ghét; không dự báo đối thủ sẽ thất bại.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DING-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎 — Cửu Tam 九三",
+      "classical_text": "九三：鼎耳革，其行塞。雉膏不食。方雨虧悔，終吉。",
+      "content": "Hào ba mô tả quai đỉnh thay đổi khiến việc di chuyển bị cản, món ăn ngon chưa dùng được; mưa đến thì sự hối tiếc giảm. Cách đọc dự án nhấn mạnh khi giao diện hoặc cơ chế truyền tải bị hỏng, giá trị bên trong vẫn chưa đến được người dùng; cần sửa đường tiếp cận.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DING-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎 — Cửu Tứ 九四",
+      "classical_text": "九四：鼎折足，覆公餗，其形渥，凶。",
+      "content": "Hào bốn cảnh báo chiếc đỉnh gãy chân làm đổ thức ăn của người đứng đầu. Cách đọc hiện đại nhấn mạnh giao trách nhiệm vượt quá năng lực hoặc thiếu chuẩn bị có thể gây thiệt hại lớn; không biến thành dự báo tai nạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DING-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎 — Lục Ngũ 六五",
+      "classical_text": "六五：鼎黃耳金鉉，利貞。",
+      "content": "Hào năm mô tả quai đỉnh vàng và thanh đỡ bằng kim loại quý. Cách đọc dự án nhấn mạnh hệ thống tốt cần có cấu trúc vững, người hỗ trợ đáng tin và sự chính trực; không suy ra tài lộc từ màu vàng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DING-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đỉnh 鼎 — Thượng Cửu 上九",
+      "classical_text": "上九：鼎玉鉉，大吉，无不利。",
+      "content": "Hào cuối dùng hình ảnh quai ngọc, biểu tượng của sự hoàn thiện và tinh tế. Cách đọc hiện đại nhấn mạnh năng lực được hoàn thiện khi có sự kết hợp giữa độ bền và sự mềm mại; không hứa hẹn mọi việc đều thành công.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-57"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
