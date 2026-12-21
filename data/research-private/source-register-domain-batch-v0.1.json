@@ -1,0 +1,197 @@
+{
+  "version": "0.1.0",
+  "created_at": "2026-12-21",
+  "visibility": "internal_only",
+  "sources": [
+    {
+      "source_id": "SRC-TV-01",
+      "module": "Tử Vi",
+      "title": "Historical study of Vietnamese astrology and extant written sources",
+      "creator": "Alexei Volkov",
+      "year": 2023,
+      "url": "https://journals.openedition.org/extremeorient/pdf/270",
+      "use": "Historical context, catalogues and limits of surviving Tử Vi manuscripts",
+      "status": "research_source"
+    },
+    {
+      "source_id": "SRC-TV-02",
+      "module": "Tử Vi",
+      "title": "TửVi: Taoist astrological beliefs in Vietnam",
+      "creator": "Ciscato, Do, Nguyen",
+      "year": 2024,
+      "url": "https://www.econstor.eu/bitstream/10419/305514/1/cesifo1_wp11272.pdf",
+      "use": "Historical and sociological context; working paper, not a validation of predictions",
+      "status": "working_paper"
+    },
+    {
+      "source_id": "SRC-BT-01",
+      "module": "Bát Tự/Tứ Trụ",
+      "title": "Astronomy Engine",
+      "creator": "Cosine Kitty",
+      "year": 2026,
+      "url": "https://github.com/cosinekitty/astronomy",
+      "use": "Pinned VSOP87 ephemeris for apparent solar longitude; MIT license",
+      "status": "software_dependency"
+    },
+    {
+      "source_id": "SRC-FS-01",
+      "module": "Phong thủy",
+      "title": "Empirical and quantitative studies of Feng Shui: A systematic review",
+      "creator": "Han and Lin",
+      "year": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10558748/",
+      "use": "Evidence review; environmental associations and limits of human outcome claims",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-FS-02",
+      "module": "Phong thủy",
+      "title": "Consistency of judgments of Feng Shui scholars and practitioners",
+      "creator": "Ke-Tsung Han",
+      "year": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10119760/",
+      "use": "Reliability and consistency of practitioner judgments",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-SVT-01",
+      "module": "Sinh trắc vân tay",
+      "title": "Fingerprint Dermatoglyphics and Objectively Measured Physical Ability: Systematic Review and Meta-Analysis",
+      "creator": "Research team",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808359/",
+      "use": "Limits of fingerprint-based performance inference; high risk of bias and near-zero pooled association",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-CT-01",
+      "module": "Chỉ tay",
+      "title": "Predicting longevity using palmistry: an anthropological study",
+      "creator": "Lucas",
+      "year": 2019,
+      "url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/16380302/Lucas_Predicting_P2019.pdf",
+      "use": "Study found no significant correlation between life-line length and longevity in sample",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-NS-01",
+      "module": "Thần số học",
+      "title": "A Test of Numerology: Birth Numbers Do Not Predict Nobel Prize Winners",
+      "creator": "Jeremy E. C. Genovese",
+      "year": 2017,
+      "url": "https://facultyprofile.csuohio.edu/en/publications/a-test-of-numerology-birth-numbers-do-not-predict-nobel-prize-win/",
+      "use": "Test of birth-number prediction; does not validate numerology",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-KD-01",
+      "module": "Kinh Dịch",
+      "title": "Early Chinese Texts: A Bibliographical Guide — Chou I",
+      "creator": "Michael Loewe (ed.)",
+      "year": 1993,
+      "url": "https://ylsy.hnu.edu.cn/__local/2/75/47/AA6D6A59465430C701643ED77C5_161012EA_33F7AE.pdf",
+      "use": "Textual history, hexagram and line statements, early manuscript context",
+      "status": "academic_reference"
+    },
+    {
+      "source_id": "SRC-KD-02",
+      "module": "Kinh Dịch",
+      "title": "The Book of Changes (Zhouyi): history of a composite text",
+      "creator": "Richard Rutt",
+      "year": 1996,
+      "url": "https://api.pageplace.de/preview/DT0400.9781136857478_A23881750/preview-9781136857478_A23881750.pdf",
+      "use": "Textual layers and structure of Zhouyi",
+      "status": "academic_reference"
+    },
+    {
+      "source_id": "SRC-QA-01",
+      "module": "Quẻ Quan Âm",
+      "title": "Research on the Literature and Value of the One Hundred Verses of Avalokitesvara's Spiritual Lots",
+      "creator": "Hsu Chen-wei",
+      "year": 2024,
+      "url": "https://buddhism.lib.ntu.edu.tw/search/search_detail.jsp?comefrom=homeNewFulltext&seq=701899",
+      "use": "Literature and edition history of Guanyin 100-lot texts",
+      "status": "thesis"
+    },
+    {
+      "source_id": "SRC-QA-02",
+      "module": "Quẻ Quan Âm",
+      "title": "Kwanŭm (Avalokiteśvara) Divination: Buddhist Reconciliation with Confucianism in the Late Chosŏn",
+      "creator": "Academic article",
+      "year": 2020,
+      "url": "https://www.mdpi.com/2077-1444/11/4/209",
+      "use": "Historical development and variants of Avalokitesvara divination in East Asia",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-HN-01",
+      "module": "Hán Nôm",
+      "title": "Vietnamese Hán-Nôm Normalization Guidelines",
+      "creator": "Unicode IRG proposal",
+      "year": 2024,
+      "url": "https://www.unicode.org/irg/docs/n2673-VNNormalizationGuidelines.pdf",
+      "use": "Variant forms and encoding normalization; not authority to silently emend manuscripts",
+      "status": "technical_standard"
+    },
+    {
+      "source_id": "SRC-HN-02",
+      "module": "Hán Nôm",
+      "title": "Tạp chí Hán Nôm publication standards and manuscript process",
+      "creator": "Tạp chí Hán Nôm",
+      "year": 2026,
+      "url": "https://vjol.info.vn/hannom/publishing-standards/",
+      "use": "Academic integrity, citation, rights and editorial review",
+      "status": "editorial_standard"
+    },
+    {
+      "source_id": "SRC-KN-01",
+      "module": "Khoa nghi",
+      "title": "Internal Khoa nghi catalogue and witness inventory",
+      "creator": "Minh Triết project inventory",
+      "year": 2026,
+      "url": "https://app.notion.com/p/43796a33a95681cb91f4dbf2027e1c7f",
+      "use": "Internal catalogue counts only; not a full transcription",
+      "status": "internal_inventory"
+    },
+    {
+      "source_id": "SRC-SO-01",
+      "module": "Sớ sách",
+      "title": "Internal Sớ title and witness inventory",
+      "creator": "Minh Triết project inventory",
+      "year": 2026,
+      "url": "https://app.notion.com/p/43796a33a95681cb91f4dbf2027e1c7f",
+      "use": "Internal catalogue counts only; not proof of full-text transcription or rights",
+      "status": "internal_inventory"
+    },
+    {
+      "source_id": "SRC-TA-01",
+      "module": "Địa lý Tả Ao",
+      "title": "Primary-text and manuscript corpus not yet verified",
+      "creator": "Research pending",
+      "year": 2026,
+      "url": "",
+      "use": "No rule claims may be published until primary editions and witnesses are verified",
+      "status": "needs_source_research"
+    },
+    {
+      "source_id": "SRC-NT-01",
+      "module": "Nhân tướng",
+      "title": "Evidence and historical-source review pending",
+      "creator": "Research pending",
+      "year": 2026,
+      "url": "",
+      "use": "No diagnostic or predictive claims permitted",
+      "status": "needs_source_research"
+    },
+    {
+      "source_id": "SRC-CH-01",
+      "module": "Thần số học Chaldean",
+      "title": "Independent historical and validity review pending",
+      "creator": "Research pending",
+      "year": 2026,
+      "url": "",
+      "use": "Do not borrow Pythagorean mappings or assert predictive validity",
+      "status": "needs_source_research"
+    }
+  ]
+}
