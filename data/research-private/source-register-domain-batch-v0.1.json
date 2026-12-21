@@ -562,6 +562,46 @@
       "url": "https://theosislibrary.com/library/verified-yijing-20-guan",
       "use": "Image-backed witness check for Guan lines; the site's received text is not a transcription of the print, inspect scan directly",
       "status": "manuscript_print_witness"
+    },
+    {
+      "source_id": "SRC-KD-28",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Shi He hexagram and lines",
+      "creator": "Book of Changes Academy / received text",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/21-shihe",
+      "use": "Cross-check Shi He judgment, legal metaphor and line statements; do not reuse modern translation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-29",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Bi (Grace) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/22",
+      "use": "Cross-check received Chinese text and line statements; compare print edition",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-30",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Bo (Splitting Apart) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/23",
+      "use": "Cross-check received Chinese text and line statements; compare print edition",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-31",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Fu (Return) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/24",
+      "use": "Cross-check received Chinese text and line statements; compare print edition",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
