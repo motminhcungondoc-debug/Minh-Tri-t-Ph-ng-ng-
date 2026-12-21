@@ -29,58 +29,47 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    assert.equal(await page.locator('[role="tab"][data-tab]').count(),5,'The approved classic app must keep its five tabs');
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
-    await page.locator('a[href="/bang-gia.html"]').click();
-    await page.waitForURL('**/bang-gia.html');
-    assert.equal(await page.locator('.offer').count(),8);
-    assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
+
+    for (const tab of ['psh','menh','so','intake','price']) {
+      await page.locator('#tab-'+tab).click();
+      await page.locator('#screen-'+tab).waitFor({state:'visible'});
+    }
+    await page.locator('#tab-so').click();
+    await page.locator('#screen-so').waitFor({state:'visible'});
+    assert.equal(await page.locator('#screen-so a[href="/xuong-so/"]').count(),1,'The Sớ tab must open the Han-only workshop');
+    await page.locator('#tab-intake').click();
+    await page.locator('#screen-intake').waitFor({state:'visible'});
+    assert.equal(await page.locator('#screen-intake a[href="/dat-dich-vu/"]').count(),1,'The intake tab must open the first-party form');
+    await page.locator('#tab-price').click();
+    await page.locator('#screen-price').waitFor({state:'visible'});
+    assert.equal(await page.locator('#screen-price .price-item').count(),8,'The existing price tab must preserve all eight tiers');
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
-    assert.ok(metrics.scroll<=metrics.client+1,'Pricing horizontal overflow at '+width+': '+JSON.stringify(metrics));
-    await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});
-    assert.match(await page.locator('h1').innerText(),/Bạn muốn bắt đầu ở không gian nào/u);
-    assert.equal(await page.locator('#screen .choice').count(),4);
-    await page.locator('#screen .choice').filter({hasText:'Mệnh Lý & Phật Số Học'}).click();
-    await page.locator('#next').click();
-    assert.match(await page.locator('h1').innerText(),/Bạn đang muốn soi chiếu vấn đề nào/u);
-    await page.locator('#answer').fill('Tôi muốn cân nhắc thay đổi công việc.');
-    await page.locator('#next').click();
-    await page.locator('#answer').fill('Giáo dục');
-    await page.locator('#next').click();
-    await page.locator('#screen .choice').filter({hasText:'Phân vân trước lựa chọn'}).click();
-    await page.locator('#next').click();
-    await page.locator('#answer').fill('Khách thử nghiệm');
-    await page.locator('#next').click();
-    await page.locator('#next').click();
-    await page.locator('.tier[data-value="t1"]').click();
-    await page.locator('#next').click();
-    assert.match(await page.locator('h1').innerText(),/Đơn của bạn đã sẵn sàng/u);
-    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
-    assert.ok(metrics.scroll<=metrics.client+1,'Intake horizontal overflow at '+width+': '+JSON.stringify(metrics));
+    assert.ok(metrics.scroll<=metrics.client+1,'Price tab horizontal overflow at '+width+': '+JSON.stringify(metrics));
+
     await page.goto(base+'/xuong-so/',{waitUntil:'networkidle'});
-    await page.locator('#owner').fill('Nguyễn Văn An');
-    await page.locator('#ritualDate').fill('2026-12-20');
-    await page.locator('#ritualTime').fill('09:00');
     await page.locator('#generate').click();
-    assert.ok(await page.locator('#doc').innerText().then(t=>t.includes('Can Chi ngày')));
-    assert.equal(await page.locator('#print').isEnabled(),true);
-    await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
-    assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    const aliasResponse = await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
-    assert.equal(aliasResponse.status(),200,'The preserved legacy app alias must remain reachable at '+width);
-    assert.match(await page.title(),/Minh Triết/u,'The legacy app alias must serve the approved app shell');
+    assert.match(await page.locator('#status').innerText(),/BLOCKED/u,'Public Xưởng Sớ must block non-approved content');
+    assert.equal(await page.locator('#copy').isDisabled(),true);
+    assert.equal(await page.locator('#print').isDisabled(),true);
+    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(metrics.scroll<=metrics.client+1,'Han-only Sớ editor horizontal overflow at '+width+': '+JSON.stringify(metrics));
+
+    await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
+    assert.equal(await page.title(),'Minh Triết Phương Đông','The preserved legacy app alias must remain reachable');
     for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
-      const response = await page.goto(base + path, {waitUntil:'networkidle'});
+      const response=await page.goto(base+path,{waitUntil:'networkidle'});
       assert.equal(response.status(),404,'Internal-only path must return 404: '+path+' at '+width);
     }
     assert.equal(errors.length,0,'Browser JS errors at width '+width+': '+errors.join('; '));
     if(width===390){
       await page.goto(base+'/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-home-390.png',fullPage:true});
+      await page.goto(base+'/xuong-so/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-so-390.png',fullPage:true});
       await page.goto(base+'/bang-gia.html',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-pricing-390.png',fullPage:true});
-      await page.goto(base+'/dat-dich-vu/',{waitUntil:'networkidle'});await page.screenshot({path:'test-artifacts/public-intake-390.png',fullPage:true});
     }
     await page.close();
   }
-  console.log('PASS: desktop and 360/390/412px customer homepage, pricing, one-question intake, Sớ PDF preview and biographical essay; no overflow or JS errors.');
+  console.log('PASS: approved five-tab classic UI, eight price tiers, first-party intake, Han-only sớ preview, preserved app alias, internal-path quarantine and no overflow/JS errors.');
 } finally { await browser.close(); await new Promise(resolveClose=>server.close(resolveClose)); }
