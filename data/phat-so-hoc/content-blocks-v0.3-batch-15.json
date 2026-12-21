@@ -1,0 +1,502 @@
+{
+  "schema_version": "0.3.0",
+  "title": "Phật Số Học — batch bổ sung 15 khối nội dung riêng biệt",
+  "status": "internal_draft_needs_independent_review",
+  "publication_status": "internal_only",
+  "policy": "Các khối này là nội dung biên soạn riêng cho Phật Số Học. Không đưa URL, trích dẫn hoặc danh mục nguồn ra giao diện người dùng. Không suy tính cách, nghiệp, bệnh lý, căn cơ hoặc số phận từ ngày sinh, tên gọi hay sinh trắc. Mỗi khối có nội dung và chủ đề riêng; chưa được nghiệm thu độc lập.",
+  "blocks": [
+    {
+      "block_id": "PSH-BUD-024",
+      "title": "Tam Bảo: ba điểm nương tựa và trách nhiệm tự thực hành",
+      "domain": "buddhist",
+      "topic": "three_jewels_reflection",
+      "claim_type": "canonical_context_and_reflection",
+      "body": "Tam Bảo gồm Phật, Pháp và Tăng trong truyền thống Phật giáo. Khi dùng trong nội dung giáo dục, cần giải thích đây là ba đối tượng quy y và nương tựa tinh thần, không phải ba chỉ số để chấm điểm một cá nhân. Người đọc có thể tự hỏi mình đang học theo lời dạy nào, kiểm tra cách hiểu ra sao và tìm cộng đồng thực hành có trách nhiệm ở đâu. Không được lấy ngày sinh, tên gọi hoặc phép cộng chữ số để suy ra mức độ quy y, căn cơ hay sự gia hộ. Các truyền thống có cách giải thích và nghi thức quy y khác nhau; bản biên tập phải ghi rõ phạm vi truyền thống được trình bày.",
+      "questions": [
+        "Tôi đang tìm hiểu giáo pháp nào và từ nguồn học tập nào?",
+        "Tôi có kiểm tra cách hiểu hay chỉ nghe theo một lời khẳng định?",
+        "Cộng đồng thực hành tôi tham gia có tôn trọng, an toàn và minh bạch không?"
+      ],
+      "action_steps": [
+        "Ghi tên một chủ đề Phật học muốn học sâu hơn.",
+        "Tìm một bản giải thích có xuất xứ rõ để đối chiếu.",
+        "Chọn một hành vi nhỏ thể hiện sự học hỏi có trách nhiệm."
+      ],
+      "exclusions": [
+        "Không dùng Tam Bảo làm phép đo vận may hoặc cấp bậc tâm linh.",
+        "Không hứa hẹn được bảo hộ khỏi bệnh tật, tai nạn hay khó khăn.",
+        "Không đồng nhất một tổ chức hoặc cá nhân với toàn bộ Tăng đoàn."
+      ],
+      "internal_provenance": [
+        "Thuật ngữ Tam Bảo trong các truyền thống Phật giáo; cần reviewer xác định truyền thống, thuật ngữ và nghi thức trước khi phát hành."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-025",
+      "title": "Ngũ giới: nguyên tắc đạo đức, không phải bảng xếp hạng con người",
+      "domain": "buddhist",
+      "topic": "five_precepts_ethics",
+      "claim_type": "canonical_context_and_practical_reflection",
+      "body": "Ngũ giới thường được trình bày trong Phật giáo tại gia như năm nguyên tắc huấn luyện đạo đức: tránh sát sinh, lấy của không cho, tà hạnh, nói dối và sử dụng chất gây say làm suy giảm tỉnh giác. Cách diễn đạt và phần giải thích có thể khác nhau theo truyền thống. Nội dung sản phẩm chỉ nên dùng Ngũ giới như khung tự xem xét hành vi và hậu quả, không dùng để phân loại người tốt/xấu hoặc kết luận nghiệp báo. Cần tránh làm nhục người đang đối diện nghiện chất, bạo lực hay hoàn cảnh bị ép buộc; trách nhiệm cá nhân phải được xem cùng điều kiện xã hội và mức độ tự chủ.",
+      "questions": [
+        "Trong tình huống này, hành vi nào có thể gây tổn hại?",
+        "Tôi có đang tự nguyện chọn một nguyên tắc để thực hành không?",
+        "Có hoàn cảnh ép buộc hoặc yếu tố an toàn nào cần được xem xét?"
+      ],
+      "action_steps": [
+        "Chọn một nguyên tắc muốn tìm hiểu.",
+        "Mô tả hành vi cụ thể thay vì gắn nhãn bản thân.",
+        "Nếu có nguy cơ gây hại, ưu tiên biện pháp bảo vệ và hỗ trợ phù hợp."
+      ],
+      "exclusions": [
+        "Không dùng Ngũ giới để chẩn đoán nghiện hoặc đánh giá nhân cách.",
+        "Không quy kết nạn nhân phải chịu trách nhiệm cho hành vi bạo lực của người khác.",
+        "Không biến nội dung giáo dục thành lời phán xét tôn giáo."
+      ],
+      "internal_provenance": [
+        "Các bản trình bày Ngũ giới trong kinh điển và truyền thống Phật giáo tại gia; cần reviewer đối chiếu dị bản và ngữ cảnh."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-026",
+      "title": "Tứ vô lượng tâm: nuôi dưỡng thiện ý mà không xóa bỏ ranh giới",
+      "domain": "buddhist",
+      "topic": "four_immeasurables",
+      "claim_type": "canonical_context_and_reflection",
+      "body": "Từ, bi, hỷ, xả thường được gọi là Tứ vô lượng tâm. Khi biên tập cho người dùng hiện đại, cần giữ rõ đây là những phẩm chất và pháp tu trong các truyền thống Phật giáo, không phải bốn loại tính cách hay bốn kết quả tính từ ngày sinh. Từ tâm không có nghĩa phải chấp nhận mọi hành vi; bi tâm không đòi hỏi người bị tổn thương tiếp tục ở trong hoàn cảnh nguy hiểm; hỷ không phải phủ nhận nỗi buồn; xả không phải thờ ơ. Bài học có thể giúp người đọc phân biệt thiện ý, lòng cảm thông, niềm vui trước điều tốt và sự bình thản không thiên vị.",
+      "questions": [
+        "Tôi có thể mong điều tốt cho người khác mà vẫn giữ giới hạn an toàn nào?",
+        "Tôi đang cảm thông hay đang tự ép mình chịu đựng?",
+        "Tôi có thể vui trước thành tựu của người khác mà không so sánh không?"
+      ],
+      "action_steps": [
+        "Viết một câu chúc lành không kèm điều kiện kiểm soát.",
+        "Xác định một ranh giới cần giữ trong quan hệ.",
+        "Thực hành nhìn sự việc công bằng hơn, không bỏ qua hành vi gây hại."
+      ],
+      "exclusions": [
+        "Không biến Tứ vô lượng tâm thành thang đo tâm linh.",
+        "Không dùng lòng từ bi để khuyên người dùng ở lại trong bạo lực hoặc bóc lột.",
+        "Không khẳng định một bài tập ngắn tạo ra chứng đắc."
+      ],
+      "internal_provenance": [
+        "Các bài kinh và luận giải về brahmavihāra; cần reviewer ghi rõ hệ văn bản và truyền thống."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-027",
+      "title": "Vô thường: quan sát sự thay đổi mà không phủ nhận mất mát",
+      "domain": "buddhist",
+      "topic": "impermanence_reflection",
+      "claim_type": "canonical_context_and_reflection",
+      "body": "Vô thường là một giáo lý quan trọng trong nhiều truyền thống Phật giáo, chỉ tính biến đổi và không bền chắc của các pháp hữu vi. Khi đưa vào bài tập tự quán, cần phân biệt nhận biết sự thay đổi với việc xem nhẹ đau buồn, mất mát hoặc bất công. Một người đang chịu tang, bệnh tật hay biến cố không cần bị yêu cầu phải vui vẻ vì 'mọi thứ đều vô thường'. Nội dung có trách nhiệm giúp người đọc nhận diện điều gì đang thay đổi, điều gì cần được chăm sóc và điều gì cần hành động để giảm tổn hại. Không suy ra mức độ chấp thủ từ con số ngày sinh.",
+      "questions": [
+        "Điều gì trong hoàn cảnh hiện tại đang thay đổi?",
+        "Tôi đang cần thời gian, sự hỗ trợ hay một hành động cụ thể nào?",
+        "Tôi có đang dùng khái niệm vô thường để né tránh cảm xúc thật không?"
+      ],
+      "action_steps": [
+        "Mô tả sự thay đổi bằng sự kiện cụ thể.",
+        "Cho phép cảm xúc hiện diện mà không tự kết tội.",
+        "Chọn một việc có thể chăm sóc trong hiện tại."
+      ],
+      "exclusions": [
+        "Không dùng vô thường để phủ nhận đau khổ hoặc trách nhiệm xã hội.",
+        "Không hứa rằng quán vô thường sẽ chữa khỏi bệnh hay chấm dứt tang thương.",
+        "Không gán mức độ giác ngộ từ phản ứng cảm xúc."
+      ],
+      "internal_provenance": [
+        "Các văn bản Phật giáo về anicca/vô thường; cần reviewer xác định văn bản và phạm vi diễn giải."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-028",
+      "title": "Vô ngã: không biến một con số thành bản chất cố định",
+      "domain": "buddhist",
+      "topic": "not_self_and_identity",
+      "claim_type": "canonical_context_and_reflection",
+      "body": "Vô ngã trong Phật học không đồng nghĩa với phủ nhận sự tồn tại quy ước của con người hoặc phủ nhận trách nhiệm. Khi ứng dụng vào sản phẩm, điểm cần giữ là không đóng khung người dùng bằng một nhãn cố định như 'bản chất số 4', 'người có nghiệp nặng' hay 'không thể thay đổi'. Một bản đọc chỉ có thể gợi mở cách nhìn về kinh nghiệm và lựa chọn, không tuyên bố biết bản thể của người đọc. Cần phân biệt cách trình bày vô ngã trong các trường phái và không giản lược giáo lý phức tạp thành khẩu hiệu tự lực.",
+      "questions": [
+        "Tôi đang xem một thói quen là bản chất bất biến của mình ở điểm nào?",
+        "Những điều kiện nào làm hành vi ấy xuất hiện hoặc thay đổi?",
+        "Tôi có đang dùng một nhãn để giới hạn khả năng lựa chọn không?"
+      ],
+      "action_steps": [
+        "Đổi câu 'tôi là người như vậy' thành mô tả hành vi cụ thể.",
+        "Ghi lại các điều kiện làm hành vi thay đổi.",
+        "Thử một lựa chọn mới có thể quan sát được."
+      ],
+      "exclusions": [
+        "Không diễn giải vô ngã thành phủ nhận danh tính, quyền lợi hoặc trách nhiệm.",
+        "Không suy ra bản chất cá nhân từ số học, ngày sinh hoặc tên gọi.",
+        "Không gán cùng một cách hiểu cho mọi trường phái."
+      ],
+      "internal_provenance": [
+        "Các văn bản về anattā và tranh luận triết học Phật giáo; cần reviewer phân biệt truyền thống Nam truyền, Bắc truyền và các hệ luận giải."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-029",
+      "title": "Nghiệp và hành động có chủ ý: tránh biến nhân quả thành định mệnh",
+      "domain": "buddhist",
+      "topic": "karma_intention_and_agency",
+      "claim_type": "canonical_context_and_ethics",
+      "body": "Trong nhiều trình bày Phật giáo, nghiệp gắn với hành động có chủ ý và hệ quả của hành động; cách giải thích chi tiết thay đổi theo văn bản và truyền thống. Không được biến nghiệp thành công thức cho rằng mọi tai họa đều do nạn nhân tạo ra, hoặc người gặp khó khăn chắc chắn có lỗi từ quá khứ. Một nội dung có trách nhiệm phải phân biệt hành động, ý hướng, điều kiện, hậu quả gần và những yếu tố xã hội không do cá nhân kiểm soát. Phần mềm không thể xác định nghiệp quá khứ, định lượng nghiệp hay dự báo quả báo của một người bằng ngày sinh.",
+      "questions": [
+        "Hành động nào nằm trong khả năng lựa chọn của tôi hiện nay?",
+        "Hệ quả nào có thể dự đoán và ai sẽ chịu ảnh hưởng?",
+        "Yếu tố nào nằm ngoài quyền kiểm soát của tôi và cần hỗ trợ bên ngoài?"
+      ],
+      "action_steps": [
+        "Tách hành động của mình khỏi sự kiện ngoài kiểm soát.",
+        "Nhận trách nhiệm ở phần có thể sửa chữa.",
+        "Không đổ lỗi cho người chịu thiệt hại."
+      ],
+      "exclusions": [
+        "Không suy đoán nghiệp quá khứ hoặc quả báo cá nhân.",
+        "Không quy mọi bệnh tật, nghèo khó hay bạo lực thành nghiệp của nạn nhân.",
+        "Không dùng nghiệp để đe dọa hoặc ép mua dịch vụ."
+      ],
+      "internal_provenance": [
+        "Các văn bản về kamma/karma và ý chí tác ý; cần reviewer so sánh cách hiểu giữa các truyền thống."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-030",
+      "title": "Bố thí và rộng lượng: phân biệt cho đi với tự làm kiệt sức",
+      "domain": "buddhist",
+      "topic": "dana_and_generosity",
+      "claim_type": "canonical_context_and_practical_reflection",
+      "body": "Bố thí (dāna) thường được trình bày như một thực hành rộng lượng trong Phật giáo. Khi đưa vào hướng dẫn đời sống, cần phân biệt sự tự nguyện cho đi với việc bị ép buộc, mua chuộc, hoặc cho vượt quá khả năng khiến bản thân và người phụ thuộc rơi vào nguy hiểm. Giá trị đạo đức không thể được phần mềm tính bằng số tiền, số lần cúng dường hay ngày sinh. Nội dung nên khuyến khích cân nhắc động cơ, người nhận, hoàn cảnh và hậu quả; đồng thời tôn trọng người không có điều kiện vật chất để đóng góp.",
+      "questions": [
+        "Tôi đang cho đi vì tự nguyện hay vì sợ bị phán xét?",
+        "Việc cho đi có làm tổn hại nhu cầu thiết yếu của tôi hoặc người phụ thuộc không?",
+        "Có cách đóng góp phi vật chất phù hợp hơn không?"
+      ],
+      "action_steps": [
+        "Xác định giới hạn nguồn lực trước khi cam kết.",
+        "Chọn một hình thức giúp đỡ an toàn và tự nguyện.",
+        "Không đánh giá người khác theo mức đóng góp."
+      ],
+      "exclusions": [
+        "Không gắn số tiền với phước báu chắc chắn hoặc kết quả tài chính.",
+        "Không khuyến khích vay nợ để cúng dường.",
+        "Không dùng lời hứa tâm linh để gây áp lực quyên góp."
+      ],
+      "internal_provenance": [
+        "Các văn bản và truyền thống giảng dạy về dāna; cần reviewer xác định ngữ cảnh và khác biệt truyền thống."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-031",
+      "title": "Trung đạo trong quyết định: tránh cực đoan nhưng không đánh đồng mọi lựa chọn",
+      "domain": "buddhist",
+      "topic": "middle_way_decision_context",
+      "claim_type": "canonical_context_and_reflection",
+      "body": "Trung đạo có những ngữ cảnh giáo lý cụ thể trong Phật giáo, trong đó bài giảng đầu tiên gắn với con đường tránh hai cực đoan và thực hành Bát Chánh Đạo. Không nên biến 'trung đạo' thành lời khuyên máy móc rằng lúc nào cũng chọn phương án ở giữa. Có tình huống cần dứt khoát rời khỏi nguy hiểm, bảo vệ người yếu thế hoặc từ chối hành vi sai trái. Khi sử dụng như câu hỏi phản tư đời sống, cần ghi rõ đó là phép liên hệ biên tập của dự án, không phải công thức quyết định thay người dùng.",
+      "questions": [
+        "Hai cực đoan cụ thể đang được đặt ra là gì?",
+        "Có phương án thứ ba nào thực tế và ít gây hại hơn không?",
+        "Có tình huống nào đòi hỏi hành động bảo vệ ngay thay vì thỏa hiệp?"
+      ],
+      "action_steps": [
+        "Mô tả các lựa chọn và hệ quả của từng lựa chọn.",
+        "Kiểm tra liệu phương án 'ở giữa' có thật sự an toàn và công bằng.",
+        "Tìm hỗ trợ chuyên môn nếu quyết định có rủi ro lớn."
+      ],
+      "exclusions": [
+        "Không dùng trung đạo để khuyên thỏa hiệp với bạo lực hoặc xâm hại.",
+        "Không đồng nhất trung đạo với thái độ trung lập trước bất công.",
+        "Không trình bày ví dụ đời sống như nguyên văn giáo lý."
+      ],
+      "internal_provenance": [
+        "SN 56.11 và các giải thích về hai cực đoan/trung đạo; cần reviewer kiểm tra cách dịch và phạm vi áp dụng."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-004",
+      "title": "Phân tầng nhận định trong một bản đọc Phật Số Học",
+      "domain": "method",
+      "topic": "claim_layering",
+      "claim_type": "project_methodology",
+      "body": "Mỗi câu trong báo cáo phải thuộc một tầng nhận định có thể nhận biết: (1) dữ liệu người dùng tự khai; (2) kết quả phép tính có thể tái lập; (3) mô tả một khái niệm hoặc truyền thống Phật học; (4) liên hệ do nhóm biên tập đề xuất; (5) câu hỏi phản tư; hoặc (6) khuyến nghị hành động thực tế. Không được chuyển một tầng thành tầng khác, chẳng hạn lấy kết quả số học để khẳng định một giáo lý, hoặc lấy một câu hỏi phản tư để kết luận tính cách. Khi không thể xác định tầng, câu đó phải được sửa hoặc loại bỏ trước khi đưa vào bản nháp cho người dùng.",
+      "questions": [
+        "Câu này dựa trên dữ liệu, phép tính, văn bản truyền thống hay diễn giải của biên tập viên?",
+        "Người đọc có thể kiểm tra hoặc bác bỏ nhận định này không?",
+        "Câu chữ có khiến một giả thuyết nghe như sự thật chắc chắn không?"
+      ],
+      "action_steps": [
+        "Gắn claim_type cho từng đoạn trong nội bộ.",
+        "Đánh dấu câu không có căn cứ rõ.",
+        "Rà lại các câu khẳng định tuyệt đối trước khi xuất bản."
+      ],
+      "exclusions": [
+        "Không để một nhãn 'Phật học' hợp thức hóa suy diễn số học.",
+        "Không đưa provenance nội bộ vào giao diện public.",
+        "Không xuất bản câu không xác định được loại nhận định."
+      ],
+      "internal_provenance": [
+        "Phương pháp biên tập và kiểm soát nhận định do dự án xây dựng; cần reviewer phương pháp nghiên cứu."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-005",
+      "title": "Quy tắc dùng ngày sinh: dữ liệu đầu vào không phải bằng chứng về phẩm chất",
+      "domain": "method",
+      "topic": "birthdate_data_boundary",
+      "claim_type": "methodology_rule",
+      "body": "Ngày sinh có thể được dùng làm đầu vào cho một quy ước số học do dự án định nghĩa, nhưng bản thân ngày sinh không chứng minh tính cách, trí tuệ, đạo đức, căn cơ, sức khỏe hay tương lai. Mọi phép biến đổi phải nêu rõ lịch sử dụng, cách xử lý ngày-tháng-năm, số 0, số lặp, năm nhuận và múi giờ nếu có. Nếu dự án chưa có căn cứ cho một quy tắc, không được tự đặt ra rồi gọi là truyền thống Phật giáo. Người dùng phải được biết vì sao thông tin được hỏi và có thể bỏ qua khi không cần.",
+      "questions": [
+        "Hệ thống đang dùng ngày sinh theo lịch nào?",
+        "Quy tắc biến đổi có được mô tả đủ để người khác tính lại không?",
+        "Có nhận định nào vượt quá điều mà phép tính thực sự cho biết không?"
+      ],
+      "action_steps": [
+        "Ghi rõ phiên bản quy tắc và ví dụ tính tay.",
+        "Kiểm tra ca ngày biên, năm nhuận và dữ liệu thiếu.",
+        "Loại bỏ mọi suy luận về nhân cách hoặc vận mệnh không có căn cứ."
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh để xác thực danh tính.",
+        "Không tuyên bố phép tính có giá trị dự báo khoa học.",
+        "Không yêu cầu ngày sinh đầy đủ nếu tác vụ không cần."
+      ],
+      "internal_provenance": [
+        "Đặc tả đầu vào và nguyên tắc tối thiểu hóa dữ liệu của dự án; cần review kỹ thuật và quyền riêng tư."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-006",
+      "title": "Cách xử lý khi các trường phái hoặc bản dịch bất đồng",
+      "domain": "method",
+      "topic": "tradition_variance_handling",
+      "claim_type": "editorial_method",
+      "body": "Khi các truyền thống, bản dịch hoặc nhà nghiên cứu giải thích một thuật ngữ khác nhau, báo cáo không được tự chọn một cách hiểu rồi trình bày như đồng thuận duy nhất. Hồ sơ nội bộ phải ghi tên truyền thống, văn bản hoặc bản dịch được dùng, điểm khác biệt và lý do lựa chọn. Bản dành cho người dùng có thể trình bày ngắn gọn rằng có nhiều cách hiểu, sau đó giới hạn rõ phần diễn giải đang sử dụng. Nếu khác biệt làm thay đổi kết luận quan trọng, phải tách thành các nhánh nội dung thay vì trộn thành một câu trung bình.",
+      "questions": [
+        "Có hơn một cách dịch hoặc giải thích đáng kể không?",
+        "Sự khác biệt có ảnh hưởng tới nội dung thực hành không?",
+        "Người đọc có được thông báo phạm vi truyền thống đang dùng không?"
+      ],
+      "action_steps": [
+        "Lập bảng thuật ngữ và dị giải nội bộ.",
+        "Ghi lý do chọn bản dịch hoặc cách giải thích.",
+        "Chuyển vấn đề chưa giải quyết sang trạng thái chờ reviewer."
+      ],
+      "exclusions": [
+        "Không bịa ra đồng thuận giữa các truyền thống.",
+        "Không trộn thuật ngữ của các trường phái nếu chưa giải thích.",
+        "Không đưa tên nguồn hoặc link nguồn vào giao diện public theo quy định dự án."
+      ],
+      "internal_provenance": [
+        "Quy trình đối chiếu văn bản và biên tập đa truyền thống của dự án; cần reviewer Phật học."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-007",
+      "title": "Cá thể hóa bằng bối cảnh tự nguyện, không bằng lời đọc vị",
+      "domain": "method",
+      "topic": "consented_contextualization",
+      "claim_type": "product_methodology",
+      "body": "Cá thể hóa báo cáo nên dựa trên câu hỏi và bối cảnh mà người dùng chủ động chia sẻ, không dựa vào tuyên bố rằng hệ thống có thể đọc được bí mật từ con số. Mỗi câu hỏi bổ sung phải có mục đích rõ, không thu thập dữ liệu nhạy cảm chỉ để tạo cảm giác báo cáo sâu. Người dùng có thể bỏ qua, sửa câu trả lời và yêu cầu không sử dụng một chi tiết. Khi dữ liệu thiếu, báo cáo phải nêu điều chưa biết và đưa ra câu hỏi mở, thay vì lấp chỗ trống bằng một nhận định phổ quát.",
+      "questions": [
+        "Thông tin này có thật sự cần cho câu hỏi người dùng chọn không?",
+        "Người dùng đã tự nguyện cung cấp và hiểu mục đích sử dụng chưa?",
+        "Báo cáo có đang giả vờ biết điều người dùng chưa nói không?"
+      ],
+      "action_steps": [
+        "Chỉ hỏi một nội dung cần thiết tại mỗi bước.",
+        "Cho phép bỏ qua trường không bắt buộc.",
+        "Kiểm tra lại mọi câu mô tả cá nhân xem có căn cứ từ dữ liệu tự khai không."
+      ],
+      "exclusions": [
+        "Không suy đoán bệnh lý, quan hệ, tài chính hoặc sang chấn từ ngày sinh.",
+        "Không dùng dữ liệu cho mục đích khác ngoài consent.",
+        "Không tạo cảm giác theo dõi hoặc biết trước đời tư."
+      ],
+      "internal_provenance": [
+        "Nguyên tắc consent, tối thiểu hóa dữ liệu và thiết kế câu hỏi của dự án; cần privacy review."
+      ],
+      "review_status": "needs_privacy_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-008",
+      "title": "Bản đọc miễn phí và báo cáo trả phí phải khác nhau ở giá trị thực",
+      "domain": "method",
+      "topic": "service_tier_integrity",
+      "claim_type": "product_ethics",
+      "body": "Bản đọc khởi điểm miễn phí cần tự đứng được: giải thích mục tiêu, giới hạn của phép tính và một số câu hỏi tự phản tư hữu ích. Báo cáo trả phí chỉ được bổ sung giá trị thực như đối chiếu dữ liệu đã xác nhận, giải thích phương pháp chi tiết, phân tích bối cảnh do người dùng tự nguyện cung cấp, biên tập riêng và thời gian trao đổi đã công bố. Không được cố tình làm bản miễn phí mơ hồ để gây lo lắng hoặc tạo cảm giác chỉ mua gói cao mới tránh được điều xấu. Không được dùng số trang hoặc lời hứa huyền bí thay cho tiêu chí chất lượng.",
+      "questions": [
+        "Bản miễn phí có hữu ích mà không cần mua thêm không?",
+        "Gói trả phí thêm công việc và sản phẩm bàn giao cụ thể nào?",
+        "Có lời quảng cáo nào tạo sợ hãi hoặc khan hiếm giả không?"
+      ],
+      "action_steps": [
+        "Liệt kê đầu ra thật của từng gói.",
+        "Công khai giá, phạm vi, thời hạn và giới hạn trước khi nhận đơn.",
+        "Đánh giá chất lượng theo tính chính xác, cá thể hóa và tính hữu ích."
+      ],
+      "exclusions": [
+        "Không hứa đổi vận, chữa bệnh hoặc bảo đảm kết quả.",
+        "Không dựng số suất còn lại nếu không có dữ liệu thật.",
+        "Không thu tiền cho engine hoặc nội dung chưa được nghiệm thu."
+      ],
+      "internal_provenance": [
+        "Đạo đức sản phẩm và tiêu chuẩn fulfillment do dự án xây dựng; cần Founder và QA review."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-009",
+      "title": "Đánh giá tính khác biệt ngữ nghĩa giữa các báo cáo",
+      "domain": "method",
+      "topic": "semantic_distinctness",
+      "claim_type": "quality_method",
+      "body": "Hai báo cáo không được xem là khác nhau chỉ vì đổi tên, ngày sinh, thứ tự câu hoặc vài tính từ. Trước khi tạo quy mô lớn, cần kiểm tra xem nội dung có thay đổi theo câu hỏi, dữ liệu tự khai, quy tắc đã xác minh và lựa chọn của người dùng hay không. Bộ kiểm thử nên so sánh đoạn văn, cấu trúc luận điểm, khuyến nghị và câu hỏi phản tư; đồng thời có người đọc kiểm tra các trường hợp giống nhau về ý nghĩa. Không có một ngưỡng tự động nào thay thế hoàn toàn đánh giá biên tập. Báo cáo có ít khác biệt thực chất phải được xem là trùng và không tính vào quota.",
+      "questions": [
+        "Khác biệt nào trong dữ liệu đầu vào tạo ra khác biệt nội dung?",
+        "Các khuyến nghị có thật sự phù hợp với bối cảnh hay chỉ đổi câu chữ?",
+        "Người đọc độc lập có nhận ra hai báo cáo là hai sản phẩm khác nhau không?"
+      ],
+      "action_steps": [
+        "Lập tập cặp báo cáo để so sánh.",
+        "Đánh giá cả trùng lặp câu chữ và trùng lặp ý nghĩa.",
+        "Loại bản sao/biến thể hình thức khỏi số lượng nghiệm thu."
+      ],
+      "exclusions": [
+        "Không dùng số lượng tổ hợp toán học để tuyên bố số báo cáo độc bản.",
+        "Không dùng paraphrase tự động làm bằng chứng khác biệt.",
+        "Không tính block thiếu dữ liệu hoặc placeholder."
+      ],
+      "internal_provenance": [
+        "Phương pháp QA nội dung và kiểm tra trùng lặp ngữ nghĩa của dự án; cần reviewer phương pháp."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-010",
+      "title": "Kiểm soát nội dung khi mô hình AI tạo câu trả lời",
+      "domain": "method",
+      "topic": "ai_output_controls",
+      "claim_type": "quality_and_safety_method",
+      "body": "Đầu ra AI phải được xem là bản nháp, không phải nguồn tri thức hoặc bằng chứng. Quy trình phải kiểm tra tính đúng của thuật ngữ, tính hợp lệ của phép tính, sự phù hợp với câu hỏi, nguy cơ suy diễn, câu chữ gây sợ hãi, dữ liệu cá nhân và dấu vết tham khảo. Nếu mô hình tạo một trích dẫn, câu kinh hoặc quy tắc không có trong hồ sơ nội bộ, nội dung phải bị chặn cho tới khi xác minh. AI không được tự quyết định xuất bản, thay đổi giá, bật thanh toán hoặc kết luận rằng Founder đã duyệt.",
+      "questions": [
+        "Câu trả lời có thể kiểm tra bằng nguồn hoặc phép tính nào?",
+        "Có chi tiết nào mô hình tự thêm mà người dùng không cung cấp?",
+        "Có nội dung nào cần người có chuyên môn xem lại?"
+      ],
+      "action_steps": [
+        "Giữ bản nghiên cứu nội bộ tách khỏi bản nội dung người dùng.",
+        "Chạy kiểm tra schema và danh sách cụm từ rủi ro.",
+        "Đánh dấu cần reviewer khi có nhận định chuyên môn hoặc bản chứng."
+      ],
+      "exclusions": [
+        "Không tự nhận AI là chuyên gia hoặc người có chứng chỉ.",
+        "Không đưa nguồn tham khảo vào bản public.",
+        "Không cho AI tự xuất bản hoặc tự ghi nhận nghiệm thu."
+      ],
+      "internal_provenance": [
+        "Quy trình QA AI và kiểm soát phát hành của dự án; cần reviewer độc lập."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-011",
+      "title": "Báo cáo phải chỉ ra điều chưa biết",
+      "domain": "method",
+      "topic": "uncertainty_disclosure",
+      "claim_type": "editorial_standard",
+      "body": "Một bản luận giải đáng tin cậy phải có khả năng nói rõ điều chưa biết. Những khoảng trống có thể đến từ dữ liệu đầu vào thiếu, lịch pháp chưa chốt, quy tắc trường phái chưa xác minh, bản dịch có dị bản hoặc bối cảnh người dùng chưa được cung cấp. Không được biến khoảng trống thành một lời phán đoán chung chung để bản báo cáo trông có vẻ đầy đủ. Cần phân biệt 'chưa có dữ liệu', 'có nhiều cách giải thích', 'chưa kiểm thử' và 'không thể kết luận bằng phương pháp này'. Người đọc phải hiểu giới hạn ảnh hưởng tới phần nào của báo cáo.",
+      "questions": [
+        "Thông tin nào đang thiếu?",
+        "Thiếu sót đó ảnh hưởng đến phép tính hay chỉ ảnh hưởng phần diễn giải?",
+        "Có thể hỏi thêm một câu tự nguyện hoặc phải dừng kết luận?"
+      ],
+      "action_steps": [
+        "Gắn nhãn cho từng loại bất định.",
+        "Giải thích tác động của bất định bằng ngôn ngữ dễ hiểu.",
+        "Dừng phần kết luận nếu dữ liệu thiết yếu chưa có."
+      ],
+      "exclusions": [
+        "Không dùng câu chữ mơ hồ để che việc thiếu căn cứ.",
+        "Không biến bất định thành lời tiên tri.",
+        "Không tự điền dữ liệu còn thiếu."
+      ],
+      "internal_provenance": [
+        "Chuẩn báo cáo minh bạch và quản trị bất định do dự án xây dựng; cần QA review."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-012",
+      "title": "Tách nội dung Phật học khỏi phương pháp số học do dự án xây dựng",
+      "domain": "method",
+      "topic": "buddhist_doctrine_vs_project_model",
+      "claim_type": "methodology_boundary",
+      "body": "Phần mềm phải trình bày rõ hai lớp không đồng nhất: nội dung Phật học được biên tập từ văn bản và truyền thống có thể kiểm tra; và mô hình số học do Minh Triết Phương Đông tự thiết kế để tổ chức trải nghiệm phản tư. Mô hình dự án không được gán ngược cho Đức Phật, kinh điển, một tông phái hoặc truyền thống cổ nếu không có chứng cứ lịch sử. Khi một bài sử dụng thuật ngữ Phật học để gợi mở câu hỏi, phải nói rõ đây là liên hệ biên tập của sản phẩm. Nếu một phép tính không có cơ sở truyền thống, cần ghi nhận là quy ước mới của dự án.",
+      "questions": [
+        "Phần nào là nội dung Phật học có xuất xứ?",
+        "Phần nào là quy tắc do dự án đề xuất?",
+        "Người đọc có thể phân biệt hai lớp mà không cần kiến thức chuyên sâu không?"
+      ],
+      "action_steps": [
+        "Gắn provenance riêng cho nội dung truyền thống.",
+        "Gắn phiên bản và tác giả cho phương pháp dự án.",
+        "Rà lại tiêu đề và quảng cáo để không gợi ý nguồn gốc cổ xưa giả tạo."
+      ],
+      "exclusions": [
+        "Không gọi phép tính ngày sinh là giáo pháp của Đức Phật.",
+        "Không tự đặt tên kinh, luận hoặc trường phái.",
+        "Không dùng biểu tượng tôn giáo để tạo uy tín giả cho công thức."
+      ],
+      "internal_provenance": [
+        "Quyết định kiến trúc phương pháp Phật Số Học của Founder; cần reviewer Phật học và phương pháp nghiên cứu."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.3.0",
+      "visibility": "internal_only"
+    }
+  ]
+}
