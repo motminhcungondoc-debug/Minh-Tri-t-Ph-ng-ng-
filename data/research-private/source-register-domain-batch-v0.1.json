@@ -802,6 +802,46 @@
       "url": "https://bookofchanges.academy/hexagrams/44",
       "use": "Cross-check Gou judgment and six line statements; annotate historical gender hierarchy",
       "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-52",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Cui hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/45-cui",
+      "use": "Cross-check Cui judgment and six line statements; ritual references require historical annotation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-53",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Sheng hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/46-sheng",
+      "use": "Cross-check Sheng judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-54",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kun (Oppression) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/47",
+      "use": "Cross-check Kun judgment and six line statements; distinguish from Kun 坤 by hexagram number",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-55",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jing (The Well) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/48",
+      "use": "Cross-check Jing judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
     }
   ]
 }
