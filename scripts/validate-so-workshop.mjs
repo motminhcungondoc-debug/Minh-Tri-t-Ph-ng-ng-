@@ -104,6 +104,20 @@ assert.equal(hanGate.canPrintHanSow({content:'謹疏',editor:'Reviewer Hán văn
 assert.equal(hanGate.canPrintHanSow({content:'Kính dâng',editor:'Reviewer Hán văn',ritualReviewer:'Reviewer nghi lễ',reviewStatus:'founder_approved',rights:'project_original'}), false);
 
 
+
+const transcriptionWorklist = JSON.parse(await readFile(new URL('../data/content/han-nom-transcriptions/so-transcription-worklist-v1.json', import.meta.url), 'utf8'));
+assert.equal(transcriptionWorklist.title_records.length, 181, 'All 181 catalogue titles must remain separate work items');
+assert.equal(transcriptionWorklist.witnesses.length, 21, 'Exact witness inventory count must be preserved');
+assert.equal(transcriptionWorklist.ritual_evidence_entries.length, 50, 'All 50 evidence entries must remain separate work items');
+assert.equal(transcriptionWorklist.summary.source_records, 65, 'Source IDs must resolve against the internal source register');
+assert.equal(transcriptionWorklist.summary.transcribed_records, 0, 'Catalogue metadata must not be represented as a transcription');
+assert.ok(transcriptionWorklist.title_records.every(item => item.public_allowed === false && item.print_allowed === false), 'Untranscribed titles must never be public or printable');
+assert.ok(transcriptionWorklist.ritual_evidence_entries.every(item => item.witness_ids.length === 0 && item.transcription_status === 'not_started'), 'Do not invent witness assignments or transcriptions');
+assert.ok(transcriptionWorklist.witnesses.every(item => item.diplomatic_transcription_status === 'not_started' && item.text_rights_status === 'review_required'), 'Witness catalogue records must not imply transcription or cleared rights');
+const ritualMatrix = JSON.parse(await readFile(new URL('../data/content/ritual/buddhist-ritual-comparison-matrix-v1.json', import.meta.url), 'utf8'));
+assert.equal(ritualMatrix.collections.length, 17, 'Buddhist ritual review matrix must preserve all identified collection records');
+assert.equal(ritualMatrix.summary.verified_full_texts, 0, 'No traditional Khoa nghi full text is verified yet');
+assert.ok(ritualMatrix.collections.every(item => item.public_allowed === false && item.print_allowed === false && item.witness_ids.length === 0), 'Unverified Khoa nghi must remain blocked from public use and print');
 const hanSowLibrary = JSON.parse(await readFile(new URL('../data/content/minh-triet-new-han-so-v1.json', import.meta.url), 'utf8'));
 assert.equal(hanSowLibrary.records.length, 8, 'The first Minh Triết original Han-text sớ collection must contain eight complete compositions');
 assert.equal(hanSowLibrary.public_allowed, false, 'Unreviewed original Han-text sớ must not be published');
