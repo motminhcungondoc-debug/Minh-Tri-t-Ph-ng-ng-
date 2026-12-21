@@ -1,0 +1,155 @@
+{
+  "module_id": "HAN_VIET",
+  "module_name": "Hán Việt",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "HV-001",
+      "module_id": "HAN_VIET",
+      "title": "Âm Hán Việt là lớp đọc",
+      "content": "Âm Hán Việt là hệ thống đọc chữ Hán trong tiếng Việt hình thành qua lịch sử tiếp xúc ngôn ngữ. Một âm Hán Việt không tự động tương đương với toàn bộ nghĩa của chữ trong mọi văn cảnh cổ điển.",
+      "key_points": [
+        "Tách âm đọc và nghĩa",
+        "Ghi ngữ cảnh"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-002",
+      "module_id": "HAN_VIET",
+      "title": "Một chữ có thể nhiều âm",
+      "content": "Một chữ Hán có thể có nhiều cách đọc hoặc cách dùng tùy từ ghép, lịch sử âm và quy ước từ điển. Cần lưu mục từ, âm đọc, ví dụ và nguồn từ điển thay vì chỉ có một ô “âm Hán Việt” duy nhất.",
+      "key_points": [
+        "Cho phép nhiều reading",
+        "Có nguồn cho từng âm"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-003",
+      "module_id": "HAN_VIET",
+      "title": "Âm đọc không phải bản dịch",
+      "content": "Phiên âm Hán Việt giúp đọc chữ, nhưng không thay thế bản dịch nghĩa. Dịch nghĩa cần xét cấu trúc câu, ngữ pháp văn ngôn, điển cố và ngữ cảnh; không ghép nghĩa từng chữ một cách máy móc.",
+      "key_points": [
+        "Tách transliteration và translation",
+        "Chú giải điển cố"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-004",
+      "module_id": "HAN_VIET",
+      "title": "Từ ghép và nghĩa lịch sử",
+      "content": "Một từ ghép Hán Việt có thể mang nghĩa cổ khác với cách dùng hiện đại. Khi ghi nghĩa, phải phân biệt nghĩa trong văn bản gốc, nghĩa từ điển hiện đại và nghĩa chuyên ngành.",
+      "key_points": [
+        "Ghi mốc thời kỳ",
+        "Không áp nghĩa hiện đại ngược về cổ"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-005",
+      "module_id": "HAN_VIET",
+      "title": "Tên riêng và địa danh",
+      "content": "Tên người, chức danh và địa danh cần đối chiếu bản chứng và quy ước phiên âm. Không tự hiện đại hóa tên lịch sử hoặc thay bằng một âm đọc quen thuộc nếu văn bản có dị bản.",
+      "key_points": [
+        "Lưu dạng chữ gốc",
+        "Ghi variant và quyết định biên tập"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-006",
+      "module_id": "HAN_VIET",
+      "title": "Từ điển phải có provenance",
+      "content": "Mỗi mục từ cần ghi nguồn từ điển, ấn bản, trang/mục, người nhập và ngày kiểm tra. Số lượng mục từ không thay thế chất lượng giải nghĩa; mục trùng hoặc thiếu ngữ cảnh không được tính là khối nội dung hoàn chỉnh.",
+      "key_points": [
+        "Ghi ấn bản và trang",
+        "Deduplicate theo chữ và nghĩa"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-007",
+      "module_id": "HAN_VIET",
+      "title": "Ví dụ văn bản",
+      "content": "Ví dụ cần trích ngắn, có vị trí trong văn bản và bản dịch được kiểm tra. Không tạo câu cổ giả để minh họa; nếu là câu do dự án đặt, phải gắn nhãn “ví dụ biên soạn”.",
+      "key_points": [
+        "Phân biệt ví dụ cổ và ví dụ mới",
+        "Không ngụy tạo trích dẫn"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "HV-008",
+      "module_id": "HAN_VIET",
+      "title": "Kiểm tra biên tập",
+      "content": "Các mục từ cần người đọc Hán văn/Hán Việt kiểm tra độc lập, nhất là tên riêng, thuật ngữ Phật giáo, Đạo giáo, Nho học và khoa nghi. AI chỉ hỗ trợ tìm lỗi, không thay người hiệu đính.",
+      "key_points": [
+        "Reviewer có chuyên môn",
+        "Có log sửa và version"
+      ],
+      "internal_provenance": [
+        "SRC-HN-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
