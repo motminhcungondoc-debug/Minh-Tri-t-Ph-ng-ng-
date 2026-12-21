@@ -3,7 +3,7 @@
   "module_name": "Kinh Dịch — Quẻ Khôn 坤",
   "version": "0.1.0",
   "target_blocks": 500,
-  "block_count": 8,
+  "block_count": 7,
   "publication_status": "internal_only",
   "review_status": "needs_independent_review",
   "edition_profile": "Received Zhouyi text; final print witness not yet selected",
@@ -24,7 +24,17 @@
       "review_status": "needs_independent_review",
       "version": "0.1.0",
       "created_at": "2026-12-21",
-      "public_ready": false
+      "public_ready": false,
+      "special_line": {
+        "title": "Khôn — Dụng Lục 用六",
+        "classical_text": "用六：利永貞。",
+        "editorial_note": "Dụng Lục là lời đặc biệt gắn với quẻ thuần Khôn, không phải hào thứ bảy. Câu này nhấn mạnh sự bền vững trong chính đạo theo cách đọc truyền thống. Cần trình bày cùng các dị bản và chú giải; không tự biến thành lời khuyên cố chấp trong mọi tình huống.",
+        "textual_note": "Giữ riêng Dụng Lục trong schema; không tính vào 384 hào.",
+        "internal_provenance": [
+          "SRC-KD-05",
+          "SRC-KD-06"
+        ]
+      }
     },
     {
       "block_id": "KD-KUN-02",
@@ -127,23 +137,7 @@
       "version": "0.1.0",
       "created_at": "2026-12-21",
       "public_ready": false
-    },
-    {
-      "block_id": "KD-KUN-08",
-      "module_id": "KINH_DICH",
-      "title": "Khôn — Dụng Lục 用六",
-      "classical_text": "用六：利永貞。",
-      "content": "Dụng Lục là lời đặc biệt gắn với quẻ thuần Khôn, không phải hào thứ bảy. Câu này nhấn mạnh sự bền vững trong chính đạo theo cách đọc truyền thống. Cần trình bày cùng các dị bản và chú giải; không tự biến thành lời khuyên cố chấp trong mọi tình huống.",
-      "textual_note": "Giữ riêng Dụng Lục trong schema; không tính vào 384 hào.",
-      "internal_provenance": [
-        "SRC-KD-05",
-        "SRC-KD-06"
-      ],
-      "source_status": "source_checked_needs_edition_collation",
-      "review_status": "needs_independent_review",
-      "version": "0.1.0",
-      "created_at": "2026-12-21",
-      "public_ready": false
     }
-  ]
+  ],
+  "special_line_policy": "Use of the Nines/Sixes is stored as a special hexagram-level note, not counted as a seventh line among the 384 line records."
 }
