@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Đại Tráng 大壯",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-DAZHUANG-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯",
+      "classical_text": "大壯：利貞。",
+      "content": "Quẻ Đại Tráng nói về sức mạnh đang tăng lên và yêu cầu giữ nó trong khuôn khổ chính đáng. Văn bản cảnh báo sức mạnh dễ biến thành cưỡng ép khi thiếu tự chủ. Bản diễn giải dự án nhấn mạnh quyền lực phải đi cùng giới hạn, trách nhiệm và tôn trọng quy tắc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAZHUANG-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯 — Sơ Cửu 初九",
+      "classical_text": "初九：壯于趾，征凶，有孚。",
+      "content": "Hào đầu mô tả sức mạnh ở chân và xu hướng tiến lên quá sớm. Cách đọc hiện đại nhấn mạnh đừng dùng sức mạnh khi chưa có vị trí hoặc dữ liệu phù hợp; không đồng nhất sự quyết liệt với năng lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAZHUANG-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯 — Cửu Nhị 九二",
+      "classical_text": "九二：貞吉。",
+      "content": "Hào hai nhấn mạnh giữ chính đáng thì thuận. Cách đọc dự án nhấn mạnh sức mạnh có thể phát huy khi có nguyên tắc và kiểm soát; không thêm lời phán ngoài câu chữ ngắn của hào.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAZHUANG-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯 — Cửu Tam 九三",
+      "classical_text": "九三：小人用壯，君子用罔。貞厲。羝羊觸藩，羸其角。",
+      "content": "Hào ba dùng hình ảnh dê đực húc hàng rào rồi mắc sừng. Cách đọc hiện đại cảnh báo phô trương sức mạnh có thể khiến chính mình mắc kẹt; không dùng nhãn tiểu nhân/quân tử để miệt thị người khác.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAZHUANG-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯 — Cửu Tứ 九四",
+      "classical_text": "九四：貞吉，悔亡。藩決不羸，壯于大輿之輹。",
+      "content": "Hào bốn mô tả hàng rào mở ra và sức mạnh được đặt đúng vào bộ phận chịu tải của xe lớn. Cách đọc dự án nhấn mạnh sức mạnh có hiệu quả khi nằm trong cấu trúc và quy trình, không cần phô trương.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAZHUANG-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯 — Lục Ngũ 六五",
+      "classical_text": "六五：喪羊于易，无悔。",
+      "content": "Hào năm nói đến việc bỏ mất con dê mà không hối tiếc trong bối cảnh biểu tượng. Cách đọc hiện đại nhấn mạnh có lúc nên từ bỏ sự hiếu thắng để tránh xung đột; không coi mất mát vật chất là điều không đáng quan tâm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-DAZHUANG-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Đại Tráng 大壯 — Thượng Lục 上六",
+      "classical_text": "上六：羝羊觸藩，不能退，不能遂，无攸利。艱則吉。",
+      "content": "Hào cuối mô tả mắc kẹt giữa tiến và lùi. Cách đọc dự án nhấn mạnh nhận ra bế tắc và chọn cách xử lý khó nhưng an toàn; không cố chấp để chứng minh sức mạnh.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-41"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
