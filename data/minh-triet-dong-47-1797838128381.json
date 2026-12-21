@@ -1,0 +1,58 @@
+{
+  "cauHinh": {
+    "tieuDe": "Nghiên cứu ứng dụng lý thuyết 'Dao De Jing Wu Wei Non-Action and Systems Cybernetics' cho app 'Minh Triết Phương Dong'",
+    "moTa": "Đề tài kết hợp triết lý phương Đông cổ xưa (bộ Kinh Dao Đức) với học thuyết cybernetics hiện đại, đồng thời đối chiếu các bản dịch và phân tích theo lăng kính tâm lý học và khoa học hành vi, nhằm cung cấp kiến thức sâu sắc và ứng dụng thực tế cho tổ chức.",
+    "cacPhan": [
+      {
+        "ten": "1. Nguyên tác Hán Nôm & Phiên âm chuẩn",
+        "noiDung": "Bộ Kinh Dao Đức (道德經) là một tác phẩm kinh điển của đạo giáo, được viết bằng Hán Nôm với 81 câu (theo nhiều nguồn). Các thuật ngữ then chốt và cách phiên âm chuẩn theo bảng chữ Hán Nôm Việt Nam: 'Dao' (道) – đạo, trần âm; 'De' (德) – đức, thiện; 'Wu Wei' (無為) – vô hành, vô làm; 'Ziran' (自然) – tự nhiên; 'Pu' (樸) – giản đơn, tối giản. Phiên âm chuẩn giúp làm rõ nghĩa gốc của các cụm từ, ví dụ 'Không hành động nhưng tự do hành động' là ý tưởng cốt lõi của 'Wu Wei'.",
+        "dinhKien": [
+          "Dao (道): chỉ con đường, đạo, trần âm, không bắt ví",
+          "De (德): chỉ đức, thiện, phẩm giá",
+          "Wu Wei (無為): vô hành, vô làm – không chủ động tạo ra tác động tùy ý",
+          "Ziran (自然): tự nhiên, không can thiệp",
+          "Pu (樸): giản đơn, không phô trương"
+        ],
+        "viDu": "Ví dụ câu kinh: 'Không tự tìm kiếm, tự nhiên mà được' (Không hành động tìm kiếm, tự nhiên có được) – thể hiện sự im lặng trước thế giới."
+      },
+      {
+        "ten": "2. Đối chiếu bản dịch và chú giải của các học giả phương Tây nổi tiếng",
+        "noiDung": "Các bản dịch của Richard Wilhelm (1910), James Legge (1865), Thomas Cleary (2004) và phân tích của Alan Watts cho thấy sự khác biệt trong cách hiểu 'Wu Wei' và 'Non-action'. Wilhelm dịch 'Wu Wei' là 'non-action', nhấn mạnh sự vô ngã (non-being) và không can thiệp. Legge dịch là 'not to act' hoặc 'non-action', coi đây là sự im lặng trước hiện thực. Cleary dùng 'non-action' nhưng giải thích theo hướng thực dụng. Watts, dù không phải dịch viên chính thức, coi 'wu wei' là sự hợp tác với dòng chảy tự nhiên, không cần nỗ lực. Các khác biệt này phản ánh các góc nhìn khác nhau về mức độ hành động và ý nghĩa của sự vô hành.",
+        "soSanh": [
+          {
+            "giocDoc": "Richard Wilhelm",
+            "banDich": "Wu Wei = non-action",
+            "chuGia": "Nhấn mạnh sự vô ngã, không có chủ đích, không tạo ra cái tạo."
+          },
+          {
+            "giocDoc": "James Legge",
+            "banDich": "Wu Wei = not to act (non-action)",
+            "chuGia": "Nhấn mạnh sự im lặng trước mọi sự, không phán xét."
+          },
+          {
+            "giocDoc": "Thomas Cleary",
+            "banDich": "Wu Wei = non-action",
+            "chuGia": "Cách diễn đạt trung lập, tập trung vào hành động không làm."
+          },
+          {
+            "giocDoc": "Alan Watts",
+            "banDich": "Không dịch chính thức, phân tích theo hướng triết học",
+            "chuGia": "'Wu Wei' là sự không can thiệp, để hệ quả diễn ra tự nhiên."
+          }
+        ]
+      },
+      {
+        "ten": "3. Phân tích dưới lăng kính Tâm lý học chiều sâu (Carl Jung) và Khoa học hành vi hiện đại",
+        "noiDung": "Jung, khi phân tích các tác phẩm phương Đông, nhận thấy sự liên hệ với các khái niệm về vô ngã (non-self), vô hình (non-image), và vô hữu (non-being). Ông coi 'Wu Wei' như một trạng thái của tâm trí không bị chi phối bởi ý chí hay mong muốn, giúp tâm khám phá tiềm ẩn. Trong hành vi hiện đại, các nghiên cứu về automaticity (tự động) và feedback loops (vòng lặp phản hồi) cho thấy cơ chế tự vận hành của hệ thống. 'Wu Wei' tương đương với việc thiết lập môi trường cho phản hồi tự động, giảm quyết định thủ công, và cho phép tổ chức hoạt động theo nguyên lý tự nhiên, tránh can thiệp gián tiếp.",
+        "khaiNiem": [
+          "Vô ngã (non-self): trạng thái tâm trí không định hình, không có 'tôi' cứng nhắc",
+          "Vô hình (non-image): tránh hình tượng hóa, không áp đặt khuôn mẫu",
+          "Automaticity: các hành vi được mở rộng thành tự động, không cần sự chú ý",
+          "Feedback loops: các hệ thống tự điều chỉnh dựa trên phản hồi từ môi trường"
+        ],
+        "phanTich": "Jung và hành vi học hiện đại bổ sung cho 'Wu Wei' một góc nhìn khoa học: sự im lặng của quản lý (non-intervention) cho phép tổ chức tận dụng các quy luật tự nhiên, thông qua việc tạo điều kiện thuận lợi cho phản hồi và tự phục hồi."
+      }
+    ],
+    "tongHop": "Kết hợp ba góc nhìn cho thấy triết lý 'Wu Wei' không phải là sự thụ động mà là chủ động theo kẽ tự nhiên, có thể giải thích bằng cybernetics và hành vi học. 'Non-action' trong bối cảnh tổ chức hiện đại có nghĩa là giảm can thiệp gián tiếp, tạo môi trường để hệ thống tự vận hành qua vòng lặp phản hồi và tự động. Điều này có thể dẫn đến các mô hình quản trị hiện đại như 'deep leadership', 'organizational design with feedback', và 'self-organizing systems theory'."
+  }
+}
