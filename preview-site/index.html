@@ -200,7 +200,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div id="lookupResults" class="lookup-results" aria-live="polite"></div>
 </div>
 <div class="install-hint">Mẹo: trên Chrome Android, mở menu ⋮ rồi chọn “Cài đặt ứng dụng” hoặc “Thêm vào màn hình chính” khi trình duyệt hỗ trợ. Sau khi tải dữ liệu lần đầu, bản PWA có thể mở lại khi mất mạng.</div>
-<div class="notice">Dữ liệu chữ Hán Nôm trong bản thử nghiệm được ghi nguồn tham khảo. Quyền phân phối lại toàn bộ từ điển bên thứ ba chưa được cấp; vì vậy đây chỉ là một tập mẫu nhỏ do dự án biên tập, không sao chép nguyên kho dữ liệu.</div>
+<div class="notice">Bản thử nghiệm chỉ chứa một tập mẫu nhỏ do dự án biên tập; chưa đại diện kho dữ liệu đầy đủ và chưa xác nhận quyền phân phối lại toàn bộ từ điển bên thứ ba.</div>
 </section>
 <section id="tools" class="screen">
 <p id="status-tools" class="screen-status" data-status-for="tools" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
@@ -216,7 +216,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <p id="status-modules" class="screen-status" data-status-for="modules" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">HỆ TRI THỨC · 27 PHÂN HỆ</div>
 <h1>Bản đồ tri thức & hành trình đời người</h1>
-<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi, nguồn tham khảo và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
+<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
 <div class="module-intro">
  <div><span class="module-intro-kicker">NGUYÊN TẮC TIẾP CẬN</span><strong>Đọc nền tảng trước.<br>Chọn chiều sâu sau.</strong><p>Chọn lĩnh vực để đọc nội dung, xem nguồn và xác định phạm vi nghiên cứu.</p></div>
  
@@ -528,7 +528,7 @@ Promise.all([
  const monographNode=document.querySelector('#ritualMonograph');
  if(monographNode)monographNode.innerHTML='<article class="timeline-item"><b>'+safeText(String(monograph.status).replaceAll('_',' '))+'</b><p>'+safeText(monograph.scope)+'</p><p><b>Truyền thống theo thư mục:</b> '+safeText(monograph.tradition)+'</p><p><b>Mốc bản in sớm nhất được ghi nhận:</b> '+safeText(monograph.earliest_catalogued_witness)+'</p><p><b>Ghi nhận nghiên cứu:</b> '+safeText((monograph.provisional_findings||[]).join(' '))+'</p><p><b>Danh mục bản chứng:</b></p>'+(monograph.manuscript_register||[]).map(w=>'<article class="timeline-item"><b>'+safeText(w.shelfmark)+' · '+safeText(w.form)+'</b><p>'+safeText(w.date)+' · '+safeText(w.extent)+'</p><p>'+safeText(w.catalogue_note)+'</p><small>'+safeText(String(w.image_status||'').replaceAll('_',' '))+' · '+safeText(String(w.rights_status||'').replaceAll('_',' '))+'</small></article>').join('')+'<p><b>Điểm cần xác minh:</b> '+safeText((monograph.blocked_items||[]).join(' · '))+'</p></article>';
  const translationNode=document.querySelector('#translationPipeline');
- if(translationNode)translationNode.innerHTML='<article class="timeline-item"><b>'+safeText(translation.source_text.text)+' · '+safeText(translation.readings.han_viet.map(x=>x.reading).join(' '))+'</b><p><b>Nguyên văn:</b> '+safeText(translation.transcription.diplomatic)+'</p><p><b>Pinyin:</b> '+safeText(translation.readings.mandarin_pinyin.map(x=>x.reading).join(' '))+'</p><p><b>Dịch sát:</b> '+safeText(translation.translation.literal)+'</p><p><b>Dịch nghĩa thử:</b> '+safeText(translation.translation.smooth)+'</p><p><b>Chú giải:</b> '+safeText(translation.glossary.map(x=>x.term+' — '+x.definition).join(' · '))+'</p><p class="tiny muted">Bản mẫu nội bộ đã lược bỏ nguồn tham khảo khỏi giao diện.</p></article>';
+ if(translationNode)translationNode.innerHTML='<article class="timeline-item"><b>'+safeText(translation.source_text.text)+' · '+safeText(translation.readings.han_viet.map(x=>x.reading).join(' '))+'</b><p><b>Nguyên văn:</b> '+safeText(translation.transcription.diplomatic)+'</p><p><b>Pinyin:</b> '+safeText(translation.readings.mandarin_pinyin.map(x=>x.reading).join(' '))+'</p><p><b>Dịch sát:</b> '+safeText(translation.translation.literal)+'</p><p><b>Dịch nghĩa thử:</b> '+safeText(translation.translation.smooth)+'</p><p><b>Chú giải:</b> '+safeText(translation.glossary.map(x=>x.term+' — '+x.definition).join(' · '))+'</p><p class="tiny muted">Bản mẫu minh họa; cần tiếp tục đối chiếu thuật ngữ và nghiệm thu chuyên môn.</p></article>';
  const prayerProduct=document.querySelector('#prayerProduct');
  if(prayerProduct)prayerProduct.innerHTML='<div class="eyebrow">THƯ VIỆN VĂN KHẤN VIỆT HÓA</div><h3>'+safeText(prayerLibrary.product.name)+'</h3>';
  const prayerCards=document.querySelector('#prayerCards');
