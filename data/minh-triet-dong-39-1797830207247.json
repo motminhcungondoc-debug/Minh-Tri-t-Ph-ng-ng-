@@ -1,0 +1,142 @@
+{
+  "deTai": "I Ching Giải Cục 64 Vị Ký (Wei Ji) và Tâm Lý học của Quá trình Chuyển Đổi: Đối chiếu bình luận Thomas Cleary với tâm lý học thay đổi của Carl Jung và khoa học hành vi về biến hóa thói quen, hợp nhất với kinh điển Hán Nôm và bản dịch học thuật của Richard Wilhelm",
+  "ungDung": "Ứng dụng 'Minh Triết Phương Đông'",
+  "hexagram": {
+    "so": 64,
+    "tenTrungQuoc": "Wei Ji (未濟)",
+    "tenVietNam": "Chưa Tất / Chưa Kết",
+    "hanNom": "未濟",
+    "phienAmHanViet": "Mã Tế",
+    "trucQuat": "Lấy Cục: Lhị (Hỏa) trên, Khnảm (Thủy) dưới",
+    "bucCuc": "Hai extremes đối lập chưa hòa quyện, biểu trưng trạng thái ranh giới, sắp đến đích nhưng chưa hoàn thành."
+  },
+  "nguonGocHanNom": {
+    "vanBanGoc": "初六：曳其輪，濡其尾，無咎。六二：婦喪其茀，勿徃，彊亡。九三：未濟，征凶，利涉大川。六四：貞吉，悔亡，震用伐鬼方，三年有賞于大國。九五：貞吉，無悔，君子之光，有孚，吉。上六：有孚於疾，未終，亂。",
+    "dichVietNamGanDay": [
+      {
+        "cu": "Lục khởi",
+        "noiDung": "Kéo xe, thân ấm ướt, vôi oai."
+      },
+      {
+        "cu": "Lục nhị",
+        "noiDung": "Vợ mất sườn xe, đừng đi, cường vong rồi vong."
+      },
+      {
+        "cu": "Cửu tam",
+        "noiDung": "Chưa kết, hành hung, lợi lướt sông lớn."
+      },
+      {
+        "cu": "Lục tứ",
+        "noiDung": "Chính lành, hối huân vong, Chấn dùng đánh phương quỷ, ba năm thưởng ở quốc lớn."
+      },
+      {
+        "cu": "Cửu ngũ",
+        "noiDung": "Chính lành, vô hối huân, quân tử chi quang, hữu phúc, lành."
+      },
+      {
+        "cu": "Thượng lục",
+        "noiDung": "Hữu phúc 於 tật, chưa kết, loạn."
+      }
+    ],
+    "chuGiaiCoDai": "Theo kinh điển Hán Nôm, Cục 64 là giai đoạn cuối của Dịch Kinh, biểu thị việc vẫn chưa xong. Cần giữ trung chính, không vội lên hành trình trước khi đủ điều kiện, nhưng khi đã trung chính và có tin tưởng (thức thực), sẽ thành công. Ảnh hưởng của dòng nước (Thủy) và ngọn lửa (Hỏa) chưa hòa giải, nên phải cẩn thận trong mọi chuyển đổi."
+  },
+  "dichVaChuGiaiTayDuong": [
+    {
+      "hocGia": "Richard Wilhelm",
+      "tenSach": "I Ging: Das Buch der Wandlungen (The I Ching or Book of Changes), 1923",
+      "gonGia": "Vị Ký được dịch là Trước Khi Hoàn Thành",
+      "noiDungChinh": "Wilhelm nhấn mạnh đây là trạng thái ranh giới (liminal state): hỏa trên, thủy dưới - hai sức mạnh đối lập chưa hòa hợp. Người viral đang ở giữa_STREAM, chưa đến bờ bên kia. Lời khuyên core: đừng hành động quá sớm, giữ thận trọng, chờ thời điểm thích hợp. Dấu hiệu 'con cáo vớt xuôi, đuôi bị ướt' tại vị thứ nhất cảnh báo về sai lầm khi chủ quan tiến hành trước giờ."
+    },
+    {
+      "hocGia": "James Legge",
+      "tenSach": "The I Ching (Sacred Books of the East), 1899",
+      "gonGia": "Not Yet Completed",
+      "noiDungChinh": "Legge dịch sát nghĩa văn bản cổ, nhấn mạnh việc 'chưa hoàn tất' tạo ra rủi ro nếu cưỡng cầu tiến hành. Bản dịch của anh tập trung vào mặt văn hiển và logic hành trang, ít sâu vào tâm linh hơn Wilhelm."
+    },
+    {
+      "hocGia": "Thomas Cleary",
+      "tenSach": "Phương pháp đọc kinh điển Đông phương (gần gũi truyền thống Thiền và Nho Phật)",
+      "gonGia": "Nhấn trọng vào tâm lý sẵn sàng trong giai đoạn chuyển tiếp",
+      "noiDungChinh": "Theo phương pháp đọc kinh của Thomas Cleary, Cục 64 có thể được hiểu là 'không gian trung gian' không chỉ là thời điểm chờ đợi passive mà là giai đoạn chủ động nuôi dưỡng sự tỉnh thức và chuẩn bị nội tại. Cleary thường khuyến khích người đọc nhìn nhận sự chưa hoàn thành như một cơ hội để rèn luyện kiên nhẫn, đánh giá nguy cơ và phát triển ý thức trước khi bước vào hành động quyết định."
+    },
+    {
+      "hocGia": "Alan Watts (tham khảo)",
+      "tenSach": "Bản dịch và bình luận về Kinh Dịch / Đạo giáo",
+      "gonGia": "Không coi I Ching là bói toán định mệnh",
+      "noiDungChinh": "Watts khuyên nhìn I Ching như một trò chơi tham gia vào luồng sự thay đổi, không phải mệnh lệnh từ trên cao. Cục 64 nhắc nhở ta: cuộc sống là quá trình chưa bao giờ kết thúc hoàn toàn, và niềm vui nằm ở việc tham gia vào sự chảy dòng, không phải gồng mình đạt một điểm đến tuyệt đối."
+    }
+  ],
+  "soSanhGocNhanThuc": {
+    "diemGan": "Tất cả các học giả đều đồng ý Cục 64 không phải là cục kết thúc triumphal mà là trạng thái chuyển tiếp, ranh giới giữa 'trước' và 'sau', đòi hỏi sự tỉnh thức không chủ quan."
+  },
+  "tamLyHieuJung": {
+    "tienLuocJung": "Carl Jung viết lời nói đầu cho bản dịch của Richard Wilhelm và coi I Ching là công cụ hiện tượng đồng nghĩa (synchronicity), giúp ý thức thức và vô thức tương tác thông qua biểu tượng archetypal.",
+    "ungDungHexagram64": "Cực Hỏa (Lhị) trên, Extrem Thủy (Khnảm) dưới tượng trưng cho căng thẳng giữa các đối lập nội tâm: lý trí và cảm xúc, ý thức và vô thức, hành động và chờ đợi. Trong lăng kính individuation, Cục 64 đại diện cho giai đoạn chưa hoàn tất của quá trình hội integru bản thân - tự ngã vẫn chưa hòa quyện với bóng tối.",
+    "tuThe": "Khái niệm 'chưa kết' không phải là thất bại, mà là dấu hiệu tâm lý sẵn sàng chưa đủ. Jung nhấn mạnh việc giữ căng thẳng đối lập (tension of opposites) thay vì vội giải quyết một cách một chiều, giúp người dùng tránh bị ảnh hưởng bởi bóng tối khi chuyển đổi lớn trong cuộc sống.",
+    "ungDungApp": "Trang trí reflect: 'Bạn đang ở giai đoạn nào của sự thay đổi? Bạn đang giữ căng thẳng giữa mong muốn và realidad hay đã kéo một bên quá mức?'"
+  },
+  "khoaHanhHienDai": {
+    "moHinhThoiQuen": "Vòng lặp thói quen hiện đại (Cue - Craving - Response - Reward, theo James Clear/BJ Fogg) và mô hình Các Giai đoạn Thay đổi (Transtheoretical Model: Precontemplation, Contemplation, Preparation, Action, Maintenance).",
+    "ketNoiHexagram64": "Cục 64 ánh xạ rất rõ với giai đoạn 'Preparation' (Chuẩn bị): đã có ý thức về nhu cầu thay đổi, nhưng chưa thực hiện hành động mạnh mẽ. Việc nhảy ngay vào Action mà không chuẩn bị môi trường và sinh thái thường dẫn đến 'vỡ giọt' (giống như con cáo để đuôi ướt ở vị thứ nhất).",
+    "ungDungThucTe": [
+      "Thiết kế micro-thói quen: chia mục tiêu lớn thành hành động nhỏ hơn 2 phút, dễ thực hiện ngay cả khi năng lượng thấp.",
+      "Dùng ý định triển khai (implementation intentions): 'Khi xảy ra X, tôi sẽ làm Y' để vượt qua trạng thái ranh giới.",
+      "Thay đổi môi trường: loại bỏ cues kích thích thói quen xấu, tạo cues cho thói quen mới.",
+      "Theo dõi tiến độ nhẹ nhàng, không phán xét bản thân khi lùi lại, vì 'chưa kết' là một phần tự nhiên của vòng lặp."
+    ]
+  },
+  "ungDungAppMinhTriet": {
+    "tinhNangGoiY": [
+      "Đánh giá sẵn sàng chuyển đổi: câu hỏi trắc nghiệm ngắn giúp người dùng định vị mình tại giai đoạn 'chưa kết' hay 'đã kết'.",
+      "Lập kế hoạch micro-bước theo Cục 64: gợi ý 1-3 hành động nhỏ mỗi ngày, không bắt buộc phải hoàn thành lớn ngay lập tức.",
+      "Nhật ký reflection: ghi chép cảm xúc, căng thẳng đối lập và nhận định hành vi hàng tuần.",
+      "Thông báo nhẹ nhàng: nhắc nhở về sự kiên nhẫn và chuẩn bị, tránh ngôn ngữ định mệnh hay ma thuật."
+    ],
+    "nguyenLyKhongMeTin": "Nội dung xây dựng trên nền tảng tâm lý học chiều cao (Jung), khoa học hành vi và kinh điển văn học Đông phương như một khuôn khổ symbol/ngữ cảnh, KHÔNG phải công cụ bói toán hay dự đoán tương lai. Ứng dụng khuyến khích suy nghĩ phản biện và hành động có ý thức, không khuyến khích atribus sự cố may rủi vào các biểu tượng cổ đại."
+  },
+  "taiLieuThamKhao": [
+    {
+      "tacGia": "Richard Wilhelm",
+      "tenSach": "The I Ching or Book of Changes",
+      "nam": 1923,
+      "vaiTro": "Bản dịch học thuật, bình luận tâm lý học văn hóa"
+    },
+    {
+      "tacGia": "James Legge",
+      "tenSach": "The I Ching (Sacred Books of the East)",
+      "nam": 1899,
+      "vaiTro": "Bản dịch philological tiếng Anh cổ điển"
+    },
+    {
+      "tacGia": "Thomas Cleary",
+      "tenSach": "Phương pháp đọc kinh điển Đông phương (phong cách Thiền/Nho Phật)",
+      "nam": null,
+      "vaiTro": "Perspectiva về giai đoạn chuyển tiếp và tâm lý sẵn sàng"
+    },
+    {
+      "tacGia": "Carl Gustav Jung",
+      "tenSach": "Lời nói đầu cho I Ching của Wilhelm; các tác phẩm về synchronicity và individuation",
+      "nam": null,
+      "vaiTro": "Tâm lý học chiều sâu, biểu tượng archetypal"
+    },
+    {
+      "tacGia": "James Clear",
+      "tenSach": "Atomic Habits",
+      "nam": 2018,
+      "vaiTro": "Khoa học thói quen hiện đại"
+    },
+    {
+      "tacGia": "BJ Fogg",
+      "tenSach": "Tiny Habits",
+      "nam": 2019,
+      "vaiTro": "Thiết kế hành vi và micro-thói quen"
+    },
+    {
+      "tacGia": "Prochaska & DiClemente",
+      "tenSach": "Transtheoretical Model of Behavior Change",
+      "nam": 1983,
+      "vaiTro": "Mô hình các giai đoạn thay đổi hành vi"
+    }
+  ],
+  "lyDoChonJson": "Dữ liệu JSON chuẩn hóa giúp ứng dụng 'Minh Triết Phương Đông' dễ dàng tích hợp vào API, hiển thị đa nền tảng và mở rộng nội dung sau này mà không bị ràng buộc định dạng văn bản thô."
+}
