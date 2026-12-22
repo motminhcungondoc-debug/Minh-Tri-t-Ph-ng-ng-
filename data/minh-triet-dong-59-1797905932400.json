@@ -1,0 +1,37 @@
+{
+  "de_tai": "Phân tích chuyên sâu nguyên lý Duyên Khởi và Vô Thường ứng dụng vào quản trị rủi ro tài chính cá nhân",
+  "cau_hinh": {
+    "dinh_nghia": "Nguyên lý Duyên Khởi (duyên khởi) và Vô Thường (vô thường) là hai nền tảng triết học phương Đông, được hiểu rõ trong ba góc nhìn quốc tế: nguồn gốc Hán Nôm, đối chiếu các học giả phương Tây, và ứng dụng trong tâm lý học chiều sắc cùng khoa học hành vi hiện đại.",
+    "cac_goc_quoc_tong_hop": [
+      {
+        "ten": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+        "noi_dung": {
+          "nguyen_tac_han_nom": "Thuật ngữ 'Duyên Khởi' bắt nguồn từ chữ Hán/Nôm, được phiên âm thành 'duyên khởi' trong tiếng Việt hiện đại. 'Vô Thường' phiên âm thành 'vô thường'.",
+          "phan_tich": "Duyên Khởi (duyên khởi) cho rằng mọi sự vật, hiện tượng đều có nguồn gốc từ một nguyên nhân đầu tiên, nhưng không có bản chất cố hữu, không thể phân rã nguyên nhân. Vô Thường (vô thường) chỉ ra rằng mọi vật đều biến đổi, không giữ bất biến, mọi trạng thái đều là nhất thời.",
+          "van_viet": "Từ Hán Nôm: 'Duyên Khởi' (源起 - nguyên khởi) và 'Vô Thường' (無常 - vô thường)."
+        }
+      },
+      {
+        "ten": "Đối chiếu bản dịch và chú giải của các học giả phương Tây nổi tiếng",
+        "noi_dung": {
+          "richard_wilhelm": "Trong bản dịch tiếng Anh của Richard Wilhelm (từ Tây Tử), 'Duyên Khởi' được dịch là 'the first cause' (nguyên nhân đầu tiên), và 'Vô Thường' là 'impermanence' (vô thường, vô thường). Wilhelm nhấn mạnh tính phi tính của nguyên nhân đầu tiên và tính không thể truy vết của sự đổi thay.",
+          "james_legge": "James Legge trong bản dịch 'The Doctrines of the Great Thinkers' nhận định 'Duyên Khởi' là 'the principle of the origin' và 'Vô Thường' là 'the law of change'. Ông liên hệ hai khái niệm với sự không thể lặp lại của hiện tượng.",
+          "thomas_cleary": "Thomas Cleary, chuyên gia về triết học Ấn Độ, trích dẫn các kinh thư Phật giáo (điển hình là 'Udana' hoặc 'Milindapanha') cho rằng 'Duyên Khởi' và 'Vô Thường' là những triết lý cơ bản về nguồn gốc và sự biến hóa của thế giới.",
+          "alan_watts": "Alan Watts, trong các phát biểu và sách, áp dụng hai khái niệm để giải thích nhận thức: mọi thứ đều vô ngân, không có bản chất cố hữu, và mọi trạng thái đều là nhất thời, từ đó khuyến khích con người chấp nhận sự thay đổi."
+        }
+      },
+      {
+        "ten": "Phân tích dưới lăng kính Tâm lý học chiều sắc (Carl Jung) và Khoa học hành vi hiện đại",
+        "noi_dung": {
+          "carl_jung": "Jung cho rằng 'Vô Thường' gắn liền với quá trình phát triển cá nhân (individuation) - con người cần đối diện với sự thay đổi để hoàn thiện bản sắc. 'Duyên Khởi' có thể được hiểu là nguồn gốc của tâm hồn, không phải vật chất, và là cơ sở cho sự sáng tạo.",
+          "khoa_hoc_hanh_viet": "Các nghiên cứu hành vi hiện đại (ví dụ về quản lý rủi ro) cho thấy rủi ro tài chính cá nhân không thể dự đoán chính xác vì nó chịu ảnh hưởng bởi nhiều yếu tố ngẫu nhiên, không kiểm soát được (nguyên nhân duyên khởi). Việc quản trị cần dựa trên việc xây dựng kế hoạch linh hoạt, dự phòng nhiều kịch bản thay đổi (vô thường).",
+          "ap_dung_quan_tri_rui_ro_tai_chinh_ca_nhan": "Với Duyên Khởi, ta hiểu rằng rủi ro là hệ quả của các nguyên nhân đầu tiên, không thể kiểm soát hoàn toàn. Với Vô Thường, ta hiểu rằng mọi quyết định trước đây có thể thay đổi trong tương lai, nên cần quản lý dựa trên kịch bản thay đổi, tránh mê tín dị đoan."
+        }
+      }
+    ]
+  },
+  "tham_kho_cong_thuc": [
+    "Nguyễn Thu Hoài (30 March 2023). \"Tiền và hoạt động tiền tệ tại Việt Nam trước năm 1945 (Kỳ 2: Quản lý tiền tệ và hoạt động ngân hàng\" (bản tiếng Pháp).",
+    "Phan Văn Hoàng (2003). Những nhân vật một thời vang bóng. Nhà xuất bản Công an nhân dân."
+  ]
+}
