@@ -1,0 +1,223 @@
+{
+  "thong_tin_chung": {
+    "ung_dung": "Minh Triết Phương Đông",
+    "phien_ban": "1.0.0",
+    "de_tai": "Cách nhận diện và chữa lành Bóng tối tâm lý (Shadow Work) của người mang Chỉ số Đường đời số 2",
+    "ngon_ngu": "Tiếng Việt",
+    "tieu_chuan": "Nghiên cứu chuẩn học thuật quốc tế",
+    "loai_du_lieu": "Nghiên cứu tổng hợp, không phải tư vấn chẩn đoán y khoa"
+  },
+  "nguyen_ly_chay_tranh": [
+    "Không coi số học đường đời là luận định số mệnh hay mê tín dị doán.",
+    "Bóng tối tâm lý được hiểu theo Carl Jung là phần nhân cách bị che giấu, không phải hiện tượng siêu nhiên.",
+    "Tất cả công cụ trong ứng dụng phục vụ mục đích tự nhận thức và phát triển cá nhân, hỗ trợ không thay thế tư vấn tâm lý lâm sàng."
+  ],
+  "goc_nhin_quoc_te": [
+    {
+      "stt": 1,
+      "ten": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+      "mo_ta": "Tổng hợp bản gốc Hán Nôm từ các kinh sách Đông phương liên quan đến biểu tượng số 2 (Âm, Khôn, hòa hợp), kèm phiên âm Hán Việt và nghĩa tiếng Việt.",
+      "van_ban_goc": [
+        {
+          "ten_kinh_sach": "Dịch Kinh (I Ching / 易经) - Khôn quẻ (Khôn, địa, Âm)",
+          "ma_quyen": "Khôn",
+          "han_nom": "坤：元，亨，利，牝馬之貞。有攸往，先迷後得主，利西南得朋，東北喪朋，安貞吉。",
+          "phien_am_han_viet": "Khôn: nguyên, hưng, lợi, lân mã chi trưng. Hữu du vong, tiên mí hậu đắc chủ, lợi tây nam đắc bằng, đông bắc sàng bằng, an trinh cát.",
+          "dich_nghia_tieng_viet": "Khôn: Nguyên, hưng, lợi, trinh của con ngựa cái. Có đi, trước ngỡ sau gặp chủ, lợi Tây Nam được bằng, Đông Bắc mất bằng, an trinh thì lành.",
+          "giai_thich_theo_so_2": "Khôn tượng trưng cho Âm—theo, dung nạp, đất mẹ. Số 2 mang bản chất thuần phối, khéo xử quan hệ, nhưng nếu quá thụ động dễ mất bản thân.",
+          "vi_tri_trong_de_tai": "Cơ sở triết học cho tính cảm nhận, hòa nhịp và sự tham nhẫn của số 2."
+        },
+        {
+          "ten_kinh_sach": "Đạo Đức Kinh (Tao Te Ching / 道德經) - Chương 42",
+          "ma_quyen": "Chương 42",
+          "han_nom": "万物負陰而抱陽，沖氣以為和。",
+          "phien_am_han_viet": "Vạn vật phủ âm mà ô dương, xung khí dĩ vi hòa.",
+          "dich_nghia_tieng_viet": "Vạn vật đều mang âm bên lưng và ô dương bên bụng, khí xung phong tạo thành hòa hợp.",
+          "giai_thich_theo_so_2": "Số 2 là điểm giao giữa Âm và Dương; sự cạnh tranh và hợp tác tồn tại cùng lúc. Bóng tối xuất hiện khi chỉ nhấn mạnh một cực, cùng 壓 những phần khác.",
+          "vi_tri_trong_de_tai": "Lý giải tại sao người số 2 cần cân bằng giữa phục vụ người khác và giữ được bản thân."
+        }
+      ]
+    },
+    {
+      "stt": 2,
+      "ten": "Đối chiếu bản dịch và chú giải học giả phương Tây",
+      "mo_ta": "So sánh cách Richard Wilhelm, James Legge, Thomas Cleary và Alan Watts giải thích Khôn/Âm và sự hai cấp, phục vụ làm nền tảng so sánh cho ứng dụng.",
+      "hoc_gia": [
+        {
+          "ten": "Richard Wilhelm",
+          "sach": "Dịch Kinh / I Ching or The Book of Changes",
+          "dich_va_chu_giai": "Wilhelm dịch Khôn là The Receptive (Người tiếp thu). Ông nhấn mạnh Âm không phải yếu ớt mà là sức mạnh thuần dung, như đất mẹ chứa đựng tất cả, chỉ hành động khi đúng thời điểm.",
+          "quan_diem_ve_so_2": "Số 2 tương ứng với Khôn—theo, phụng sự, gắn bó. Bóng tối nếu quá mức: mất tự quyết định, trở thành người chỉ sống theo mong đợi của người khác.",
+          "lien_ket_bong_toi": "Khi số 2 phủ nhận nhu cầu riêng để giữ hòa hợp, họ tạo ra một Persona người tốt và đẩy những cảm xúc próc vào Bóng tối."
+        },
+        {
+          "ten": "James Legge",
+          "sach": "The Chinese Classics / Kinh Trung Quốc",
+          "dich_va_chu_giai": "Legge dịch Khôn theo hướng The Field / Earth / Receptive, nhấn mạnh sự tự nhiên và trật tự địa phương. Âm là đối lập cần thiết của Dương.",
+          "quan_diem_ve_so_2": "Âm không phải kẻ thù của Dương mà là đối tác. Số 2 cần nhận ra bóng tối không phải điều cần xóa bỏ mà là phần cần tích hợp.",
+          "lien_ket_bong_toi": "Sự tuyệt đối hóa sự hòa hợp sẽ dẫn đến inhibition của bản thân, tạo điều kiện cho Bóng tối phát triển."
+        },
+        {
+          "ten": "Thomas Cleary",
+          "sach": "The Taoist I Ching / Đạo Kinh Dịch",
+          "dich_va_chu_giai": "Cleary giải Khôn không phải sự phục bội mù quáng mà là nghệ thuật chọn thời điểm hợp lý để hành động, tương ứng với 'vô vi' trong đạo giáo.",
+          "quan_diem_ve_so_2": "Số 2 khi không nhận thức dễ rơi vào kiếp số lük lě (passive-aggression): đồng tình bên ngoài nhưng khiêm tốn trathanh bên trong.",
+          "lien_ket_bong_toi": "Đây là biểu hiện kinh điển của Bóng tối Jung tại số 2: sự thụ động aggress và nụ cười che giấu giận dữ."
+        },
+        {
+          "ten": "Alan Watts",
+          "sach": "Tao: The Watercourse Way / Đạo: Con đường dòng nước",
+          "dich_va_chu_giai": "Watts khẳng định Âm và Dương không phải tốt xấu, mà là nhịp đaws tự nhiên của vũ trụ. Việc cố gắng loại bỏ một cực sẽ làm mất đi sự toàn vẹn.",
+          "quan_diem_ve_so_2": "Người số 2 cần hiểu bóng tối là một phần không thể tách rời của bản thân, không phải điều cần sợ hãi hay đánh giá.",
+          "lien_ket_bong_toi": "Chấp nhận bóng tối là hành động gemäß đạo, giúp số 2 thoát khỏi ciclo 'người tốt' mệt mỏi."
+        }
+      ]
+    },
+    {
+      "stt": 3,
+      "ten": "Phân tích tâm lý học chiều sâu và khoa học hành vi hiện đại",
+      "mo_ta": "Áp dụng Carl Jung (Bóng tối, Nhân cách, Anima/Animus, Họa vào mình) và khoa học hành vi (CBT, ACT, lý thuyết gắn kết, Big Five, tự từ bi) để biến triết lý thành công cụ thực tế.",
+      "tam_ly_hoc_chieu_sau": {
+        "ten_nha_tri_tue": "Carl Gustav Jung",
+        "cac_khau_hieu_cot_loi": [
+          "Bóng tối (Shadow): phần nhân cách bị plates đè, 부정, thường chứa những đặc tính chúng ta không thừa nhận.",
+          "Nhân cách (Persona): mặt nạ xã hội. Số 2 thường xây dựng Persona 'người tốt, dễ cùng, không gây khó chịu'.",
+          "Anima/Animus: phần yang相反 trong tâm hồn. Nam số 2 có thể bị壓 Animus (khiếu khốc, quyền lực); nữ số 2 có thể bị壓 Anima (cảm xúc quá mức).",
+          "Họa vào mình: tích lũy hận thầm, sự thụ động aggress do không thể bày tỏ trực tiếp.",
+          "Họa vào cá nhân (Individuation): quá trình nhận thức và tích hợp Bóng tối để trở thành toàn thể."
+        ],
+        "ung_dung_cho_so_2": "Người số 2 hay đặt nhu cầu người khác lên trên, dẫn đến sự tách rời giữa Persona và Bản thực. Bóng tối tích lũy dưới dạng nỗi恨, mệt mỏi cảm xúc và hành vi thụ động aggress."
+      },
+      "khoa_hoc_hanh_vi": {
+        "cac_phuong_phap": [
+          {
+            "ten": "Chữa trị Tri hành (CBT)",
+            "ung_dung": "Nhận diện tư liệu tự động như 'Tôi phải làm mọi người vui vẻ' hoặc 'Tôi không được nói không', sau đó thay bằng tư liệu ph hợp."
+          },
+          {
+            "ten": "Chữa trị Cam kết và Chấp nhận (ACT)",
+            "ung_dung": "Chấp nhận cảm xúc khó khăn (giận dữ, sự thất vọng) mà không bám chặt, cam kết hành động theo giá trị cá nhân."
+          },
+          {
+            "ten": "Lý thuyết Gắn kết",
+            "ung_dung": "Nhiều người số 2 mang kiểu gắn kết lo âu, sợ bị từ chối, dẫn đến sự phụ tình trong quan hệ."
+          },
+          {
+            "ten": "Mô hình Năm nhân cách (Big Five)",
+            "ung_dung": "Số 2 thường điểm cao về Tính đồng cảm (Agreeableness) và có nguy cơ điểm cao về Tính bất ổn cảm xúc (Neuroticism) nếu không xử lý Bóng tối."
+          },
+          {
+            "ten": "Tự từ bi (Self-compassion)",
+            "ung_dung": "Dùng kỹ thuật Kristin Neff để đối xử với bản thân như một người bạn khi nhận ra sai lầm hoặc sự không hoàn hảo."
+          },
+          {
+            "ten": "Thông tin Phi bạo lực (NVC)",
+            "ung_dung": "Cung cấp công cụ thiết lập ranh giới và biểu thị nhu cầu mà không coi thường bản thân hay tấn công người khác."
+          }
+        ]
+      },
+      "khuon_khung_chua_lanh_buoc_dau": [
+        {
+          "buoc": 1,
+          "ten": "Nhận diện (Mapping)",
+          "hoat_dong": "Trả lời câu hỏi: Trong những trường hợp nào tôi nói 'có' trong khi muốn nói 'không'? Tôi nắm giữ cảm xúc gì để giữ hòa bình?",
+          "cong_ung_dung": "Khảo sát tự đánh giá, bản ghi âm ngắn, trắc nghiệm nhận diện ranh giới."
+        },
+        {
+          "buoc": 2,
+          "ten": "Ghi Nhật ký Bóng tối (Shadow Journal)",
+          "hoat_dong": "Ghi nhận kích hoạt (trigger), cảm giác thể chất, tư liệu tự động và hành động sau đó.",
+          "cong_ung_dung": "Tính năng nhật ký mood và trigger trong ứng dụng."
+        },
+        {
+          "buoc": 3,
+          "ten": "Phân biệt Persona và Bản thực",
+          "hoat_dong": "Dùng bảng so sánh 'Mình trình bày ra ngoài' và 'Mình thực sự cảm thấy gì'.",
+          "cong_ung_dung": "Tính năng Gương Nhân cách (Persona vs Self Mirror)."
+        },
+        {
+          "buoc": 4,
+          "ten": "Thực hành Ranh giới",
+          "hoat_dong": "Sử dụng công thức NVC: Quan sát - Cảm xúc - Nhu cầu - Yêu cầu, để nói không một cách từ từ.",
+          "cong_ung_dung": "Mẫu mã thiết lập ranh giới (Boundary Builder)."
+        },
+        {
+          "buoc": 5,
+          "ten": "Tích hợp qua Thiền và Tự từ bi",
+          "hoat_dong": "Thiền hướng dẫn 10 phút để tiếp xúc với bóng tối, không phán xét, sau đó thực hành tự từ bi.",
+          "cong_ung_dung": "Thư viện Thiền hướng dẫn và bài tập tự từ bi."
+        },
+        {
+          "buoc": 6,
+          "ten": "Theo dõi Tiến độ",
+          "hoat_dong": "Đánh giá lại mức độ thụ động aggress, nỗi恨, và sự thỏa mãn quan hệ hàng tuần.",
+          "cong_ung_dung": "Bảng điều khiển tiến độ (Progress Dashboard)."
+        }
+      ]
+    }
+  ],
+  "pham_vi_ung_dung_so_2": {
+    "dac_dinh_tich_cuc": [
+      "Khéo l处理 quan hệ, năng lực ngoại giao cao.",
+      "Nhạy cảm, đồng cảm, lắng nghe tốt.",
+      "Khả năng hòa giải mâu thuẫn, tạo không khí an toàn.",
+      "Tận tụy, chung thủy trong quan hệ."
+    ],
+    "dac_dinh_bong_toi_nguyen_co": [
+      "Sự thụ động aggress: đồng tình bên ngoài, khiêm tốn trathanh bên trong.",
+      "Mất bản thân: bỏ qua nhu cầu riêng để phục vụ người khác.",
+      "Nỗi恨 tích lũy: giận dữ không được biểu thị trực tiếp.",
+      "Phụ tình: sợ bị từ chối, khó thiết lập ranh giới.",
+      "Tránh mâu thuẫn: để vấn đề kéo dài thay vì giải quyết."
+    ],
+    "dau_hieu_nhan_dien": [
+      "Mệt mỏi cảm xúc sau khi tiếp xúc với người khác.",
+      "Cảm thấy bị lợi dụng nhưng không dám nói ra.",
+      "Nụ cười che giấu sự thất vọng hoặc giận dữ.",
+      "Thường xuyên xin lỗi cho những điều không phải lỗi của mình."
+    ],
+    "nguyen_nhan_tam_li": "Sự quá mức định vị bản thân qua vai trò 'người tốt' tạo ra khoảng cách giữa Persona và Bản thực. Khoảng cách này chính là nơi Bóng tối cư trú và phát triển."
+  },
+  "nang_nang_ung_dung_de_xuat": [
+    {
+      "ten": "Nhật ký Bóng tối (Shadow Journal)",
+      "mo_ta": "Ghi nhận kích hoạt, cảm xúc, tư liệu tự động và hành động sau đó hàng ngày."
+    },
+    {
+      "ten": "Theo dõi Kích hoạt (Trigger Tracker)",
+      "mo_ta": "Nhận diện các tình huống dễ gây suy nghĩ tự thu nhẹ hoặc thụ động aggress."
+    },
+    {
+      "ten": "Gương Nhân cách (Persona vs Self Mirror)",
+      "mo_ta": "Bảng so sánh giữa hình ảnh mình trình bày ra ngoài và cảm xúc thực sự bên trong."
+    },
+    {
+      "ten": "Xây dựng Ranh giới (Boundary Builder)",
+      "mo_ta": "Mẫu mã theo NVC để luyện tập nói không và biểu thị nhu cầu."
+    },
+    {
+      "ten": "Thiền Hướng dẫn (Guided Meditation)",
+      "mo_ta": "Phiên tập 10 phút tiếp xúc với Bóng tối không phán xét."
+    },
+    {
+      "ten": "Bảng điều khiển Tiến độ (Progress Dashboard)",
+      "mo_ta": "Theo dõi mức độ thụ động aggress, nỗi恨 và sự thỏa mãn quan hệ theo thời gian."
+    }
+  ],
+  "khoa_hoc_va_canh_bao": {
+    "danh_gia_khoa_hoc": "Nội dung dựa trên tâm lý học chiều sâu và khoa học hành vi có bằng chứng, không dựa trên nghĩa bóng ma quỷ hay số mệnh.",
+    "cam_on_so_hoc": "Chỉ số Đường đời số 2 được sử dụng như một khung siêu học (metaphorical framework) để tự nghiên cứu tính cách, không phải luận định số mệnh.",
+    "khong_thay_the_chuyen_mon": "Ứng dụng không thay thế chẩn đoán và điều trị bởi bác sĩ tâm thần hoặc tâm sự viên lâm sàng. Nếu gặp trầm cảm, lo âu nặng hoặc tự tổn thương, người dùng cần tìm hỗ trợ chuyên môn ngay lập tức.",
+    "lien_ke_hotreline": "Nếu cần hỗ trợ khẩn cấp, vui lòng liên hệ đường dây nóng phòng chống tự tử hoặc trung tâm tâm lý gần nhất."
+  },
+  "tham_khao": [
+    "Wilhelm, R. (1923/1967). The I Ching or Book of Changes. Princeton University Press.",
+    "Legge, J. (1882). The Chinese Classics. Oxford: Clarendon Press.",
+    "Cleary, T. (1990s). The Taoist I Ching. Shambhala Publications.",
+    "Watts, A. (1975). Tao: The Watercourse Way. Pantheon Books.",
+    "Jung, C.G. (1959). Aion: Researches into the Phenomenology of the Self. Princeton University Press.",
+    "Neff, K.D. (2011). Self-Compassion: The Proven Power of Being Kind to Yourself. William Morrow.",
+    "Hayes, S.C., Strosahl, K.D., & Wilson, K.G. (1999). Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change. Guilford Press.",
+    "Rosenberg, M.B. (2003). Nonviolent Communication: A Language of Life. PuddleDancer Press."
+  ]
+}
