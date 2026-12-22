@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "app_id": "minh_triet_phuong_dong",
+    "research_topic": "Hexagram 7 (Sheng) – Friendship: Exploration of relational dynamics in Tzu Vi palace system, Wilhelm’s I Ching commentary, and Jungian relational psychology",
+    "hexagram_number": 7,
+    "hexagram_name_sino_viet": "Sự",
+    "hexagram_name_pinyin": "Shī",
+    "hexagram_name_english": "The Army / The Multitude / Leadership & Fellowship",
+    "structure": {
+      "upper_trigram": "Khôn (Kūn) - Địa (Earth)",
+      "lower_trigram": "Khảm (Kǎn) - Thủy (Water)",
+      "composition": "Thủy Địa Sự (Water over Earth)"
+    },
+    "version": "1.0",
+    "language": "vi-VN",
+    "compliance": "International Academic Standard / Non-superstitious / Practical Application"
+  },
+  "section_1_han_nom_nguon_goc": {
+    "title": "1. Nguyên tác Hán Nôm, Phiên âm & Cấu trúc Hình nghĩa",
+    "tu_an_kinh_van": {
+      "hexagram_statement": "師：貞，丈人，吉無咎。",
+      "translation_viet": "Sự: Châm chỗn (chính trực), Trưởng lão (người có đức/hậu phúc), Cát hạnh, không có lỗi咎."
+    },
+    "tu_an_tuan_van": [
+      {
+        "line": "Initial Six (Chúc Nhất)",
+        "han_nom": "初六：師出以律，否臧凶。",
+        "phonetic": "Sơ lục: Sư xuất dĩ luật, phỉ tạng hung.",
+        "meaning": "Sơ xuất binh theo luật pháp (kỷ cương), nếu không upright (phỉ tạng) thì hung."
+      },
+      {
+        "line": "Second Nine (Cửu Nhị)",
+        "han_nom": "九二：在師中吉，無咎。王命三錫。",
+        "phonetic": "Cửu nhị: Tại sư trung cát, vô咎. Vương mệnh tam xí.",
+        "meaning": "Ở giữa quân đội (trung tâm lãnh đạo) thì cát, không lỗi. Vua ban ba lần phước thưởng."
+      },
+      {
+        "line": "Third Six (Lục Tam)",
+        "han_nom": "六三：師或輿尸，凶。",
+        "phonetic": "Lục tam: Sư hoắc gia thi, hung.",
+        "meaning": "Quân đội có thể phải chở xác chết (thất bại, tổn thương nặng nề), hung."
+      },
+      {
+        "line": "Fourth Six (Lục Tứ)",
+        "han_nom": "六四：師左次，無咎。",
+        "phonetic": "Lục tứ: Sư tả thỉ, vô咎.",
+        "meaning": "Quân đội lui về bên trái (rút lui có trật tự/tránh thực), không lỗi."
+      },
+      {
+        "line": "Fifth Six (Lục Ngũ)",
+        "han_nom": "六五：田有禽，利執言，無咎。長子帥師，弟子輿尸，貞凶。",
+        "phonetic": "Lục ngũ: Điền hữu cẩm, lợi chấp ngôn, vô咎. Trưởng tử suất sư, đệ tử gia thi, châm hung.",
+        "meaning": "Điền viên có chim (kết quả), lợi dụng nắm bắt chính论 (chỉ huy rõ ràng), không lỗi. Trưởng tử chủ quân (đúng người), đệ tử chở xác (nhầm người), châm hung."
+      },
+      {
+        "line": "Top Six (Thượng Lục)",
+        "han_nom": "上六：大君有命，開國承家，小人勿用。",
+        "phonetic": "Thượng lục: Đại quân hữu mệnh, khai quốc thừa gia, tiểu nhân vật dụng.",
+        "meaning": "Đại quân có mệnh lệnh, khai quốc thừa gia (phân phong chức tước), tiểu nhân đừng dùng (tránh tiểu nhân nắm quân quyền)."
+      }
+    ],
+    "tu_an_tuong_van": {
+      "han_nom": "象曰：地中有水，師；君子以容民畜眾。",
+      "phonetic": "Tượng nguyệt: Địa trung hữu thủy, Sư; Quân tử dung dân súc chúng.",
+      "meaning": "Nước ngầm dưới đất: Hình tượng Sự (Quân team/Hội tụ). Quân tử nhờ đó bao dung dân chúng, nuôi dưỡng đám đông (tổ chức, lãnh đạo)."
+    },
+    "structural_analysis": {
+      "nuclear_trigram": "Khoái (Ly) - Hỏa (Fire) - Tầm nhìn/Trí tuệ ở lõi",
+      "opposite_hexagram": "Hexagram 8 (TỊ - Bỉ / Holding Together / Union)",
+      "sequence_logic": "Sau Khiên (Trời) - Khôn (Đất) - Khốn (Khó khăn) - Mông (Ngây thơ) - Nhu (Cần), đến Sự (Tổ chức/Hội tụ lực lượng) -> Tỉ (Kết hợp/Hiệp lực).",
+      "key_concept": "Sự (Shī) không chỉ là 'Quân đội' mà là 'Đám đông có tổ chức', 'Lực lượng tập thể có kỷ cương', 'Lãnh đạo tập thể'."
+    }
+  },
+  "section_2_western_scholarship": {
+    "title": "2. Đối chiếu Bản dịch & Chú giải Học giả Phương Tây",
+    "richard_wilhelm_cary_baynes": {
+      "translation_title": "The Army (Sự / The Multitude)",
+      "core_interpretation": "Wilhelm nhấn mạnh 'Sự' là sự tập hợp các cá nhân rời rạc thành một thể thống nhất dưới sự lãnh đạo của một 'Người mạnh' (The Strong Man - Cửu Nhị) chiếm vị trí trung chính. Không phải bạo lực mà là 'Kỷ cương nhờ Đạo đức' (Discipline through Moral Force).",
+      "key_points": [
+        "Sơ lục: Xuất binh cần 'Luật' (Luật pháp/Đạo lý), không phải cảm xúc.",
+        "Cửu Nhị: 'Trong quân trung cát' - Lãnh đạo ở trung tâm, cùng sinh tử với binh, được Vua (Đạo/Thiên mệnh) ban thưởng ba lần -> Hình tượng 'Servant Leader' (Lãnh đạo phục vụ).",
+        "Lục Ngũ: 'Trưởng tử suất sư' - Phân biệt rõ 'Chức năng' (Trưởng tử) và 'Cá nhân' (Đệ tử). Không được nhường việc quốc gia cho tình cảm riêng.",
+        "Thượng Lục: 'Tiểu nhân vật dụng' - Cảnh báo vĩnh cửu về quyền lực: Không trao quân quyền cho kẻ thiếu đức (petty person).",
+        "Tượng truyền: 'Dung dân súc chúng' - Nghệ thuật lãnh đạo là 'Rồng chứ' (Containment/Nurturing) chứ không phải 'Ch征' (Chinh phạt)."
+      ],
+      "wilhelm_on_friendship": "Wilhelm dịch 'Sự' là 'The Army' nhưng chú thích: Nó đại diện cho mọi hình thức tổ chức cộng đồng lớn nơi cá nhân nhường quyền tự quyết cho mục tiêu chung. 'Friendship' ở đây là 'Comradeship' (Đồng chí/Đồng đội) - liên kết bằng kỷ cương và mục đích chung, khác 'Tỉ' (Union) là liên kết bằng tình cảm tự nguyện."
+    },
+    "james_legge": {
+      "translation_title": "Shī : The Army",
+      "core_interpretation": "Legge thiên về lịch sử - chính trị: Sự là bộ hexagram của việc 'Dùng binh' (Warfare) như một sự cần thiết cuối cùng (Last resort) để thiết lập trật tự (Order).",
+      "key_points": [
+        "Nhấn mạnh 'Châm' (Chính/Trực) ở câu彝辭: Chỉ đạo quân chính trực mới được việc.",
+        "Giải 'Tam xí' (Three rewards) là ba lần ban thưởng của Vua Văn/Võ - lịch sử hóa công đức.",
+        "So sánh với Hexagram 8 (Tỉ): Sự là 'Hiệp lực từ ngoài vào trong (Top-down/Organization)', Tỉ là 'Hợp lực từ trong ra ngoài (Bottom-up/Affinity)'."
+      ]
+    },
+    "thomas_cleary": {
+      "translation_title": "The Army / Collective Force",
+      "core_interpretation": "Cleary (đạo giáo/Thiền) đọc 'Sự' như một ẩn dụ cho 'Tự chế' (Self-mastery) và 'Quản trị năng lượng nội tại'.",
+      "key_points": [
+        "Thủy (Nước/Khảm) trong Khôn (Đất/Khôn): Tiềm năng tiềm ẩn được tổ chức hóa.",
+        "Cửu Nhị (Dương cương ở giữa): 'Ý chí' (Will) thống lĩnh 'Cảm xúc/Đám đông' (Nhân/Dân).",
+        "'Sự xuất dĩ luật': Kỷ cương nội tâm (Meditation discipline).",
+        "'Tiểu nhân vật dụng': Không để 'Tự tôi ảo' (Ego/False Self) nắm quyền kiểm soát mạng sống."
+      ]
+    },
+    "alan_watts": {
+      "perspective": "Watts ít comment trực tiếp từng hexagram nhưng trong 'The Tao of Philosophy' và bài nói về I Ching, ông nhìn 'Sự' qua lăng kính 'Tự phát' (Spontaneity) vs 'Kiểm soát' (Control).",
+      "key_insight": "Sự là sự đối lập cần thiết của 'Vô vi' (Wu Wei). Đôi khi tự nhiên cần 'Kỷ cương' (Structure) để 'Tự do' (Freedom) mới hiện hữu. 'Friendship' trong Sự là sự chấp nhận một 'Rule of the Game' (Luật chơi) chung để cùng chơi vui, không phải ép buộc."
+    },
+    "synthesis_western_view": {
+      "consensus": "Sự = Organized Collective Power (Lực lượng tập thể có tổ chức).",
+      "leadership_paradigm": "Yang at Center (Cửu Nhị) + Yin yielding (Lục Ngũ/Thượng Lục) = Moral Authority > Coercive Power.",
+      "friendship_definition": "Instrumental Solidarity (Hiệp lực công cụ/Mục đích chung) vs Emotional Intimacy (Tình thân - Hexagram 8 Tỉ)."
+    }
+  },
+  "section_3_depth_psychology_behavioral_science": {
+    "title": "3. Phân tích Tâm lý học Chiều sâu (Jung) & Khoa học Hành vi Hiện đại",
+    "jungian_analytical_psychology": {
+      "archetypal_mapping": {
+        "hexagram_structure": "Khảm (Nước/Định mệnh/Đồng cảm) chèo lái Khôn (Đất/Mẹ/Thể xác/Thực tại) -> Quá trình 'Individualization' (Cá thể hóa) của Tập thể (Collective).",
+        "line_2_archetype": "Cửu Nhị = The Self (Chân Thần) / The King archetype / The 'Good Captain'. Chiếm vị trí trung tâm (Centrality), điều phối các bộ phận (Complexes) của nhân cách.",
+        "line_5_shadow": "Lục Ngũ: 'Trưởng tử vs Đệ tử' -> Xung đột giữa 'Persona/Chức năng lãnh đạo' và 'Shadow/Con cái nội tâm/Neotism'. 'Gia thi' (Chở xác) là bi kịch khi Shadow chiếm đoạt Self.",
+        "top_line_warning": "Thượng Lục: 'Tiểu nhân vật dụng' -> Cảnh báo về 'Inflation' (Phồng to自我) - Khi Ego nhầm mình là Self, hoặc để các phức tạp thấp kém (Inferior function) cầm quyền."
+      },
+      "individuation_process": {
+        "stage": "Sự là giai đoạn 'Tổ chức Hồi' (Integration Phase) sau hỗn loạn (Khốn) và ngây thơ (Mông).",
+        "mechanism": "'Dung dân súc chúng' (Containing the multitude) = Hàm chứa (Containing) các bản năng, cảm xúc, phức tạp (Complexes) trong 'Vỏ bọc' (Container) của Kỷ cương & Nghĩa vụ (Duty).",
+        "friendship_as_relational_dynamic": "'Friendship' (Sự) = Quan hệ 'I-Thou' (Ta - Ngươi - Buber/Jung) trong bối cảnh 'Nhiệm vụ chung' (Shared Task). Không phải sự dung hợp (Merger) mà là 'Đồng hành có khoảng cách' (Distanced Companionship). Sự khác biệt với Hexagram 8 (Tỉ - Symbiosis/Union)."
+      },
+      "synchronicity_application": "Khi người dùng gặp Hexagram 7: Hệ thống vô thức đang báo hiệu cần thiết lập 'Trật tự nội tâm' (Internal Order), phân định ranh giới (Boundaries), và委任 (Delegate) quyền lực cho 'Người lãnh đạo nội tại' (Internal Leader - Cửu Nhị) thay vì để 'Đám đông nội tại' (Internal Mob - các bản năng loạn) tự do破坏."
+    },
+    "modern_behavioral_science": {
+      "social_identity_theory": {
+        "concept": "Henri Tajfel / John Turner",
+        "application": "Sự = Quá trình 'Categorization' (Phân loại: Chúng ta vs Chúng nó) + 'Identification' (Đồng nhất hóa với nhóm) + 'Comparison' (So sánh).",
+        "hexagram_insight": "Cửu Nhị (Prototypical Leader) định hình 'Group Norm' (Quy chuẩn nhóm). 'Luật' (Sơ lục) = Group Norms rõ ràng. 'Tiểu nhân' (Thượng lục) = Deviants/Marginal members gây hại sự凝聚力."
+      },
+      "group_dynamics_tuckman": {
+        "mapping": {
+          "forming": "Sơ lục (Xuất binh theo luật - Thiết lập quy tắc)",
+          "storming": "Lục Tam (Gia thi - Xung đột, tổn thương)",
+          "norming": "Lục Tứ (Tả thỉ - Tạm dừng, điều chỉnh), Lục Ngũ (Trưởng tử suất sư - Lãnh đạo rõ ràng)",
+          "performing": "Cửu Nhị (Trong sư trung cát - Hiệu suất cao), Thượng Lục (Khai quốc thừa gia - Đạt mục tiêu, phân chia kết quả)"
+        }
+      },
+      "psychological_safety_edmondson": {
+        "core": "Sự tạo ra 'An toàn tâm lý' không bằng sự 'Nhìn nhẹ' (Laissez-faire) mà bằng 'Kỷ cương rõ ràng' (Clear Structure - Sơ lục) + 'Lãnh đạo ở giữa' (Shared Leadership/Leader in the trenches - Cửu Nhị).",
+        "friendship_redefined": "High-performance teams cần 'Professional Intimacy' (Sự thân thiết chuyên nghiệp - tin cậy năng lực, cam kết chung) hơn 'Personal Intimacy' (Sự thân thiết cá nhân). Hexagram 7 dạy xây dựng Professional Intimacy."
+      },
+      "neuroscience_of_trust": {
+        "oxytocin_cortisol": "Kỷ cương (Luật) + Công bằng (Thưởng phạt rõ - Tam xí) -> Giảm Cortisol (Stress), tăng Oxytocin (Trust) trong nhóm.",
+        "amygdala_hijack_prevention": "Cửu Nhị (Leader ở trung tâm) đóng vai 'Prefrontal Cortex' của tập thể: Điều tiết phản ứng sợ hãi (Khảm) của đám đông (Khôn)."
+      }
+    },
+    "practical_application_framework": {
+      "title": "Khung ứng dụng thực tế cho User App 'Minh Triết Phương Đông'",
+      "disclaimer": "Không dự đoán vận mệnh. Cung cấp 'Bản đồ tâm lý - hành vi' để ra quyết định.",
+      "scenarios": [
+        {
+          "context": "Quản trị team/Doanh nghiệp/Gia đình",
+          "diagnostic_questions": [
+            "Có 'Luật' (Quy tắc chơi) rõ ràng, công khai, được đồng thuận không? (Sơ lục)",
+            "Leader có đang 'Ở giữa đội' (Cửu Nhị) - hiểu nỗi đau, chia sẻ rủi ro - hay chỉ ra lệnh từ hậu phương?",
+            "Có đang để 'Tiểu nhân' (Người thiếu trách nhiệm/đạo đức/kỹ năng) nắm giữ 'Quân quyền' (Quyết định then chốt) không? (Thượng lục)",
+            "Có phân biệt rõ 'Chức năng' (Trưởng tử) và 'Cảm xúc/Quan hệ riêng' (Đệ tử) khi giao việc? (Lục Ngũ)"
+          ],
+          "actionable_advice": [
+            "Thiết lập 'Team Charter' (Hiến chương nhóm) -> Ứng dụng 'Sơ lục: Xuất dĩ luật'.",
+            "Leader thực hành 'Management by Walking Around' / 'Servant Leadership' -> Ứng dụng 'Cửu Nhị: Tại sư trung'.",
+            "Thiết lập 'Feedback Loop' có cấu trúc (Retrospective) để xử lý 'Gia thi' (Thất bại/Tổn thương) -> Ứng dụng 'Lục Tứ: Tả thỉ' (Dừng lại, xem lại).",
+            "Xây dựng 'Succession Plan' / 'Role Clarity' (RACI matrix) -> Ứng dụng 'Lục Ngũ: Trưởng tử suất sư'.",
+            "Thiết lập 'Exit Strategy' / 'Offboarding' cho thành viên độc hại (Tiểu nhân) -> Ứng dụng 'Thượng Lục: Tiểu nhân vật dụng'."
+          ]
+        },
+        {
+          "context": "Tâm lý cá nhân / Self-Leadership",
+          "diagnostic_questions": [
+            "Các 'bản năng/cảm xúc' (Khôn - Đám đông) có bị 'Nước' (Khảm - Sợ hãi/Lo âu) ngập không?",
+            "Ai đang cầm lái? 'Self' (Cửu Nhị - Trí tuệ, Từ bi) hay 'Ego/Complex' (Lục Tam/Thượng Lục - Cứng nhắc, Coi thường)?",
+            "Có 'Kỷ cương nội tâm' (Luật) để không bị cuốn theo cảm xúc nhất thời?"
+          ],
+          "actionable_advice": [
+            "Thiền/Practice 'Containment' (Hàm chứa): Đặt tên cảm xúc (Name it to tame it) -> 'Dung dân'.",
+            "Thiết lập 'Daily Routine/Protocol' (Luật) cho năng lượng thấp -> 'Sự xuất dĩ luật'.",
+            "Dialog với 'Inner Critic/Inner Child' (Các dòng爻) dưới sự giám sát của 'Witness Self' (Cửu Nhị)."
+          ]
+        }
+      ],
+      "friendship_relational_dynamic_model": {
+        "name": "Mô hình 'Đồng đội Chiến thuật' (Tactical Comradeship) - Hexagram 7",
+        "contrast": {
+          "hexagram_7_su": "Dựa trên: Nhiệm vụ chung, Kỷ cương, Vai trò rõ ràng, Niềm tin vào Năng lực (Competence-based Trust). Bền vững dưới áp lực. Ranh giới rõ (Boundaries).",
+          "hexagram_8_ti": "Dựa trên: Tình cảm, Sự gần gũi, Dung hợp, Niềm tin vào Ý định (Benevolence-based Trust). Dễ vỡ khi có xung đột lợi ích hoặc áp lực cao. Ranh giới mờ."
+        },
+        "recommendation": "Mối quan hệ bền vững (Friendship/Partnership) cần chuyển động từ Tỉ (Khởi đầu bằng tình cảm) -> Sự (Vững bền bằng cấu trúc/kỷ cương) -> Để lại Tỉ (Quay về tình cảm sau khi có kết quả)."
+      }
+    }
+  },
+  "section_4_tzu_vi_palace_integration": {
+    "title": "4. Tích hợp Hệ Tử Vi Đẩu Số (Cung vị & Sao chủ)",
+    "disclaimer": "Tử Vi là hệ thống 'Không gian - Thời gian - Nhiệm mệnh'. I Ching là hệ thống 'Biến dễ - Tâm lý - Hành động'. Đối chiếu để sâu sắc, không 기계 áp dụng.",
+    "palace_mapping": {
+      "primary_palace": "Quan Lộc (Sự nghiệp/Vai trò xã hội) & Phụ Mẫu (Quy tắc/Cha mẹ/Lãnh đạo) & Tài Bạch (Nguồn lực/Hợp tác).",
+      "key_stars_in_su_context": {
+        "thien_phu": "Chủ 'Tổ chức, Kỷ cương, Bảo vệ, Khôn (Đất)'. Rất hợp natureza của Sự (Khôn trên). Là 'Trưởng tử' đáng tin cậy.",
+        "thien_fu": "Chủ 'Quản trị, Quy hoạch, Luật pháp, Kho tàng'. Ứng 'Sơ lục: Xuất dĩ luật', 'Lục Ngũ: Chấp ngôn'.",
+        "thai_duong": "Chủ 'Lãnh đạo, Trung tâm, Cửu Nhị (Dương cương trung chính)'. Ánh sáng soi rọi 'Khảm' (Bí mật/Sợ hãi).",
+        "tham_lang": "Ở cung Quan Lộc: 'Khảm' (Dương thủy) - Duyên dáng, linh hoạt nhưng rủi ro 'Gia thi' nếu không có 'Luật' (Phủ/Tướng kìm chế).",
+        "liem_trinh": "Chủ 'Kỷ cương, Đạo đức, Quân tử'. Hóa Kỵ ở đây = 'Tiểu nhân vật dụng' (Thượng lục).",
+        "qua_thu": "Chủ 'Đội nhóm, Đám đông, Khôn'. Cần sao chủ (Phủ/Tướng/Thái Dương) để thành 'Sự'."
+      },
+      "four_transformations_analysis": {
+        "hoa_loc": "Quân tử được thưởng (Cửu Nhị - Tam xí). Năng lực biến đổi thành kết quả.",
+        "hoa_quyen": "Quyền lệnh 'Sự xuất dĩ luật'. Cần công bằng.",
+        "hoa_khoa": "Danh tiếng 'Khai quốc thừa gia'. Được xã hội công nhận.",
+        "hoa_ky": "Rủi ro 'Gia thi', 'Tiểu nhân', 'Phỉ tạng'. Mất kỷ cương, sai người, nhầm việc."
+      }
+    },
+    "dynamic_reading_protocol": {
+      "step_1": "Xem Cung Mệnh, Thân, Quan Lộc, Phụ Mẫu, Tài Bạch có sao chủ Sự (Phủ, Tướng, Thái Dương, Liêm Trinh) không.",
+      "step_2": "Xem Đại Hạn, Tiểu Hạn, Năm, Tháng ngày có kích hoạt các sao này (Hóa Lộc/Quyền/Khoa/Kỵ).",
+      "step_3": "Áp dụng Tư duy I Ching (Section 3) vào bối cảnh Tử Vi: Ví dụ: Hạn Quan Lộc gặp Thái Dương Hóa Quyền -> 'Cửu Nhị tại sư trung' -> Thời điểm bước lên lãnh đạo. Gặp Tham Lang Hóa Kỵ -> 'Tiểu nhân/Gia thi' -> Cảnh báo nhiễu loạn đội ngũ.",
+      "step_4": "Đưa ra 'Hành động cụ thể' (Actionable) thay vì 'Tốt/Xấu'."
+    }
+  },
+  "appendix_academic_references": {
+    "classics": [
+      "《周易·師卦》 (Zhouyi, Hexagram Shi)",
+      "《十翼》 - Tượng truyền, Xiàng传, 文言传",
+      "《左傳》 - Các sự kiện lịch sử ứng hexagram Sự (Chiến tranh Chương, Thọ...)"
+    ],
+    "western_scholarship": [
+      "Wilhelm, R. & Baynes, C.F. (1967). *The I Ching or Book of Changes*. Princeton University Press. (Bản chuẩn mực).",
+      "Legge, J. (1899). *The Yi King*. Sacred Books of the East, Vol. 16. Oxford.",
+      "Cleary, T. (1992). *The Taoist I Ching*. Shambhala.",
+      "Ritsema, R. & Sabbadini, A. (2005). *The Original I Ching Oracle*. Watkins. (Phiên âm cổ, cấu trúc).",
+      "Karcher, S. (2002). *Total I Ching*. Rider. (Tích hợp Jung)."
+    ],
+    "depth_psychology": [
+      "Jung, C.G. (1949). *Foreword to the I Ching*. In *The I Ching* (Wilhelm/Baynes).",
+      "Jung, C.G. (1960). *The Structure and Dynamics of the Psyche* (CW 8). Paras 850-890 (Synchronicity).",
+      "von Franz, M.L. (1975). *Number and Time*. Northwestern Univ Press. (Số 7, 8 - Bát quái).",
+      "Hillman, J. (1975). *Re-Visioning Psychology*. Harper. (Archetypal Psychology)."
+    ],
+    "behavioral_science": [
+      "Tajfel, H. & Turner, J.C. (1979). An Integrative Theory of Intergroup Conflict. *The Social Psychology of Intergroup Relations*.",
+      "Tuckman, B.W. (1965). Developmental Sequence in Small Groups. *Psychological Bulletin*.",
+      "Edmondson, A. (1999). Psychological Safety and Learning Behavior in Work Teams. *Administrative Science Quarterly*.",
+      "Zak, P.J. (2017). *The Neuroscience of Trust*. Harvard Business Review.",
+      "Kegan, R. & Lahey, L. (2009). *Immunity to Change*. Harvard Business Press. (Adult Development - Self-authoring mind = Cửu Nhị)."
+    ]
+  }
+}
