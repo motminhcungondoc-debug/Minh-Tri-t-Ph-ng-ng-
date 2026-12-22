@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#18251f">
+<meta name="description" content="Không gian đa chiều Minh Triết — điều hướng mười không gian sản phẩm, tri thức và học tập.">
+<title>Không gian đa chiều 10D | Minh Triết Phương Đông</title>
+<style>
+:root{color-scheme:light;--ink:#1c2b23;--muted:#65746a;--paper:#f6f5ef;--white:#fffefa;--green:#234b39;--gold:#b58a4d;--line:#e4e3d9}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 28%,#e9ecdf 0,#f6f5ef 46%,#f1efe6 100%);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.16em;text-decoration:none}.brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--muted)}.back{border:1px solid var(--line);border-radius:30px;padding:9px 15px;text-decoration:none;background:#fffefa}
+.hero{text-align:center;padding:48px 0 20px}.eyebrow{color:#92703c;font-size:11px;font-weight:800;letter-spacing:.18em}.hero h1{font:clamp(34px,5vw,58px)/1.1 Georgia,serif;margin:10px 0;color:#203b30}.hero p{max-width:760px;margin:0 auto;color:var(--muted)}
+.metrics{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:24px 0}.metric{padding:9px 14px;border:1px solid var(--line);border-radius:30px;background:#fffefa;font-size:12px}.metric b{color:var(--green)}
+.workspace{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:28px;align-items:center;padding:22px 0 55px}
+.stage{position:relative;min-height:650px;display:grid;place-items:center;perspective:1100px;overflow:hidden;border:1px solid #e1e1d6;border-radius:28px;background:radial-gradient(circle at center,#ffffff 0,#f2f1e9 48%,#e9ece3 100%);box-shadow:0 24px 60px #20362912}
+.orbit{position:relative;width:min(590px,92vw);height:min(590px,92vw);transform-style:preserve-3d;animation:turn 48s linear infinite}
+.orbit.paused{animation-play-state:paused}
+.ring{position:absolute;inset:12%;border:1px solid #b9aa8c66;border-radius:50%;transform:rotateX(68deg) rotateZ(-10deg);box-shadow:0 0 0 24px #b9aa8c0b,0 0 0 58px #b9aa8c08}
+.ring.two{inset:22%;transform:rotateY(66deg) rotateZ(22deg);border-color:#55715c55}
+.core{position:absolute;left:50%;top:50%;width:148px;height:148px;transform:translate(-50%,-50%) translateZ(55px);display:grid;place-items:center;text-align:center;border-radius:50%;color:#f6f1e6;background:radial-gradient(circle at 35% 25%,#557966,#1a352b 70%);box-shadow:0 20px 55px #20362955,inset 0 0 0 8px #ffffff18}
+.core b{font:25px Georgia,serif;display:block}.core small{display:block;font-size:9px;letter-spacing:.18em;color:#e3d3b1}
+.node{position:absolute;left:50%;top:50%;width:112px;min-height:78px;transform:rotate(calc(var(--i)*36deg)) translateY(-250px) rotate(calc(var(--i)*-36deg)) translateZ(calc((var(--i)%2)*20px));transform-origin:center;translate:-50% -50%;border:1px solid #d8d8ca;border-radius:16px;background:#fffefa;color:var(--ink);padding:10px 7px;box-shadow:0 10px 25px #20362918;cursor:pointer;transition:box-shadow .2s,border-color .2s,scale .2s}
+.node:hover,.node[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 14px 32px #2036292b;scale:1.06}.node span{display:block;font-size:9px;color:#9b7a45;font-weight:800;letter-spacing:.1em}.node b{display:block;font-size:12px;line-height:1.25;margin-top:3px}
+.controls{position:absolute;bottom:16px;left:16px;right:16px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.controls button{border:1px solid var(--line);border-radius:25px;background:#fffefa;padding:8px 13px;color:var(--ink);cursor:pointer;font:inherit;font-size:12px}
+.panel{border:1px solid var(--line);border-radius:24px;background:#fffefa;padding:26px;box-shadow:0 20px 45px #20362910}.panel h2{font:clamp(25px,3vw,34px)/1.2 Georgia,serif;color:#203b30;margin:8px 0}.panel p{color:var(--muted)}.panel .id{font-size:11px;letter-spacing:.15em;color:#987543;font-weight:800}.panel .domains{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.domains span{border-radius:18px;background:#edf1e9;padding:5px 9px;font-size:11px;color:#49624e}.open-link{display:inline-flex;margin-top:12px;background:var(--green);color:white;border-radius:30px;padding:11px 18px;text-decoration:none;font-weight:700}.open-link[aria-disabled="true"]{background:#e8e8df;color:#7a8078;pointer-events:none}
+.note{font-size:12px;color:#788176;border-top:1px solid var(--line);margin-top:22px;padding-top:16px}
+.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 55px}.layer{padding:18px;border:1px solid var(--line);border-radius:18px;background:#fffefa}.layer b{display:block;color:var(--green);margin-bottom:5px}.layer p{margin:0;color:var(--muted);font-size:13px}
+@keyframes turn{from{transform:rotateY(0deg) rotateX(-5deg)}to{transform:rotateY(360deg) rotateX(-5deg)}}
+@media(max-width:850px){.workspace{grid-template-columns:1fr}.stage{min-height:520px}.orbit{width:480px;height:480px}.node{transform:rotate(calc(var(--i)*36deg)) translateY(-205px) rotate(calc(var(--i)*-36deg));width:98px;min-height:70px}.layers{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{width:calc(100% - 22px)}.hero{padding-top:34px}.stage{min-height:420px;border-radius:20px}.orbit{width:360px;height:360px}.node{width:78px;min-height:62px;padding:7px 4px;border-radius:12px;transform:rotate(calc(var(--i)*36deg)) translateY(-151px) rotate(calc(var(--i)*-36deg))}.node b{font-size:10px}.node span{font-size:8px}.core{width:105px;height:105px}.core b{font-size:20px}.core small{font-size:8px}.panel{padding:20px}}
+@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="./index.html">MINH TRIẾT<small>PHƯƠNG ĐÔNG · 東方明哲</small></a><a class="back" href="./index.html">← Về ứng dụng cũ</a></header>
+<section class="hero"><div class="eyebrow">BẢN ĐỒ ĐIỀU HƯỚNG SẢN PHẨM</div><h1>Không gian đa chiều 10D</h1><p>Mười không gian có trách nhiệm riêng, dùng chung một bản đồ tri thức. Chọn một điểm trong mô hình để mở chức năng hoặc khu vực tương ứng; không nhân bản nội dung giữa các không gian.</p>
+<div class="metrics"><span class="metric"><b>10</b> không gian</span><span class="metric"><b>27</b> miền tri thức</span><span class="metric"><b>16</b> chương Quyển II</span><span class="metric"><b>100</b> tiện ích trong danh mục mục tiêu</span></div></section>
+<section class="workspace" aria-label="Bản đồ không gian đa chiều">
+<div class="stage"><div class="orbit" id="orbit"><div class="ring"></div><div class="ring two"></div>
+<div class="core"><div><b>明</b><small>MINH TRIẾT</small></div></div>
+<button class="node" style="--i:0" data-index="0" aria-pressed="true"><span>SPACE 01</span><b>Minh Triết</b></button>
+<button class="node" style="--i:1" data-index="1" aria-pressed="false"><span>SPACE 02</span><b>Mệnh học</b></button>
+<button class="node" style="--i:2" data-index="2" aria-pressed="false"><span>SPACE 03</span><b>Số học</b></button>
+<button class="node" style="--i:3" data-index="3" aria-pressed="false"><span>SPACE 04</span><b>Sinh trắc học</b></button>
+<button class="node" style="--i:4" data-index="4" aria-pressed="false"><span>SPACE 05</span><b>Khoa cúng</b></button>
+<button class="node" style="--i:5" data-index="5" aria-pressed="false"><span>SPACE 06</span><b>Sớ Hán Nôm</b></button>
+<button class="node" style="--i:6" data-index="6" aria-pressed="false"><span>SPACE 07</span><b>Phần mềm viết sớ</b></button>
+<button class="node" style="--i:7" data-index="7" aria-pressed="false"><span>SPACE 08</span><b>Tư vấn &amp; dịch vụ</b></button>
+<button class="node" style="--i:8" data-index="8" aria-pressed="false"><span>SPACE 09</span><b>Thành viên &amp; thư viện</b></button>
+<button class="node" style="--i:9" data-index="9" aria-pressed="false"><span>SPACE 10</span><b>Học viện</b></button>
+</div><div class="controls"><button id="pause" type="button">Tạm dừng chuyển động</button><button id="reset" type="button">Đặt lại góc nhìn</button></div></div>
+<aside class="panel" aria-live="polite"><div class="id" id="spaceId">SPACE-01 · KHÔNG GIAN TRI THỨC</div><h2 id="spaceName">Minh Triết</h2><p id="spacePurpose">Nền tảng triết học, tôn giáo, lịch sử, văn hóa, phương pháp nghiên cứu và thấu hiểu con người.</p><div class="domains" id="domainTags"><span>13 miền tri thức sở hữu chuẩn</span></div><a class="open-link" id="spaceLink" href="./index.html?space=modules-space">Mở không gian</a><p class="note" id="spaceNote">Không gian sở hữu nội dung gốc; các không gian khác tham chiếu bằng mã nội dung, không sao chép toàn văn.</p></aside>
+</section>
+<section class="layers" aria-label="Ba lớp trải nghiệm"><article class="layer"><b>01 · Lớp tri thức</b><p>Miền tri thức, chương sách, văn bản và hồ sơ biên khảo được quản lý theo mã chuẩn.</p></article><article class="layer"><b>02 · Lớp công cụ</b><p>Các tiện ích tính toán, tra cứu, nhập liệu và tạo báo cáo; chỉ bật chức năng đã kiểm thử.</p></article><article class="layer"><b>03 · Lớp ứng dụng</b><p>Hồ sơ người dùng, học tập, tư vấn, thư viện và quy trình nghiệp vụ; quyền truy cập theo trạng thái được duyệt.</p></article></section>
+<footer class="note">Mô hình 10D ở đây là lớp điều hướng và trực quan hóa mười không gian sản phẩm, không phải tuyên bố về một mô hình vật lý mười chiều. Số lượng 27 miền, 16 chương và 100 tiện ích là cấu trúc danh mục; không đồng nghĩa mọi nội dung hay công cụ đã hoàn tất hoặc được nghiệm thu.</footer>
+</div>
+<script>
+const spaces=[
+{id:'SPACE-01',name:'Minh Triết',purpose:'Nền tảng triết học, tôn giáo, lịch sử, văn hóa, phương pháp nghiên cứu và thấu hiểu con người.',count:'13 miền tri thức sở hữu chuẩn',href:'./index.html?space=modules-space',note:'Không gian sở hữu nội dung gốc; các không gian khác tham chiếu bằng mã nội dung, không sao chép toàn văn.'},
+{id:'SPACE-02',name:'Mệnh học',purpose:'Tử Vi, Bát Tự, Phong thủy và nền tảng lịch pháp; quy tắc từng trường phái được giữ riêng.',count:'4 miền tri thức sở hữu chuẩn',href:'./index.html?space=thuat-so',note:'Kết quả cần nêu rõ dữ liệu đầu vào, quy tắc và giới hạn; không trình bày diễn giải truyền thống như kết luận khoa học.'},
+{id:'SPACE-03',name:'Số học',purpose:'Pythagoras, Chaldean, Phật Số Học, Duyên Khởi Số Học, Bói Kiều và các phương pháp biểu tượng số.',count:'5 miền tri thức sở hữu chuẩn',href:'./index.html?space=phat-so-hoc',note:'Các phương pháp khác nhau không bị trộn lẫn; phương pháp do dự án xây dựng phải được ghi rõ.'},
+{id:'SPACE-04',name:'Sinh trắc học',purpose:'Nghiên cứu giáo dục về sinh trắc học và nhân tướng học trong lịch sử, văn hóa và phương pháp quan sát.',count:'1 miền tri thức sở hữu chuẩn',href:'../bien-khao/sinh-trac-van-tay-dan-nhap.html',note:'Không suy đoán năng lực, tính cách, sức khỏe hay số phận của một cá nhân từ ảnh hoặc dấu vân tay.'},
+{id:'SPACE-05',name:'Khoa cúng',purpose:'Danh mục khoa nghi, truyền thống, vùng miền, thực hành và các dị bản được phân loại riêng.',count:'2 miền tri thức sở hữu chuẩn',href:'./index.html?space=khoa-cung',note:'Không tự dựng trình tự nghi lễ còn thiếu; phải phân biệt danh mục với toàn văn đã đối chiếu.'},
+{id:'SPACE-06',name:'Sớ Hán Nôm',purpose:'Sớ, điệp, trạng và văn bản liên quan; quản lý bản chứng, phiên chép, dị bản và quyền sử dụng.',count:'1 miền tri thức sở hữu chuẩn',href:'./index.html?space=so-sach',note:'Bản Hán Nôm, âm đọc, chú giải và dị bản là các lớp riêng; không dùng Sớ Quốc ngữ.'},
+{id:'SPACE-07',name:'Phần mềm viết sớ',purpose:'Quy trình nhập thông tin, chọn mẫu đã duyệt, xem trước, dàn trang và xuất bản in từ dữ liệu được phép.',count:'Lớp ứng dụng · không sở hữu văn bản trùng lặp',href:'../xuong-so/',note:'Phần mềm chỉ sử dụng mẫu sớ đã được duyệt; cần kiểm thử trường thông tin, font Hán Nôm và bản in.'},
+{id:'SPACE-08',name:'Tư vấn & dịch vụ',purpose:'Tiếp nhận yêu cầu, xác định phạm vi, tạo báo cáo, theo dõi dịch vụ, quyền riêng tư và mức phí đã được Founder duyệt.',count:'Lớp dịch vụ · liên kết các không gian',href:'../dat-dich-vu/',note:'Không tự xác nhận đặt lịch, thu tiền hoặc công bố giá khi chưa có phê duyệt và cấu hình thực tế.'},
+{id:'SPACE-09',name:'Thành viên & thư viện',purpose:'Thành viên, quyền truy cập, thư viện Hán Nôm và danh mục văn bản; không thay đổi quyền sở hữu nội dung.',count:'1 miền tri thức sở hữu chuẩn',href:'../preview-site/',note:'Quyền đọc không đồng nghĩa quyền sao chép, tải hoặc phân phối toàn văn.'},
+{id:'SPACE-10',name:'Học viện Minh Triết',purpose:'Lộ trình học, chương trình, bài học, bài tập, đánh giá và tiến độ học tập, liên kết nội dung chuẩn bằng mã.',count:'Lớp học tập · giữ chỗ cho các mô-đun chưa hoàn thiện',href:'./index.html?space=thu-vien-tri-thuc',note:'Đây là không gian học tập; chương trình đang được hoàn thiện theo từng mô-đun. Không nhân bản bài biên khảo vào giáo trình.'}
+];
+const nodes=[...document.querySelectorAll('.node')];
+const $=id=>document.getElementById(id);
+function selectSpace(i){const s=spaces[i];if(!s)return;nodes.forEach((n,j)=>n.setAttribute('aria-pressed',String(j===i)));$('spaceId').textContent=s.id+' · KHÔNG GIAN';$('spaceName').textContent=s.name;$('spacePurpose').textContent=s.purpose;$('domainTags').innerHTML='<span>'+s.count+'</span>';$('spaceLink').href=s.href;$('spaceLink').textContent=i===9?'Mở thư viện học tập hiện có':'Mở không gian';$('spaceNote').textContent=s.note}
+nodes.forEach(n=>n.addEventListener('click',()=>selectSpace(Number(n.dataset.index))));
+$('pause').addEventListener('click',()=>{const paused=$('orbit').classList.toggle('paused');$('pause').textContent=paused?'Tiếp tục chuyển động':'Tạm dừng chuyển động'});
+$('reset').addEventListener('click',()=>{const o=$('orbit');o.classList.remove('paused');o.style.animation='none';void o.offsetWidth;o.style.animation='';$('pause').textContent='Tạm dừng chuyển động';selectSpace(0)});
+</script>
+</body>
+</html>
