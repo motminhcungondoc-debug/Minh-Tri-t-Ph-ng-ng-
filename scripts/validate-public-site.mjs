@@ -82,7 +82,7 @@ const appSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf
 assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
   'The original app must not be replaced by the public landing page.');
 assert.match(app, /27 lĩnh vực tri thức/u);
-assert.match(app, /khong-gian-10d\\.html/u, 'Classic app must link to the additive 10D experience.');
+assert.ok(app.includes('khong-gian-10d.html'), 'Classic app must link to the additive 10D experience.');
 const tenD = await readFile(resolve(root, 'minh-triet-phuong-dong/khong-gian-10d.html'), 'utf8');
 assert.match(tenD, /Không gian đa chiều 10D/u);
 assert.equal((tenD.match(/SPACE-0[1-9]|SPACE-10/gu) || []).length >= 10, true, '10D view must expose all ten canonical spaces.');
