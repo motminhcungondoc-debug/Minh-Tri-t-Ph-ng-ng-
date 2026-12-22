@@ -41,14 +41,17 @@ test("each sexagenary index has compatible stem/branch parity", () => {
 
 test("hour branch mapping covers all twelve branches in two-hour intervals", () => {
   const expected = ["Tý", "Sửu", "Dần", "Mão", "Thìn", "Tỵ", "Ngọ", "Mùi", "Thân", "Dậu", "Tuất", "Hợi"];
-  assert.deepEqual(expected.map((_, index) => cal.hourBranch(index * 2 + 1).name), expected.slice(1).concat("Tý"));
-  assert.equal(cal.hourBranch(23).name, "Tý");
-  assert.equal(cal.hourBranch(0).name, "Tý");
+  const expectedByHour = [
+    "Tý", "Sửu", "Sửu", "Dần", "Dần", "Mão", "Mão", "Thìn",
+    "Thìn", "Tỵ", "Tỵ", "Ngọ", "Ngọ", "Mùi", "Mùi", "Thân",
+    "Thân", "Dậu", "Dậu", "Tuất", "Tuất", "Hợi", "Hợi", "Tý"
+  ];
   for (let hour = 0; hour < 24; hour += 1) {
-    assert.equal(cal.hourBranch(hour).index, cal.hourBranch((hour + 1) % 24).index === 0 && hour === 23
-      ? 0
-      : cal.hourBranch(hour).index);
+    assert.equal(cal.hourBranch(hour).name, expectedByHour[hour], "hour " + hour);
   }
+  assert.equal(cal.hourBranch(23).time_range, "23:00–00:59");
+  assert.equal(cal.hourBranch(1).time_range, "01:00–02:59");
+  assert.equal(cal.hourBranch(22).time_range, "21:00–22:59");
 });
 
 test("hour stem formula is stable for every day-stem group and branch", () => {
