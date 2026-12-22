@@ -1,0 +1,11 @@
+{
+  "name": "Minh Triết Phương Đông",
+  "short_name": "Minh Triết",
+  "description": "Hệ sinh thái nghiên cứu Huyền học, Tâm lý học và Không gian Tham vấn Đa chiều 3D – 10D",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#040710",
+  "theme_color": "#d4af37",
+  "orientation": "any"
+}
