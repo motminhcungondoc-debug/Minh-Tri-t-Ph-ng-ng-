@@ -87,6 +87,7 @@ assert.ok(calligraphy.styles.some(s=>s.id==='kuangcao')&&calligraphy.styles.some
 assert.ok(calligraphy.works.length>=10,'calligraphy catalogue should preserve the ten editorial text entries.');
 assert.equal(calligraphy.status,'curation_workspace_with_two_met_open_access_objects','calligraphy artwork catalogue status must be explicit.');
 assert.equal(calligraphy.artworks.length,2,'two source-verified Met artwork records should be present.');
+assert.ok(html.includes('id="calligraphyArtworks"')&&html.includes('safeMuseumHref')&&html.includes('collectionapi.metmuseum.org'),'calligraphy artwork UI must render and restrict remote media to the official Met host.');
 for(const artwork of calligraphy.artworks){
  assert.ok(artwork.id&&artwork.title&&artwork.artist&&artwork.period&&artwork.medium&&artwork.accession_number);
  assert.match(artwork.catalogue_url,/^https:\/\//);
