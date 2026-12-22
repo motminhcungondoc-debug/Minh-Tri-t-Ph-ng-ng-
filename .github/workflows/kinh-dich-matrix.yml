@@ -1,0 +1,27 @@
+name: Validate Kinh Dich research matrix
+on:
+  push:
+    branches:
+      - 'research/**'
+    paths:
+      - 'data/matrix/kinh-dich-64.json'
+      - 'scripts/test-kinh-dich-matrix.mjs'
+      - '.github/workflows/kinh-dich-matrix.yml'
+  pull_request:
+    paths:
+      - 'data/matrix/kinh-dich-64.json'
+      - 'scripts/test-kinh-dich-matrix.mjs'
+      - '.github/workflows/kinh-dich-matrix.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-matrix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate 64 hexagrams, 384 line atoms, mappings and metadata contract
+        run: node scripts/test-kinh-dich-matrix.mjs
