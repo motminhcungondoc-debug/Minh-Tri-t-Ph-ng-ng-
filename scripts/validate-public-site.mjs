@@ -153,7 +153,7 @@ const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
 const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 assert.ok(sitemap.includes('xmlns="' + sitemapNamespace + '"'),
   'sitemap.xml must use the canonical Sitemaps XML namespace.');
-const sitemapUrls = (sitemap.match(/https?:\\/\\/[^\\s"'<>]+/giu) || [])
+const sitemapUrls = (sitemap.match(/https?:\/\/[^\s"'<>]+/giu) || [])
   .filter(url => url !== sitemapNamespace);
 for (const url of sitemapUrls) {
   assert.ok(allowedExternal.some(rule => rule.test(url)),
