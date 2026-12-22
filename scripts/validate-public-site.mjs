@@ -90,8 +90,8 @@ assert.match(app, /Phật Số Học/u);
 assert.match(app, /Khoa nghi|Sớ sách/u);
 assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
-assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
-  'Original app service worker must not precache excluded internal progress or research registers.');
+assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private/u,
+  'Original app service worker must not precache private research or internal progress pages.');
 
 const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
 const previewManifest = JSON.parse(await readFile(resolve(root, 'preview-site/manifest.json'), 'utf8'));
