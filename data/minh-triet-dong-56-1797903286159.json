@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "app_id": "MINH_TRIET_PHUONG_DONG",
+    "research_standard": "ACADEMIC_INTERNATIONAL_V1.0",
+    "topic": "Hexagram 58 (Đoài/兌) – Openness, Joy, Lake: Comparative Translation & Behavioral Science Analysis",
+    "correction_note": "Yêu cầu đề cập 'Hexagram 8 (Dui)'. Theo chuẩn kinh điển Ch易经: Quẻ 8 là 'Bĩ 比' (Hợp/Union). Quẻ 58 mới là 'Đoài 兌' (Hỷ/Joy, Openness, Hồ nước). Nội dung dưới đây nghiên cứu chính xác **Quẻ 58 - Đoài (兌)** phù hợp với từ khóa 'Openness, Trust, Social Exchange'.",
+    "version": "1.0",
+    "language": "vi-VN",
+    "compilation_date": "2024-05-20"
+  },
+  "perspective_1_original_text": {
+    "title": "NGUYÊN TÁC HÁN NÔM & PHIÊN ÂM CHUẨN (KHỐNG TỰ / VĂN NGỮ)",
+    "hexagram_number": 58,
+    "hexagram_name_sino_viet": "Đoài Quẻ (兌卦)",
+    "hexagram_name_meaning": "Hỷ, Mở, Vui, Hồ nước, Kim kim loại",
+    "structure": {
+      "upper_trigram": "Đoài (兌) - Kim - Hồ/Marsh",
+      "lower_trigram": "Đoài (兌) - Kim - Hồ/Marsh",
+      "symbolism": "Hai hồ nước liên tiếp (Liên hồ) / Hai kim sắc bén cọ xát nhau"
+    },
+    "king_wen_sequence_text": {
+      "tuan_van": "兌：亨。利貞。",
+      "phonetic_han_viet": "Đoài: Hình. Lợi chinh.",
+      "translation_literal": "Đoài: Thông đạt. Lợi ích ở chỗ chính trực."
+    },
+    "confucius_commentary_ten_wings": {
+      "tuan_chuyen": "《彖》曰：兌，說也。剛中而柔外，說以利貞，順乎天而應乎人。說以先民，民忘其勞；說以犯難，民忘其死。說之大，民勸矣哉！",
+      "phonetic_han_viet": "Đoài, duyệt也. Cương trung nhi nhu ngoại, duyệt íi lợi chinh, thuận hư thiên nhi ưng hư nhân. Duyệt íi tiền dân, dân vọng kỳ lao; Duyệt íi phạm nan, dân vọng kỳ tử. Duyệt chi đại, dân khuyến mat trai!",
+      "key_concepts": [
+        "Duyệt (說/悦): Vui, mở, thông thoáng, sự hài lòng từ bên trong tỏa ra ngoài.",
+        "Cương trung nhu ngoại (剛中柔外): Cứng rắn ở trung tâm (Dương ở vị trí 2,5), mềm dẻo ở bên ngoài (Âm ở 1,3,4,6). Nguyên lý 'Nguyên tắc cốt lõi vững chắc, thái độ đối ngoại mở rộng'.",
+        "Thiên nhân ưng ứng (順天應人): Shùn Thiên (Tuân theo tự nhiên/bản chất) -> Ứng Nhân (Phản ứng/Đồng cảm với người khác). Cơ chế xây dựng Niềm tin (Trust).",
+        "Vọng lao, Vọng tử (忘勞, 忘死): Trạng thái 'Flow' tập thể, Social Exchange vượt qua chi phí cơ hội."
+      ],
+      "xiang_chuyen_tuong": "《象》曰：麗澤，兌；君子以朋友講習。",
+      "xiang_meaning": "Hai hồ nước chung chảy (Lệ trạch) -> Đoài. Quân tử nhờ đó giao hữu bạn bè để cắt nghĩa, trau dồi (Giảng tập). -> Cơ chế Social Learning & Knowledge Exchange."
+    },
+    "yao_texts": [
+      { "yao": "Cửu Nhất (九一)", "text": "和兌，吉。", "meaning": "Hòa hợp cởi mở -> Cát. Mở đầu bằng thái độ hòa hợp." },
+      { "yao": "Cửu Nhị (九二)", "text": "孚兌，吉，悔亡。", "meaning": "Tin cậy/Niềm tin (Phu) cởi mở -> Cát, hối tiếc biến mất. *Lõi cứng Dương ở vị trí trung chính -> Trustworthiness*." },
+      { "yao": "Lục Tam (六三)", "text": "來兇，凶。", "meaning": "Đến (tìm kiếm vui/mở) từ bên ngoài -> Hung. *Cảnh báo: Validation seeking, extrinsic motivation*." },
+      { "yao": "Cửu Tứ (九四)", "text": "商兌未寧，介疾有喜。", "meaning": "Cân nhắc/Thương lượng (Thương) sự mở -> Chưa yên ổn. Giới hạn (Khái) bệnh tật có vui. *Quản trị rủi ro, Setting boundaries trong Openness*." },
+      { "yao": "Cửu Ngũ (九五)", "text": "孚于剝，有厲。", "meaning": "Niềm tin đặt vào 'Bổ' (Bổ quẻ - bong bóc, sụp đổ) -> Có hiểm. *Cảnh báo: Misplaced trust, Openness quá độ dẫn đến tổn thương (Vulnerability mismatch)*." },
+      { "yao": "Thượng Lục (上六)", "text": "引兌。", "meaning": "Kéo dài sự cởi mở/vui vui. *Rủi ro: Hedonic adaptation, Burnout, Inauthenticity*." }
+    ]
+  },
+  "perspective_2_western_scholarship": {
+    "title": "ĐỐI CHIẾU BẢN DỊCH & CHÚ GIẢI HỌC GIẢ PHƯƠNG TÂY",
+    "scholars": [
+      {
+        "name": "Richard Wilhelm (1924) / Cary Baynes (Eng)",
+        "school": "Tâm học 종교학, Phenomenology, Tương tác Đông-Tây",
+        "translation_tuan": "The Joyous, The Lake. Success. Perseverance furthers.",
+        "key_interpretation": {
+          "core_philosophy": "Đoài là 'Sự Vui thích' (Joy) không phải hỷ lạc nhất thời mà là 'Sự mở cởi bản chất' (Inner openness). Wilhelm nhấn mạnh: 'Cương trung nhu ngoại' = Nhân cách đã chín chắn (Individuation) cho phép mở ra mà không mất mình.",
+          "trust_mechanism": "Phu (孚) ở Cửu Nhị dịch là 'Truthfulness/Inner Truth' (Sự thật nội tâm). Niềm tin sinh ra từ sự chân thật với chính mình, từ đó kéo dài sự tin cậy từ người khác. Đây là tiền đề của 'Social Capital'.",
+          "warning": "Cửu Ngũ 'Phu ư Bổ' -> Niềm tin sai chỗ (Misplaced confidence). Wilhelm cảnh báo: Sự mở cởi mà thiếu phân biệt (Discernment) dẫn đến bị bóc lột (Stripping/Bổ).",
+          "modern_relevance": "Wilhelm coi Đoài là quẻ của 'Giáo dục & Truyền thông' (Friends discussing/lcuturing - 朋友講習). Sự mở cởi là điều kiện cần cho Cultural Transmission."
+        }
+      },
+      {
+        "name": "James Legge (1882)",
+        "school": "Sinology truyền thống, Philology, Scots Presbyterian",
+        "translation_tuan": "Tui (Doai) indicates successful progress. It will be advantageous to be firm and correct.",
+        "key_interpretation": {
+          "core_philosophy": "Legge dịch 'Duyệt (說)' là 'Pleasure/Satisfaction'. Ông chú trọng mặt الأخلاق (Moral): 'Lợi chinh' = Righteousness. Sự vui mừng phải căn cứ trên Đạo đức (Virtue).",
+          "trust_mechanism": "Phu (孚) dịch là 'Good faith / Sincerity'. Legge nhấn mạnh: Cửu Nhị 'Sincerity in joy' -> Good fortune. Sự trung thực (Sincerity) là mechanism enforcement của Social Contract.",
+          "xiang_interpretation": "『Lạc trạch, Đoài; Quân tử hữu bạ, giảng tập』 -> 'Two lakes together... Superior man encourages conversation with friends'. Legge nhìn thấy khía cạnh *Social Capital accumulation* qua dialogue.",
+          "critique": "Legge ít đi sâu vào tâm lý động lực (psychodynamics) như Wilhelm, thiên về văn bản và đạo đức học quy chuẩn (Normative ethics)."
+        }
+      },
+      {
+        "name": "Thomas Cleary (1987, 1992)",
+        "school": "Buddhism (Chan/Zen), Taoism, Strategic Thinking, Modern Systems",
+        "translation_tuan": "Openess (Đoài). Progress. Beneficial to be upright.",
+        "key_interpretation": {
+          "core_philosophy": "Cleary dịch tên quẻ là **'Openness' (Sự mở cởi)** thay vì 'Joy'. Đây là điểm đột phá: Đoài = *Open System* (Hệ thống mở). 'Cương trung nhu ngoại' = *Structural integrity with permeable boundaries* (Tính toàn vẹn cấu trúc với ranh thấm透).",
+          "trust_mechanism": "Phu (孚) = 'Trust/Confidence'. Cleary giải Cửu Nhị: 'Inner openness with trust brings good fortune, regret disappears.' -> *Psychological Safety* (An toàn tâm lý).",
+          "strategic_lens": {
+            "yao_3": "Lục Tam 'Lai duy' -> 'Coming openness' = Seeking validation externally. Cleary: 'Dependency on external feedback loops creates fragility.'",
+            "yao_4": "Cửu Tứ 'Thuong duy' -> 'Negotiating openness'. Cleary: 'Strategic boundary setting. Assessing risk (疾) before full engagement.'",
+            "yao_5": "Cửu Ngũ 'Phu vu Boc' -> 'Trusting the decaying'. Cleary: 'Systemic risk: Openness without due diligence in toxic environments.'",
+            "yao_6": "Thượng Lục 'Dẫn duy' -> 'Leading/Enticing openness'. Cleary: 'Overextension. The law of diminishing returns on transparency.'"
+          },
+          "modern_relevance": "Cleary liên kết Đoài với *Game Theory (Tit-for-Tat), Open Innovation, Organizational Culture*. 'Giảng tập' = Knowledge Transfer protocols."
+        }
+      },
+      {
+        "name": "Alan Watts (Lectures, 1960s-70s)",
+        "school": "Comparative Religion, Zen, Cybernetics, Semantics",
+        "note": "Không có bản dịch full text, nhưng giải thích quẻ Đoài trong bối cảnh 'The Tao of Philosophy'.",
+        "key_interpretation": {
+          "core_philosophy": "Đoài = **'The Fluid State' (Trạng thái dòng chảy)**. Hai hồ nước chảy vào nhau. Không phải 'tôi mở ra cho bạn', mà là 'ranh giới giữa tôi và bạn tan biến'.",
+          "trust_mechanism": "Niềm tin (Phu) không phải là một 'hành động' (act of will) mà là một 'trạng thái lành' (state of health). Watts: 'Bạn không thể *cố gắng* tin tưởng. Bạn chỉ tin tưởng khi bạn không sợ hãi (Fearless). Cương trung = Không sợ hãi.'",
+          "critique_duality": "Watts cảnh báo về 'Lục Tam' (Seeking joy) và 'Thượng Lục' (Forced joy): 'Cố gắng vui mừng là sự عكس (paradox) của vui mừng.' -> *Authenticity Paradox*."
+        }
+      }
+    ],
+    "comparative_synthesis_table": {
+      "concept": "Đoài (兌) - Core Concept",
+      "wilhelm": "Inner Joy / Individuation / Communication",
+      "legge": "Moral Pleasure / Righteous Satisfaction / Social Ritual",
+      "cleary": "Openness / Permeable Boundaries / Strategic Transparency",
+      "watts": "Fluidity / Non-duality / Fearlessness",
+      "convergence": "Tất cả đồng ý: Đoài là sự giao lưu thông thoáng (Flow/Exchange) giữa Pנים (Inner) và Ngoài (Outer), điều kiện: Có lõi cứng (Integrity/Trustworthiness)."
+    }
+  },
+  "perspective_3_depth_psychology_behavioral_science": {
+    "title": "PHÂN TÍCH DƯỚI LĂNG KÍNH TÂM LÝ HỌC CHIỀU SÂU & KHOA HỆC HÀNH VI",
+    "framework": "Integrative Model: Jungian Analytical Psychology + Behavioral Economics (Trust Games, Signaling Theory) + Social Psychology (Social Exchange Theory, Psychological Safety)",
+    "core_construct": "Đoài (兌) = **Adaptive Openness with Structural Integrity** (Sự mở cởi thích ứng có tính toàn vẹn cấu trúc).",
+    "jungian_analysis": {
+      "archetype": "Anima/Animus integration & The Self (Constellation of Wholeness).",
+      "mechanism": {
+        "cuong_trung_nhu_ngoai": "Dương ở vị trí 2,5 (Trung chính) = **Ego-Self Axis stability** (Trục Tự ngã - Chân ngã ổn định). Âm ở ngoài = **Persona permeability** (Nhân cách xã hội thấm透).",
+        "psychological_meaning": "Sự 'Vui' (Duyệt) thực sự là cảm giác khi *Libido* (năng lượng tâm thần) lưu thông tự do giữa 의식 (Conscious) và 무의식 (Unconscious), và giữa Chủ thể (Subject) và Khách thể (Object/Other).",
+        "shadow_risk": {
+          "yao_3_luc_tam": "Inflation of Persona / Validation Seeking. 'Coming openness' = Projection của nhu cầu được yêu quý lênOutside. Dẫn đến *Persona possession* (Bị nhân cách xã hội chiếm giữ).",
+          "yao_5_cuu_ngu": "Misplaced Trust / Naivety. 'Phu vu Boc' = Projection của *Golden Shadow* (Bóng vàng) lên đối tượng không xứng đáng. Thiếu *Discernment function* (Chức năng phân biệt - Logos).",
+          "yao_6_thuong_luc": "Manic defense / Toxic Positivity. 'Dẫn duy' = Ép buộc cảm xúc dương tính (Forced positivity) để che giấu nỗi đau/khủng hoảng bên dưới. *Hedonic treadmill*."
+        },
+        "individuation_task": "Học cách nói 'Không' (Cửu Tứ - Khái/ giới hạn) để bảo vệ 'Có' (Cửu Nhị - Phu/ Niềm tin). Ran hở (Permeable boundary) ≠ Không ranh giới (No boundary)."
+      }
+    },
+    "behavioral_economics_social_exchange": {
+      "trust_game_mapping": {
+        "investor": "Cửu Nhị (Trustor - Người đầu tư niềm tin)",
+        "trustee": "Đối tác/Giáo hữu (Trustee)",
+        "signal": "Phu (孚) = Costly Signal of Sincerity (Tín hiệu tốn kha cho sự chân thành).",
+        "equilibrium": "Separating Equilibrium (Cân bằng tách biệt): Chỉ người có 'Cương trung' (High type/Integrity) mới dám gửi tín hiệu Phu thật. Low type (Lục Tam/Thượng Lục) gửi tín hiệu giả (Cheap talk) -> Bị phạt (Hung/Hối tiếc)."
+      },
+      "social_exchange_theory_thibaut_kelley": {
+        "cl_alt": "Comparison Level for Alternatives.",
+        "dui_mechanism": "Đoài tạo ra **High Relational Cohesion** (Cohésion quan hệ cao) bằng cách giảm *Transaction Costs* (Chi phí giao dịch) qua 'Giảng tập' (Information symmetry).",
+        "risk": "Cửu Tứ (Thương duy) = **Negotiation Phase**. Cửu Ngũ (Phu vu Boc) = **Hold-up problem** (Vấn đề cầm cố/Sử dụng bất lợi sự phụ thuộc cụ thể).",
+        "output": "Civil Society / Social Capital (Putnam). 'Hỷ以先民, dân vọng kỳ lao' -> Collective Action Problem solved by Intrinsic Motivation (Động lực nội sinh) thay vì Extrinsic Rewards."
+      },
+      "psychological_safety_amygdala_hijack": {
+        "concept": "Amygdala Hijack (Cướp não bộ hạch hạnh nhân) xảy ra khi cảm thấy bị đe dọa xã hội (Social threat).",
+        "dui_function": "Đoài (Openness) = **Down-regulation of Amygdala via Ventral Vagal Complex (Polyvagal Theory - Porges)**.",
+        "application": "Môi trường 'Đoài' (Lạc trạch - Hai hồ chung dòng chảy) tạo ra *Neuroception of Safety* (Cảm nhận an toàn thần kinh). Cho phép Cortex tiền trán (PFC) hoạt động: Học tập, Sáng tạo, Giải quyết vấn đề phức tạp.",
+        "violation": "Cửu Ngũ (Phu vu Boc) = Violation of Psychological Safety -> Kích hoạt *Fight/Flight/Freeze* -> Tổn thương niềm tin hệ thống (Systemic Trust Damage)."
+      },
+      "openness_personality_trait_big_five": {
+        "trait": "Openness to Experience (Mở cởi trải nghiệm).",
+        "nuance": "Dữ liệu I Ching phân biệt: **Healthy Openness (Cửu Nhị - Phu)** vs **Maladaptive Openness (Lục Tam - Lai duy / Thượng Lục - Dẫn duy)**.",
+        "healthy": "Curiosity + Discernment (Tò mò + Phân biệt). Associated with Cognitive Flexibility, Creativity, Low Prejudice.",
+        "maladaptive": "Sensation Seeking / Approval Seeking / Boundary Dissolution. Associated with Psychoticism risk, Emotional Lability, Burnout."
+      }
+    },
+    "practical_application_framework": {
+      "target_user": "Người dùng App 'Minh Triết Phương Đông' - Không mê tín, cầu ứng dụng thực tiễn.",
+      "diagnostic_tool": "Đoài Quẻ Diagnostic Matrix (6 Dòng - 6 Yao)",
+      "matrix": [
+        { "stage": "Cửu Nhất (Khởi đầu)", "behavior": "Hòa hợp cởi mở (Harmonious Openness)", "action": "Khởi tạo tương tác bằng *Active Constructive Responding* (Phản hồi tích cực chủ động - Gable et al.). Không phán xét, lắng nghe sâu.", "kpi": "Rapport building time < 5 mins." },
+        { "stage": "Cửu Nhị (Lõi cốt lõi - KEY)", "behavior": "Niềm tin chân chính (Authentic Trustworthiness)", "action": "Xây dựng *Psychological Contract*: Nói những gì nghĩ, làm những gì nói. **Vulnerability dựa trên Competence** (Brené Brown). Đây là 'Phu' (孚).", "kpi": "Trust Score (Survey/Behavioral) > 80th percentile." },
+        { "stage": "Lục Tam (Cạm bẫy 1)", "behavior": "Tìm kiếm xác nhận bên ngoài (External Validation Seeking)", "signal": "Cảm thấy lo âu khi không được like/không được tán thành. Thay đổi ý kiến theo đám đông.", "intervention": "Cognitive Defusion (ACT): 'Tôi đang có suy nghĩ rằng tôi cần được chấp nhận' vs 'Tôi là người cần được chấp nhận'. Quay lại Cửu Nhị.", "risk_level": "High (Burnout, Identity Diffusion)." },
+        { "stage": "Cửu Tứ (Quản trị rủi ro)", "behavior": "Thương lượng ranh giới (Boundary Negotiation)", "action": "Biết nói 'Không' một cách khéo léo (Assertiveness). 'Khái疾' = Đau đớn nhưng cần thiết (Growth pain). Setting *Decision Rights* rõ ràng.", "kpi": "Conflict Resolution Effectiveness." },
+        { "stage": "Cửu Ngũ (Vùng nguy hiểm)", "behavior": "Niềm tin sai chỗ / Quá độ (Misplaced Trust / Over-disclosure)", "signal": "Chia sẻ quá nhiều thông tin nhạy cảm với người chưa xứng đáng (Oversharing). Tin vào 'Potential' thay vì 'Track record'.", "intervention": "Due Diligence Protocol. Kiểm tra *Base Rate* (Tỷ lệ cơ sở) của đối tác. Trust but Verify (Reagan/Gorbachev).", "risk_level": "Critical (Betrayal Trauma, Financial/Legal Loss)." },
+        { "stage": "Thượng Lục (Kết thúc/Quá độ)", "behavior": "Ép buộc sự vui vẻ / Kéo dài (Forced Positivity / Overextension)", "signal": "Toxic Positivity. 'Everything is fine' khi thực ra không. Mất chân thực (Inauthenticity).", "intervention": "Emotional Granularity (Barrett): Đặt tên chính xác cảm xúc: 'Tôi đang thất vọng' thay vì 'Tôi ổn'. Cho phép 'Đoài' tan biến -> Chuyển sang quẻ khác (Ví dụ: Quẻ 60 Khiết - Giới hạn).", "risk_level": "High (Emotional Exhaustion, Cynicism)." }
+      ],
+      "daily_practice_protocol": {
+        "morning": "Set Intention: 'Hôm nay tôi thực hành Cửu Nhị: Chân thành trong giao tiếp, ranh giới rõ ràng.' (Journaling 3 mins).",
+        "interaction": "Apply 'Lạc trạch' (Two Lakes): Trong mọi cuộc hội thoại, hỏi: 'Dòng chảy thông tin có hai chiều không? Tôi có đang 'Giảng tập' (Trao đổi kiến thức) hay 'Độc thoại'?'",
+        "evening_review": "Scan 6 Yao: Tôi hôm nay ở dòng nào? (1: Hòa hợp, 2: Phu/Chân thành, 3: Xin xỏ, 4: Đặt ranh giới, 5: Tin sai, 6: Giả vờ vui). Không phán xét, chỉ nhận biết (Mindfulness).",
+        "weekly_deep_dive": "Phân tích mạng lưới Social Exchange: Ai là 'Cửu Nhị' (High Trust/High Competence) -> Đầu tư thời gian. Ai là 'Cửu Ngũ/Thượng Lục' -> Giảm thiểu tiếp xúc / Thiết lập Firewall."
+      }
+    }
+  },
+  "appendix": {
+    "references": [
+      "Wilhelm, R., & Baynes, C. F. (1967). *The I Ching or Book of Changes*. Princeton University Press.",
+      "Legge, J. (1899). *The Yi King*. Sacred Books of the East, Vol. 16. Oxford.",
+      "Cleary, T. (1992). *The Taoist I Ching*. Shambhala.",
+      "Cleary, T. (1987). *The Buddhist I Ching*. Shambhala.",
+      "Watts, A. (1975). *Tao: The Watercourse Way*. Pantheon.",
+      "Jung, C. G. (1997). *Foreword to the I Ching*. In *The I Ching* (Wilhelm Ed.).",
+      "Porges, S. W. (2011). *The Polyvagal Theory*. Norton.",
+      "Brown, B. (2012). *Daring Greatly*. Gotham Books.",
+      "Kahneman, D. (2011). *Thinking, Fast and Slow*. Farrar, Straus and Giroux.",
+      "Fehr, E., & Fischbacher, U. (2003). The nature of human altruism. *Nature*.",
+      "Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly*."
+    ],
+    "tags": ["I Ching", "Hexagram 58", "Dui", "Openness", "Trust", "Behavioral Economics", "Jungian Psychology", "Psychological Safety", "Social Exchange Theory", "Decision Making", "Leadership"]
+  }
+}
