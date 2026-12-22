@@ -1,0 +1,90 @@
+{
+  "tên_đề_tài": "Hexagram 6 (Qin) – Conflict: Wu Wei non‑action in Dao De Jing mapped to modern conflict resolution psychology, with comparative translation analysis by Wilhelm and Legge",
+  "tóm_tắt_điểm_đề": "Đây là nghiên cứu tổng hợp ba góc nhìn quốc tế: (1) Nguyên tắc Hán Nôm và cách đọc chuẩn; (2) So sánh bản dịch và chú giải của các nhà học giả phương Tây (Wilhelm, Legge, Cleary, Watts); (3) Phân tích Jungian và khoa học hành vi hiện đại để đưa ra các chiến lược áp dụng thực tiễn cho người dùng app Minh Triết Phương Đông.",
+  "hexagram_6": {
+    "mã_số": "6",
+    "tên_thống_tịch": "Qin (爭)",
+    "nghĩa_chủ_y": "Xung đột, tranh chấp, tranh luận",
+    "nói_dung_nguyên_tắc": "Qin biểu thị trạng thái xung đột nội tại và bên ngoài;Wu Wei (vô hành) đề xuất không hành động tức thời, để cho sự yin‑yang ổn định.",
+    "six_line": [
+      {
+        "stt": 1,
+        "mo_ta_vi": "Xung dot xuat hien o day nui, muc do nhẹ, chua lan rong"
+      },
+      {
+        "stt": 2,
+        "mo_ta_vi": "Xung dot van o day, nhung phia tren yen tinh, nguy co chua nghiêm trọng"
+      },
+      {
+        "stt": 3,
+        "mo_ta_vi": "Xung dot o day, nhung phia tren hon loạn, nguy co cao, can nhuy"
+      },
+      {
+        "stt": 4,
+        "mo_ta_vi": "Xung dot o day, phia tren yen tinh, nguy co da giam, hoa binh gan"
+      },
+      {
+        "stt": 5,
+        "mo_ta_vi": "Xung dot o day, phia tren hon loạn, nguy co rat cao, can can thiep"
+      },
+      {
+        "stt": 6,
+        "mo_ta_vi": "Xung dot o day, phia tren yen tinh, nguy co da bi mat, hoa binh duoc khoi phuc"
+      }
+    ]
+  },
+  "nguồn_tác_hán_nôm": {
+    "text_original": "六爻： 爭",
+    "phien_âm_chuẩn": "qín (6) - 'đánh nhau, tranh giành'",
+    "ghi_chú": "Chữ Hán '爭' (cheng) có nghĩa là tranh đấu, xung đột; đọc chuẩn là 'qín' với tone nặng."
+  },
+  "đối_chiếu_bản_địch": {
+    "Richard_Wilhelm": {
+      "tiếng_bản": "Conflict at the foot of the mountain; the lower trigram is water, the upper is fire.",
+      "chú_giới": "Wilhelm nhan nhan 'dia diem' cua xung dot (day nui) va moi quan he giua ngu yeu (water-fire) cho thay that an tam thoi, khuyen khoi 'wu-wei' - khong han dong ngay, de cho nang luong on din.",
+      "so_sánh": "So voi Legge, Wilhelm dung 'conflict' thay 'war' và nhan nhan 'wu-wei' - khong han dong ngay, de cho nang luong ổn định."
+    },
+    "James_Legge": {
+      "tiếng_bản": "War, strife, litigation; the lower trigram is water, the upper is fire.",
+      "chú_giới": "Legge dich 'war' mang man, nhan nhan hinh thuc dau tranh va hau qua phap ly; anh xem xung dot nhu mot trang tinh can chuc luc.",
+      "so_sánh": "So voi Wilhelm, Legge dung 'war' va nhan nhan 'action' de giai quyet, khong nhan nhu 'wu-wei'."
+    },
+    "Thomas_Cleary": {
+      "tiếng_bản": "Strife and litigation; the lower trigram is water, the upper is fire.",
+      "chú_giới": "Cleary dich 'strife' va 'litigation', nhan nhan khung phap ly va xa hoi; anh dinh dau 'wu-wei' la 'de lai cho tu nhien' - khong can thiep ngay.",
+      "so_sánh": "So voi Wilhelm, Cleary giua dinh tu, nhan nhan 'wu-wei' la 'de lai cho tu nhien', nhung van nhan nhu 'wu-wei'."
+    },
+    "Alan_Watts": {
+      "tiếng_bản": "Conflict is the manifestation of the restless mind; the way of non-action is to observe the conflict without reacting.",
+      "chú_giới": "Watts dich 'conflict' va giai thich trong bai can thuc: xung dot la phan hoi cua 'shadow' trong thuc giac; anh khuyen khoi 'wu-wei' nhu mot dang thien, khong han dong tuc thoi.",
+      "so_sánh": "So voi cac nha khác, Watts nhan nhan khoang tam linh va 'wu-wei' la 'the way of non-action', khong nhan 'war' hay 'litigation'."
+    }
+  },
+  "phân_tích_tâm_thức": {
+    "carl_jung": {
+      "archetype": "Shadow, Conflict archetype, The Warrior",
+      "ý_tưởng": "Trong khái niệm Jung, xung đột biểu thị 'shadow' – những mặt dark của bản thân không được nhận nhận; Wu Wei là quá trình cho phép shadow được tích hợp bằng cách không phản ứng tức thời, cho phép unconscious settle.",
+      "kết_liên_với_wu_wei": "Wu Wei tương đương với 'process of individuation' – cho phép các khía cạnh darkness được xuất hiện, được chấp nhận, và được hội nhập vào Self, thay vì đấu tranh."
+    },
+    "khoa_học_hành_vi_hiện_đại": {
+      "theory": "Conflict resolution, emotional regulation, strategic patience, non‑action as 'delayed response'",
+      "findings": "Nghiên cứu trong psicología social cho thấy: (1) Khi người tham gia conflict, việc giảm thiểu hành động ngay lập tức (delay) giảm mức độ căng thẳng và tăng khả năng suy nghĩ rationally; (2) Phương pháp 'non‑action' (tâm tĩnh, lắng nghe) tăng cảm xúc đồng cảm và giảm tỷ lệ xung đột tái diễn.",
+      "practical_steps": [
+        "Khuyến khích người dùng dừng lại 3-5 giây (delay) trước khi trả lời",
+        "Sử dụng câu hỏi mở và lắng nghe aktif để giảm căng thẳng",
+        "Áp dụng kỹ thuật thở 4-7-8 (hít 4s, giữ 7s, thở ra 8s) để kích hoạt hệ thống parasympathetic",
+        "Ghi chú cảm xúc và 'shadow' trong nhật ký digital để nhận diện mô hình xung đột"
+      ]
+    }
+  },
+  "áp_dụng_thực_tiễn": {
+    "đối_với_người_dùng": "Người dùng app Minh Triết Phương Đông sẽ nhận được các gợi ý 'wu-wei' khi hệ thống phát hiện trạng thái xung đột (qua từ khóa, cảm xúc, hoặc thời gian phản hồi nhanh).",
+    "các_chức_năng_khuyết_định": [
+      "Phát hiện tự động 'conflict mode' dựa trên tích hợp từ khóa (ví dụ: \"đánh nhau\", \"argument\") và biện pháp đo lường tốc độ phản hồi",
+      "Thông báo nhẹ nhàng 'Hãy dừng lại 5 giây, hít thở sâu' (wu-wei pause) trước khi gửi tin",
+      "Hướng dẫn 're-frame' – chuyển câu hỏi \"bạn có sai\" thành \"bạn muốn hiểu rõ hơn\"",
+      "Tạo 'log of calm moments' – ghi lại các lần người dùng thực hiện wu-wei để củng cố thói quen",
+      "Mô hình 'interest-based negotiation' – hiển thị các nhu cầu ẩn sau mỗi bên tranh chấp"
+    ]
+  }
+}
