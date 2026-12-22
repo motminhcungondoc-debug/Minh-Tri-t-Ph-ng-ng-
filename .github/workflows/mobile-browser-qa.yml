@@ -64,6 +64,8 @@ jobs:
         run: node scripts/build-public-site.mjs
       - name: Run approved public shell browser tests
         run: node scripts/test-public-shell-browser.mjs
+      - name: Run preview PWA and Hán-Nôm mobile browser tests
+        run: node scripts/test-mobile-preview.mjs
       - name: Upload mobile screenshots
         if: always()
         uses: actions/upload-artifact@v4
