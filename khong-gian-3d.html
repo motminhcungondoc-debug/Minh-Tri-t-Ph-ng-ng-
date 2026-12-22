@@ -823,7 +823,7 @@
       grid.innerHTML = '';
       packagesList.forEach(pkg => {
         const textMsg = encodeURIComponent('Chào Minh Triết Phương Đông, tôi muốn đăng ký ' + pkg.name + ' (' + pkg.price + ') ở phân khu ' + currentDomain + '. Nội dung quan tâm: ' + context);
-        const link = 'https://zalo.me' + ZALO_PHONE + '?text=' + textMsg;
+       const link = 'https://zalo.me' + '/' + ZALO_PHONE + '?text=' + textMsg;
 
         const card = document.createElement('div');
         card.className = 'tier-item';
