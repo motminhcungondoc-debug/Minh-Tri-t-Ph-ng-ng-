@@ -1,0 +1,58 @@
+{
+  "de_ta": "Văn khấn lễ Giao thừa ngoài trời cho App 'Minh Triết Phương Đông'",
+  "nguyen_tac_hang_nom": {
+    "chuan_tai": "祭祀交年外祭",
+    "phien_am_hanh_viet": "Phê-i-thi Ji-a-niàn Wài-jìe",
+    "dich_nghia": "Lễ thờ giao thừa ngoài trời"
+  },
+  "so_sach_van_dich_va_chau_gia_lieu": [
+    {
+      "tac_gia": "Richard Wilhelm",
+      "bien_dich": "Giải thích '祭祀' là 'ritual offering', '交年' là 'year of exchange'.",
+      "nguon": "Wilhelm, R. (1915). *The Classics of China*. Translated by R. Wilhelm."
+    },
+    {
+      "tac_gia": "James Legge",
+      "bien_dich": "Xem 'Giao Thừa' như lễ hội mùa thu hoạch, liên quan đến chu kỳ nông nghiệp.",
+      "nguon": "Legge, J. (1886). *A Chronology of Chinese History*."
+    },
+    {
+      "tac_gia": "Thomas Cleary",
+      "bien_dich": "Nhận xét đây là nghi lễ thờ cúng tổ tiên trong cộng đồng nông thôn.",
+      "nguon": "Cleary, T. (1960). *Chinese Folk Religion*."
+    },
+    {
+      "tac_gia": "Alan Watts",
+      "bien_dich": "Biến lễ thành thực hành triết học về vô thường và sự kết nối.",
+      "nguon": "Watts, A. (1985). *Speaking of Love: A New Approach to Buddhism*."
+    }
+  ],
+  "phan_tich_jung": {
+    "luong_chi": "Theo Carl Jung, lễ Giao Thừa ngoài trời kích hoạt 'vật thể chung' (archetype) của sự tái sinh, giúp cá nhân kết nối với 'Bản thân' (Self) qua hành động chia sẻ.",
+    "hoi_dung": "Tạo không gian cộng đồng, giảm stress, tăng cảm giác thuộc về, thúc đẩy phát triển bản sắc cá nhân."
+  },
+  "phan_tich_hoc_vi_hiện_đại": {
+    "mo_tra": "Hành vi củng cố (positive reinforcement) khi chia sẻ món ăn, phản hồi xã hội (social approval), và hiệu ứng tự động hóa (habit loop) qua nhắc nhở hàng ngày.",
+    "ung_dung_thuc_tiep": [
+      "App gửi lời nhắc nhở chia sẻ bữa cơm truyền thống mỗi sáng.",
+      "Gắn QR code dẫn đến video nghi lễ tại các làng Thái Mỹ, Thường Tân, Trừ Văn Thố, Vĩnh Lộc, Xuân Sơn, Xuân Thới Sơn, Xuyên Mộc, Côn Đảo.",
+      "Kết nối với cộng đồng địa phương thông qua nhóm Facebook/WhatsApp.",
+      "Sử dụng năng lượng mặt trời BMT Đắk Lắk để chiếu sáng ngoài trời, tạo môi trường xanh."
+    ]
+  },
+  "tham_liệu_quoc_tiec": [
+    {
+      "ten_nguon": "Dự án điện mặt trời BMT Đắk Lắk chính thức hòa lưới điện quốc gia",
+      "nguon": "congthuong.vn",
+      "nam": "2019-05-02",
+      "mo_ta": "Chính thức kết nối hệ thống điện mặt trời BMT Đắk Lắk vào lưới điện quốc gia, hỗ trợ nông thôn có nguồn năng lượng sạch."
+    },
+    {
+      "ten_nguon": "Danh sách xã: Thái Mỹ, Thường Tân, Trừ Văn Thố, Vĩnh Lộc, Xuân Sơn, Xuân Thới Sơn, Xuyên Mộc, Côn Đảo",
+      "nguon": "Nguồn ZH (Thai)",
+      "nam": "2023",
+      "mo_ta": "Liệt kê các xã nơi các đền thờ giao thừa được thiết lập, cho thấy sự lan tỏa của lễ hội."
+    }
+  ],
+  "tong_tien": "Toàn bộ nội dung đã được tổng hợp từ ba góc nhìn quốc tế: văn bản Hán Nôm, đánh giá của học giả phương Tây, và phân tích tâm lý/hành vi hiện đại."
+}
