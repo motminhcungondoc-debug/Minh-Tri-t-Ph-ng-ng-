@@ -12,7 +12,7 @@
 | Thư pháp | 6 nhóm thể chữ; 19 hồ sơ danh mục văn bản/tác phẩm dự kiến | Curation workspace, không phải 19 tác phẩm thư pháp đã xác minh |
 | Ảnh tác phẩm | collection status ghi rõ chưa có ảnh tác phẩm đã xác minh | NO VERIFIED ARTWORK IMAGES |
 | Can Chi ngày/giờ | engine v0.1.0 có JDN, vòng 60, địa chi giờ, can giờ và hai chính sách ranh giới ngày | PARTIAL ENGINE |
-| Tiết khí / tháng trụ | chưa thấy engine thiên văn tính thời điểm tiết khí và tháng trụ trong module ngày/giờ | NOT IMPLEMENTED / NOT VERIFIED |
+| Tiết khí / trụ năm-tháng | có module riêng `solar-terms.js` v0.2.0 dùng Astronomy Engine VSOP87; có 24 tiết khí, trụ năm theo Lập Xuân và trụ tháng theo 12 Jie | PARTIAL ENGINE / CI TESTED; expert review pending |
 | Giao diện | có workbench thư pháp và trang tra; chưa có kết quả browser QA trong hồ sơ này | NOT VERIFIED |
 
 ## 2. Hán Nôm — kiểm định nhiều lớp
@@ -72,11 +72,12 @@ Tổ chức theo chu trình: lịch sử thể chữ → tư thế và dụng c�
 - Hai quy ước đổi ngày lúc 23:00 và 00:00 phải hiển thị rõ, không tự hòa trộn.
 
 ### 4.2. Phần chưa được phép tuyên bố hoàn tất
-- Chuyển đổi múi giờ, kinh độ/giờ mặt trời địa phương và DST: chưa tích hợp vào engine này.
-- Tiết khí cần tính kinh độ hoàng đạo biểu kiến của Mặt Trời, thời điểm giao tiết và thang thời gian; không được thay bằng chia đều 15 ngày.
-- Lập tháng trụ, năm trụ, lịch âm, tháng nhuận và quy tắc đổi năm theo Lập Xuân: cần module riêng, trường phái rõ và bộ test độc lập.
-- Bát Tự đầy đủ không thể suy ra chỉ từ Can Chi ngày/giờ.
-- Mốc neo Giáp Tý 2019-01-27 phải có nguồn lịch đối chiếu độc lập được lưu trong hồ sơ; công thức tự nhất quán không tự chứng minh mốc neo đúng.
+- Chuyển đổi múi giờ: `solar-terms.js` yêu cầu ISO 8601 có offset rõ và đối chiếu với tham số timezone; `sexagenary-day-hour.js` vẫn nhận ngày/giờ địa phương, không tự đổi múi giờ. Hiệu chỉnh giờ mặt trời thực theo kinh độ nơi sinh chưa được tích hợp.
+- Tiết khí: đã có `src/calendar/solar-terms.js` v0.2.0, tính 24 mốc theo kinh độ biểu kiến Mặt Trời với Astronomy Engine VSOP87; kiểm thử 2025 và 2026 Lập Xuân đối chiếu giờ công bố độc lập. Không được thay bằng chia đều 15 ngày.
+- Trụ năm và trụ tháng: đã có hàm theo Lập Xuân 315° và 12 tiết Jie; có guard 2 phút quanh ranh giới. Chưa có golden vectors đủ rộng cho mọi tiết Jie, nhiều năm và nhiều vùng múi giờ.
+- Lịch âm Việt Nam: đã có `src/calendar/vietnamese-lunar.js` v0.2.0 dùng Astronomy Engine để tìm sóc, xác định tháng 11/nhuận và đổi hai chiều; tuy nhiên phép tính kinh độ Mặt Trời cho trung khí dùng hàm sector xấp xỉ riêng, bộ test hiện tập trung vào một số năm gần đây và một năm có tháng nhuận. Chưa nghiệm thu lịch sử pháp định hoặc mọi giai đoạn múi giờ.
+- Bát Tự: `getBaZiPillars` ghép trụ năm/tháng, ngày/giờ; đây là engine lịch pháp lõi một phần, không bao gồm giờ mặt trời thực, tàng can, thập thần, đại vận, dụng thần theo trường phái hoặc luận giải hoàn chỉnh.
+- Mốc neo Giáp Tý 2019-01-27 phải tiếp tục có nguồn lịch đối chiếu độc lập được lưu trong hồ sơ; công thức tự nhất quán không tự chứng minh mốc neo đúng.
 
 ### 4.3. Các lớp phản biện
 - **Toán học:** tính đúng, miền xác định, sai số và tính tái lập.
@@ -115,7 +116,7 @@ Chưa có bằng chứng browser QA trong lần audit này. Bộ nghiệm thu ph
 - Không thay đổi dữ liệu gốc, giao diện production, nhánh main hoặc cấu hình deploy.
 - Không merge, deploy, công khai ảnh/tư liệu chưa rõ quyền.
 - Không tuyên bố đã điều phối Gemini/DeepSeek hoặc chuyên gia nếu không có kết nối và xác nhận thực tế.
-- Trạng thái sau audit: Hán Nôm PARTIAL; thư pháp CATALOGUE/NO VERIFIED ARTWORK; Can Chi PARTIAL; tiết khí NOT IMPLEMENTED/NOT VERIFIED; UI NOT VERIFIED.
+- Trạng thái sau audit: Hán Nôm PARTIAL; thư pháp có 2 hồ sơ bảo tàng Public Domain nhưng chưa có tác phẩm Việt Nam; Can Chi ngày/giờ PARTIAL; tiết khí và trụ năm/tháng PARTIAL ENGINE / CI TESTED; lịch âm Việt Nam PARTIAL ENGINE / CI TESTED; Bát Tự đầy đủ NOT VERIFIED; UI browser QA đang chạy.
 
 
 ## 8. Follow-up implementation — two museum objects added (23/12/2026)
@@ -128,3 +129,16 @@ After the baseline inventory, two object records were verified against The Metro
 The preview screen now renders the two records inside the existing Thư pháp screen, using official IIIF image URLs and an explicit HTTPS host allowlist for `www.metmuseum.org` and `collectionapi.metmuseum.org`. The module registry readiness message now accurately says these are two international museum examples, not verified Vietnamese calligraphy. The preview validator checks record metadata, Public Domain status, rendering mount and media host allowlist.
 
 **Limits:** catalogue metadata and the museum's Public Domain label were checked; this is not a full calligraphic connoisseurship review, text transcription, provenance-chain reconstruction, or Vietnamese calligraphy collection. Independent expert review remains open.
+
+
+## 9. Sửa chính xác trạng thái lịch pháp sau đối chiếu mã nguồn (23/12/2026)
+
+Audit ban đầu đã quá hẹp khi chỉ đọc module Can Chi ngày/giờ. Kiểm tra lại thư mục `src/calendar/` và test suite cho thấy có ba module tách biệt:
+
+- `sexagenary-day-hour.js` v0.1.0: JDN, Can Chi ngày, địa chi giờ, can giờ; chỉ là phần ngày/giờ.
+- `solar-terms.js` v0.2.0: 24 tiết khí theo Astronomy Engine VSOP87; trụ năm theo Lập Xuân và trụ tháng theo 12 Jie; đầu vào thời điểm có timezone rõ; cảnh báo bất định ±2 phút.
+- `vietnamese-lunar.js` v0.2.0: tìm sóc bằng Astronomy Engine, quy đổi lịch âm Việt Nam, tháng 11, tháng nhuận và chuyển đổi hai chiều; giới hạn và mô hình kinh độ Mặt Trời cần tiếp tục kiểm chứng.
+
+Bằng chứng CI ở head hiện tại: `solar-terms.test.cjs` kiểm 24 tiết khí, 2025/2026 Lập Xuân, ranh giới trụ năm/tháng và timezone; `vietnamese-lunar.test.cjs` kiểm Tết các năm gần đây, tháng nhuận 2023, sóc, round-trip và timezone. Toàn bộ core Node suite: 42 passed, 0 failed.
+
+**Không được diễn giải kết quả này thành “Bát Tự hoàn chỉnh” hoặc “lịch âm lịch sử đã nghiệm thu”.** Registry cũ đang ghi ALG-LUNAR-001 là specified/not implemented và ALG-BAT-TU-001 là planned; trạng thái đó không còn phản ánh mã nguồn. PR này đồng bộ registry dữ liệu và thông báo mô-đun sang trạng thái PARTIAL ENGINE, giữ rõ các phần chưa có: giờ mặt trời thực, tàng can, thập thần, đại vận, dụng thần và luận giải theo trường phái. Đánh giá chuyên gia lịch pháp độc lập vẫn cần thiết.
