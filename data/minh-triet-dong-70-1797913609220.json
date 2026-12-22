@@ -1,0 +1,151 @@
+{
+  "ung_dung": "Minh Triết Phương Đông",
+  "de_tai": "Giải mã các con số Master 11, 22, 33 dưới góc nhìn trách nhiệm xã hội và áp lực tâm lý thực tế",
+  "loai_du_lieu": "nghien_cuu_chuan_hoc_thuat_quoc_te",
+  "nguon_tham_khau_cung_cap": {
+    "mo_ta": "Bài tin giải trí tiếng Anh ngày 27/11/2015 về các ca sĩ pop Việt Nam",
+    "xu_ly": "Không liên quan đến đề tài học thuật; đã bị loại khỏi tổng hợp và không được trích dẫn làm cơ sở lý luận."
+  },
+  "ba_goc_nhin_tong_hop": [
+    {
+      "ten": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+      "mo_ta": "Sử dụng chữ Hán gốc và cách đọc Hán-Việt chuẩn của các hình quẻ Kinh Dịch tương ứng với các con số Master."
+    },
+    {
+      "ten": "Đối chiếu bản dịch và chú giải của các học giả phương Tây nổi tiếng",
+      "hoc_gia": [
+        {
+          "ten": "Richard Wilhelm",
+          "sach": "Dịch Kinh Dịch (I Ching, 1923)",
+          "phuong_phap": "Dịch thuật học thuật từ Hán sang Đức, sau sang tiếng Việt qua tiếng Anh; nhấn mạnh triết học đối nguestoa và đồng bộ hành tinh."
+        },
+        {
+          "ten": "James Legge",
+          "sach": "The Chinese Classics: I Ching",
+          "phuong_phap": "Dịch thuật học thuật Anh based on phiên âm Wade-Giles; chú trọng ý nghĩa văn minh và đạo đức Confucian."
+        },
+        {
+          "ten": "Thomas Cleary",
+          "sach": "I Ching (các bản dịch Đạo học/Phật giáo)",
+          "phuong_phap": "Dịch từ nguồn Đạo học và Phật giáo; nhấn mạnh tính tự nhiên, không 주장 và thời cơ."
+        },
+        {
+          "ten": "Alan Watts",
+          "sach": "Tác phẩm về Đạo giáo và Thiền (bình luận triết học, không trực tiếp dịch Kinh Dịch)",
+          "phuong_phap": "Giải thích triết học Đông phương cho công chúng phương Tây; nhấn mạnh lối suối nước (watercourse way), phi-hành vi và chấp nhận sự không định hay."
+        }
+      ]
+    },
+    {
+      "ten": "Tâm lý học chiều sâu Carl Jung và Khoa học hành vi hiện đại",
+      "carl_jung": "Áp dụng nguyên lý nguyên mẫu (archetype), hội hợp đối nguestoa, nguyên mẫu Tự nhàn (Self), nhân cách (persona) và bóng tối (shadow) để giải thích triết cá nhân trong con số Master, tránh mê tín số học.",
+      "khoa_hoc_hanh_vi": "Sử dụng lý thuyết nhận thức hành vi (CBT), lý thuyết tác động xã hội, áp lực công diễn, ranh giới cá nhân và thành phòng chống stress để chuyển đổi triết học thành công cụ thực tế cho người dùng ứng dụng."
+    }
+  ],
+  "cac_ma_so_master": [
+    {
+      "so": 11,
+      "ma_hexagram": 11,
+      "ten_hinh_quy": "Thái",
+      "chu_han": "泰",
+      "phien_am_han_viet": "Thái",
+      "nghia_co_ban": "Hòa bình, giao thông giữa Thiên và Địa, đối nguestoa thuận hòa.",
+      "dich_chu_giai_quoc_te": [
+        {
+          "hoc_gia": "Richard Wilhelm",
+          "tom_tat_tieng_viet": "Hexagram 11 'Thái - Hòa bình': Trời dưới, Đất trên, hai thế lực tương tác nhânarest, thịnh vượng và Good fortune. Điều kiện lý대로 kết hợp giữa dương và âm.",
+          "phan_biet": "Nhấn mạnh sự cân bằng giữa hành động và tiếp nhận, không phải sự chiếm đoạt một bên."
+        },
+        {
+          "hoc_gia": "James Legge",
+          "tom_tat_tieng_viet": "Hexagram 11 'Thái' biểu thị sự tiến bộ vĩ đại khi yếu và mạnh đều ở vị trí thích hợp; hòa bình thịnh vượng.",
+          "phan_biet": "Gắn liền với đạo đức Confucian: vị trí đúng chức, trật tự xã hội hài hòa."
+        },
+        {
+          "hoc_gia": "Thomas Cleary",
+          "tom_tat_tieng_viet": "Thái là thời kỳ tự nhiên thăng trầm, không can thiệp cưỡng cầu; hòa bình đến khi không chống lại dòng chảy.",
+          "phan_biet": "Góc nhìn Đạo học: hòa bình là tự nhiên, không phải kết quả của nỗ lực ego."
+        },
+        {
+          "hoc_gia": "Alan Watts",
+          "tom_tat_tieng_viet": "Khi Thiên và Đất kết hợp, hòa bình hiện ra theo lối suối nước; không cưỡng cầu, không chống lại.",
+          "phan_biet": "Nhấn khai triết học phi-hành vi (wu wei) và chấp nhận sự luôn thay đổi."
+        }
+      ],
+      "trac_nhiem_xa_hoi": "Con số 11 mang chỉ định 'thần mesen' hoặc trung gian tinh thần. Trong ứng dụng, điều này chuyển thành trách nhiệm xây dựng cầu nối hòa bình trong cộng đồng, giải quyết mâu thuận và vận hành ý thức công chúng, chứ không chỉ là trải nghiệm linh nghiệm cá nhân.",
+      "ap_luc_tam_ly": "Nhãn mác 'master number' tạo áp lực phải luôn trực giác, tâm linh và hoàn hảo. Người dùng dễ rơi vào lo lắng không đạt mức kỳ vọng cao, symptômes của 'imposter spiritual' syndrome và mệt mỏi do cái nghề 'người dẫn dắt'.",
+      "phan_tich_jung_va_hanh_vi": "Jung: nguyên mẫu người trung gian (Mediator) và Tự nhàn (Self) đối hợp Thiên–Địa; bóng tối là sự phồng dội (inflation) và mê mẩn bản thân. Khoa học hành vi: sai biệt nhận thức giữa 'tư tưởng lý tưởng' và 'thực tế hành vi' gây lo lắng hiệu suất (performance anxiety).",
+      "ung_dung_thuc_te": "Ứng dụng gợi người dùng thực hành lắng sâu (deep listening), thiết lập mục tiêu cộng đồng đạt được, và nhắc nhắc tự thương khi không thể luôn ở trạng thái 'thông minh/giác ngộ' 24/7. Không khuyên đoán số hay bói toán."
+    },
+    {
+      "so": 22,
+      "ma_hexagram": 22,
+      "ten_hinh_quy": "Bính",
+      "chu_han": "賁",
+      "phien_am_han_viet": "Bính",
+      "nghia_co_ban": "Vẻ đẹp, trang điểm, văn hiến, sự tinh chỉnh của nhân cách và đời sống xã hội.",
+      "dich_chu_giai_quoc_te": [
+        {
+          "hoc_gia": "Richard Wilhelm",
+          "tom_tat_tieng_viet": "Hexagram 22 'Bính - Vẻ đẹp': Hỏa dưới, Sơn trên. Sự thành công trong các việc nhỏ; quân tử trang điểm nhân cách bằng văn hóa thời đại.",
+          "phan_biet": "Nhấn điểm vào hình thức phục vụ nội dung, không phải apariencia rỗng."
+        },
+        {
+          "hoc_gia": "James Legge",
+          "tom_tat_tieng_viet": "Bính biểu thị sự nhã nhặn, thanh lịch trong xử thế; cần kết hợp đẹp với đức để có giá trị lâu dài.",
+          "phan_biet": "Gắn với tư duy Confucian về lễ nhạc và giáo dục văn hóa."
+        },
+        {
+          "hoc_gia": "Thomas Cleary",
+          "tom_tat_tieng_viet": "Vẻ đẹp tự nhiên, không tạo ngẫu; thời điểm thích hợp để bày tỏ tư cách, không bắt buộc.",
+          "phan_biet": "Góc nhìn Đạo học: vẻ đẹp đến từ sự phù hợp với đạo tự nhiên."
+        },
+        {
+          "hoc_gia": "Alan Watts",
+          "tom_tat_tieng_viet": "Thẩm mỹ của Đạo giáo là sự đẹp không cố định, như dòng chảy nước; không gượng gạo tạo hình.",
+          "phan_biet": "Khuyên người dùng không mắc kẹt trong image công chúng tạo ngẫu."
+        }
+      ],
+      "trac_nhiem_xa_hoi": "Con số 22 là 'ngôi nhà xây dựng thượng hạng'. Trách nhiệm xã hội là sử dụng tài năng, hình ảnh và ảnh hưởng để xây dựng công trình, sản phẩm hoặc dịch vụ có ích cho cộng đồng, chứ không chỉ khoe xinh hay branding cá nhân.",
+      "ap_luc_tam_ly": "Áp lực duy trì hình ảnh hoàn hảo, phải luôn ấn tượng và thành công công khai. Dễ dẫn đến hoàn hảo chủ nghĩa (perfectionism), cảm giác không đủ tốt khi công trình chưa xuất sắc và syndrome mệt mỏi creators.",
+      "phan_tich_jung_va_hanh_vi": "Jung: nhân cách (persona) và bóng tối (shadow); nguyên mẫu Nhà xây dựng/Kỹ sư tinh thần. Phồng dội nhân cách dẫn đến mất kết nối với bản thực. Khoa học hành vi: so sánh xã hội trên mạng xã hội, delaying do sợ không hoàn hảo và stress liên quan đến đánh giá bên ngoài.",
+      "ung_dung_thuc_te": "Ứng dụng khuyến khích 'hoàn thành hơn là hoàn hảo', nhật ký tư duy phản biện về công khai vs tư liệu, và các bài tập đặt ranh giới giữa hình ảnh công chúng và tự thực thụ. Không khuyến khích cạnh tranh superficial hay đoán số may mắn."
+    },
+    {
+      "so": 33,
+      "ma_hexagram": 33,
+      "ten_hinh_quy": "Đốn",
+      "chu_han": "遁",
+      "phien_am_han_viet": "Đốn",
+      "nghia_co_ban": "Sự lui lui, rút lui kịp thời, tránh hại và bảo toàn năng lượng cho thời cơ sau.",
+      "dich_chu_giai_quoc_te": [
+        {
+          "hoc_gia": "Richard Wilhelm",
+          "tom_tat_tieng_viet": "Hexagram 33 'Đốn - Rút lui': Thiên trên, Sơn dưới. Thành công trong việc nhỏ; quân tử lui lùi kịp thời để không bị huy hoại bởi môi trường độc hại.",
+          "phan_biet": "Lui lùi không phải trốn trốn, mà là chiến lược bảo vệ tri thức và đạo đức."
+        },
+        {
+          "hoc_gia": "James Legge",
+          "tom_tat_tieng_viet": "Đốn biểu thị sự lui lùi đúng lúc, giữ vững nguyên tắc trong các chuyện nhỏ, tránh xung đột trực tiếp với thế lực tiêu cực.",
+          "phan_biet": "Gắn với đạo đức Confucian: biết khi nào không tham gia vào việc không chính nghĩa."
+        },
+        {
+          "hoc_gia": "Thomas Cleary",
+          "tom_tat_tieng_viet": "Rút lui là sự tuân theo luân lý tự nhiên; khi điều kiện không thuận, đúng lúc lùi về để tránh suy sụp.",
+          "phan_biet": "Góc nhìn Đạo học: không đối đầu, mà tránh và đợi thời cơ."
+        },
+        {
+          "hoc_gia": "Alan Watts",
+          "tom_tat_tieng_viet": "Trí tuệ nước suối biết khi nào phải né tránh, không chống cự mạnh mẽ; lui lùi là một hình thức của phi-hành vi thão lượng.",
+          "phan_biet": "Nhấn vào sự chấp nhận và không gắn bó với kết quả."
+        }
+      ],
+      "trac_nhiem_xa_hoi": "Con số 33 gắn với trách nhiệm 'thinking retreat': biết khi nào phải rút lui khỏi vai trò độc hại, bảo vệ sức khỏe tinh thần để có thể phục vụ cộng đồng lâu dài. Đây không phải là từ bỏ nghĩa vụ, mà là quản lý năng lượng đạo đức.",
+      "ap_luc_tam_ly": "Người dùng thường cảm thấy lỗi lầm khi nói không, sợ bị lỗi thời (FOMO) hay bị coi là yếu kém, thiếu trách nhiệm khi từ bác nhiệm xã hội quá tải.",
+      "phan_tich_jung_va_hanh_vi": "Jung: nguyên mẫu người tu sĩ/Hermit và Lão giả khôn ngoan; nhu cầu isolates để tích hợp bóng tối. Khoa học hành vi: ranh giới cá nhân, training th afirmar confident, phân biệt tránh né逃避 (avoidance coping) và lui lùi chiến lược (strategic withdrawal).",
+      "ung_dung_thuc_te": "Ứng dụng cung cấp lịch trình nghỉ ngồe số (digital detox), bài tập về từ chối lịch sự (assertive refusal), và công cụ theo dõi mức độ energía để người dùng biết khi nào cần lui lui. Không khuyên bỏ bỏ hoàn toàn nghĩa vụ xã hội hay ẩn nấp trước sự鬥争."
+    }
+  ],
+  "kiet_luan_ung_dung": "Nội dung trên sử dụng Kinh Dịch và triết học Đông phương như một bản đồ biểu trưng (symbolic map) để phản ánh áp lực thực tế và trách nhiệm xã hội, chứ không phải hệ thống bói toán hay mê tín số học. Tất cả khuyến nghị đều ground trong tâm lý họcDepth (Jung) và khoa học hành vi chứng minh, giúp người dùng ứng dụng 'Minh Triết Phương Đông' đưa ra quyết định ý thức, vững vàng và có trách nhiệm.",
+  "note_json": "Tất cả chuỗi là Unicode UTF-8, không sử dụng nguồn báo chí giải trí không liên quan làm cơ sở lý luận."
+}
