@@ -9,6 +9,7 @@ on:
       - 'public-site/approved-home.html'
       - 'public-site/concierge/**'
       - 'public-site/xuong-so/**'
+      - 'public-site/phong-thuy/**'
       - 'tools/minh-triet-all-in-one-offline.html'
       - 'public-site/research/**'
       - 'public-site/shared/research-shell.*'
@@ -21,6 +22,7 @@ on:
       - 'src/**'
       - 'data/**'
       - 'scripts/test-mobile-preview.mjs'
+      - 'scripts/test-public-shell-browser.mjs'
       - '.github/workflows/mobile-browser-qa.yml'
   pull_request:
     paths:
