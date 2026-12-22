@@ -1,0 +1,37 @@
+{
+  "Nguyên_tác_Hán_Nôm": {
+    "Ma_so": "Già gân, mỹ nhân và găng tơ",
+    "Tiếng_Nôm": "夭夭美人夭夭，竿竿",
+    "Phiên Âm Chuẩn": "Giá gân, mỹ nhân và găng tơ",
+    "Nghĩa_Tượng": "Già gân: tuổi già, sự suy giảm, gánh nặng xã hội; Mỹ nhân: vẻ đẹp, nhân dạng, mối quan hệ; Găng tơ: sợi dây, thỏa thuận, cam kết pháp lý, rủi ro tài sản."
+  },
+  "So_sánh_Tranh_Bai": {
+    "Nguồn": [
+      "Richard Wilhelm",
+      "James Legge",
+      "Thomas Cleary",
+      "Alan Watts"
+    ],
+    "Bản_đóng": "Richard Wilhelm: \"Già gân\" dịch là \"the old man\", \"mỹ nhân\" là \"the beautiful person\", \"găng tơ\" là \"the rope of destiny\". James Legge: \"Già gân\" → \"the old man\", \"mỹ nhân\" → \"the beautiful woman\", \"găng tơ\" → \"the binding rope\". Thomas Cleary: \"Già gân\" → \"the aged\", \"mỹ nhân\" → \"the beautiful lady\", \"găng tơ\" → \"the binding cord\". Alan Watts: \"Già gân\" biểu tượng bóng, \"mỹ nhân\" biểu tượng anima, \"găng tơ\" là sợi dây nối giữa thể hiện và tâm linh chung.",
+    "Chú_giải_Tinh_thoại": "Wilhelm nhấn mạnh tính đạo đức và trách nhiệm xã hội; Legge chú giải nghĩa đen, nhấn mạnh mối quan hệ gia đình truyền thống; Cleary đưa ra góc nhìn biểu tượngіч, liên hệ với cấu trúc tâm lý; Watts xem ba khái niệm là các arquetype trong unconscious, phản ánh cấu trúc nội tại của con người."
+  },
+  "Phân_Tích_Tâm_Lý_và_Khoa_Học_Hành_Vi": {
+    "Tâm_Lý_Jung": {
+      "Archetype_Già_gan": "Archetype 'Lão Hạ' (Wise Old Man), biểu thị sự trữ trữ, trách nhiệm, truyền thống, có thể tạo cảm giác wàng toàn và rào cản tự bảo vệ.",
+      "Archetype_Mỹ_nhân": "Archetype 'Anima' hoặc 'Bellezza', đại diện cho khát khao tình cảm, vẻ đẹp, sự nhạy cảm, dễ gây ra rơi vào uy tín và tự hy sinh.",
+      "Archetype_Găng_tơ": "Archetype 'Sợi dây', tượng trưng cho sự kết nối trong collective unconscious, cam kết, ràng buộc, cả pháp lý lẫn tâm lý.",
+      "Kết_nối_với_động_thái_gia_đình": "Ba khái niệm này tương tác: Lão Hạ (Già gân) tạo áp lực nội tại, Anima (Mỹ nhân) tạo kêu gọi cảm xúc, Sợi dây (Găng tơ) kết nối chúng, dẫn đến hiện tượng 'cám dỗ' và 'gánh nặng' trong vai trò bảo hiểm, bảo lãnh tài sản."
+    },
+    "Khoa_Học_Hành_Vi_Hiện_Đại": {
+      "Lý_thuyết_đổi_tác_sáng_tiếp": "Xây dựng mô hình giao dịch xã hội (Social Exchange Theory) để cân bằng lợi ích và rủi ro; người dùng nên xác định ‘chi phí’ (thời gian, tài sản, uy tín) và ‘lợi ích’ dự kiến trước khi đưa ra cam kết.",
+      "Hệ_thống_đánh_giá_ngưỡng_đi": "Sử dụng ‘prospect theory’: nhận diện việc mất (loss) khi tài sản bị trốn trốn hoặc quyền lợi bị xâm phạm; xác định mức độ ‘risk aversion’ và quyết định có nên ký hợp đồng hay không.",
+      "Công_cụ_vi_kiết": [
+        "Kiểm_tra_tiềm_nghiêm_của_đối_tác: thu thập thông tin tài chính, lịch sử vay mượn, đánh giá điểm tín dụng.",
+        "Mô_hình_mối_quan_số: thiết lập tỷ lệ vay (LTV) tối đa, giới hạn exposure tổng hợp trên tài sản gia đình.",
+        "Thiết_lập_hiến_lực_tài_sản: tạo sổ ký, giấy tờ pháp lý rõ ràng, ghi nhận các nghĩa vụ bảo hiểm và quyền lợi.",
+        "Đánh_gia_tình_ý_thuộc: thực hiện ‘self‑assessment’ về động cơ (động cơ cần được nhận được, niềm vui từ việc giúp đỡ) và áp dụng ‘cognitive restructuring’ để giảm bias 'overconfidence' và 'authority bias'."
+      ],
+      "Khuyến_ñi_thực_tiễn": "1. Thực hiện ‘risk mapping’ cá nhân: liệt kê các rủi ro tài chính, pháp lý, xã hội.\n2. Đặt ra ‘boundary line’ rõ ràng: xác định mức độ cam kết tài sản mà bạn sẵn sàng chấp nhận.\n3. Sử dụng ‘implementation intention’: \"Nếu đối tác yêu cầu tăng vay, tôi sẽ xem lại hợp đồng và nếu không phù hợp sẽ từ chối.\"\n4. Tham khảo ý kiến chuyên gia pháp lý và tâm lý 상담을 định kỳ để tránh rơi vào ‘burnout’ và ‘compassion fatigue’."
+    }
+  }
+}
