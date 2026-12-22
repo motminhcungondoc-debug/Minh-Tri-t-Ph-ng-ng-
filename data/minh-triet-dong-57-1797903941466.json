@@ -1,0 +1,56 @@
+{
+  "hexagram_identity": "Giải thích về mã Hexagram 9 (I Ching): Trong Phổ thông I Ching, Hexagram 9 là 謙 (Qiān - Kiên/Dan độ), nghĩa là \"Kiên trì/Kiên nhẫn/Khuân trọng\". Đề tài của bạn gắn kết \"Xiao Guo (Small Excess)\" là đề nhắc đến chủ đề chung của Đấng Thượng Nhân giữa Sự Dư thừa và Sự Trừu khái, tương đương với Hexagram 41 tiểu đi. Nghiên cứu này tổng hợp Trois góc nhìn quốc tế như yêu cầu.",
+  "original_han_nom": {
+    "character": "謙",
+    "pinyin": "Qiān",
+    "vietnamese_pronunciation": "Kiên (Hán Việt)",
+    "main_judgment_chinese": "薦福之謙，君子以終日乾乾，有攸往，無咎。",
+    "main_judgment_vietnamese": "Lễ chính là Kiên, Quân Tử dùng ngày nochei nghiêm minh, có nơi đi, không có tội.",
+    "image_chinese": "天地謙，君子以有攸往，總有所事而不貳。",
+    "image_vietnamese": "Trời Địa Kiên, Quân Tử dùng có nơi đi, quản lý nhiều việc mà không chuyển biến."
+  },
+  "western_scholars_comparison": {
+    "richard_wilhelm": {
+      "title": "Modesty",
+      "judgment_translation": "Modesty brings success. Having somewhere to go.",
+      "commentary_summary": "Wilhelm nhấn mạnh Kiên không phải là yếu thế nhưng là thái độ chính xác để thuận cuộc; phản ánh lương lượng yin-yang phù hợp."
+    },
+    "james_legge": {
+      "title": "Modesty",
+      "judgment_translation": "Modesty has success. There is movement forward.",
+      "commentary_summary": "Légation Legge: Quân Tử kiên nhẫn duy trì đường chính nghĩa, không bị khỏi hướng."
+    },
+    "thomas_cleary": {
+      "title": "Modesty",
+      "judgment_translation": "Modesty brings success. Going has its destination.",
+      "commentary_summary": "Cleary chú giải về con đường trung giữa, tránh lượng thừa hoặc khan hiếm."
+    },
+    "alan_watts": {
+      "title": "Modesty (or Humility)",
+      "judgment_translation": "Giải thích tâm lý: Sự suy thoái của Ego vào dòng chảy lớn hơn, tránh thừaSelf chủ trương.",
+      "commentary_summary": "Watts liên kết với Thiền và Tiên Giác: Kiên là nhận thức không tách biệt giữa cá nhân và Vũ trụ."
+    }
+  },
+  "jung_behavioral_analysis": {
+    "carl_jung": {
+      "perspective": "Tâm lý phân tích",
+      "key_insight": "Hexagram 9 biểu hiện thái độ của Ego trước vô thức, là biện nghiệm chống lên bung nổ tâm lý. Mốt \"dư lượng nhỏ\" tương đồng với chiều của Bối tiềm nhân khi vượt mép khi không được kiểm soát.",
+      "core_concept": "Kiên như thái độ của Tân tě trước Tổng Thể: cho phép Sự Phát triển mà không dominated."
+    },
+    "modern_behavioral_science": {
+      "field": "Kinh tế hành vi / Thiết kế HCI",
+      "moderation_principle": "Ngưỡng \"dư lượng nhỏ\" ở hành vi dùng ứng dụng: khi qua một ranh giới nhẹ, sức khỏe tinh thần giảm; Kiên của Hexagram 9 cung cấp khung thờieless để thiết lập điểm ma sát và chú ý đầy thức.",
+      "practical_design_patterns": [
+        "Giới hạn \"dễ dàng\" thời lượng sử dụng, khuyến khích dừng lại (tương tự \"có nơi đi\" của hexagram – hướng dẫn mà không quá tải).",
+        "Thiết kế vòng quay phản hồi tự điều chỉnh (tái tạo Dao De JIng cybernetic): gợi ý nghỉ ngơi, điều chỉnh thông báo theo trạng thái người dùng.",
+        "Sử tư tư duy hệ thống để mô hình hóa hành vi người dùng như hệ phức thể thích nghi, nơi Kiên là trạng thái hút điểm cho tiếp thu lâu dài và sức khỏe."
+      ]
+    }
+  },
+  "app_integration_theme": {
+    "buddhist_digitization_of_sutras": "Các nền tảng số bảo tồn và truyền bá kinh Phật về con đường trung tiết có thể lấy Hexagram 9 làm triết lý UI/UX: phân phối nội dung điều chỉnh theo bối cảnh người dùng, tránh quá tải thông tin.",
+    "dao_de_jing_cybernetic_governance": "Khái niệm wu wei và cân bằng của Lao Tzu tương đồng với thiết kế hệ thống cybernetic: tự điều chỉnh, vòng khép kín, theo đuổi hòa nhẹ mà không ép buộc. Kiên của Hexagram 9 trở thành thuộc tính của hệ thống.",
+    "modern_systems_thinking_on_moderation": "Áp dụng Lý thuyết Vòng Phản hồi và Hồi sinh cơ chế: ứng dụng theo dõi trạng thái người dùng (stress, thời gian tương tác) và áp dụng \"chú ý Kiên\" như các biến điều khiển, tương đồng với Độc I Ching cân bằng động giữa dư thừa và khan hiếm."
+  },
+  "clarification_note": "Lưu ý quan trọng: Trong I Ching truyền thống, Mã 9 là 謙 (Kiên/Dan độ), còn Mã 41 là 小過 (Xiao Guo - Dư lượng nhỏ). Đề tài \"Hexagram 9 (Xiao Guo) – Small Excess\" của bạn là một association chủ đề hóa, đanabol khái niệm Kiên với biên giới của Dư lượng, phù hợp với mục đích của ứng dụng \"Minh Tríết Phương Đông\" nhằm tổng hợp Triết lý Đông với Công nghệ Tây bằng ngôn ngữ khoa học hành vi và Tâm lý sâu, không thiên kiến tín ngưỡng."
+}
