@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#040710" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <title>Minh Triết Phương Đông — Không Gian Đa Chiều 3D · 10D</title>
+  <style>
+    :root {
+      --bg-void: #040710;
+      --glass-bg: rgba(11, 18, 34, 0.78);
+      --glass-card: rgba(17, 26, 48, 0.85);
+      --accent: #d4af37;
+      --accent-soft: rgba(212, 175, 55, 0.2);
+      --accent-glow: rgba(212, 175, 55, 0.45);
+      --jade: #10b981;
+      --text-main: #f8fafc;
+      --text-dim: #94a3b8;
+      --orbit-speed: 36s;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+
+    body {
+      background: radial-gradient(circle at 50% 12%, #111d3a 0%, var(--bg-void) 78%);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      perspective: 1500px;
+      transition: background 0.8s ease;
+    }
+
+    #cosmos-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 16px 70px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .top-hud {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 18px;
+      background: var(--glass-bg);
+      border: 1px solid var(--accent-soft);
+      border-radius: 16px;
+      backdrop-filter: blur(18px);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .back-home {
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 12px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      transition: 0.25s;
+    }
+    .back-home:hover {
+      background: var(--accent);
+      color: #040710;
+    }
+
+    .brand-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+    }
+
+    .hud-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sound-btn {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+    .sound-btn.playing {
+      background: var(--jade);
+      color: #040710;
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.5);
+    }
+
+    .dim-tag {
+      font-size: 0.78rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--accent-soft);
+      color: var(--text-dim);
+    }
+
+    .domain-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 4px 2px;
+      scrollbar-width: none;
+    }
+    .domain-strip::-webkit-scrollbar { display: none; }
+
+    .domain-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-dim);
+      padding: 10px 18px;
+      border-radius: 999px;
+      white-space: nowrap;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+    .domain-btn.active, .domain-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 0 22px var(--accent-glow);
+      transform: translateY(-2px);
+    }
+
+    .main-stage {
+      display: grid;
+      grid-template-columns: 1.05fr 1.25fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    @media (max-width: 900px) {
+      .main-stage { grid-template-columns: 1fr; }
+    }
+
+    .spatial-chamber {
+      background: var(--glass-bg);
+      border: 1px solid var(--accent-soft);
+      border-radius: 22px;
+      padding: 22px 20px;
+      backdrop-filter: blur(18px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      transform-style: preserve-3d;
+      transition: transform 0.2s ease-out, border-color 0.5s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .orbit-system {
+      width: 250px;
+      height: 250px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 6px 0;
+    }
+
+    .orbit-1 {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px dashed var(--accent);
+      animation: spinCW var(--orbit-speed) linear infinite;
+      box-shadow: 0 0 40px var(--accent-soft);
+    }
+
+    .orbit-2 {
+      position: absolute;
+      inset: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      animation: spinCCW calc(var(--orbit-speed) * 0.7) linear infinite;
+    }
+
+    .orbit-3 {
+      position: absolute;
+      inset: 52px;
+      border-radius: 50%;
+      border: 1px dotted var(--accent);
+      animation: spinCW calc(var(--orbit-speed) * 0.45) linear infinite;
+    }
+
+    .orbit-core {
+      width: 114px;
+      height: 114px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--accent-soft), rgba(4, 7, 16, 0.96));
+      border: 1.5px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px;
+      z-index: 2;
+      box-shadow: 0 0 28px var(--accent-glow);
+    }
+
+    .orbit-core span {
+      font-size: 0.68rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .orbit-core strong {
+      font-size: 0.96rem;
+      color: #fff;
+      margin-top: 3px;
+    }
+
+    @keyframes spinCW { to { transform: rotate(360deg); } }
+    @keyframes spinCCW { to { transform: rotate(-360deg); } }
+
+    .timeline-4d {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--accent-soft);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      margin-bottom: 8px;
+    }
+    .timeline-header strong { color: var(--accent); }
+
+    .timeline-4d input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .timeline-note {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      line-height: 1.45;
+    }
+
+    .wisdom-9d {
+      width: 100%;
+      background: rgba(212, 175, 55, 0.07);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.83rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+    }
+    .wisdom-9d b { color: var(--accent); display: block; margin-bottom: 3px; }
+
+    .dialog-chamber {
+      background: var(--glass-bg);
+      border: 1px solid var(--accent-soft);
+      border-radius: 22px;
+      padding: 20px;
+      backdrop-filter: blur(18px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 500px;
+    }
+
+    .matrix-tools {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 12px;
+    }
+
+    .tool-chip {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--accent-soft);
+      color: var(--text-main);
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+    .tool-chip:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .chat-feed {
+      flex: 1;
+      overflow-y: auto;
+      max-height: 340px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-right: 6px;
+      margin-bottom: 14px;
+    }
+
+    .msg {
+      padding: 13px 16px;
+      border-radius: 15px;
+      font-size: 0.93rem;
+      line-height: 1.62;
+      max-width: 92%;
+      animation: fadeSlide 0.35s ease;
+    }
+
+    .msg.ai {
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid var(--accent);
+      align-self: flex-start;
+    }
+
+    .msg.user {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      align-self: flex-end;
+      color: #fff;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .quick-prompts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .q-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #cbd5e1;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.81rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .q-pill:hover {
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .input-bar {
+      display: flex;
+      gap: 10px;
+    }
+
+    .input-bar input {
+      flex: 1;
+      background: rgba(4, 7, 16, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #fff;
+      font-size: 0.94rem;
+      outline: none;
+    }
+    .input-bar input:focus { border-color: var(--accent); }
+
+    .send-btn {
+      background: var(--accent);
+      color: #040710;
+      font-weight: 700;
+      border: none;
+      border-radius: 12px;
+      padding: 0 22px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .send-btn:hover { filter: brightness(1.1); }
+
+    .tiers-block {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .tiers-head {
+      text-align: center;
+      font-size: 1.08rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .tier-item {
+      background: var(--glass-card);
+      border: 1px solid var(--accent-soft);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .tier-item:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .t-price { font-size: 1.18rem; font-weight: 700; color: var(--accent); }
+    .t-name { font-size: 0.98rem; font-weight: 600; color: #fff; margin: 4px 0; }
+    .t-desc { font-size: 0.85rem; color: var(--text-dim); line-height: 1.5; }
+
+    .t-link {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: #fff;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: 0.25s;
+    }
+    .t-link:hover {
+      background: var(--accent);
+      color: #040710;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cosmos-field"></canvas>
+
+  <div class="app-shell">
+    <header class="top-hud">
+      <div class="brand-group">
+        <a class="back-home" href="/">← Trang Chủ</a>
+        <div class="brand-title">MINH TRIẾT PHƯƠNG ĐÔNG · KHÔNG GIAN 3D – 10D</div>
+      </div>
+      <div class="hud-controls">
+        <span class="dim-tag">3D Tinh Bàn</span>
+        <span class="dim-tag">4D Thời Gian</span>
+        <span class="dim-tag">5D–7D Tâm Thức</span>
+        <button class="sound-btn" id="btn-sound-8d">Bật Tần Số Tĩnh Tâm (8D)</button>
+      </div>
+    </header>
+
+    <nav class="domain-strip" id="domain-strip">
+      <button class="domain-btn active" data-domain="Phật Số Học">Phật Số Học</button>
+      <button class="domain-btn" data-domain="Kinh Dịch & Biến Dịch">Kinh Dịch & Biến Dịch</button>
+      <button class="domain-btn" data-domain="Tử Vi Đẩu Số">Tử Vi Đẩu Số</button>
+      <button class="domain-btn" data-domain="Bát Tự Mệnh Lý">Bát Tự Mệnh Lý</button>
+      <button class="domain-btn" data-domain="Phong Thủy Không Gian">Phong Thủy Không Gian</button>
+    </nav>
+
+    <section class="main-stage">
+      <div class="spatial-chamber" id="spatial-chamber">
+        <div class="orbit-system">
+          <div class="orbit-1"></div>
+          <div class="orbit-2"></div>
+          <div class="orbit-3"></div>
+          <div class="orbit-core">
+            <span>Trường Khí</span>
+            <strong id="core-domain">Phật Số Học</strong>
+          </div>
+        </div>
+
+        <div class="timeline-4d">
+          <div class="timeline-header">
+            <span>Trục Thời Gian Biến Dịch (4D)</span>
+            <strong id="year-label">Năm 2026 (Hiện Tại)</strong>
+          </div>
+          <input type="range" id="year-slider" min="2026" max="2036" value="2026" />
+          <div class="timeline-note" id="year-insight">
+            Vận khí 2026: Giai đoạn củng cố nội lực, thanh lọc các mối quan hệ và định hình trục giá trị cốt lõi.
+          </div>
+        </div>
+
+        <div class="wisdom-9d" id="wisdom-box">
+          <b>Chiêm Nghiệm 9D · Điểm Hợp Nhất 10D:</b>
+          "Nước tĩnh mới soi rõ bóng trăng; tâm định mới nhìn thấu lối đi giữa muôn trùng biến động."
+        </div>
+      </div>
+
+      <div class="dialog-chamber">
+        <div class="matrix-tools">
+          <button class="tool-chip" id="btn-karma-6d">Soi Sơ Đồ Nhân Quả (6D)</button>
+          <button class="tool-chip" id="btn-unify-7d">Hợp Nhất 5 Hệ Quy Chiếu (7D)</button>
+          <button class="tool-chip" id="btn-core-10d">Rút Gọn Kim Chỉ Nam (10D)</button>
+        </div>
+
+        <div class="chat-feed" id="chat-feed">
+          <div class="msg ai">
+            Chào bạn, tôi là <strong>Trợ lý Minh Triết Phương Đông</strong>. Bạn đang trăn trở điều gì về sự nghiệp, gia đạo hay hướng đi tương lai? Hãy chia sẻ ngắn gọn hoặc chạm vào các nút chiều không gian bên trên.
+          </div>
+        </div>
+
+        <div>
+          <div class="quick-prompts" id="quick-prompts">
+            <button class="q-pill">Tôi đang bế tắc hướng đi sự nghiệp</button>
+            <button class="q-pill">Tâm lý bất an, áp lực gia đạo</button>
+            <button class="q-pill">Muốn gieo quẻ Kinh Dịch quyết định việc lớn</button>
+          </div>
+
+          <div class="input-bar">
+            <input type="text" id="user-msg" placeholder="Nhập nỗi trăn trở hoặc ngày tháng năm sinh của bạn..." />
+            <button class="send-btn" id="btn-send">Gửi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tiers-block">
+      <h2 class="tiers-head">Lộ Trình Tham Vấn & Hồ Sơ Nghiên Cứu Độc Bản</h2>
+      <div class="tiers-grid" id="tiers-grid"></div>
+    </section>
+  </div>
+
+  <script>
+    const ZALO_PHONE = '0988559920';
+    const AI_WORKER_URL = 'https://minh-triet-ai.motminhcungon-doc' + '.workers.dev';
+
+    const canvas = document.getElementById('cosmos-canvas');
+    const ctx = canvas.getContext('2d');
+    let particleColor = 'rgba(212, 175, 55, 0.65)';
+    let stars = [];
+
+    function setupStars() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      stars = Array.from({ length: 90 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2 + 0.5,
+        s: Math.random() * 0.35 + 0.08
+      }));
+    }
+    window.addEventListener('resize', setupStars);
+    setupStars();
+
+    function drawStars() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = particleColor;
+      stars.forEach(st => {
+        st.y -= st.s * st.r;
+        if (st.y < 0) st.y = canvas.height;
+        ctx.beginPath();
+        ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      requestAnimationFrame(drawStars);
+    }
+    drawStars();
+
+    const chamber = document.getElementById('spatial-chamber');
+    chamber.addEventListener('mousemove', (e) => {
+      const rect = chamber.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      chamber.style.transform = 'rotateY(' + (x * 14) + 'deg) rotateX(' + (-y * 14) + 'deg)';
+    });
+    chamber.addEventListener('mouseleave', () => {
+      chamber.style.transform = 'rotateY(0deg) rotateX(0deg)';
+    });
+
+    const domainData = {
+      'Phật Số Học': {
+        accent: '#d4af37',
+        soft: 'rgba(212, 175, 55, 0.22)',
+        glow: 'rgba(212, 175, 55, 0.45)',
+        star: 'rgba(212, 175, 55, 0.65)',
+        freq: 432,
+        wisdom: '"Nước tĩnh mới soi rõ bóng trăng; tâm định mới nhìn thấu lối đi giữa muôn trùng biến động."',
+        intro: 'Không gian <strong>Phật Số Học</strong> đã kích hoạt. Hãy nhập ngày tháng năm sinh để giải mã bài học nhân quả và điểm mạnh nội tâm của bạn.'
+      },
+      'Kinh Dịch & Biến Dịch': {
+        accent: '#38bdf8',
+        soft: 'rgba(56, 189, 248, 0.22)',
+        glow: 'rgba(56, 189, 248, 0.45)',
+        star: 'rgba(56, 189, 248, 0.65)',
+        freq: 528,
+        wisdom: '"Cùng tắc biến, biến tắc thông, thông tắc cửu — trong nguy luôn ẩn chứa mầm cơ hội mới."',
+        intro: 'Không gian <strong>Kinh Dịch & Biến Dịch</strong> đã kích hoạt. Bạn đang phân vân trước quyết định nào? Hãy nêu rõ sự việc để tôi lập tượng quẻ.'
+      },
+      'Tử Vi Đẩu Số': {
+        accent: '#c084fc',
+        soft: 'rgba(192, 132, 252, 0.22)',
+        glow: 'rgba(192, 132, 252, 0.45)',
+        star: 'rgba(192, 132, 252, 0.65)',
+        freq: 396,
+        wisdom: '"Biết mệnh không phải để buông xuôi, mà để thuận gió giương buồm đúng thời khắc."',
+        intro: 'Không gian <strong>Tử Vi Đẩu Số</strong> đã kích hoạt. Hãy chia sẻ ngày giờ sinh (âm hoặc dương lịch) để khảo sát trục Mệnh – Thân của bạn.'
+      },
+      'Bát Tự Mệnh Lý': {
+        accent: '#f97316',
+        soft: 'rgba(249, 115, 22, 0.22)',
+        glow: 'rgba(249, 115, 22, 0.45)',
+        star: 'rgba(249, 115, 22, 0.65)',
+        freq: 417,
+        wisdom: '"Ngũ hành điều hòa thì thân an trí sáng; vạn sự hanh thông bắt đầu từ sự cân bằng bên trong."',
+        intro: 'Không gian <strong>Bát Tự Mệnh Lý</strong> đã kích hoạt. Hãy nhập năm tháng ngày sinh để tìm dụng thần cân bằng năng lượng cho bạn.'
+      },
+      'Phong Thủy Không Gian': {
+        accent: '#10b981',
+        soft: 'rgba(16, 185, 129, 0.22)',
+        glow: 'rgba(16, 185, 129, 0.45)',
+        star: 'rgba(16, 185, 129, 0.65)',
+        freq: 639,
+        wisdom: '"Tâm an thì cảnh an; khí thông thì tài tụ — chỉnh sửa không gian sống chính là chỉnh sửa trường tâm thức."',
+        intro: 'Không gian <strong>Phong Thủy Không Gian</strong> đã kích hoạt. Hãy cho biết năm sinh và hướng nhà hoặc bàn làm việc bạn muốn tối ưu.'
+      }
+    };
+
+    let currentDomain = 'Phật Số Học';
+    let lastUserContext = 'Tư vấn định hướng tổng quan';
+
+    document.querySelectorAll('.domain-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.domain-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentDomain = btn.dataset.domain;
+        const d = domainData[currentDomain];
+
+        document.documentElement.style.setProperty('--accent', d.accent);
+        document.documentElement.style.setProperty('--accent-soft', d.soft);
+        document.documentElement.style.setProperty('--accent-glow', d.glow);
+        particleColor = d.star;
+
+        document.getElementById('core-domain').textContent = currentDomain;
+        document.getElementById('wisdom-box').innerHTML = '<b>Chiêm Nghiệm 9D · Điểm Hợp Nhất 10D:</b>' + d.wisdom;
+        appendChat('ai', d.intro);
+        renderPackages(lastUserContext);
+      });
+    });
+
+    const yearInsights = {
+      2026: 'Vận khí 2026: Giai đoạn củng cố nội lực, thanh lọc các mối quan hệ và định hình trục giá trị cốt lõi.',
+      2027: 'Vận khí 2027: Thời điểm mở rộng kết nối, đón nhận quý nhân và chuyển hóa tri thức thành giá trị thực.',
+      2028: 'Vận khí 2028: Giai đoạn bứt phá vị thế, đòi hỏi sự quyết đoán và kỷ luật quản trị cảm xúc cao.',
+      2029: 'Vận khí 2029: Chu kỳ thu hoạch thành quả từ nền tảng 3 năm trước, cần chú trọng cân bằng gia đạo.',
+      2030: 'Vận khí 2030: Bước ngoặt chuyển dịch sang chiều sâu trí tuệ, phù hợp dẫn dắt và chia sẻ giá trị.',
+      2031: 'Vận khí 2031: Tái cấu trúc mục tiêu dài hạn, buông bỏ những gánh nặng không còn phù hợp.',
+      2032: 'Vận khí 2032: Khởi đầu chu kỳ sáng tạo mới, thuận lợi cho các dự án mang tính phụng sự cộng đồng.',
+      2033: 'Vận khí 2033: Giai đoạn tích lũy chiều sâu, giữ tâm thế vững vàng trước biến động ngoại cảnh.',
+      2034: 'Vận khí 2034: Thời vận hanh thông về danh tiếng và sự công nhận chuyên môn.',
+      2035: 'Vận khí 2035: Giai đoạn hoàn thiện sự nghiệp, truyền trao kinh nghiệm cho thế hệ kế cận.',
+      2036: 'Vận khí 2036: Viên mãn một đại chu kỳ 10 năm — tâm trí an định, tự tại làm chủ vận mệnh.'
+    };
+
+    const yearSlider = document.getElementById('year-slider');
+    yearSlider.addEventListener('input', () => {
+      const y = yearSlider.value;
+      document.getElementById('year-label').textContent = y === '2026' ? 'Năm 2026 (Hiện Tại)' : 'Tọa Độ Năm ' + y;
+      document.getElementById('year-insight').textContent = yearInsights[y];
+      const speed = Math.max(12, 38 - (y - 2026) * 2.2);
+      document.documentElement.style.setProperty('--orbit-speed', speed + 's');
+    });
+
+    let audioCtx = null;
+    let osc = null;
+    let isPlaying = false;
+    const soundBtn = document.getElementById('btn-sound-8d');
+
+    soundBtn.addEventListener('click', () => {
+      if (!isPlaying) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(domainData[currentDomain].freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        isPlaying = true;
+        soundBtn.classList.add('playing');
+        soundBtn.textContent = 'Đang Phát Tần Số ' + domainData[currentDomain].freq + 'Hz (8D)';
+      } else {
+        if (osc) osc.stop();
+        if (audioCtx) audioCtx.close();
+        isPlaying = false;
+        soundBtn.classList.remove('playing');
+        soundBtn.textContent = 'Bật Tần Số Tĩnh Tâm (8D)';
+      }
+    });
+
+    document.getElementById('btn-karma-6d').addEventListener('click', () => {
+      appendChat('ai',
+        '<strong>Sơ Đồ Rẽ Nhánh Nhân Quả (6D):</strong><br/>' +
+        '• <em>Nhánh 1 (Giữ phản ứng cũ):</em> Tiếp tục lo âu, ôm đồm đa nhiệm $\\rightarrow$ Năng lượng phân tán, quyết định thiếu sáng suốt.<br/>' +
+        '• <em>Nhánh 2 (Chuyển hóa nhận thức):</em> Dừng lại 15 phút tĩnh tâm mỗi ngày, cắt bỏ 80% việc thứ yếu $\\rightarrow$ Khơi thông trí tuệ, đón đúng thời cơ.'
+      );
+    });
+
+    document.getElementById('btn-unify-7d').addEventListener('click', () => {
+      appendChat('ai',
+        '<strong>Giao Thoa 5 Hệ Quy Chiếu (7D):</strong><br/>' +
+        'Khi đối chiếu đồng thời <em>Phật Số Học + Kinh Dịch + Tử Vi + Bát Tự + Phong Thủy</em>, điểm hội tụ cốt lõi là: <strong>Tu thân trước khi hành sự</strong> — mọi bế tắc bên ngoài đều là tấm gương phản chiếu sự xáo trộn bên trong.'
+      );
+    });
+
+    document.getElementById('btn-core-10d').addEventListener('click', () => {
+      appendChat('ai',
+        '<strong>Điểm Hợp Nhất Chân Tâm (10D):</strong><br/>' +
+        'Hãy gác lại mọi phức tạp. Ngay hôm nay, bạn chỉ cần làm đúng <strong>01 việc quan trọng nhất</strong> với sự tập trung trọn vẹn và lòng bình an.'
+      );
+    });
+
+    const chatFeed = document.getElementById('chat-feed');
+    const userMsg = document.getElementById('user-msg');
+    let step = 0;
+    let chatMemory = [];
+
+    function appendChat(role, html) {
+      const box = document.createElement('div');
+      box.className = 'msg ' + role;
+      box.innerHTML = html;
+      chatFeed.appendChild(box);
+      chatFeed.scrollTop = chatFeed.scrollHeight;
+    }
+
+    async function processMessage(text) {
+      if (!text.trim()) return;
+      lastUserContext = text;
+      appendChat('user', text);
+      userMsg.value = '';
+      step++;
+      renderPackages(text);
+
+      const loadId = 'load-' + Date.now();
+      appendChat('ai', '<span id="' + loadId + '">Đang quán chiếu đa chiều trong không gian ' + currentDomain + '...</span>');
+
+      if (AI_WORKER_URL) {
+        try {
+          const res = await fetch(AI_WORKER_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: text, domain: currentDomain, history: chatMemory })
+          });
+          const data = await res.json();
+          const reply = data.reply || 'Hệ thống đang đồng bộ lại trường dữ liệu.';
+          chatMemory.push({ role: 'user', parts: [{ text: text }] });
+          chatMemory.push({ role: 'model', parts: [{ text: reply }] });
+          document.getElementById(loadId).innerHTML = reply.replace(/\n/g, '<br/>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+          return;
+        } catch (e) {}
+      }
+
+      setTimeout(() => {
+        const el = document.getElementById(loadId);
+        if (step === 1) {
+          el.innerHTML = 'Tôi đã tiếp nhận trăn trở của bạn tại không gian <strong>' + currentDomain + '</strong>. Để lập tọa độ 5 trụ cột chuẩn xác nhất, bạn vui lòng cho biết thêm <strong>ngày, tháng, năm sinh</strong> của mình nhé.';
+        } else {
+          el.innerHTML =
+            '<strong>Luận Giải 5 Trụ Cột (' + currentDomain + '):</strong><br/>' +
+            '1. <em>Dữ liệu Mệnh/Quẻ:</em> Trường khí hiện tại đang ở thế chuyển giao, cần sự kiên định.<br/>' +
+            '2. <em>Giải mã Tâm lý:</em> Nỗi bất an đến từ việc bạn muốn kiểm soát kết quả thay vì tập trung vào tiến trình.<br/>' +
+            '3. <em>Soi chiếu Triết học:</em> Vạn sự vận hành theo quy luật Duyên Khởi — đủ nhân đủ duyên ắt tự thành.<br/>' +
+            '4. <em>Hành động 7 ngày tới:</em> Giữ nhịp sinh hoạt điều độ, ghi chép lại 3 điều biết ơn mỗi tối và chọn gói nghiên cứu chuyên sâu bên dưới nếu cần bản đồ chi tiết.';
+        }
+      }, 600);
+    }
+
+    document.getElementById('btn-send').addEventListener('click', () => processMessage(userMsg.value));
+    userMsg.addEventListener('keydown', (e) => { if (e.key === 'Enter') processMessage(userMsg.value); });
+    document.querySelectorAll('.q-pill').forEach(pill => {
+      pill.addEventListener('click', () => processMessage(pill.textContent));
+    });
+
+    const packagesList = [
+      { price: '0đ', name: 'Bản Đọc Khởi Điểm', desc: 'Phân tích sơ khởi ngày sinh / quẻ tượng kèm 1 lời khuyên chiêm nghiệm ngay trên web.' },
+      { price: '500.000đ', name: 'Gói Khai Tâm (1 Hệ)', desc: 'Luận giải sâu 1 vấn đề cấp bách kết hợp Tâm lý học & Triết học (8–10 trang).' },
+      { price: '1.000.000đ', name: 'Gói Định Hướng (Song Hệ)', desc: 'Đối chiếu 2 hệ thống cho Công việc & Sự nghiệp (12–15 trang).' },
+      { price: '1.500.000đ', name: 'Gói Thấu Suốt (Tam Hệ)', desc: 'Hợp nhất 3 hệ thống phân tích Bản mệnh, Gia đạo và Vận hạn năm (18–22 trang).' },
+      { price: '2.000.000đ', name: 'Gói Chuyển Hóa & Phong Thủy', desc: 'Toàn bộ Gói 1,5 triệu + Khảo cứu Phong Thủy không gian sống/làm việc (25–30 trang).' },
+      { price: '2.500.000đ', name: 'Cố Vấn Minh Triết 1-1', desc: 'Hồ sơ nghiên cứu độc bản toàn diện + 60 phút đối thoại tư vấn trực tiếp qua Zalo.' }
+    ];
+
+    function renderPackages(context) {
+      const grid = document.getElementById('tiers-grid');
+      grid.innerHTML = '';
+      packagesList.forEach(pkg => {
+        const textMsg = encodeURIComponent('Chào Minh Triết Phương Đông, tôi muốn đăng ký ' + pkg.name + ' (' + pkg.price + ') ở phân khu ' + currentDomain + '. Nội dung quan tâm: ' + context);
+        const link = 'https://zalo.me' + '/' + ZALO_PHONE + '?text=' + textMsg;
+
+        const card = document.createElement('div');
+        card.className = 'tier-item';
+        card.innerHTML =
+          '<div>' +
+            '<div class="t-price">' + pkg.price + '</div>' +
+            '<div class="t-name">' + pkg.name + '</div>' +
+            '<p class="t-desc">' + pkg.desc + '</p>' +
+          '</div>' +
+          '<a class="t-link" href="' + link + '" target="_blank" rel="noopener">Chọn Gói Này Qua Zalo</a>';
+        grid.appendChild(card);
+      });
+    }
+
+    renderPackages(lastUserContext);
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
