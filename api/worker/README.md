@@ -22,3 +22,14 @@
 - No member registration/login UI or API is included yet. Order creation intentionally rejects requests without an active server-side session.
 - Product prices are read from D1; do not accept price from the browser.
 - Full paid content delivery must use the same server-side entitlement check before returning any private document bytes.
+
+
+## Optional AI assistant endpoint (not activated)
+- POST /api/v1/ai/assistant and OPTIONS /api/v1/ai/assistant.
+- Uses the Cloudflare Workers AI binding with the fixed small-model route; no model API key is embedded in the browser or repository.
+- Modes are allowlisted (reception, research, Han/Nom, Phật Số Học, Kinh Dịch, Tử Vi, Phong Thủy). Tasks are allowlisted per mode.
+- Han/Nom draft task can return only Han characters; any Latin/Quốc ngữ output is rejected. It cannot create a traditional Khoa nghi or claim a historical lineage.
+- All outputs require human review; API always returns reviewRequired=true and printAllowed=false.
+- Prompts and answers are not stored. D1 stores only daily counters and HMAC-hashed caller IPs. Default cap is five calls/day globally and two per caller/day; the caps can be lowered, not raised above the hard limits.
+- The route stays unavailable unless AI_ENABLED=true, AI binding, D1 migration 0003, PUBLIC_ORIGIN and secret AI_RATE_LIMIT_HASH_SECRET are configured. Keep AI_ENABLED=false until the owner approves the Cloudflare plan and cost limits.
+- Workers AI is available on Free and Paid plans with a free daily neuron allocation; usage beyond that can incur charges on Paid plans. Check the current Cloudflare dashboard before enabling. No deployment or binding activation is performed by this patch.

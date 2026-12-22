@@ -34,7 +34,6 @@ const forbiddenTerms = [
   /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
 ];
 const allowedExternal = [
-  /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org$/i
@@ -53,7 +52,7 @@ assert.equal(alias, home, 'The legacy route must match the root app shell exactl
 for (const id of ['001','002','003']) {
   const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
   assert.match(page, /Dữ liệu hoàn toàn giả lập/u);
-  assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
+  assert.doesNotMatch(page, /zalo\.me/iu, 'Unverified Zalo destinations must not appear in sample pages');
   assert.match(page, /199\.000đ/u);
   assert.match(page, /canonical/u);
 }
@@ -67,5 +66,5 @@ for (const id of ['001','002','003']) {
   assert.ok(sw.includes(path), 'Missing sample from service worker cache: ' + path);
 }
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
-assert.ok(intake.includes('https://zalo.me/09885599920'));
-console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and Zalo CTA.');
+assert.doesNotMatch(intake, /zalo\.me/iu, 'Unverified Zalo destinations must not appear in service intake');
+console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and no unverified Zalo destinations.');

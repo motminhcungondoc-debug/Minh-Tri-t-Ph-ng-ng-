@@ -1,0 +1,647 @@
+{
+  "schema_version": "0.2.0",
+  "title": "Phật Số Học — batch 22 khối nền tảng Phật học và ranh giới phương pháp",
+  "status": "internal_draft_needs_independent_review",
+  "publication_status": "internal_only",
+  "policy": "Không đưa URL hoặc danh mục nguồn ra giao diện người dùng. Provenance chỉ lưu trong metadata nội bộ. Không suy tính cách, nghiệp, bệnh lý, căn cơ hoặc số phận từ ngày sinh, tên gọi hay sinh trắc.",
+  "blocks": [
+    {
+      "block_id": "PSH-BUD-004",
+      "title": "Tứ Diệu Đế: cấu trúc nhận diện và chuyển hóa",
+      "domain": "buddhist",
+      "topic": "four_noble_truths",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Bài học Tứ Diệu Đế trình bày một cấu trúc gồm nhận diện khổ, tìm hiểu nguyên nhân, khả năng chấm dứt và con đường thực hành. Trong SN 56.11, bốn sự thật không được trình bày như bốn con số để tính vận mệnh mà như bốn nhiệm vụ cần hiểu, đoạn trừ, chứng nghiệm và tu tập. Khi đưa vào Phật Số Học, cấu trúc này chỉ nên dùng để tổ chức câu hỏi tự quán. Không được gán bốn sự thật vào bốn loại người hoặc bốn kết quả ngày sinh.",
+      "questions": [
+        "Tôi đang gặp khó khăn cụ thể nào?",
+        "Những điều kiện nào đang góp phần duy trì nó?",
+        "Điều gì có thể được buông bỏ hoặc thay đổi?",
+        "Tôi có thể thực hành bước nào an toàn?"
+      ],
+      "action_steps": [
+        "Mô tả vấn đề bằng ngôn ngữ trung tính",
+        "Tách dữ kiện khỏi suy đoán",
+        "Chọn một bước thực hành có thể đánh giá lại"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-005",
+      "title": "Khổ đế: nhìn thẳng trải nghiệm mà không kết tội",
+      "domain": "buddhist",
+      "topic": "dukkha_truth",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Khổ đế mô tả những dạng bất toại nguyện gắn với sinh, già, bệnh, chết, chia lìa, gặp điều không ưa và không đạt điều mong muốn; SN 56.11 còn tóm lược bằng năm uẩn bị chấp thủ. Đây không phải lời kết tội rằng người đang đau khổ đã làm điều gì sai. Trong sản phẩm, nội dung này cần giúp người đọc gọi tên trải nghiệm và hoàn cảnh, không biến đau khổ thành bằng chứng về nghiệp xấu hay một con số bất lợi.",
+      "questions": [
+        "Điều gì đang gây khó chịu hoặc bất toại nguyện?",
+        "Tôi có đang tự trách mình chỉ vì đang gặp khó khăn?",
+        "Yếu tố thực tế nào cần hỗ trợ?"
+      ],
+      "action_steps": [
+        "Ghi nhận sự việc cụ thể",
+        "Ghi nhận cảm xúc mà không phán xét",
+        "Nếu có nguy cơ sức khỏe hoặc an toàn, tìm trợ giúp phù hợp"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-006",
+      "title": "Tập đế: phân biệt nguyên nhân với lời đổ lỗi",
+      "domain": "buddhist",
+      "topic": "origin_of_dukkha",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Trong SN 56.11, nguyên nhân của khổ được trình bày qua ái (taṇhā), gồm khát ái đối với dục lạc, hiện hữu và phi hiện hữu. Khi biên tập cho người đọc hiện đại, cần giải thích đây là thuật ngữ trong một hệ thống giáo lý, không giản lược thành mọi mong muốn đều xấu. Không dùng khái niệm này để đổ lỗi cho người bị bạo lực, bệnh tật, nghèo khó hoặc bất công. Không suy ra mức độ ái từ ngày sinh hay tên gọi.",
+      "questions": [
+        "Tôi đang bám chặt vào kết quả nào?",
+        "Mong muốn này có đang khiến tôi hành động gây hại?",
+        "Có điều kiện khách quan nào ngoài mong muốn cá nhân?"
+      ],
+      "action_steps": [
+        "Nhận diện một kỳ vọng cụ thể",
+        "Xem xét tác động của nó lên hành vi",
+        "Phân biệt ham muốn, nhu cầu chính đáng và điều kiện thực tế"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-007",
+      "title": "Diệt đế: khả năng buông chấp không phải lời hứa đổi đời",
+      "domain": "buddhist",
+      "topic": "cessation_truth",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Diệt đế trong SN 56.11 nói về sự chấm dứt ái và buông bỏ sự bám víu theo cách diễn đạt của kinh văn. Không được chuyển ý này thành lời hứa rằng người dùng sẽ hết bệnh, hết nợ, hết buồn hoặc đổi vận sau một nghi thức. Trong nội dung tự quán, có thể đặt câu hỏi về điều gì người dùng đang cố nắm giữ và khả năng giảm phản ứng bám chấp. Phải tôn trọng khác biệt giữa mục tiêu giải thoát trong Phật giáo và mục tiêu hỗ trợ đời sống thường ngày.",
+      "questions": [
+        "Tôi đang cố kiểm soát điều gì vượt quá khả năng?",
+        "Có điều gì tôi có thể buông bớt mà không bỏ trách nhiệm?",
+        "Tôi cần sự hỗ trợ nào để đối diện thực tế?"
+      ],
+      "action_steps": [
+        "Viết điều có thể kiểm soát và không thể kiểm soát",
+        "Chọn một phản ứng ít gây hại hơn",
+        "Không ngừng tìm hỗ trợ chuyên môn khi cần"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-008",
+      "title": "Đạo đế: con đường thực hành không phải phép tính",
+      "domain": "buddhist",
+      "topic": "path_truth",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Đạo đế trong SN 56.11 được trình bày bằng Bát Chánh Đạo. Đây là con đường tu tập có các yếu tố liên hệ với nhau, không phải tám con số may mắn hoặc tám bước bảo đảm thành công vật chất. Phần mềm chỉ được dùng nội dung này như khung học tập và phản tư, không nhận là đang đo mức tu tập hay phẩm chất đạo đức của người dùng.",
+      "questions": [
+        "Trong quyết định này, nhận thức nào cần kiểm tra?",
+        "Lời nói và hành động có gây hại không?",
+        "Tôi cần rèn luyện điều gì lâu dài?"
+      ],
+      "action_steps": [
+        "Đọc rõ tám yếu tố trước khi tự đánh giá",
+        "Chọn một hành vi cụ thể để thực hành",
+        "Đánh giá bằng hành vi thực tế chứ không bằng điểm số"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-009",
+      "title": "Chánh kiến: kiểm tra điều mình đang tin",
+      "domain": "buddhist",
+      "topic": "right_view",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh kiến là yếu tố đầu của Bát Chánh Đạo trong SN 56.11. Trong bài tập ứng dụng, có thể chuyển thành việc phân biệt điều đã kiểm chứng, điều nghe kể, điều suy đoán và điều chưa biết. Đây chỉ là cách diễn đạt hỗ trợ học tập, không thay thế toàn bộ nghĩa chánh kiến trong các truyền thống Phật giáo. Không gắn nhãn người dùng là có hoặc thiếu chánh kiến dựa trên dữ liệu cá nhân.",
+      "questions": [
+        "Tôi biết điều này từ đâu?",
+        "Có bằng chứng nào trái với điều tôi đang tin?",
+        "Tôi cần kiểm tra điều gì trước khi quyết định?"
+      ],
+      "action_steps": [
+        "Ghi ba dữ kiện có thể kiểm chứng",
+        "Ghi các giả định",
+        "Tạm hoãn kết luận khi thiếu thông tin"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-010",
+      "title": "Chánh tư duy: xem xét ý hướng trước khi hành động",
+      "domain": "buddhist",
+      "topic": "right_intention",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh tư duy (còn được dịch là chánh ý hướng hoặc chánh quyết định tùy bản dịch) là một yếu tố của Bát Chánh Đạo. Khi chuyển thành bài tập đời sống, người đọc có thể quan sát ý hướng có liên quan đến từ bỏ tham dục, không sân hận và không gây hại theo cách trình bày trong truyền thống kinh điển. Không dùng mục này để đánh giá tâm người khác hoặc kết luận một người có bản chất thiện/xấu.",
+      "questions": [
+        "Tôi muốn đạt điều gì qua hành động này?",
+        "Ý hướng có chứa trả đũa hoặc gây hại không?",
+        "Có cách nào ít gây tổn thương hơn?"
+      ],
+      "action_steps": [
+        "Viết mục đích trước khi hành động",
+        "Nhận diện động cơ pha trộn",
+        "Chọn phương án giảm hại"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-011",
+      "title": "Chánh ngữ: lời nói và trách nhiệm",
+      "domain": "buddhist",
+      "topic": "right_speech",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh ngữ là một yếu tố của Bát Chánh Đạo. Trong thực hành, người đọc có thể xem xét tính đúng sự thật, thời điểm, mục đích và tác động của lời nói; các truyền thống có cách giải thích chi tiết riêng cần được đối chiếu. Không biến chánh ngữ thành yêu cầu im lặng trước bất công hoặc cấm người dùng lên tiếng để tự bảo vệ. Lời nói trung thực vẫn cần đi cùng sự an toàn và hoàn cảnh.",
+      "questions": [
+        "Điều tôi sắp nói có đúng không?",
+        "Nói lúc này có cần thiết và an toàn không?",
+        "Có thể diễn đạt rõ mà không xúc phạm không?"
+      ],
+      "action_steps": [
+        "Kiểm tra thông tin trước khi chia sẻ",
+        "Nêu sự việc thay vì công kích nhân thân",
+        "Đặt ranh giới khi cần bảo vệ bản thân"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-012",
+      "title": "Chánh nghiệp: xem xét hành động và hệ quả",
+      "domain": "buddhist",
+      "topic": "right_action",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh nghiệp là một yếu tố của Bát Chánh Đạo và liên quan đến hành động thân có tính đạo đức. Bài tập ứng dụng có thể giúp người đọc xem xét ai bị ảnh hưởng, nguy cơ gây hại và trách nhiệm khắc phục. Không dùng phần mềm để chấm điểm đạo đức của người dùng hoặc phán xét hoàn cảnh mà họ không kiểm soát. Cần phân biệt nội dung kinh điển với cách diễn giải thực hành do dự án biên soạn.",
+      "questions": [
+        "Ai chịu tác động từ hành động này?",
+        "Tôi có đang gây hại hoặc xâm phạm quyền người khác?",
+        "Nếu đã gây hại, tôi có thể sửa chữa điều gì?"
+      ],
+      "action_steps": [
+        "Liệt kê người chịu ảnh hưởng",
+        "Xem xét lựa chọn ít gây hại",
+        "Thực hiện bước khắc phục có thể làm"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-013",
+      "title": "Chánh mạng: sinh kế và điều kiện sống",
+      "domain": "buddhist",
+      "topic": "right_livelihood",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh mạng là một yếu tố của Bát Chánh Đạo, nói về phương diện sinh kế trong đời sống tu tập. Không được dùng khái niệm này để khinh miệt người nghèo, người thất nghiệp hoặc người đang làm công việc trong điều kiện bị giới hạn lựa chọn. Nội dung cần xem xét cả tính đạo đức của công việc lẫn nhu cầu sinh tồn, trách nhiệm gia đình và điều kiện kinh tế thực tế. Các danh mục nghề nghiệp bị xem là không phù hợp cần ghi rõ truyền thống và văn bản nguồn.",
+      "questions": [
+        "Công việc của tôi ảnh hưởng đến ai?",
+        "Có rủi ro gây hại nào tôi có thể giảm?",
+        "Tôi đang có lựa chọn thực tế nào trong điều kiện hiện tại?"
+      ],
+      "action_steps": [
+        "Nhận diện tác động cụ thể của công việc",
+        "Tìm một thay đổi khả thi để giảm hại",
+        "Không đưa ra phán xét khi chưa hiểu điều kiện sinh kế"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-014",
+      "title": "Chánh tinh tấn: nỗ lực có hướng và có giới hạn",
+      "domain": "buddhist",
+      "topic": "right_effort",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh tinh tấn là yếu tố của Bát Chánh Đạo; trong các cách trình bày kinh điển, nó gắn với việc ngăn điều bất thiện chưa sinh, đoạn trừ điều bất thiện đã sinh, phát triển điều thiện chưa sinh và duy trì điều thiện đã sinh. Không đồng nhất tinh tấn với làm việc kiệt sức hoặc ép bản thân bất chấp sức khỏe. Phần mềm có thể gợi ý quan sát thói quen và chọn bước nhỏ, nhưng không được đưa ra chẩn đoán hoặc áp lực thành tích.",
+      "questions": [
+        "Thói quen nào đang làm tăng khó khăn?",
+        "Điều tốt nào tôi muốn nuôi dưỡng?",
+        "Mức nỗ lực nào phù hợp sức khỏe và nguồn lực?"
+      ],
+      "action_steps": [
+        "Chọn một hành vi nhỏ để giảm",
+        "Chọn một hành vi hữu ích để tăng",
+        "Đặt giới hạn nghỉ ngơi và đánh giá lại"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-015",
+      "title": "Chánh niệm: nhớ rõ điều đang được quan sát",
+      "domain": "buddhist",
+      "topic": "right_mindfulness",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh niệm là yếu tố thứ bảy của Bát Chánh Đạo trong SN 56.11. MN 10 trình bày bốn lĩnh vực quán niệm: thân, thọ, tâm và pháp. Không giản lược chánh niệm thành thư giãn, xóa suy nghĩ hoặc chỉ chú ý hơi thở. Bài tập trong ứng dụng chỉ là hướng dẫn học tập cơ bản; không được quảng cáo như liệu pháp điều trị hoặc thay thế hướng dẫn thiền chuyên môn.",
+      "questions": [
+        "Tôi đang chú ý đến điều gì?",
+        "Tôi có nhận ra khi tâm bị cuốn đi không?",
+        "Tôi đang quan sát hay cố ép cảm giác biến mất?"
+      ],
+      "action_steps": [
+        "Dừng lại và gọi tên đối tượng đang quan sát",
+        "Nhận ra xao lãng mà không tự trách",
+        "Kết thúc bài tập nếu thấy khó chịu hoặc mất an toàn"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-016",
+      "title": "Chánh định: không đồng nhất tập trung với ép buộc",
+      "domain": "buddhist",
+      "topic": "right_concentration",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Chánh định là yếu tố thứ tám của Bát Chánh Đạo. Trong kinh điển, nội dung này gắn với sự tu tập định tâm và các tầng thiền định theo từng hệ thống giải thích. Không thể suy ra chánh định từ ngày sinh, con số chủ đạo hoặc một bảng câu hỏi nhanh. Bài tập sản phẩm chỉ nên nói về khả năng duy trì chú ý trong một hoạt động thông thường, không tự nhận đo được định lực hay chứng đắc.",
+      "questions": [
+        "Tôi đang tập trung vào việc gì?",
+        "Điều gì làm gián đoạn sự chú ý?",
+        "Tôi có đang cố gắng quá mức không?"
+      ],
+      "action_steps": [
+        "Chọn khoảng thời gian chú ý ngắn phù hợp",
+        "Giảm một nguồn xao lãng",
+        "Ghi nhận trải nghiệm thay vì tự chấm cấp độ thiền"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-017",
+      "title": "Trung đạo: tránh hai cực đoan trong cách ứng xử",
+      "domain": "buddhist",
+      "topic": "middle_way",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "SN 56.11 mở đầu bằng việc nêu hai cực đoan không nên đi theo đối với người xuất gia: đắm chìm dục lạc và ép xác khổ hạnh; bài kinh nêu Bát Chánh Đạo là Trung đạo. Khi vận dụng vào đời sống hiện đại, phải nói rõ đây là phép liên hệ thực hành, không đồng nhất mọi quyết định đời thường với nguyên nghĩa của Trung đạo. Không dùng Trung đạo để buộc người bị xâm hại phải nhẫn nhịn hoặc để phủ nhận nhu cầu chính đáng.",
+      "questions": [
+        "Tôi đang nghiêng về cực đoan nào?",
+        "Có lựa chọn cân bằng nhưng vẫn bảo vệ quyền lợi không?",
+        "Tôi có đang dùng chữ nhẫn để chịu đựng điều nguy hiểm?"
+      ],
+      "action_steps": [
+        "Xác định hai thái cực trong tình huống",
+        "Tìm phương án có căn cứ và ít gây hại",
+        "Ưu tiên an toàn và quyền chính đáng"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-018",
+      "title": "Tứ Niệm Xứ: bốn lĩnh vực quan sát",
+      "domain": "buddhist",
+      "topic": "four_establishings_of_mindfulness",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "MN 10 trình bày bốn lĩnh vực quán niệm gồm thân, thọ, tâm và pháp. Đây là một cấu trúc thực hành trong kinh văn, không phải bốn kiểu tính cách hoặc bốn nhóm người. Khi đưa vào báo cáo, cần giữ nguyên ranh giới từng lĩnh vực và giải thích đây là khung thực hành có bối cảnh tu tập cụ thể. Không biến Tứ Niệm Xứ thành công cụ chẩn đoán sức khỏe tâm thần.",
+      "questions": [
+        "Tôi có thể phân biệt thân, cảm thọ, trạng thái tâm và các hiện tượng tâm pháp không?",
+        "Tôi có đang gộp mọi trải nghiệm thành một kết luận không?"
+      ],
+      "action_steps": [
+        "Giới thiệu riêng bốn lĩnh vực",
+        "Chọn một lĩnh vực để học sâu",
+        "Không yêu cầu người dùng tự chẩn đoán"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-019",
+      "title": "Quán thân: nhận biết tư thế và hoạt động cơ thể",
+      "domain": "buddhist",
+      "topic": "mindfulness_of_body",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Trong MN 10, phần quán thân bao gồm nhận biết hơi thở, tư thế và sự tỉnh giác trong các hoạt động thường ngày, cùng những cách quán thân khác trong bối cảnh tu tập. Bài tập sản phẩm nên giới hạn ở nhận biết thân thể an toàn, không khuyến khích thực hành gây đau hoặc tự làm tổn thương. Cảm giác cơ thể không phải bằng chứng về nghiệp, căn cơ hay vận mệnh. Người dùng có thể dừng bài tập bất cứ lúc nào.",
+      "questions": [
+        "Tôi đang ngồi, đứng, đi hay nằm?",
+        "Tôi có nhận ra hơi thở mà không cố điều khiển quá mức?",
+        "Cơ thể có dấu hiệu khó chịu cần nghỉ ngơi không?"
+      ],
+      "action_steps": [
+        "Nhận biết tư thế hiện tại",
+        "Thở tự nhiên trong thời gian ngắn",
+        "Dừng nếu chóng mặt, đau hoặc khó chịu"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-020",
+      "title": "Quán thọ: nhận diện cảm thọ dễ chịu, khó chịu và trung tính",
+      "domain": "buddhist",
+      "topic": "mindfulness_of_feelings",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "MN 10 trình bày việc nhận biết cảm thọ dễ chịu, khó chịu và không dễ chịu cũng không khó chịu; kinh còn phân biệt các dạng cảm thọ theo phương diện thân và không thuộc thân. Trong ứng dụng, đây là cách gọi tên trải nghiệm đang có, không phải đánh giá người dùng yếu đuối hay tiêu cực. Không đồng nhất cảm thọ với sự thật khách quan của tình huống hoặc với một chẩn đoán tâm lý.",
+      "questions": [
+        "Cảm thọ hiện tại là dễ chịu, khó chịu hay trung tính?",
+        "Cảm thọ này có thay đổi theo hoàn cảnh không?",
+        "Tôi có đang phản ứng ngay mà chưa quan sát?"
+      ],
+      "action_steps": [
+        "Gọi tên cảm thọ",
+        "Ghi nhận hoàn cảnh xuất hiện",
+        "Chờ một nhịp trước khi phản ứng nếu tình huống an toàn"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-021",
+      "title": "Quán tâm: nhận biết trạng thái tâm mà không gắn nhãn bản chất",
+      "domain": "buddhist",
+      "topic": "mindfulness_of_mind",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "MN 10 nêu các cặp trạng thái tâm để người thực hành nhận biết, chẳng hạn tâm có tham hay không tham, có sân hay không sân, tán loạn hay tập trung. Đây là sự nhận biết trạng thái đang có, không phải phán quyết một người là tham lam, nóng nảy hoặc kém cỏi về bản chất. Phần mềm cần tránh gán nhãn nhân cách từ câu trả lời hoặc dữ liệu ngày sinh. Nếu trạng thái tâm gây khổ kéo dài, ứng dụng không thay thế hỗ trợ chuyên môn.",
+      "questions": [
+        "Trạng thái tâm nào đang nổi bật lúc này?",
+        "Nó thay đổi ra sao theo hoàn cảnh?",
+        "Tôi có thể quan sát nó mà không biến thành nhãn cố định?"
+      ],
+      "action_steps": [
+        "Mô tả trạng thái bằng từ ngữ tạm thời",
+        "Ghi bối cảnh và thời điểm",
+        "Tránh kết luận về bản chất con người"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-022",
+      "title": "Quán pháp: nhận biết các nhóm hiện tượng theo khung kinh",
+      "domain": "buddhist",
+      "topic": "mindfulness_of_dhammas",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Trong MN 10, quán pháp bao gồm các nhóm nội dung như năm triền cái, năm uẩn, sáu nội ngoại xứ, bảy giác chi và Tứ Diệu Đế. Danh mục này cần được trình bày theo đúng bối cảnh kinh văn, không trộn thành bảng phân loại tính cách. Khi xây bài học, mỗi nhóm phải có thuật ngữ, giải thích và nguồn nội bộ riêng. Không suy ra trạng thái tu tập của người dùng bằng phép tính số học.",
+      "questions": [
+        "Tôi đang học nhóm pháp nào?",
+        "Thuật ngữ này được giải thích trong văn bản nào?",
+        "Tôi có đang áp dụng sai bối cảnh?"
+      ],
+      "action_steps": [
+        "Chọn một nhóm pháp cụ thể",
+        "Đọc định nghĩa và bối cảnh",
+        "Ghi rõ điều chưa hiểu để reviewer kiểm tra"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-BUD-023",
+      "title": "Duyên khởi: xem xét chuỗi điều kiện thay vì một nguyên nhân đơn lẻ",
+      "domain": "buddhist",
+      "topic": "dependent_origination",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "SN 12.1 trình bày duyên khởi qua chuỗi điều kiện, bắt đầu từ vô minh và các hành, tiếp đến thức, danh-sắc, sáu xứ, xúc, thọ, ái, thủ, hữu, sinh và lão tử cùng các hệ quả liên quan. Các truyền thống Phật giáo có nhiều cách giải thích về thời gian và ý nghĩa của chuỗi này; không được tự ý tuyên bố chỉ có một cách diễn giải. Trong bài tập đời thường, chỉ có thể dùng như gợi ý xem xét điều kiện liên hệ, không đồng nhất hoàn toàn với mô hình nhân quả khoa học hiện đại.",
+      "questions": [
+        "Có nhiều điều kiện nào đang cùng ảnh hưởng đến tình huống?",
+        "Tôi đang bỏ sót mắt xích nào?",
+        "Điều kiện nào có thể thay đổi mà không gây hại?"
+      ],
+      "action_steps": [
+        "Vẽ sơ đồ điều kiện theo dữ kiện người dùng tự khai",
+        "Gắn nhãn giả thuyết chưa kiểm chứng",
+        "Không quy trách nhiệm cho người đang chịu khổ"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-002",
+      "title": "Cấu trúc số trong kinh điển không tự động thành phép bói",
+      "domain": "method",
+      "topic": "numbered_teachings_boundary",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Nhiều bài giảng Phật học được sắp xếp bằng số lượng để ghi nhớ và trình bày, như bốn sự thật hoặc tám yếu tố của con đường tu tập. Cách tổ chức bằng số trong văn bản không chứng minh có một công thức dùng ngày sinh để dự đoán tính cách hoặc tương lai. Phần mềm phải phân biệt việc học biểu tượng số trong văn hóa Phật giáo với hệ thống Phật Số Học do dự án xây dựng. Mọi phép tính của dự án phải được công khai là quy ước riêng, không gán cho kinh điển nếu không có chứng cứ văn bản.",
+      "questions": [
+        "Con số trong văn bản đang dùng để tổ chức giáo pháp hay làm dữ liệu tính toán?",
+        "Nguồn nào xác nhận quy tắc đang dùng?",
+        "Có đang gán phương pháp hiện đại cho kinh điển không?"
+      ],
+      "action_steps": [
+        "Ghi rõ nguồn và bối cảnh văn bản",
+        "Tách phần kinh điển khỏi quy ước dự án",
+        "Không dùng nhãn Phật giáo để tăng tính thẩm quyền cho phép bói"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    },
+    {
+      "block_id": "PSH-METHOD-003",
+      "title": "Không suy ra ngày sinh từ giáo pháp hoặc giáo pháp từ ngày sinh",
+      "domain": "method",
+      "topic": "birthdate_doctrine_boundary",
+      "claim_type": "canonical_text_context_and_reflection",
+      "body": "Ngày sinh là một dữ liệu cá nhân; giáo pháp là nội dung văn bản và thực hành có bối cảnh lịch sử, ngôn ngữ, truyền thống. Không có bước suy luận hợp lệ nào cho phép lấy ngày sinh của một người để kết luận người đó đang ở tầng giáo pháp nào, có nghiệp gì hoặc đạt mức tu tập nào. Nếu dự án sử dụng phép quy đổi số học, phải công bố đó là mô hình nội bộ, nêu công thức và giới hạn, đồng thời không gọi là giáo lý đã được kinh điển xác lập.",
+      "questions": [
+        "Dữ liệu ngày sinh được dùng cho phép tính nào?",
+        "Quy tắc này do văn bản truyền thống hay dự án đề xuất?",
+        "Có kết luận nào vượt quá dữ liệu đầu vào?"
+      ],
+      "action_steps": [
+        "Ghi nguồn gốc từng quy tắc",
+        "Tách phép tính và diễn giải",
+        "Loại bỏ mọi kết luận về nghiệp, căn cơ hoặc chứng đắc từ ngày sinh"
+      ],
+      "exclusions": [
+        "Không dùng ngày sinh hoặc tên gọi để kết luận nghiệp, căn cơ, nhân cách hay số phận.",
+        "Không trình bày diễn giải dự án như giáo lý kinh điển hoặc khoa học thực nghiệm.",
+        "Không thay thế tư vấn chuyên môn hoặc hỗ trợ an toàn."
+      ],
+      "internal_provenance": [
+        "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch."
+      ],
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "visibility": "internal_only"
+    }
+  ]
+}

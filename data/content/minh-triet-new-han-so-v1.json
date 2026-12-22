@@ -1,0 +1,2914 @@
+{
+  "schema_version": "1.0.0",
+  "library_id": "MT-NEW-HAN-SO-LIBRARY-001",
+  "title": "Minh Triết tân biên — Hán văn",
+  "language": "Classical Chinese / Traditional Han characters",
+  "status": "internal_editorial_corpus_not_approved_for_ritual_use",
+  "editorial_identity": {
+    "principles": [
+      "敬本",
+      "明理",
+      "行善"
+    ],
+    "style": "Trang nghiêm, tiết chế, đề cao trách nhiệm và thực hành; không hứa hẹn kết quả siêu hình."
+  },
+  "policy": {
+    "quoc_ngu_sow_text": "forbidden",
+    "historical_claim": "forbidden",
+    "canonical_ritual_claim": "forbidden",
+    "machine_translation_of_quoc_ngu_as_source": "forbidden",
+    "public_release": "blocked_until_expert_review_and_founder_approval",
+    "schema_id": "MT-HAN-NOM-SO-KHOA-NGHI-EDITORIAL-1",
+    "document_family_scope": "All six families are modern Minh Triết editorial compositions, not historical forms or canonical ritual scripts.",
+    "official_printing": "blocked_until_server_side_founder_authentication"
+  },
+  "print_gate": {
+    "required_fields": [
+      "text_han",
+      "language_reviewer",
+      "ritual_reviewer",
+      "rights_status",
+      "founder_approval"
+    ],
+    "required_status": "founder_approved",
+    "reject_latin_and_quoc_ngu": true
+  },
+  "records": [
+    {
+      "record_id": "MT-SO-NEW-001",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "安居祈安疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — an cư, cầu an",
+      "category": "an_cu_gia_dinh",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "安居在德，和親為本；敬本、明理、行善。",
+      "fields": [
+        "drafter",
+        "residence",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "residence",
+          "han_label": "居處",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi cư trú"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        },
+        {
+          "key": "place",
+          "han_label": "行禮處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm thực hiện"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以天地有序，四時有常；人居其間，貴在敬天愛物、和親睦鄰。今有立疏人【立疏人】，居於【居處】，值【年月日】，於【行禮處所】，因念家門和順、長幼康寧，謹陳所願。伏願所居清寧，家人相敬；老者得養，幼者得教；病者得醫，困者得助；凡所行事，明辨是非，遠離妄信、貪競與傷害。更願一家敬本明理，以誠立身，以善待人，以勤修業，以儉持家。所祈非求無勞之福，實願因正行而得安穩；所願非免一切艱難，惟願遇事有智、有勇、有助。謹具此疏，敬申微願。",
+      "meaning_translation_vi": "Văn bản mới nhấn mạnh an cư không chỉ là cầu mong bình an mà còn là xây dựng nếp nhà hòa kính, chăm sóc người già, giáo dưỡng trẻ nhỏ, hỗ trợ người bệnh tiếp cận y tế và giúp người khó khăn. Không hứa hẹn phúc lộc hay kết quả siêu hình.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-002",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "追思先人疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — truy niệm tiên nhân",
+      "category": "tuong_niem_gia_tien",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản tưởng niệm, không đại diện nghi thức tang lễ hay khoa siêu độ của Phật giáo",
+      "thesis": "木有本，水有源；慎終追遠，貴在承德。",
+      "fields": [
+        "drafter",
+        "ancestor_name",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "ancestor_name",
+          "han_label": "先人名諱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người được tưởng niệm; giữ nguyên cách ghi gia đình xác nhận"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        },
+        {
+          "key": "place",
+          "han_label": "行禮處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm thực hiện"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以木有本，水有源；人有祖德，家有承傳。今有立疏人【立疏人】等，於【年月日】在【行禮處所】，追思先人【先人名諱】，謹陳追遠之誠。凡先人勤勞持家、教養後昆之恩，所知者敬存其實；未詳者不敢妄增。伏願存者敦親睦族，善待長幼，承先人之善而改己之過；以正業奉家，以誠信待人，以公益報恩。若有遺憾，當以行善修德自勉，不以空言代實行。謹具此疏，敬申追思之意。",
+      "meaning_translation_vi": "Văn bản tưởng niệm đặt trọng tâm vào ký ức có căn cứ, không thêm thắt tiểu sử hoặc công đức chưa biết. Người còn sống thể hiện lòng nhớ ơn bằng chăm sóc gia đình, sửa mình và làm việc thiện.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-003",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "謝恩報德疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — tạ ân, báo đức",
+      "category": "ta_an_bao_duc",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; văn bản tri ân, không tự nhận là nghi lễ truyền thống",
+      "thesis": "受恩當記，知德當報；恩不徒言，貴在踐行。",
+      "fields": [
+        "drafter",
+        "gratitude_subject",
+        "gratitude_reason",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "gratitude_subject",
+          "han_label": "受恩對象",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người/đơn vị đã giúp đỡ"
+        },
+        {
+          "key": "gratitude_reason",
+          "han_label": "受恩事由",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 2000,
+          "internal_help_vi": "Việc cụ thể đã nhận sự giúp đỡ"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        },
+        {
+          "key": "place",
+          "han_label": "行禮處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm thực hiện"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以受恩當記，知德當報；恩不徒言，貴在踐行。今有立疏人【立疏人】，因念【受恩對象】於【受恩事由】之中，曾以誠意、勞力或善行相助，於【年月日】在【行禮處所】，謹陳感念之心。所受之恩，當明其實，不妄增飾；所承之助，當記其源，不忘本始。伏願立疏人常存感謝，量力回報；於親友則以信相待，於師長則以敬相承，於社會則以善相助。若力有未逮，先守本分，不以虛言代行。謹具此疏，敬申謝意，並立報德之願。",
+      "meaning_translation_vi": "Văn bản tri ân yêu cầu ghi đúng người, việc và sự giúp đỡ đã nhận; báo đáp trong khả năng thực tế, không phóng đại công trạng hoặc hứa điều vượt quá khả năng.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-004",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "歲首立願疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — đầu năm lập nguyện",
+      "category": "dau_nam_le_tiet",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản tự tỉnh và lập nguyện đầu năm, không phải khoa nghi giao thừa truyền thống",
+      "thesis": "歲序更新，立願自新；以明理定志，以實行成德。",
+      "fields": [
+        "drafter",
+        "household",
+        "date",
+        "place",
+        "annual_commitment"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "household",
+          "han_label": "家戶",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên hộ/gia đình"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        },
+        {
+          "key": "place",
+          "han_label": "行禮處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm thực hiện"
+        },
+        {
+          "key": "annual_commitment",
+          "han_label": "年度立願",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 2000,
+          "internal_help_vi": "Lời nguyện/mục tiêu có thể thực hiện"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以歲序更新，四時肇始；往者可鑒，來者可修。今有立疏人【立疏人】，偕【家戶】於【年月日】在【行禮處所】，回顧既往，省察得失，謹立新歲之願。伏願所立之志，合於正理；所定之事，量力而行；對親友以誠，對職事以責，對財物以節，對眾人以善。凡所未能，不以妄言自飾；凡所已過，知改而不復。今歲所願【年度立願】，當分期踐履，逐事檢省。敬本、明理、行善，願為一年之綱。謹具此疏，以誌自新。",
+      "meaning_translation_vi": "Văn bản đầu năm không cầu thành công vô điều kiện; yêu cầu lập mục tiêu vừa sức, chia kỳ thực hiện, kiểm tra tiến độ, nhận lỗi và sửa đổi.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-005",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "開業立信疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — khai nghiệp, lập tín",
+      "category": "khai_truong_nghe_nghiep",
+      "tradition_scope": "Minh Triết tân biên hiện đại; lời trình bạch khai nghiệp phi tông phái, không thay thế nghi thức địa phương",
+      "thesis": "業由勤立，信以久成；利當取正，財當取義。",
+      "fields": [
+        "drafter",
+        "enterprise_name",
+        "business_place",
+        "date"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "enterprise_name",
+          "han_label": "事業名稱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên cơ sở/hoạt động"
+        },
+        {
+          "key": "business_place",
+          "han_label": "營業處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm hoạt động"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以業由勤立，信以久成；利當取正，財當取義。今有立疏人【立疏人】，於【年月日】在【營業處所】，為【事業名稱】啟業之始，謹陳所志。伏願經營有度，交易以誠；所售之物，明其品質；所行之事，守其法度；待人以信，不欺不詐；用財有節，不貪不奪。遇競爭而不失正道，逢困難而能檢討改進；所得之利，先盡責任，再圖發展，並以所能回饋社會。此願不求暴利，不許必成；惟願勤勞有序，決策有據，眾人各安其職。謹具此疏，敬申開業立信之願。",
+      "meaning_translation_vi": "Văn bản khai nghiệp nhấn mạnh chất lượng, minh bạch, tuân thủ pháp luật, cạnh tranh chính đáng, trách nhiệm với người lao động và xã hội; không cầu lợi bất chính hay hứa chắc thành công.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-006",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "入宅告遷疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — nhập trạch, cáo thiên cư",
+      "category": "nhap_trach_an_cu",
+      "tradition_scope": "Minh Triết tân biên hiện đại; lời cáo thiên cư phi tông phái, không thay thế nghi thức nhập trạch của địa phương",
+      "thesis": "安居在德，立業在勤；新居為所，和敬為本。",
+      "fields": [
+        "drafter",
+        "household",
+        "old_residence",
+        "new_residence",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "household",
+          "han_label": "家戶",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên hộ/gia đình"
+        },
+        {
+          "key": "old_residence",
+          "han_label": "舊居",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi ở cũ"
+        },
+        {
+          "key": "new_residence",
+          "han_label": "新居",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi ở mới"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        },
+        {
+          "key": "place",
+          "han_label": "行禮處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm thực hiện"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以居有其所，家有其責；遷居之際，當念安定之難，尤重和敬之本。今有立疏人【立疏人】暨【家戶】，於【年月日】由【舊居】遷入【新居】，在【行禮處所】謹陳告遷之意。伏願新居清潔安全，出入有序；家人相敬，鄰里相和；用火用電，常守規範；財物收納，務求妥善；長幼起居，各得其宜。居此新所，當勤修本業，愛惜物力，尊重鄰里，不擾他人。若有未備，循序整理；若有不便，依法改善。謹具此疏，敬告遷居，並立安居守善之願。",
+      "meaning_translation_vi": "Văn bản nhập trạch coi trọng an toàn nhà ở, điện nước, phòng cháy, nếp sống hòa thuận và tôn trọng hàng xóm; không thay thế quy tắc nghi lễ riêng của địa phương.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-007",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "掃墓追遠疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — tảo mộ, truy viễn",
+      "category": "ta_mo_tuong_niem",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản tưởng niệm tại mộ phần, không đại diện khoa tang chế hay chẩn tế",
+      "thesis": "慎終追遠，思源敦本；敬親之道，貴在存者盡心。",
+      "fields": [
+        "drafter",
+        "household",
+        "ancestor_name",
+        "grave_location",
+        "date"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "household",
+          "han_label": "家戶",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên hộ/gia đình"
+        },
+        {
+          "key": "ancestor_name",
+          "han_label": "先人名諱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người được tưởng niệm; giữ nguyên cách ghi gia đình xác nhận"
+        },
+        {
+          "key": "grave_location",
+          "han_label": "墓所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Vị trí mộ phần"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以慎終追遠，思源敦本；先人雖遠，恩德常存。今有立疏人【立疏人】暨【家戶】，於【年月日】至【墓所】，追念先人【先人名諱】，謹陳敬思之意。凡祭掃之事，務求潔淨、安寧與合宜；不焚危物，不棄雜物，不妨行人，不損山林。伏願後昆敦親睦族，互相扶持；記先人勤儉誠信之德，去自身怠惰失信之過。墓園修護，依法而行；追思之情，化為日常孝敬與公益善行。謹具此疏，敬申追遠之意。",
+      "meaning_translation_vi": "Văn bản tảo mộ kết hợp tưởng niệm với vệ sinh, an toàn, phòng cháy, bảo vệ môi trường và tuân thủ quy định nghĩa trang; không đưa lời khẳng định siêu hình.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-SO-NEW-008",
+      "record_type": "minh_triet_new_han_composition",
+      "title_original": "勤學修業疏",
+      "title_vi_internal": "Sớ Minh Triết tân biên — cần học, tu nghiệp",
+      "category": "hoc_tap_nghe_nghiep",
+      "tradition_scope": "Minh Triết tân biên hiện đại; văn bản lập chí học tập và nghề nghiệp, phi tông phái",
+      "thesis": "學以明理，業以濟世；知行相資，日進有功。",
+      "fields": [
+        "drafter",
+        "learning_goal",
+        "study_place",
+        "date",
+        "practice_commitment"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立疏人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người lập sớ"
+        },
+        {
+          "key": "learning_goal",
+          "han_label": "學業所願",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 2000,
+          "internal_help_vi": "Mục tiêu học tập/nghề nghiệp"
+        },
+        {
+          "key": "study_place",
+          "han_label": "求學處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi học tập"
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập văn bản; không tự suy đoán ngày âm"
+        },
+        {
+          "key": "practice_commitment",
+          "han_label": "修學之志",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "practice_commitment"
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "伏以學以明理，業以濟世；知行相資，日進有功。今有立疏人【立疏人】，因志於【學業所願】，於【年月日】在【求學處所】，謹陳修學之願。伏願求知有恆，讀書有法；遇疑則考，遇異則辨；不以傳聞為定論，不以一得而自滿。於師友知所敬，於同學知所助，於所學知所用；既明其理，復驗於事；既得其能，願以正道服務眾人。所立之志【修學之志】，當列為課程；所定之期，當按時檢核；遇挫不妄棄，遇成不自矜。謹具此疏，以誌勤學修業之願。",
+      "meaning_translation_vi": "Văn bản học tập đề cao phương pháp, kiểm chứng, phân biệt tin đồn với kết luận, hợp tác, ứng dụng kiến thức và đánh giá tiến độ; không hứa đỗ đạt hay thành công.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual use or print"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false,
+      "document_family": "so"
+    },
+    {
+      "record_id": "MT-DIEP-NEW-001",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "diep",
+      "title_original": "啟禮呈牒",
+      "title_vi_internal": "Điệp trình việc lễ",
+      "category": "trinh_viec_le",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "事明則禮正；責定則眾和。",
+      "purpose": "Văn bản trình bày việc tổ chức, phạm vi công việc và trách nhiệm; không thay thế nghi văn của truyền thống.",
+      "fields": [
+        "drafter",
+        "event",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立牒人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người lập điệp Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "event",
+          "han_label": "所辦事項",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Việc cần trình Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày lập Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "行事處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "今有立牒人【立牒人】，為【所辦事項】，於【年月日】在【行事處所】謹具此牒。先明所辦之緣起，次列應備之事，凡參與者各守其分，不妄稱名位，不增未經核實之儀節。所請諸方依實情知悉，若有未備，當先補正；若有疑義，當請熟悉本項之人覆核。事成之後，記錄實況，以便後續查考。此牒所重在明白、誠實、協和，不以文字代替實際行持。謹此奉告。",
+      "meaning_translation_vi": "Điệp trình việc lễ do Minh Triết biên soạn mới, dùng để trình bày việc tổ chức, lý do, địa điểm và trách nhiệm. Không được dùng làm nghi văn cổ hoặc thay thế bản nghi của chùa/đạo tràng.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-DIEP-NEW-002",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "diep",
+      "title_original": "邀請參與牒",
+      "title_vi_internal": "Điệp mời tham dự",
+      "category": "moi_tham_du",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "相邀以誠，參與以敬；所告須實，所行須正。",
+      "purpose": "Thông tri mời người tham dự một hoạt động cộng đồng hoặc thiện nguyện.",
+      "fields": [
+        "issuer",
+        "invitees",
+        "activity",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "issuer",
+          "han_label": "發牒人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người phát điệp Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "invitees",
+          "han_label": "受牒人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người/nhóm nhận điệp Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "activity",
+          "han_label": "活動名稱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên hoạt động Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "活動處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "今有發牒人【發牒人】，敬告受牒人【受牒人】：將於【年月日】在【活動處所】舉行【活動名稱】。此舉以互助、敬老、育幼、扶困及增進鄰里和善為本。參與者依自願而來，量力而行；不得以名義相迫，不以捐助多寡分別尊卑。所需事項先行說明，財物往來逐項記錄，活動完成後公開其實際成果。敬請知悉，隨喜參與。",
+      "meaning_translation_vi": "Điệp mời tham dự nhấn mạnh tự nguyện, minh bạch tài chính và không phân biệt người tham dự theo mức đóng góp.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-DIEP-NEW-003",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "diep",
+      "title_original": "善行回向牒",
+      "title_vi_internal": "Điệp ghi nhận và hồi hướng thiện sự",
+      "category": "hoi_huong_thien_su",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "善行貴在真實；回向重在勸善，不作結果保證。",
+      "purpose": "Ghi nhận một việc thiện và gửi lời nguyện hướng thiện, không hứa hẹn quả báo cụ thể.",
+      "fields": [
+        "drafter",
+        "beneficiary",
+        "good_deed",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立牒人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người lập Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "beneficiary",
+          "han_label": "受益對象",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Đối tượng thụ hưởng Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "good_deed",
+          "han_label": "善行事由",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Việc thiện đã thực hiện Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "行事處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "今有立牒人【立牒人】，於【年月日】在【行事處所】，為【受益對象】所行【善行事由】，謹記其事。凡施與受，皆當尊重受益者之意願與尊嚴；所用財物，務求來源清楚、去向可查；所作之事，不誇其功，不隱其失。今以此善行自勉，願見聞者各隨能力，扶助困厄，護惜生命，勤修正業。回向之言，旨在提醒行善與自省，不作疾病痊癒、財富增長或其他結果之保證。謹此記錄。",
+      "meaning_translation_vi": "Điệp ghi nhận thiện sự, hồi hướng theo nghĩa khuyến thiện và tự nhắc mình; không hứa bệnh khỏi, giàu sang hay kết quả siêu hình.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-DIEP-NEW-004",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "diep",
+      "title_original": "社群善行通牒",
+      "title_vi_internal": "Điệp thông tri hoạt động cộng đồng",
+      "category": "thong_tri_cong_dong",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "眾事公開，分工有序；以實際助人為先。",
+      "purpose": "Thông tri hoạt động thiện nguyện, phân công và nguyên tắc bảo vệ người thụ hưởng.",
+      "fields": [
+        "issuer",
+        "community",
+        "activity",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "issuer",
+          "han_label": "發牒人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Đơn vị/người phát Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "community",
+          "han_label": "社群名稱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Cộng đồng Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "activity",
+          "han_label": "活動內容",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Hoạt động Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "活動處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "發牒人【發牒人】今向【社群名稱】通牒：於【年月日】在【活動處所】辦理【活動內容】。本次活動以安全、尊重、自願及實際需要為準。分工須明確，未經同意不得公開受助者姓名、住址或病情；物資須登記，款項須核對，剩餘物資另行記錄。遇有醫療、法律或急難事項，應轉介合格專業人員，不以善意代替專業處置。活動結束後，依實際情況作成紀錄。特此通告。",
+      "meaning_translation_vi": "Điệp thông tri cộng đồng quy định rõ phân công, bảo vệ dữ liệu người được giúp, ghi nhận vật phẩm và chuyển tuyến chuyên môn khi cần.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-TRANG-NEW-001",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "trang",
+      "title_original": "陳事狀",
+      "title_vi_internal": "Trạng trình bạch sự việc",
+      "category": "trinh_bach_su_viec",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "陳述須據實；未知者明言未知；請求須可核查。",
+      "purpose": "Trạng trình bạch sự việc theo dữ kiện, tách điều đã biết khỏi điều chưa rõ.",
+      "fields": [
+        "drafter",
+        "matter",
+        "facts",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "具狀人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người làm trạng Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "matter",
+          "han_label": "事由",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Sự việc Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "facts",
+          "han_label": "事實經過",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Diễn biến có thể xác minh Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "陳狀處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi lập Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "具狀人【具狀人】，因【事由】，於【年月日】在【陳狀處所】謹具此狀。所陳事實【事實經過】，各節依親見、親聞及可查之記錄分別敘明；傳聞不作定論，推測不作事實，未能確認之處明記待核。若涉他人權益，先保留其陳述與申辯之餘地，不以片面文字定其是非。所請核查之事項，應列明時間、地點、相關文件及可聯絡之人。願以平實之言求明事理，以合法、和平之途處理爭議。謹狀。",
+      "meaning_translation_vi": "Trạng trình bạch sự việc theo lối dữ kiện, không kết luận thay cơ quan có thẩm quyền, không biến lời đồn hoặc suy đoán thành sự thật.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.1",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21",
+          "action": "Add the mapped facts field placeholder; align body with field map"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-TRANG-NEW-002",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "trang",
+      "title_original": "省過改行狀",
+      "title_vi_internal": "Trạng tự tỉnh và sửa lỗi",
+      "category": "tu_tinh_sua_loi",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "悔過不在空言；改過必見於後續行為。",
+      "purpose": "Văn bản tự nhìn nhận lỗi và cam kết biện pháp sửa đổi cụ thể.",
+      "fields": [
+        "drafter",
+        "fault",
+        "corrective_action",
+        "date"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "具狀人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người tự trình Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "fault",
+          "han_label": "所省之過",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Điều tự nhận thấy cần sửa Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "corrective_action",
+          "han_label": "改正之行",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Biện pháp sửa đổi Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "具狀人【具狀人】，於【年月日】自省前行，謹具此狀。凡所失當，應分清已知之過、尚待查明之事，不以自責代替承擔，亦不以言辭求取寬免。今將所省之過【所省之過】列明，並立改正之行【改正之行】。所立之約，當有期限、有方法、有可查之結果；若涉及他人受損，應先停止傷害，誠實說明，依法補救。願以日常行為證明改變，不以一紙文字自稱已悔。謹狀。",
+      "meaning_translation_vi": "Trạng tự tỉnh không thay thế trách nhiệm; phải nêu hành vi sửa đổi, thời hạn, kết quả có thể kiểm tra và biện pháp khắc phục nếu gây thiệt hại.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-TRANG-NEW-003",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "trang",
+      "title_original": "善行功德記狀",
+      "title_vi_internal": "Trạng ghi nhận việc thiện",
+      "category": "ghi_nhan_viec_thien",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "記功不誇功；記錄為求透明與續行。",
+      "purpose": "Ghi nhận việc thiện đã thực hiện với chứng từ và đối tượng thụ hưởng được bảo vệ.",
+      "fields": [
+        "drafter",
+        "good_deed",
+        "beneficiary",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "具狀人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người ghi trạng Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "good_deed",
+          "han_label": "善行事由",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Việc thiện Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "beneficiary",
+          "han_label": "受益對象",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Đối tượng thụ hưởng Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "行事處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "具狀人【具狀人】，為記錄【善行事由】，於【年月日】在【行事處所】謹具此狀。所記之事，以實際完成者為準；尚未完成者另列計畫，不混為既成。受益對象【受益對象】之個人資料，未經同意不予公開；財物、物資及工時，依可核記錄列明。此狀不以善行換取名利，不誇大受益人數，不隱去未竟之處。願所記之事成為日後改進與持續助人之據。謹狀。",
+      "meaning_translation_vi": "Trạng ghi nhận thiện sự đặt trọng tâm vào số liệu thật, bảo vệ dữ liệu người nhận và không phóng đại kết quả.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-BIEU-NEW-001",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "bieu",
+      "title_original": "謝恩表",
+      "title_vi_internal": "Biểu tạ ân",
+      "category": "ta_an",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "受恩當記其實；報恩當見於正行。",
+      "purpose": "Biểu tạ ân với người hoặc cộng đồng đã giúp đỡ, không thần thánh hóa người nhận ơn.",
+      "fields": [
+        "drafter",
+        "gratitude_subject",
+        "gratitude_reason",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "具表人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người làm biểu Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "gratitude_subject",
+          "han_label": "受恩對象",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người/cộng đồng được tri ân Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "gratitude_reason",
+          "han_label": "受恩事由",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Lý do tri ân Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "具表處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi lập Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "具表人【具表人】，於【年月日】在【具表處所】，念及受恩對象【受恩對象】之助，謹具此表。受恩之事【受恩事由】，凡可記者據實記之，未詳者不妄增。感謝不止於言，當以守信、勤勉、照顧親友、扶助有需之人為報。若受恩者不願公開姓名，應尊重其意；若所受之助涉及財物，應依約清楚處理。謹申謝意，並以善行自勉。",
+      "meaning_translation_vi": "Biểu tạ ân ghi nhận đúng sự giúp đỡ, tôn trọng quyền riêng tư và chuyển lòng biết ơn thành hành động.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-BIEU-NEW-002",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "bieu",
+      "title_original": "立願修身表",
+      "title_vi_internal": "Biểu phát nguyện tu thân",
+      "category": "phat_nguyen",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "立願貴在可行；修身貴在日積。",
+      "purpose": "Biểu phát nguyện tu thân với cam kết đo được, không hứa kết quả siêu hình.",
+      "fields": [
+        "drafter",
+        "commitment",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "具表人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người phát nguyện Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "commitment",
+          "han_label": "所立之願",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Điều nguyện thực hành Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "立願處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi phát nguyện Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "具表人【具表人】，於【年月日】在【立願處所】，自省身心，謹具此表。所立之願【所立之願】，應合乎能力、倫理與現實，不以一時感動立不可行之約。凡所願者，分為每日可行之事、每月檢視之事及遇困難時求助之法。若有失守，當如實記錄，重新調整，不以自欺掩過。願以明理為先，以慈心待人，以正業立身，以持續實踐為證。謹表。",
+      "meaning_translation_vi": "Biểu phát nguyện yêu cầu cam kết khả thi, có cách tự kiểm tra và điều chỉnh, không hứa thành tựu siêu hình.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-BIEU-NEW-003",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "bieu",
+      "title_original": "勤學進德表",
+      "title_vi_internal": "Biểu cầu học và tiến đức",
+      "category": "cau_hoc",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "學以明理，行以驗知；不以求學名義求取捷徑。",
+      "purpose": "Biểu trình bày mục tiêu học tập và kế hoạch rèn luyện.",
+      "fields": [
+        "drafter",
+        "learning_goal",
+        "study_place",
+        "date",
+        "practice_commitment"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "具表人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người học Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "learning_goal",
+          "han_label": "學業所願",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Mục tiêu học tập Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "study_place",
+          "han_label": "求學處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi học Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "practice_commitment",
+          "han_label": "修學之志",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Kế hoạch thực hành Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "具表人【具表人】，為求學明理、修身進德，於【年月日】在【求學處所】謹具此表。所願學業【學業所願】，當依正當途徑、實際能力與課程要求逐步完成。修學之志【修學之志】，須列明讀習時間、練習方法、請益對象及檢視進度。遇有不懂之處，當求教合格師長，不抄襲、不偽造、不以術語掩飾未學。願學以致用，知行相照，謹表。",
+      "meaning_translation_vi": "Biểu cầu học nêu mục tiêu, thời gian, phương pháp, người hướng dẫn và cam kết không gian lận.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-CAO-NEW-001",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "cao",
+      "title_original": "開業立信告文",
+      "title_vi_internal": "Cáo khai nghiệp, lập tín",
+      "category": "khai_nghiep",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "立業以信，經營以正；告文不作營業成果保證。",
+      "purpose": "Văn cáo thông báo việc khai nghiệp theo hướng đạo đức kinh doanh.",
+      "fields": [
+        "drafter",
+        "enterprise_name",
+        "business_place",
+        "date",
+        "purpose"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立文人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người lập cáo Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "enterprise_name",
+          "han_label": "事業名稱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên cơ sở Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "business_place",
+          "han_label": "營業處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm kinh doanh Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "purpose",
+          "han_label": "立業宗旨",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Mục đích hoạt động Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "立文人【立文人】，今為【事業名稱】於【營業處所】開始營業之事，於【年月日】謹具告文。立業之初，先明其宗旨【立業宗旨】，以誠信待客，以合法為界，以品質為本，以公平為則。凡價格、服務範圍、風險與限制，應事先說明；不得虛稱療效、保證財利或誤導消費者。遇有爭議，應依約處理，勇於改正。此告文只記立業之願，不保證營運結果。謹告。",
+      "meaning_translation_vi": "Văn cáo khai nghiệp là lời công bố nguyên tắc kinh doanh minh bạch, không bảo đảm doanh thu hay vận may.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-CAO-NEW-002",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "cao",
+      "title_original": "入宅安居告文",
+      "title_vi_internal": "Cáo nhập trạch, an cư",
+      "category": "nhap_trach",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "遷居以安居為本；新居之安在於和睦與責任。",
+      "purpose": "Văn cáo ghi nhận việc chuyển nơi ở, không suy diễn ngày giờ cát hung.",
+      "fields": [
+        "drafter",
+        "household",
+        "old_residence",
+        "new_residence",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立文人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người lập cáo Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "household",
+          "han_label": "家戶",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Hộ gia đình Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "old_residence",
+          "han_label": "舊居",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi ở cũ Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "new_residence",
+          "han_label": "新居",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi ở mới Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "告文處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi lập Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "立文人【立文人】，代表家戶【家戶】，由【舊居】遷居【新居】，於【年月日】在【告文處所】謹具此告。遷居之事，重在安頓生活、確認居住安全、尊重鄰里及妥善安排家中長幼。新居之中，願家人互敬互助，財物收納有序，水火電氣安全，凡事依法而行。此文只記遷居與安居之願，不宣稱改變命運或保證免除災厄。謹告。",
+      "meaning_translation_vi": "Văn cáo nhập trạch nhấn mạnh an toàn nhà ở, hòa thuận gia đình và tôn trọng hàng xóm; không hứa đổi vận.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-CAO-NEW-003",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "cao",
+      "title_original": "掃墓追遠告文",
+      "title_vi_internal": "Cáo tảo mộ, truy viễn",
+      "category": "tao_mo",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "追遠在誠，祭念在敬；不增未經證實之先人事蹟。",
+      "purpose": "Văn cáo ghi nhận việc thăm mộ và tưởng niệm, không thay thế khoa nghi cổ.",
+      "fields": [
+        "drafter",
+        "ancestor_name",
+        "grave_location",
+        "date",
+        "purpose"
+      ],
+      "field_map": [
+        {
+          "key": "drafter",
+          "han_label": "立文人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người lập cáo Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "ancestor_name",
+          "han_label": "先人名諱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên người quá cố Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "grave_location",
+          "han_label": "墓所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi mộ Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "purpose",
+          "han_label": "追念之意",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Lý do tưởng niệm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "立文人【立文人】等，於【年月日】至【墓所】，追念先人【先人名諱】，謹具此告。所記先人事蹟，以家中確知者為限；未詳之處不妄增，不以傳聞作定論。今日掃墓，當先顧及同行長幼之安全，整理墓地而不破壞環境，並尊重他人墓域。追念之意【追念之意】，願化為孝親、敦族、守信及行善之實踐。謹告。",
+      "meaning_translation_vi": "Văn cáo tảo mộ chú trọng tưởng niệm có căn cứ, an toàn và bảo vệ môi trường.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-TRAT-NEW-001",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "trat",
+      "title_original": "備禮分工札",
+      "title_vi_internal": "Trát phân công chuẩn bị",
+      "category": "phan_cong_chuan_bi",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "分工明確，責任可查；安全先於形式。",
+      "purpose": "Trát nội bộ phân công người chuẩn bị và kiểm soát an toàn.",
+      "fields": [
+        "issuer",
+        "assigned_person",
+        "task",
+        "deadline",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "issuer",
+          "han_label": "發札人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người phát trát Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "assigned_person",
+          "han_label": "承辦人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người phụ trách Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "task",
+          "han_label": "所辦事項",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Nhiệm vụ Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "deadline",
+          "han_label": "完成期限",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Hạn hoàn thành Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "辦理處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "發札人【發札人】，今將【所辦事項】交由承辦人【承辦人】辦理，於【完成期限】前在【辦理處所】完成。承辦人應先確認人員、物資、場地、消防、用電、通行及長幼照護等事項；涉及專業者，交由具資格之人處理。未經核准不得擅改程序，不得以形式要求參與者捐款或承擔風險。完成後回報實況與未竟事項，以便覆核。此札為內部工作指示，不是宗教科儀文本。",
+      "meaning_translation_vi": "Trát phân công là văn bản quản trị nội bộ, ưu tiên an toàn và trách nhiệm; không phải nghi văn tôn giáo.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-TRAT-NEW-002",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "trat",
+      "title_original": "儀節安全檢核札",
+      "title_vi_internal": "Trát kiểm tra trình tự và an toàn",
+      "category": "kiem_tra_an_toan",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "儀節須有據，安全須先行；未核實不得執行。",
+      "purpose": "Danh sách kiểm tra trước sự kiện; không xác nhận một khoa nghi truyền thống.",
+      "fields": [
+        "inspector",
+        "event",
+        "check_items",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "inspector",
+          "han_label": "檢核人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người kiểm tra Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "event",
+          "han_label": "活動名稱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên hoạt động Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "check_items",
+          "han_label": "檢核事項",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Các hạng mục cần kiểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "檢核處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Địa điểm Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "檢核人【檢核人】，為【活動名稱】於【年月日】在【檢核處所】辦理前，謹具此札。檢核事項【檢核事項】，逐項確認場地安全、通道暢通、火燭與電器管理、供品衛生、財物保管、個人資料保護及緊急聯絡。凡未確認者，明記未完成，不得以口頭保證代替檢查；凡涉及宗派儀節者，須由該傳統之合格人員另行確認。本札只作安全管理紀錄，不構成任何科儀之認證。",
+      "meaning_translation_vi": "Trát kiểm tra giúp xác nhận an toàn và hồ sơ tổ chức; phần nghi lễ truyền thống phải do người đúng truyền thống xác nhận riêng.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    },
+    {
+      "record_id": "MT-TRAT-NEW-003",
+      "record_type": "minh_triet_new_han_composition",
+      "document_family": "trat",
+      "title_original": "禮畢實況記札",
+      "title_vi_internal": "Trát ghi nhận hoàn tất sự việc",
+      "category": "ghi_nhan_hoan_tat",
+      "tradition_scope": "Minh Triết tân biên hiện đại, phi tông phái; không phải nghi văn cổ hay nghi thức của một pháp phái cụ thể",
+      "thesis": "記錄所成亦記未成；如實保存，供改進之用。",
+      "purpose": "Trát ghi nhận kết quả thực tế sau một buổi lễ hoặc hoạt động.",
+      "fields": [
+        "recorder",
+        "event",
+        "result",
+        "date",
+        "place"
+      ],
+      "field_map": [
+        {
+          "key": "recorder",
+          "han_label": "記錄人",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Người ghi nhận Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "event",
+          "han_label": "活動名稱",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Tên hoạt động Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "result",
+          "han_label": "完成實況",
+          "input_type": "textarea",
+          "required": true,
+          "max_length": 1200,
+          "internal_help_vi": "Kết quả thực tế Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "date",
+          "han_label": "年月日",
+          "input_type": "date",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Ngày Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        },
+        {
+          "key": "place",
+          "han_label": "記錄處所",
+          "input_type": "text",
+          "required": true,
+          "max_length": 300,
+          "internal_help_vi": "Nơi ghi Nhập bằng chữ Hán/Hán Nôm; ngày dùng dương lịch và được định dạng rõ, không tự đổi sang âm lịch."
+        }
+      ],
+      "placeholder_policy": "Mỗi placeholder Hán tự phải có field_map tương ứng; chỉ thay bằng dữ liệu Hán/Hán Nôm đã được người lập xác nhận; không tự thêm hoặc bỏ trường khi render.",
+      "draft_han_text": "記錄人【記錄人】，為【活動名稱】於【年月日】在【記錄處所】辦理之實況，謹具此札。完成實況【完成實況】，應分別記載已完成、未完成、臨時變更及待處理事項；不得刪去不利紀錄，不得誇大參與人數或成果。涉及個人資料者，依必要範圍保存並限制閱覽。此札供內部檢討、責任交接與日後改進，不作功德大小之評斷。謹記。",
+      "meaning_translation_vi": "Trát ghi nhận sau hoạt động phân biệt việc đã xong, chưa xong và thay đổi; không phóng đại thành tích, bảo vệ dữ liệu cá nhân.",
+      "witness_ids": [],
+      "rights_status": "project_original_pending_rights_review",
+      "review_status": "ai_authored_pending_language_and_ritual_review",
+      "version": "1.0.0",
+      "change_log": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "action": "AI first composition; not approved for ritual, legal, administrative or print use"
+        }
+      ],
+      "reviewers": {
+        "language_reviewer": null,
+        "ritual_reviewer": null,
+        "founder_approval": false
+      },
+      "han_viet_reading_status": "awaiting_han_nom_specialist",
+      "text_layers": {
+        "diplomatic_transcription": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "normalized_reading_text": {
+          "status": "draft_han_text",
+          "value": "draft_han_text"
+        },
+        "han_viet_reading": {
+          "status": "awaiting_han_nom_specialist",
+          "value": null
+        },
+        "mandarin_pinyin": {
+          "status": "not_requested",
+          "value": null
+        },
+        "nom_reading": {
+          "status": "not_applicable_pure_han_composition",
+          "value": null
+        },
+        "meaning_translation": {
+          "status": "ai_first_translation_pending_review",
+          "value": "meaning_translation_vi"
+        },
+        "commentary": {
+          "status": "not_started",
+          "value": null
+        },
+        "variant_apparatus": {
+          "status": "not_applicable_original_composition",
+          "value": null
+        },
+        "approved_han_print_text": {
+          "status": "blocked_pending_specialist_and_founder_review",
+          "value": null
+        }
+      },
+      "printable": false,
+      "public_allowed": false
+    }
+  ],
+  "rights_status": "project_original_pending_rights_and_editorial_review",
+  "global_review_status": "AI_first_composition_pending_Han_text_and_ritual_specialist_review",
+  "han_viet_reading_status": "awaiting_han_nom_specialist_for_all_records",
+  "public_allowed": false,
+  "notes": "Các văn bản là sáng tác mới bằng Hán văn của dự án, không phải bản cổ, không phải nghi quỹ được truyền thừa, không được dùng hành lễ trước khi được chuyên gia ngôn ngữ và nghi lễ phù hợp thẩm định.",
+  "render_contract": {
+    "input_language": "Vietnamese UI labels allowed; sớ body remains Han characters only",
+    "substitution": "Only replace declared Han placeholders with validated field values; render values in the approved Han/Han-Nom script for print",
+    "unresolved_placeholder": "block_print",
+    "internal_translation": "display_only_not_printable",
+    "review": "require_Han_text_reviewer_and_ritual_reviewer_and_founder_approval"
+  },
+  "schema_id": "MT-HAN-NOM-SO-KHOA-NGHI-EDITORIAL-1",
+  "document_families": {
+    "so": "Sớ — văn trình bày nguyện sự; Minh Triết tân biên, không phải cổ bản.",
+    "diep": "Điệp — văn thông tri, mời tham dự, ghi nhận; bản soạn mới, không thay văn thư cổ.",
+    "trang": "Trạng — văn trình bạch sự việc, tự tỉnh hoặc ghi nhận; không thay văn bản pháp lý.",
+    "bieu": "Biểu — văn tạ ân, phát nguyện, trình bày mục tiêu; không tuyên bố nghi thức cổ.",
+    "cao": "Cáo — văn thông báo/trình bạch việc; không gắn với khoa nghi truyền thống.",
+    "trat": "Trát — văn bản điều phối/kiểm tra/ghi nhận nội bộ; không phải nghi văn hành lễ."
+  },
+  "summary": {
+    "record_count": 24,
+    "by_family": {
+      "so": 8,
+      "diep": 4,
+      "trang": 3,
+      "bieu": 3,
+      "cao": 3,
+      "trat": 3
+    },
+    "public_allowed": 0,
+    "printable": 0,
+    "expert_reviewed": 0
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "HNOM-THUY-LUC-VHT19-TITLE-PAGE-001",
+  "work_id": "RIT-THUY-LUC-001",
+  "witness_id": "WIT-THUY-LUC-VHT19",
+  "digital_witness_id": "TNVNPF-031-01",
+  "catalogue_id": "TN.032",
+  "title_han": "水陸諸科",
+  "title_han_viet": "Thủy Lục chư khoa",
+  "document_type": "title_page_only",
+  "page_number": 1,
+  "source_image": "https://lib.nomfoundation.org/site_media/nom/tnvnpf/tnvnpf-031-01/large/tnvnpf-031-01-001.jpg",
+  "source_record": "https://lib.nomfoundation.org/collection/2/volume/1328/",
+  "diplomatic_transcription": [
+    {
+      "zone": "top_horizontal",
+      "text": "陰陽均利",
+      "reading_han_viet": "Âm dương quân lợi",
+      "translation": "Âm dương đều được lợi",
+      "confidence": "medium",
+      "note": "Đọc theo chiều phải sang trái; ký hiệu hoa văn ngăn cách giữa các chữ không chép thành văn tự."
+    },
+    {
+      "zone": "main_title_vertical",
+      "text": "水陸諸科",
+      "reading_han_viet": "Thủy Lục chư khoa",
+      "translation": "Các khoa nghi Thủy Lục",
+      "confidence": "high"
+    },
+    {
+      "zone": "right_inner_vertical",
+      "text": "迎師\n接靈\n轉輪",
+      "reading_han_viet": "Nghênh sư / Tiếp linh / Chuyển luân",
+      "translation": "Các nhan đề khoa: Nghênh Sư, Tiếp Linh, Chuyển Luân",
+      "confidence": "high"
+    },
+    {
+      "zone": "left_inner_vertical",
+      "text": "汲水\n淨廚\n解穢",
+      "reading_han_viet": "Cấp thủy / Tịnh trù / Giải uế",
+      "translation": "Các nhan đề khoa: Cấp Thủy, Tịnh Trù, Giải Uế",
+      "confidence": "high"
+    },
+    {
+      "zone": "right_outer_vertical",
+      "text": "皇朝成泰六年甲午仲冬上浣朔旦",
+      "reading_han_viet": "Hoàng triều Thành Thái lục niên Giáp Ngọ trọng đông thượng hoán sóc đán",
+      "translation": "Triều Thành Thái năm thứ sáu, năm Giáp Ngọ, giữa mùa đông, ngày sóc thuộc thượng tuần",
+      "confidence": "high",
+      "note": "Chưa quy đổi sang ngày dương lịch."
+    },
+    {
+      "zone": "left_outer_vertical",
+      "text": "北寧慈山武江扶朗永福合派重刊",
+      "reading_han_viet": "Bắc Ninh Từ Sơn Vũ Giang Phù Lãng Vĩnh Phúc hợp phái trùng san",
+      "translation": "Bắc Ninh, Từ Sơn, Vũ Giang, Phù Lãng, Vĩnh Phúc hợp phái trùng san",
+      "confidence": "medium",
+      "note": "Giữ nguyên tên địa danh và cách ghi trên bản; chưa chuẩn hóa địa danh lịch sử."
+    },
+    {
+      "zone": "bottom_horizontal",
+      "text": "板留依寺",
+      "reading_han_viet": "Bản lưu Y tự",
+      "translation": "Bản khắc lưu tại Y tự (tên chùa cần đối chiếu)",
+      "confidence": "medium",
+      "note": "Thứ tự chữ được đọc theo lối phải sang trái; chưa xác định chắc chữ 依 trong tên chùa."
+    }
+  ],
+  "normalized_text": "陰陽均利\n水陸諸科\n迎師 接靈 轉輪\n汲水 淨廚 解穢\n皇朝成泰六年甲午仲冬上浣朔旦\n北寧慈山武江扶朗永福合派重刊\n板留依寺",
+  "editorial_commentary": [
+    "Đây là phiên chép sơ bộ duy nhất của trang tên/nhan đề, không phải toàn văn bất kỳ khoa nào.",
+    "Sáu nhan đề ở hai cột bên trong là nội dung hiển thị trên trang tên; không suy ra thứ tự toàn bộ khoa nghi.",
+    "Không dùng trang tên để kết luận toàn bộ cấu trúc Thủy Lục, số khoa hoặc trình tự hành lễ.",
+    "Đối chiếu thư mục cho thấy Viện Nghiên cứu Hán Nôm ghi VHt.19 là 150 trang, trong khi Nom Foundation ghi bản số hóa TNVNPF-031-01/TN.032 là 152 trang. Giữ cả hai số liệu cho đến khi đối chiếu toàn bộ bản.",
+    "Nom Foundation ghi creator là 竹林慧燈和尚眞源妙譔; chỉ áp dụng ghi nhận này cho hồ sơ bản số hóa cụ thể, không tự động gán cho các bản Thủy Lục khác."
+  ],
+  "rights": {
+    "image": "review_required",
+    "text": "review_required",
+    "transcription": "internal_research_only_pending_review",
+    "translation": "internal_research_only_pending_review",
+    "commercial_publication": "not_cleared"
+  },
+  "review": {
+    "status": "preliminary_ai_transcription_unreviewed",
+    "han_nom_reviewer": null,
+    "ritual_reviewer": null,
+    "founder_approval": false,
+    "confidence_policy": "Không tự sửa chữ nghi vấn; reviewer phải so ảnh ở độ phân giải cao và ghi apparatus."
+  },
+  "publication": {
+    "public_app_allowed": false,
+    "reason": "Bản chứng và quyền tái sử dụng chưa được xác nhận; đây là dữ liệu nghiên cứu nội bộ."
+  }
+}

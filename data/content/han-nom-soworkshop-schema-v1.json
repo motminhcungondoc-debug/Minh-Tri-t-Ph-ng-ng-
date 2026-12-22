@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "schema_id": "MT-HAN-NOM-SO-KHOA-NGHI-EDITORIAL-1",
+  "status": "internal_workflow_specification",
+  "policy": {
+    "quoc_ngu_sow_text": "forbidden",
+    "public_source_metadata": "forbidden",
+    "fabricated_witnesses": "forbidden",
+    "unverified_ritual_claims": "forbidden",
+    "historical_text_completion_by_guess": "forbidden",
+    "merge_or_deploy_without_founder_approval": "forbidden"
+  },
+  "record_types": [
+    "minh_triet_new_han_composition",
+    "historical_han_nom_witness",
+    "critical_edition",
+    "traditional_ritual_witness"
+  ],
+  "text_layers": [
+    "facsimile_reference_internal",
+    "diplomatic_transcription",
+    "normalized_reading_text",
+    "han_viet_reading",
+    "mandarin_pinyin",
+    "nom_reading",
+    "literal_translation",
+    "meaning_translation",
+    "commentary",
+    "variant_apparatus",
+    "approved_han_print_text"
+  ],
+  "required_record_fields": [
+    "record_id",
+    "record_type",
+    "title_original",
+    "tradition_scope",
+    "witness_ids",
+    "rights_status",
+    "review_status",
+    "version",
+    "change_log"
+  ],
+  "required_witness_fields": [
+    "witness_id",
+    "edition_or_manuscript",
+    "repository",
+    "shelfmark",
+    "date_assertion",
+    "page_or_folio_map",
+    "image_rights",
+    "text_rights"
+  ],
+  "editorial_stages": [
+    "catalogued",
+    "witness_identified",
+    "rights_reviewed",
+    "diplomatic_transcription",
+    "critical_editing",
+    "reading_reviewed",
+    "translation_reviewed",
+    "ritual_reviewed",
+    "founder_approved",
+    "publication_eligible"
+  ],
+  "print_gate": {
+    "accept_only": "approved_han_print_text",
+    "must_contain_han_or_nom_ideographs": true,
+    "reject_latin_or_quoc_ngu_letters": true,
+    "reject_translation_and_commentary_layers": true,
+    "require_language_reviewer": true,
+    "require_ritual_reviewer_when_applicable": true,
+    "require_rights_clearance": true,
+    "require_founder_approval": true
+  },
+  "ai_permissions": {
+    "may": [
+      "draft_ocr_for_human_correction",
+      "segment_pages_and_columns",
+      "suggest_character_variants_with_confidence",
+      "compare_two_transcriptions",
+      "flag_missing_or_inconsistent_metadata",
+      "prepare_editorial_change_reports"
+    ],
+    "must_not": [
+      "invent_missing_characters",
+      "invent_authors_or_dates",
+      "claim_lineage_without_evidence",
+      "merge_distinct_ritual_versions",
+      "turn_titles_into_full_text",
+      "approve_ritual_text",
+      "publish_or_print_unreviewed_text"
+    ]
+  },
+  "ui_requirements": {
+    "preserve_approved_visual_system": true,
+    "workflow": [
+      "select_record",
+      "select_witness",
+      "view_page_map",
+      "transcribe",
+      "compare_variants",
+      "review_readings",
+      "review_translation",
+      "run_quality_checks",
+      "request_expert_review",
+      "founder_approval"
+    ],
+    "mobile_first_reader": true,
+    "separate_text_layers": true,
+    "show_confidence_and_review_status": true,
+    "no_public_source_register_or_urls": true
+  }
+}

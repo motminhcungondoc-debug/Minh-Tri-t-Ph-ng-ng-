@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0.0",
+  "matrix_id": "MT-BUDDHIST-RITUAL-COMPARISON-MATRIX-2026-12-21",
+  "status": "internal_research_only",
+  "policy": {
+    "do_not_invent_khoa_nghi": true,
+    "do_not_merge_traditions": true,
+    "do_not_publish_unreviewed": true
+  },
+  "summary": {
+    "collections": 17,
+    "verified_full_texts": 0,
+    "reviewed_sequences": 0,
+    "publication_eligible": 0
+  },
+  "collections": [
+    {
+      "record_id": "RIT-THUY-LUC-001",
+      "title": "Thủy Lục Chư Khoa",
+      "han_title": "水陸諸科",
+      "tradition": "Phật giáo nghi lễ; cần ghi rõ truyền bản và hệ phái",
+      "source_status": "VERIFIED_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-THIEN-MON-001",
+      "title": "Thiền Môn Nhật Tụng",
+      "han_title": null,
+      "tradition": "Phật giáo Việt Nam",
+      "source_status": "UNVERIFIED_LEAD",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-MONG-SON-001",
+      "title": "Mông Sơn",
+      "han_title": null,
+      "tradition": "Nghi lễ Phật giáo; nhiều truyền thống và biến thể",
+      "source_status": "SECONDARY_REFERENCE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-DU-GIA-001",
+      "title": "Du Già",
+      "han_title": null,
+      "tradition": "Nghi lễ Phật giáo Mật giáo/ứng phó tùy văn bản",
+      "source_status": "UNVERIFIED_LEAD",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-CAO-LINH-TPTHN-001",
+      "title": "Trung Phong Tam Thời Hệ Niệm – tư liệu Chùa Cao Linh",
+      "han_title": "中峰三時繫念",
+      "tradition": "Phật giáo Tịnh Độ; hồ sơ thực hành/tư liệu Chùa Cao Linh, cần đối chiếu bản nghi dùng tại chùa",
+      "source_status": "PRIMARY_VIDEO_REFERENCE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-TPTHN-001",
+      "title": "Trung Phong Tam Thời Hệ Niệm Pháp Sự",
+      "han_title": "中峰三時繫念法事",
+      "tradition": "Phật giáo Tịnh Độ; pháp sự hệ niệm ba thời",
+      "source_status": "SECONDARY_REFERENCE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-CUNG-NGO-BAC-001",
+      "title": "Khoa cúng Phật – Cúng Ngọ miền Bắc",
+      "han_title": null,
+      "tradition": "Phật giáo Việt Nam miền Bắc; nghi thức tự viện và Ban Nghi lễ",
+      "source_status": "SECONDARY_PRACTICE_REFERENCE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-UY-NGHI-TIEN-MON-001",
+      "title": "Uy nghi Thiền môn – bản dịch/biên dịch do thầy Tiến ở Hà Đông",
+      "han_title": null,
+      "tradition": "Phật giáo Thiền môn; đầu mối theo chỉ dẫn chủ dự án",
+      "source_status": "OWNER_LEAD_NEEDS_IDENTIFICATION",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-DAN-MONG-SON-001",
+      "title": "Đàn Mông Sơn",
+      "han_title": "蒙山壇 / 蒙山施食 (tên gọi cần đối chiếu theo bản)",
+      "tradition": "Phật giáo Bắc truyền; đàn pháp Mông Sơn, biến thể theo truyền thống và bản nghi",
+      "source_status": "RESEARCH_COLLECTION",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-CAO-LINH-KHOA-CUNG-052",
+      "title": "Khoa Cúng Phương Tiện – Nhân Gian Phật Giáo (Tổ in kinh Vĩnh Hoằng, Chùa Cao Linh)",
+      "han_title": null,
+      "tradition": "Phật giáo Việt Nam; sưu tầm/biên soạn theo mô tả của ứng dụng, cần định danh từng ấn bản",
+      "source_status": "PUBLISHED_COLLECTION_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-THUY-LUC-TOAN-TAP-1887",
+      "title": "Thủy Lục Toàn Tập",
+      "han_title": "水陸全集",
+      "tradition": "Phật giáo nghi lễ; bản Hồng Phúc Tự tàng bản",
+      "source_status": "VERIFIED_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-CUNG-TO-001",
+      "title": "Khoa Cúng Tổ",
+      "han_title": null,
+      "tradition": "Văn bản nghi lễ Phật giáo tại một số chùa miền Bắc; cúng Tổ sư",
+      "source_status": "SECONDARY_SCHOLARLY_STUDY",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-PHASU-KHOANGHI-2002",
+      "title": "Pháp Sự Khoa Nghi",
+      "han_title": null,
+      "tradition": "Phật giáo; nghi lễ lễ tiết, tang chế và văn thư cầu siêu",
+      "source_status": "DIGITAL_TEXT_REFERENCE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-TAM-GIAO-SO-VAN-HOP-LUC-1935",
+      "title": "Tam giáo sớ văn hợp lục",
+      "han_title": "三教疏文合錄",
+      "tradition": "Nho giáo · Phật giáo · Đạo giáo",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-CAC-KHOA-CUNG-THONG-DUNG",
+      "title": "Các khoa cúng thông dụng",
+      "han_title": "各科供通用",
+      "tradition": "Khoa cúng dân gian và Phật giáo theo thủ bản",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-CHUC-THUC-142",
+      "title": "Chúc thực khoa",
+      "han_title": "祝食科",
+      "tradition": "Phật giáo",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    },
+    {
+      "record_id": "RIT-TONG-THAN-118",
+      "title": "Tống thần khoa",
+      "han_title": "送神科",
+      "tradition": "Phật giáo nghi lễ theo bản chứng",
+      "source_status": "DIGITIZED_CATALOGUE",
+      "witness_ids": [],
+      "source_register_id": "HM-RITUAL-EVIDENCE-2026-12-12",
+      "text_status": "not_transcribed",
+      "sequence_status": "not_verified",
+      "version_comparison_status": "not_started",
+      "ritual_reviewer": null,
+      "rights_status": "review_required",
+      "public_allowed": false,
+      "print_allowed": false,
+      "required_next_steps": [
+        "Xác định đúng bản nghi và truyền thống/đạo tràng sử dụng",
+        "Đối chiếu từng phần trình tự với bản chứng",
+        "Ghi dị bản và phạm vi áp dụng; không ghép các bản khác nhau",
+        "Có người thẩm định nghi lễ xác nhận trước khi biên tập bản dùng"
+      ]
+    }
+  ]
+}
