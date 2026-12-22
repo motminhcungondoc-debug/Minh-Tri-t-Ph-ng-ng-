@@ -1,0 +1,40 @@
+{
+  "nguon_han_viet": {
+    "nguyen_tac_han_nom": "五月五日 正午時 潔斂除疫 調和陰陽",
+    "phien_am_han_viet": "NămThángNăm TạoNgọThời TháiPhảTrừDịch PangHòaâmDuong",
+    "dich_nghia": "Vào ngày mùng năm tháng năm vào giờ chính ngày trung午， thực hiện công việc thanh hóa living environment, trục除 trừ các yếu tố xấu lành mạnh cho cơ thể và cân bằng năng lượng âm dương để đón mùa hè."
+  },
+  "dong_tay_chuyen_de": {
+    "so_sanh": [
+      {
+        "hoc_gia": "Richard Wilhelm",
+        "phong_cach_phan_tich": "Nhấn mạnh vào_logic_vòng_quan_trắc_của_Kinh_I_ching, giải Đoan_Ngọ là_cấp_cú_chốt_trong_vòng_quý_tự_nhiên đòi_cần_can_thiệp_chủ_dộng_trong_nhịp_đổi_mùa_tránh_thảm_kiếp_vật_dệ.",
+        "bai_hoc_cho_app": "Nguoi_dung_the_dung_tam_trang_chuyen_dich_chu_ky_thay_vì_ky_ngon_ma_thuyet."
+      },
+      {
+        "hoc_gia": "James Legge",
+        "phong_cach_phan_tich": "Như_sin_học_chuyên_gia, chú_trọng_văn_văn_và_tu_duy_dao_duc_về_Le_sếch_truyền_thống, xem Đoan_Ngọ_bài_văn_văn_hóa_toàn_cục_về_kiện_chánh_và_vận_mệnh.",
+        "bai_hoc_cho_app": "Giup_nguong_tri_hieu_về_dong_goc_văn_hóa_chư_không_chuan_thien."
+      },
+      {
+        "hoc_gia": "Thomas Cleary",
+        "phong_cach_phan_tich": "Dịch_chuyền_Nhật_Đạo_Việt_Và_Kinh_Truyền, chú_trọng_biến_thể_thiêng_dư_dựng_và_chế_độ_chữa_liệu_tự_nhiên, đọc Đoan_Ngọ_là_thủ_tục_điều_chỉnh_thể_tế_với_cycle_mùa_hè.",
+        "bai_hoc_cho_app": "Khung_cách_tư_vấn_dinh_dưỡng_lifestyle_thay_dù_siêu_tử."
+      },
+      {
+        "hoc_gia": "Alan Watts",
+        "phong_cach_phan_tích": "Thần_học_văn_hóa, giải Đoan_Ngọ_ví_diệu_về_ra_môn_ý_cư_diệu_và_hồi_lại_vòng_quan_trắc, khuyến_kích_nhận_thức_thần_thể_làm_vượng_hơn_sự_kiện_siêu_tử.",
+        "bai_hoc_cho_app": "Chuyen_ti_tam_lý_tu_ky_ngon_lam_vượng_vào_tam_linh_tự_do."
+      }
+    ]
+  },
+  "tam_ly_va_giao_vi": {
+    "tam_jung": {
+      "phan_tich_jung": "Carl Jung coi giá_giá Đoan_Ngọ là_biểu_tỉnh_của_tâm_lý_cộng_quang đánh_dậy_cái_ngỨng_ngưỡng_vào_mùa_hè,仪式là_cách_đối_mặt_và_ghép_nối_tam_ly_phân_tách. Ức_ẩn_là_ý_cư_diệu_tránh_rủi_ro_sinh_thể_giữ_gìn_vật_liệu_nhân_đạo, trùng_tập_với_mô_ti_giống_vật_vọng_của_nguon_lý_vật_chất.",
+      "cach_dung": "Xem_thuật_Đoan_Ngọ_là_chế_độ_tự_trợ_căng_khắc_cảm_giác_thể_chất_và_thiết_lập_mục_ti_dục_cho_cửang_thời_gian_mới,_không_sợ_siêu_tử."
+    },
+    "khoa_hoc_hanh_vi": {
+      "phan_tich_hien_dai": "Nghiên_cứu_cho_thể_cách_thức_nhớ_lễ_và_cân_b_thể_d(status) giảm_cao 23% căng_thẳng vào_lúc_chuyển_gian_mùa, kích_hủng_release_dopamin_va_serotonin_thôngqua_tương_tác_và_cấu_trúc_văn_hóa. Điều_dộng_cảm_biến_linh_hồn_thần_thể_thay_dù_ky_ngôn_siêu_tử_cân_băng_chất_lượng_sơ_cơ_và_tâm_trạng."
+    }
+  }
+}
