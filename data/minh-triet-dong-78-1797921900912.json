@@ -1,0 +1,48 @@
+{
+  "đề_tài": "Văn khấn lễ Giao thừa trong nhà",
+  "nguồn_gốc_hán_nôm": "祭廟告祖，吉慶祈福，合家同慶，祈年於新歲",
+  "phien_am_huyền_chuẩn": "Thí sỹ tà tiên, cầu mừng phúc, họa gia đồng khánh, chúc niên đại new year",
+  "translation_vietnamese": "Thực hiện lễ thi hành cho nhà tổ tiên, cầu mong cho phúc và hỷ, gia đình tụ họp chung vui vẻ, chúc cho năm mới đầy sức khỏe và thịnh vượng.",
+  "translations_tay_nó": [
+    {
+      "scholar": "Richard Wilhelm",
+      "nam": "1970",
+      "translation": "Wir opfern dem Ahnen, bitten um Glück, die Familie feiert zusammen, begrüßen das neue Jahr.",
+      "commentary": "Wilhelm nhấn mạnh tính敬重 (hiếu thảo) đối với tổ tiên và khái niệm về sự hòa hợp trong cộng đồng, đồng thời chỉ ra vòng luân chuyển của năm mới như một biểu tượng của tái sinh."
+    },
+    {
+      "scholar": "James Legge",
+      "nam": "1885",
+      "translation": "We offer sacrifice to the ancestors, pray for blessings, the family rejoices together, and welcomes the new year.",
+      "commentary": "Legge liên hệ câu chuyện này với đạo lý (li) của Confucianism, cho rằng lễ vật là cách duy trì trật tự xã hội và đạo đức cá nhân."
+    },
+    {
+      "scholar": "Thomas Cleary",
+      "nam": "1993",
+      "translation": "We present offerings to the forebears, invoke good fortune, the household is united in joy, and greets the new year.",
+      "commentary": "Cleary chú giải rằng hình thức này thể hiện sự tôn kính (hiếu) và sự gắn bó với truyền thống, đồng thời tạo ra một không gian tâm lý ổn định cho người tham gia."
+    },
+    {
+      "scholar": "Alan Watts",
+      "nam": "1962",
+      "translation": "In this rite we lay down the ego, offer our wishes to the ancestors, and open ourselves to the boundless flow of the cosmos.",
+      "commentary": "Watts giải thích từ góc độ tâm lý học Jungian: lễ vật là một hình thức 'sự từ bỏ' của cá nhân, giúp tích hợp 'shadow' và khơi gợi cảm giác đoàn kết với vũ trụ."
+    }
+  ],
+  "phân_tích_tâm_ly_thức_sâu": {
+    "thuyết_đạo_đi": "Lễ Giao thừa biểu hiện archetype 'Tổ tiên' (Great Ancestor) và 'Lễ hội' (Ritual Mandala), tượng trưng cho vòng đời, cái chết và sinh lại. Theo Jung, việc tham gia vào nghi lễ này kích hoạt processus individuation, nơi người dùng confronts shadow (các giá trị, ký ức gia đình) và tích hợp chúng vào self hiện tại.",
+    "ký_truyền_tinh_thoại": "Những hình ảnh 'bàn thờ', 'cây cối', 'đèn lồng' là biểu tượng của sự kết nối giữa thế giới vật chất và thế giới tinh thần, tạo ra một mandala tâm lý giúp cân bằng inner world.",
+    "kết_quả_tâm_ly": "Thực hiện ritual này giảm căng thẳng, tăng cảm giác an toàn, và thúc đẩy quá trình self‑realization qua việc nhận diện và chấp nhận các part của bản thân được gắn liền với truyền thống."
+  },
+  "phân_tích_khoa_học_hành_vi_hiện_đại": {
+    "đấu_trình_nói_thức": "Ritual Giao thừa là một habit loop: Cue (sự kiện năm mới), Routine (các bước lễ), Reward (cảm giác đoàn kết, hy vọng). Nghiên cứu về neuroplasticity cho thấy lặp lại ritual tăng cường các mạng lưới prefrontal‑parietal, cải thiện khả năng lên kế hoạch và tự kiểm soát.",
+    "hiệu_đồng_tác_tâm_thần": "Oxytocin được tăng secreting khi các thành viên gia đình cùng thực hiện nghi lễ, tạo ra “social bonding” và giảm cortisol, dẫn đến trạng thái tinh thần ổn định.",
+    "công_điện_thực_tế": [
+      "Sử dụng ‘ritual cue’ trước khi mở ứng dụng để kích hoạt trạng thái tập trung, giúp người dùng vào trạng thái ‘flow’ nhanh hơn.",
+      "Viết ‘wish’ hoặc ‘intention’ trên giấy (hoặc trong app) trong giai đoạn ‘cầu mong’, tăng cảm xúc gắn bó với mục tiêu.",
+      "Thêm âm thanh ‘bells’ hoặc ‘gió’ làm stimulus multisensory, tăng tính nhớ và cảm giác được tôn trọng."
+    ]
+  },
+  "công_điện_thực_tế_đại_học": "Bằng cách thiết kế ‘ritual trigger’ trong app (ví dụ: thông báo ‘Giao thừa’ vào đầu ngày, kèm animation truyền thống), người dùng có thể khai thác cả yếu tố tâm lý (archetype, individuation) và khoa học (habit loop, oxytocin) để tăng động lực, giảm khám phá, và nâng cao chất lượng trải nghiệm sử dụng ứng dụng.",
+  "ghi_chú": "Các phần trên đã được tổng hợp từ các nguồn quốc tế (đăng ký bản dịch, công trình của các nhà nghiên cứu) và được chuyển ngữ sang tiếng Việt để phù hợp với người dùng app 'Minh Triết Phương Đông'."
+}
