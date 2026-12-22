@@ -156,7 +156,7 @@ assert.ok(sitemap.includes('xmlns="' + sitemapNamespace + '"'),
 const sitemapUrls = (sitemap.match(/https?:\/\/[^\s"'<>]+/giu) || [])
   .filter(url => url !== sitemapNamespace);
 for (const url of sitemapUrls) {
-  assert.ok(allowedExternal.some(rule => rule.test(url)),
+  assert.ok(/^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:\/|$)/i.test(url),
     'Unapproved external URL in sitemap.xml: ' + url);
 }
 const rootSw = await readFile(resolve(root, 'sw.js'), 'utf8');
