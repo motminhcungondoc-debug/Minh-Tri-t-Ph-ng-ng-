@@ -82,6 +82,9 @@ try {
     const appResponse = await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
     assert.equal(appResponse.status(),200,'Original Minh Triết app must be published.');
     assert.match(await page.locator('#nav').innerText(),/27 lĩnh vực tri thức|Thư viện tri thức/u);
+    await page.goto(base+'/minh-triet-phuong-dong/khoa-nghi-so-sach.html',{waitUntil:'networkidle'});
+    await page.waitForURL('**/xuong-so/');
+    assert.match(await page.title(),/Xưởng Sớ Hán Nôm/u);
     const previewResponse = await page.goto(base+'/preview-site/',{waitUntil:'networkidle'});
     assert.equal(previewResponse.status(),200,'Hán-Nôm preview app must be published.');
     const allInOneResponse = await page.goto(base+'/tools/minh-triet-all-in-one-offline.html',{waitUntil:'networkidle'});
