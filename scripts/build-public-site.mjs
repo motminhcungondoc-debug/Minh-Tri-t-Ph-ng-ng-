@@ -74,6 +74,10 @@ await writeFile(publicToolPath, publicTool, 'utf8');
 
 // Preserve both original applications and the shared public runtime.
 await copyTree('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
+// Keep the legacy app route stable, but route public Sớ traffic to the Hán/Nôm-only workshop.
+// The original legacy source file remains untouched in the repository; only the public artifact is gated.
+await writeFile(resolve(out, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'),
+  '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Xưởng Sớ Hán Nôm | Minh Triết</title><p>Xưởng Sớ đã chuyển sang quy trình Hán/Nôm-only.</p><p><a href="/xuong-so/">Mở Xưởng Sớ Hán Nôm</a></p><script>location.replace("/xuong-so/")</script></html>\n', 'utf8');
 await copyTree('preview-site', 'preview-site');
 
 await copyTree('src', 'src');
