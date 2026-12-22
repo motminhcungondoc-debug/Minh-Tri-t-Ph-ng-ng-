@@ -1,0 +1,58 @@
+{
+  "Nguyên_tác_Han_Nôm": {
+    "Tên_đầy_độ": "Bố thí, Trì giới, Nhẫn nhục, Tinh tấn, Thiền định, Trí tuệ",
+    "Nghĩa_the_trích": "Bố thí (布施) – quýt tài, tặng hào; Trì giới (持戒) – ràng buộc đạo đức, giữ giới; Nhẫn nhục (忍辱) – ki chịu, chịu đựng; Tinh tấn (勤勞) – nỗ lực, cường lực; Thiền định (禪定) – định tâm, tĩnh lặng; Trí tuệ (般若) – trí tuệ, hiểu biết sâu sắc.",
+    "Phiên_âm_chuẩn": {
+      "Bố_thí": "bộ-tì",
+      "Trì_giới": "trì-giới",
+      "Nhẫn_nhục": "nhẫn-nhục",
+      "Tinh_tấn": "tinh-tấn",
+      "Thiền_định": "thiền-định",
+      "Trí_tuệ": "trí-tuệ"
+    },
+    "Chuẩn_tài_Nôm_Hán": [
+      "布施 (bộ-tì)",
+      "持戒 (trì-giới)",
+      "忍辱 (nhẫn-nhục)",
+      "勤勞 (tinh-tấn)",
+      "禪定 (thiền-định)",
+      "般若 (trí-tuệ)"
+    ]
+  },
+  "So_sánh_Bản_định_và_Chú_ghi_của_Học_giả_Phương_Tây": {
+    "Richard_Wilhelm": {
+      "Bản_định": "Bố thí – “generosity”; Trì giới – “observance of precepts”; Nhẫn nhục – “patience”; Tinh tấn – “effort”; Thiền định – “meditation”; Trí tuệ – “wisdom”.",
+      "Chú_ghi": "Wilhelm nhấn mạnh tính liên kết giữa các bậc khuyết và đạo đức Confucian, xem chúng là nền tảng for việc rèn luyện bản thân trong xã hội."
+    },
+    "James_Legge": {
+      "Bản_định": "Bố thí – “charity”; Trì giới – “observance of the precepts”; Nhẫn nhục – “endurance”; Tinh tấn – “diligence”; Thiền định – “meditation”; Trí tuệ – “wisdom”.",
+      "Chú_ghi": "Legge dịch nhấn mạnh yếu tố đạo đức và đạo đức xã hội, đồng thời nhấn mạnh vai trò của các bậc khuyết trong việc rèn luyện đạo đức cá nhân."
+    },
+    "Thomas_Cleary": {
+      "Bản_định": "Bố thí – “giving”; Trì giới – “precept observance”; Nhẫn nhục – “patience”; Tinh tấn – “effort”; Thiền định – “meditation”; Trí tuệ – “wisdom”.",
+      "Chú_ghi": "Cleary chú giải rằng các bậc khuyết này tạo ra một “bộ công cụ” thực tiễn cho việc duy trì cân bằng tâm thần và đạo đức trong đời thường."
+    },
+    "Alan_Watts": {
+      "Bản_định": "Bố thí – “generosity”; Trì giới – “discipline”; Nhẫn nhục – “endurance”; Tinh tấn – “energy”; Thiền định – “stillness”; Trí tuệ – “insight”.",
+      "Chú_ghi": "Watts dịch một cách thơ mộng, liên kết các bậc khuyết với quá trình “individuation” – quá trình hội nhập bản thân và khám phá tiềm năng vôconscious."
+    }
+  },
+  "Phân_Tích_Tâm_Lý_thức_và_Khoa_Nhiên_Hiện_Đại": {
+    "Carl_Jung": {
+      "Ý_tưởng_Jung": "Sáu bậc khuyết được Jung xem là “archetype” của các fonction Psyché: generosity (Bố thí) là archetype của “self‑giving”, discipline (Trì giới) – “order”, patience (Nhẫn nhục) – “endurance”, effort (Tinh tấn) – “drive”, meditation (Thiền định) – “stillness”, wisdom (Trí tuệ) – “insight”. Chúng tạo ra một “mandala” nội tại, giúp người dùng tiến tới individuation – quá trình hội nhập tích cực các khía cạnh darkness và light.",
+      "Áp_dụng_tại_đối_với_người_dùng": "Áp dụng Jung qua: (1) Nhật ký phản chiếu (journaling) để nhận diện “shadow” kháng cự với từng bậc khuyết; (2) Thực hành “active imagination” trong quá trình thiền định để hòa nhập các archetype; (3) Sử dụng “ritual” ngắn ngày (5‑10 phút) để củng cố các hành vi khuyết, giảm hiện tượng “complex” của nợ nần."
+    },
+    "Khoa_học_hành_vi_hiện_đại": {
+      "Nghiên_cứu_tình_ý_lý_nợ_nần": "Nợ nần tạo ra căng thẳng mãn tính, kích hoạt hệ thống “fight‑or‑flight”. Các nghiên cứu về “cognitive reappraisal” cho thấy việc reframe nợ nần thành “cơ hội phát triển bản thân” (giống như các bậc khuyết) giảm cortisol và tăng cảm giác kiểm soát.",
+      "Cơ_chế_tương_tác_giữa_6_tinh_tố_với_động_thái": "Mỗi bậc khuyết là một “habit loop” (cầu khát – hành động – phần thưởng). Khi người dùng thực hiện một hành vi khuyết (ví dụ: tặng hào – Bố thí), não giải phóng dopamine, tạo “positive feedback” thúc đẩy sự kiên trì. Các mô hình “self‑determination theory” cho thấy việc đáp ứng ba nhu cầu nội tại (autonomy, competence, relatedness) thông qua 6 bậc khuyết giúp duy trì động lực dài hạn.",
+      "Công_cụ_ứng_dụng_đại_calar": [
+        "Gamification: điểm, badge cho mỗi bậc khuyết hoàn thành (ví dụ: “Bố thí 5 lần” → badge ‘Generosity’).",
+        "Nhật ký số có mô-đun “Shadow Integration”: ghi lại cảm xúc khi gặp khó khăn nợ nần, sau đó lựa chọn bậc khuyết phù hợp để “giải phóng” (ví dụ: nhẫn nhục khi cảm thấy bức xúc dữ dội).",
+        "Bài tập CBT ngắn: “Thích hợp suy nghĩ” – viết 3 câu suy nghĩ tích cực liên quan đến mỗi bậc khuyết, áp dụng vào tình huống nợ nần.",
+        "Theo dõi nhịp tim và ngủ: Sử dụng thiết bị đeo được kết nối để đo biến động HRV trong lúc thực hành Thiền định, giúp người dùng nhận thức vào trạng thái “mindful” và cải thiện sức khỏe tinh thần.",
+        "Hỗ trợ xã hội: Chia sẻ tiến trình trên cộng đồng ảo, tạo “relatedness” – yếu tố quan trọng trong self‑determination theory."
+      ],
+      "Gợi_ý_cho_phần_mềm_ứng_đoạn": "Thiết kế UI tối giản, màu pastel, biểu tượng biểu thị 6 bậc khuyết; mỗi ngày người dùng được đề xuất 1‑2 hành vi khuyết cụ thể (ví dụ: “tặng 1 món quà nhỏ” hoặc “đọc 10 trang sách”). Thời gian thực hành được gợi ý 5‑15 phút, không bắt buộc, linh hoạt để tránh cảm giác ép buộc."
+    }
+  }
+}
