@@ -116,3 +116,8 @@ Không tự đoán dữ liệu thiếu; từ chối ngày âm không tồn tại
 - Có kiểm tra các năm chứa tháng nhuận và các ca sát nửa đêm.
 - Được review độc lập về lịch pháp/thiên văn.
 - Chỉ sau khi đạt mới được nâng registry từ specified lên tested/reviewed.
+
+
+## 11. Implementation status update — 23/12/2026
+
+This v0.1 specification is retained as the original design record. A separate implementation now exists at `src/calendar/vietnamese-lunar.js` v0.2.0 with tests in `tests/calendar/vietnamese-lunar.test.cjs`. It uses Astronomy Engine to locate new-moon events and implements Vietnamese modern lunisolar conversion, month 11 and leap-month handling for a bounded date range. This does not retroactively change the scope or acceptance status of v0.1: the implementation remains PARTIAL, has limited golden vectors, and requires independent calendar-history/astronomy review before production claims. The 2026-12-23 CI core suite passed 42 tests, including six lunar tests; this is software test evidence, not full scholarly acceptance.
