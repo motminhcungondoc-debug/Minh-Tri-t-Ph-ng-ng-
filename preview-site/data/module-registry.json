@@ -83,11 +83,11 @@
     {
       "id": "tools",
       "title": "Công cụ",
-      "stage": "algorithm_registry",
+      "stage": "partial_calendar_engines",
       "data_sources": [
         "./data/algorithm-registry.json"
       ],
-      "ready_message": "Đã nạp 12 bản ghi thuật toán. Can Chi ngày/giờ mới là engine một phần; lịch âm, Bát Tự và Tử Vi chưa nghiệm thu."
+      "ready_message": "Đã có engine Can Chi ngày/giờ v0.1, tiết khí và trụ năm/tháng Bát Tự v0.2, cùng lịch âm dương Việt Nam v0.2. Các engine còn giới hạn phạm vi, có cảnh báo sai số; chưa phải hệ luận giải Bát Tự/Tử Vi hoàn chỉnh."
     },
     {
       "id": "modules",
