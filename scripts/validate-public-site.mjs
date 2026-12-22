@@ -46,7 +46,7 @@ const requireFiles = [
   'ban-doc-mau/phat-so-hoc-001.html',
   'ban-doc-mau/phat-so-hoc-002.html',
   'ban-doc-mau/phat-so-hoc-003.html',
-  'xuong-so/index.html', 'bang-gia.html',
+  'xuong-so/index.html', 'phong-thuy/index.html', 'bang-gia.html',
   'bien-khao/index.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
@@ -117,7 +117,7 @@ for (const path of [
   '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
   '/tools/minh-triet-all-in-one-offline.html',
-  '/xuong-so/', '/bang-gia.html'
+  '/xuong-so/', '/phong-thuy/', '/bang-gia.html'
 ]) assert.ok(home.includes(path), 'Homepage navigation missing ' + path);
 
 for (const id of ['001', '002', '003']) {
@@ -158,7 +158,7 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
-  '/xuong-so/', '/bang-gia.html', '/bien-khao/',
+  '/xuong-so/', '/phong-thuy/', '/bang-gia.html', '/bien-khao/',
   '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
   '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
   '/bien-khao/tu-vi-dau-so-dan-nhap.html',
@@ -178,6 +178,7 @@ const publicHtml = files.filter(path =>
   path === 'bang-gia.html' ||
   path.startsWith('dat-dich-vu/') ||
   path.startsWith('xuong-so/') ||
+  path.startsWith('phong-thuy/') ||
   path.startsWith('hieu-dao-tang-le/') ||
   path.startsWith('bien-khao/') ||
   path.startsWith('tools/')
