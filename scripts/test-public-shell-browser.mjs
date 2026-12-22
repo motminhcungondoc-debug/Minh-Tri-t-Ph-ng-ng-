@@ -70,7 +70,7 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),false,'Latin/Quốc ngữ must be blocked.');
     await page.goto(base+'/phong-thuy/',{waitUntil:'networkidle'});
     assert.match(await page.title(),/Phong Thủy/u);
-    assert.equal(await page.locator('#profile-form').count(),1);
+    await page.locator('button[data-go="survey"]').click();
     assert.equal(await page.locator('#room-chips .chip').count(),8);
     await page.locator('#room-length').fill('5');
     await page.locator('#room-width').fill('4');
