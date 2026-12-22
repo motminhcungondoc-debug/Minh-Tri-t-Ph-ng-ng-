@@ -1,0 +1,521 @@
+{
+  "metadata": {
+    "app": "Minh Triết Phương Đông",
+    "phienBanTaiLieu": "1.0",
+    "ngonNgu": "vi-VN",
+    "dinhDang": "application/json; charset=utf-8",
+    "deTai": "Cách nhận diện và chữa lành Bóng tối tâm lý (Shadow Work) của người mang Chỉ số Đường đời số 6",
+    "yeuCauNghienCuu": "Chuẩn học thuật quốc tế, tổng hợp bắt buộc 3 góc nhìn: (1) Nguyên tác Hán Nôm & Phiên âm chuẩn; (2) Đối chiếu bản dịch và chú giải của Richard Wilhelm, James Legge, Thomas Cleary, Alan Watts; (3) Tâm lý học chiều sâu Carl Jung và Khoa học hành vi hiện đại, ứng dụng thực tế, không mê tín dị đoan.",
+    "ngaySoan": "2025",
+    "tacGiaNghienCuu": "Nhóm nghiên cứu Minh Triết Phương Đông – ban Shadow Work"
+  },
+  "canhBaoKhoaHoc": {
+    "tinhTrangSoHoc": "Chỉ số Đường đời trong số học Pythagoras chưa được khoa học thực nghiệm công nhận giá trị tiên đoán nhân cách. Ứng dụng sử dụng chỉ số này như một 'lăng kính archetype' (khuôn mẫu nguyên mẫu) để tự vấn và phản chiếu, tương tự cách Carl Jung dùng chiêm tinh và Kinh Dịch làm ngôn ngữ biểu tượng – không phải công cụ bói toán định mệnh.",
+    "canhBaoBarnum": "Tránh hiệu ứng Barnum: mọi tuyên bố đều đi kèm câu hỏi phản chiếu cụ thể ('Điều này có đúng với bạn trong tình huống nào?'), không khẳng định 'bạn là người như thế nào' một cách chung chung.",
+    "canhBaoLamSang": "Nội dung mang tính tự trợ giúp (self-help), không thay thế trị liệu. Khi có dấu hiệu trầm cảm lâm sàng, kiệt sức kéo dài, hoặc hành vi gây hại, cần gặp chuyên gia tâm lý được cấp phép.",
+    "nguyenTacSuDung": "Đọc theo thứ tự: Chân dung archetype → Nhận diện Bóng tối qua Kinh điển → Chữa lành bằng thực hành. Mỗi mục đều tích hợp ba góc nhìn quốc tế."
+  },
+  "tongQuanDeTai": {
+    "loiDanNhap": "Người mang Chỉ số Đường đời 6 trong số học truyền thống thường được mô tả với nguyên mẫu 'Người chăm sóc – Người gánh trách nhiệm': yêu thương, chu cấp, hài hòa, công bằng, thẩm mỹ, gia đình. Dưới lăng kính Jung, mỗi persona mạnh đều nuôi một bóng tối tương ứng. Bóng tối của số 6 không phải 'ác', mà là phần bị chối bỏ: sự tức giận khi bị coi thường, nhu cầu được nhận lại, khát vọng kiểm soát núp sau lòng tốt, và nỗi sợ vô dụng khi ngừng cho đi. Tài liệu này biên soạn con đường nhận diện và chữa lành bóng tối đó qua ba góc nhìn học thuật quốc tế.",
+    "viDuTinhChiSo": "Ví dụ sinh 12/06/1986: 1+2+0+6+1+9+8+6 = 33 → 3+3 = 6. (Lưu ý: con số chỉ là điểm khởi đầu archetype, không phải 'số mệnh'.)",
+    "baGocNhin": [
+      {
+        "ma": "GN1",
+        "ten": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+        "noiDung": "Trích nguyên văn chữ Hán (Hán Nôm) kèm phiên âm Hán Việt chuẩn, đối chiếu ngữ nguyên và ngữ cảnh kinh điển."
+      },
+      {
+        "ma": "GN2",
+        "ten": "Đối chiếu bản dịch & chú giải học giả phương Tây",
+        "noiDung": "Richard Wilhelm (bản tiếng Đức và chú giải), James Legge (The Chinese Classics / Sacred Books of the East), Thomas Cleary (Taoist Classics), Alan Watts (bình luận) – so sánh cách các học giả chuyển ngữ và giải thích."
+      },
+      {
+        "ma": "GN3",
+        "ten": "Tâm lý học chiều sâu (Carl Jung) & Khoa học hành vi hiện đại",
+        "noiDung": "Phân tích theo Jung: persona – bóng tối – phóng chiếu – cá thể hóa; tích hợp nghiên cứu hành vi hiện đại (phản ứng tự chủ Brehm, lý thuyết hệ thống gia đình Bowen, schema therapy Jeff Young, tự từ bi Neff, viết biểu đạt Pennebaker, DBT Linehan) để ứng dụng thực tế."
+      }
+    ]
+  },
+  "chanDungArchetypeSo6": {
+    "matTichCuc": ["trách nhiệm cao", "chu cấp và chăm sóc tự nhiên", "lý tưởng phục vụ", "yêu gia đình và tổ ấm", "công bằng, hài hòa", "thẩm mỹ, sáng tạo nghệ thuật", "trung thành", "khả năng dung hòa xung đột"],
+    "matBongToiChinh": [
+      {
+        "ten": "Kẻ chuyên quyền ẩn sau lòng tốt",
+        "bieuHien": "Giúp không được nhờ; khuyên bảo liên tục; thất vọng khi người kia 'không nghe lời'.",
+        "jongJung": "Persona 'Người cứu giúp hoàn hảo' che giấu bóng tối quyền lực: nhu cầu kiểm soát được hợp thức hóa bằng đạo đức."
+      },
+      {
+        "ten": "Liệt sĩ thầm lặng (martyrdom)",
+        "bieuHien": "Hy sinh rồi oán trách; kể công bằng im lặng; 'cả nhà không ai hiểu tôi'.",
+        "jongJung": "Bóng tối tự thương hại và hung tính thụ động núp sau sự tử tế."
+      },
+      {
+        "ten": "Nạn nhân vô hình ('không ai cần tôi')",
+        "bieuHien": "Cảm thấy vô dụng khi ngừng cho đi; tự trừng phạt khi nghỉ ngơi.",
+        "jongJung": "Đồng nhất persona với giá trị bản thân; bóng tối chứa nhu cầu bị chối bỏ."
+      },
+      {
+        "ten": "Chủ nghĩa hoàn hảo và xấu hổ nền",
+        "bieuHien": "Không đủ tốt → cho thêm để đổi lấy công nhận; tự phê bình khốc liệt.",
+        "jongJung": "Lương tâm trừng phạt (superego cứng nhắc) – schema 'unrelenting standards' (Young)."
+      },
+      {
+        "ten": "Kiêu ngạo đạo đức",
+        "bieuHien": "Khinh thầm kẻ 'vô trách nhiệm'; cảm thấy mình là người duy nhất gánh vác.",
+        "jongJung": "Sự phồng lên (inflation) của persona đạo đức; bóng tối khinh miệt bị chối bỏ."
+      },
+      {
+        "ten": "Ranh giới tan biến",
+        "bieuHien": "Không thể nói 'không'; gánh cảm xúc người khác; kiệt sức nhưng tiếp tục.",
+        "jongJung": "Bóng tối 'cái tôi bị hòa tan' trong vai trò; ranh giới bị hiểu là ích kỷ nên bị chối bỏ."
+      }
+    ],
+    "luuYArchetype": "Không phải ai sinh ngày 'số 6' cũng có toàn bộ đặc điểm này; dùng danh sách làm bản đồ tự vấn, không làm nhãn dán."
+  },
+  "kienThucNenJung": {
+    "dinhNghiaBongToi": "Carl Jung định nghĩa bóng tối là phần nhân cách bị đè nén, chối bỏ, phần lớn mang mặc cảm và tự coi là thấp kém – nhưng cũng chứa 'vàng' tiềm ẩn (những phẩm chất bị từ chối).",
+    "trichJung1": "Theo Jung (Aion, CW 9/ii, chương The Shadow): 'Bóng tối là một vấn đề đạo đức thách thức toàn bộ nhân cách cái tôi, vì không ai có thể ý thức về bóng tối của mình mà không nỗ lực đạo đức đáng kể.' (trích lược)",
+    "trichJung2": "Theo Jung: 'Mọi người đều mang một bóng tối, và nó càng ít được thể hiện trong đời sống ý thức thì nó càng đen đặc.' (trích lược)",
+    "nguyenLyChinh": {
+      "persona": "Mặt nạ xã hội – với số 6 là 'người tử tế, gánh vác, không vị kỷ'.",
+      "shadow": "Phần bị loại ra khỏi persona – tức giận, ích kỷ, khát kiểm soát, nhu cầu được nhận.",
+      "phongChieu": "Bóng tối không biến mất mà phóng chiếu ra người khác: điều ta ghét nhất ở người kia thường là bóng tối của chính ta.",
+      "denBu": "Bóng tối bù trừ persona: persona càng 'thánh thiện' thì bóng tối càng 'quỷ quyệt'.",
+      "caTheHoa": "Mục tiêu không phải diệt bóng tối mà tích hợp nó vào ý thức để trở thành con người toàn vẹn."
+    }
+  },
+  "kinhDienTrichDan": [
+    {
+      "ma": "LN-15-24",
+      "kinh": "Luận Ngữ",
+      "viTri": "Vệ Linh Công, 15.24",
+      "chuDe": "Ranh giới hai chiều – chữ THỨ (恕)",
+      "nguyenTacHanNom": "子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」",
+      "phienAmHanViet": "Tử Cống vấn viết： “Hữu nhất ngôn nhi khả dĩ chung thân hành chi giả hồ？” Tử viết： “Kỳ thứ hồ！ Kỷ sở bất dục， vật thi ư nhân。”",
+      "dichNghia": "Khổng Tử dạy Tử Cống: một chữ làm quy tắc trọn đời là chữ THỨ (thứ tha, tương thân): điều mình không muốn thì đừng làm cho người khác.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "James Legge",
+            "tacPham": "The Chinese Classics, Vol.1 (Confucian Analects), 1893",
+            "vaiTro": "dich",
+            "noiDung": "Legge dịch chữ 恕 là reciprocity (tương hỗ) và kết câu: 'What you do not want done to yourself, do not do to others.' (trích sát ý)",
+            "chuGiai": "Legge chú giải rằng 恕 là nguyên tắc ứng xử âm bản của 仁 (nhân): nhân là tích cực ban phát, thứ là giới hạn không xâm phạm."
+          },
+          {
+            "hocGia": "Richard Wilhelm",
+            "tacPham": "Kungfutse: Gespräche (Lun Yü), bản tiếng Đức 1910",
+            "vaiTro": "dich+chuGiai",
+            "noiDung": "Wilhelm dịch ý: điều ngươi không muốn cho chính mình thì đừng gây cho người khác; chú giải nhấn mạnh luân lý tương quan làm nền tảng trật tự xã hội Nho giáo. (đại ý)",
+            "chuGiai": "Theo Wilhelm, đạo đức Khổng giáo khởi từ sự cảm thông vai trò lẫn nhau – nền tảng của ranh giới."
+          },
+          {
+            "hocGia": "Alan Watts",
+            "tacPham": "The Way of Zen (1957) – bình luận về Nho giáo",
+            "vaiTro": "binhLuan",
+            "noiDung": "Watts lưu ý Nho giáo không chỉ là nghi lễ bề ngoài; cốt lõi là nhân-thứ trong quan hệ vai trò. (đại ý)",
+            "chuGiai": "Dùng để nhắc: ranh giới của số 6 không phải vô cảm mà là 'thứ' – tôn trọng tự chủ của người kia."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Bóng tối của 'người giúp' thường là xâm phạm ranh giới được hợp thức hóa bằng lòng tốt. Ý thức hóa bóng tối quyền lực này là bước đầu chữa lành.",
+          "khoaHocHanhVi": [
+            "Phản ứng tự chủ (Psychological Reactance – Brehm, 1966): lời khuyên/giúp không được yêu cầu đe dọa tự chủ của người nhận, gây kháng cự – giải thích vì sao số 6 'càng giúp càng bị né'.",
+            "Lý thuyết hệ thống gia đình Bowen: over-functioning (gánh thay) của một người tự động tạo under-functioning (ỷ lại) ở người kia."
+          ],
+          "ungDung": "Bài tập ranh giới hai chiều: trước khi giúp hỏi 'Người kia có nhờ không? Tôi đang làm thay điều họ tự làm được không?'"
+        },
+        "lienHeSo6": "Số 6 hay 'thí' (ban) một chiều mà quên 'thứ' hai chiều: điều mình không muốn (bị áp đặt) thì mình cũng đang áp đặt lên người khác khi giúp vô điều kiện."
+      }
+    },
+    {
+      "ma": "LN-6-30",
+      "kinh": "Luận Ngữ",
+      "viTri": "Ung Dã, 6.30",
+      "chuDe": "Lập mình trước khi lập người",
+      "nguyenTacHanNom": "夫仁者，己欲立而立人，己欲達而達人。能近取譬，可謂仁之方也已。",
+      "phienAmHanViet": "Phù nhân giả， kỷ dục lập nhi lập nhân， kỷ dục đạt nhi đạt nhân. Năng cận thủ thí， khả vị nhân chi phương dã dĩ。",
+      "dichNghia": "Người có nhân: muốn lập mình thì lập người, muốn thành đạt mình thì giúp người thành đạt – nhưng điểm xuất phát là chính mình.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "James Legge",
+            "tacPham": "Confucian Analects, 1893",
+            "vaiTro": "dich",
+            "noiDung": "Legge dịch ý: người đức hạnh, muốn tự lập thì cũng lập người, muốn tự mở rộng thì cũng mở rộng cho người. (đại ý)",
+            "chuGiai": "Legge chú giải 'năng cận thủ thí' là lấy chính mình làm thước đo gần nhất để hiểu người."
+          },
+          {
+            "hocGia": "Thomas Cleary",
+            "tacPham": "The Essential Confucius (bản dịch tuyển Luận Ngữ)",
+            "vaiTro": "dich",
+            "noiDung": "Cleary nhấn mạnh trình tự: tự lập trước, đồng cảm từ chính trải nghiệm của mình. (đại ý)",
+            "chuGiai": "Cleary thường dịch 仁 là human-heartedness – lòng người, không phải nghĩa vụ trừu tượng."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Persona 'người cho' của số 6 dễ bỏ quên 'cái tôi' đang kiệt quệ. Jung: cá thể hóa đòi hỏi thiết lập cái tôi vững trước khi phục vụ Self rộng lớn hơn.",
+          "khoaHocHanhVi": [
+            "Lý thuyết tự quyết (Self-Determination Theory, Deci & Ryan): nhu cầu năng lực (competence) của chính mình bị hy sinh khi chỉ lo năng lực người khác.",
+            "Nguyên tắc 'mặt nạ oxy' trong nghiên cứu kiệt sức người chăm sóc (caregiver burnout, Maslach): tự chăm trước khi chăm người."
+          ],
+          "ungDung": "Câu hỏi trước mỗi lần giúp: 'Việc này tôi đang bỏ lỡ nhu cầu nào của chính mình?'"
+        },
+        "lienHeSo6": "Chữa lành bóng tối 'hy sinh đến cạn kiệt': lập mình là gốc, giúp người là ngọn – Đại Học gọi là 'bản' và 'mạt'."
+      }
+    },
+    {
+      "ma": "TD-1",
+      "kinh": "Trung Dung",
+      "viTri": "Chương 1",
+      "chuDe": "Điều tiết cảm xúc – TRUNG và HÒA",
+      "nguyenTacHanNom": "喜怒哀樂之未發，謂之中；發而皆中節，謂之和。中也者，天下之大本也；和也者，天下之達道也。",
+      "phienAmHanViet": "Hỉ nộ ai lạc chi vị phát， vị chi trung； phát nhi giai trúng tiết， vị chi hòa. Trung dã giả， thiên hạ chi đại bản dã； hòa dã giả， thiên hạ chi đạt đạo dã。",
+      "dichNghia": "Khi vui giận buồn vui chưa khởi gọi là trung (trạng thái cân bằng); khi khởi mà đều đúng mức gọi là hòa. Trung là gốc lớn của thiên hạ, hòa là đạo thông đạt của thiên hạ.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "James Legge",
+            "tacPham": "The Chinese Classics, Vol.1 – The Doctrine of the Mean, 1893",
+            "vaiTro": "dich",
+            "noiDung": "Legge: 'While there are no stirrings of pleasure, anger, sorrow, or joy, the mind may be said to be in the state of EQUILIBRIUM. When those feelings have been stirred, and they act in their due degree, there ensues what may be called the state of HARMONY.' (trích)",
+            "chuGiai": "Legge chú giải rằng các cảm xúc cần được điều độ, không bị dập tắt – khác với chủ trương đoạn dục cực đoan."
+          },
+          {
+            "hocGia": "Richard Wilhelm",
+            "tacPham": "Chú giải Nho học qua các bản dịch Đức về Trung Dung trong tuyển Confucian Classics",
+            "vaiTro": "chuGiai",
+            "noiDung": "Wilhelm đọc trung-hòa như nghệ thuật giữ nhịp sống: cảm xúc không bị cấm mà được 'đặt đúng chỗ'. (đại ý)",
+            "chuGiai": "Điểm gặp gỡ Wilhelm–Jung: Wilhelm là dịch giả Kinh Dịch mà Jung viết Lời tựa; cả hai đều xem sự cân bằng tâm lý là trạng thái động, không phải đàn áp."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Jung: đè nén cảm xúc tạo bóng tối; dung dưỡng cảm xúc quá độ tạo xung đột. 'Trúng tiết' (due degree) chính là điều tiết có ý thức – nền tảng shadow work.",
+          "khoaHocHanhVi": [
+            "Mô hình điều tiết cảm xúc Gross (1998): tái đánh giá (reappraisal) hiệu quả hơn đè nén (suppression) về lâu dài.",
+            "Resentment là tín hiệu ranh giới bị vi phạm hoặc nhu cầu không được đáp ứng (Rosenberg, Nonviolent Communication)."
+          ],
+          "ungDung": "Thực hành 'trúng tiết 5 bước' khi oán giận dâng lên: dừng → gọi tên cảm xúc → định vị nhu cầu → chọn phản ứng đúng mức → thể hiện (không nuốt, không nổ)."
+        },
+        "lienHeSo6": "Số 6 dễ mắc hai cực: nuốt oán giận (giữ hòa khí giả) hoặc nổ tung sau chu kỳ hy sinh. Trung Dung dạy cảm xúc 'khởi mà đúng mức' – giận đúng chỗ là lành mạnh."
+      }
+    },
+    {
+      "ma": "DH-1",
+      "kinh": "Đại Học",
+      "viTri": "Kinh, chương 1 (đoạn cuối)",
+      "chuDe": "Tu thân là gốc – không sửa người thay mình",
+      "nguyenTacHanNom": "自天子以至於庶人，壹是皆以修身為本。其本亂而末治者否矣。",
+      "phienAmHanViet": "Tự thiên tử dĩ chí ư thứ nhân， nhất thị giai dĩ tu thân vi bản. Kỳ bản loạn nhi mạt trị giả phủ hĩ。",
+      "dichNghia": "Từ thiên tử đến thứ dân, tất thảy đều lấy tu thân làm gốc. Gốc đã loạn mà ngọn muốn trị thì không thể.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "James Legge",
+            "tacPham": "The Chinese Classics, Vol.1 – The Great Learning, 1893",
+            "vaiTro": "dich",
+            "noiDung": "Legge dịch ý: từ Thiên tử xuống đến dân chúng, tất cả không ngoại lệ phải coi tu thân là gốc của mọi việc khác. (trích lược)",
+            "chuGiai": "Legge nhấn mạnh '壹是' (nhất thị) = không ngoại lệ – kể cả người làm việc lớn."
+          },
+          {
+            "hocGia": "Thomas Cleary",
+            "tacPham": "The Essential Tao / tuyển dịch kinh điển Nho–Lão",
+            "vaiTro": "chuGiai",
+            "noiDung": "Cleary thường chỉ ra mô hình 'chính mình trước, thế sự sau' xuyên suốt kinh điển Đông Á. (đại ý)",
+            "chuGiai": "Tránh đọc Đại Học như mệnh lệnh 'ai cũng phải gánh việc thiên hạ' – chữ 'bản' là tu thân."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Bóng tối điển hình của số 6: chữa người khác trước, chữa mình sau ('bản loạn'). Jung: shadow work khởi đầu bằng đối thoại với chính mình, không phải chỉnh sửa tha nhân.",
+          "khoaHocHanhVi": [
+            "Vòng kiểm soát – vòng ảnh hưởng (Covey, 7 Habits): năng lượng đặt sai chỗ khi cố điều khiển người khác gây kiệt sức và bất lực học được (learned helplessness, Seligman).",
+            "Liệu pháp ACT (Hayes): chấp nhận những gì ngoài tầm kiểm soát, hành động theo giá trị trong tầm kiểm soát."
+          ],
+          "ungDung": "Bài tập 'bản và mạt' hàng tuần: liệt kê 3 việc bạn đang sửa người khác; chuyển ít nhất 1 việc thành 'tu thân' của chính bạn."
+        },
+        "lienHeSo6": "Câu 'kỳ bản loạn nhi mạt trị giả phủ hĩ' là tấm gương cho số 6 đang kiệt sức vì gánh người: gốc là chính bạn."
+      }
+    },
+    {
+      "ma": "DDK-67",
+      "kinh": "Đạo Đức Kinh",
+      "viTri": "Chương 67",
+      "chuDe": "Ba báu vật – lòng TỪ cho can đảm nói không",
+      "nguyenTacHanNom": "我有三寶，持而保之。一曰慈，二曰儉，三曰不敢為天下先。慈故能勇…夫慈以戰則勝，以守則固。",
+      "phienAmHanViet": "Ngã hữu tam bảo， trì nhi bảo chi. Nhất viết từ， nhị viết kiệm， tam viết bất cảm vi thiên hạ tiên. Từ cố năng dũng… Phù từ dĩ chiến tắc thắng， dĩ thủ tắc cố。",
+      "dichNghia": "Ta có ba báu vật giữ gìn: một là TỪ (lòng thương), hai là KIỆM (tiết độ), ba là không dám đứng trước thiên hạ. Có lòng thương nên mới dũng cảm… Lấy lòng thương mà chiến thì thắng, mà giữ thì vững.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "James Legge",
+            "tacPham": "The Tao Teh King (Sacred Books of the East), ch.67",
+            "vaiTro": "dich",
+            "noiDung": "Legge dịch ba báu theo hướng hiền hòa/tiết độ/không tranh dẫn đầu; chú giải rằng 'từ' là gốc của dũng không phải nhu nhược. (đại ý)",
+            "chuGiai": "Điểm khác biệt dịch thuật đáng chú ý: Legge nghiêng 'hiền hòa', Cleary nghiêng 'compassion (lòng thương)', Wilhelm tiếng Đức nghiêng 'Mitleid (đồng cảm)' – cùng một chữ 慈."
+          },
+          {
+            "hocGia": "Thomas Cleary",
+            "tacPham": "The Tao Te Ching, bản dịch Cleary",
+            "vaiTro": "dich",
+            "noiDung": "Cleary: 'I have three treasures: compassion, frugality, not daring to be first under heaven.' Compassion gives courage. (đại ý sát bản)",
+            "chuGiai": "Cleary nhấn mạnh chuỗi nhân quả: từ → dũng, kiệm → quảng, khiêm → thành."
+          },
+          {
+            "hocGia": "Alan Watts",
+            "tacPham": "Tao: The Watercourse Way (1975)",
+            "vaiTro": "binhLuan",
+            "noiDung": "Watts bình rằng đức Lão giáo không phải thụ động mà là 'hiệu quả qua không cưỡng ép' (effectiveness through non-forcing). (đại ý)",
+            "chuGiai": "Áp dụng: giúp người mà không cưỡng ép người ta thay đổi theo ý mình."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Bóng tối của số 6 là lòng thương thiếu ranh giới biến thành 'cứu chuộc người khác' để lấp trống bên trong. Jung: lòng thương thật bắt đầu bằng thương chính mình (self-compassion như phẩm chất tích hợp, không phái sinh từ persona).",
+          "khoaHocHanhVi": [
+            "Tự từ bi (Neff, 2003) làm giảm kiệt sức và gia tăng khả năng hỗ trợ người khác – thương mình không làm mất đi lòng thương người.",
+            "Can đảm quyết đoán (assertiveness) trong CBT là kỹ năng học được, không phải ích kỷ."
+          ],
+          "ungDung": "Câu mantra ranh giới: 'Từ với người, kiệm với năng lực của mình, không tranh làm người gánh vác duy nhất.'"
+        },
+        "lienHeSo6": "'Từ cố năng dũng' – người số 6 học nói KHÔNG không phải vì hết thương, mà vì thương đúng cách: thương cả chính mình."
+      }
+    },
+    {
+      "ma": "TT-UVĐ",
+      "kinh": "Nam Hoa Kinh (Trang Tử)",
+      "viTri": "Thiên Ứng Đế Vương",
+      "chuDe": "Tâm như gương – ứng mà không chứa",
+      "nguyenTacHanNom": "至人之用心若鏡，不將不迎，應而不藏，故能勝物而不傷。",
+      "phienAmHanViet": "Chí nhân chi dụng tâm nhược kính， bất tương bất nghênh， ứng nhi bất tàng， cố năng thắng vật nhi bất thương。",
+      "dichNghia": "Bậc chí nhân dùng tâm như gương: không tiễn đưa, không đón chờ, ứng với vật mà không cất giữ, nên vượt được vật mà không bị tổn thương.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "Richard Wilhelm",
+            "tacPham": "Dschuang Dsi: Das wahre Buch vom südlichen Blütenland (1912), bản dịch tiếng Đức Trang Tử",
+            "vaiTro": "dich+chuGiai",
+            "noiDung": "Wilhelm dịch ý đoạn gương: tâm người chí đức như tấm gương – vật đến thì hiện, vật đi thì không lưu dấu. (đại ý)",
+            "chuGiai": "Wilhelm chú giải 'bất tàng' là không tích trữ ấn tượng thành chấp trước – nền tảng tự do nội tâm."
+          },
+          {
+            "hocGia": "Alan Watts",
+            "tacPham": "The Way of Chuang Tzu (1975)",
+            "vaiTro": "dich+binhLuan",
+            "noiDung": "Watts chuyển ngữ thoáng và bình: gương không giữ hình ảnh nên không mỏi – cũng như tâm không bám giữ nên không tổn. (đại ý)",
+            "chuGiai": "Watts liên hệ với thiền witnessing – quan sát thuần túy không đồng nhất."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Jung dùng ẩn dụ gương cho ý thức: quan sát vô tư các nội dung vô thức (cảm xúc, bóng tối) mà không đồng nhất với chúng – cơ sở của active imagination và shadow dialogue.",
+          "khoaHocHanhVi": [
+            "Mindfulness-based interventions (MBSR, Kabat-Zinn): quan sát cảm xúc 'ứng mà không chứa' tương ứng với defusion trong ACT – giảm phản ứng tự động.",
+            "Viết biểu đạt (Pennebaker): 'trút' cảm xúc ra ngoài thay vì cất giữ trong người giảm stress và cải thiện miễn dịch."
+          ],
+          "ungDung": "Thực hàng 'gương 3 phút' mỗi tối: nhớ lại cảm xúc trong ngày, để chúng hiện lên, cảm nhận, rồi để qua – không phân tích, không cất giữ oán giận."
+        },
+        "lienHeSo6": "Số 6 hay 'giữ' cảm xúc của người khác (lo thay, oán thay). Gương dạy: phản chiếu nhu cầu người khác để giúp đúng mức, nhưng đừng cất giữ thành gánh nặng của mình."
+      }
+    },
+    {
+      "ma": "KD-15",
+      "kinh": "Kinh Dịch",
+      "viTri": "Quẻ Khiêm (謙), quẻ số 15",
+      "chuDe": "Khiêm – chữa lành kiêu ngạo đạo đức và tự xóa mình",
+      "nguyenTacHanNom": "謙：亨，君子有終。",
+      "phienAmHanViet": "Khiêm： hanh， quân tử hữu chung。",
+      "dichNghia": "Quẻ Khiêm: hanh thông; người quân tử làm đến cùng mà không tự mãn.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "Richard Wilhelm",
+            "tacPham": "I Ging: Das Buch der Wandlungen (1923); bản Anh Cary Baynes có Lời tựa của Carl Jung (1950)",
+            "vaiTro": "dich+chuGiai",
+            "noiDung": "Wilhelm đặt tên quẻ là Modesty (Khiêm tốn), lời đoán: 'Modesty. Success.' (trích); chú giải rằng khiêm là núi nằm dưới đất – sức mạnh tự hạ thấp để nuôi dưỡng.",
+            "chuGiai": "Liên kết sử học thuật quốc tế: chính bản dịch Wilhelm–Baynes này có Lời tựa của Jung, nơi Jung trình bày nguyên lý đồng thời tính (synchronicity) và cách Kinh Dịch vận hành như công cụ đối thoại với vô thức – minh chứng cho việc dùng kinh điển Đông phương làm phương tiện tự vấn tâm lý, không phải bói toán định mệnh."
+          },
+          {
+            "hocGia": "James Legge",
+            "tacPham": "The I Ching (Sacred Books of the East, Vol.16, 1882)",
+            "vaiTro": "dich",
+            "noiDung": "Legge dịch lời quẻ Khiêm theo hướng 'humility brings success' và chú giải đức khiêm là gốc giữ được thành tựu lâu bền. (đại ý)",
+            "chuGiai": "Legge tiếp cận Kinh Dịch như văn bản luân lý, khác Wilhelm tiếp cận như tâm lý học biểu tượng."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Bóng tối kép của số 6: (a) kiêu ngạo đạo đức – 'tôi là người duy nhất tử tế'; (b) tự xóa mình – 'tôi không đáng được nhận'. Jung: khiêm thật là thấy đúng giá trị mình (không phồng, không xóa); khiêm giả là persona nạn nhân.",
+          "khoaHocHanhVi": [
+            "Nghiên cứu về humility (Tangney, 2000): khiêm tốn là tự đánh giá chính xác, không phải tự hạ thấp – phân biệt healthy humility và self-effacement bệnh lý.",
+            "Schema 'self-sacrifice' và 'punitiveness' (Young, Schema Therapy): gốc xấu hổ khi nhận.
+          ],
+          "ungDung": "Bài tập 'sổ tay nhận' hàng tuần: ghi 3 điều bạn đã cho phép người khác làm cho mình mà không cảm thấy mắc nợ."
+        },
+        "lienHeSo6": "Quẻ Khiêm chữa cả hai cực của số 6: kẻ 'thánh sống' coi thường người, và kẻ 'liệt sĩ' tự xóa mình – khiêm là cân bằng giữa hai bóng tối."
+      }
+    },
+    {
+      "ma": "BAT-1",
+      "kinh": "Bát Nhã Ba La Mật Đa Tâm Kinh",
+      "viTri": "Đoạn 'vô quái ngại'",
+      "chuDe": "Hết chướng ngại – chữa nỗi sợ 'không ai cần mình'",
+      "nguyenTacHanNom": "心無掛礙，無掛礙故，無有恐怖，遠離顛倒夢想。",
+      "phienAmHanViet": "Tâm vô quái ngại， vô quái ngại cố， vô hữu khủng bố， viễn ly điên đảo mộng tưởng。",
+      "dichNghia": "Tâm không vướng chướng ngại; vì không vướng chướng ngại nên không sợ hãi; xa lìa mộng tưởng điên đảo.",
+      "baGocNhin": {
+        "hocGiaPhuongTay": [
+          {
+            "hocGia": "Thomas Cleary",
+            "tacPham": "The Heart Sutra (trong tuyển Buddhist Classics của Cleary)",
+            "vaiTro": "dich",
+            "noiDung": "Cleary dịch đoạn theo hướng: tâm không chướng ngại nên không sợ hãi, vượt khỏi đảo điên. (đại ý)",
+            "chuGiai": "Cleary thường chú giải 'quái ngại' là chấp thủ vào hình tướng – ở đây: chấp thủ vai trò 'người được cần'."
+          },
+          {
+            "hocGia": "Alan Watts",
+            "tacPham": "The Way of Zen (1957), bình về Tâm Kinh",
+            "vaiTro": "binhLuan",
+            "noiDung": "Watts bình rằng sợ hãi sinh từ bám víu vào một hình ảnh cố định về mình. (đại ý)",
+            "chuGiai": "Áp dụng: bóng tối số 6 bám víu hình ảnh 'kẻ gánh vác' – sợ tan biến nếu ngừng cho."
+          }
+        ],
+        "jungHanhVi": {
+          "jongJung": "Jung: nỗi sợ vô dụng là bóng tối của persona 'người cho'; cá thể hóa là tìm giá trị không phụ thuộc vai trò. 'Vô quái ngại' = không đồng nhất bản thân với chức năng.",
+          "khoaHocHanhVi": [
+            "Giá trị bản thân dựa trên thành tích/vai trò liên quan trầm cảm và kiệt sức (contingent self-worth, Crocker).",
+            "Liệu pháp chấp nhận – cam kết: tách giá trị khỏi 'được cần' để hành động tự do."
+          ],
+          "ungDung": "Thực hành 'ngày không cho': một ngày mỗi tuần chỉ nhận, không chủ động giúp ai – quan sát sợ hãi xuất hiện, ghi nhật ký."
+        },
+        "lienHeSo6": "Sợ nhất của số 6 là 'không ai cần mình nữa'. Tâm Kinh dạy: vô quái ngại thì vô khủng bố – giá trị bạn không nằm trong việc được cần."
+      }
+    }
+  ],
+  "nhanDienBongToi": {
+    "phuongPhap1_PhongChieu": {
+      "ten": "Sổ tay phóng chiếu (Projection Inventory)",
+      "jongJung": "Jung: điều làm ta khó chịu nhất nơi người khác thường là bóng tối của chính ta. Với số 6: ghét người 'vô trách nhiệm', 'ích kỷ', 'không biết ơn' – hãy hỏi phần nào trong bạn cũng từng muốn ích kỷ, vô trách nhiệm, muốn được tri ân?",
+      "cachThucHien": ["Liệt kê 5 người khiến bạn khó chịu nhất tuần qua", "Ghi đúng tính từ bạn gán cho họ", "Với mỗi tính từ, hỏi: phần này của tôi đang ở đâu?"],
+      "khoaHocHanhVi": "Phóng chiếu có cơ sở trong cơ chế quy kết sai (fundamental attribution error) và bảo vệ cái tôi; bài tập làm lộ khuôn mẫu ẩn."
+    },
+    "phuongPhap2_OanGian": {
+      "ten": "Sổ oán giận (Resentment Ledger)",
+      "bieuHienSo6": "Số 6 oán giận khi cho mà không được đền, khi bị coi nhẹ, khi người khác 'không nghe lời'.",
+      "cachThucHien": ["Ghi 3 lần oán giận gần nhất: người, việc, cảm xúc", "Khoanh nhu cầu bị vi phạm phía sau cơn oán (tôn trọng? tri ân? nghỉ ngơi? tự chủ?)", "Biến oán thành một lời yêu cầu cụ thể"],
+      "jongJung": "Oán giận là tiếng nói của bóng tối bị chối bỏ – phần 'tôi xứng đáng được nhận' bị persona 'tôi chỉ cho' cấm đoán.",
+      "khoaHocHanhVi": "Resentment là tín hiệu ranh giới (Rosenberg NVC); kìm nén oán gián liên quan cortisol cao và kiệt sức (nghiên cứu emotion suppression, Gross)."
+    },
+    "phuongPhap3_BaGocTamGiac": {
+      "ten": "Kiểm tra tam giác Karpman",
+      "noiDung": "Số 6 dao động giữa vai Rescuer (cứu giúp) → Persecutor (trách móc 'sao không nghe tôi') → Victim ('hy sinh mà không ai thương').",
+      "jongJung": "Mỗi lần chuyển vai là bóng tối luân chuyển: quyền lực (Persecutor), tự thương (Victim) núp sau lòng tốt (Rescuer).",
+      "khoaHocHanhVi": "Karpman (1968) Drama Triangle; thoát bằng vai Creator/Coach không giải cứu (chuyển từ 'làm thay' sang 'trao quyền')."
+    },
+    "phuongPhap4_CoThe": {
+      "ten": "Tín hiệu cơ thể",
+      "noiDung": "Vai gồng khi nghe ai kể khổ; tức ngực khi bị từ chối lời khuyên; mệt rũ sau khi giúp xong mà không ai cảm ơn.",
+      "jongJung": "Cơ thể ghi nhận bóng tối trước ý thức – somatic shadow.",
+      "khoaHocHanhVi": "Somatic markers (Damasio): cảm xúc cơ thể là dữ liệu quyết định; theo dõi HRV/stress khi gánh việc người."
+    },
+    "phuongPhap5_GiaDinh": {
+      "ten": "Kịch bản dòng họ (genogram cảm xúc)",
+      "noiDung": "Hỏi: ai trong gia đình bạn là 'người gánh'? Bạn học 'yêu = hy sinh' từ ai? Bóng tối số 6 thường kế thừa vai trò parentification (làm cha mẹ thay cha mẹ) từ nhỏ.",
+      "jongJung": "Bóng tối cá nhân nối dài bóng tối tập thể gia đình (family shadow).",
+      "khoaHocHanhVi": "Bowen family systems: over-functioning kế thừa qua các thế hệ; parentification liên quan lo âu và ranh giới kém ở tuổi trưởng thành."
+    },
+    "boCauHoiTrucNghiemNhanh": [
+      "Tôi cảm thấy tội lỗi khi nghỉ ngơi trong khi người khác còn vất vả?",
+      "Tôi khó chịu khi ai đó không nghe lời khuyên của tôi?",
+      "Tôi thường nói 'không sao đâu' dù trong lòng không ổn?",
+      "Tôi nhớ chi tiết mình đã giúp ai nhưng người đó không nhớ?",
+      "Tôi thấy mình là người duy nhất 'gánh' trong nhóm/cơ quan?",
+      "Khi được tặng quà hay giúp lại, tôi thấy ngượng và muốn trả ngay?",
+      "Tôi lo lắng 'nếu mình dừng, mọi thứ sẽ sụp đổ'?",
+      "Tôi hay tự phê bình 'mình chưa đủ tốt' sau khi giúp người?"
+    ],
+    "huongDanTraLoi": "3–4 câu 'đúng' trở lên: bóng tối số 6 đang hoạt động; bắt đầu từ mục chữa lành cấp 1 (ranh giới), không cần làm tất cả cùng lúc."
+  },
+  "chuaLanh": {
+    "capDo1_RanhGioi": {
+      "ten": "Thiết lập ranh giới – 'thứ' hai chiều",
+      "kinhDien": "Luận Ngữ 15.24",
+      "thucHanh": ["Công thức 3 bước: nhận yêu cầu → kiểm tra năng lượng → trả lời có/không/trì hoãn trong 24h", "Câu mẫu: 'Mình hiểu chuyện này quan trọng với bạn. Tuần này mình không đủ sức; tuần sau được không?'", "Không biện minh dài: ranh giới là câu đơn, không phải bài luận"],
+      "jongJung": "Ranh giới là hành vi ý thức hóa bóng tối 'sợ mất lòng' – tích hợp nỗi sợ thay vì chạy trốn.",
+      "khoaHocHanhVi": "DBT DEAR MAN (Linehan) cho kỹ năng quyết đoán; ranh giới nhất quán giảm lo âu mối quan hệ (nghiên cứu boundary clarity)."
+    },
+    "capDo2_NhanVe": {
+      "ten": "Học nhận – chữa schema tự xóa mình",
+      "thucHanh": ["Khi được giúp: dừng câu 'không cần đâu' trong 5 giây, nói 'cảm ơn, mình nhận nhé'", "Ghi sổ 'món nợ đẹp': những gì người khác làm cho bạn", "Cho phép người khác cho mình – từ chối nhận là tước của họ niềm vui cho"],
+      "jongJung": "Bóng tối chứa 'vàng': nhu cầu được chăm sóc bị chối bỏ nay được tích hợp.",
+      "khoaHocHanhVi": "Threat-to-self-esteem model of receiving help (Fisher & Nadler): từ chối nhận làm mất cơ hội gắn kết; reciprocity duy trì quan hệ lâu dài."
+    },
+    "capDo3_ChuyenVai": {
+      "ten": "Từ cứu giải cứu sang trao quyền",
+      "thucHanh": ["Thay 'để tôi làm cho' bằng 'bạn muốn mình gợi ý hay lắng nghe thôi?'", "Cho cá và dạy câu: giúp đúng mức để người kia giữ năng lực tự chủ (SDT)", "Từ chối làm thay khi người kia có thể tự làm – kể cả khi họ làm chậm"],
+      "kinhDien": "Luận Ngữ 6.30 – lập người từ lập mình, không thay người sống đời người",
+      "jongJung": "Persona 'cứu tinh' tan đi khi bóng tối quyền lực được thừa nhận: 'tôi giúp vì tôi muốn kiểm soát kết quả'.",
+      "khoaHocHanhVi": "Autonomy support (SDT) làm tăng động lực nội tại người nhận; over-helping tạo phụ thuộc học được."
+    },
+    "capDo4_DieuTietCamXuc": {
+      "ten": "Trúng tiết với oán giận",
+      "thucHanh": "Dừng 10 giây → gọi tên ('đây là oán giận vì tôi thấy mình bị coi nhẹ') → định vị nhu cầu → chọn mức phản ứng (nói nhẹ, nói thẳng, hoãn) → làm, không nuốt, không nổ",
+      "kinhDien": "Trung Dung ch.1",
+      "jongJung": "Đè nén tạo bóng tối, bùng nổ là bóng tối chiếm quyền; trúng tiết là ego làm chủ.",
+      "khoaHocHanhVi": "Gross reappraisal; Pennebaker expressive writing 20 phút/ngày x 4 ngày giảm triệu chứng stress."
+    },
+    "capDo5_DoiThoaiBongToi": {
+      "ten": "Đối thoại với bóng tối (Shadow Dialogue)",
+      "thucHanh": ["Viết thư cho 'người giúp đỡ hoàn hảo' trong bạn: nói điều bạn chưa dám nói", "Ghế hai chiếc (Gestalt two-chair): đóng vai 'phần muốn từ chối' và 'phần sợ mất lòng', cho hai phần đối thoại", "Active imagination theo Jung: tưởng tượng bóng tối thành hình ảnh, trò chuyện, hỏi 'mày muốn gì?'"],
+      "jongJung": "Jung: đối thoại là con đường tích hợp; bóng tối thường trả lời bằng nhu cầu bị lãng quên.",
+      "khoaHocHanhVi": "Expressive writing (Pennebaker); two-chair có bằng chứng trong schema therapy chuyển mode Self-Sacrificer sang Healthy Adult."
+    },
+    "capDo6_GiuongMo": {
+      "ten": "Giấc mơ – cửa sổ bóng tối",
+      "thucHanh": ["Ghi ngay khi thức: nhân vật, cảm xúc, khung cảnh", "Hỏi Jung: nhân vật khó chịu trong mơ có phải bóng tối của tôi?", "Mơ thấy bị nhốt/bị cần/bị bỏ rơi thường gặp ở số 6 gánh nặng vai trò"],
+      "jongJung": "Giấc mơ bù trừ persona ban ngày (Jung, Man and His Symbols).",
+      "khoaHocHanhVi": "Dream incubation nghiên cứu hạn chế; dùng như dữ liệu tự vấn, không giải mộng tiên tri."
+    },
+    "capDo7_TuBiVaKhiem": {
+      "ten": "Từ bi với chính mình – khiêm đúng nghĩa",
+      "thucHanh": ["Khi tự phê 'sao mình ích kỷ quá' khi từ chối: dừng, tự nói như nói với bạn thân", "Sổ thành tựu ẩn: ghi việc tốt mình làm mà không ai thấy – nhìn thẳng, không khoe, không xóa", "Nói 'không' mà không xin lỗi ba lần"],
+      "kinhDien": "Đạo Đức Kinh 67 (từ cố năng dũng); quẻ Khiêm 15",
+      "jongJung": "Tự từ bi là tích hợp bóng tối tự trừng phạt; khiêm là thấy mình đúng giá trị – inflation và self-effacement đều là bóng tối.",
+      "khoaHocHanhVi": "Neff self-compassion scale; giảm shame resilience (Brown) giảm chu kỳ cho-để-đổi-lấy-công-nhận."
+    }
+  },
+  "ungDungApp": {
+    "tinhNang1_TheFlip": {
+      "ten": "Thẻ kinh điển 3 lớp (Flip card)",
+      "cauTruc": ["Mặt 1: nguyên tác Hán Nôm + phiên âm chuẩn", "Mặt 2: bản dịch học giả phương Tây (Legge/Wilhelm/Cleary/Watts) kèm chú giải", "Mặt 3: phân tích Jung + bài tập hành vi"],
+      "viDu": "Thẻ LN-15-24: chữ THỨ hai chiều – bài tập ranh giới 24h"
+    },
+    "tinhNang2_SoTay": {
+      "ten": "Sổ tay bóng tối cá nhân",
+      "bieuMau": ["Phóng chiếu hôm nay", "Oán gián hôm nay → nhu cầu → yêu cầu", "Một ranh giới tôi giữ được", "Một điều tôi dám nhận"]
+    },
+    "tinhNang3_LoTrinh28Ngay": {
+      "ten": "Hành trình 28 ngày số 6",
+      "tuan1": "Nhận diện: sổ phóng chiếu + trắc nghiệm nhanh + đọc Luận Ngữ 15.24",
+      "tuan2": "Ranh giới: DEAR MAN + mantra Đạo Đức Kinh 67",
+      "tuan3": "Nhận về: sổ món nợ đẹp + ngày không cho",
+      "tuan4": "Tích hợp: đối thoại bóng tối + giữ mộng + tự từ bi",
+      "canhBao": "Nếu tuần nào cảm xúc quá mạnh, quay lại cấp độ dừng-quan sát, không ép tích hợp."
+    },
+    "tinhNang4_SoSanhHocGia": {
+      "ten": "Chế độ đối chiếu học giả",
+      "noiDung": "Cùng một câu kinh, hiển thị song song Legge/Wilhelm/Cleary/Watts kèm bảng khác biệt dịch thuật (vd chữ 慈: hiền hòa – compassion – Mitleid – lòng thương) và gợi ý câu hỏi: 'Bản dịch nào chạm đúng bóng tối của bạn hôm nay?'"
+    },
+    "nguyenTacThietKe": "Không dùng từ 'số mệnh', 'định sẵn', 'trời phạt'; mọi khẳng định đều kèm 'trong khuôn archetype' và câu hỏi phản chiếu."
+  },
+  "taiLieuThamKhao": [
+    "Legge, J. – The Chinese Classics Vol.1 (Confucian Analects, The Great Learning, The Doctrine of the Mean), 1893",
+    "Legge, J. – The Tao Teh King, Sacred Books of the East Vol.39; The I Ching, SBE Vol.16, 1882",
+    "Wilhelm, R. – Kungfutse: Gespräche (1910); Dschuang Dsi (1912); I Ging (1923), bản Anh Cary F. Baynes có Lời tựa C.G. Jung (1950)",
+    "Cleary, T. – The Tao Te Ching; The Essential Confucius; Buddhist Classics",
+    "Watts, A. – The Way of Zen (1957); Tao: The Watercourse Way (1975); The Way of Chuang Tzu (1975)",
+    "Jung, C.G. – Aion CW9/ii (The Shadow); Man and His Symbols; Psychology and Religion CW11",
+    "Johnson, R.A. – Owning Your Own Shadow (1991)",
+    "Brehm, J. – Psychological Reactance (1966); Karpman, S. – Drama Triangle (1968)",
+    "Bowen, M. – Family Systems Theory; Maslach, C. – Burnout Inventory",
+    "Young, J. – Schema Therapy (self-sacrifice schema); Linehan, M. – DBT; Rosenberg, M. – NVC",
+    "Neff, K. – Self-Compassion (2003); Pennebaker, J. – Expressive Writing; Gross, J. – Emotion Regulation (1998)",
+    "Fisher & Nadler – Threat-to-Self-Esteem Model of Receiving Help; Deci & Ryan – Self-Determination Theory"
+  ]
+}
