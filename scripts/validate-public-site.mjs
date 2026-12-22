@@ -16,7 +16,7 @@ const files = (await walk(root)).sort();
 const academyHtml = await readFile(resolve(root, 'hoc-vien/index.html'), 'utf8');
 assert.match(academyHtml, /Học viện Minh Triết/u, 'Tenth-space Academy route must be present.');
 assert.match(academyHtml, /Chưa công bố học phí/u, 'Unapproved course prices must not be public.');
-assert.doesNotMatch(academyHtml, /3\\.500\\.000|https?:\\/\\//u, 'Unapproved price or external source URL found in Academy public output.');
+assert.ok(!academyHtml.includes('3.500.000') && !academyHtml.includes('https://') && !academyHtml.includes('http://'), 'Unapproved price or external source URL found in Academy public output.');
 assert.match(academyHtml, /Chưa mở đăng ký/u, 'Academy enrollment must remain closed until Founder approval.');
 
 const has = path => files.includes(path);
