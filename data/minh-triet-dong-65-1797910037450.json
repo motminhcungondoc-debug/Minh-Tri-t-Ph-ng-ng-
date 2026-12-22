@@ -1,0 +1,215 @@
+{
+  "thong_tin_chung": {
+    "ten_ung_dung": "MINH TRIẾT PHƯƠNG ĐÔNG",
+    "de_tai": "Cách nhận diện và chữa lành Bóng tối tâm lý (Shadow Work) của người mang Chỉ số Đường đời số 5",
+    "ngon_ngu_xuat_ban": "Tiếng Việt",
+    "chuuan_dinh_dang": "JSON RFC 8259",
+    "nhiem_vi": "Nghiên cứu học thuật đa văn hóa, không mê tín dị đoan, kết hợp triết học Đông phương, tâm lý chiều sâu Carl Jung và khoa học hành vi hiện đại để người dùng ứng dụng thực tế.",
+    "doi_tuong": "Người mang Chỉ số Đường đời số 5 (nhân cách khát khao tự do, biến đổi, phiêu lưu; dễ bịissues về cam kết, sự chán nản và trốn tránh nội tâm)"
+  },
+  "goc_nhin_1_hannom_phienam": {
+    "tieu_de": "Nguyên tác Hán Nôm & Phiên âm chuẩn",
+    "mo_ta": "Tổng hợp các thuật ngữ cốt lõi bằng chữ Hán Nôm, âm Hán Việt và phiên âm Trung Quốc chuẩn (Pinyin) để app có cơ sở dịch thuật đa ngôn ngữ và tránh sai lệch ý nghĩa.",
+    "cac_khau_hieu_chinh": [
+      {
+        "ten_thuoc_tinh": "Bóng tối tâm lý",
+        "hannom": "心理陰影 / 心理黑暗",
+        "am_han_viet": "Tâm lý âm ảnh / Tâm lý hắc ám",
+        "phien_am_trung_quoc_pinyin": "xīnlǐ yīnyǐng / xīnlǐ hēi'àn",
+        "nghia_tai_app": "Phần tâm thức bị che lấp, phủ nhận hoặc cách ly; đối với người số 5, bao gồm nỗi sợ bị giam cột, sợ sự bình tĩnh, khát khoái cảm và xu hướng trốn tránh cảm xúc khó khăn dưới áo choàng \"tự do\"."
+      },
+      {
+        "ten_thuoc_tinh": "Chỉ số Đường đời số 5",
+        "hannom": "生命道路數五 / 命數路徑數五",
+        "am_han_viet": "Sinh mệnh đường lộ số ngũ / Mệnh số lộ kinh số ngũ",
+        "phien_am_trung_quoc_pinyin": "shēngmìng dàolù shù wǔ / mìngshù lùjìng shù wǔ",
+        "nghia_tai_app": "Mã nhân cách học trong numerology phương Tây (đường đời). Số 5 biểu thị biến đổi, đa năng, khám phá; bóng tối là khi đặc tính này bị distortions thành bất ổn mãn tính và thiếugrounding."
+      },
+      {
+        "ten_thuoc_tinh": "Shadow Work",
+        "hannom": "操練陰影 / 對治心理黑暗",
+        "am_han_viet": "Thao luyện âm ảnh / Đối trị tâm lý hắc ám",
+        "phien_am_trung_quoc_pinyin": "cāoliàn yīnyǐng / duìzhì xīnlǐ hēi'àn",
+        "nghia_tai_app": "Quy trình nhận diện, đối thoại và hội nhập các phần bị bury của tự tôi thay vì giudicate hay 압 chế."
+      },
+      {
+        "ten_thuoc_tinh": "Hội nhập cá nhân sinh (Individuation)",
+        "hannom": "個體合一 / 靈魂圓融",
+        "am_han_viet": "Cá thể hợp nhất / Linh thới nguyên dung",
+        "phien_am_trung_quoc_pinyin": "gètǐ héyī / línghún yuánróng",
+        "nghia_tai_app": "Mục tiêu cuối cùng của Shadow Work: biến bóng tối từ nguồn xung đột thành nguồn năng lượng sáng tạo, giúp người số 5 giữ được sự tự do mà không bị chế ngự bởi cơn khát biến đổi vô độ."
+      }
+    ],
+    "luu_y_phien_am": "Tất cả phiên âm Trung Quốc theo Pinyin chuẩn, không dùng hệ ngữ âm miền đặc biệt; âm Hán Việt theo chuẩn xuất âm Việt Nam."
+  },
+  "goc_nhin_2_dich_va_chu_giai_tay_duong": {
+    "tieu_de": "Đối chiếu bản dịch và chú giải của các học giả phương Tây nổi tiếng",
+    "mo_ta": "Tổng hợp ba góc dịch/chú giải từ Richard Wilhelm, James Legge, Thomas Cleary và Alan Watts; đối chiếu với nhân cách số 5 để xây dựng nền triết học cho app, không dùng để któreu bói toán.",
+    "cac_hoc_gia": [
+      {
+        "ten_hoc_gia": "Richard Wilhelm",
+        "tac_gia_chinh": "Dịch và chú giải \"Kinh Dịch\" (I Ching / Book of Changes)",
+        "dien_giai_chung": "Wilhelm nhấn mạnh \"Biến\" (變, biàn) là luật trái.tim của vũ trụ; khỏe mạnh làThose who follow the Way (Đạo) hòa hợp với sự thay đổi thay vì chống lại. Sự không kiên định không phải là lỗi lầm, nhưng cần có \"Trì\" (恆, héng - kiên nhẫn, bền bỉ) khi tình huống đòi hỏi.",
+        "ban_dich_va_chu_giai_ve_bien_doi_tu_do": "Bản dịch Wilhelm của Kinh Dịch xem số 5 (trong hệ Ngũ hành và các quẻ liên quan đến biến đổi) như biểu tượng của sự chuyển động không ngừng. Wilhelm cảnh báo: khi con người chasing change for change's sake, họ mất gốc rễ; khi biết khi nào dừng lại, biến đổi mới có ý nghĩa.",
+        "lien_ket_voi_con_so_5": "Người số 5 hay thay đổi công việc, mối quan hệ, nơi ở mà không có kế hoạch. Wilhelm hướng dẫn app solle khuyến khích người dùng phân biệt \"biến đổi hữu ích\" và \"biến đổi trốn tránh\".",
+        "ket_luan_ung_dung": "Thêm tính năng \"Cảnh báo chậm lại\" khi người dùng ghi nhận quá nhiều thay đổi trong thời gian ngắn; gắn kèm trích dẫn Wilhelm về \"kiên nhẫn trong biến đổi\"."
+      },
+      {
+        "ten_hoc_gia": "James Legge",
+        "tac_gia_chinh": "Bản dịch \"Đạo Đức Kinh\" (Tao Te Ching) và các kinh Nho học",
+        "dien_giai_chung": "Legge dịch Lão Tzu với nhấn mạnh vào \"Vô vi\" (无為, wúwéi - không cố gắng vật vả), sự mềm dẻ thắng cứng ngoré và Knowing the constant (zhī cháng, 知常). Theo Legge/Lão Tzu, sự tự do thực sự không phải là chạy trốn, mà là biết obey the natural order.",
+        "ban_dich_va_chu_giai_ve_bien_doi_tu_do": "Trong bản dịch Legge, \"Đạo mà hành, hiển mà fn\" (the Way that can be told is not the eternal Way). Legge chú giải: sự khát khao लगातार thay đổi 외부 thường là dấu hiệu của việc chưa hiểu được sự yên tĩnh bên trong.",
+        "lien_ket_voi_con_so_5": "Số 5 hay hoạt động liên tục, khó ngừng chân. Legge/Lão Tzu dạy \"Nước cao nhất là vì nó không tranh\" - người số 5 cần học cách dừng, thấu cảm và để sự tự do xuất phát từ sự an ninh nội tâm, không phải từ sự phiêu bạt bên ngoài.",
+        "ket_luan_ung_dung": "Thiết kế bài thiền \"Nước chảy\" (Water meditation) trong app, dùng trích dẫn Legge để người số 5 thực hành sự dừng lại có ý thức thay vì bắt buộc phải chuyển đổi."
+      },
+      {
+        "ten_hoc_gia": "Thomas Cleary",
+        "tac_gia_chinh": "Bản dịch và chú giải \"Đản Tâm Kinh\" (Platform Sutra of Huineng), \"Tâm Tín Linh\" (Hsin Hsin Ming) và các văn bản Thiền/Phật giáo",
+        "dien_giai_chung": "Cleary giải thích khái niệm \"Vô ngã\" (anātman / vô-I) và \"Tính Phật\" - tự tôi không phải là thực thể cố định, mà là sự liên tục biến đổi của các yếu tố. Bóng tối là ảo ảnh do ego tạo ra để bảo vệ cảm giác independent.",
+        "ban_dich_va_chu_giai_ve_bien_doi_tu_do": "Cleary nhấn mạnh trong bản dịch Thiền: \"Khi tâm không trú chỗ, thì tất cả phen xuất hiện.\" Sự khát tự do của số 5 có thể là một dạng \"trú chỗ\" vào danh tính \"người phiêu lưu\"; Cleary hướng dẫn nhìn thấu tính không của danh tính đó.",
+        "lien_ket_voi_con_so_5": "Ego của số 5 thường xây dựng lên nền mottó \"Tôi là người tự do, không bị ràng buộc\". Cleary giúp app thiết kế bài viết nhật ký gợi người dùng hỏi: \"Ai là那个 đang khát tự do?\" từ đó tách biệt ý thức với bóng.",
+        "ket_luan_ung_dung": "Tích hợp câu hỏi Thiền Cleary vào module \"Nhật ký bóng\": \"Danh tính tự do của tôi là thực hay là áo clo che giấu sự không an toàn?\""
+      },
+      {
+        "ten_hoc_gia": "Alan Watts",
+        "tac_gia_chinh": "\"The Wisdom of Insecurity\" (Sự khôn ngoan của sự không an toàn), \"The Way of Zen\" (Đạo Thiền)",
+        "dien_giai_chung": "Watts phân tích việc chạy trốn khỏi hiện tại để tìm kiếm an toàn trong tương lai là ảo ảnh hủy hoại cuộc sống. Bóng tối là sự phân liệt giữa \"tôi\" và \"trải nghiệm\"; attempts to control the future create anxiety.",
+        "ban_dich_va_chu_giai_ve_bien_doi_tu_do": "Watts viết: \"Chúng ta không thể thở vào Zukunft; chúng ta chỉ có thể thở vào hiện tại.\" Người số 5 hay tìm kiếm trải nghiệm mới (du lịch, sự hào hứng, mối quan hệ mới) để tránh cảm giác chán nản và không an toàn. Watts gọi đây là \"mời gọi của sự không an toàn\" đc hiểu lầm là khát tự do.",
+        "lien_ket_voi_con_so_5": "Số 5 dễ bị cưỡng chế bởi biến đổi ngoài ý muốn. Watts đề xuất đón nhận sự không an toàn như một phần của sự sống, từ đó giảm nhu cầu trốn tránh bằng những hành vi tiêu cực.",
+        "ket_luan_ung_dung": "Phát triển bài tập \"Urge Surfing\" (Dùng thở để lướt qua cơn muốn trốn tránh) với trích dẫn Watts, giúp người số 5 ở lại với cảm giác chán nản thay vì lập tức chuyển sang hoạt động mới."
+      }
+    ],
+    "ket_luan_doi_chieu": "Wilhelm cung cấp khung \"biến đổi có chủ đích\"; Legge cung cấp \"yên tĩnh trong chuyển động\"; Cleary cung cấp \"nhìn thấu ego tự do\"; Watts cung cấp \"đón nhận sự không an toàn\". App tổng hợp bốn nguồn này thành nền triết học thực hành, không dùng để któreu bói số."
+  },
+  "goc_nhin_3_tam_ly_va_khoa_hoc_hanh_vi": {
+    "tieu_de": "Phân tích dưới lăng kính Tâm lý học chiều sâu (Carl Jung) và Khoa học hành vi hiện đại",
+    "mo_ta": "Xây dựng cơ sở thực tế, không mê tín, để người dùng app nhận diện và chữa lành bóng tối của số 5.",
+    "tam_ly_chieu_sau_jung": [
+      {
+        "tu_khoa": "Bóng tối (Shadow)",
+        "nghia_giai": "Phần tâm thức bị Garden (cách ly) do không đồng ý với tự tôi ý thức; bao gồm cảm xúc, ý định và hành vi bị phủ nhận.",
+        "ung_dung_so_5": "Bóng tối của số 5 là nỗi sợ bị giam cột, sợ sự bình tĩnh, khát khoái cảm, và xu hướng dùng sự phiêu lưu để trốn tránh cảm xúc khó khăn (buồn, cô đơn, rỗng arrỗ)."
+      },
+      {
+        "tu_khoa": "Mặt nạ (Persona)",
+        "nghia_giai": "Hình ảnh bên ngoài mà con người trình bày với xã hội.",
+        "ung_dung_so_5": "Persona phổ biến của số 5 là \"người tự do, dễ dãi, hùng hồn, luôn sẵn sàng phiêu lưu\" - dùng để che giấu sự không an toàn bên trong và kém khả năng cam kết dài hạn."
+      },
+      {
+        "tu_khoa": "Hội nhập cá nhân sinh (Individuation)",
+        "nghia_giai": "Quá trình đưa bóng tối vào ý thức, hóa hợp các mâu thuẫn internally để trở nên toàn vẹn.",
+        "ung_dung_so_5": "Người số 5 hội nhập khi không còn nhìn tự do là sự trốn tránh, mà là khả năng chọn cam kết có ý thức. Bóng tối trở thành nguồn năng lượng sáng tạo thay vì nguồn xung đột."
+      },
+      {
+        "tu_khoa": "Tương tượng chủ động (Active Imagination)",
+        "nghia_giai": "Phương pháp Jung để đối thoại với các nhân vật nội tâm (bao gồm bóng) qua hình ảnh, viết lách.",
+        "ung_dung_so_5": "App khuyến khích người dùng viết thư đối thoại với \"bóng sự chán nản\" hoặc \"bóng sự cam kết\" để khám phá nhu cầu thực sự đằng sau hành vi biến đổi."
+      },
+      {
+        "tu_khoa": "Enantiodromia (Chuyển đổi ngược)",
+        "nghia_giai": "Nếu một xu hướng tâm lý bị đẩy đến cực độ, nó sẽ chuyển sang ngược lại.",
+        "ung_dung_so_5": "Tự do cực độ của số 5 có thể chuyển thành ràng buộc cực độ (tù túng bởi thói quen thay đổi, nghiện trải nghiệm mới, không thể xây dựng căn cứ). Nhận diện sớm hiện tượng này là chìa khóa chữa lành."
+      }
+    ],
+    "khoa_hoc_hanh_vi_hien_dai": [
+      {
+        "truong_luong": "Tìm kiếm sự mới lạ / khám phá (Novelty Seeking)",
+        "co_so_khoa_hoc": "Liên quan đến hệ thống dopamine và gen DRD4-7R (Các nghiên cứu về nhân cách và hành vi khám phá).",
+        "ung_dung_thuc_te": "Người số 5 thường có độ nhạy cao với thuong賞不确定. App giúp ghi nhận cơn khát \"mới lạ\" và phân biệt giữa khám phá hữu ích và cưỡng chế trốn tránh."
+      },
+      {
+        "truong_luong": "Lịch trình thưởng biến động (Variable Reward Schedule)",
+        "co_so_khoa_hoc": "Học hỏi thao túng (Operant conditioning) - Skinner; cơ chế cưỡng cử hành vi trong thiết kế ứng dụng và nghiện.",
+        "ung_dung_thuc_te": "Mỗi chuyến đi mới, mối quan hệ mới hoặc dự án mới giống như một \"quay máy chance\". App giáo dục người dùng nhận diện chu kỳ này và đặt ranh giới cho việc bắt đầu quá nhiều thứ cùng lúc."
+      },
+      {
+        "truong_luong": "Hợp nhất nhận thức (Cognitive Fusion - ACT)",
+        "co_so_khoa_hoc": "Acceptance and Commitment Therapy (Steven Hayes).",
+        "ung_dung_thuc_te": "Người số 5 dễ dính liền với suy nghĩ \"Tôi phải tự do\" hoặc \"Cam kết nghĩa là tử vong\". App dùng các bài tập defusion để người dùng nhìn thấy suy nghĩ chỉ là suy nghĩ, không phải mệnh lệnh."
+      },
+      {
+        "truong_luong": "Lướt cơn khát (Urge Surfing)",
+        "co_so_khoa_hoc": "Tích hợp Thể theo Chân niệm (Mindfulness-Based Relapse Prevention - Marlatt & Gordon).",
+        "ung_dung_thuc_te": "Khi cảm thấy muốn bỏ cuộc hoặc thay đổi đột ngột, người dùng được hướng dẫn thở có ý thức trong 3-5 phút, quan sát cơn khát mà không hành động theo nó."
+      },
+      {
+        "truong_luong": "Kế hoạch thực hiện chi tiết (Implementation Intentions)",
+        "co_so_khoa_hoc": "Nghiên cứu Peter Gollwitzer về thành công trong việc xây dựng thói quen.",
+        "ung_dung_thuc_te": "Thay vì lời hứa mơ hồ \"Tôi sẽ cam kết nhiều hơn\", người số 5 đặt công thức \"Nếu ... thì tôi sẽ ...\" (ví dụ: \"Nếu cảm thấy muốn bỏ dự án, tôi sẽ viết nhật ký 10 phút trước khi quyết định\")."
+      }
+    ],
+    "giai_phap_hop_nhat": "Kết hợp quan sát bóng theo Jung (nhận diện persona \"tự do\" và nỗi sợ giam cột) với công cụ hành vi (urge surfing, implementation intentions, cognitive defusion). Không dùng số 5 để któreu bói số hay thiên vị kỳ bí; số 5 chỉ là điểm khởi đầu để người dùng hiểu xu hướng tâm lý của bản thân."
+  },
+  "ung_dung_thuc_te_cho_app": {
+    "tieu_de": "Hướng dẫn tích hợp vào ứng dụng MINH TRIẾT PHƯƠNG ĐÔNG",
+    "dau_hieu_bong_toi_so_5_can_nhan_dien": [
+      "Thay đổi công việc, nơi ở hoặc mối quan hệ thường xuyên mà không có lý do rõ ràng.",
+      "Khó hoàn thành dự án dài hạn; hay bắt đầu nhiều thứ nhưng ít khi hoàn thiện.",
+      "Dùng du lịch, mua sắm, thức khuya, phương tiện truyền thông hoặc các trải nghiệm cảm giác mới để trốn tránh buồn boredom, cô đơn hay rỗng arrỗ.",
+      "Cảm thấy bất an, kí khử khi phải ở một nơi, với một người hoặc trong một rutina quá lâu.",
+      "Cốc không chịu trách nhiệm dưới áo choàng \"tự do\" hoặc \"phiêu lưu\".",
+      "Sợ cam kết dài hạn (việc làm, hôn nhân, địa phương định cư) vì cho rằng điều đó sẽ giết chết bản sắc bản thân."
+    ],
+    "buoc_bu_bu_chu_a_loi_ich": [
+      {
+        "buoc": 1,
+        "ten": "Nhận diện cơn khát biến đổi",
+        "mo_ta": "Khi cảm thấy muốn đổi hướng đột ngột, người dùng dừng lại và gắn nhãn cảm xúc đang hiện diện.",
+        "bai_tap": "Ghi vào app: \"Tôi đang muốn ... Tôi cảm thấy ... trong cơ thể ở đâu?\""
+      },
+      {
+        "buoc": 2,
+        "ten": "Quét cơ thể và hô hấp",
+        "mo_ta": "Thực hành nhận thức cơ thể để không bị cuốn theo tự động hóa của bóng.",
+        "bai_tap": "Bài thiền Urge Surfing 5 phút: quan sát cơn muốn trốn tránh như một cái sóng, không hành động theo nó."
+      },
+      {
+        "buoc": 3,
+        "ten": "Viết Nhật ký bóng (Shadow Journal)",
+        "mo_ta": "Sử dụng các câu hỏi hướng dẫn để đối thoại với nội tâm.",
+        "bai_tap": "Trả lời các câu hỏi mẫu trong mục dưới đây."
+      },
+      {
+        "buoc": 4,
+        "ten": "Cam kết nhỏ (Micro-commitment)",
+        "mo_ta": "Xây dựng khả năng dừng lại và hoàn thành việc nhỏ, dù cảm thấy chán.",
+        "bai_tap": "Chọn một hoạt động duy nhất mỗi ngày và hoàn thành dù không có cảm hứng. Ghi nhận vào tracker của app."
+      },
+      {
+        "buoc": 5,
+        "ten": "Hội nhập bài học",
+        "mo_ta": "Nhận ra bóng tối không phải kẻ thù, mà là phần bản thân cần được thông cảm và hướng dẫn.",
+        "bai_tap": "Hỏi bóng: \"Bạn đang cố gắng bảo vệ tôi khỏi điều gì?\" và ghi lại câu trả lời trong app."
+      }
+    ],
+    "tinh_nang_de_xuat": [
+      "Bảng đánh giá bóng tối hàng ngày (mood + shadow trigger + mức độ cam kết).",
+      "Bài thiền Urge Surfing có hướng dẫn giọng nói, kèm trích dẫn Alan Watts về sự không an toàn.",
+      "Hợp đồng cam kết nhỏ (micro-commitment tracker) với nhắc nhở theo công thức if-then.",
+      "Kho trích dẫn triết học (Wilhelm, Legge, Cleary, Watts) gắn với từng bài học nhận diện bóng.",
+      "Module đối thoại bóng qua viết (Active Imagination) với mẫu câu sẵn có."
+    ],
+    "cau_hoi_day_then_nhat_ky_bong": [
+      "Tôi đang trốn tránh cảm xúc nào khi tìm kiếm chuyến đi hay trải nghiệm mới?",
+      "Sự tự do mà tôi tìm kiếm có phải là sự chạy trốn khỏi không an toàn nội tâm không?",
+      "Tôi sợ sẽ mất gì nếu tôi dừng lại và cam kết một mối quan hệ hay một công việc dài hạn?",
+      "Persona \"người tự do, phiêu lưu\" của tôi đang che giấu nỗi sợ gì bên trong?",
+      "Khi cảm thấy chán nản, tôi thường làm gì để thoát khỏi cảm giác đó? Hành động đó giúp hay làm sâu thêm vết thương?",
+      "Bóng tối của tôi muốn tôi biết điều gì về khả năng xây dựng căn cứ ổn định?"
+    ],
+    "loi_ich_khi_su_dung": [
+      "Giảm hành vi thay đổi cưỡng chế và cam kết vô lý.",
+      "Tăng khả năng hoàn thành mục tiêu dài hạn mà không cảm thấy bị mất tự do.",
+      "Phát triển sự An toàn nội tâm, không phụ thuộc vào sự thay đổi bên ngoài.",
+      "Chuyển đổi năng lượng phiêu lưu thành sáng tạo có phương hướng.",
+      "Rành rõ ranh giới giữa khám phá lành mạnh và trốn tránh tâm lý."
+    ],
+    "bao_canh": "Nội dung này chỉ mang mục đích phát triển bản thân và giáo dục tâm lý; không thay đổi cho tư vấn lâm sàng, chẩn đoán bệnh tâm thần, hay welche bói toán. Nếu người dùng trải nghiệm khủng hoảng cảm xúc nghiêm trọng, nên tìm kiếm sự hỗ trợ từ chuyên gia tâm lý uy tín."
+  },
+  "meta": {
+    "phiien_ban": "1.0",
+    "ngay_soan_thao": "2024",
+    "du_an": "MINH TRIẾT PHƯƠNG ĐÔNG - Ứng dụng triết học và tâm thực hành Đông phương",
+    "nguyen_ly_chinh_sach": "Không mê tín dị đoan; căn cứ vào chánh đạo học thuật, tâm lý học chứng và khoa học hành vi hiện đại."
+  }
+}
