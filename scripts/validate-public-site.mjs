@@ -143,7 +143,7 @@ const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 
 assert.match(pricing, /199\.000đ/u);
 const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
-assert.match(workshop, /Xưởng Soạn Sớ/u);
+assert.match(workshop, /Xưởng Sớ Hán Nôm/u);
 
 for (const path of [
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
@@ -246,6 +246,8 @@ const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/
 assert.ok(ritualCollections.collections.length >= 1);
 assert.ok(ritualCollections.collections.every(entry => !Object.hasOwn(entry, 'evidence') && !Object.hasOwn(entry, 'source_status')));
 const publicKhoaPage = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+assert.match(publicKhoaPage, /location\.replace\("\/xuong-so\/"\)/u, 'Legacy Sớ route must redirect to the Hán/Nôm-only workshop.');
+assert.doesNotMatch(publicKhoaPage, /VĂN SỚ LỄ PHỔ THÔNG|Kính mong được soi xét|YÊU CẦU SOẠN SỚ PDF/u, 'Legacy Quốc ngữ Sớ generator must not be included in public output.');
 assert.doesNotMatch(publicKhoaPage, /rightsLabels|Mở nguồn gốc|Quyền văn bản:|Nguồn đối chiếu:/u);
 assert.ok(['../data/catalog/so-register-extended.json', '../data/catalog/ritual-evidence-register.json', '../data/catalog/ritual-collections.json'].every(path => publicAppSw.includes(path)));
 const publicRitual = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-monograph-thuy-luc.json'), 'utf8'));
