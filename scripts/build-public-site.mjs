@@ -60,7 +60,39 @@ const pages = [
   ['public-site/bien-khao/sinh-trac-van-tay-dan-nhap.html', 'bien-khao/sinh-trac-van-tay-dan-nhap.html']
 ];
 
+
 for (const [source, target] of pages) await copyFile(source, target);
+
+// Upgrade the existing learning-path page as the tenth space; do not create a duplicate course corpus.
+await copyFile('public-site/research/lo-trinh-hoc-tap.html', 'hoc-vien/index.html');
+const academyPath = resolve(out, 'hoc-vien/index.html');
+let academyHtml = await readFile(academyPath, 'utf8');
+academyHtml = academyHtml
+  .replace(/<title>[^<]*<\/title>/u, '<title>Học viện Minh Triết Phương Đông 東方明哲 · Hệ thống học tập</title>')
+  .replace('<h1>Lộ trình học từ sơ đến chuyên</h1>', '<h1>Học viện Minh Triết</h1>')
+  .replace('Lộ trình học từ sơ đến chuyên', 'Học viện Minh Triết')
+  .replace('Khóa học Minh Triết Phương Đông từ sơ học đến nghiên cứu chuyên sâu.', 'Học viện Minh Triết Phương Đông — lộ trình học tập từ nhập môn đến nghiên cứu chuyên sâu.');
+academyHtml = academyHtml.replace('/research/', '/bien-khao/').replace('/bien-khao/han-nom-khoa-nghi.html', '/preview-site/');
+const priceStart = academyHtml.indexOf('<div class="course-price">');
+if (priceStart >= 0) {
+  const tags = /<\/?div\b[^>]*>/gu;
+  tags.lastIndex = priceStart;
+  let depth = 0, match, priceEnd = -1;
+  while ((match = tags.exec(academyHtml))) {
+    if (match[0].startsWith('</')) depth -= 1;
+    else depth += 1;
+    if (depth === 0) { priceEnd = tags.lastIndex; break; }
+  }
+  if (priceEnd > priceStart) {
+    const neutralStatus = '<div class="course-price"><div><small>TRẠNG THÁI CHƯƠNG TRÌNH</small><strong>Chưa công bố học phí</strong><p>Học phí, thời lượng, quyền lợi và lịch học chỉ được công bố sau khi Founder duyệt và chương trình được nghiệm thu.</p></div><div><span class="course-status">Đang hoàn thiện giáo trình</span><p class="course-note">Chưa mở đăng ký, chưa thu tiền và chưa kích hoạt thanh toán.</p></div></div>';
+    academyHtml = academyHtml.slice(0, priceStart) + neutralStatus + academyHtml.slice(priceEnd);
+  }
+}
+academyHtml = academyHtml.replace(/<a href="https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/[^"]*">PubMed systematic review<\/a>/u, 'Tư liệu kiểm chứng được lưu trong hồ sơ nghiên cứu nội bộ.');
+academyHtml = academyHtml.replace(/<a href="https?:\/\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gu, '$1');
+if (/https?:\/\//u.test(academyHtml)) throw new Error('External URL remains in the public Academy artifact.');
+await writeFile(academyPath, academyHtml, 'utf8');
+
 
 // Export a clean customer-facing All-in-One page; retain the complete MIT notice without publishing repository internals.
 const publicToolPath = resolve(out, 'tools/minh-triet-all-in-one-offline.html');
@@ -281,7 +313,7 @@ const researchIndex = '<!doctype html><html lang="vi"><meta charset="utf-8"><met
 await writeFile(resolve(out, 'bien-khao/index.html'), researchIndex, 'utf8');
 
 const urls = [
-  '/', '/minh-triet-phuong-dong/', '/preview-site/', '/phong-thuy/',
+  '/', '/minh-triet-phuong-dong/', '/preview-site/', '/phong-thuy/', '/hoc-vien/',
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
