@@ -1,0 +1,381 @@
+{
+  "thong_tin_chung": {
+    "ten_app": "Minh Triết Phương Đông",
+    "de_tai": "Nghệ thuật dùng người và sắp xếp nhân sự doanh nghiệp dựa trên sự tương sinh Ngũ Hành và năng lực hành vi",
+    "phien_ban_chuan_nghiencuu": "1.0.0",
+    "ngon_ngu_xuat_ban": "vi-VN",
+    "ngay_soan_thanh": "2024-06-01",
+    "muc_tieu_ung_dung": "Cung cấp khuôn khổ ra quyết định nhân sự, cấu trúc nhóm và kế hoạch kế thừa dựa trên mô hình tương sinh Ngũ Hành được giải thích lại bằng khoa học hành vi và tâm lý học chiều sâu, hoàn toàn phi mê tín.",
+    "cach_su_dung_json": "Tập tin này là tiêu chuẩn nghiên cứu để lập trình viên, nhà thiết kế UX và nhà khoa học hành vi xây dựng các module tính năng của ứng dụng."
+  },
+  "nguyen_tac_duong_dai": {
+    "phi_me_tin": true,
+    "khong_co_du_boi_tinh_chat": true,
+    "co_nhan_xet_va_phai_lam_sang_loc": true,
+    "bao_mat_du_lieu_ca_nhan": "Tuân thủ GDPR và luật bảo mật thông tin người dùng tại Việt Nam",
+    "su_dung_an_toan": "Ngũ Hành chỉ được dùng như một métaphor cấu trúc năng lực, không dùng để định mệnh hoặc đánh giá giá trị con người"
+  },
+  "nguon_nghiencuu": {
+    "1_nguyen_tac_han_nom": {
+      "ten_kinh_sach": "Thư Kinh – Hồng Phạm (洪範)",
+      "trich_van_ban_goc": [
+        {
+          "vi_tri": "Hồng Phạm, Chương 1",
+          "han": "曰：一曰五行，一曰五時，一曰八政。... 第一曰五行：第一曰水，第二曰火，第三曰木，第四曰金，第五曰土。水曰潤下，火曰炎上，木曰曲直，金曰從革，土曰稼穡。",
+          "nom": "【云：一曰五行，一曰五時，一曰八政。... 第一曰五行：第一曰水，第二曰火，第三曰木，第四曰金，第五曰土。水曰潤下，火曰炎上，木曰曲直，金曰從革，土曰稼穡。】",
+          "phan_am_viet_quoc_ngu": "Yát: Nhất đả Ngũ Hành, nhất đả Ngũ Thời, nhất đả Bát Chính. ... Nhất đả Ngũ Hành: nhất đả Thủy, nhĩ đả Hỏa, tam đả Mộc, tứ đả Kim, ngũ đả Thổ. Thủy vu Nhưỡng Hạ, Hỏa vu Yên Thượng, Mộc vu Khúc Trực, Kim vu Từ Cách, Thổ vu Giác Sắc."
+        }
+      ],
+      "nghia_giai_viet_goc": "Ngũ Hành là năm nguyên tố tự nhiên: Thủy (nước) có đặc tính thấm xuống, Hỏa (lửa) nóng lên trên, Mộc (gỗ) cong rồi thẳng, Kim (kim loại) chấp nhận thay đổi qua cắt tỉa, Thổ (đất) trồng trọt sinh sản. Trong Hồng Phạm, đây là phần nền của Bát Chính (chính sách nhà nước), dùng để quan sát tự nhiên và điều trị đời sống xã hội, không phải thuật bảo bội.",
+      "ung_dung_ve_nhan_su": "Dịch nghĩa hiện đại: Ngũ Hành dùng làm mô hình tương tác giữa các yếu tố trong hệ thống. Trong doanh nghiệp, 'nước' là thông tin tu tự, 'lửa' là năng lượng thi hành, 'gỗ' là tăng trưởng và lập kế hoạch, 'kim' là chuẩn mực và kiểm soát, 'đất' là ổn định và vận hành."
+    }
+  },
+  "dich_chu_giai_tay_ban": [
+    {
+      "stt": 1,
+      "ten_hoc_gia": "James Legge",
+      "quoc_tich": "Anh",
+      "ten_tac_pham": "The Chinese Classics, Vol. III: The Shoo King (Thư Kinh)",
+      "nam_xuat_ban": 1865,
+      "phan_dich_bien_dich": "Legge dịch Hồng Phạm theo hướng đạo đức chính trị. Ông dịch 'five elements' và kết nối chúng với 'the great plan' của vua, xem đó là triết lý trị quốc cổ đại, gắn liền với Thần Mệnh (Mandate of Heaven).",
+      "trich_dan_lien_quan": "Legge's rendering of 'Water moistens downward, Fire flares upward...' emphasizes natural tendencies that a wise ruler must observe.",
+      "chu_giai_ve_quan_ly_nhan_su": "Legge nhấn mạnh vai trò của nhà lãnh đạo trong việc quan sát tự nhiên để điều hành nhân sự. Điều này tương đương với việc quản trị viên phải hiểu bản chất của từng nhân viên trước khi phân công.",
+      "han_che": "Dịch pháp thuộc thời kỳ đế quốc, dễ mang sắc thái bảo hộ, tuân quyền, ít tập trung vào năng lực hành vi cá nhân hiện đại."
+    },
+    {
+      "stt": 2,
+      "ten_hoc_gia": "Richard Wilhelm",
+      "quoc_tich": "Đức",
+      "ten_tac_pham": "I Ching / Das Buch der Wandel (Dịch Kinh)",
+      "nam_xuat_ban": 1923,
+      "phan_dich_bien_dich": "Wilhelm dịch Dịch Kinh với lời nói bản thảo của Carl Jung. Mặc dù Dịch Kinh không tập trung Ngũ Hành, Wilhelm chủ luận 'biến đổi' là tâm lý học của không cố định. Ông dịch các hexagram như biểu tượng trạng thái tinh thần.",
+      "trich_dan_lien_quan": "Wilhelm viết: 'The Book of Changes is not a book of wisdom in the sense of a system of doctrine, but a book of oracles...' - nhưng theo lenses của Jung, mỗi hình quẻ là một mẫu nguyên bản tâm lý.",
+      "chu_giai_ve_quan_ly_nhan_su": "Sự linh hoạt trong Dịch Kinh được Wilhelm/Jung hiểu là khả năng thích ứng của cá nhân trong tổ chức. Khi sắp xếp nhân sự, cần quan tâm đến 'thời điểm thay đổi' hơn là gán nhãn cố định.",
+      "han_che": "Wilhelm không dịch trực tiếp Hồng Phạm nên không có chi tiết Ngũ Hành; chỉ dùng làm bổ sung về triết học biến đổi."
+    },
+    {
+      "stt": 3,
+      "ten_hoc_gia": "Thomas Cleary",
+      "quoc_tich": "Mỹ",
+      "ten_tac_pham": "The Essential Tao / The Confucian Analects / The Art of War (Bản dịch các kinh sách Đạo, Nho, binh học)",
+      "nam_xuat_ban": "Các năm 1980-1990",
+      "phan_dich_bien_dich": "Cleary dịch theo hướng thực hành lãnh đạo và chiến lược. Ông dịch các đoạn về 'vô vi' (wú wéi) và 'tự nhiên' như cách quản trị không can thiệp quá mức, để người lao động phát huy strong point.",
+      "trich_dan_lien_quan": "Trong Tao Te Ching, Cleary dịch: 'The best ruler is one whose existence is barely known by the people.'",
+      "chu_giai_ve_quan_ly_nhan_su": "Áp dụng vào app: không nên ép một nhân viên vào vai trò mọc họa; mà nên sắp xếp môi trường để năng lực tự nhiên phát huy (fit between person and environment).",
+      "han_che": "Cleary ít đi sâu vào phân cấp Ngũ Hành; mạnh về Đạo giáo, ít về 第五章 của Thư Kinh."
+    },
+    {
+      "stt": 4,
+      "ten_hoc_gia": "Alan Watts",
+      "quoc_tich": "Anh/Mỹ",
+      "ten_tac_pham": "Tao: The Watercourse Way",
+      "nam_xuat_ban": 1975,
+      "phan_dich_bien_dich": "Watts giải thích Đạo như dòng chảy của nước, không phải tôn giáo mà là triết học hữu cơ. Ông khuyên con người theo dòng chảy tự nhiên thay vì phản kháng.",
+      "trich_dan_lien_quan": "Watts viết: 'To understand water is to understand the Tao: it flows around obstacles, never in a straight line, yet it reaches the sea.'",
+      "chu_giai_ve_quan_ly_nhan_su": "Trong app, các nhân viên có phong cách 'Thủy' nên được đặt vào vị trí đòi hỏi sự linh hoạt, thích ứng, giải quyết mâu thuẫn bằng cách đi quanh chướng ngại vật, không phải đối đầu.",
+      "han_che": "Watts là phổ giácizers, không phải dịch giả học thuật; cần đối chiếu với bản gốc Hán Nôm trước khi đưa vào thuật toán."
+    }
+  ],
+  "phan_tich_hoc_giap": {
+    "1_tam_ly_huong_sau_carl_jung": {
+      "tu_ly_ve_co_ban": "Carl Jung phân tích tâm tố tập thể, mẫu nguyên bản (archetypes) và các loại tâm lý (Psychological Types). Ông không tin phong thủy hay trắc nghiệm số mệnh, nhưng coi các biểu tượng phương Đông là ngôn ngữ của tâm tố tập thể.",
+      "anh_ung_ngu_hanh_va_archetype": {
+        "Moc": {
+          "han_nom": "木",
+          "phan_am": "Mộc",
+          "nghia_ngu_hanh": "Sinh trưởng, giãn ra, uốn cong rồi thẳng.",
+          "archetype_jung": "Nhà tiên phong / Nhà sáng tạo (The Pioneer / Creator).",
+          "ham_muon_tam_ton": "Khám phá, phát triển, mở rộng.",
+          "dac_diem_nguoi_dung": "Sáng tạo, thích sự thay đổi, dễ bị chán nếu công việc lặp lại, giỏi lập chiến lược dài hạn.",
+          "vai_tro_doanh_nghiep": "Chiến lược gia, doanh nhân, người khởi x động dự án, R&D.",
+          "ham_ham_hoi_vi_cli": "ENTP, ENFP (theo MBTI tham khảo), cao chỉ số Open to Experience (Big Five)."
+        },
+        "Hoa": {
+          "han_nom": "火",
+          "phan_am": "Hỏa",
+          "nghia_ngu_hanh": "Nóng lên, sáng bừng, thi hành.",
+          "archetype_jung": "Nhà lãnh đạo / Người truyền cảm hứng (The Leader / Motivator).",
+          "ham_muon_tam_ton": "Thành công công nhận, ảnh hưởng, hành động.",
+          "dac_diem_nguoi_dung": "Năng lượng cao, giao tiếp tốt, quyết đoán, nhưng có thể thiếu kiên nhẫn với chi tiết.",
+          "vai_tro_doanh_nghiep": "Giám đốc kinh doanh, sale, truyền thông, trưởng dự án thi công.",
+          "ham_ham_hoi_vi_cli": "ENTJ, ESTJ, cao chỉ số Extraversion và Conscientiousness."
+        },
+        "Tho": {
+          "han_nom": "土",
+          "phan_am": "Thổ",
+          "nghia_ngu_hanh": "Nuôi dưỡng, trồng trọt, ổn định, trung thành.",
+          "archetype_jung": "Người bảo vệ / Người chăm sóc (The Guardian / Caregiver).",
+          "ham_muon_tam_ton": "An toàn, pertenancy, duy trì hệ thống.",
+          "dac_diem_nguoi_dung": "Kiên nhẫn, thành thật, giỏi quản trị vận hành, nhưng có thể kháng thay đổi đột ngột.",
+          "vai_tro_doanh_nghiep": "Nhân sự, tài chính, kế toán, vận hành, hậu cần.",
+          "ham_ham_hoi_vi_cli": "ISFJ, ESFJ, cao chỉ số Agreeableness và Conscientiousness."
+        },
+        "Kim": {
+          "han_nom": "金",
+          "phan_am": "Kim",
+          "nghia_ngu_hanh": "Thu hoặt, cắt tỉa, chính xác, công bằng.",
+          "archetype_jung": "Thẩm phán / Kiến trúc sư (The Judge / Architect).",
+          "ham_muon_tam_ton": "Chính xác, công lý, chất lượng, cấu trúc.",
+          "dac_diem_nguoi_dung": "Phân tích, kiên quan, chú ý chi tiết, giỏi kiểm soát chất lượng, có thể bị coi là quá khắt khe.",
+          "vai_tro_doanh_nghiep": "Kiểm toán, chất lượng, pháp lý, phân tích dữ liệu, KPI.",
+          "ham_ham_hoi_vi_cli": "ISTJ, INTJ, cao chỉ số Conscientiousness, thấp Agreeableness trong bối cảnh tranh chấp."
+        },
+        "Thuy": {
+          "han_nom": "水",
+          "phan_am": "Thủy",
+          "nghia_ngu_hanh": "Thấm xuống, thông minh, linh hoạt, thấm thía.",
+          "archetype_jung": "Triết gia / Người tham mưu (The Sage / Advisor).",
+          "ham_muon_tam_ton": "Hiểu biết, thông thái, đi theo dòng chảy.",
+          "dac_diem_nguoi_dung": "Linh hoạt, lắng nghe tốt, giải quyết phức tạp bằng cách đơn giản hóa, nhưng có thể thiếu quyết đoán trong một số trường hợp.",
+          "vai_tro_doanh_nghiep": "Nghiên cứu, công nghệ thông tin, tư vấn, xử lý khủng hoảng, kế hoạch dự phòng.",
+          "ham_ham_hoi_vi_cli": "INTP, INFJ, cao chỉ số Openness và Introversion."
+        }
+      },
+      "ung_dung_app": {
+        "cau_hinh_loai_tinh_cach": "Sử dụng thang đo tâm lý học chuẩn (ví dụ: Big Five Inventory, không dùng MBTI làm cơ sở quyết định đơn độc).",
+        "mat_ning_an_hang": "Ứng dụng gợi ý mẫu nguyên bản tương ứng, nhưng phải gắn nhãn rõ: 'Đây là métaphor, không phải chẩn đoán tâm lý'.",
+        "tinh_nang": "Báo cáo 'cân bằng năng lực nhóm' dựa trên sự tương sinh: ví dụ nhóm có quá nhiều 'Kim' cần bổ sung 'Thủy' để giảm độ cứng nhắc; quá nhiều 'Hỏa' cần 'Thổ' để ổn định."
+      }
+    },
+    "2_khoa_hoc_hanh_vi_hien_dai": {
+      "mo_hinh_keu_khai": [
+        "Big Five (OCEAN): Mở ries (Openness), Tận tâm (Conscientiousness), Hướng ngoại (Extraversion), Hoà thuận (Agreeableness), Độ bất ổn cảm xúc (Neuroticism)",
+        "DISC: Dominance, Influence, Steadiness, Conscientiousness",
+        "Belbin Team Roles: Shaper, Coordinator, Plant, Resource Investigator, Monitor Evaluator, Teamworker, Implementer, Completer Finisher, Specialist",
+        "Competency Iceberg: Kỹ năng bề mặt (kiến thức, kỹ năng) và yếu tố ẩn nấp (tính cách, động cơ)",
+        "Situational Leadership (Hersey-Blanchard): phong cách lãnh đạo phù hợp với mức độ sẵn sàng của nhân viên"
+      ],
+      "he_thong_danh_gia_nang_luc": {
+        "buoc_1_thu_thap_du_lieu": "Người dùng làm trắc nghiệm hành vi chuẩn hóa (không hỏi ngày tháng năm sinh, không hỏi tương hợp tu vi).",
+        "buoc_2_danh_gia_chi_so": "Tính điểm trên 5 chiều hành vi tương ứng mettat Ngũ Hành: Tăng trưởng (Mộc), Thi hành (Hỏa), ổn định (Thổ), Chuẩn mực (Kim), Linh hoạt (Thủy).",
+        "buoc_3_phan_tich_tuong_sinh": "Thuật toán gợi ý cặp mentor-mentee: người cao điểm Mộc hỗ trợ người cao điểm Hỏa (giống Mộc sinh Hỏa: tư duy sinh ra hành động). Người cao điểm Thổ hỗ trợ người cao điểm Kim (Thổ sinh Kim: hệ thống chuẩn hóa tạo ra kiểm soát chất lượng).",
+        "buoc_4_canh_bao_tuong_khac": "Đánh dấu rủi ro khi hai người cao điểm Kim và Mộc cùng làm việc trực tiếp quá nhiều (Kim khắc Mộc: kiểm soát quá mức có thể thắt nút sáng tạo), cần có trung gian Thổ hoặc Thủy.",
+        "buoc_5_ke_hoach_ke_thua": "Dự phòng kế thừa lãnh đạo: nếu quản lý cao điểm Hỏa thì nên đào tạo người theo thứ tự Thổ (ổn định) hoặc Thủy (linh hoạt) để đảm bảo tính bền vững."
+      },
+      "ran_gioi_va_dieu_kien_su_dung": [
+        "Không sử dụng để tuyển chọn hoặc sa thải nhân viên đơn lẻ.",
+        "Phải kết hợp với phỏng vấn có cấu trúc, KPI thực tế và phản hồi 360 độ.",
+        "Người dùng phải được đồng ý rõ ràng trước khi lưu trữ dữ liệu hành vi.",
+        "Kết quả chỉ là đề xuất, quyết định cuối cùng thuộc về quản trị viên con người.",
+        "Cập nhật mô hình ít nhất mỗi 12 tháng dựa trên dữ liệu hiệu suất thực tế của doanh nghiệp."
+      ]
+    }
+  },
+  "ket_cau_du_lieu_app_keuan": {
+    "truyen_thong_5_hanh": [
+      {
+        "ma": "MOCT",
+        "ten": "Mộc",
+        "han_nom": "木",
+        "phan_am": "Mộc",
+        "nghia_ban_than": "Sinh trưởng, giãn ra",
+        "vi_tri_tron": 1,
+        "sinh_ra": "Hỏa",
+        "khac_boi": "Thổ",
+        "duoc_bo_sinh_bang": "Thủy",
+        "duoc_khac_bang": "Kim"
+      },
+      {
+        "ma": "HOAT",
+        "ten": "Hỏa",
+        "han_nom": "火",
+        "phan_am": "Hỏa",
+        "nghia_ban_than": "Nóng lên, thi hành",
+        "vi_tri_tron": 2,
+        "sinh_ra": "Thổ",
+        "khac_boi": "Kim",
+        "duoc_bo_sinh_bang": "Mộc",
+        "duoc_khac_bang": "Thủy"
+      },
+      {
+        "ma": "THOT",
+        "ten": "Thổ",
+        "han_nom": "土",
+        "phan_am": "Thổ",
+        "nghia_ban_than": "Nuôi dưỡng, ổn định",
+        "vi_tri_tron": 3,
+        "sinh_ra": "Kim",
+        "khac_boi": "Thủy",
+        "duoc_bo_sinh_bang": "Hỏa",
+        "duoc_khac_bang": "Mộc"
+      },
+      {
+        "ma": "KIMT",
+        "ten": "Kim",
+        "han_nom": "金",
+        "phan_am": "Kim",
+        "nghia_ban_than": "Cắt tỉa, chuẩn mực",
+        "vi_tri_tron": 4,
+        "sinh_ra": "Thủy",
+        "khac_boi": "Mộc",
+        "duoc_bo_sinh_bang": "Thổ",
+        "duoc_khac_bang": "Hỏa"
+      },
+      {
+        "ma": "THUYT",
+        "ten": "Thủy",
+        "han_nom": "水",
+        "phan_am": "Thủy",
+        "nghia_ban_than": "Thấm xuống, linh hoạt",
+        "vi_tri_tron": 5,
+        "sinh_ra": "Mộc",
+        "khac_boi": "Hỏa",
+        "duoc_bo_sinh_bang": "Kim",
+        "duoc_khac_bang": "Thổ"
+      }
+    ],
+    "nang_luc_hanh_vi": [
+      {
+        "ma": "NL01",
+        "ten": "Lập chiến lược dài hạn",
+        "trong_so_moc": 0.9,
+        "trong_so_thuy": 0.3
+      },
+      {
+        "ma": "NL02",
+        "ten": "Giao tiếp truyền cảm",
+        "trong_so_hoa": 0.9,
+        "trong_so_moc": 0.2
+      },
+      {
+        "ma": "NL03",
+        "ten": "Quản trị vận hành ổn định",
+        "trong_so_tho": 0.9,
+        "trong_so_hoa": 0.1
+      },
+      {
+        "ma": "NL04",
+        "ten": "Kiểm soát chất lượng",
+        "trong_so_kim": 0.9,
+        "trong_so_tho": 0.2
+      },
+      {
+        "ma": "NL05",
+        "ten": "Thích ứng & giải quyết vấn đề phức tạp",
+        "trong_so_thuy": 0.9,
+        "trong_so_kim": 0.1
+      }
+    ],
+    "luat_tuong_sinh_nhan_su": [
+      {
+        "bo_sinh": "Mộc",
+        "duoc_sinh": "Hỏa",
+        "nghia_ngu_hanh": "Gỗ sinh ra lửa",
+        "nghia_nhan_su": "Nhân viên tư duy chiến lược (Mộc) là mentor thích hợp cho người thi hành/action (Hỏa).",
+        "do_tin_cay": 0.75
+      },
+      {
+        "bo_sinh": "Hỏa",
+        "duoc_sinh": "Thổ",
+        "nghia_ngu_hanh": "Lửa tạo ra đất (tro bụi)",
+        "nghia_nhan_su": "Nhân viên năng lượng cao (Hỏa) cần người quản trị vận hành (Thổ) để biến ý tưởng thành hệ thống ổn định.",
+        "do_tin_cay": 0.70
+      },
+      {
+        "bo_sinh": "Thổ",
+        "duoc_sinh": "Kim",
+        "nghia_ngu_hanh": "Đất sinh kim loại",
+        "nghia_nhan_su": "Hệ thống quản trị (Thổ) tạo ra tiêu chuẩn và kiểm soát chất lượng (Kim).",
+        "do_tin_cay": 0.80
+      },
+      {
+        "bo_sinh": "Kim",
+        "duoc_sinh": "Thủy",
+        "nghia_ngu_hanh": "Kim làm lỏng thuỷ",
+        "nghia_nhan_su": "Tiêu chuẩn rõ ràng (Kim) giúp người tư vấn, R&D (Thủy) làm việc có hướng nhưng vẫn linh hoạt.",
+        "do_tin_cay": 0.65
+      },
+      {
+        "bo_sinh": "Thủy",
+        "duoc_sinh": "Mộc",
+        "nghia_ngu_hanh": "Thủy nuôi cây",
+        "nghia_nhan_su": "Thông tin và tri thức (Thủy) nuôi dưỡng năng lực sáng tạo, tăng trưởng (Mộc).",
+        "do_tin_cay": 0.85
+      }
+    ],
+    "luat_tuong_khac_canh_bao": [
+      {
+        "bo_khac": "Kim",
+        "bi_khac": "Mộc",
+        "nghia_ngu_hanh": "Kim chặt gỗ",
+        "nghia_nhan_su": "Người kiểm soát khắt khe (Kim) có thể thắt nút sáng tạo (Mộc) nếu làm việc trực tiếp liên tục.",
+        "khuyen_kich": "Nên có vai trò Thổ (trung gian) hoặc Thủy (thông thoáng) trong nhóm."
+      },
+      {
+        "bo_khac": "Mộc",
+        "bi_khac": "Thổ",
+        "nghia_ngu_hanh": "Gỗ cõi đất",
+        "nghia_nhan_su": "Nhân viên thích thay đổi (Mộc) có thể làm loạn quy trình ổn định (Thổ).",
+        "khuyen_kich": "Phân chia rõ ranh giới quyền hạn."
+      },
+      {
+        "bo_khac": "Thổ",
+        "bi_khac": "Thủy",
+        "nghia_ngu_hanh": "Đất chống chặn nước",
+        "nghia_nhan_su": "Quy trình cứng nhắc (Thổ) có thể chậm trễ sự linh hoạt (Thủy).",
+        "khuyen_kich": "Tối ưu quy trình, không lo ngại thí nghiệm nhỏ."
+      },
+      {
+        "bo_khac": "Thủy",
+        "bi_khac": "Hỏa",
+        "nghia_ngu_hanh": "Nước dập tắt lửa",
+        "nghia_nhan_su": "Người quá thận trọng, chậm chạp (Thủy) có thể làm kiệt quế nhiệt huyết (Hỏa).",
+        "khuyen_kich": "Đặt vào giai đoạn khác nhau của dự án."
+      },
+      {
+        "bo_khac": "Hỏa",
+        "bi_khac": "Kim",
+        "nghia_ngu_hanh": "Lửa luyện kim",
+        "nghia_nhan_su": "Nhân viên hoạt batzekoàng (Hỏa) có thể xung đột với người chú tâm chi tiết, chất lượng (Kim).",
+        "khuyen_kich": "Cân bằng giữa tốc độ và chất lượng bằng OKR rõ ràng."
+      }
+    ],
+    "vi_du_su_dung_thuc_te": {
+      "ke_hoach": "Xây dựng nhóm ra mắt sản phẩm mới.",
+      "nhan_vien": [
+        {
+          "ma": "NV01",
+          "ten": "An",
+          "diem_cao_nhat": "Mộc",
+          "dich_vu": "Chiến lược sản phẩm",
+          "muon_huy": "Sáng tạo, tự do"
+        },
+        {
+          "ma": "NV02",
+          "ten": "Bình",
+          "diem_cao_nhat": "Hỏa",
+          "dich_vu": "Truyền thông, bán hàng",
+          "muon_huy": "Thành công công cộng"
+        },
+        {
+          "ma": "NV03",
+          "ten": "Châu",
+          "diem_cao_nhat": "Thổ",
+          "dich_vu": "Quản lý dự án, vận hành",
+          "muon_huy": "Hoàn thành đúng tiến độ"
+        },
+        {
+          "ma": "NV04",
+          "ten": "Dung",
+          "diem_cao_nhat": "Kim",
+          "dich_vu": "Kiểm thử chất lượng, QA",
+          "muon_huy": "Chuẩn mực, không sai sót"
+        },
+        {
+          "ma": "NV05",
+          "ten": "Em",
+          "diem_cao_nhat": "Thủy",
+          "dich_vu": "Nghiên cứu người dùng, UX",
+          "muon_huy": "Hiểu sâu, linh hoạt"
+        }
+      ],
+      "de_xuat_app": "Góp NV01 (Mộc) làm mentor cho NV02 (Hỏa) theo luật Mộc sinh Hỏa. Góp NV03 (Thổ) và NV04 (Kim) làm cặp kiểm soát chất lượng theo luật Thổ sinh Kim. NV05 (Thủy) được đặt làm cầu nối giữa sáng tạo và thực thi để tránh xung đột Kim-Mộc. Không nên để NV04 (Kim) trực tiếp chỉ đạo NV01 (Mộc) trong giai đoạn khởi tạo vì nguy cơ Kim khắc Mộc."
+    }
+  },
+  "rung_ran_va_gioi_han": {
+    "ly_do_khong_co_du_boi": "Ngũ Hành trong Thư Kinh là công cụ quan sát tự nhiên và điều hành xã hội, không phải bói toán. Ứng dụng từ chối mọi chức năng đoán số mệnh,择 ngày giờ, hoặc quyết định nhân sự dựa trên lá số tu vi.",
+    "bat_buoc_co_nhan_xet": "Mọi gợi ý từ app phải đi kèm giải thích khoa học hành vi và cho phép quản lý tác động/thay đổi.",
+    "tu_choi_dinh_linh_hon": "Từ chối gán nhãn 'tốt' hay 'xấu' cho bất kỳ yếu tố nào. Mỗi yếu tố đều có giá trị tuỳ ngữ cảnh doanh nghiệp.",
+    "duong_dieu_hoa": "Nếu phát hiện người dùng sử dụng app để phân biệt đối xử, bộ lọc đạo徳 sẽ tự động khóa tính năng và yêu cầu đào tạo lại."
+  }
+}
