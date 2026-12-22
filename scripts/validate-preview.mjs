@@ -85,7 +85,14 @@ assert.equal(algorithms.algorithms.length,12);
 assert.ok(assessment.measures.length>=1&&intake.stages.length>=1);
 assert.ok(calligraphy.styles.some(s=>s.id==='kuangcao')&&calligraphy.styles.some(s=>s.id==='xingshu'));
 assert.ok(calligraphy.works.length>=10,'calligraphy catalogue should preserve the ten editorial text entries.');
-assert.equal(calligraphy.status,'curation_workspace_no_verified_artwork_images_yet','catalogue entries must not be mistaken for verified calligraphy artwork images.');
+assert.equal(calligraphy.status,'curation_workspace_with_two_met_open_access_objects','calligraphy artwork catalogue status must be explicit.');
+assert.equal(calligraphy.artworks.length,2,'two source-verified Met artwork records should be present.');
+for(const artwork of calligraphy.artworks){
+ assert.ok(artwork.id&&artwork.title&&artwork.artist&&artwork.period&&artwork.medium&&artwork.accession_number);
+ assert.match(artwork.catalogue_url,/^https:\/\//);
+ assert.match(artwork.image_url,/^https:\/\//);
+ assert.equal(artwork.rights_status,'PUBLIC_DOMAIN_LABELLED_BY_MET');
+}
 assert.ok(ritual.editorial_stages.length>=8);
 assert.equal(translationSample.record_id,'MT-TEXT-THIEN-TU-VAN-001');
 assert.equal(ritualMonograph.record_id,'MT-RITUAL-THUY-LUC-RESEARCH-001');
