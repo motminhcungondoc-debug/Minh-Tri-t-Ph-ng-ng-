@@ -274,6 +274,12 @@ assert.match(publicNotice, /MIT License/u);
 assert.match(publicNotice, /Copyright \(c\) 2026 guan/u);
 assert.doesNotMatch(publicNotice, /github\.com\/qingshano|85479622197efde01d98199ded59a91871e12660/u);
 
+const hanNomWorkshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
+assert.match(hanNomWorkshop, /id="hanNomText"/u, 'Sớ workshop must accept only user-supplied Hán/Nôm text.');
+assert.match(hanNomWorkshop, /const latin=\/\[A-Za-zÀ-ỹ\]\/u/u, 'Sớ workshop must reject Latin/Quốc ngữ characters.');
+assert.doesNotMatch(hanNomWorkshop, /VĂN SỚ LỄ PHỔ THÔNG|Bản mẫu phổ thông|Kính mong được soi xét/u,
+  'Public Sớ workshop must not generate Quốc ngữ Sớ text.');
+
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
 for (const file of jsonFiles) JSON.parse(await readFile(resolve(root, file), 'utf8'));
 
