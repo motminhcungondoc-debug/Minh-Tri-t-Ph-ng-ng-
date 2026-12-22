@@ -1,0 +1,120 @@
+{
+  "ung_dung": "MINH TRIẾT PHƯƠNG ĐÔNG",
+  "de_tai": "Hexagram 10 (Yi) – Joyous: Synthesis of I Ching leadership archetypes, Confucian virtue from Luận Ngữ, and positive psychology findings on joy and well‑being",
+  "loai_chuan": "Nghiên cứu chuẩn học thuật quốc tế",
+  "quai_so": 10,
+  "ten_quai_chinh_thuc": "Lữ (履)",
+  "ten_viet_nam": "Lữ Tiếp",
+  "ten_de_tai_nguoi_dung": "Hân lạc (Joyous)",
+  "ghi_chu_chinh_xac": "Trong Dịch Kinh truyền thống, Quái 10 là 履 (Lữ/Tiếp), còn Quái 58 là 兌 (Đoái/Hân lạc). Nội dung này giữ mã Quái 10 theo đề tài và tích hợp khía cạnh hân lạc từ tâm lý học tích cực, không phải mỹ hóa bản dịch.",
+  "tieu_chuan_ba_goc_nhin": {
+    "goc_nhin_1_nguyen_tac_han_nom": {
+      "van_ban_dich_kinh": "履，履虎尾，不咥人，亨。",
+      "dich_ngung_tieng_viet": "Lữ: Lẫm cẩu vi, không xát người, Hêng.",
+      "phien_am_han_viet": {
+        "履": "Lữ",
+        "虎": "Hổ",
+        "尾": "Duy",
+        "不": "Bất",
+        "咥": "Xát",
+        "人": "Nhân",
+        "亨": "Hêng"
+      },
+      "chu_giai_co_dien": "Theo chú thích Chu Hí ảnh hưởng Khổng Tử: Người quân tử biết lẫm lặn trong môi trường nguy hiểm, giữ trung chính thì đạt được thành công (Hêng).",
+      "lien_ket_luan_ngu": [
+        {
+          "trich_dan": "君子泰乎，不骄也。",
+          "nguon": "Luận Ngữ – Tương Đạt",
+          "dich_viet": "Kun tử thái độ, không kiêu ngạo.",
+          "phan_binh": "Kết nối thái độ cẩn thận (lẫm cẩu hổ) với đức tính không kiêu ngạo của kun tử, tạo nền tảng đạo đức cho lãnh đạo."
+        }
+      ],
+      "luu_y_van_ban": "Hán Nôm được trích theo bản kinh Dịch Kinh chuẩn; phiên âm dùng Hán Việt phổ biến tại Việt Nam."
+    },
+    "goc_nhin_2_doi_chieu_hoc_gia_tay": {
+      "richard_wilhelm": {
+        "ten": "Richard Wilhelm",
+        "quoc_tich": "Đức",
+        "trinh_ba": "I Ching / Das I Ging (1923)",
+        "dich_va_binh_luan_tieng_viet": "Dịch Quái 10 là 'Treading' (Lẫm bước). Wilhelm nhấn mạnh sự cẩn thận khi đi vào vùng nguy hiểm (lẫm cẩu hổ); thành công đến từ việc tôn trọng ranh giới, không khiêu khích sức mạnh thô bạo. Đây là mô hình lãnh đạo điều độ và nhận thức rủi ro."
+      },
+      "james_legge": {
+        "ten": "James Legge",
+        "quoc_tich": "Scotland",
+        "trinh_ba": "The Chinese Classics (1882)",
+        "dich_va_binh_luan_tieng_viet": "Dịch Quái 10 là 'Treading'. Legge nhìn nhận qua lăng kính Confucian: nhân vật quân tử xử sự trong nguy hiểm mà không làm tổn thất nhân tính, thể hiện lễ chỉ và bản lĩnh đạo đức."
+      },
+      "thomas_cleary": {
+        "ten": "Thomas Cleary",
+        "quoc_tich": "Mỹ",
+        "trinh_ba": "The Taoist I Ching",
+        "dich_va_binh_luan_tieng_viet": "Cleary hướng về việc 'sẵn sàng thích nghi' với luồng thiên nhiên. Quái 10 được đọc là khả năng di chuyển linh hoạt trong hoàn cảnh phức tạp, không chống cự mạnh mẽ mà biết khi lùi khi tiến."
+      },
+      "alan_watts": {
+        "ten": "Alan Watts",
+        "quoc_tich": "Anh/Mỹ",
+        "trinh_ba": "Không có chú giải riêng cho Quái 10",
+        "gop_phan_triet_ly_tieng_viet": "Watts không viết về Quái 10, nhưng triết lý 'nhảy theo dòng suối' và 'hân lạc trong hiện tại' của ông cung cấp khung lý cho khía cạnh 'Joyous' của đề tài: vui vẻ không phải bắt buột mà là sự chấp nhận sự chảy chảy của đời."
+      },
+      "bieu_dien_gop_phang": [
+        "Wilhelm: tập trung vào hành vi cẩn thận trong nguy hiểm và tôn trọng ranh giới.",
+        "Legge: nhấn mạnh yếu tố Confucian – lễ chỉ, nhân tính, quân tử đạo.",
+        "Cleary: thích nghi linh hoạt, không chống cự với luồng sự kiện.",
+        "Watts: hân lạc là tình trạng chấp nhận hiện tại, không phải mục tiêu bên ngoài."
+      ]
+    },
+    "goc_nhin_3_tam_li_va_khoa_hoc_hanh_vi": {
+      "tam_li_chieu_sau_carl_jung": {
+        "nguyen_mau": "Quái 10 thể hiện nguyên mẫu 'Chiến binh lý trí' kết hợp 'Quan phiên quân tử'. Lẫm cẩu hổ là biểu tượng đối mặt với Bóng tối (Shadow) của bản thân mà không bị nuốt chửng.",
+        "phan_bien": "Điều này ánh xạ quá trình individuation: nhận thức ranh giới của ego, nhận thức yếu điểm nội tại, rồi hành động với ý thức thượng thức thay vì phản xạ thô bạo.",
+        "dong_nghia": "Tương đồng với ý tưởng synchronicity của Jung: sự phù hợp giữa hoàn cảnh bên ngoài và trạng thái tâm linh nội tại tạo nên cơ hội hành động đúng lúc."
+      },
+      "khoa_hoc_hanh_vi_hien_dai": {
+        "tam_li_hoc_tich_cuc": {
+          "mo_hong": "Mô hình PERMA (Martin Seligman)",
+          "ung_dung_vao_quai_10": "Hân lạc (Positive emotion) không phải vui tươi dang dở mà là sự yên tâm, thỏa mãn khi hành động theo đạo đức và ranh giới rõ ràng. Engagement và Meaning xuất phát từ việc sống theo giá trị cốt lõi, không mê tín."
+        },
+        "triet_tri_va_cbt": {
+          "phuong_phap": "Chữa trị nhận thức hành vi (CBT) và Chấp nhận cam kết (ACT)",
+          "ung_dung": "Thay niềm tin mê tín bằng chùm chú ý (mindfulness), định hình lại suy nghĩ về 'đặc hợp' và tập trung vào hành động có kiểm soát được."
+        },
+        "thoi_quen_va_lanh_dao": {
+          "nguon": "James Clear (Atomic Habits), BJ Fogg (Tiny Habits)",
+          "ung_dung": "Xây dựng thói quen kiểm tra ranh giới trong lãnh đạo, tương tự 'lẫm cẩu hổ': dừng lại, đánh giá rủi ro, sau đó hành động."
+        }
+      },
+      "nguyen_lys_khong_me_tin": [
+        "Không cung cấp số đoán hay dự báo tương lai.",
+        "Chỉ dùng văn bản kinh điển như nguyên liệu triết học và phản tibーng self-reflection.",
+        "Mọi khuyến nghị đều căn cứ vào bằng chứng khoa học hành vi và tâm lý học."
+      ]
+    }
+  },
+  "ung_dung_thuc_te_cho_app": {
+    "tinh_nang_kien_duoc": [
+      {
+        "ten": "Tạp chí suy ngẫm hàng ngày",
+        "mo_ta": "Người dùng ghi chú cảm xúc và hành động trong ngày, liên kết với bài học 'lẫm cẩu hổ' (nhận thức ranh giới)."
+      },
+      {
+        "ten": "Bộ theo dõi đức tính",
+        "mo_ta": "Dựa trên Luận Ngữ và Quái 10, theo dõi các hành vi: kiểm tra ranh giới, không kiêu ngạo, tôn trọng người khác."
+      },
+      {
+        "ten": "Chỉ số hân lạc (Joy Index)",
+        "mo_ta": "Đo lường sự thỏa mãn nội tại theo PERMA, không liên hệ với may rủi hay số đoán mistis."
+      },
+      {
+        "ten": "Hoàng hữu lãnh đạo",
+        "mo_ta": "Diễn giải các tình huống quản trị, ra quyết định trong nguy hiểm, áp dụng nguyên mẫu Jung và Wilhelm/Legge."
+      }
+    ],
+    "luong_tu_ung_dung": "Mọi nội dung được trình bày dưới dạng 'gợi ý tư duy' và 'công cụ phản tibーng', chứ không phải 'bói toán' hay 'thông điệp siêu nhiên'."
+  },
+  "meta": {
+    "ngon_ngu": "Tiếng Việt",
+    "chuoi_ma_ky_tu": "UTF-8",
+    "ngay_cap_nhat": "2024-06-01",
+    "do_tuoi_lam_cao": "Nghiên cứu học thuật, không phải tư vấn tâm lý lâm sàng"
+  }
+}
