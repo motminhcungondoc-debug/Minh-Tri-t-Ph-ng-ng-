@@ -1,0 +1,119 @@
+{
+  "deTai": "Văn khấn lễ Tất niên trong gia đình",
+  "chuDe": "Chuẩn văn cổ trang nghiêm: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa",
+  "ungDung": "Ứng dụng MINH TRIẾT PHƯƠNG ĐÔNG",
+  "nguonDuLieuThamKhaoDaCungCap": [
+    {
+      "ngonNgu": "EN",
+      "noiDung": "included plenty of famous love song from Ngô Thụy Miên, Đoàn Chuẩn, Nguyễn Văn Thưởng, Phạm Đình Chương,...This album obtained the highest sale of DIHAVINA",
+      "ghiChu": "Nguồn thuộc lĩnh vực âm nhạc, không có nội dung trực tiếp về văn khấn lễ Tất niên."
+    },
+    {
+      "ngonNgu": "ZH",
+      "noiDung": "Thẩm tra dự thảo Nghị quyết về chủ trương thành lập 4 phường Tân Định、Diên Khánh、Diên Lạc、Diên Điền [庆和省人民议会司法委员会审议关于设立新定区、演庆区、奠乐区、奠基区]. Báo Khánh Hoà",
+      "ghiChu": "Nguồn thuộc lĩnh vực hành chính địa phương Khánh Hoà, không liên quan trực tiếp đến văn khấn lễ Tất niên."
+    }
+  ],
+  "chuAnNghienCuu": {
+    "gocNhin1_NguyenTacHanNomVaPhienAm": {
+      "moTa": "Bản văn mẫu được trích theo phong cách Hán văn cổ trang, chữ Nôm sử dụng các chữ Hán đọc theo bản âm Việt Nam. Đây là văn bản định dạng cho ứng dụng, không phải bản thạch lont cụ thể nào.",
+      "vanBanGoc": {
+        "chuHan": "歲暮之辰，恭詣祖廟。\\n子孫稽首，拜上皇天、后土及列位祖先。\\n舊往新來，心清意正。\\n祈來年平安順遂，家和萬事興。",
+        "chuNom": "岁暮之辰，恭诣祖庙。\\n子孙稽首，拜上皇天、后土及列位祖先。\\n旧往新来，心清意正。\\n祈来年平安顺遂，家和万事兴。",
+        "lyDoChonVanBan": "Đưa ra cấu trúc chuẩn của lễ cúng Tất niên: khai thời điểm, kính triệu trời đất tổ tiên, tách cũ đón mới, tự hãm tâm tình, nguyện vọng năm mới."
+      },
+      "phienAmHanViet": [
+        "Tử mộc chi thân, cung nghệ tổ miếu.",
+        "Tử tôn kê thủ, bái thượng hoàng thiên, hậu thổ cấp vị tổ tiên.",
+        "Cựu tấn tân lai, tâm thanh ý chính.",
+        "Kỳ lai năm bình an thuận lợi, gia hòa vạn sự hưng."
+      ],
+      "dichNghia": [
+        "Vào thời cuối năm, kính lễ tại miếu tổ.",
+        "Con cháu cúi đầu, bái kiến Thượng Thiên, Hậu Thổ và các vị tiên tiền.",
+        "Đưa đi năm cũ, đón năm mới, tâm trong ý chính.",
+        "Nguyện năm tới bình an, thuận lợi, gia đình hòa thuận, vạn sự phát đạt."
+      ],
+      "cauTrucLeLoi": [
+        "Mở đầu: khai báo thời gian và đối tượng lễ bái.",
+        "Kính triệu: thanh bẩm trời, đất và tổ tiên.",
+        "Nội dung chính: tách cũ trả mới, tự hãm tâm tình.",
+        "Kết thúc: nguyện vọng cho năm mới, tâu bái."
+      ]
+    },
+    "gocNhin2_DoiChieuHocGiaTay": {
+      "lyDoKhungSoSanh": "Các học giả Richard Wilhelm, James Legge, Thomas Cleary và Alan Watts không dịch trực tiếp văn khấn lễ Tất niên Việt Nam. Dưới đây là khung so sánh triết học áp dụng các nguyên lý của họ vào văn bản này.",
+      "hoiGia": [
+        {
+          "ten": "Richard Wilhelm",
+          "linhVuc": "Dịch Dịch Kinh (I Ching), nghiên cứu văn hóa Đông Á",
+          "giaiThichCotLoi": "Nhấn mạnh sự biến đổi theo chu kỳ, ý thức về thời cơ và sự đồng bộ giữa trời và nhân gian.",
+          "ungDungVaoVanKhuan": "Lễ Tất niên được hiểu là một 'khai thời' (mở cửa chu kỳ thời gian), giúp người thực hành nhận biết sự chuyển tiếp từ năm cũ sang năm mới như quy luật tự nhiên, chứ không phải phép thuật."
+        },
+        {
+          "ten": "James Legge",
+          "linhVuc": "Dịch kinh truyền Nho học (Confucian Classics)",
+          "giaiThichCotLoi": "Nhấn trọng vào lễ nghi, hiếu đạo và vai trò của gia đình trong trật tự đạo đức xã hội.",
+          "ungDungVaoVanKhuan": "Văn khấn thể hiện lòng biết ơn đối với tổ tiên, duy trì kết nối hệ phả và giáo dục trách nhiệm đa thế hệ trong gia đình."
+        },
+        {
+          "ten": "Thomas Cleary",
+          "linhVuc": "Dịch văn bản Phật giáo và Đạo giáo",
+          "giaiThichCotLoi": "Nhấn vào tinh thanh, vô vi, quan sát đối tượng và sự hiện hữu của tâm.",
+          "ungDungVaoVanKhuan": "Câu 'tâm thanh ý chính' được đọc là chuẩn bị nội tâm trước khi hành động, không phải gọi REQUEST các thế lực siêu nhiên."
+        },
+        {
+          "ten": "Alan Watts",
+          "linhVuc": "Giải thích Thiền và Đạo giáo cho phương Tây",
+          "giaiThichCotLoi": "Nhấn vào chính thời (here and now), chân chính, và betracht lễ nghi như biểu trưng tham gia chứ không phải máy móc phép thuật.",
+          "ungDungVaoVanKhuan": "Lễ Tất niên là điểm neo tâm lý để hiện toàn ý thức vào khoảnh khắc chuyển năm, tạo sự kết thúc và khởi đầu rõ ràng."
+        }
+      ],
+      "ketLuanDoiChieu": "Sự tổng hợp cho thấy văn khấn không chỉ là lời cầu xin, mà là biểu tượng chuyển tiếp chu kỳ thời gian, kết nối đạo đức gia đình, tinh thanh nội tâm vàGrounding vào hiện tại."
+    },
+    "gocNhin3_TamLyVaKhoaHucHanhVi": {
+      "tamLyChieuSauJung": {
+        "nguyenMau": {
+          "ToTien": "Nguyên mẫu 'Người già khôn ngoan' (Senex), biểu thị sự tập hợp kinh nghiệm và tri thức của dòng dõi.",
+          "NguongGioi": "Giữa hai năm là không gian ngưỡng (liminal space), nơi tâm lý được mở ra để biến đổi.",
+          "KhoiDauLai": "Năm mới biểu hiện nguyên mẫu 'Sự tái sinh', thúc đẩy quá trình hội hợp cá nhân (individuation)."
+        },
+        "ungDung": "Người dùng được khuyến khích thừa nhận 'bóng' (thất bại, tiếc nuối) của năm cũ để không lặp lại, đồng thời tích cực định hình tương lai thông qua biểu tượng nghi thức."
+      },
+      "khoaHocHanhViHienDai": {
+        "tacDungBatDauMoi": "Mốc thời gian cuối năm kích thích động lực thay đổi hành vi (hiệu ứng bắt đầu mới).",
+        "thietLapYDinh": "Chuyển nguyện vọng thành kế hoạch cụ thể theo công thức 'Nếu tình huống X xảy ra, thì tôi sẽ hành động Y'.",
+        "giamLoAn": "Cấu trúc nghi thức lặp đi lặp lại tăng cảm giác kiểm soát và giảm lo âu trước sự không chắc chắn.",
+        "xacNhanBanThan": "Nói rõ giá trị cốt lõi trong văn khấn củng cố đồng nhất danh tính và cam kết.",
+        "khongMeTin": "Giá trị thực tế nằm ở hiệu ứng tâm lý và hành động cụ thể sau khi lễ, không tại bất kỳ lực siêu nhiên nào."
+      }
+    }
+  },
+  "huongDanSuDungTrongApp": [
+    {
+      "buoc": 1,
+      "tenBuoc": "Đọc và hiểu",
+      "chiTiet": "Xem nguyên văn chữ Hán, phiên âm Hán Việt và dịch nghĩa để nắm nội dung."
+    },
+    {
+      "buoc": 2,
+      "tenBuoc": "Suy ngẫm năm cũ",
+      "chiTiet": "Theo lăng kính Jung: liệt kê bài học, điểm thành công và 'bóng' cần giải quyết."
+    },
+    {
+      "buoc": 3,
+      "tenBuoc": "Thiết lập ý định",
+      "chiTiet": "Theo khoa học hành vi: viết 1-3 mục tiêu rõ ràng, có thể đo lường cho năm mới."
+    },
+    {
+      "buoc": 4,
+      "tenBuoc": "Thực hiện biểu tượng",
+      "chiTiet": "Đọc văn khấn, đốt hương hoặc cúi đầu làm điểm neo tập trung vào hiện tại (theo Alan Watts)."
+    },
+    {
+      "buoc": 5,
+      "tenBuoc": "Kết thúc bằng cam kết",
+      "chiTiet": "Kết thúc lễ bằng một hành động thực tế ngay lập tức (ví dụ: gọi điện cho người thân, lập kế hoạch chi tiêu)."
+    }
+  ]
+}
