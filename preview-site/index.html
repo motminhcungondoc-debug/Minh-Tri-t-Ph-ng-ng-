@@ -518,10 +518,11 @@ Promise.all([
  }
  [styles,advancedStyles].filter(Boolean).forEach(container=>container.addEventListener('click',event=>{const button=event.target.closest('[data-style]');if(button)chooseStyle(button.dataset.style)}));
  chooseStyle(coreStyles[0]?.id||c.styles[0]?.id);
+ const safeMuseumHref=value=>{try{const url=new URL(String(value));if(url.protocol==='https:'&&['www.metmuseum.org','collectionapi.metmuseum.org'].includes(url.hostname))return url.href;}catch{}return '#';};
  const artworkMount=document.querySelector('#calligraphyArtworks');
  if(artworkMount){
   const artworks=Array.isArray(c.artworks)?c.artworks:[];
-  artworkMount.innerHTML=artworks.map(item=>'<article class="card"><img loading="lazy" src="'+safeHref(item.image_url)+'" alt="'+safeText(item.title)+' — '+safeText(item.institution)+'" style="width:100%;height:220px;object-fit:contain;background:#f0eee5;border-radius:8px"><div class="eyebrow" style="margin-top:12px">'+safeText(item.script_style)+' · '+safeText(item.period)+'</div><h3>'+safeText(item.title)+'</h3><p class="tiny">'+safeText(item.artist)+' · '+safeText(item.attribution)+'</p><p class="tiny muted">'+safeText(item.medium)+' · '+safeText(item.dimensions)+'</p><p class="tiny muted">Mã hiện vật: '+safeText(item.accession_number)+' · '+safeText(item.rights_status)+'</p><a class="btn outline" href="'+safeHref(item.catalogue_url)+'" target="_blank" rel="noopener noreferrer">Mở hồ sơ bảo tàng</a></article>').join('')||'<div class="empty">Chưa có tác phẩm đạt điều kiện công bố.</div>';
+  artworkMount.innerHTML=artworks.map(item=>'<article class="card"><img loading="lazy" src="'+safeMuseumHref(item.image_url)+'" alt="'+safeText(item.title)+' — '+safeText(item.institution)+'" style="width:100%;height:220px;object-fit:contain;background:#f0eee5;border-radius:8px"><div class="eyebrow" style="margin-top:12px">'+safeText(item.script_style)+' · '+safeText(item.period)+'</div><h3>'+safeText(item.title)+'</h3><p class="tiny">'+safeText(item.artist)+' · '+safeText(item.attribution)+'</p><p class="tiny muted">'+safeText(item.medium)+' · '+safeText(item.dimensions)+'</p><p class="tiny muted">Mã hiện vật: '+safeText(item.accession_number)+' · '+safeText(item.rights_status)+'</p><a class="btn outline" href="'+safeMuseumHref(item.catalogue_url)+'" target="_blank" rel="noopener noreferrer">Mở hồ sơ bảo tàng</a></article>').join('')||'<div class="empty">Chưa có tác phẩm đạt điều kiện công bố.</div>';
  }
  const renderTimeline=(id,items)=>{
   const target=document.querySelector('#'+id);if(!target)return;
