@@ -145,6 +145,15 @@ for (const path of [
 ]) assert.match(await readFile(resolve(root, path), 'utf8'), /Kinh Dịch/u);
 
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
+assert.ok(sitemap.includes('xmlns="' + sitemapNamespace + '"'),
+  'sitemap.xml must use the canonical Sitemaps XML namespace.');
+const sitemapUrls = (sitemap.match(/https?:\\/\\/[^\\s"'<>]+/giu) || [])
+  .filter(url => url !== sitemapNamespace);
+for (const url of sitemapUrls) {
+  assert.ok(allowedExternal.some(rule => rule.test(url)),
+    'Unapproved external URL in sitemap.xml: ' + url);
+}
 const rootSw = await readFile(resolve(root, 'sw.js'), 'utf8');
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
@@ -200,7 +209,6 @@ const forbiddenTerms = [
 const allowedExternal = [
   /^https:\/\/zalo\.me\/0988559920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
-  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org(?:\/|$)/i
 ];
 for (const file of publicHtml) {
