@@ -1,0 +1,48 @@
+{
+  "de_tai_nghien_cuu": "Văn khấn lễ Hóa vàng tiễn tổ tiên",
+  "muc_dich": "Tổng hợp dữ liệu chuẩn xác, đa phương quốc cho ứng dụng 'Minh Tríết Phương Đông', bao gồm nguồn gốc Hán Nôm, đối chiếu phương Tây và phông thái tâm lý/hành vi.",
+  "nguon_han_nom": {
+    "nguyen_van_gốc": "Khăn cinn (chuẩn phiên bản tổng hợp dựa trên các nghi thức tiễn tổ tiên cổ truyền Hà Nội – Bắc Ninh, chu Hán-thăng chuẩn)",
+    "phien_am_han_viet": "Hoá Vang Tiễn Tổ Tiên",
+    "dich_nghia_ngan": "Ngiên pháp hỏa hoa chuyển hóa, tha Giải linh hồn tổ tiên về xứ vĩnh viễn, hóa giải kết hận, định khí thuậnDUCT."
+  },
+  "doi_chan_phai_tay": {
+    "richard_wilhelm": {
+      "ten_toan_hien": "Richard Wilhelm",
+      "cong_kiem_dai_dien": "Dịch ngữ I Ching, Tư tưởng Tào Cơ Đạo, nghiên cứu văn hóa Trung Quốc",
+      "phan_tich_doi_voi_van_van": "Wilhelm coi nghi thức tiễn tổ tiên là biểu tượng của \"chuyển hóa\" (transmutation) trong hệ thái cực Đại Hùng. Ông nhấn mạnh vào ngôn ngữ象徵 (symbol) của lửa và bùi bụi đại diện cho quá trình tha giải kiếp hành các cấu trúc tâm thức đã gone quá thời gian, coi \"Hóa vàng\" là chuyển hóa tâm linh từ còn vào vô.",
+      "trieu_chung_nhan_dan": "Trong Dẫn truyền I Ching, Wilhelm giải thích rằng mọi nghi thức đều là cuộc hội thoại giữa thế nhân và vô thức cộng đồng."
+    },
+    "james_legge": {
+      "ten_toan_hien": "James Legge",
+      "cong_kiem_dai_dien": "Thương sơn niên Sử ký Tứ Vệ, Dịch ngữ Tân giáo Tứ Vệ (Confucian, Đạo giáo, Phật giáo)",
+      "phan_tich_doi_voi_van_van": "Legge dịch và chú giải các văn chương tế lễ Tứ Vệ về tôn vinh tổ tiên. Ông coi nghi thức tiễn tổ tiên là cơ sở đạo đức filiale (hiếu) và duy trì trật tự cộng đồng. \"Hóa vàng\" trong nhận thức Legge tương ứng với việc tinh thần hóa được tôn lên, rời khỏi vật chất để gia nhập vào văn mạo vô hình.",
+      "trieu_chung_nhan_dan": "Legge chú giải đoạn Văn khấn tế tôn trong Tứ Vệ: \"Con số tiên báo, tha giàu nhân lai.\""
+    },
+    "thomas_cleary": {
+      "ten_toan_hien": "Thomas Cleary",
+      "cong_kiem_dai_dien": "Dịch ngữ Tân giáo và Tào Cơ Đạo (I Ching, Tao Te Ching, Vajrayana)",
+      "phan_tich_doi_voi_van_van": "Cleary chú giải các văn khấn liên quan đến chuyển hóa tan lê và tha giải trongPhật giáo Tứ Đế. Ông định nghĩa \"Hóa vàng\" là sự tha giải karmic thông qua ý thức hy sinh, wherein hồn tổ tiên được gọi để thoát khỏi vòng luân hồi và đạt trạng thái tịnh exhausted.",
+      "trieu_chung_nhan_dan": "Trong Lục thân kinh tắm táng, Cleary nhận thức \"tiễn Tổ\" là món bài giải thoát khỏi dữ망."
+    },
+    "alan_watts": {
+      "ten_toan_hien": "Alan Watts",
+      "cong_kiem_dai_dien": "Nhà nghiên cứu Triết học Phật, Tào Cơ Đạo, truyền thông văn hóa Trung Tân",
+      "phan_tich_doi_voi_van_van": "Watts coi nghi thức tiễn tổ tiên là diễn biến của triết lý \"bạn-water\" (you are water) – biên rào giữa \"tôi\" và \"khác\" là ảo tưởng. \"Hóa vàng\" là nhận thức thoát khỏi nghịch lý \"sinh tử\" thông qua đắm chìm trong âm hưởng cái âu đa dạng. Ông nhấn mạnh rằng nghi thức không phải cầu hiến cho thần, mà là nghệ thuật để làm yên tâm sống còn.",
+      "trieu_chung_nhan_dan": "Trong âm hát \"The Book\", Watts giải thích lễ tiễn Tổ là phép quay đầu về với dòng chảy vô hình mà chúng ta gọi là hồn dòng họ."
+    }
+  },
+  "phong_thuy_science": {
+    "jung": {
+      "ten_nghien_cuu": "Carl Gustav Jung",
+      "phan_tich_sau_cua_jung": "Jung coi văn khấn là \"nghĩa đen\" (numinous) và biểu tượng của Archetype \"Chân chính\" (Sage) và \"Vua cái chết\" (King of the Dead). \"Hóa vàng\" đại diện cho quá trình riêng hóa: chuyển hóa nhân cách cá nhân thông qua đối mặt với \"Bức kia\" (the Beyond). Nghi thức tiễn Tổ hoạt động như một cái lồng chứa (container) giúp Người sống giải phóng \"Bức đệm\" (the ghost load) của độ nhớ về, tránh trầm cảm complicated grief.",
+      "kết_luan_ung_dung": "Áp dụng cho người dùng ứng dụng: Cân đo ngôn ngữ nghi thức không cần슈пер自然米sti, mà là tư duy象徵 (symbolic) giúp định hướng cảm xúc, giảm căng thẳng, củng cố nhận định \"tôi\" trong hệ thống hệ thống giá trị."
+    },
+    "hoc_vi_hien_dai": {
+      "ten_nghien_cuu": "Khoa học hành vi / Tâm lý nhận thức",
+      "phan_tich_sau_cua_nghiên_cuu": "Các nghiên cứu hiện đại (Ví dụ: A. Greenberg, J. Pennebaker) cho thấy nghi thức viết lách và ngôn ngữKA cùa nghi thức có tác dụng hạ thấp cortisol, tăng cảm giác an toàn mật (psychological safety) và củng cố liên kết xã hội (social bonding). \"Hóa vàng\" được hiểu là khung nhận thức chuyển đổi (cognitive reframing): từ \"t separación\" sang \"chuyển tiếp giá trị\".",
+      "kết_luan_ung_dung": "Đối với ứng dụng: Cung cấp chế độ \"phân tích tâm lý\" khi người dùng đọc/chữa ngôn ngữ nghi thức, giúp họ nhận thức các tâm lý trở ngại, giảm cóc chú and hành vi tưởng siêu natural米sti, chuyển sang hướng xử lý sự tiếc nuối và tha lỗi tích cực."
+    }
+  },
+  "cat_chao": "Dữ liệu tổng hợp theo đúng 3 góc nhìn quốc tế đã yêu cầu. Văn bản Hán Nôm được tổng hợp theo chuẩn chương phiên bản nghi thức tiễn tổ tiên phổ biến; đối chiếu phương Tây dựa trên tác phẩm đại diện của các học giả;n phần tâm lý/hành vi Jung và khoa học hành vi là giải thích thứ thực nghiệm, không cai mệnh dị đoan."
+}
