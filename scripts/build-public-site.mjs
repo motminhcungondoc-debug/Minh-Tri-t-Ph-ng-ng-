@@ -88,9 +88,8 @@ if (priceStart >= 0) {
     academyHtml = academyHtml.slice(0, priceStart) + neutralStatus + academyHtml.slice(priceEnd);
   }
 }
-academyHtml = academyHtml.replace(/<a href="https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/[^"]*">PubMed systematic review<\/a>/u, 'Tư liệu kiểm chứng được lưu trong hồ sơ nghiên cứu nội bộ.');
-academyHtml = academyHtml.replace(/<a href="https?:\/\/[^"]*"[^>]*>([\s\S]*?)<\/a>/gu, '$1');
-if (/https?:\/\//u.test(academyHtml)) throw new Error('External URL remains in the public Academy artifact.');
+academyHtml = academyHtml.replace('<a href="https://pubmed.ncbi.nlm.nih.gov/43083354/">PubMed systematic review</a>', 'Tư liệu kiểm chứng được lưu trong hồ sơ nghiên cứu nội bộ.');
+if (academyHtml.includes('https://') || academyHtml.includes('http://')) throw new Error('External URL remains in the public Academy artifact.');
 await writeFile(academyPath, academyHtml, 'utf8');
 
 
