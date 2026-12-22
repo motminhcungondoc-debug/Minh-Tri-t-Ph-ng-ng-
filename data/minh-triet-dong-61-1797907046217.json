@@ -1,0 +1,220 @@
+{
+  "app": "Minh Triết Phương Đông",
+  "module_id": "shadow_work_life_path_1",
+  "title": "Cách nhận diện và chữa lành Bóng tối tâm lý (Shadow Work) của người mang Chỉ số Đường đời số 1",
+  "language": "vi",
+  "version": "1.0.0",
+  "research_standard": "international_comparative_framework_v1",
+  "disclaimer": "Nội dung này được xây dựng cho mục đích triết học và tâm lý học ứng dụng. Không phải bói toán, mê tín hoặc thay vì chẩn đoán, điều trị y khoa, tâm lý lâm sàng.",
+  "framework": {
+    "eastern_philosophy": {
+      "source_texts": [
+        {
+          "title": "Đạo Đức Kinh (Tao Te Ching), Chương 42",
+          "original_han": "道生一，一生二，二生三，三生萬物。",
+          "han_viet": "Đạo Sinh Nhất, Nhất Sinh Nhị, Nhị Sinh Tam, Tam Sinh Vạn Vật.",
+          "pinyin": "dao sheng yi, yi sheng er, er sheng san, san sheng wan wu.",
+          "meaning_vi": "Đạo sinh ra Một; Một sinh ra Hai; Hai sinh ra Ba; Ba sinh ra vạn vật.",
+          "relevance_to_life_path_1": "Số 1 là nguyên thủy, nơi mọi sự khởi đầu xuất phát từ sự thống nhất trước khi phân tách thành đối lập."
+        },
+        {
+          "title": "Kinh Dịch (I Ching) - Quái Càn (乾)",
+          "original_han": "乾：元，亨，利，貞。",
+          "han_viet": "Càn: Nguyên, Hạnh, Lợi, Chánh.",
+          "pinyin": "qian: yuan, heng, li, zhen.",
+          "meaning_vi": "Càn: Nguyên thủy, Thông达, Lợi ích, Chánh kết.",
+          "relevance_to_life_path_1": "Càn là quái đầu tiên (số 1 trong bát quái tiền Thiên), đại diện cho sáng tạo trời, lãnh đạo, khởi động và nguyên lý dương tinh khiết."
+        }
+      ],
+      "core_terms": [
+        {
+          "term": "一",
+          "han_viet": "Nhất / Một",
+          "pinyin": "yī",
+          "vi_meaning": "Một, đơn vị, nguyên thủy."
+        },
+        {
+          "term": "乾",
+          "han_viet": "Càn",
+          "pinyin": "qián",
+          "vi_meaning": "Trời, sáng tạo, cha, dương nguyên, liên quan đến số 1."
+        },
+        {
+          "term": "陰阳",
+          "han_viet": "Âm Dương",
+          "pinyin": "yīn yáng",
+          "vi_meaning": "Hai đối lực bổ sung; số 1 cần đối tác với Âm để không bị thiếu cân bằng."
+        },
+        {
+          "term": "象",
+          "han_viet": "Tượng",
+          "pinyin": "xiàng",
+          "vi_meaning": "Tượng trưng, biểu hiện."
+        },
+        {
+          "term": "影",
+          "han_viet": "Bóng",
+          "pinyin": "yǐng",
+          "vi_meaning": "Bóng, bóng tối (trong ngữ cảnh tâm lý: Shadow)."
+        }
+      ]
+    },
+    "western_scholars": {
+      "scholars": [
+        {
+          "name": "Richard Wilhelm",
+          "work": "I Ching / Kinh Dịch (dịch sang tiếng Đức, sau tiếng Anh qua Cary F. Baynes)",
+          "focus": "Quái Càn (The Creative)",
+          "vietnamese_summary": "Wilhelm xem Càn là nguyên lý sáng tạo trời, là 'nguyên thủy' (yuan) và 'chánh kết' (chen). Số 1 trong hệ Wilhelm là nguồn lực khởi đầu, khẳng định bản thân, nhưng cần được điều hòa bởi Âm (Khôn) để không trở nên cứng nhắc, độc đoán.",
+          "key_quote_vi": "Càn là sức sáng tạo của Trời, khởi đầu mọi thứ, nhưng nếu không có sự tiếp nhận của Khôn thì sự sáng tạo sẽ trở thành sự ép cuồng."
+        },
+        {
+          "name": "James Legge",
+          "work": "The I Ching / Dịch Kinh Dịch và Đạo Đức Kinh",
+          "focus": "Đạo Đức Kinh Chương 42: 'Tao produces One'",
+          "vietnamese_summary": "Legge dịch 'Đạo sinh Một; Một sinh Hai...' và chú giải rằng 'Một' là nguyên đơn từ đó mà tất cả sự phân hóa xuất hiện. Số 1 là điểm bắt đầu trước khi sự đối lập (Âm/Dương) ra đời.",
+          "key_quote_vi": "The Tao produces One; One produces Two... - Sự thống nhất nguyên thủy chia ra thành hai đối lực bổ sung."
+        },
+        {
+          "name": "Thomas Cleary",
+          "work": "The Tao Te Ching & I Ching (bản dịch chú giải hiện đại)",
+          "focus": "Thực hành Đạo, không coi số mệnh là vận số cố định",
+          "vietnamese_summary": "Cleary nhấn mạnh 'Một' (One) là trạng thái tinh khiết trước khi trí tuệ phân loại. Đối với số 1, đây là nhắc nhở: bỏ bỏ tư duy 'một mình có thể làm mọi thứ'; sự hoàn toàn là sự hòa nhập, không phải sự độc lập tuyệt đối.",
+          "key_quote_vi": "Khi ta cố gắng bảo tồn một dạng đơn nhất, ta đã mất đi Đạo."
+        },
+        {
+          "name": "Alan Watts",
+          "work": "The Way of Zen / Tao: The Watercourse Way",
+          "focus": "Bóng tối và Ánh sáng không đối lập",
+          "vietnamese_summary": "Watts giảng dạy rằng ánh sáng và bóng là hai mặt của một sự kiện. Việc thử loại bỏ bóng chỉ tạo ra nhiều bóng hơn. Đối với số 1, Shadow Work không phải tiêu diệt 'khía cạnh yếu' mà là nhận ra chúng thuộc về toàn thể bản thân.",
+          "key_quote_vi": "Bạn không thể có mặt trước mà không có mặt sau. Bóng tối là bằng chứng cho sự tồn tại của ánh sáng."
+        }
+      ]
+    },
+    "depth_psychology_jung": {
+      "framework": "Tâm lý học chiều sâu Carl Gustav Jung",
+      "key_concepts": [
+        {
+          "concept": "Persona (Nhân cách giao tiếp)",
+          "description_typical_lp1": "Người số 1 thường xây dựng Persona 'đẳng cấp', 'luôn đúng', 'không cần ai', 'cần kiểm soát'.",
+          "shadow_risk": "Persona quá vững chắc che giấu sự bất an nội tâm."
+        },
+        {
+          "concept": "Shadow (Bóng tối tâm lý)",
+          "description_typical_lp1": "Bóng của số 1 bao gồm: cảm giác không xứng đáng, sự sợ bị từ chối, nhu cầu kiểm soát quá mức, kiêu ngạo bù đắp sự thiếu tự tin, cô lập cảm xúc, phán xét khắt khe đối với người khác và bản thân.",
+          "integration_goal": "Chấp nhận bản thân không hoàn hảo; chuyển nhượng quyền lực khi cần; thể hiện sự yếu đuối mà không mất giá trị tự vệ."
+        },
+        {
+          "concept": "Individuation (Hoàn chỉnh hóa)",
+          "description": "Quá trình hợp nhất Persona và Shadow để trở thành một người hoàn chỉnh, không bị chinh phục bởi một khía cạnh đơn方面."
+        }
+      ],
+      "shadow_signs_for_lp1": [
+        "Cực kỳ khó chấp nhận phán xét, phản ứng quá mức khi bị chỉ trích.",
+        "Cảm thấy phải luôn là người dẫn dắt, không được để người khác quyết định.",
+        "Cô lập cảm xúc: không giụng giụng chia sẻ sợ hãi hoặc lòng tự tin thấp.",
+        "Kiêu ngạo lặng im: chứng minh bản thân qua thành tựu để phủ nhầm sự thất bại tiềm ẩn.",
+        "Không thể dừng công việc, nghỉ ngơi được coi là 'lười' hoặc 'thất bại'."
+      ],
+      "integration_steps": [
+        {
+          "step": 1,
+          "name": "Nhận diện qua Projection (Sự chiếu bóng)",
+          "action": "Ghi nhật ký những gì bạn phán xét dữ dội ở người khác (ví dụ: 'họ kém năng lực', 'họ không tự chủ'). Những điều đó thường là bản Shot của bạn."
+        },
+        {
+          "step": 2,
+          "name": "Gắn nhãn cảm xúc",
+          "action": "Khi cảm thấy giận dữ vì mất kiểm soát, hãy nói: 'Đây là Bóng của tôi muốn kiểm soát mọi thứ để cảm thấy an toàn'."
+        },
+        {
+          "step": 3,
+          "name": "Hội thoại với Bóng",
+          "action": "Viết thư từ góc nhìn của Bóng: 'Tôi sợ nếu bạn không kiểm soát, mọi thứ sẽ sập.' Sau đó trả lời từ vị trí Người lớn."
+        },
+        {
+          "step": 4,
+          "name": "Hành động phản diện (Counter-behavior)",
+          "action": "Từ nhường quyết định cho người khác trong một vấn đề nhỏ; nói 'tôi không biết' khi thực sự không biết; nghỉ ngơi không có mục đích thành tựu."
+        },
+        {
+          "step": 5,
+          "name": "Tích hợp hàng ngày",
+          "action": "Review cuối ngày: 'Hôm nay tôi đã để Bóng điều khiển hay đã hòa nhập nó?'"
+        }
+      ]
+    },
+    "behavioral_science_modern": {
+      "framework": "Khoa học hành vi hiện đại (CBT, ACT, Self-Determination Theory, Growth Mindset)",
+      "evidence_based_insights": [
+        {
+          "concept": "Sai lầm nhận thức (Cognitive Distortions)",
+          "application_lp1": "Số 1 dễ mắc 'toàn hoặc không' (All-or-nothing thinking): 'Nếu không dẫn dắt thì tôi là không gì'. Chữa lành bằng Cognitive Restructuring."
+        },
+        {
+          "concept": "Lý thuyết Tự xác định (Self-Determination Theory - Deci & Ryan)",
+          "application_lp1": "Cơ bản nhu cầu: Tự chủ (Autonomy), Năng lực (Competence), Liên kết (Relatedness). Số 1 quá nhấn Autonomy & Competence, bỏ qua Relatedness, dẫn đến cô lập và khói nho ontst (burnout)."
+        },
+        {
+          "concept": "Tự từ bi (Self-Compassion - Kristin Neff)",
+          "application_lp1": "Thay vì tự phán xét khắt khe khi thất bại, hãy đối xử với bản thân như một người bạn. Giảm cortisol, tăng khả năng phục hồi."
+        },
+        {
+          "concept": "Điều trị Chấp nhận và Cam kết (ACT - Hayes et al.)",
+          "application_lp1": "Chấp nhận suy nghĩ 'tôi không đủ tốt' mà không đấu tranh nó; cam kết hành động theo giá trị (ví dụ: lãnh đạo để phục vụ, không để chứng minh)."
+        },
+        {
+          "concept": "Kích hoạt hành vi (Behavioral Activation)",
+          "application_lp1": "Lập kế hoạch nhỏ để kết nối với người khác, chia sẻ yếu đuối, theo dõi tâm trạng sau khi hành động."
+        }
+      ],
+      "practical_tools": [
+        {
+          "tool": "Gợi ý viết nhật ký (Journaling cues)",
+          "prompts_lp1": [
+            "Khi tôi cảm thấy cần kiểm soát mọi thứ, điều gì đang xảy ra bên trong tôi?",
+            "Ai là người tôi phán xét nhất? Điều đó phản ánh gì về bản thân tôi?",
+            "Nếu tôi không phải là người dẫn dắt, tôi còn là ai?",
+            "Tôi sợ điều gì nhất nếu thừa nhận mình yếu đuối hoặc cần giúp đỡ?"
+          ]
+        },
+        {
+          "tool": "Làm việc với gương (Mirror work)",
+          "instruction": "Nhìn mình vào gương, nói tên bản thân và câu khuyến khích: 'Tôi chấp nhận cả phần mạnh và phần yếu của mình.' Làm 2-3 phút mỗi sáng."
+        },
+        {
+          "tool": "Thí nghiệm danh tính (Identity experiment)",
+          "instruction": "Trong một tuần, hãy deliberately để người khác dẫn dắt một hoạt động (bữa ăn, dự án nhỏ). Ghi lại cảm giác trước, trong và sau."
+        },
+        {
+          "tool": "Xem xét Bóng hàng tuần (Weekly shadow review)",
+          "questions": [
+            "Lần nào hôm nay tôi phản ứng quá mức vì sự chỉ trích?",
+            "Tôi đã từ chối giúp đỡ hay chưa?",
+            "Tôi đã cho phép mình nghỉ ngơi mà không cảm thấy lỗi lầm chưa?"
+          ]
+        }
+      ]
+    }
+  },
+  "application_protocol": {
+    "phase_1_awareness": "7 ngày nhận diện: nhật ký cues, nhận diện projection, gắn nhãn cảm xúc.",
+    "phase_2_integration": "14 ngày hội thoại với Bóng, hành động phản diện, tự từ bi.",
+    "phase_3_maintenance": "Review hàng tháng, điều chỉnh Persona, xây dựng hệ thống hỗ trợ liên kết."
+  },
+  "ethical_guidelines": [
+    "Số học là biểu tượng triết học, không xác định số phận.",
+    "Không khuyên ngừng thuốc hoặc điều trị tâm lý lâm sàng.",
+    "Nếu bị trầm cấp nặng, ý tưởng tự tử, hoặc khủng hoảng tâm lý, hãy tìm bác sĩ tâm lý hoặc chuyên gia.",
+    "Tùy chọn trong app chỉ là công cụ tự bản province, không thay thế tư vấn chuyên nghiệp."
+  ],
+  "references": [
+    "Wilhelm, R., & Baynes, C. F. (trans.). The I Ching or Book of Changes. Princeton University Press.",
+    "Legge, J. (trans.). The I Ching / Book of Changes. Sacred Books of the East.",
+    "Cleary, T. (trans.). Tao Te Ching. Shambhala Publications.",
+    "Watts, A. W. (1957). The Way of Zen. Pantheon Books.",
+    "Jung, C. G. (1959). Aion: Researches into the Phenomenology of the Self.",
+    "Neff, K. (2011). Self-Compassion. William Morrow.",
+    "Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (1999). Acceptance and Commitment Therapy."
+  ]
+}
