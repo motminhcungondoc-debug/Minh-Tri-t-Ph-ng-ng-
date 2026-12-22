@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "status": "architecture_proposal_under_review",
+  "policy": {
+    "canonical_ownership": "Each knowledge domain has exactly one canonical owner space.",
+    "reuse": "Other spaces may reference canonical content by content_id; they must not duplicate its full text.",
+    "originals": "Never delete or overwrite existing source records during deduplication. Propose canonicalization with evidence and require Founder approval.",
+    "count_rule": "References, titles, catalogues, schemas, empty examples and duplicated lessons do not count as unique knowledge content."
+  },
+  "spaces": [
+    {
+      "space_id": "SPACE-01",
+      "name": "Minh Triết",
+      "kind": "knowledge_domain",
+      "purpose": "Canonical home for foundational philosophy, religion studies, history, culture, research methods and evidence-informed human understanding.",
+      "canonical_domain_ids": [
+        "HM-MT-005",
+        "HM-MT-006",
+        "HM-MT-007",
+        "HM-MT-008",
+        "HM-MT-009",
+        "HM-MT-017",
+        "HM-MT-018",
+        "HM-MT-021",
+        "HM-MT-022",
+        "HM-MT-023",
+        "HM-MT-024",
+        "HM-MT-025",
+        "HM-MT-027"
+      ],
+      "route": "/minh-triet-phuong-dong/"
+    },
+    {
+      "space_id": "SPACE-02",
+      "name": "Mệnh học",
+      "kind": "knowledge_domain",
+      "purpose": "Canonical home for traditional calendrical and destiny-analysis systems, with school-specific rules kept separate.",
+      "canonical_domain_ids": [
+        "HM-MT-010",
+        "HM-MT-011",
+        "HM-MT-012",
+        "HM-MT-026"
+      ],
+      "route": "/phong-thuy/"
+    },
+    {
+      "space_id": "SPACE-03",
+      "name": "Số học",
+      "kind": "knowledge_domain",
+      "purpose": "Canonical home for distinct number-based symbolic and reflective methods; project-created methods are never attributed to ancient sources without evidence.",
+      "canonical_domain_ids": [
+        "HM-MT-013",
+        "HM-MT-014",
+        "HM-MT-015",
+        "HM-MT-019",
+        "HM-MT-020"
+      ],
+      "route": "/minh-triet-phuong-dong/?space=phat-so-hoc"
+    },
+    {
+      "space_id": "SPACE-04",
+      "name": "Sinh trắc học",
+      "kind": "knowledge_domain",
+      "purpose": "Educational and historical study of biometrics and physiognomy; no unsupported inference about individual ability, character, health or fate.",
+      "canonical_domain_ids": [
+        "HM-MT-016"
+      ],
+      "route": "/bien-khao/sinh-trac-van-tay-dan-nhap.html"
+    },
+    {
+      "space_id": "SPACE-05",
+      "name": "Khoa cúng",
+      "kind": "knowledge_domain",
+      "purpose": "Canonical home for ritual collections, traditions, regional variants and practice documentation, separate from the Sớ textual corpus.",
+      "canonical_domain_ids": [
+        "HM-MT-001",
+        "HM-MT-002"
+      ],
+      "route": "/hieu-dao-tang-le/"
+    },
+    {
+      "space_id": "SPACE-06",
+      "name": "Sớ Hán Nôm",
+      "kind": "text_corpus",
+      "purpose": "Canonical home for Sớ, Điệp, Trạng and related source witnesses, transcription layers, variants, editorial records and rights metadata.",
+      "canonical_domain_ids": [
+        "HM-MT-004"
+      ],
+      "route": "/xuong-so/"
+    },
+    {
+      "space_id": "SPACE-07",
+      "name": "Phần mềm viết sớ",
+      "kind": "application",
+      "purpose": "Workflow and rendering software that consumes only approved, rights-cleared Sớ records from SPACE-06; it owns software behavior, not duplicate ritual text.",
+      "canonical_domain_ids": [],
+      "route": "/xuong-so/",
+      "consumes_domain_ids": [
+        "HM-MT-004"
+      ]
+    },
+    {
+      "space_id": "SPACE-08",
+      "name": "Tư vấn & dịch vụ",
+      "kind": "service_layer",
+      "purpose": "Intake, service workflows, deliverables, limitations, privacy and Founder-approved fees; it references knowledge and tools without becoming a second knowledge repository.",
+      "canonical_domain_ids": [],
+      "route": "/dat-dich-vu/",
+      "consumes_space_ids": [
+        "SPACE-01",
+        "SPACE-02",
+        "SPACE-03",
+        "SPACE-04",
+        "SPACE-05",
+        "SPACE-06",
+        "SPACE-07"
+      ]
+    },
+    {
+      "space_id": "SPACE-09",
+      "name": "Thành viên & thư viện",
+      "kind": "access_and_library",
+      "purpose": "Canonical home for the general Hán-Nôm/text-library catalogue and access layer; member entitlements do not change source ownership or copyright.",
+      "canonical_domain_ids": [
+        "HM-MT-003"
+      ],
+      "route": "/preview-site/"
+    },
+    {
+      "space_id": "SPACE-10",
+      "name": "Học viện Minh Triết",
+      "kind": "learning_delivery",
+      "purpose": "Learning paths, curricula, lessons, exercises, assessments and learner progress. It consumes approved canonical content by ID and owns only original pedagogical artifacts.",
+      "canonical_domain_ids": [],
+      "route": "/hoc-vien/",
+      "consumes_space_ids": [
+        "SPACE-01",
+        "SPACE-02",
+        "SPACE-03",
+        "SPACE-04",
+        "SPACE-05",
+        "SPACE-06",
+        "SPACE-09"
+      ],
+      "existing_source": "public-site/research/lo-trinh-hoc-tap.html",
+      "implementation_note": "Upgrade the existing learning-path artifact; do not create a duplicate academy or copy canonical knowledge articles into course pages."
+    }
+  ],
+  "domain_ownership": [
+    {
+      "domain_id": "HM-MT-005",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-006",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-007",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-008",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-009",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-017",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-018",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-021",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-022",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-023",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-024",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-025",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-027",
+      "canonical_space_id": "SPACE-01"
+    },
+    {
+      "domain_id": "HM-MT-010",
+      "canonical_space_id": "SPACE-02"
+    },
+    {
+      "domain_id": "HM-MT-011",
+      "canonical_space_id": "SPACE-02"
+    },
+    {
+      "domain_id": "HM-MT-012",
+      "canonical_space_id": "SPACE-02"
+    },
+    {
+      "domain_id": "HM-MT-026",
+      "canonical_space_id": "SPACE-02"
+    },
+    {
+      "domain_id": "HM-MT-013",
+      "canonical_space_id": "SPACE-03"
+    },
+    {
+      "domain_id": "HM-MT-014",
+      "canonical_space_id": "SPACE-03"
+    },
+    {
+      "domain_id": "HM-MT-015",
+      "canonical_space_id": "SPACE-03"
+    },
+    {
+      "domain_id": "HM-MT-019",
+      "canonical_space_id": "SPACE-03"
+    },
+    {
+      "domain_id": "HM-MT-020",
+      "canonical_space_id": "SPACE-03"
+    },
+    {
+      "domain_id": "HM-MT-016",
+      "canonical_space_id": "SPACE-04"
+    },
+    {
+      "domain_id": "HM-MT-001",
+      "canonical_space_id": "SPACE-05"
+    },
+    {
+      "domain_id": "HM-MT-002",
+      "canonical_space_id": "SPACE-05"
+    },
+    {
+      "domain_id": "HM-MT-004",
+      "canonical_space_id": "SPACE-06"
+    },
+    {
+      "domain_id": "HM-MT-003",
+      "canonical_space_id": "SPACE-09"
+    }
+  ]
+}
