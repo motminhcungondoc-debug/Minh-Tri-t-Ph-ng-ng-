@@ -116,3 +116,15 @@ Chưa có bằng chứng browser QA trong lần audit này. Bộ nghiệm thu ph
 - Không merge, deploy, công khai ảnh/tư liệu chưa rõ quyền.
 - Không tuyên bố đã điều phối Gemini/DeepSeek hoặc chuyên gia nếu không có kết nối và xác nhận thực tế.
 - Trạng thái sau audit: Hán Nôm PARTIAL; thư pháp CATALOGUE/NO VERIFIED ARTWORK; Can Chi PARTIAL; tiết khí NOT IMPLEMENTED/NOT VERIFIED; UI NOT VERIFIED.
+
+
+## 8. Follow-up implementation — two museum objects added (23/12/2026)
+
+After the baseline inventory, two object records were verified against The Metropolitan Museum of Art's own catalogue and added under `artworks[]` in `preview-site/data/calligraphy-collection.json`. They are deliberately separate from `works[]`, which remains the 19-item classical-text/editorial catalogue.
+
+1. **Calligraphy (Caoshu) 草書卷**, accession `1989.363.1`: the museum identifies an unidentified artist, after Huaisu; dates it to the Ming or Qing dynasty; describes a handscroll in ink on paper; and labels it Public Domain. Do not attribute it as an autograph by Huaisu. Catalogue: https://www.metmuseum.org/art/collection/search/51869
+2. **Cursive Calligraphy**, accession `1977.375.50a,b`: the museum dates it to the 20th century, describes ink on paper and classifies it as a rubbing; the artist is not named in the object summary; the museum labels it Public Domain. Catalogue: https://www.metmuseum.org/art/collection/search/64065
+
+The preview screen now renders the two records inside the existing Thư pháp screen, using official IIIF image URLs and an explicit HTTPS host allowlist for `www.metmuseum.org` and `collectionapi.metmuseum.org`. The module registry readiness message now accurately says these are two international museum examples, not verified Vietnamese calligraphy. The preview validator checks record metadata, Public Domain status, rendering mount and media host allowlist.
+
+**Limits:** catalogue metadata and the museum's Public Domain label were checked; this is not a full calligraphic connoisseurship review, text transcription, provenance-chain reconstruction, or Vietnamese calligraphy collection. Independent expert review remains open.
