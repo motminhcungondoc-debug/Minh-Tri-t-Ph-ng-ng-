@@ -10,12 +10,15 @@
 :root{--ink:#27362e;--muted:#69746c;--paper:#f5f1e8;--panel:#fffdf8;--green:#203b30;--gold:#aa8955;--line:#ded7c9;--shadow:0 8px 24px rgba(32,59,48,.07)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:env(safe-area-inset-bottom)}
 a{color:inherit}.topbar{position:sticky;top:0;z-index:20;background:rgba(245,241,232,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topinner{max-width:1120px;margin:auto;min-height:64px;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font:700 12px Georgia,serif;letter-spacing:.16em;color:var(--green);white-space:nowrap}.nav{display:flex;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;text-decoration:none;font-size:13px;font-weight:700;padding:9px 12px;border-radius:999px}.nav a:hover,.nav a:focus-visible{background:#e9e4d8;outline:2px solid var(--gold);outline-offset:1px}
-.wrap{max-width:1120px;margin:auto;padding:18px 18px 42px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch;margin:12px 0 18px}.hero-main,.hero-side,.card,.section-head{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.hero-main{padding:clamp(20px,4vw,34px);background:linear-gradient(135deg,#fffdf8,#eee8d9)}.eyebrow{font-size:10px;letter-spacing:.18em;font-weight:800;color:var(--gold)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;color:var(--green);line-height:1.2;font-weight:500}h1{font-size:clamp(32px,5vw,54px);margin:10px 0}h2{font-size:25px;margin:0}h3{font-size:18px;margin:0 0 6px}.lead{max-width:650px;color:#59645b;margin:8px 0 16px}.hero-side{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:center}.quick{display:flex;align-items:center;gap:9px;min-height:66px;border:1px solid var(--line);border-radius:12px;padding:11px;text-decoration:none;font-weight:750;font-size:13px;background:#fff}.quick span{font-size:20px}.quick.primary{background:var(--green);color:#fff;border-color:var(--green)}.quick:hover,.card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(32,59,48,.11)}.quick,.card{transition:transform .16s ease,box-shadow .16s ease}
+.nav a.nav-3d{background:linear-gradient(135deg,#203b30,#142820);color:#f3e5ab;border:1px solid var(--gold);box-shadow:0 4px 14px rgba(32,59,48,.22)}
+.nav a.nav-3d:hover{background:#2c4f41;color:#fff}
+.wrap{max-width:1120px;margin:auto;padding:18px 18px 42px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch;margin:12px 0 18px}.hero-main,.hero-side,.card,.section-head{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.hero-main{padding:clamp(20px,4vw,34px);background:linear-gradient(135deg,#fffdf8,#eee8d9)}.eyebrow{font-size:10px;letter-spacing:.18em;font-weight:800;color:var(--gold)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;color:var(--green);line-height:1.2;font-weight:500}h1{font-size:clamp(32px,5vw,54px);margin:10px 0}h2{font-size:25px;margin:0}h3{font-size:18px;margin:0 0 6px}.lead{max-width:650px;color:#59645b;margin:8px 0 16px}.hero-side{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-content:center}.quick{display:flex;align-items:center;gap:9px;min-height:66px;border:1px solid var(--line);border-radius:12px;padding:11px;text-decoration:none;font-weight:750;font-size:13px;background:#fff}.quick span{font-size:20px}.quick.primary{background:var(--green);color:#fff;border-color:var(--green)}.quick.gold-3d{background:linear-gradient(135deg,#203b30,#102019);color:#f3e5ab;border-color:var(--gold);grid-column:span 2}.quick:hover,.card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(32,59,48,.11)}.quick,.card{transition:transform .16s ease,box-shadow .16s ease}
 .section{margin:18px 0}.section-head{display:flex;justify-content:space-between;align-items:end;padding:13px 16px;margin-bottom:10px}.section-head p{margin:0;color:var(--muted);font-size:12px}.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.card{padding:15px;text-decoration:none;min-height:112px;display:flex;flex-direction:column;justify-content:space-between}.card p{margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.45}.card .arrow{font-size:11px;color:var(--gold);font-weight:800;margin-top:9px}.card.feature{background:#e9e4d8}.card.wide{grid-column:span 2}.card .tag{font-size:10px;letter-spacing:.1em;color:var(--gold);font-weight:800;margin-bottom:6px}
 .foot{border-top:1px solid var(--line);margin-top:22px;padding:15px 4px;color:var(--muted);font-size:12px}
 .intake-modal{width:min(920px,96vw);height:min(88vh,900px);max-width:96vw;max-height:88vh;padding:0;border:0;border-radius:20px;background:var(--panel);color:var(--ink);box-shadow:0 24px 80px rgba(20,32,25,.25)}.intake-modal::backdrop{background:rgba(20,32,25,.52);backdrop-filter:blur(4px)}.intake-shell{height:100%;display:flex;flex-direction:column}.intake-head{height:52px;flex:0 0 52px;display:flex;align-items:center;justify-content:space-between;padding:8px 14px;border-bottom:1px solid var(--line)}.intake-close{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;min-height:40px;font-weight:700;color:var(--green)}.intake-modal iframe{width:100%;height:calc(100% - 52px);border:0;background:var(--paper);border-radius:0 0 20px 20px}
 .mobilebar{display:none}
-@media(max-width:760px){.intake-modal{position:fixed;inset:auto 0 0;width:100%;max-width:none;height:90vh;max-height:90vh;margin:auto 0 0;border-radius:20px 20px 0 0}.intake-modal iframe{border-radius:0}.topinner{min-height:54px;padding:8px 12px}.nav{max-width:64vw}.nav a{padding:8px 10px;font-size:12px}.wrap{padding:10px 12px 94px}.hero{grid-template-columns:1fr;gap:10px;margin:8px 0 12px}.hero-main{padding:20px}.hero-side{padding:10px;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.quick{min-height:68px;flex-direction:column;justify-content:center;text-align:center;gap:3px;padding:7px 3px;font-size:10px}.quick span{font-size:18px}.bento{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{min-height:100px;padding:12px}.card.wide{grid-column:span 2}.section-head{padding:11px 13px}.section-head p{display:none}.mobilebar{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;align-items:stretch;gap:4px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:7px 8px calc(7px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--line);backdrop-filter:blur(16px)}.mobilebar::-webkit-scrollbar{display:none}.mobilebar a{flex:0 0 72px;text-decoration:none;text-align:center;font-size:10px;font-weight:750;color:var(--green);padding:5px 2px;border-radius:9px;white-space:nowrap;touch-action:pan-x}.mobilebar span{display:block;font-size:18px;line-height:1.2;margin-bottom:2px}.foot{padding-bottom:12px}}
+.pwa-install-btn{display:none;margin-top:10px;border:1px solid var(--gold);background:#fff;color:var(--green);border-radius:999px;padding:8px 14px;font:700 12px system-ui;cursor:pointer}
+@media(max-width:760px){.intake-modal{position:fixed;inset:auto 0 0;width:100%;max-width:none;height:90vh;max-height:90vh;margin:auto 0 0;border-radius:20px 20px 0 0}.intake-modal iframe{border-radius:0}.topinner{min-height:54px;padding:8px 12px}.nav{max-width:64vw}.nav a{padding:8px 10px;font-size:12px}.wrap{padding:10px 12px 94px}.hero{grid-template-columns:1fr;gap:10px;margin:8px 0 12px}.hero-main{padding:20px}.hero-side{padding:10px;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.quick{min-height:68px;flex-direction:column;justify-content:center;text-align:center;gap:3px;padding:7px 3px;font-size:10px}.quick.gold-3d{grid-column:span 4;flex-direction:row;min-height:48px;font-size:12px}.quick span{font-size:18px}.bento{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{min-height:100px;padding:12px}.card.wide{grid-column:span 2}.section-head{padding:11px 13px}.section-head p{display:none}.mobilebar{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;align-items:stretch;gap:4px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:7px 8px calc(7px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--line);backdrop-filter:blur(16px)}.mobilebar::-webkit-scrollbar{display:none}.mobilebar a{flex:0 0 72px;text-decoration:none;text-align:center;font-size:10px;font-weight:750;color:var(--green);padding:5px 2px;border-radius:9px;white-space:nowrap;touch-action:pan-x}.mobilebar a.mob-3d{background:var(--green);color:#f3e5ab;border:1px solid var(--gold)}.mobilebar span{display:block;font-size:18px;line-height:1.2;margin-bottom:2px}.foot{padding-bottom:12px}}
 @media(min-width:761px){.mobilebar{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
@@ -55,17 +58,18 @@ a{color:inherit}.topbar{position:sticky;top:0;z-index:20;background:rgba(245,241
 </style>
 </head>
 <body>
-<header class="topbar"><div class="topinner"><div class="brand">明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</div><nav class="nav" aria-label="Điều hướng chính"><a href="/all-in-one-offline.html#bud">Phật Số Học</a><a href="/all-in-one-offline.html#ich">Kinh Dịch · Gieo quẻ</a><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html">Tử Vi</a><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html">Bát Tự</a><a href="#essays">7 biên khảo</a><a href="/dat-dich-vu/" data-modal-open="intakeModal">Phiếu tiếp nhận</a><a href="/xuong-so/">Xưởng Soạn Sớ · V2</a><a href="/hieu-dao-tang-le/">Hiếu Đạo &amp; Tang Lễ</a><a href="/bang-gia.html">Bảng giá</a><button type="button" class="live-nav-button" data-live-open="home">Phòng Live 50-50</button></nav></div></header>
+<header class="topbar"><div class="topinner"><div class="brand">明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</div><nav class="nav" aria-label="Điều hướng chính"><a class="nav-3d" href="/khong-gian-3d.html">✨ Không Gian 3D – 10D</a><a href="/all-in-one-offline.html#bud">Phật Số Học</a><a href="/all-in-one-offline.html#ich">Kinh Dịch · Gieo quẻ</a><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html">Tử Vi</a><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html">Bát Tự</a><a href="#essays">7 biên khảo</a><a href="/dat-dich-vu/" data-modal-open="intakeModal">Phiếu tiếp nhận</a><a href="/xuong-so/">Xưởng Soạn Sớ · V2</a><a href="/hieu-dao-tang-le/">Hiếu Đạo &amp; Tang Lễ</a><a href="/bang-gia.html">Bảng giá</a><button type="button" class="live-nav-button" data-live-open="home">Phòng Live 50-50</button></nav></div></header>
 <main class="wrap">
 <section class="hero" id="home">
-<div class="hero-main"><div class="eyebrow">TRI THỨC · CHIÊM NGHIỆM · ỨNG DỤNG</div><h1>Hiểu mình.<br>Hiểu thời thế.<br>Sống sáng suốt.</h1><p class="lead">Không gian tìm hiểu tư tưởng Á Đông và các phương pháp chiêm nghiệm về con người, thời thế, đời sống — bằng tiếng Việt rõ ràng, tôn trọng bối cảnh văn hóa và đối thoại với tri thức hiện đại.</p><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · ỨNG DỤNG TRÊN ĐIỆN THOẠI VÀ MÁY TÍNH</div></div>
+<div class="hero-main"><div class="eyebrow">TRI THỨC · CHIÊM NGHIỆM · ỨNG DỤNG</div><h1>Hiểu mình.<br>Hiểu thời thế.<br>Sống sáng suốt.</h1><p class="lead">Không gian tìm hiểu tư tưởng Á Đông và các phương pháp chiêm nghiệm về con người, thời thế, đời sống — bằng tiếng Việt rõ ràng, tôn trọng bối cảnh văn hóa và đối thoại với tri thức hiện đại.</p><div class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG · ỨNG DỤNG TRÊN ĐIỆN THOẠI VÀ MÁY TÍNH</div><button type="button" class="pwa-install-btn" id="pwaInstallBtn">📲 Cài Ứng Dụng Lên Màn Hình Chính</button></div>
 <div class="hero-side" id="tools" aria-label="Lối vào chức năng chính">
-<a class="quick primary" href="/dat-dich-vu/" data-modal-open="intakeModal"><span>✦</span>Phiếu tiếp nhận</a>
+<a class="quick gold-3d" href="/khong-gian-3d.html"><span>✨</span>Trợ Lý AI &amp; Không Gian 3D – 10D</a>
+<a class="quick primary" href="/dat-dich-vu/" data-modal-open="intakeModal"><span>✦</span>Phiếu tiếp nhận</a> 
 <a class="quick" href="/all-in-one-offline.html#ich"><span>☯</span>Gieo quẻ</a>
 <a class="quick" href="/xuong-so/"><span>文</span>Xưởng Soạn Sớ · V2</a>
 <a class="quick" href="/bang-gia.html"><span>◇</span>Bảng giá · 199.000đ</a>
 <a class="quick" href="/all-in-one-offline.html"><span>▦</span>All-in-One</a>
-<a class="quick" href="https://zalo.me/0988559920" target="_blank" rel="noopener noreferrer"><span>↗</span>Zalo tư vấn 0đ</a>
+<a class="quick" href="https://zalo.me" target="_blank" rel="noopener noreferrer"><span>↗</span>Zalo tư vấn 0đ</a>
 </div></section>
 <section class="section" id="essays"><div class="section-head"><div><div class="eyebrow">THƯ VIỆN MINH TRIẾT</div><h2>Bảy chuyên khảo dẫn nhập</h2></div><p>Chạm để đọc từng lĩnh vực</p></div><div class="bento">
 <a class="card" href="/bien-khao/bat-tu-tu-tru-dan-nhap.html"><div><div class="tag">MỆNH HỌC</div><h3>Bát Tự – Tứ Trụ</h3><p>Can Chi, tiết khí, lịch pháp và quy tắc lập trụ.</p></div><div class="arrow">ĐỌC CHUYÊN KHẢO →</div></a>
@@ -96,7 +100,7 @@ a{color:inherit}.topbar{position:sticky;top:0;z-index:20;background:rgba(245,241
 <footer class="foot"><strong>Tác giả / Chủ biên Khảo cứu &amp; Học thuật:</strong> Viễn Phương · Hiệu: Hàn Viễn<br><strong>Bút danh Văn học &amp; Triết luận Tâm thức:</strong> Lâm Mộc Lan<br>© 2026 Minh Triết Phương Đông. Nội dung mang tính văn hóa, giáo dục và chiêm nghiệm; không phải chẩn đoán y khoa, tư vấn pháp lý, khuyến nghị tài chính hay lời bảo đảm về tương lai.</footer>
 </main>
 <dialog id="intakeModal" class="intake-modal" aria-labelledby="intakeTitle"><div class="intake-shell"><div class="intake-head"><strong id="intakeTitle">Phiếu tiếp nhận dịch vụ</strong><button type="button" class="intake-close" data-modal-close>Đóng ×</button></div><iframe src="/dat-dich-vu/" title="Phiếu tiếp nhận Minh Triết Phương Đông" loading="lazy"></iframe></div></dialog>
-<nav class="mobilebar" aria-label="Điều hướng nhanh"><a href="/dat-dich-vu/" data-modal-open="intakeModal"><span>✦</span>Phiếu</a><a href="/all-in-one-offline.html#bud"><span>◉</span>Phật Số</a><a href="/all-in-one-offline.html#ich"><span>☯</span>Gieo quẻ</a><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html"><span>✧</span>Tử Vi</a><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html"><span>☷</span>Bát Tự</a><a href="#essays"><span>▦</span>7 bài</a><a href="/xuong-so/"><span>文</span>Soạn Sớ · V2</a><a href="/hieu-dao-tang-le/"><span>✿</span>Tang lễ</a><a href="/bang-gia.html"><span>◇</span>Giá</a><button type="button" class="live-nav-button" data-live-open="home">Live 50-50</button></nav>
+<nav class="mobilebar" aria-label="Điều hướng nhanh"><a class="mob-3d" href="/khong-gian-3d.html"><span>✨</span>3D·10D</a><a href="/dat-dich-vu/" data-modal-open="intakeModal"><span>✦</span>Phiếu</a><a href="/all-in-one-offline.html#bud"><span>◉</span>Phật Số</a><a href="/all-in-one-offline.html#ich"><span>☯</span>Gieo quẻ</a><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html"><span>✧</span>Tử Vi</a><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html"><span>☷</span>Bát Tự</a><a href="#essays"><span>▦</span>7 bài</a><a href="/xuong-so/"><span>文</span>Soạn Sớ · V2</a><a href="/hieu-dao-tang-le/"><span>✿</span>Tang lễ</a><a href="/bang-gia.html"><span>◇</span>Giá</a><button type="button" class="live-nav-button" data-live-open="home">Live 50-50</button></nav>
 <script>
 const intakeModal=document.getElementById("intakeModal");
 document.querySelectorAll('[data-modal-open="intakeModal"]').forEach(link=>link.addEventListener("click",event=>{event.preventDefault();if(intakeModal&&!intakeModal.open)intakeModal.showModal()}));
@@ -106,6 +110,21 @@ const intakeFrame=intakeModal?.querySelector("iframe");
 window.addEventListener("message",event=>{
  if(event.origin!==window.location.origin||event.source!==intakeFrame?.contentWindow)return;
  if(event.data?.type==="MTPD_CLOSE_INTAKE")intakeModal?.close();
+});
+
+let deferredPrompt;
+const installBtn=document.getElementById("pwaInstallBtn");
+window.addEventListener("beforeinstallprompt",e=>{
+ e.preventDefault();
+ deferredPrompt=e;
+ if(installBtn)installBtn.style.display="inline-block";
+});
+installBtn?.addEventListener("click",async()=>{
+ if(!deferredPrompt)return;
+ deferredPrompt.prompt();
+ await deferredPrompt.userChoice;
+ deferredPrompt=null;
+ installBtn.style.display="none";
 });
 </script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}</script>
@@ -120,7 +139,7 @@ window.addEventListener("message",event=>{
     <p class="live-note">Chỉ chia sẻ vùng sân khấu với phần mềm livestream; cậu vẫn trực tiếp dẫn bằng giọng nói thật. Vùng nét đứt là khoảng trống dự phòng cho bình luận/nút nền tảng.</p>
    </section>
   </div>
-  <footer class="live-links"><a href="/dat-dich-vu/" data-modal-open="intakeModal">Phiếu tiếp nhận 0đ</a><a href="/xuong-so/">Xưởng Soạn Sớ · V2 PDF</a><a class="live-soft" href="https://zalo.me/0988559920" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn</a></footer>
+  <footer class="live-links"><a href="/khong-gian-3d.html">✨ Không Gian 3D – 10D</a><a href="/dat-dich-vu/" data-modal-open="intakeModal">Phiếu tiếp nhận 0đ</a><a href="/xuong-so/">Xưởng Soạn Sớ · V2 PDF</a><a class="live-soft" href="https://zalo.me" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn</a></footer>
  </div>
 </dialog>
 <script>
@@ -139,398 +158,16 @@ window.addEventListener("message",event=>{
  function tick(){if(paused)return;remaining--;if(remaining<=0){next();return;}count.textContent=remaining+" giây";}
  function start(){if(timer)clearInterval(timer);timer=setInterval(tick,1000);}
  function open(){dlg.showModal();draw();reset();paused=false;pause.textContent="Tạm dừng";start();}
- function close(){dlg.close();if(timer){clearInterval(timer);timer=null;}}
- document.querySelectorAll('[data-live-open="home"]').forEach(b=>b.addEventListener("click",open));
- document.getElementById("homeLiveClose").addEventListener("click",close);
- document.getElementById("homeLiveNext").addEventListener("click",next);
- document.getElementById("homeLivePrev").addEventListener("click",()=>{index=(index+slides.length-1)%slides.length;draw();reset();});
- pause.addEventListener("click",()=>{paused=!paused;pause.textContent=paused?"Tiếp tục":"Tạm dừng";});
- document.getElementById("homeLiveOrientation").addEventListener("change",e=>stage.dataset.orientation=e.target.value);
- document.getElementById("homeLiveSafe").addEventListener("change",e=>stage.dataset.safe=e.target.value);
+ function close(){if(timer)clearInterval(timer);dlg.close();}
+ document.querySelectorAll("[data-live-open]").forEach(btn=>btn.addEventListener("click",open));
+ document.getElementById("homeLiveClose")?.addEventListener("click",close);
  dlg.addEventListener("click",e=>{if(e.target===dlg)close();});
- dlg.addEventListener("close",()=>{if(timer){clearInterval(timer);timer=null;}});
+ document.getElementById("homeLivePrev")?.addEventListener("click",()=>{index=(index-1+slides.length)%slides.length;draw();reset();});
+ document.getElementById("homeLiveNext")?.addEventListener("click",next);
+ pause?.addEventListener("click",()=>{paused=!paused;pause.textContent=paused?"Tiếp tục":"Tạm dừng";});
+ document.getElementById("homeLiveOrientation")?.addEventListener("change",e=>stage.setAttribute("data-orientation",e.target.value));
+ document.getElementById("homeLiveSafe")?.addEventListener("change",e=>stage.setAttribute("data-safe",e.target.value));
 })();
-</script><a href="https://github.io" target="_blank" style="position:fixed; bottom:20px; right:20px; z-index:9999; padding:12px 20px; background:#7a2018; color:#fffdf9; text-decoration:none; border-radius:30px; font-family:serif; font-weight:bold; box-shadow:0 4px 12px rgba(0,0,0,0.25); border:1px solid #d4af37;">📜 Thư Viện Minh Triết Tự Động</a>
- <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thư Viện Minh Triết Phương Đông - App Tri Thức Số</title>
-  <link rel="manifest" href="/manifest.webmanifest">
-  <meta name="theme-color" content="#7a2018">
-  <style>
-    :root {
-      --bg-chinh: #f7f3e9;
-      --bg-the: #fffdf9;
-      --chu-chinh: #2c221e;
-      --chu-phu: #6e5d4f;
-      --do-son: #7a2018;
-      --vang-dong: #b8860b;
-      --vien: #dfd3be;
-      --co-chu: 16.5px;
-    }
-    body.che-do-toi {
-      --bg-chinh: #181512;
-      --bg-the: #24201c;
-      --chu-chinh: #e8dfd1;
-      --chu-phu: #a89b8c;
-      --do-son: #d96b52;
-      --vang-dong: #e0b04b;
-      --vien: #3d352e;
-    }
-    * { box-sizing: border-box; }
-    body {
-      font-family: "Noto Serif", Georgia, "Times New Roman", serif;
-      background-color: var(--bg-chinh);
-      color: var(--chu-chinh);
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 20px 16px 70px;
-      line-height: 1.8;
-      font-size: var(--co-chu);
-      transition: background-color 0.25s, color 0.25s;
-    }
-    header {
-      text-align: center;
-      border-bottom: 2px solid var(--vien);
-      padding-bottom: 18px;
-      margin-bottom: 20px;
-    }
-    header h1 {
-      color: var(--do-son);
-      font-size: 1.85rem;
-      margin: 0 0 6px;
-    }
-    header p {
-      color: var(--chu-phu);
-      margin: 0 0 14px;
-      font-style: italic;
-      font-size: 0.95rem;
-    }
-    .thanh-tien-ich {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .nut-tien-ich {
-      padding: 7px 14px;
-      border-radius: 20px;
-      border: 1px solid var(--vien);
-      background: var(--bg-the);
-      color: var(--chu-chinh);
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: bold;
-    }
-    .nut-cai-app {
-      background: var(--do-son);
-      color: #fffdf9;
-      border-color: var(--do-son);
-    }
-    .thanh-cong-cu {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      background: var(--bg-the);
-      border: 1px solid var(--vien);
-      border-radius: 8px;
-      padding: 16px;
-      margin-bottom: 22px;
-    }
-    #o-tim-kiem {
-      width: 100%;
-      padding: 12px 16px;
-      font-size: 1rem;
-      font-family: inherit;
-      border: 1px solid var(--vien);
-      border-radius: 6px;
-      background: var(--bg-chinh);
-      color: var(--chu-chinh);
-    }
-    .nhom-bo-loc {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .nut-loc {
-      padding: 6px 14px;
-      border: 1px solid var(--vien);
-      background: var(--bg-chinh);
-      color: var(--chu-chinh);
-      border-radius: 20px;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.88rem;
-    }
-    .nut-loc.dang-chon {
-      background: var(--do-son);
-      color: #fff;
-      border-color: var(--do-son);
-    }
-    .trang-thai {
-      text-align: center;
-      font-style: italic;
-      color: var(--chu-phu);
-      margin-bottom: 18px;
-      font-size: 0.92rem;
-    }
-    .the-bai {
-      background: var(--bg-the);
-      border: 1px solid var(--vien);
-      border-left: 5px solid var(--do-son);
-      border-radius: 8px;
-      padding: 22px;
-      margin-bottom: 22px;
-    }
-    .dau-the {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      border-bottom: 1px dashed var(--vien);
-      padding-bottom: 10px;
-      margin-bottom: 14px;
-    }
-    .nhan-chuyen-muc {
-      background: rgba(122, 32, 24, 0.12);
-      color: var(--do-son);
-      padding: 3px 10px;
-      border-radius: 4px;
-      font-size: 0.82rem;
-      font-weight: bold;
-    }
-    .ten-file { font-size: 0.8rem; color: var(--chu-phu); }
-    .noi-dung-bai { white-space: pre-wrap; }
-    .chan-the {
-      margin-top: 14px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--vien);
-      display: flex;
-      justify-content: flex-end;
-    }
-    .nut-sao-chep {
-      background: transparent;
-      border: 1px solid var(--vang-dong);
-      color: var(--vang-dong);
-      padding: 5px 12px;
-      border-radius: 4px;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.85rem;
-    }
-    #hop-huong-dan-ios {
-      display: none;
-      background: var(--bg-the);
-      border: 2px solid var(--vang-dong);
-      border-radius: 8px;
-      padding: 16px;
-      margin-bottom: 20px;
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-
-  <header>
-    <h1>📜 Thư Viện Số Minh Triết Phương Đông</h1>
-    <p>Tinh hoa Tam Giáo (Nho - Phật - Đạo) & Khoa học Hành vi Quốc tế</p>
-    <div class="thanh-tien-ich">
-      <button class="nut-tien-ich nut-cai-app" id="nut-tai-app" onclick="caiDatApp()">📲 Tải App Về Điện Thoại</button>
-      <button class="nut-tien-ich" onclick="doiCheDoDoc()">🌙 Đọc Ban Đêm</button>
-      <button class="nut-tien-ich" onclick="doiCoChu(-1.5)">A-</button>
-      <button class="nut-tien-ich" onclick="doiCoChu(1.5)">A+</button>
-    </div>
-  </header>
-
-  <div id="hop-huong-dan-ios">
-    <strong>📲 Cách cài đặt App Minh Triết Phương Đông lên iPhone / iPad (Miễn phí):</strong><br>
-    1. Bấm vào biểu tượng <strong>Chia sẻ (ô vuông có mũi tên hướng lên)</strong> ở thanh dưới cùng trình duyệt Safari.<br>
-    2. Cuộn xuống và chọn <strong>"Thêm vào Màn hình chính" (Add to Home Screen)</strong> → bấm <strong>Thêm</strong>.<br><br>
-    <button class="nut-tien-ich" onclick="document.getElementById('hop-huong-dan-ios').style.display='none'">Đã hiểu</button>
-  </div>
-
-  <div class="thanh-cong-cu">
-    <input type="text" id="o-tim-kiem" placeholder="🔍 Nhập từ khóa cần tra cứu (ví dụ: Đạo Đức Kinh, Quẻ Càn, Carl Jung, Nhân Quả...)" oninput="locDuLieu()">
-    <div class="nhom-bo-loc">
-      <button class="nut-loc dang-chon" onclick="chonBoMon('TAT_CA', this)">Tất cả tài liệu</button>
-      <button class="nut-loc" onclick="chonBoMon('KINH DỊCH', this)">Kinh Dịch</button>
-      <button class="nut-loc" onclick="chonBoMon('PHẬT', this)">Phật Số Học & Phật Pháp</button>
-      <button class="nut-loc" onclick="chonBoMon('ĐẠO ĐỨC KINH', this)">Đạo Đức Kinh</button>
-      <button class="nut-loc" onclick="chonBoMon('LUẬN NGỮ', this)">Luận Ngữ & Nho Gia</button>
-      <button class="nut-loc" onclick="chonBoMon('TỬ VI', this)">Tử Vi & Phong Thủy</button>
-    </div>
-  </div>
-
-  <div id="trang-thai" class="trang-thai">Đang đồng bộ kho tri thức từ hệ thống lưu trữ...</div>
-  <div id="danh-sach-bai"></div>
-
-  <script>
-    let toanBoBaiViet = [];
-    let boMonHienTai = "TAT_CA";
-    let coChuHienTai = 16.5;
-    let suKienCaiApp = null;
-
-    // Lắng nghe sự kiện cài đặt PWA trên Android/Chrome
-    window.addEventListener("beforeinstallprompt", (e) => {
-      e.preventDefault();
-      suKienCaiApp = e;
-    });
-
-    function caiDatApp() {
-      if (suKienCaiApp) {
-        suKienCaiApp.prompt();
-        suKienCaiApp = null;
-      } else {
-        document.getElementById("hop-huong-dan-ios").style.display = "block";
-      }
-    }
-
-    function doiCheDoDoc() {
-      document.body.classList.toggle("che-do-toi");
-    }
-
-    function doiCoChu(thayDoi) {
-      coChuHienTai = Math.min(24, Math.max(13, coChuHienTai + thayDoi));
-      document.documentElement.style.setProperty("--co-chu", coChuHienTai + "px");
-    }
-
-    async function taiDuLieuMinhTriet() {
-      const chuKho = "motminhcungondoc-debug";
-      const tenKho = "Minh-Tri-t-Ph-ng-ng-";
-      const trangThai = document.getElementById("trang-thai");
-
-      // Ưu tiên 1: Tải siêu tốc từ tệp tổng hợp (không tốn lượt gọi API GitHub)
-      try {
-        const hRaw = "raw" + ".githubusercontent.com";
-        const urlTongHop = ["https:", "", hRaw, chuKho, tenKho, "main", "data", "tong-hop.json"].join("/");
-        const resTong = await fetch(urlTongHop);
-        if (resTong.ok) {
-          const mangTong = await resTong.json();
-          toanBoBaiViet = mangTong.map(item => {
-            const text = dinhDangJsonDep(item.du_lieu);
-            return { tenFile: "Mục #" + item.dong, chuyenMuc: nhanDienBoMon(text), noiDung: text };
-          });
-          localStorage.setItem("cache_minh_triet", JSON.stringify(toanBoBaiViet));
-          hienThiDanhSach(toanBoBaiViet);
-          return;
-        }
-      } catch (e) {}
-
-      // Ưu tiên 2: Quét từng tệp lẻ trong thư mục data/
-      try {
-        const hGh = "api" + ".github.com";
-        const urlDanhSach = ["https:", "", hGh, "repos", chuKho, tenKho, "contents", "data"].join("/");
-        const res = await fetch(urlDanhSach);
-        if (!res.ok) throw new Error("Offline");
-
-        const danhSachFile = await res.json();
-        const cacFileJson = danhSachFile.filter(f => f.name.endsWith(".json") && f.name !== "tong-hop.json").reverse();
-
-        for (const file of cacFileJson) {
-          try {
-            const resFile = await fetch(file.download_url);
-            const textGoc = await resFile.text();
-            let noiDungHienThi = textGoc;
-            try { noiDungHienThi = dinhDangJsonDep(JSON.parse(textGoc)); } catch (e) {}
-            toanBoBaiViet.push({ tenFile: file.name, chuyenMuc: nhanDienBoMon(noiDungHienThi), noiDung: noiDungHienThi });
-          } catch (err) {}
-        }
-        localStorage.setItem("cache_minh_triet", JSON.stringify(toanBoBaiViet));
-        hienThiDanhSach(toanBoBaiViet);
-      } catch (loi) {
-        // Ưu tiên 3: Đọc từ bộ nhớ Offline nếu điện thoại đang mất mạng
-        const duLieuOffline = localStorage.getItem("cache_minh_triet");
-        if (duLieuOffline) {
-          toanBoBaiViet = JSON.parse(duLieuOffline);
-          hienThiDanhSach(toanBoBaiViet);
-          trangThai.textContent += " (Đang đọc ở chế độ Offline không cần mạng)";
-        } else {
-          trangThai.textContent = "Kho dữ liệu đang được AI biên soạn, vui lòng quay lại sau ít phút.";
-        }
-      }
-    }
-
-    function nhanDienBoMon(vanBan) {
-      const chuHoa = vanBan.toUpperCase();
-      if (chuHoa.includes("KINH DỊCH") || chuHoa.includes("QUẺ")) return "KINH DỊCH";
-      if (chuHoa.includes("PHẬT") || chuHoa.includes("CHÁNH NIỆM") || chuHoa.includes("NHÂN QUẢ")) return "PHẬT";
-      if (chuHoa.includes("ĐẠO ĐỨC KINH") || chuHoa.includes("LÃO TỬ") || chuHoa.includes("VÔ VI")) return "ĐẠO ĐỨC KINH";
-      if (chuHoa.includes("LUẬN NGỮ") || chuHoa.includes("KHỔNG TỬ") || chuHoa.includes("TRUNG DUNG")) return "LUẬN NGỮ";
-      if (chuHoa.includes("TỬ VI") || chuHoa.includes("PHONG THỦY")) return "TỬ VI";
-      return "MINH TRIẾT QUỐC TẾ";
-    }
-
-    function dinhDangJsonDep(obj) {
-      if (typeof obj !== "object" || obj === null) return String(obj);
-      if (Array.isArray(obj)) {
-        return obj.map(item => dinhDangJsonDep(item)).join("\n\n────────────────────\n\n");
-      }
-      let ketQua = "";
-      for (const [khoa, giaTri] of Object.entries(obj)) {
-        const nhanDep = khoa.replace(/_/g, " ").toUpperCase();
-        if (typeof giaTri === "object" && giaTri !== null) {
-          ketQua += `\n【${nhanDep}】\n${dinhDangJsonDep(giaTri)}\n`;
-        } else {
-          ketQua += `• ${nhanDep}: ${giaTri}\n`;
-        }
-      }
-      return ketQua.trim();
-    }
-
-    function hienThiDanhSach(danhSach) {
-      const khung = document.getElementById("danh-sach-bai");
-      const trangThai = document.getElementById("trang-thai");
-      khung.innerHTML = "";
-      trangThai.textContent = `Đang hiển thị ${danhSach.length} / ${toanBoBaiViet.length} tài liệu tinh hoa`;
-
-      danhSach.forEach((bai, index) => {
-        const the = document.createElement("article");
-        the.className = "the-bai";
-        the.innerHTML = `
-          <div class="dau-the">
-            <span class="nhan-chuyen-muc">${bai.chuyenMuc}</span>
-            <span class="ten-file">${bai.tenFile}</span>
-          </div>
-          <div class="noi-dung-bai" id="bai-${index}"></div>
-          <div class="chan-the">
-            <button class="nut-sao-chep" onclick="saoChepBai(${index}, this)">📋 Sao chép nội dung</button>
-          </div>
-        `;
-        the.querySelector(`#bai-${index}`).textContent = bai.noiDung;
-        khung.appendChild(the);
-      });
-    }
-
-    function chonBoMon(boMon, nutBam) {
-      boMonHienTai = boMon;
-      document.querySelectorAll(".nut-loc").forEach(btn => btn.classList.remove("dang-chon"));
-      nutBam.classList.add("dang-chon");
-      locDuLieu();
-    }
-
-    function locDuLieu() {
-      const tuKhoa = document.getElementById("o-tim-kiem").value.toLowerCase().trim();
-      const ketQuaLoc = toanBoBaiViet.filter(bai => {
-        const khopBoMon = (boMonHienTai === "TAT_CA") || (bai.chuyenMuc === boMonHienTai);
-        const khopTuKhoa = !tuKhoa || bai.noiDung.toLowerCase().includes(tuKhoa);
-        return khopBoMon && khopTuKhoa;
-      });
-      hienThiDanhSach(ketQuaLoc);
-    }
-
-    function saoChepBai(index, nut) {
-      const noiDung = document.getElementById(`bai-${index}`).textContent;
-      navigator.clipboard.writeText(noiDung);
-      nut.textContent = "✅ Đã sao chép!";
-      setTimeout(() => { nut.textContent = "📋 Sao chép nội dung"; }, 2000);
-    }
-
-    taiDuLieuMinhTriet();
-  </script>
-<section id="module-thu-vien-mo-rong"...</body>
+</script>
+</body>
 </html>
-
