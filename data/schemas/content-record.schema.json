@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhtriet.local/schemas/content-record.schema.json",
+  "title": "Minh Triet Canonical Content Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "content_id",
+    "canonical_space_id",
+    "content_type",
+    "title",
+    "version",
+    "status",
+    "rights_status",
+    "review_status",
+    "related_content_ids",
+    "delivery_space_ids"
+  ],
+  "properties": {
+    "content_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9._-]{5,100}$"
+    },
+    "canonical_space_id": {
+      "type": "string",
+      "enum": [
+        "SPACE-01",
+        "SPACE-02",
+        "SPACE-03",
+        "SPACE-04",
+        "SPACE-05",
+        "SPACE-06",
+        "SPACE-07",
+        "SPACE-08",
+        "SPACE-09",
+        "SPACE-10"
+      ]
+    },
+    "canonical_domain_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^HM-MT-[0-9]{3}$"
+    },
+    "content_type": {
+      "type": "string",
+      "enum": [
+        "article",
+        "monograph",
+        "concept",
+        "glossary_entry",
+        "source_witness",
+        "transcription_layer",
+        "translation_layer",
+        "ritual_record",
+        "algorithm_specification",
+        "dataset_record",
+        "course_program",
+        "course_lesson",
+        "exercise",
+        "assessment",
+        "software_documentation",
+        "service_definition"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "RAW",
+        "DRAFT",
+        "EDITORIAL_REVIEW",
+        "SOURCE_AND_RIGHTS_REVIEW",
+        "SUBJECT_REVIEW",
+        "QA_PASSED",
+        "READY_FOR_FOUNDER_REVIEW",
+        "FOUNDER_APPROVED",
+        "RELEASE_CANDIDATE",
+        "PUBLISHED",
+        "BLOCKED",
+        "QUARANTINED"
+      ]
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "UNKNOWN",
+        "PROJECT_ORIGINAL_PENDING_AGREEMENT",
+        "PUBLIC_DOMAIN_REVIEWED",
+        "LICENSED_LIMITED",
+        "LICENSED_COMMERCIAL",
+        "PERMISSION_REQUIRED",
+        "RESTRICTED",
+        "CLEARED_FOR_PUBLICATION"
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "NOT_REVIEWED",
+        "EDITORIAL_REVIEW_PENDING",
+        "SOURCE_REVIEW_PENDING",
+        "EXPERT_REVIEW_PENDING",
+        "INDEPENDENT_REVIEW_PASSED",
+        "FOUNDER_REVIEW_PENDING",
+        "FOUNDER_APPROVED"
+      ]
+    },
+    "author": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "editor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provenance_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "related_content_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "delivery_space_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "SPACE-01",
+          "SPACE-02",
+          "SPACE-03",
+          "SPACE-04",
+          "SPACE-05",
+          "SPACE-06",
+          "SPACE-07",
+          "SPACE-08",
+          "SPACE-09",
+          "SPACE-10"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "source_content_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "duplicate_cluster_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "canonical_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "content_hash": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "founder_approval": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "approved",
+        "approved_version",
+        "approved_hash"
+      ],
+      "properties": {
+        "approved": {
+          "type": "boolean"
+        },
+        "approved_version": {
+          "type": "string"
+        },
+        "approved_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "approved_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "canonical_space_id": {
+            "const": "SPACE-10"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "content_type": {
+            "enum": [
+              "course_program",
+              "course_lesson",
+              "exercise",
+              "assessment"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
