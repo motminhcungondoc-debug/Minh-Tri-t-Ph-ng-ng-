@@ -1,6 +1,6 @@
 {
   "schema_version": "0.4.0",
-  "status": "curation_workspace_no_verified_artwork_images_yet",
+  "status": "curation_workspace_with_two_met_open_access_objects",
   "sample_text": {
     "text": "天地玄黃",
     "han_viet": "Thiên Địa Huyền Hoàng",
@@ -453,7 +453,7 @@
   ],
   "collection_rule": "Không hiển thị ảnh giả lập như tác phẩm thư pháp. Mỗi tác phẩm chỉ được thêm khi có nghệ nhân, tên tác phẩm, niên đại, bộ sưu tập, URL catalogue, nguồn ảnh, giấy phép và ghi công.",
   "collection_title": "Thư pháp và văn bản kinh điển Hán văn – Hán Nôm",
-  "editorial_policy": "Mỗi tác phẩm có nguồn, truyền bản, quyền, trạng thái chép văn bản và trạng thái hiệu đính. Mẫu thư pháp là minh họa kiểu chữ, không được coi là bút tích cổ nhân nếu không có ảnh gốc và xuất xứ.",
+  "editorial_policy": "Mỗi tác phẩm có nguồn, truyền bản, quyền, trạng thái chép văn bản và trạng thái hiệu đính. Mẫu thư pháp là minh họa kiểu chữ, không được coi là bút tích cổ nhân nếu không có ảnh gốc và xuất xứ. Hồ sơ tác phẩm bảo tàng được lưu trong artworks, tách khỏi works là danh mục văn bản cổ; ảnh và metadata không đồng nghĩa đã có thẩm định phong cách bởi chuyên gia.",
   "source_register": [
     {
       "id": "sishu-wujing-wikisource",
@@ -525,5 +525,6 @@
         "met-object-64065"
       ]
     }
-  ]
+  ],
+  "artwork_status": "two_met_open_access_objects_catalogued; no_vietnamese_calligraphy_objects_yet"
 }
