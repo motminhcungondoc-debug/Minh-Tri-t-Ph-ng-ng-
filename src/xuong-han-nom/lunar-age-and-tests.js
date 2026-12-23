@@ -38,7 +38,8 @@
     isBornInLunarDecember = false,
     variant = "standard_lunar_new_year",
     variantAdjustment,
-    variantSourceId
+    variantSourceId,
+    variantEvidence
   }) {
     if (!Number.isInteger(lunarBirthYear) || !Number.isInteger(currentLunarYear) ||
         lunarBirthYear < 1800 || lunarBirthYear > 2199 ||
