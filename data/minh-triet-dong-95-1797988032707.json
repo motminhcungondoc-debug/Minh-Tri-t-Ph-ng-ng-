@@ -1,0 +1,114 @@
+{
+  "ten_app": "Minh Triết Phương Đông",
+  "de_tai": "34. Văn khấn lễ Mừng Thọ ông bà, cha mẹ cao niên",
+  "chu_de_chuan": "Chuẩn văn cổ: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa",
+  "ngon_ngu": "Tiếng Việt",
+  "tom_tat_nghien_cuu": "Tổng hợp ba góc nhìn quốc tế: (1) nguyên tác Hán Nôm và phiên âm Hán Việt chuẩn; (2) đối chiếu khung tư duy dịch/chú giải của James Legge, Richard Wilhelm, Alan Watts và Thomas Cleary; (3) phân tích tâm lý học chiều sâu (Carl Jung) và khoa học hành vi hiện đại để ứng dụng thực tế, phi mê tín.",
+  "chi_tiet": {
+    "1_nguyen_tac_han_nom": {
+      "mo_ta": "Nguyên tác văn khấn theo phong cách tục bản Hán Việt, bảo tồn cấu trúc câu chữ cổ và ngữ văn lễ nghi uẩn m Vietnam. Dữ liệu dưới đây là đoạn mẫu đại diện dùng làm chuẩn tham khảo cho ứng dụng.",
+      "van_ban_mau": [
+        {
+          "stt": 1,
+          "dang_van": "khuyen",
+          "chu_han": "維某年月日，子孫某，謹具清酌果餅，敬奠於尊祖慈親之前。",
+          "phien_am_han_viet": "Du mộc niên nguyệt nhật, tôn tử mạc, khẩn lực thanh trác quả bính, kính điền ta tôn tổ từ thân chi tiền.",
+          "dich_nghia": "Vào ngày ... tháng ... năm ..., cháu/tôi ... kính cắm rượu, trái cây và bánh kẹo trước mặt ông bà, cha mẹ cao niên."
+        },
+        {
+          "stt": 2,
+          "dang_van": "khuyen",
+          "chu_han": "伏願天賦鴻齡，日月增輝。杖履康強，精神矍鑠。",
+          "phien_am_han_viet": "Phục nguyện thiên phú hồng linh, nhật nguyệt tăng huy. Tràng lữ khang cường, thần tinh xước xát.",
+          "dich_nghia": "Kính chúc trời ban tuổi thọ trùng trùng, ngày tháng ngày càng rực rỡ; đi lại khỏe mạnh, tinh thần vẫn sảng khoái."
+        },
+        {
+          "stt": 3,
+          "dang_van": "khuyen",
+          "chu_han": "子孫繁盛，門庭兆瑞。千秋萬歲，永享洪福。",
+          "phien_am_han_viet": "Tôn tử phấn thịnh, môn đình triệu thuận. Thiên thu vạn tất, vĩnh hiếu hùng phúc.",
+          "dich_nghia": "Con cháu đông đúc, nhà cửa đầy may mắn. Vạn năm thiên thu, mãi mãi nhận được phúc lớn."
+        }
+      ],
+      "ly_do_chon_van_ban": "Đây là văn bản mẫu đại diện cho văn khấn mừng thỔ gia đình, dùng làm chuẩn tham khảo cho nội dung ứng dụng."
+    },
+    "2_doi_chua_tay_pham": {
+      "james_legge": {
+        "ten": "James Legge",
+        "linh_vuc": "Dịch giả kinh điển Uỷ Giáo, Giáo sư Đại học Oxford",
+        "khuon_khau_tu_duy": "Hiếu thảo là gốc rễ của đạo đức xã hội; lễ bái phỏng tổ tiên và kính long là biểu hiện của quan hệ bối phẩm, giữ vững tính liên kết thế hệ.",
+        "ung_dung_voi_van_khuan": "Lễ mừng thỔ đọc như một hình thức thực hành 'hiếu đạo' (filial piety), không phải để cầu phúc siêu nhiên mà để xác nhận giá trị biết ơn và ghi nhận công lao của cha mẹ.",
+        "du_kien_tham_khao": "Legge, J. - The Chinese Classics (bao gồm Xiao Jing / Kinh Hiếu Đạo)."
+      },
+      "richard_wilhelm": {
+        "ten": "Richard Wilhelm",
+        "linh_vuc": "Dịch giả Dịch Kinh, triết học Đạo giáo",
+        "khuon_khau_tu_duy": "Sự thọ 고려 là sự hòa hợp với chu kỳ tự nhiên (Thiên – Nhân – Địa); sự già hài là thời kỳ tích lũy tri huệ theo nguyên lý âm dương điều hoà.",
+        "ung_dung_voi_van_khuan": "Văn khấn có thể được hiểu là nghi thức đồng bộ cá nhân với nhịp đaud thời gian và tự nhiên, giúp người lớn tuổi cảm nhận sự tương xứng với vũ trụ mà không cần mê tín.",
+        "du_kien_tham_khao": "Wilhelm, R. - I Ching (Dịch Kinh); Wilhelm & Baynes - The I Ching or Book of Changes."
+      },
+      "alan_watts": {
+        "ten": "Alan Watts",
+        "linh_vuc": "Giải thích Thiền và Đạo giáo phương Tây",
+        "khuon_khau_tu_duy": "Người già không phải là gì đó cần tránh; nghi thức là hành động chánh niệm (mindfulness) để tiếp nhận hiện tại, không tự tại vào quá khứ hoặc sợ hãi tử vong.",
+        "ung_dung_voi_van_khuan": "Trong ứng dụng, văn khấn mừng thỔ được trình bày như bài tập chánh niệm về lão hóa, giúp người dùng và người cao tuổi hiện diện chân thật với giai đoạn đời đó.",
+        "du_kien_tham_khao": "Watts, A.W. - Tao: The Watercourse Way; The Wisdom of Insecurity."
+      },
+      "thomas_cleary": {
+        "ten": "Thomas Cleary",
+        "linh_vuc": "Dịch giả văn bản Phật giáo và Đạo giáo",
+        "khuon_khau_tu_duy": "Nghi lễ là phương tiện tiềm năng lực (upaya) để chuyển đổi biểu tượng, không phải là kết thúc bản thân; ý nghĩa nằm ở ý thức tham gia của thực hành giả.",
+        "ung_dung_voi_van_khuan": "Văn khấn trong app đóng vai trò công cụ biểu tượng giúp gia đình thiết lập không gian an toàn để thảo luận về lão hóa, tử vong và di sản gia đình.",
+        "du_kien_tham_khao": "Cleary, T. - Các bản dịch văn bản Đạo giáo và Phật giáo."
+      }
+    },
+    "3_phan_tich_tam_ly_va_hanh_vi": {
+      "carl_jung": {
+        "ten": "Carl Gustav Jung",
+        "linh_vuc": "Tâm lý học chiều sâu",
+        "phan_tich": {
+          "nguyen_mau": "Nguyên mẫu Senex (Ông già khôn ngoan) và Mã maternal (Mẹ đại mẹ) xuất hiện qua hình ảnh cha mẹ cao niên; văn khấn kích hoạt nguyên mẫu 'Sự quan tâm' (Care) trong tâm thức tập thể.",
+          "tam_thuc_tap_the": "Lễ bái kính tổ tiên thể hiện lớp tâm thức tập thể về di sản gia đình, giúp cá nhân nhận ra mình là một phần của dòng dõi lâu dài.",
+          "tu_the_hoa": "Tham gia nghi thức mừng thỔ hỗ trợ quá trình cá nhân hóa bằng cách đối mặt thản nhiên với chủ đề lão hóa và tử vong, tích hợp bóng (shadow) về suy yếu và mất mát.",
+          "tuong_tu": "Văn khấn là 'tương tự' (symbol) trung gian giữa ý thức thức và vô thức, giúp biến nỗi nhớ gia đình thành năng lượng tâm lý tích cực."
+        }
+      },
+      "khoa_hoc_hanh_vi_hien_dai": {
+        "cac_nguyen_ly": [
+          "Thực hành tri ân (gratitude practice) liên quan đến sự hài lòng cuộc sống cao hơn và lo âu thấp hơn (Emmons & McCullough).",
+          "Tương tác giữa các thế hệ giảm chủ nghĩa thượng niên và củng cố tình cảm gia đình (giả thuyết tiếp xúc).",
+          "Nghi lễ gia đình tăng cường bản địa và sự cohésion (Fiese et al., Family routines and rituals).",
+          "Lý thuyết quản lý sợ hãi (Terror Management Theory): nghi lễ văn hóa làm dịu lo lắng về tử vong thông qua ý nghĩa biểu tượng và di sản."
+        ],
+        "ung_dung_app": {
+          "tap_quen": "Tính năng nhắc nhở tháng/quý một lần thực hành 'Ghi chú tri ân' hoặc 'Đọc văn khấn' theo chuẩn hành vi học (habit stacking).",
+          "khong_me_tin": "Nội dung được định nghĩa là công cụ tâm lý hỗ trợ, không khẳng định bất kỳ tác dụng siêu nhiên; app có nhãn cảnh báo 'đây không phải lời khuyên y tế/phong thủy'.",
+          "thuc_te": [
+            "Ghi âm giọng nói thành viên gia đình đọc văn khấn để tạo bản ghi âm cảm xúc.",
+            "Bản dịch hiện đại song song với chữ Hán để người trẻ hiểu ý nghĩa gốc mà không bị rào cản ngôn ngữ.",
+            "Bài tập tự省 (self-reflection): 'Ba điều tôi cảm ơn ông bà/cha mẹ', 'Một bài học đời tôi đã học được từ họ'.",
+            "Hồ sơ gia đình đa thế hệ để theo dõi các ngày sinh nhật, ngày mừng thỔ và lịch sử tương tác."
+          ]
+        }
+      }
+    },
+    "chuan_dau_ra_app": {
+      "truong_du_lieu": [
+        "ma_de_tai",
+        "chu_han_nguyen_van",
+        "phien_am_han_viet",
+        "dich_nghia_viet",
+        "dich_gia_tri_legge_wilhelm_watts_cleary",
+        "phan_tich_jung",
+        "phan_tich_hanh_vi",
+        "tinh_nang_de_xuat",
+        "canh_bao_khong_me_tin"
+      ],
+      "luat_ethic": [
+        "Không sử dụng văn khấn để cam kết lợi ích sức khỏe, tài lộc hoặc kéo dài tuổi thọ theo cách siêu nhiên.",
+        "Mọi bản dịch học giả phương Tây phải được trích dẫn hoặc gắn nhãn 'dựa trên khung tư duy' nếu không có bản dịch chính thức cụ thể.",
+        "Ưu tiên ngôn ngữ hiện đại, dễ hiểu, tôn trọng và không phân biệt lứa tuổi."
+      ]
+    }
+  }
+}
