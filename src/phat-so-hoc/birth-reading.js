@@ -3,7 +3,7 @@
  const dateInput=document.getElementById('pshBirthDate'),mount=document.getElementById('pshBirthResult');
  const engine=window.MinhTrietPhatSoHoc;
  const today=new Date();dateInput.max=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
- const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ const esc=value=>String(value??'').normalize('NFC').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  if(!engine){mount.textContent='Chưa tải được bộ tính Phật Số Học. Hãy tải lại trang.';return;}
  form.addEventListener('submit',event=>{
   event.preventDefault();
