@@ -8,8 +8,8 @@ const ritualCatalogue = JSON.parse(await readFile('data/catalog/ritual-collectio
 assert.match(hanNomWorkshop, /<meta charset="utf-8">/i, 'Hán-Nôm workshop must declare UTF-8');
 assert.match(hanNomWorkshop, /writing-mode:vertical-rl/, 'Hán-Nôm print preview must use vertical right-to-left writing');
 assert.match(hanNomWorkshop, /text-orientation:upright/, 'Hán-Nôm glyphs must remain upright');
-assert.match(hanNomWorkshop, /new Intl\\.Segmenter\\("zh",\\{granularity:"grapheme"\\}\\)/, 'Glyphs must be segmented by grapheme, not UTF-16 code unit');
-assert.match(hanNomWorkshop, /cell\\.textContent/, 'Every vertical cell must render through textContent');
+assert.ok(hanNomWorkshop.includes("new Intl.Segmenter(\"zh\",{granularity:\"grapheme\"})"), 'Glyphs must be segmented by grapheme, not UTF-16 code unit');
+assert.ok(hanNomWorkshop.includes("cell.textContent"), 'Every vertical cell must render through textContent');
 assert.doesNotMatch(hanNomWorkshop, /innerHTML/, 'Hán-Nôm text must never be inserted through innerHTML');
 assert.match(html, /id="soCsvTemplate"/, 'CSV template button must exist');
 assert.match(html, /id="soCsvImport"/, 'CSV import input must exist');
