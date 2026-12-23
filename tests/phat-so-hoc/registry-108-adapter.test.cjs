@@ -1,6 +1,8 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 const registry = require("../../src/phat-so-hoc/registry-108-adapter.js");
 const engine = require("../../src/phat-so-hoc/engine.js");
 const geminiAdapter = require("../../src/phat-so-hoc/gemini-adapter.js");
@@ -23,6 +25,18 @@ function makeEntry(index, overrides) {
     interpretation_limits: "Chỉ gợi mở tự phản tư; không chẩn đoán hoặc dự báo."
   , ...(overrides || {}) };
 }
+
+
+test("adapter contract stays synchronized with the committed JSON Schema", () => {
+  const schemaPath = path.join(__dirname, "../../data/phat-so-hoc/schemas/registry-item.schema.json");
+  const schema = JSON.parse(fs.readFileSync(schemaPath, "utf8"));
+  assert.deepEqual(registry.contract.requiredFields, schema.required);
+  assert.deepEqual(registry.contract.enums.knowledge_type, schema.properties.knowledge_type.enum);
+  assert.deepEqual(registry.contract.enums.review_status, schema.properties.review_status.enum);
+  assert.deepEqual(registry.contract.enums.source_type, schema.properties.provenance.properties.source_type.enum);
+  assert.deepEqual(registry.contract.enums.rights_status, schema.properties.provenance.properties.rights_status.enum);
+  assert.deepEqual(registry.contract.provenanceFields.sort(), Object.keys(schema.properties.provenance.properties).sort());
+});
 
 test("accepts an entry matching the Founder-approved schema contract", () => {
   const result = registry.validateRegistryEntry(makeEntry(1));
