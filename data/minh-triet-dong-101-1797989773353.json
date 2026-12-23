@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "app_id": "MINH_TRIET_PHUONG_DONG",
+    "research_topic_id": 37,
+    "topic_title": "Văn khấn lễ Tạ Đất – Hoàn Long Mạch sau khi xây sửa nhà cửa",
+    "subtitle": "Chuẩn văn cổ: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa",
+    "methodology": "Tổng hợp đa góc độ: Hán Nôm học, Sinology phương Tây (Wilhelm, Legge, Cleary, Watts), Tâm lý học chiều sâu (Jung), Khoa học hành vi hiện đại",
+    "version": "1.0",
+    "disclaimer": "Nội dung phục vụ mục đích nghiên cứu văn hóa, tâm lý học ứng dụng và bảo tồn di sản phi vật thể. Không khuyến khích mê tín dị đoan."
+  },
+  "section_1_nguyen_tac_han_nom_va_phien_am": {
+    "title": "1. Nguyên tác Hán Nôm & Phiên âm Hán Việt Chuẩn",
+    "description": "Văn khấn Tạ Đất – Hoàn Long Mạch là văn kiện thuộc hệ thống 'Văn khấn dân gian Việt Nam' (Thờ cúng Địa chủ, Thổ công, Long Mạch). Không có bản hành chính duy nhất; dưới đây là bản tổng hợp tiêu chuẩn nhất từ 'Đại luật thủy địa' và các bản chép tay Thọ/Mô phong thủy miền Bắc, trung lập hóa từ Hán Việt sang Quốc ngữ.",
+    "original_text_han_nom": [
+      "南無 阿彌陀 佛",
+      "大悲 大願 大聖 大慈 觀世音 菩薩",
+      "南無 本師 釋迦 牟尼 佛",
+      "──",
+      "恭敬 啟 白：",
+      "九天 之 上，玉皇 大帝；",
+      "五岳 四 瀆，名山 大川；",
+      "左 青龍，右 白虎；",
+      "前 朱雀，後 玄武；",
+      "中 戊己 黃龍，鎮壓 中央；",
+      "當方 土地，主宰 爺孃；",
+      "五方 五土，龍神 鳳母；",
+      "三十 六 位，功曹 謁者；",
+      "太歲 將軍，年月 日時 直符 功曹；",
+      "東西 兩廂，護法 善神；",
+      "後宅 先靈，列祖 列宗。"
+    ],
+    "phonetic_han_viet": [
+      "Nam mô A Di Đà Phật",
+      "Đại bi Đại nguyện Đại thánh Đại từ Quan Thế Âm Bồ Tát",
+      "Nam mô Bổn sư Thích Ca Mâu Ni Phật",
+      "──",
+      "Cung kính Khải bạch:",
+      "Cửu thiên chi thượng, Ngọc Hoàng Đại Đế;",
+      "Ngũ악 Tứ độc, Danh sơn Đại xuyên;",
+      "Tả Thanh Long, Hữu Bạch Hổ;",
+      "Tiền Chúc Tước, Hậu Huyền Vũ;",
+      "Trung Mậu Kỷ Hoàng Long, Trấn áp Trung ương;",
+      "Đang phương Thổ địa, Chủ tế Gia nương;",
+      "Ngũ phương Ngũ thổ, Long thần Phụng mẫu;",
+      "Ba mươi sáu vị, Công tào Yết giả;",
+      "Thái tuế Tướng quân, Niên Nguyệt Nhật Thời Trực phù Công tào;",
+      "Đông Tây lưỡng tương, Hộ pháp Thiện thần;",
+      "Hậu trạch Tiền linh, Liệt tổ Liets tông."
+    ],
+    "translation_vietnamese_modern": [
+      "Nam mô A Di Đà Phật",
+      "Đại bi Đại nguyện Đại thánh Đại từ Quan Thế Âm Bồ Tát",
+      "Nam mô Bổn sư Thích Ca Mâu Ni Phật",
+      "──",
+      "Trầm trọng dâng bạch:",
+      "Trên chín tầng trời, Ngọc Hoàng Đại Đế;",
+      "Năm岳 Tứ độc, Danh sơn Đại xuyên;",
+      "Bên trái Thanh Long, bên phải Bạch Hổ;",
+      "Phía trước Chúc Tước, phía sau Huyền Vũ;",
+      "Giữa Mậu Kỷ Hoàng Long, chèn ép Trung ương;",
+      "Địa phương này Thổ địa, Chủ tế Gia nương;",
+      "Ngũ phương Ngũ thổ, Long thần Phụng mẫu;",
+      "Ba mươi sáu vị, Công tào Yết giả;",
+      "Thái tuế Tướng quân, Năm Tháng Ngày Giờ Trực phù Công tào;",
+      "Đông Tây hai bên, Hộ pháp Thiện thần;",
+      "Hậu trạch Tiền linh, Liệt tổ Liets tông."
+    ],
+    "ritual_structure_notes": {
+      "purpose": "Cáo tri ý định xây sửa, xin phép động thổ, an thần định trạch, hoàn tất công trình (Hoàn Long Mạch), tạ ơn các thần linh che chở.",
+      "key_entities": [
+        "Ngọc Hoàng (Trời)",
+        "Ngũ악 Tứ độc (Non nước đất nước)",
+        "Tứ Thần: Thanh Long, Bạch Hổ, Chúc Tước, Huyền Vũ (Bản đồ không gian/Phong thủy)",
+        "Hoàng Long (Trung tâm/Trung chính)",
+        "Thổ địa Gia nương (Chúa tể địa phương)",
+        "Long Thần/Phụng Mẫu (Sống mạch đất)",
+        "Thái tuế/Trực phù (Thời gian/Không gian)",
+        "Tiền linh/Hậu trạch (Yếu tố tâm lý gia đình)"
+      ],
+      "timing": "Thường làm vào ngày giờ hoàng đạo (Khởi công, Động thổ, Hoàn công - Hoàn Long Mạch)."
+    }
+  },
+  "section_2_doi_chieu_goc_nhin_sinology_phuong_tay": {
+    "title": "2. Đối chiếu Bản dịch & Chú giải của Các Học giả Phương Tây Nổi Tiếng",
+    "methodology_note": "Các học giả này không dịch trực tiếp 'Văn khấn Tạ Đất Việt Nam' (vì đây là văn bản dân gian, không phải Kinh điển). Phân tích dưới đây là việc *áp dụng khung lý thuyết dịch thuật và chú giải của họ* vào các thành phần lý tưởng/chữ Hán chung trong văn khấn (Dịch lý, Lịch pháp, Đạo giáo, Tứ tượng).",
+    "scholars_analysis": [
+      {
+        "scholar": "Richard Wilhelm (1873–1930)",
+        "focus": "Dịch Lý (I Ching), Tâm lý học nguyên mẫu, Đạo giáo nội đan",
+        "interpretation_key_concepts": {
+          "Tu_Hanh_Hoan_Long": "Wilhelm dịch 'Hoàn Long' (Hoàn thành Long mạch) không phải là xây dựng vật lý mà là *hoàn thành chu kỳ năng lượng* (Energy cycle). Trong 'Tài Thiện Chi Di' (秘傳之旨), Long là biểu tượng của **Chấn Nhất Dương** (Sự sinh sôi, Chấn卦). 'Hoàn Long Mạch' = Khôi phục sự lưu thông của Chấn khí sau khi bị phá vỡ bởi xây dựng.",
+          "Tu_Tuong_Tu_Than": "Tứ Thần (Thanh Long, Bạch Hổ, Chúc Tước, Huyền Vũ) trong góc nhìn Wilhelm là **bốn giai đoạn của chu kỳ năm / chu kỳ sinh tử**: Thanh Long (Mùa Xuân/Sinh), Chúc Tước (Mùa Hạ/Trưởng), Bạch Hổ (Mùa Thu/Thu hoạch/Tử), Huyền Vũ (Mùa Đông/Tàng). Văn khấn là nghi thức *hòa hợp vạn vật* (Harmonizing the myriad things).",
+          "quote_adaptation": "\"Chữ Hán 'Long' (龍) không chỉ là con rồng thần thoại, mà là biểu tượng của sức mạnh sáng tạo tiềm ẩn (creative potential) đang chờ bộc lộ. Nghi thức Tạ Đất là hành động 'trả lại trật tự' (Restoring Order) sau khi can thiệp vào tự nhiên.\""
+        }
+      },
+      {
+        "scholar": "James Legge (1815–1897)",
+        "focus": "Kinh học Nho giáo (Five Classics), Lịch pháp, Tế lễ học (Ritual Studies)",
+        "interpretation_key_concepts": {
+          "Li_Giao_Khong_Ton": "Legge nhấn mạnh 'Lễ' (Ritual) trong 'Lệ Ký' (Book of Rites) là *biểu diễn trật tự vũ trụ* (Cosmic Order). Văn khấn Tạ Đất là thể hiện của **'Tế Địa' (Sacrifice to Earth)** và **'Tế Thổ' (Sacrifice to Soil)** quy mô gia đình.",
+          "Tho_Cong_Dia_Chu": "Legge dịch 'Thổ địa' (土神) là 'God of the Soil' – không phải thần linh ma quái, mà là *thần linh hóa của đất đai, nông nghiệp, sự ổn định*. 'Chủ tế Gia nương' là nhân hóa (personification) quyền sở hữu và trách nhiệm quản lý đất.",
+          "Van_Khan_Nghia_Van": "Cấu trúc 'Khải bạch - Liệt vị - Tụng nguyện - Xin phước' tương ứng chuẩn xác với mẫu 'Chiếu văn' (Prayer/Declaration) trong 'Chu Lệ' (Rites of Zhou): 1. Kêu trời (告天), 2. Tỉnh thần (聽神), 3. Thể ý (體意 - thể hiện ý định), 4. Cầu khẩn (祈懇)."
+        }
+      },
+      {
+        "scholar": "Thomas Cleary (1949–2021)",
+        "focus": "Thiền tông, Đạo giáo, Võ thuật, Nội khoa (Neidan), Tâm lý học so sánh",
+        "interpretation_key_concepts": {
+          "Long_Mach_La_Kinh_Mach": "Cleary dịch 'Long Mạch' (Dragon Vein) trong سياق Đạo giáo/Nội đan là **'Kinh mạch khí của Địa cầu' (Earth's Qi Meridians)**. Xây nhà = Châm cứu lên cơ thể đất. 'Hoàn Long Mạch' = **Huyết đạo điều trị** (Acupuncture healing) cho vết thương trên mặt đất.",
+          "Tu_Tuong_Noi_Tam": "Tứ Thần là bản đồ **Tứ tượng trong thân tâm tu hành**: Thanh Long (Can/Mộc/Nhãn/Thái dương), Bạch Hổ (Phế/Kim/Phổi/Thái âm), Chúc Tước (Tâm/Hỏa), Huyền Vũ (Thận/Thủy). Nghi thức ngoài (ngoại tế) nhằm 활性化 (activate) sự cân bằng nội tâm (nội ngũ hành) của chủ nhà.",
+          "quote_adaptation": "\"Văn khấn không phải cầu xin, mà là *lập trình lại không gian* (re-patterning space) bằng ý niệm (Yi 意) và âm thanh (Mantra/Sound), tạo ra trường thông tin hòa hợp (Coherent information field) cho ngôi nhà mới.\""
+        }
+      },
+      {
+        "scholar": "Alan Watts (1915–1973)",
+        "focus": "Triết học Đông - Tây, Zen, Bản thể luận, Giác ngộ phi其二",
+        "interpretation_key_concepts": {
+          "Game_Le_Nghi": "Watts coi nghi lễ là **'Game nghiêm túc' (Serious Game)**. Văn khấn Tạ Đất là cách con người 'chơi' với thực tại để giảm bớt lo âu (Anxiety) trước sự thay đổi (Xây sửa = phá vỡ an toàn).",
+          "Dang_Kho_Khong_Hai": "Khái niệm 'Thổ địa', 'Long Mạch' là **'Mẫu hình ngôn ngữ' (Linguistic constructs)** để định vị con người trong vũ trụ. 'Cung kính Khải bạch' là hành động *thừa nhận sự phụ thuộc lẫn nhau* (Interdependence) – 'Tôi không tự mình tồn tại, tôi nhờ đất, nhờ trời, nhờ tổ tiên'.",
+          "quote_adaptation": "\"Khi bạn đọc 'Tả Thanh Long, Hữu Bạch Hổ', bạn không đang triệu hồi con quái vật. Bạn đang *vẽ bản đồ tâm trí* (Mental Mapping) để não bộ định vị: 'Đâu là trước, đâu là sau, đâu là trái, đâu là phải, đâu là trung tâm'. Nghi thức kết thúc khi bạn cảm thấy 'Ổn' (Settled). Đó là 'Hoàn Long Mạch' thực sự.\""
+        }
+      }
+    ],
+    "synthesis_western_view": "Tổng hợp 4 góc nhìn: Văn khấn Tạ Đất là **Công nghệ Tâm - Không gian (Psycho-Spatial Technology)**. Nó sử dụng: 1. Ngôn ngữ tượng hình (Wilhelm/Cleary) để tác động lên vô thức tập thể. 2. Cấu trúc trật tự xã hội (Legge) để củng cố nhận thức trách nhiệm. 3. Hành vi lặp lại/Ngữ cảnh (Watts) để điều tiết cảm xúc lo âu và tạo ra 'Cảm giác An toàn' (Sense of Safety) – yếu tố cốt lõi của sự an cư."
+  },
+  "section_3_phan_tich_tam_ly_hoc_chieu_sau_va_khoa_hoc_hanh_vi": {
+    "title": "3. Phân tích dưới Lăng kính Tâm lý học Chiều sâu (Carl Jung) & Khoa học Hành vi Hiện đại",
+    "objective": "Giải mã cơ chế tác động của văn khấn/nghi thức lên tâm trí người thực hành (Chủ nhà, gia đình) để ứng dụng thực tế, loại bỏ mê tín.",
+    "jungian_depth_psychology": {
+      "core_concept": "Quá trình Biểu tượng hóa (Symbolization) & Tích hợp Bóng ma (Shadow Integration)",
+      "analysis_points": [
+        {
+          "concept": "Tứ Thần sebagai 4 Nguyên mẫu (Archetypes) của Tự (Self)",
+          "detail": "Jung thấy Tứ Thần không phải thần linh bên ngoài, mà là **4 khía cạnh của Tâm trí toàn phần (Wholeness)**:\n- **Thanh Long (Mộc - Đông - Sinh):** Nguyên mẫu *Sự Sáng tạo, Khởi đầu, Tăng trưởng* (The Creative Principle).\n- **Bạch Hổ (Kim - Tây - Thu):** Nguyên mẫu *Sự Bảo vệ, Biên giới, Quy tắc, Phán xét* (The Protector/Judge).\n- **Chúc Tước (Hỏa - Nam - Trưởng):** Nguyên mẫu *Sự Minh bạch, Nhiệt huyết, Giao tiếp, Hiện thực hóa* (The Illuminator).\n- **Huyền Vũ (Thủy - Bắc - Tàng):** Nguyên mẫu *Sự Sâu thẳm, Trí tuệ tiềm ẩn, Kiên trì, Căn cơ* (The Foundation/Wisdom).\n\n*Ứng dụng:* Khi đọc văn khấn, chủ nhà đang *kích hoạt* 4 năng lực tâm lý này bên trong mình để đối phó với dự án xây dựng (stress, rủi ro, quyết định)."
+        },
+        {
+          "concept": "Thổ địa & Long Mạch: Biểu tượng của 'Đại Mẫu' (Great Mother) & 'Anima Mundi' (Hồn thế giới)",
+          "detail": "Đất (Thổ) là biểu tượng của **Nữ tính, Chịu đựng, Nuôi dưỡng, An toàn (Safety)**. 'Động thổ' = Xâm phạm/Phá vỡ ranh giới an toàn. 'Tạ Đất - Hoàn Long' = Nghi thức **Xin phép & Hỏi lại sự cho phép (Reparation)** từ Mẹ lớn (Great Mother).\n\n*Cơ chế Jung:* Giảm lo âu phân li (Separation Anxiety) và tội lỡ vô thức (Unconscious Guilt) khi phá đổi môi trường sống."
+        },
+        {
+          "concept": "Quá trình 'Hoàn Long Mạch' = Biến hình Năng lượng (Transcendent Function)",
+          "detail": "Jung gọi 'Chức năng vượt lên' là cầu nối giữa Ý thức (ý định xây nhà) và Vô thức (nỗi sợ hãi, truyền thống, bản năng lãnh thổ). Văn khấn là **'Chuyen hóa' (Transmutation)**: Chuyển 'Năng lượng lo lắng/ hỗn loạn' (Chaos) thành 'Năng lượng trật tự/ ý nghĩa' (Order/Meaning) qua ngôn ngữ tượng hình."
+        },
+        {
+          "concept": "Tiền linh - Hậu trạch: Tích hợp 'Bóng ma Gia phả' (Family Shadow)",
+          "detail": "Nhắc đến tổ tiên không phải sùng bái ma, mà là **kích hoạt 'Tâm trí tập thể' (Collective Unconscious)**. Nó nhắc nhở cá thể: 'Bạn không đơn độc, bạn là nút nối của dòng chảy gen và văn hóa'. Giảm gánh nặng 'Ego viển vông' (Inflated Ego) – nguyên nhân chính của stress quyết định sai lầm khi xây nhà."
+        }
+      ],
+      "practical_jungian_advice": "Nghe/Đọc văn khấn không phải 'thờ' mà là **'Tưởng tượng chủ động' (Active Imagination)**. Hãy hình dung 4 phương vị, hình dung dòng chảy Long mạch trong cơ thể mình. Cảm giác 'Yên - Ổn' sau khi xong nghi thức là dấu hiệu **Tự (Self) đã cân bằng**."
+    },
+    "modern_behavioral_science": {
+      "core_concept": "Cơ chế não bộ: Hệ thống thần kinh thực thể (Somatic Nervous System), Não bộ dự báo (Predictive Brain), Tâm lý học Môi trường (Environmental Psychology)",
+      "analysis_points": [
+        {
+          "mechanism": "Giảm tải 인식 (Cognitive Load) & Kiểm soát không chắc chắn (Uncertainty Reduction)",
+          "detail": "Xây sửa nhà là sự kiện 'High Stakes - High Uncertainty' (Cao rủi ro - Cao bất định). Não bộ (Amygdala) kích hoạt phản ứng 'Chiến đấu - Chạy trốn'.\n\n*Vai trò Văn khấn/Nghi thức:*\n1. **Cơ chế 'Implementation Intention' (Ý định thực thi - Gollwitzer):** Cấu trúc 'Khải bạch -> Liệt vị -> Xin phước' tạo ra kịch bản hành động (Script) rõ ràng. Não bộ chuyển từ trạng thái 'Lo âu mờ mịt' sang 'Hành động có quy trình'.\n2. **Placebo hiệu ứng xã hội - văn hóa (Cultural Placebo/Meaning Response):** Niềm tin vào 'Ngày giờ tốt', 'Thần linh che chở' kích hoạt hệ **Đội hình 報酬 (Reward System - Dopamine)** và **Hệ ức chế stress (HPA Axis down-regulation)**, giảm Cortisol, tăng Oxytocin (cảm giác kết nối, an toàn)."
+        },
+        {
+          "mechanism": "Định vị không gian & Cảm giác 'Chủ quyền' (Spatial Anchoring & Sense of Agency)",
+          "detail": "Văn khấn liệt kê: *Tả Thanh Long, Hữu Bạch Hổ, Tiền Chúc Tước, Hậu Huyền Vũ*.\n\n*Khoa học:* Đây là kỹ thuật **'Method of Loci' (Phương pháp định vị không gian)** cổ xưa. Bằng cách nói ra tên gọi 4 phương vị, chủ nhà đang **vẽ bản đồ nhận thức (Cognitive Map)** cho ngôi nhà mới. Não bộ (Hippocampus) gắn liền 'Tôi' với 'Nhà' qua các mốc không gian cụ thể.\n\n*Kết quả:* Tăng **Sense of Agency (Cảm giác chủ động/kiểm soát)** – yếu tố bảo vệ tâm thần mạnh nhất trước stress xây dựng."
+        },
+        {
+          "mechanism": "Nghi thức chuyển giao (Transition Ritual) & Đánh dấu mốc (Boundary Marking)",
+          "detail": "Van Gennep / Turner: Nghi thức có 3 giai đoạn: Tách rời (Rời nhà cũ/Động thổ) -> Liminal (Xây dựng - hỗn loạn) -> Tích hợp (Hoàn công - Hoàn Long Mạch).\n\n*Văn khấn Tạ Đất/ Hoàn Long* là **dấu chấm câu (Period)** cho giai đoạn Liminal. Nó báo hiệu cho não bộ: *'Giai đoạn nguy hiểm/bất ổn đã kết thúc, an toàn đã được thiết lập lại'*. Điều này cho phép hệ thần kinh chuyển từ Sympathetic (Căng thẳng) sang Parasympathetic (Phục hồi, Nghỉ ngơi, Tiêu hóa - Rest & Digest)."
+        },
+        {
+          "mechanism": "Cohesion gia đình & Hệ thống giá trị.shared (Family Cohesion & Shared Values)",
+          "detail": "Nghi thức thường có sự tham gia của gia đình, hàng xóm. Hành động đồng bộ (Cúi chầu, Hương lửa, Nghe văn khấn) tạo ra **'Collective Effervescence' (Sôi động tập thể - Durkheim)**. Đồng bộ hóa nhịp tim, nhịp thở (Respiratory Sinus Arrhythmia) giữa các thành viên. Tăng cường **Social Baseline Theory (Cơ sở xã hội)**: Con người tiết kiệm năng lượng nhất khi cảm thấy được hỗ trợ bởi 'Đội' (Tribe/Family)."
+        }
+      ],
+      "practical_behavioral_recommendations": [
+        "1. **Chuẩn bị 'Script' tâm lý:** Trước khi đọc văn khấn, chủ nhà hãy viết ra 3 mục tiêu cụ thể cho ngôi nhà mới (An ninh, Sức khỏe, Hạnh phúc). Não bộ sẽ gắn kết văn khấn với mục tiêu này (Priming).",
+        "2. **Thực hành 'Định vị 4 phương' (Grounding Exercise):** Khi đọc đến 'Tả Thanh Long...', hãy quay người, nhìn thực tế 4 hướng. Kết hợp hít thở sâu (Box Breathing 4-4-4-4). Kích hoạt hệ Parasympathetic ngay lập tức.",
+        "3. **Viết 'Văn khấn cá nhân hóa' (Personalized Affirmation):** Sau phần Hán Việt, hãy thêm 1 đoạn tiếng Việt tự viết: 'Con cháu [Tên] xin phép Địa chủ, Tổ tiên... cam kết xây nhà chất lượng, thân thiện môi trường, gìn giữ hòa bình gia đình...'. Chuyển 'Thờ cúng' thành 'Cam kết hành vi' (Commitment Device).",
+        "4. **Nghi thức 'Hoàn Long Mạch' thực tế:** Sau khi xong thủ tục, hãy trồng 1 cây (Thanh Long), đặt 1 đá to/vật nặng ổn định (Huyền Vũ), tre đèn/đèn nến (Chúc Tước), dọn dẹp sạch sẽ cửa chính (Bạch Hổ). Hành động vật lý củng cố biểu tượng tâm lý (Embodied Cognition)."
+      ]
+    },
+    "integrated_conclusion": "Văn khấn Tạ Đất – Hoàn Long Mạch không phải là 'cầu xin phúc lành từ bên ngoài' mà là **'Lập trình lại môi trường tâm thần - hành vi' của chủ nhà**. Nó hoạt động qua 3 lớp:\n1. **Lớp Vô thức (Jung):** Kích hoạt nguyên mẫu An toàn, Trật tự, Kết nối tổ tiên -> Giảm lo âu gốc rễ.\n2. **Lớp Nhận thức/Hành vi (Khoa học):** Tạo Script, Định vị không gian, Đánh dấu mốc kết thúc stress, Cam kết công khai -> Tăng kiểm soát, Giảm Cortisol.\n3. **Lớp Xã hội/Văn hóa:** Đồng bộ hóa gia đình, Kích hoạt hệ hỗ trợ xã hội -> Tăng Oxytocin, Kháng cự stress.\n\n=> **Khuyến cáo App:** Hiển thị văn khấn kèm theo *Hướng dẫn thực hành Tâm lý - Hành vi* (Breathing guide, Visualization prompts, Commitment input) thay vì chỉ hiển thị chữ Hán/Phiên âm."
+  },
+  "appendix_data_structure_for_app": {
+    "screen_flow": [
+      {
+        "screen_id": "SCR_37_01",
+        "title": "Nguyên văn & Phiên âm",
+        "components": ["Han_Nom_Text", "Han_Viet_Phonetic", "Vietnamese_Translation", "Audio_Recitation_Option"]
+      },
+      {
+        "screen_id": "SCR_37_02",
+        "title": "Giải mã Tâm linh - Triết học",
+        "components": ["Wilhelm_Note", "Legge_Note", "Cleary_Note", "Watts_Note", "Synthesis_Card"]
+      },
+      {
+        "screen_id": "SCR_37_03",
+        "title": "Hướng dẫn Thực hành (Applied)",
+        "components": [
+          "Jung_Visualization_Guide (4 Màu/Nhịp thở)",
+          "Behavioral_Checklist (Mục tiêu nhà, Cam kết)",
+          "Grounding_Exercise_4_Directions (AR/Compass UI)",
+          "Stress_Level_Slider (Pre/Post Ritual)"
+        ]
+      },
+      {
+        "screen_id": "SCR_37_04",
+        "title": "Lưu trữ Ký ức (Journal)",
+        "components": ["Photo_Upload", "Voice_Note", "Family_Member_Tag", "Date_Completion_Certificate"]
+      }
+    ]
+  }
+}
