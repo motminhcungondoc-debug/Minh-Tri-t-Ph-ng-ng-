@@ -37,9 +37,9 @@ function renderVerticalCells(text){
  const glyphs=segmenter?[...segmenter.segment(text)].map(item=>item.segment):Array.from(text);
  for(const glyph of glyphs){
   const cell=document.createElement("span");
-  cell.className="glyph-cell"+(/[\\r\\n]/u.test(glyph)?" is-break":"");
-  cell.textContent=/[\\r\\n]/u.test(glyph)?"":glyph;
-  if(glyph&&!/[\\r\\n]/u.test(glyph))cell.setAttribute("aria-label","Chữ "+glyph);
+  cell.className="glyph-cell"+(/[\r\n]/u.test(glyph)?" is-break":"");
+  cell.textContent=/[\r\n]/u.test(glyph)?"":glyph;
+  if(glyph&&!/[\r\n]/u.test(glyph))cell.setAttribute("aria-label","Chữ "+glyph);
   target.appendChild(cell);
  }
 }
