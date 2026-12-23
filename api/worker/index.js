@@ -249,6 +249,68 @@ async function sepayWebhook(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+        // === BỘ MÁY TÍNH TOÁN MA TRẬN 108 TRẠNG THÁI (PHÂN TẦNG 40/60) ===
+    if (url.pathname === "/api/phat-so-108") {
+      const allowedOrigins = ["https://onrender.com", "https://minhtrietphuongdong.vn"];
+      const origin = request.headers.get("Origin");
+      const corsHeaders = {
+        "Access-Control-Allow-Origin": allowedOrigins.includes(origin) ? origin : allowedOrigins[0],
+        "Access-Control-Allow-Methods": "POST, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization",
+      };
+      if (request.method === "OPTIONS") return new Response(null, { headers: corsHeaders });
+      if (request.method !== "POST") {
+        return new Response(JSON.stringify({ error: "Method Not Allowed" }), { status: 405, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      try {
+        const { fullName, birthDate, birthHour, queryTimestamp, accessTier, token } = await request.json();
+        const nameVector = (fullName || "A").trim().split("").reduce((a, c) => a + c.charCodeAt(0), 0);
+        const dateSum = (birthDate || "1").replace(/\D/g, "").split("").reduce((a, d) => a + parseInt(d, 10), 0);
+        const nhanDuyen = ((nameVector + dateSum) % 12) + 1;
+        const canDoc = ((parseInt(birthHour || 12, 10) + nameVector) % 3) + 1;
+        const chuyenHoa = ((Math.floor((queryTimestamp || Date.now()) / 3600000) + nhanDuyen) % 3) + 1;
+        const stateIndex = ((nhanDuyen - 1) * 9) + ((canDoc - 1) * 3) + chuyenHoa;
+        const stateCode = `PSH-${String(stateIndex).padStart(3, '0')}`;
+
+        let isPremium = false;
+        if (accessTier === "PREMIUM_60" && token && env.SECRET_SIGNING_KEY) {
+          const parts = token.split(".");
+          if (parts.length === 2) {
+            const enc = new TextEncoder();
+            const key = await crypto.subtle.importKey("raw", enc.encode(env.SECRET_SIGNING_KEY), { name: "HMAC", hash: "SHA-256" }, false, ["verify"]);
+            const sig = new Uint8Array(parts[1].match(/.{1,2}/g).map(b => parseInt(b, 16)));
+            isPremium = await crypto.subtle.verify("HMAC", key, sig, enc.encode(parts[0]));
+          }
+        }
+
+        const result = {
+          tier: isPremium ? "PREMIUM_60" : "FREE_40",
+          stateCode,
+          summaryDiagnosis: "Nhận diện cấu trúc nhận thức nền tảng và điểm nghẽn tâm lý hiện tại.",
+          coreFocus: "Định vị năng lực tự chủ — Cô tịch bất cô độc."
+        };
+
+        if (isPremium) {
+          result.deepAnalysis = {
+            axes: { nhanDuyen, canDoc, chuyenHoa },
+            clinicalPsychologyProfile: "Báo cáo phân tích cơ chế nhận thức – hành vi chi tiết theo tọa độ.",
+            easternMetaphysicsMapping: "Đối chiếu hào động Kinh Dịch, cung Mệnh Tử Vi và Dụng thần Bát Tự.",
+            actionableProtocol: "Lộ trình chuyển hóa hành vi thực tiễn theo từng tuần."
+          };
+        } else {
+          result.lockedModules = [
+            "Phân tích tương tác đa tầng (Tử Vi + Bát Tự + Sinh Trắc + Dịch Lý)",
+            "Chẩn đoán cơ chế phòng vệ thần kinh & thiên kiến nhận thức",
+            "Phác đồ điều chỉnh hành vi & thực hành thiền quán 90 ngày"
+          ];
+        }
+        return new Response(JSON.stringify(result), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      } catch (e) {
+        return new Response(JSON.stringify({ error: "Lỗi xử lý dữ liệu" }), { status: 400, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+    }
+    // === KẾT THÚC BỘ MÁY 108 TRẠNG THÁI ===
+
     const isPaymentRoute = url.pathname === "/api/v1/orders" || /^\/api\/v1\/orders\/[0-9a-f-]{36}$/i.test(url.pathname) || url.pathname.startsWith("/api/v1/payments/");
     if (isPaymentRoute && env.PAYMENTS_ENABLED !== "true") return json({ error: "PAYMENTS_DISABLED" }, 404);
     if (request.method === "POST" && url.pathname === "/api/v1/orders") return createOrder(request, env);
