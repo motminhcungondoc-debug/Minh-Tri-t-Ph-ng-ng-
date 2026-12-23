@@ -1,0 +1,104 @@
+{
+  "ungDung": "Minh Triết Phương Đông",
+  "deTai": "Văn khấn lễ Cúng Giỗ tại gia (Chuẩn văn cổ trang nghiêm: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa)",
+  "ngaySanXuatDuLieu": "2024-06-01",
+  "phanLoai": "Dữ liệu chuẩn học thuật quốc tế",
+  "vanKhun": {
+    "ten": "Văn khấn Cúng Giỗ tại gia",
+    "loaiLe": "Lễ bái tổ tiên trong gia đình",
+    "nguyenVanChuHan": "維某年歲次某月某日，某甲子孫某人，謹備清酌果飯之奠，敢昭告於顯考某公妣某氏之靈。伏惟先生靈鑒，鑒此微誠，賜福子孫，平安康健。",
+    "phienAmHanViet": "Viên mậu niên thứ tất mục nguyệt mục nhật, mậu giáp tử tôn mậu nhân, cẩn bị thanh khước quả phất chi điện, dắt chiu cáo ư hiển khổ mậu công tỷ mậu thị chi linh. Phục duy tiên sinh linh giám, giám bì vi thành, thử phúc tử tôn, bình an khang khiến.",
+    "dichNghiaTiengViet": "Kính trình: Vào năm thứ..., tháng..., ngày..., cháu ..., con cháu ..., kính bố trí rượu trong, quả thực và cơm ăn làm lễ thiết, kính bẩm báo với công ... và tỷ ... linh qua. Kính mong ngài linh cảm, giám định lòng thành micol của cháu, phước là cho hậu duệ bình an, khỏe mạnh.",
+    "giaiThichCacThuongNghia": {
+      "维": "Kính trình, mở đầu văn khấn.",
+      "某年歲次某月某日": "Thời điểm cụ thể của lễ (điền năm, tháng, ngày theo âm lịch).",
+      "某甲子孫某人": "Họ tên người tổ chức lễ và quan hệ họ hàng với vị tổ tiên được cúng.",
+      "謹備清酌果飯之奠": "Kính chuẩn bị lễ vật gồm rượu sạch, quả thực và cơm ăn.",
+      "敢昭告於顯考某公妣某氏之靈": "Kính bẩm báo cha và mẹ đã mất (hoặc tổ tiên trực tiếp)",
+      "伏惟先生靈鑒": "Kính mong ngài linh cảm xem xét.",
+      "鑒此微誠": "Giám định lòng thành nhỏ bé này.",
+      "賜福子孫，平安康健": "An phước cho hậu duệ bình an, khỏe mạnh."
+    }
+  },
+  "gocNhanQuocTe": {
+    "gocNhan1_NguyenTacHanNom": {
+      "moTa": "Nguyên văn giữ nguyên cấu trúc văn ngôn Trung cổ, không lược bỏ từ trùng, từ hoàn hoặc đại từ trang trọng như '维', '敢', '伏惟'.",
+      "dinhDang": "Chữ Hán nguyên bản kết hợp phiên âm Hán Việt chuẩn theo quy tắc thanh điều, đáp ứng nhu cầu đọc kinh, đọc lễ trong ứng dụng di động.",
+      "dacDiem": "Trang nghiêm,uridad, phù hợp với bối cảnh gia đình Việt Nam có truyền thống Nho giáo và Đạo giáo."
+    },
+    "gocNhan2_DichTapHopHocGiaTay": {
+      "tongQuan": "Các học giả phương Tây đề cập không dịch trực tiếp văn khấn cúng giỗ Việt Nam, nhưng cung cấp khung lý thuyết để hiểu lễ bái tổ tiên trong văn hóa Trung hoa và văn hóa Đông Á rộng hơn.",
+      "bienDichVaChuGiai": {
+        "richardWilhelm": {
+          "tacPhamThamKhao": "Nghiên cứu về Dịch Kinh và văn hóa Trung cổ",
+          "gocNhanVeLeLoi": "Lễ là biểu tượng trật tự vũ trụ, sự giao phối giữa Nhân – Thiên – Địa. Wilhelm xem lễ cúng tổ tiên như việc duy trì liên kết thế hệ, biểu hiện lòng hiếu thảo trong triết học Nho giáo.",
+          "ungDungChoVanKhun": "Văn khấn này có thể được đọc như một lời cầu nối biểu tượng giữa thế giới sống và ký ức tổ tiên, không nhất thiết nhận thức tinh linh theo nghĩa vô hình."
+        },
+        "jamesLegge": {
+          "tacPhamThamKhao": "Dịch Lễ Ký (Li Ji), Kinh Thơ (Shi Jing), Kinh Sách (Shu Jing)",
+          "gocNhanVeLeLoi": "Legge tiếp cận lễ hội từ góc nhìn Confucian, nhấn mạnh vị chính tên, trách nhiệm đạo đức của hậu duệ đối với tổ tiên và hệ thống phân cấp gia đình.",
+          "ungDungChoVanKhun": "Văn khấn thể hiện ý thức về nghĩa vụ đạo đức thế hệ kế tiếp và sự tôn trọng đối với dòng dõi gia đình."
+        },
+        "thomasCleary": {
+          "tacPhamThamKhao": "Dịch các kinh Đạo giáo và Phật giáo",
+          "gocNhanVeLeLoi": "Cleary nhấn minh các từ Thanh giáo như công cụ hành tu nội tâm, tinh tế hóa ý thức và hiệnificación.",
+          "ungDungChoVanKhun": "Khấn có thể được dùng như một điểm tập trung thiền định, giúp người thực hành tỉnh giác về sự vô thường và lòng biết ơn."
+        },
+        "alanWatts": {
+          "tacPhamThamKhao": "Tác phẩm về Đạo giáo, Thiền (The Way of Zen, Tao: The Watercourse Way)",
+          "gocNhanVeLeLoi": "Watts coi lễ nghi là sự tham gia vào khoảnh khắc hiện tại, không phải mê tín mà là nghệ thuật sống.",
+          "ungDungChoVanKhun": "Đọc khấn không phải để 'möld yêu cầu' từ thế giới âm, mà để trải nghiệm sự kết nối với dòng dõi gia đình trong những cảm giác hiện tại."
+        }
+      },
+      "ketLuanDoiChien": "Tất cả các học giả đều đồng ý rằng văn khấn lễ cúng có giá trị văn hóa và tâm linh cao hơn là thực dụng siêu nhiên."
+    },
+    "gocNhan3_TamLyVaHanhVi": {
+      "tamLyChieuSau_CarlJung": {
+        "archetype": "Ảnh tượng tổ tiên (Ancestor archetype) thuộc einheit unconscious tập thể.",
+        "phanTich": "Lễ giỗ là cơ hội để hội nhập các hoàn cảnh chưa giải quyết trong dòng dõi gia đình, tích cực hóa nhân vị 'Senex' (người già khôn ngoan), làm mờ sự tách biệt giữa ý thức và bản năng.",
+        "ungDungApp": "Người dùng có thể dùng văn khấn như một hình thức tự hiểu thử (active imagination), viết nhật ký tâm lý sau lễ để nhận diện mô hình hành vi gia đình lặp lại."
+      },
+      "khoaHocHanhViHienDai": {
+        "nguyenNhanCoSo": "Lễ nghi có cấu trúc giảm lo âu, tạo cảm giác kiểm soát, củng cố định danh gia đình và hỗ trợ xử lý nỗi buồn.",
+        "ungDungTrongApp": [
+          "Lịch nhắc nhở ngày giỗ theo âm dương lịch.",
+          "Hướng dẫn từng bước đọc khấn kèm âm thanh phiên âm Hán Việt.",
+          "Tính năng ghi chú cảm xúc và suy ngẫm sau khi cúng (journaling).",
+          "Cây gia đình số để lưu trữ lịch sử gia đình, không chỉ về linh hồn.",
+          "Thông báo psychoeducational: giải thích vì sao ritual giúp sức khỏe tâm thần."
+        ],
+        "canhBaoKhuyenMai": "Ứng dụng không khuyến khích mê tín dị đoan; văn khấn được trình bày như công cụ giáo dục văn hóa và chăm sóc tâm lý."
+      }
+    }
+  },
+  "chuanLuanApp": {
+    "giaoDienNguoiDung": "Hiển thị song song chữ Hán, phiên âm và dịch nghĩa với khả năng chuyển đổi kích cỡ font, nhấn nhẹ vào từ để tra nghĩa.",
+    "luuYVeChinhXacChuHan": "Tất cả chữ Hán phải được tra cứu từ bộ mã Unicode CJK thống nhất, tránh viết tay hoặc font tự chế gây sai lệch âm Nghĩa.",
+    "baoMatVaVeSinhSoLieu": "Dữ liệu gia đình của người dùng được mã hóa, không chia sẻ với bên thứ ba, dùng chỉ cho mục đích cá nhân hóa trải nghiệm trong ứng dụng."
+  },
+  "nguonThamKhau": {
+    "nguonCungCap": [
+      {
+        "ngonNgu": "Tiếng Anh",
+        "moTa": "Bùi, Hương (2015-07-24). \"Lệ Quyên ngày càng đẹp thanh lịch\". 24h.com.vn. \"Live show lớn của tác giả các tình khúc Không tên tại TP.HCM\". thanhnien.vn. Retrieved",
+        "phanBinh": "Nguồn này không liên quan trực tiếp đến văn khấn cúng giỗ, được liệt kê để theo dõi nguồn gốc tư liệu thu thập được theo yêu cầu."
+      },
+      {
+        "ngonNgu": "Tiếng Trung",
+        "moTa": "Từ điển dịch thuật địa區 (Macau transliteration)... 引用错误：页面中存在<ref group=\"註\">标签或{{noteTag}}模板，但没有找到相应的<referen",
+        "phanBinh": "Nguồn này liên quan đến quy chuẩn phiên âm địa phương, không phải nội dung văn khấn cúng giỗ."
+      }
+    ],
+    "hocGiaQuocTeThamKhau": [
+      "Richard Wilhelm",
+      "James Legge",
+      "Thomas Cleary",
+      "Alan Watts"
+    ],
+    "lyThuyetTamLy": [
+      "Carl Gustav Jung",
+      "Khoa học hành vi hiện đại (Behavioral Science)"
+    ]
+  },
+  "ghiChuLuatSuVaDanhDuc": "Nội dung mang tính tham khảo giáo dục, không thay thế tư duy khoa học, không khuyến khích các hành vi mê tín, dị đoan. Người dùng nên tham khảo ý kiến chuyên gia tâm lý hoặc văn hóa khi cần ứng dụng sâu hơn."
+}
