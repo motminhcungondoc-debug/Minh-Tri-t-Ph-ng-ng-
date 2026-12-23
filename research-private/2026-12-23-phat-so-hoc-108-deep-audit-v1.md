@@ -49,7 +49,7 @@ Important schema limitations retained for Founder review:
 - `engine.js` v0.2.0 is the existing calculation source of truth: Gregorian date parsing, digit arithmetic, Lo Shu placement and 12 self-reflection lenses.
 - The method document explicitly says these calculations are descriptive arithmetic, not scientific prediction, diagnosis, IQ/personality measurement or canonical Buddhist doctrine.
 - The 12 lenses are project-authored reflection prompts, not a canonical list of “12 căn cơ” and not a validated psychological scale.
-- `gemini-adapter.js` is a thin adapter around the existing engine. It preserves unknown birth hour but does not calculate with it.
+- `gemini-adapter.js` is a thin adapter around the existing engine. This branch makes recognized unknown-time labels (`unknown`, `không rõ`, `chưa rõ`, etc.) normalize to `null`; explicit time strings are preserved. Birth hour is still not used by engine v0.2.0.
 - `birth-reading.js` is the existing approved UI integration point. It was not modified.
 - No `src/phat-so-hoc/input-validator.js` exists on the inspected base branch; the earlier proposed test import would fail. This patch does not invent a parallel date parser: the engine's `parseISODate` remains authoritative.
 
@@ -67,13 +67,14 @@ The new registry adapter is a pure data boundary. It does not calculate a “108
 
 1. `src/phat-so-hoc/registry-108-adapter.js`: schema-aligned pure validator, list-level 108 completeness/uniqueness checks, optional evidence checks and safe lookup.
 2. `tests/phat-so-hoc/registry-108-adapter.test.cjs`: schema, identifier, provenance, evidence, duplicate/completeness, deep-freeze, engine-regression and unknown-birth-hour tests.
-3. This audit report.
+3. `src/phat-so-hoc/gemini-adapter.js`: normalize explicit unknown birth-hour labels to `null`, preserving real supplied values without using them in the current engine.
+4. This audit report.
 
 ## Not changed
 
 - `src/phat-so-hoc/engine.js`
 - `src/phat-so-hoc/birth-reading.js`
-- `src/phat-so-hoc/gemini-adapter.js`
+- `src/phat-so-hoc/gemini-adapter.js` (only unknown-hour sentinel normalization; no calculation change)
 - Existing schema and all content data
 - Prototype source, public UI, API/Worker, payments, prices and production configuration
 
