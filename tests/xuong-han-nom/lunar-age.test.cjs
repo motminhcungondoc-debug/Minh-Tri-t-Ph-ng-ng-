@@ -20,12 +20,12 @@ test("standard lunar age increments only at lunar new year", () => {
 test("local twelfth-month custom requires an explicit source and adjustment", () => {
   assert.throws(() => age.calculateLunarTuoiMu({
     lunarBirthYear: 1990, currentLunarYear: 2026,
-    isBornInLunarDecember: true, variant: "documented_local_variant"
+    isBornInLunarDecember: true, variant: "born_in_twelfth_lunar_month_variant"
   }), /mã nguồn tập quán/);
   assert.equal(age.calculateLunarTuoiMu({
     lunarBirthYear: 1990, currentLunarYear: 2026,
-    isBornInLunarDecember: true, variant: "documented_local_variant",
-    variantAdjustment: 1, variantSourceId: "CUSTOM-LOCAL-001"
+    isBornInLunarDecember: true, variant: "born_in_twelfth_lunar_month_variant",
+    variantAdjustment: 1, variantSourceId: "CUSTOM-LOCAL-001", variantEvidence: "Ghi chép tập quán địa phương đã được người dùng cung cấp."
   }), 38);
 });
 
