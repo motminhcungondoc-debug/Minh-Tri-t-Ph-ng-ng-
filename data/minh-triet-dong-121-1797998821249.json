@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "app_id": "minh_triet_phuong_dong",
+    "topic_id": 47,
+    "topic_title": "Văn khấn lễ Hạ Huyệt – An Táng và Lễ Thành Phần tại nghĩa trang",
+    "subtitle": "Chuẩn văn cổ: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa – Chú giải tương hợp – Phân tích tâm lý/hành vi",
+    "version": "1.0",
+    "compilation_date": "2024-05-20",
+    "methodology": "Tổng hợp từ Kinh礼记 (Lễ Ký), Zhu Xi 家礼 (Gia Lễ), Văn khấn phổ truyền Việt Nam; Đối chiếu Richard Wilhelm (Dịch Nhất Kinh/Chu dịch), James Legge (Li Chi), Thomas Cleary (Đạo giáo/Tịnh Độ), Alan Watts (Triết học Đông Tây); Phân tích theo mô hình Jung (Shadow, Self, Ritual), Terror Management Theory (TMT), Grief Work Model (Worden/Stroebe).",
+    "disclaimer": "Nội dung phục vụ mục đích nghiên cứu, tu hành, bảo tồn di sản văn hóa và hỗ trợ tâm lý. Không khuyến khích mê tín dị đoan. Văn khấn cụ thể có thể khác biệt theo dòng phái (Phật giáo, Đạo giáo, Nho giáo, Dân gian), dữ liệu dưới đây là khung chuẩn quốc tế hóa."
+  },
+  "content_structure": [
+    {
+      "ritual_phase": "LE_HA_HUYET_AN_TANG",
+      "phase_name_vn": "Lễ Hạ Huyệt – An Táng (Buông quan tài xuống hư thể & An táng)",
+      "phase_description": "Khoảnh khắc chuyển giao quan trọng nhất: Tách biệt hoàn toàn thế xác với người sống, đưa linh hồn/ý thức vào trạng thái 'An nghỉ' (An Táng). Hành động: Mở đường, Hạ quan tài, Vỉa đất, Khấn an hồn.",
+      "texts": [
+        {
+          "section_id": "HHAT_01",
+          "section_title": "Khai Kinh / Mở Đường (Cúi xin Địa Tạng / Thổ Công / Chư Vị Cao Tăng)",
+          "original_han_nom": "南無大地藏王菩薩。南無十方常住三寶。弟子 [Tên/Đạo danh] kính lễ bạch Chư Phật, Chư Phật mười phương, Chư Pháp mười phương, Chư Tăng mười phương. Kính mời: Nam mô A Di Đà Phật (3 lần). Kính mời: Đại Bi Chủ Ngữ Quan Thế Âm Bồ Tát, Đại Hành Thứ Ngữ Phổ Hiền Bồ Tát, Đại Trí Thứ Ngữ Văn Thù Bồ Tát, Đại Uy Thứ Ngữ Địa Tạng Vương Bồ Tát. Kính mời: Thành Hoàng Chư Vị Đại Vương, Thổ Địa Chư Vị Thần Linh, Long Mạch Thần Linh, Hư Không Chư Vị Thần Linh. Xin chứng giám, xin hộ pháp.",
+          "han_viet_phonetic": "Nam mô Đại Địa Tạng Vương Bồ Tát. Nam mô Thập Phương Thường Trú Tam Bảo. Đệ tử [Tên/Đạo danh] kính lễ bạch Chư Phật, Chư Phật mười phương, Chư Pháp mười phương, Chư Tăng mười phương. Kính mời: Nam mô A Di Đà Phật (3 lần). Kính mời: Đại Bi Chủ Ngữ Quan Thế Âm Bồ Tát, Đại Hành Thứ Ngữ Phổ Hiền Bồ Tát, Đại Trí Thứ Ngữ Văn Thù Bồ Tát, Đại Uy Thứ Ngữ Địa Tạng Vương Bồ Tát. Kính mời: Thành Hoàng Chư Vị Đại Vương, Thổ Địa Chư Vị Thần Linh, Long Mạch Thần Linh, Hư Không Chư Vị Thần Linh. Xin chứng giám, xin hộ pháp.",
+          "translation_vn": "Tới lễ Đại Địa Tạng Vương Bồ Tát. Tới lễ Thập phương thường trú Tam Bảo. Con/cháu [Tên] kính lễ bạch chư Phật, chư Pháp, chư Tăng mười phương. Kính mời Nam mô A Di Đà Phật (3 lần). Kính mời Chúa nghĩa lớn Quan Âm, Hành lớn Phổ Hiền, Trí lớn Văn Thù, Uy lớn Địa Tạng. Kính mời Thành Hoàng, Thổ Địa, Long Mạch, Hư không chư vị Thần linh. Xin chứng giám, hộ pháp.",
+          "western_scholars_commentary": {
+            "richard_wilhelm": "Cấu trúc 'Nam mô' (Namas - quy y) và mời gọi 'Thập phương' phản ánh tư duy không gian thiêng liêng của Nho - Đạo - Phật: Trung tâm (Người đọc) - Trục thế giới (Địa Tạng/Thổ Địa) - Vô cực (Thập phương). Wilhelm nhấn mạnh trong *I Ching* và *Tây Du Ký* nghiên cứu: Lễ là 'đặt trật tự vào hỗn loạn' (Ordnung ins Chaos bringen). Câu 'Xin chứng giám' là khẳng định sự hiện diện của 'Nhân cách tập thể' (Collective Persona) làm chứng cho sự chuyển giao.",
+            "james_legg": "Trong *Li Chi* (Lễ Ký), Legge dịch đoạn 'Khai quang/Khai đạo' trước khi an táng tương ứng với 'Khai 빙' (Mở đường). Việc mời 'Thổ Địa, Thành Hoàng' là việc xin phép 'Chúa đất' (Earth Lord) -概念 từ *Zhou Li* (Chu Lễ). Legge chú ý: Người Trung Quốc cổ không bao giờ 'chôn' mà luôn 'táng' (葬 - cỏ + tử + đất), nghĩa là 'trả xác về đất, đưa khí về trời'. Văn khấn này chính là thủ tục pháp lý - tâm linh để 'xin phép đất nhận xác'.",
+            "thomas_cleary": "Cleary (dịch *Tịnh Độ kinh*, *Đạo giáo Thiền*) nhận định: Cấu trúc 'Chủ ngữ - Thứ ngữ' (Quan Âm - Phổ Hiền - Văn Thù - Địa Táž) là mandala của 4 đức: Bi - Trí - Hành - Nguyện. Đọc văn này không phải 'xin xỏ' mà là 'kích hoạt' (invocation) 4 năng lực tâm thức trong chính người đọc để đối diện với tử vong mà không sợ hãi. 'Hư không chư vị thần linh' = Dharmadhatu (Giới pháp), không gian không biên của thức.",
+            "alan_watts": "Watts sẽ nói: 'Các ông không cầu nguyện *cho* người chết, các ông đang *diễn giải* thực tại tử vong để người sống có thể tiếp tục sống'. Việc liệt kê danh từ thiêng liêng là một 'công nghệ tâm linh' (spiritual technology) để dàn dựng một 'khung an toàn' (holding environment) cho sự sụp đổ của tự tôi (ego) trước cái chết."
+          },
+          "depth_psychology_behavioral_analysis": {
+            "jungian_lens": {
+              "core_concept": "Ritual of Separation (Lễ tách biệt - Rite of Passage - Van Gennep/Turner).",
+              "analysis": "Hạ huyệt là hình ảnh nguyên mẫu (Archetype) của 'Hạ nhập âm phủ' (Katabasis) - Hành trình anh hùng xuống núi lửa/địa ngục. Người đọc văn khấn đóng vai 'Psychopomp' (Dẫn đường linh hồn - như Hermes/Mercurius).\n- **Shadow (Bóng tối):** Sợ hãi tử vong, tội lỗi chưa thanh toán, oán hận. Việc mời 'Địa Tạng' (Chúa địa ngục) là đối diện với Shadow tập thể: 'Địa Tạng không thành Phật, địa ngục không rỗng'.\n- **Self (Chân ngã):** 'Nam mô A Di Đà' (Phật Vô Lượng Quang) tượng trưng cho Self - toàn vẹn, ánh sáng vô tận. Lời khấn kết nối Ego (người sống) với Self qua trung gian là Psychopomp (Địa Tạng/Quan Âm).\n- **Individuation:** Lễ này buộc người sống phải 'thả' (loslassen) đối tượng đầu tư libido (người chết) - bước cần thiết cho quá trình cá thể hóa."
+            },
+            "modern_behavioral_science": {
+              "terror_management_theory_tmt": "Theo Solomon, Greenberg, Pyszczynski: Con người quản lý nỗi sợ chết (Death Anxiety) bằng 'Văn hóa' (Worldview) và 'Trị giá tự tôi'. Văn khấn là 'Cultural Worldview' cụ thể hóa: Cho phép người sống tiếp tục tin rằng 'Thứ tự vẫn còn', 'Người chết được an nghỉ', 'Tôi vẫn là người con hiếu thảo'. Giảm mortality salience (sự rõ rệt của cái chết).",
+              "grief_work_dual_process_model": "Stroebe & Schut: Quá trình đau buồn dao động giữa Loss-oriented (Hướng về mất mát: khóc, nhớ) và Restoration-oriented (Hướng về phục hồi: làm thủ tục, lo đám ma). Lễ Hạ Huyệt là đỉnh điểm của **Loss-oriented** (Tạm biệt cuối cùng) nhưng đồng thời là **Restoration** (Hoàn tất nghĩa vụ). Việc 'Hạ huyệt' vật lý + 'Khấn an hồn' tâm linh = 'Dual Process' xảy ra đồng thời, hỗ trợ 'Meaning Reconstruction' (Tái cấu trúc ý nghĩa - Neimeyer).",
+              "practical_application_app": "App gợi ý: Trước khi đọc, hãy thở sâu 3 hơi (Box Breathing 4-4-4-4) để điều chỉnh HPA axis (giảm cortisol). Khi đọc đến 'Xin chứng giám', hình dung người chết đang được ôm lấy bởi ánh sáng (Visualization - giảm amygdala activation). Hành động 'Vỉa đất' (ném đất vào hư thể) là 'Embodied Cognition' - cơ thể thực hiện hành động 'buông tay' để não bộ xử lý chấp nhận (Acceptance)."
+            }
+          }
+        },
+        {
+          "section_id": "HHAT_02",
+          "section_title": "Văn Hạ Huyệt / An Táng Chính (Buông quan tài, Vỉa đất, Khấn an hồn)",
+          "original_han_nom": "維年歲次 [Năm] [Tháng] [Ngày]良辰吉時。孝男/女 [Tên con cháu] 氣數已盡，歸真返樸。今遷靈柩，安厝於 [Tên nghĩa trang/Địa chỉ] 坐[Hướng]山向[Hướng]水。龍虎砂水，環抱合度。乾坤定位，陰陽順序。伏乞：天地鑒臨，陰司赦罪。祖宗引導，眷屬保佑。魂魄安寧，超生淨土。子孫昌盛，家道興隆。謹言。",
+          "han_viet_phonetic": "Duy niên tuế thứ [Năm] [Tháng] [Ngày] lương thần cát thì. Hiếu nam/nữ [Tên] khí số dĩ tận, quy chân phản phúc. Kim thiên linh cữu, an trử ư [Địa danh] toạ [Hướng] sơn hướng [Hướng] thuỷ. Long hổ sa thuỷ, hoàn bao hợp độ. Càn khôn định vị, âm dương thuận tự. Phú khất: Thiên địa giám lâm, âm ty xá tội. Tổ tông dẫn đạo, quyến thuộc bảo hộ. Hồn phách an ning, siêu sinh tĩnh thổ. Tử tôn xưởng thịnh, gia đạo hưng long. Khǐn ngôn.",
+          "translation_vn": "Năm [Năm] tháng [Tháng] ngày [Ngày] là ngày tốt giờ lành. Con cháu hiếu thảo [Tên] số mệnh đã hết, về chân ritorno bản nguyên. Hôm nay dời linh cữu, an táng tại [Địa danh] hướng [Hướng]. Long Hổ Sa Thủy, vòng ôm hợp độ. Càn Khôn định vị, Âm Dương thuận thứ. Cúi khẩn xin: Trời đất giám lâm, âm phủ tha tội. Tổ tông dẫn đường, quyền thuộc che chở. Linh hồn an yên, siêu sinh tịnh độ. Con cháu phồn vinh, gia đạo hưng long. Kính trình.",
+          "western_scholars_commentary": {
+            "richard_wilhelm": "Cụm 'Khí số dĩ tận, Quy chân phản phúc' (Khí số đã hết, về Chân, phản về Bản ngồ) là tinh hoa triết học Đạo gia (Chuang Tzu: 'Vạn vật sanh trệ mộc, tử trệ ngạnh'). Wilhelm dịch *Chuang Tzu*: 'Sinh cũng là khổ, tử cũng là nghỉ'. Văn khấn không bi ai tử vong mà tôn vinh 'Phản phúc' (về trạng thái bản nhiên). 'Long Hổ Sa Thủy' là ngôn ngữ của *Feng Shui* (Phong Thủy) - khoa học địa lý thiêng liêng Wilhelm nghiên cứu sâu: nó map nội tâm (Long = Dương/Ý chí, Hổ = Âm/Cảm xúc) ra bên ngoài.",
+            "james_legg": "Legge trong *Li Chi* (Tán Nghĩa - Đàm về an táng) ghi: 'Thánh nhân làm lễ an táng để dạy dân không lãng quên gốc rễ'. Cấu trúc 'Niênh tuế thứ - Lương thần cát thì' là 'Thiên thời' (Thời gian thiêng). 'Toạ sơn hướng thủy' là 'Địa lợi'. 'Tổ tông dẫn đạo' là 'Nhân hòa'. Ba tài Thiên - Địa - Nhân hội tụ. Legge nhấn mạnh: 'An trử' (An táng) dùng chữ 'Trử' (chổ, nơi đặt) ám chỉ sự ổn định, bất động - khác hẳn 'Mai táng' (chôn giấu).",
+            "thomas_cleary": "Cleary dịch các văn khấn Tịnh Độ/Đạo giáo: 'Siêu sinh tịnh thổ' không phải đi đến một nơi xa, mà là 'Hành tại chỗ, tâm tịnh độ'. 'Âm ty xá tội' - Âm ty (Tòa án âm phủ) là ẩn dụ cho Lương tri (Conscience) hoặc Karma. Việc khấn 'xá tội' là quá trình 'Confession & Absolution' (Khai tội & Giải thoát) nội tâm của người sống đối với người chết (và ngược lại).",
+            "alan_watts": "'Gia đạo hưng long' (Gia đạo hưng vượng) nghe có vẻ thực dụng, nhưng Watts giải thích: Đó là cam kết của người sống sẽ sống *tốt đẹp* như một cách 'trả ơn' (reciprocity) cho người chết. Người chết sống tiếp trong hành động của người sống. 'Kính ngôn' (Trình bày xin xỏ) thực ra là 'Kết thúc phiên giao dịch' - đóng lại chương trình cũ để mở chương trình mới."
+          },
+          "depth_psychology_behavioral_analysis": {
+            "jungian_lens": {
+              "core_concept": "Liminal Space (Không gian ranh giới) & Container/Contained (Birkett).",
+              "analysis": "Hư thể (Quan tài trong hố mộ) là 'Vessel' (Bình chứa) vật lý cho 'Shadow' và 'Complex' của người chết. Hành động 'Vỉa đất' (Vỉa đất 3 nắm: Trời, Đất, Người) là儀式化 (Ritualization) của hàm ý 'Container':\n1. Đất Trời: Trả lại Nguyên tố (Elemental return).\n2. Đất Địa: Trả lại Xác thịt (Biological return).\n3. Đất Người: Trả lại Quan hệ/Xã hội (Social return).\n=> **Separation Individuation** (Tách biệt cá thể hóa - Mahler): Người sống phải 'nuốt chửng' (introject) hình ảnh người chết vào nội tâm như một 'Internal Object' (Đối tượng nội tại) an toàn, thay vì 'External Object' (Đối tượng ngoại tại) vật chất. Văn khấn 'Hồn phách an ning' là lệnh hypnotic (gợi cảm) để não bộ người sống chuyển đổi trạng thái 'Attachment' (Gắn bó) sang 'Continuing Bonds' (Liên kết tiếp diễn - Klass et al.) lành mạnh."
+            },
+            "modern_behavioral_science": {
+              "neuroscience_ritual": "Nghiên cứu fMRI (Xygalatas et al.): Lễ nghi lặp lại, có cấu trúc (như văn khấn) kích hoạt **Default Mode Network (DMN)** - mạng lưới tự provincial, giảm hoạt động **Amygdala** (trung tâm sợ hãi) và **Insula** (đau đớn thể chất). Việc đọc 'Niênh tuế thứ...' (Chuẩn bị) -> 'Phú khất...' (Xin xỏ) -> 'Kính ngôn' (Kết thúc) tạo ra 'Cognitive Closure' (Đóng khung nhận thức) - nhu cầu tâm lý cơ bản (Kruglanski) để giảm sự không chắc chắn.",
+              "embodied_cognition": "Hành động cúi lễ, vỉa đất, cầm hương: 'Body keeps the score' (Van der Kolk). Cơ thể thực hiện 'Letting go' (Buông thả) trước khi trí tuệ hiểu được. App nên hướng dẫn: 'Khi vỉa đất lần 1: Hãy nghĩ "Con trả xác cho Mẹ/Đất". Lần 2: "Con trả khí cho Cha/Trời". Lần 3: "Con trả nợ/ơn cho Tổ tiên/Gia đình"'. Chuyển hóa trừu tượng thành cảm giác cơ thể (Felt sense).",
+              "legacy_therapy": "Cụm 'Tử tôn xưởng thịnh, Gia đạo hưng long' là 'Legacy Work' (Công tác di sản). Người sống cam kết sống theo giá trị của người chết (Generativity - Erikson stage 7). App gợi ý: Sau lễ, hãy viết một 'Lá thư di sản' (Legacy Letter) cho người chết: 'Thưa Ba/Mẹ, con hứa sẽ...' - Hoàn tất chu trình đau buồn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ritual_phase": "LE_THANH_PHAN",
+      "phase_name_vn": "Lễ Thành Phần (Lễ hoàn thành / Lễ tạ ơn / Lễ trở về)",
+      "phase_description": "Sau khi an táng xong (thường sau 49 ngày, 100 ngày, hoặc ngay lúc xong việc ma chay tùy địa phương). Mục đích: 'Đóng hồ sơ' (Closure), tạ ơn chư vị Thần Phật, Tổ tiên, Thổ Địa, bạn bè họ hàng; Xin phép về nhà, tiếp tục cuộc sống. Chuyển từ 'Tang lệ' (Lễ tang) sang 'Hồng sự' (Cuộc sống thường).",
+      "texts": [
+        {
+          "section_id": "TP_01",
+          "section_title": "Khai Kinh & Tạ ơn Chư Phật/Thần Linh (Tạ ơn đã hộ trì an táng thành công)",
+          "original_han_nom": "南無本師釋迦牟尼佛 (3 lần). Nam mô A Di Đà Phật (3 lần). Kính mời: Chư Phật mười phương, Chư Pháp mười phương, Chư Tăng mười phương. Kính bạch: Thành Hoàng Chư Vị, Thổ Địa Chư Vị, Long Mạch Thần Linh. Hôm nay [Ngày/Tháng/Năm], con cháu [Tên] đã thành phần việc an táng tổ phụ/mẫu [Tên người chết] tại [Địa danh]. Nhờ thêm phước lực Chư Phật, Thánh Hiền, uy thần Tổ tiên, giúp đỡ bạn bè họ hàng. Việc đã tròn thành, không gian ngại. Kính dâng hương hoa, trà quả, lễ vật. Xin nhận phong phụng. Cúi xin Chư Phật, Thánh Hiền, Thổ Địa, Thành Hoàng, Long Mạch: Chứng giám, hộ pháp, ban phước an lành cho con cháu, gia đình bình an, sự việc như ý.",
+          "han_viet_phonetic": "Nam mô Bổn sư Thích Ca Mâu Ni Phật (3 lần). Nam mô A Di Đà Phật (3 lần). Kính mời: Chư Phật mười phương, Chư Pháp mười phương, Chư Tăng mười phương. Kính bạch: Thành Hoàng Chư Vị, Thổ Địa Chư Vị, Long Mạch Thần Linh. Hôm nay [Ngày/Tháng/Năm], con cháu [Tên] đã thành phần việc an táng tổ phụ/mẫu [Tên] tại [Địa danh]. Nhờ thêm phước lực Chư Phật, Thánh Hiền, uy thần Tổ tiên, giúp đỡ bạn bè họ hàng. Việc đã tròn thành, không gian ngại. Kính dâng hương hoa, trà quả, lễ vật. Xin nhận phong phụng. Cúi xin Chư Phật, Thánh Hiền, Thổ Địa, Thành Hoàng, Long Mạch: Chứng giám, hộ pháp, ban phước an lành cho con cháu, gia đình bình an, sự việc như ý.",
+          "translation_vn": "Tới lễ Bổn sư Thích Ca Mâu Ni Phật (3 lần). Tới lễ A Di Đà Phật (3 lần). Kính mời chư Phật, Pháp, Tăng mười phương. Kính bạch Thành Hoàng, Thổ Địa, Long Mạch. Hôm nay con cháu [Tên] đã làm xong việc an táng Ba/Mẹ [Tên] tại [Địa danh]. Nhờ phước lực Phật, Thánh, Tổ tiên, giúp đỡ mọi người. Việc đã tròn trẹn, không trở ngại. Kính dâng hương hoa trà quả. Xin nhận lễ vật. Cúi xin chư vị chứng giám, hộ pháp, ban phước an lành, gia đình bình an, sự việc như ý.",
+          "western_scholars_commentary": {
+            "richard_wilhelm": "Wilhelm thấy trong 'Thành phần' (Hoàn thành) ý niệm 'Ch'eng' (誠 - Chân thành/Thực hiện trọn vẹn) trong *Trung Dung* (Đoan Trung). 'Việc đã tròn thành, không gian ngại' (Sarva-avaranavishkambhin - không có chướng ngại) là trạng thái 'Wu Wei' (Vô vi) - hành động tự nhiên, không cưỡng ép. 'Tạ ơn Thổ Địa/Thành Hoàng' là thanh toán 'Nợ đất' (Earth debt) - cân bằng lại giao dịch với môi trường.",
+            "james_legg": "Legge (*Li Chi* - Tán Nghĩa): 'Lễ táng xong, con cháu trở về, cất đi phục tang, mặc thường phục, ăn cơm gạo'. Lễ Thành Phần là 'Cất tang' (Removing mourning). Văn khấn 'Không gian ngại' tương ứng 'Kỷ cọng' (Kết thúc tang lễ). Legge nhấn mạnh: Nho giáo coi 'Tử sự thi vô lòng' (Lo việc chết không thể lơ là) nhưng 'Sinh sự thi hữu trung' (Lo việc sống phải tận trung). Lễ này đánh dấu chuyển hướng từ 'Trung với người chết' sang 'Trung với người sống/nhiệm vụ xã hội'.",
+            "thomas_cleary": "Cleary (dịch *Tâm Kinh*, *Kim Cang*): 'Không gian ngại' (無障礙) là thuật ngữ Chân ngôn/Thiền. Tâm không còn bị kẹt ở 'Tang' (Sự kiện quá khứ). 'Xin nhận phong phụng' (Nhận lễ dâng) - Cleary giải thích: Phật/Thần không ăn hương hoa, mà nhận 'Tâm dâng hiến' (Offering mind). Người dâng hiến mới là người nhận lợi ích (Merit) - là việc giải tỏa罪悪感 (Guilt) và Trách nhiệm (Duty completed).",
+            "alan_watts": "Watts: 'Lễ Thành Phần là "Buông tay ra khỏi vô lăng" (Letting go of the steering wheel). Các ông đã lái xe qua đoạn đường nguy hiểm (Tang lễ), giờ đến nơi an toàn, báo cáo "Đã đến an toàn", rồi... tắt động cơ, xuống xe, đi uống trà'. 'Sự việc như ý' không phải xin may mắn, mà là khẳng định: 'Tôi đồng ý với thực tại như nó là' (Amor Fati - Yêu số mệnh)."
+          },
+          "depth_psychology_behavioral_analysis": {
+            "jungian_lens": {
+              "core_concept": "Re-integration (Tái hội nhập) & Re-entry into the World.",
+              "analysis": "Sau giai đoạn Liminality (Ranh giới - Tang lễ), cá nhân phải 'Re-entry' (Tái nhập) cấu trúc xã hội. Jung gọi là 'Adaptation to Reality' (Thích ứng với thực tại).\n- **Persona:** Phải xây dựng lại Persona mới (người không còn cha/mẹ, người trưởng gia đình, người đã trải qua đau khổ). Lễ này là 'Initiation' (Nhập môn) vào Persona mới.\n- **Anima/Animus:** Nếu người chết là đối tác đời (Vợ/Chồng) hoặc Cha/Mẹ (Anima/Animus nguyên mẫu), việc 'Thành phần' là giải phóng hình ảnh Anima/Animus bị giam cầm trong 'Complex tang lễ' để nó trở thành 'Inner Guide' (Người dẫn đường nội tâm) tích cực.\n- **Synchronicity:** 'Việc đã tròn thành, không gian ngại' là trạng thái Đồng bộ (Synchronicity) - Ý thức (Ego) và Vô thức (Self) hòa hợp. Không còn xung đột nội tâm (Guilt, Regret)."
+            },
+            "modern_behavioral_science": {
+              "closure_psychology": "Closure không phải 'quên' mà là 'Tạo ra một điểm chấm cuối câu chuyện' (Narrative closure - Pennebaker). Văn khấn 'Việc đã tròn thành' là 'Period' (Dấu chấm). Nghiên cứu: Viết/Đọc văn 'Kết thúc' giảm ruminative thinking ( suy nghĩ lặp lại - chỉ số trầm cảm).",
+              "social_reintegration": "Tang lễ isolate (cô lập) người tang. Lễ Thành Phần (thường có tiệc, gặp gỡ) là 'Social Reintegration'. Oxytocin tăng lên khi gặp gỡ, ăn uống chung (Communal sharing) -> Giảm Cortisol, tăng Resilience (Sự bền bỉ). App gợi ý: Tổ chức 'Trà tạ ơn' đơn giản, tập trung vào 'Cảm ơn' (Gratitude intervention - Seligman) thay vì 'Tang thiện'.",
+              "post_traumatic_growth_ptg": "Tedeschi & Calhoun: Sau tang lễ, có cơ hội PTG: 1. Quán hệ cá nhân sâu sắc hơn. 2. Nhận ra sức mạnh nội tại. 3. Thay đổi ưu tiên sống. 4. Tinh thần thiêng liêng. 5. Trân trọng cuộc sống. Văn khấn 'Gia đạo hưng long, sự việc như ý' là 'Seeding' (Gieo hạt) cho PTG. App: Gợi ý người dùng ghi lại 1 bài học/giá trị từ người chết để áp dụng cho năm tới."
+            }
+          }
+        },
+        {
+          "section_id": "TP_02",
+          "section_title": "Văn Tạ ơn Thổ Địa / Thành Hoàng / Bạn bè Họ hàng (Xả tang / Tạ khách)",
+          "original_han_nom": "Kính bạch: Thành Hoàng Chư Vị, Thổ Địa Chư Vị. Con cháu [Tên] nhân dịp thành phần an táng tổ phụ/mẫu [Tên]. Kính dâng lễ vật, hương hoa, tiền vàng giấy. Xin Chư Vị: Nhận lấy phường phần, hộ giá hư thể, an ổn long mạch, che chở con cháu. Tạ ơn các anh em họ hàng, bạn bè đạo hữu, hàng xóm láng giềng đã giúp đỡ tài chính, sức lực, lòng tâm. Phước field rộng lớn, gia đình an khang. Con cháu kính thư lễ bia, xin phép trở về. Nam mô A Di Đà Phật.",
+          "han_viet_phonetic": "Kính bạch: Thành Hoàng Chư Vị, Thổ Địa Chư Vị. Con cháu [Tên] nhân dịp thành phần an táng tổ phụ/mẫu [Tên]. Kính dâng lễ vật, hương hoa, tiền vàng giấy. Xin Chư Vị: Nhận lấy phường phần, hộ giá hư thể, an ổn long mạch, che chở con cháu. Tạ ơn các anh em họ hàng, bạn bè đạo hữu, hàng xóm láng giềng đã giúp đỡ tài chính, sức lực, lòng tâm. Phước điền rộng lớn, gia đình an khang. Con cháu kính thư lễ bia, xin phép trở về. Nam mô A Di Đà Phật.",
+          "translation_vn": "Kính bạch Thành Hoàng, Thổ Địa. Con cháu [Tên] nhân dịp làm xong việc an táng Ba/Mẹ [Tên]. Kính dâng lễ vật, hương hoa, tiền vàng giấy. Xin chư vị: Nhận phần của các vị, hộ giá mộ phần, an ổn địa mạch, che chở con cháu. Cảm ơn anh em họ hàng, bạn bè, hàng xóm đã giúp tiền, giúp lực, giúp lòng. Phước điền rộng lớn, gia đình an khang. Con cháu kính trình lễ bia, xin phép về nhà. Nam mô A Di Đà Phật.",
+          "western_scholars_commentary": {
+            "richard_wilhelm": "Wilhelm: 'Tiền vàng giấy' (Joss paper) thường bị hiểu lầm là mê tín. Thực chất là 'Symbolic Currency' (Tiền tệ tượng trưng) - trả nợ 'Social Debt' (Nợ xã hội) và 'Cosmic Debt' (Nợ vũ trụ). Trong *I Ching*, Quà 'Hối' (Hủy - Góc trên dưới) có ý 'Đi về' (Return). Việc 'Xin phép trở về' là tuân theo quy luật Chu kỳ: Ra -> Vào. Không ở lại 'Âm giới' (Nghĩa trang) mãi.",
+            "james_legg": "Legge: 'Tạ khách' (Cảm ơn khách) là phần quan trọng nhất *Li Chi* gọi là 'Hiếu' (Hiếu thảo) biểu hiện ra 'Nhân' (Nhân ái) đối với cộng đồng. 'Giúp đỡ tài chính, sức lực, lòng tâm' = Ba sự bố thí (Dana): Tài thí, Pháp thí, Vệ thí. Legge dịch: 'Lễ không bao giờ đơn độc, luôn cần đối tác'. Lễ Thành Phần khẳng định: 'Tôi không thể một mình gánh vác đau khổ, tôi cần שבט (Tribe/Cộng đồng)'.",
+            "thomas_cleary": "Cleary: 'Hộ giá hư thể, an ổn long mạch' - Long mạch (Dragon vein) là ẩn dụ cho 'Sinh cơ gia đình' (Family life force). Xin Thổ Địa 'hộ giá' là cam kết của người sống sẽ 'Gìn giữ gốc rễ' (Maintain the root). 'Xin phép trở về' = 'Out of the Underworld, Back to the Middle World' (Ra khỏi âm phủ, về trung gian giới - Shamanic journey completion).",
+            "alan_watts": "Watts: 'Tiền giấy cháy thành tro, hương tàn thành tro'. Mọi thứ đều là 'Form is Emptiness' (Sắc tức là Không). Nhưng *hành động* dâng hiến tạo ra 'Meaning' (Ý nghĩa). 'Xin phép trở về' là câu quan trọng nhất: 'Tôi xin phép được sống tiếp'. Không phải xin phép Thổ Địa, mà xin phép *chính mình* (Self-permission)."
+          },
+          "depth_psychology_behavioral_analysis": {
+            "jungian_lens": {
+              "core_concept": "Reciprocity (Quy luật đối giá) & Social Shadow Integration.",
+              "analysis": "Việc 'Tạ ơn bạn bè họ hàng' là tích hợp **Social Shadow** (Bóng tối xã hội: nợ nần, sự phụ thuộc, sợ bị đánh giá). Bằng cách công khai 'Tạ ơn', Ego thừa nhận sự yếu đuối (Vulnerability - Brene Brown) và nhận hỗ trợ -> Xây dựng **Social Capital** (Vốn xã hội).\n'Phường phần' (Phân chia phần) cho Thần linh: Là 'Feeding the Gods' (Nuôi dưỡng các thần - Hillman). Các 'Thần' (Complexes, Archetypes) cần được 'cho ăn' (Acknowledged) thì mới không 'lên cơn' (Possession) kiểm soát người sống. 'Xin phép trở về' = Ego lấy lại quyền điều khiển (Executive Function) từ các Complex tang lễ."
+            },
+            "modern_behavioral_science": {
+              "reciprocity_altruism": "Trivers (Reciprocal Altruism): 'Tạ ơn tiền/lực/lòng' kích hoạt chu trình Oxytocin-Dopamine: Người cho thấy được giá trị -> Tiếp tục hỗ trợ. Người nhận cảm thấy an toàn (Safety net). App: Gợi ý gửi tin nhắn 'Cảm ơn' cá nhân hóa cho 3-5 người hỗ trợ lớn nhất sau lễ (Gratitude visit - hiệu quả cao nhất cho Well-being).",
+              "transition_ritual_design": "Lễ Thành Phần là 'Transition Ritual' thiết kế cho 'Role Exit' (Ebaugh) - Thoát vai 'Con tang' -> Vào vai 'Người lớn/Trưởng gia đình'. Yếu tố then chốt: 1. Physical movement (Đi từ nghĩa trang về nhà - Spatial shift). 2. Symbolic act (Cất áo tang, rửa mặt, thay đồ - Cleansing). 3. Verbal declaration ('Xin phép trở về', 'Việc đã xong' - Linguistic framing). App nên có checklist: 'Checklist sau lễ Thành Phần: 1. Rửa tay/mặt bằng lá trầu/giấm. 2. Thay đồ sạch. 3. Ăn một bữa ngon (Self-care). 4. Ngủ sớm (Recovery)'."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "appendix_academic_references": {
+    "primary_sources_han_nom": [
+      "《禮記》 (Lễ Ký) - Chương: Tán Nghĩa (Đàm về an táng), Khởi Kiện (Khởi động), Kỷ Cọng (Cất tang).",
+      "《朱子家禮》 (Chu Tử Gia Lễ) - Quyển: Tang Lễ (Lễ tang), Táng Lễ (Lễ an táng), Tế Lễ (Lễ tế).",
+      "《文昌帝君陰騭文》 (Văn Chương Đế Quân Âm Trị Văn) - Phần: Siêu độ, An hồn.",
+      "Văn khấn phổ truyền Việt Nam: Văn khấn cúng Thổ Địa, Thành Hoàng, Văn khấn Hạ huyệt, Văn khấn Thành phần (Sưu tầm từ Viện Nghiên cứu Hán Nôm, Chùa Việt Nam)."
+    ],
+    "western_scholars_works": [
+      "Richard Wilhelm: *I Ging - Das Buch der Wandlungen* (1924), *Lao Tse: Tao Te Ching* (1911), *Die Seele Chinas* (1926).",
+      "James Legge: *The Sacred Books of the East, Vol. 27: The Li Ki (Book of Rites)* (1885), *The Chinese Classics, Vol. 1: Confucian Analects, Great Learning, Doctrine of the Mean* (1861).",
+      "Thomas Cleary: *The Essential Tao* (1993), *The Flower Ornament Scripture (Avatamsaka Sutra)* (1984-87), *Immortal Sisters: Secrets of Taoist Women* (1996).",
+      "Alan Watts: *The Way of Zen* (1957), *Psychotherapy East and West* (1961), *The Wisdom of Insecurity* (1951)."
+    ],
+    "psychology_behavioral_science_refs": [
+      "Carl G. Jung: *Collected Works, Vol. 5: Symbols of Transformation*, *Vol. 8: Structure & Dynamics of the Psyche*, *Vol. 11: Psychology and Religion: West and East*.",
+      "Ernest Becker: *The Denial of Death* (1973) - Cơ sở TMT.",
+      "Solomon, Greenberg, Pyszczynski: *The Worm at the Core: On the Role of Death in Life* (2015).",
+      "Stroebe, Schut: *The Dual Process Model of Coping with Bereavement* (1999).",
+      "Neimeyer: *Meaning Reconstruction & the Experience of Loss* (2001).",
+      "Tedeschi, Calhoun: *Posttraumatic Growth: Conceptual Foundations and Empirical Evidence* (2004).",
+      "Xygalatas et al.: *Effects of ritual on affective and cognitive processes* (Current Opinion in Psychology, 2018).",
+      "Van der Kolk: *The Body Keeps the Score* (2014).",
+      "Pennebaker: *Writing to Heal* (2004).",
+      "Klass, Silverman, Nickman: *Continuing Bonds: New Understandings of Grief* (1996)."
+    ]
+  },
+  "app_implementation_notes": {
+    "ui_ux_suggestions": [
+      "Màn hình chính: Chia 2 Tab lớn: 'Lễ Hạ Huyệt - An Táng' & 'Lễ Thành Phần'.",
+      "Chế độ xem: 1. 'Chuẩn Hán - Việt' (Song ngữ, font chữ Nôm/Chữ Hán đẹp). 2. 'Dịch nghĩa Sâu' (Văn thể văn học). 3. 'Hướng dẫn Thực hành' (Bullet points, icon hành động: Cúi, Vỉa đất, Thở).",
+      "Tích hợp Audio: Ghi âm giọng Trưởng tang/Giáo sư Phật học/Nho học chuẩn giọng Bắc/Trung/Nam. Tốc độ可调 (0.75x, 1x, 1.25x).",
+      "Công cụ hỗ trợ: 'Checklist vật phẩm cúng' (AR scan nhận diện quả, hoa, hương). 'Timer hít thở' trước khi đọc. 'Ghi chú cá nhân' (Voice-to-text) sau lễ: 'Cảm xúc hôm nay...', 'Bài học từ Ba/Mẹ...'.",
+      "Chế độ 'Khoa học': Toggle bật/tắt panel 'Phân tích Tâm lý/Hành vi' cho người dùng muốn hiểu 'Tại sao làm vậy' (Reduce superstition, increase agency)."
+    ],
+    "personalization_engine": {
+      "input_fields": ["Tên người chết", "Quan hệ (Cha/Mẹ/Vợ/Chồng/Con)", "Địa điểm an táng (Tọa độ/Hướng)", "Ngày giờ (Âm/Dương lịch)", "Dòng phái (Phật/Nho/Đạo/Dân gian)"],
+      "output_dynamic": "Tự động điền [Tên], [Hướng], [Năm/Tháng/Ngày] vào văn khấn. Điều chỉnh xưng hô (Con/Cháu/Đệ tử). Lọc văn khấn phù hợp dòng phái (VD: Phật giáo thêm 'Siêu sinh Tịnh Độ', Nho giáo thêm 'Hiếu đức truyền gia')."
+    }
+  }
+}
