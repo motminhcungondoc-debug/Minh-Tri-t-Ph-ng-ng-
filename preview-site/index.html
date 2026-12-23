@@ -126,6 +126,13 @@ button,a{transition:background-color .18s ease,border-color .18s ease,transform 
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:2px}
 @media(max-width:700px){.card{padding:16px!important}.hero{padding:28px 18px!important}}
 
+
+@media(max-width:480px){
+  #calligraphyArtworks{grid-template-columns:minmax(0,1fr)}
+  #calligraphyArtworks>.card{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+  #calligraphyArtworks>.card>*{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
+  #calligraphyArtworks .btn{white-space:normal;max-width:100%}
+}
 </style>
 </head>
 <body><div class="shell">
