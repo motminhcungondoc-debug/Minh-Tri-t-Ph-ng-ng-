@@ -70,11 +70,15 @@ The new registry adapter is a pure data boundary. It does not calculate a “108
 3. `src/phat-so-hoc/gemini-adapter.js`: normalize explicit unknown birth-hour labels to `null`, preserving real supplied values without using them in the current engine.
 4. This audit report.
 
+## Changed narrowly
+
+- `src/phat-so-hoc/gemini-adapter.js`: unknown-hour sentinel normalization only; no calculation change.
+- `tests/phat-so-hoc/engine.test.cjs`: corrected a stale test-output version label only.
+
 ## Not changed
 
 - `src/phat-so-hoc/engine.js`
 - `src/phat-so-hoc/birth-reading.js`
-- `src/phat-so-hoc/gemini-adapter.js` (only unknown-hour sentinel normalization; no calculation change)
 - Existing schema and all content data
 - Prototype source, public UI, API/Worker, payments, prices and production configuration
 
