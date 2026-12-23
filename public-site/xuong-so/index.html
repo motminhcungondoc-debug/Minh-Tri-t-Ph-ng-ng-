@@ -7,7 +7,7 @@
 <title>Xưởng Sớ Hán Nôm | Minh Triết Phương Đông</title>
 <style>
 :root{--ink:#27362e;--muted:#68736a;--paper:#f5f1e8;--panel:#fffdf8;--green:#203b30;--gold:#aa8955;--line:#ded7c9}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}.wrap{max-width:980px;margin:auto;padding:20px 16px 60px}.top{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0 16px}.top a{color:var(--green)}.panel{background:var(--panel);padding:clamp(18px,3vw,28px);border:1px solid var(--line);border-radius:16px;margin-top:22px}.eyebrow{font-size:11px;letter-spacing:.15em;color:var(--gold);font-weight:800}h1,h2{font-family:Georgia,serif;color:var(--green);font-weight:500}h1{font-size:clamp(30px,6vw,46px)}label{display:block;font-weight:650;margin:14px 0 6px}.field{display:block;width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;background:white;font:inherit;margin-top:5px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;background:var(--green);color:white;padding:12px 18px;border-radius:9px;font:inherit;cursor:pointer}.btn:disabled{opacity:.45;cursor:not-allowed}.note{background:#eee9de;border-radius:10px;padding:14px;color:#555e56;font-size:14px}.status{min-height:28px;color:#8b4d22;font-weight:700}.paper{display:none;background:white;color:#111;padding:28mm 22mm;min-height:260mm;margin-top:24px;border:1px solid #ddd;font-family:"Noto Serif CJK SC","Noto Serif",serif;font-size:18pt;line-height:2.1;white-space:pre-wrap;overflow-wrap:anywhere}.paper h2{text-align:center;font-family:inherit;color:#111}@media print{body{background:white}.wrap>*:not(#paper){display:none!important}#paper{display:block!important;border:0;margin:0;padding:20mm;min-height:auto;box-shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}.wrap{max-width:980px;margin:auto;padding:20px 16px 60px}.top{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0 16px}.top a{color:var(--green)}.panel{background:var(--panel);padding:clamp(18px,3vw,28px);border:1px solid var(--line);border-radius:16px;margin-top:22px}.eyebrow{font-size:11px;letter-spacing:.15em;color:var(--gold);font-weight:800}h1,h2{font-family:Georgia,serif;color:var(--green);font-weight:500}h1{font-size:clamp(30px,6vw,46px)}label{display:block;font-weight:650;margin:14px 0 6px}.field{display:block;width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;background:white;font:inherit;margin-top:5px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;background:var(--green);color:white;padding:12px 18px;border-radius:9px;font:inherit;cursor:pointer}.btn:disabled{opacity:.45;cursor:not-allowed}.note{background:#eee9de;border-radius:10px;padding:14px;color:#555e56;font-size:14px}.status{min-height:28px;color:#8b4d22;font-weight:700}.paper{display:none;background:white;color:#111;padding:28mm 22mm;min-height:260mm;margin-top:24px;border:1px solid #ddd;font-family:"Noto Serif CJK SC","Noto Serif",serif;font-size:18pt;line-height:2.1}.paper-text-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(14,1.8em);grid-auto-columns:1.8em;gap:0;justify-content:start;align-content:start;direction:rtl;writing-mode:vertical-rl;text-orientation:upright;white-space:normal}.glyph-cell{display:grid;place-items:center;width:1.8em;height:1.8em;border:1px solid #e6e0d4;box-sizing:border-box;line-height:1;font-family:"Noto Serif CJK SC","Noto Serif CJK TC","Noto Serif",serif;writing-mode:vertical-rl;text-orientation:upright}.glyph-cell.is-break{border-color:transparent}.paper h2{text-align:center;font-family:inherit;color:#111}@media print{body{background:white}.wrap>*:not(#paper){display:none!important}#paper{display:block!important;border:0;margin:0;padding:20mm;min-height:auto;box-shadow:none}}
 </style>
 </head>
 <body><main class="wrap">
@@ -25,12 +25,24 @@
 <label><input type="checkbox" id="attest"> Tôi xác nhận đã có quyền sử dụng bản văn và chịu trách nhiệm kiểm tra bản chứng; xác nhận này không thay thế thẩm định độc lập.</label>
 <div class="actions"><button class="btn" id="preview" type="button">Kiểm tra và xem dàn trang</button><button class="btn" id="print" type="button" disabled>In / Lưu PDF</button></div>
 </section>
-<section class="paper" id="paper" aria-label="Bản dàn trang Hán Nôm"><h2>疏 文</h2><div id="paperText"></div></section>
+<section class="paper" id="paper" aria-label="Bản dàn trang Hán Nôm"><h2>疏 文</h2><div id="paperText" class="paper-text-grid"></div></section>
 </main>
 <script>
 const $=id=>document.getElementById(id);
 const han=/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]/u;
 const latin=/[A-Za-zÀ-ỹ]/u;
+function renderVerticalCells(text){
+ const target=$("paperText");target.replaceChildren();
+ const segmenter=typeof Intl.Segmenter==="function"?new Intl.Segmenter("zh",{granularity:"grapheme"}):null;
+ const glyphs=segmenter?[...segmenter.segment(text)].map(item=>item.segment):Array.from(text);
+ for(const glyph of glyphs){
+  const cell=document.createElement("span");
+  cell.className="glyph-cell"+(/[\\r\\n]/u.test(glyph)?" is-break":"");
+  cell.textContent=/[\\r\\n]/u.test(glyph)?"":glyph;
+  if(glyph&&!/[\\r\\n]/u.test(glyph))cell.setAttribute("aria-label","Chữ "+glyph);
+  target.appendChild(cell);
+ }
+}
 function validate(){
  const text=$("hanNomText").value.trim(),source=$("sourceId").value.trim();
  if(!source)return "Thiếu mã bản chứng / hồ sơ nguồn.";
@@ -44,7 +56,7 @@ $("preview").addEventListener("click",()=>{
  const error=validate();$("status").textContent=error||"Đã kiểm tra ký tự. Nguồn và tính xác thực vẫn CHƯA được hệ thống xác minh.";
  $("print").disabled=!!error;
  if(error){$("paper").style.display="none";return;}
- $("paperText").textContent=$("hanNomText").value.trim();
+ renderVerticalCells($("hanNomText").value.trim());
  $("paper").style.display="block";
 });
 $("print").addEventListener("click",()=>{if(validate())return;window.print();});
