@@ -1,3 +1,4 @@
+"use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const registry = require("../../src/phat-so-hoc/registry-108-adapter.js");
