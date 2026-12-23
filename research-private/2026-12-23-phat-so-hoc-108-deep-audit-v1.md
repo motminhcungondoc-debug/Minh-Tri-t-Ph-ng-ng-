@@ -25,6 +25,25 @@ The repository contains a 108-item registry schema contract, but it does **not**
 
 The current content block IDs use families such as `PSH-FND`, `PSH-BUD`, `PSH-METHOD`, and `PSH-DATA`; private modules use `PSH-M` and `PSH-R`. The registry schema instead reserves `PSH-001` through `PSH-108`. No mapping between these ID systems is assumed.
 
+
+## Cross-check against prior Founder materials in Notion
+
+Two prior project records materially affect the interpretation of “108” and must be kept distinct:
+
+- The Project Director plan dated 2026-12-21 sets a **120 content-block quota** for the Phật Số Học product. That quota is a content-library target, not a 108-entry registry count.
+- The current GitHub schema defines a separate **108-item registry namespace** (`PSH-001`–`PSH-108`). Do not silently treat the 120 content blocks, the 60-module seed, or the 108 registry as the same collection.
+
+A legacy Notion research item titled around “Buddhist Numerology of 108” proposes the formula `6 × 3 × 2 × 3 = 108` and maps the resulting concepts to Jungian archetypes, CBT exposure/ERP and behavior-change protocols. That page is marked unverified and contains terminology, translation and source-resolution problems. It is not an approved source or a validated clinical framework.
+
+**Do not import that legacy mapping into the registry or product as established Buddhist doctrine or psychology.** Before any use, research must independently establish:
+1. Which Buddhist traditions and primary texts actually attest the 108 enumeration, and what the four factors in the formula mean in each textual lineage.
+2. Whether “108 defilements” denotes one stable canonical list, a symbolic enumeration, or differing later taxonomies; do not invent 108 individually named canonical defilements.
+3. The correct Pāli/Sanskrit/Chinese/Vietnamese terminology and the exact textual witnesses/translations.
+4. Why CBT exposure, ERP, ACT and Jungian constructs are being compared; any comparison must remain educational and non-clinical unless separately designed, evidence-reviewed and delivered by qualified professionals.
+5. That the legacy page's proposed mental-health screening and emotional-session data collection are not implemented; no sensitive mental-health data or clinical protocol is introduced by this PR.
+
+The Notion plan also explicitly says each Minh Triết product needs its own domain-specific content, method, engine, tests and rights; shared infrastructure must not collapse separate disciplines into one formula. This supports keeping Phật Số Học, Buddhist textual studies, modern numerology, psychology and other divination systems distinct.
+
 ## Schema review
 
 The existing Draft 2020-12 schema is the single source of truth for the initial adapter. This patch does not rename fields or create a parallel schema.
