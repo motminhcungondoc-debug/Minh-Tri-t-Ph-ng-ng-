@@ -39,7 +39,9 @@
 ## 4. Worker/API — không hợp nhất bằng cách chép đè
 - `worker.js` trên `main` là gateway tối giản: route `/api/*`, kiểm tra Origin/API key theo biến môi trường và trả trạng thái OK; không triển khai đơn hàng hoặc webhook.
 - `api/worker/index.js` trên nhánh nghiên cứu là Worker đơn hàng/thanh toán D1 + xác minh HMAC SePay, với yêu cầu đăng nhập phiên và secrets cấu hình ngoài mã nguồn.
-- Hai tệp không phải hai bản sao cùng chức năng. `api/worker/wrangler.toml.example` xác định service riêng `minh-triet-api`, payment disabled mặc định. Không thay thế hoặc gộp mã khi chưa có sơ đồ routing, tên dịch vụ, bindings và quyền triển khai được chủ dự án duyệt.
+- Hai tệp không phải hai bản sao cùng chức năng. `worker.js` trên main là front door tài sản tĩnh + API stub; `api/worker/index.js` là API application cho order/payment.
+- Đã thêm `api/worker/gateway.js` làm entrypoint duy nhất trong cấu hình Worker nghiên cứu: phục vụ static assets qua `ASSETS`, chuyển mọi `/api/*` sang API application, áp dụng CORS exact-origin và không phát wildcard. `api/worker/wrangler.toml.example` trỏ vào gateway này và bật Worker-first cho `/api/*`.
+- Root `worker.js` trên main vẫn nguyên trạng, chưa được xóa/thay thế vì PR này không sửa main và chưa xác minh cấu hình Cloudflare đang chạy. Cần rà soát service/bindings thực tế trước khi chuyển production sang gateway mới.
 - Không thêm secrets, không bật thanh toán, không deploy Worker.
 
 ## 5. Philology audit — giới hạn bằng chứng
