@@ -47,12 +47,18 @@
   form.addEventListener("submit", event => {
     event.preventDefault();
     clear(mount);
-    const result = adapter.analyze({
-      fullName: "",
-      birthDate: dateInput.value,
-      birthHour: null,
-      reflectionAnswers: {}
-    });
+    let result;
+    try {
+      result = adapter.analyze({
+        fullName: "",
+        birthDate: dateInput.value,
+        birthHour: null,
+        reflectionAnswers: {}
+      });
+    } catch (error) {
+      mount.textContent = error && error.message ? error.message : "Không thể tạo bản đọc từ dữ liệu hiện tại.";
+      return;
+    }
     if (!result.isValid) {
       mount.textContent = result.errors.join(" ");
       return;
