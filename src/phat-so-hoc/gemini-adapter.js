@@ -4,6 +4,13 @@
   function normalizeVietnameseText(value) {
     return String(value == null ? "" : value).normalize("NFC");
   }
+  function normalizeBirthHour(value) {
+    const normalized = normalizeVietnameseText(value).trim();
+    if (!normalized) return null;
+    const unknownValues = new Set(["unknown", "unspecified", "not sure", "không rõ", "chưa rõ", "không biết"]);
+    return unknownValues.has(normalized.toLocaleLowerCase("vi")) ? null : normalized;
+  }
+
   function createAdapter(engine) {
     if (!engine || typeof engine.buildReport !== "function" || typeof engine.parseISODate !== "function") {
       throw new TypeError("Phật Số Học engine v0.2.0 chưa được nạp.");
@@ -20,7 +27,7 @@
         adapterVersion: "1.0.0",
         engineVersion: report.method_version,
         scope: "reflective_education_only",
-        birthHour: source.birthHour == null || source.birthHour === "" ? null : normalizeVietnameseText(source.birthHour),
+        birthHour: normalizeBirthHour(source.birthHour),
         report,
         limitations: [
           "Adapter chỉ gọi engine hiện hữu; không tạo thuật toán số học thứ hai.",
@@ -32,7 +39,7 @@
     }
     return Object.freeze({ version: "1.0.0", analyze });
   }
-  const api = Object.freeze({ version: "1.0.0", normalizeVietnameseText, createAdapter });
+  const api = Object.freeze({ version: "1.0.0", normalizeVietnameseText, normalizeBirthHour, createAdapter });
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root) root.MinhTrietPhatSoHocAdapter = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
