@@ -9,6 +9,14 @@ function runPhatSoHocAdapterTests(adapterFn) {
   assert.equal(res1.normalizedInput.birthHour, null);
   results.push("PASS: valid date and null birth hour");
 
+  const leap = adapterFn({ birthDate: "2000-02-29", birthHour: null });
+  assert.equal(leap.isValid, true);
+  const nonLeapCentury = adapterFn({ birthDate: "1900-02-29", birthHour: null });
+  assert.equal(nonLeapCentury.isValid, false);
+  const malformedLeap = adapterFn({ birthDate: "2024-02-30", birthHour: null });
+  assert.equal(malformedLeap.isValid, false);
+  results.push("PASS: Gregorian leap-year and century boundary validation");
+
   const res2 = adapterFn({ fullName: "Trần Thị Bình", birthDate: "1990-02-30", birthHour: 8 });
   assert.equal(res2.isValid, false);
   results.push("PASS: reject impossible Gregorian date");
