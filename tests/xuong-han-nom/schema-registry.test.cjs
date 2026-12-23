@@ -20,6 +20,8 @@ test("Han Nom schemas define text-unit, ritual-template and consent-based family
     assert.equal(hanNom.$defs[name].type, "object");
   }
   assert.ok(hanNom.$defs["text-unit"].required.includes("vertical_cells"));
+  assert.ok(hanNom.$defs["text-unit"].required.includes("layer_status"));
+  assert.ok(hanNom.$defs["text-unit"].properties.provenance.required.includes("rights_status"));
   assert.ok(hanNom.$defs["ritual-template"].properties.sections.items.$ref.includes("text-unit"));
   assert.equal(hanNom.$defs["ritual-template"].properties.writing_direction.const, "vertical-rl");
   assert.equal(hanNom.$defs["family-profile"].properties.consent.const, true);
