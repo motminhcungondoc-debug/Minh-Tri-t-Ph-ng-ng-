@@ -8,7 +8,7 @@
 ### Hiện trạng đã xác nhận
 - Engine hiện hữu là `src/phat-so-hoc/engine.js`, version `0.2.0`; không tạo engine tính toán thứ hai.
 - Schema registry hiện hữu là `data/phat-so-hoc/schemas/registry-item.schema.json`. Schema đã phân biệt `canonical_buddhist_term`, `project_authored_reflection`, `east_west_dialogue_note`, provenance, rights, review status và interpretation limits. Không tạo bản sao tại `data/matrix/phat-so-hoc-108-schema.json`; `data/matrix/phat-so-hoc.json` là ma trận nội dung/quy ước hiện hữu, không phải schema.
-- Không tìm thấy một registry 108 mục hoàn chỉnh trong các tệp registry/content hiện hữu. Ma trận hiện tại có các atom và nội dung nền, không chứng minh đủ 108 trạng thái. Không tự sinh 108 mục giả hoặc gắn nhãn kinh điển cho nội dung dự án.
+- Không tìm thấy một registry 108 mục hoàn chỉnh. Năm lô content-block hiện có tổng cộng 101 block với 101 ID khác nhau; đây là content blocks, không phải 108 registry items theo schema. Ma trận hiện tại có các atom và nội dung nền, không chứng minh đủ 108 trạng thái. Không tự sinh 7 mục còn thiếu hoặc gắn nhãn kinh điển cho nội dung dự án.
 
 ### Bản sửa trên nhánh
 - Adapter `src/phat-so-hoc/gemini-adapter.js` nâng lên v1.1.0, khóa tương thích chính xác với engine v0.2.0.
