@@ -1,5 +1,5 @@
 name = "minh-triet-api"
-main = "index.js"
+main = "gateway.js"
 compatibility_date = "2026-12-10"
 
 # Copy this file to wrangler.toml only after the owner approves creating/configuring a Cloudflare account.
@@ -15,3 +15,9 @@ migrations_dir = "../migrations"
 PAYMENTS_ENABLED = "false"
 # Never put real bank details or webhook secrets here.
 # Set secrets with the platform secret manager after owner approval.
+
+# Serve the approved static build and route /api/* through gateway.js.
+[assets]
+directory = "../../dist-public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
