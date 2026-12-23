@@ -29,7 +29,7 @@
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const han=/[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]/u;
+const han=/\p{Script=Han}/u;
 const latin=/[A-Za-zÀ-ỹ]/u;
 function renderVerticalCells(text){
  const target=$("paperText");target.replaceChildren();
