@@ -7,7 +7,7 @@
     "text-unit": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["unit_id", "han_traditional", "han_simplified", "han_viet", "pinyin", "vietnamese_meaning", "vertical_cells", "verification_status", "provenance"],
+      "required": ["unit_id", "han_traditional", "han_simplified", "han_viet", "pinyin", "vietnamese_meaning", "vertical_cells", "verification_status", "provenance", "layer_status"],
       "properties": {
         "unit_id": { "type": "string", "minLength": 1 },
         "han_traditional": { "type": ["string", "null"] },
@@ -46,7 +46,7 @@
         },
         "provenance": {
           "type": "object",
-          "required": ["source_title", "edition_note", "source_id"],
+          "required": ["source_title", "edition_note", "source_id", "rights_status"],
           "properties": {
             "source_title": { "type": "string", "minLength": 1 },
             "edition_note": { "type": "string" },
@@ -67,7 +67,7 @@
     "ritual-template": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["template_id", "khoa_nghi_id", "tier", "title_vi", "writing_direction", "calligraphy_styles", "sections", "verification_status"],
+      "required": ["template_id", "khoa_nghi_id", "tier", "title_vi", "writing_direction", "calligraphy_styles", "sections", "source_ids", "rights_status", "verification_status"],
       "properties": {
         "template_id": { "type": "string", "minLength": 1 },
         "khoa_nghi_id": { "type": "string", "pattern": "^KN-0[1-7]$" },
@@ -119,7 +119,11 @@
               "variant_evidence": { "type": ["string", "null"], "description": "Specific local custom evidence; do not apply an age adjustment without this record." },
               "role": { "type": "string", "minLength": 1 }
             },
-            "additionalProperties": false
+            "additionalProperties": false,
+            "anyOf": [
+              { "required": ["birth_date_solar"], "properties": { "birth_date_solar": { "type": "string", "format": "date" } } },
+              { "required": ["lunar_birth_year"], "properties": { "lunar_birth_year": { "type": "integer", "minimum": 1800, "maximum": 2199 } } }
+            ]
           }
         },
         "retention_policy": { "type": "string", "enum": ["user_controlled", "delete_on_request"], "default": "user_controlled" }
