@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-globalThis.Astronomy = require("../../src/vendor/astronomy-engine.node.min.js");
+globalThis.Astronomy = require("../vendor/astronomy-engine.node.min.js");
 const lunarCalendar = require("../../src/calendar/vietnamese-lunar.js");
 const age = require("../../src/xuong-han-nom/lunar-age-and-tests.js");
 
