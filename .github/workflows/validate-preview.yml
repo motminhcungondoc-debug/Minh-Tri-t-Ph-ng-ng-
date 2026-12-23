@@ -1,5 +1,6 @@
 name: Validate preview PWA
 # Core tests include the Han-Nom lunar-age and schema-registry regression suites.
+# API gateway routing tests run with the tests/api/*.test.mjs suite.
 on:
   push:
     branches:
