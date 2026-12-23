@@ -138,7 +138,9 @@ test("existing calculation engine remains deterministic and independent from reg
 test("Gemini adapter preserves unknown birth hour and does not map birth date to a 108 entry", () => {
   const adapter = geminiAdapter.createAdapter(engine);
   const result = adapter.analyze({ birthDate: "2000-02-29", birthHour: "unknown" });
-  assert.equal(result.birthHour, "unknown");
+  assert.equal(result.birthHour, null);
+  assert.equal(adapter.analyze({ birthDate: "2000-02-29", birthHour: "không rõ" }).birthHour, null);
+  assert.equal(adapter.analyze({ birthDate: "2000-02-29", birthHour: "08:30" }).birthHour, "08:30");
   assert.equal(result.report.date_analysis.date, "2000-02-29");
   assert.equal(Object.prototype.hasOwnProperty.call(result, "registryEntry"), false);
   const noHour = adapter.analyze({ birthDate: "2000-02-29" });
