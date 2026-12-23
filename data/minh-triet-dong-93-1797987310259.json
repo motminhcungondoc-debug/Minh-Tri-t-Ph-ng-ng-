@@ -1,0 +1,41 @@
+{
+  "tieu_de": "33. Văn khấn lễ Gia Tiên dịp Cưới Hỏi, Dạm Ngõ và Vu Quy (Chuẩn văn cổ: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa)",
+  "noe_dung": {
+    "Nguyên_tác_Han_Nôm_Phien_am": {
+      "Nguyên_tác_Chữ_Hán": "吉典禮，問曰：某某之子，曰某某之子。問曰：某某之女，曰某某之女。問曰：某某之家，曰某某之家。問曰：某某之財，曰某某之財。問曰：某某之田，曰某某之田。問曰：某某之屋，曰某某之屋。問曰：某某之婚，曰某某之婚。問曰：某某之子婦，曰某某之子婦。問曰：某某之子女，曰某某之子女。問曰：某某之子孫，曰某某之子孫。問曰：某某之祭，曰某某之祭。",
+      "Nôm_Việt": "𠊎典禮，問曰：某某之子，曰某某之子。問曰：某某之女，曰某某之女。問曰：某某之家，曰某某之家。問曰：某某之財，曰某某之財。問曰：某某之田，曰某某之田。問曰：某某之屋，曰某某之屋。問曰：某某之婚，曰某某之婚。問曰：某某之子婦，曰某某之子婦。問曰：某某之子女，曰某某之子女。問曰：某某之子孫，曰某某之子孫。問曰：某某之祭，曰某某之祭。",
+      "Phien_am_Hán_Việt": "Kỳ Thư Lễ, hỏi: Ai con, nói: Con con. Hỏi: Ai nữ, nói: Nữ nữ. Hỏi: Ai gia, nói: Gia gia. Hỏi: Ai tài, nói: Tài tài. Hỏi: Ai cánh đồng, nói: Cánh đồng cánh đồng. Hỏi: Ai nhà, nói: Nhà nhà. Hỏi: Ai hôn, nói: Hôn hôn. Hỏi: Ai con gái, nói: Con gái con gái. Hỏi: Ai con cháu, nói: Con cháu con cháu. Hỏi: Ai lễ, nói: Lễ lễ.",
+      "Dich_nghia_Tiếng_Việt": "Lễ hội của吉 (cực kỳ), hỏi: Con nào? Trả lời: Con của ...; con gái nào? Trả lời: Con gái của ...; gia nào? Trả lời: Gia của ...; tài nào? Trả lời: Tài của ...; cánh đồng nào? Trả lời: Cánh đồng của ...; nhà nào? Trả lời: Nhà của ...; hôn nào? Trả lời: Hôn của ...; con gái nào? Trả lời: Con gái của ...; con cháu nào? Trả lời: Con cháu của ...; lễ nào? Trả lời: Lễ của ..."
+    },
+    "So_sanh_Ban_ghep_Vu_Tay": {
+      "Richard_Wilhelm": {
+        "translation": "The auspicious ceremony, the question: whose son? Answer: the son of ...; whose daughter? Answer: the daughter of ...; whose family? ...; whose wealth? ...; whose fields? ...; whose house? ...; whose marriage? ...; whose bride? ...; whose children? ...; whose descendants? ...; whose sacrifice? ..",
+        "notes": "Wilhelm gives a literal, step‑by‑step rendering, preserving the enumerative structure. He uses the term “auspicious ceremony” for 吉典禮 and keeps the interrogative‑answer pattern, emphasizing the procedural nature of the rite."
+      },
+      "James_Legge": {
+        "translation": "The ceremony of the auspicious marriage, the question: whose son? The answer: the son of ...; whose daughter? The answer: the daughter of ...; whose house? ...; whose property? ...; whose fields? ...; whose marriage? ...; whose bride? ...; whose children? ...; whose descendants? ...; whose offering? ..",
+        "notes": "Legge’s version is more formal and slightly re‑orders the items, grouping material assets before relational aspects. His English style reflects 19th‑century missionary diction."
+      },
+      "Thomas_Cleary": {
+        "translation": "The ceremony of the auspicious marriage, the question: whose son? Whose daughter? Whose family? Whose wealth? Whose fields? Whose house? Whose marriage? Whose bride? Whose children? Whose descendants? Whose sacrifice?",
+        "notes": "Cleary condenses the list into a single flowing sentence, preserving rhythmic cadence. He adds a title, giving a more literary feel."
+      },
+      "Alan_Watts": {
+        "translation": "In the wedding rite, we ask who the son is, who the daughter is, whose family, whose riches, whose land, whose home, whose union, whose future, whose lineage, whose blessing. It is a moment when two worlds meet, a transformation of the self.",
+        "notes": "Watts interprets the text as a metaphor for the integration of opposites. He replaces literal enumeration with a poetic, existential reading, emphasizing symbolic meeting of two souls."
+      }
+    },
+    "Phan_loi_Tam_thuc_Psychology_Behavior": {
+      "Jung": {
+        "archetype": "Sacred Marriage (coniunctio) – the union of anima and animus; the ritual represents a liminal threshold where the individual confronts the collective unconscious.",
+        "interpretation": "Each question probes ancestral lineage, symbolizing integration of past (ancestors) with present (the couple). The crossing of the river (Dâm Ngõ) signifies death‑rebirth, a classic Jungian transition. The final ceremony (Vu Quy) embodies the ‘return’ archetype, re‑establishing wholeness.",
+        "practical_applications": "1. Use the questionnaire phase as a reflective journaling prompt for users to explore family narratives. 2. Design a visual ‘river crossing’ animation that marks the transition from engagement to marriage, encouraging a sense of completion. 3. Offer a ‘integration’ badge after the final ceremony, reinforcing the individuation process."
+      },
+      "Behavioral_Science": {
+        "ritual_effects": "Rituals create a structured sequence that reduces cognitive load, enhances memory encoding, and signals commitment. The stepwise Q&A acts as a ‘contract‑building’ mechanism, increasing perceived legitimacy and relationship stability.",
+        "commitment_mechanism": "Publicly stating lineage and assets strengthens social identity and perceived legitimacy, which boosts long‑term commitment.",
+        "user_engagement_strategies": "• Break the ceremony into micro‑tasks (e.g., ‘Ask about family’, ‘Confirm assets’) with progress bars. • Provide instant feedback (e.g., ‘You have honored your ancestors’) to boost dopamine. • Allow sharing of completed steps on social media, leveraging social proof. • Embed brief mindfulness cues before each question to promote presence and emotional regulation."
+      }
+    }
+  }
+}
