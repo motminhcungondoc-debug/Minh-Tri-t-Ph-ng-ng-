@@ -100,7 +100,7 @@
           },
           "additionalProperties": false
         },
-        "age_calculation_mode": { "type": "string", "enum": ["standard_lunar_new_year", "documented_local_variant"], "default": "standard_lunar_new_year" },
+        "age_calculation_mode": { "type": "string", "enum": ["standard_lunar_new_year", "born_in_twelfth_lunar_month_variant"], "default": "standard_lunar_new_year" },
         "timezone": { "type": "number", "minimum": -12, "maximum": 14, "default": 7 },
         "members": {
           "type": "array",
@@ -116,6 +116,7 @@
               "is_born_in_lunar_december": { "type": "boolean", "default": false },
               "variant_adjustment": { "type": "integer", "minimum": -1, "maximum": 1 },
               "variant_source_id": { "type": ["string", "null"] },
+              "variant_evidence": { "type": ["string", "null"], "description": "Specific local custom evidence; do not apply an age adjustment without this record." },
               "role": { "type": "string", "minLength": 1 }
             },
             "additionalProperties": false
