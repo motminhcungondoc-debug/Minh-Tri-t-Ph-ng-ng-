@@ -34,5 +34,5 @@ test("same-origin preflight receives a constrained CORS response", async () => {
   assert.equal(response.status, 204);
   assert.equal(response.headers.get("Access-Control-Allow-Origin"), "https://minhtriet.example");
   assert.equal(response.headers.get("Access-Control-Allow-Credentials"), "true");
-  assert.equal(response.headers.get("Access-Control-Allow-Origin"), "*", false);
+  assert.notEqual(response.headers.get("Access-Control-Allow-Origin"), "*");
 });
