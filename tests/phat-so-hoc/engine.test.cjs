@@ -37,4 +37,4 @@ assert.equal(report.scope,'reflective_education_only');
 assert.equal(report.no_prediction,true);
 assert.equal(report.reflection.answered,8);
 assert.ok(report.date_analysis.limitations.length>=3);
-process.stdout.write('PASS: Phật Số Học engine v0.1 — 17 deterministic calculation and safety assertions\\n');
+process.stdout.write('PASS: Phật Số Học engine v0.2.0 — 17 deterministic calculation and safety assertions\\n');
