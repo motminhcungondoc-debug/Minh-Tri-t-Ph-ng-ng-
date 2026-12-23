@@ -47,14 +47,15 @@
     }
     let age = currentLunarYear - lunarBirthYear + 1;
     if (variant === "standard_lunar_new_year") return age;
-    if (variant !== "documented_local_variant") {
+    if (variant !== "born_in_twelfth_lunar_month_variant") {
       throw new TypeError("Biến thể tuổi mụ không được hỗ trợ.");
     }
     if (!isBornInLunarDecember) return age;
     if (!Number.isInteger(variantAdjustment) || variantAdjustment < -1 ||
         variantAdjustment > 1 || typeof variantSourceId !== "string" ||
-        !variantSourceId.trim()) {
-      throw new Error("Biến thể tháng Chạp cần mức điều chỉnh và mã nguồn tập quán được ghi nhận; không tự cộng tuổi.");
+        !variantSourceId.trim() || typeof variantEvidence !== "string" ||
+        !variantEvidence.trim()) {
+      throw new Error("Biến thể tháng Chạp cần mức điều chỉnh, mã nguồn và ghi chú chứng cứ tập quán; không tự cộng tuổi.");
     }
     return age + variantAdjustment;
   }
@@ -66,7 +67,8 @@
     variant = "standard_lunar_new_year",
     isBornInLunarDecember = false,
     variantAdjustment,
-    variantSourceId
+    variantSourceId,
+    variantEvidence
   }, calendarEngine) {
     const lunarBirthYear = getLunarYearFromSolarDate(birthDateSolar, timeZone, calendarEngine);
     const currentLunarYear = getLunarYearFromSolarDate(currentDateSolar, timeZone, calendarEngine);
@@ -76,7 +78,8 @@
       isBornInLunarDecember,
       variant,
       variantAdjustment,
-      variantSourceId
+      variantSourceId,
+      variantEvidence
     });
   }
 
