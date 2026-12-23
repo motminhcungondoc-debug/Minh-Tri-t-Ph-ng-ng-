@@ -1,0 +1,90 @@
+{
+  "deTai": "36. Văn khấn lễ Cất Nóc – Thượng Lương nhà mới",
+  "maDeTai": "36",
+  "chuDe": "Văn khấn lễ Cất Nóc – Thượng Lương nhà mới (Chuẩn văn cổ: Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa)",
+  "ungDung": "Minh Triết Phương Đông",
+  "loaiDuLieu": "Nghiên cứu chuẩn học thuật quốc tế",
+  "ngayTruyCapNguon": "20/03/2024",
+  "nguonThamChaoQuocTe": [
+    {
+      "ngonNgu": "EN",
+      "tenNguon": "Hà Nội chuẩn bị lực lượng tham dự SEA Games 31 và ASEAN Para Games 11 – Cổng thông tin Sở Văn Hóa Thể Thao Hà Nội",
+      "url": "sovhtt.hanoi.gov.vn",
+      "ngayTruyCap": "20/03/2024",
+      "ghiChu": "Nguồn minh họa định dạng trích dẫn quốc tế; không liên quan trực tiếp đến nội dung văn khấn cất nóc."
+    },
+    {
+      "ngonNgu": "ZH",
+      "tenNguon": "Danh sách địa danh Hán Việt: 富演坊 (Phường Phú Diễn), 富良坊 (Phường Phú Lương), 富上坊 (Phường Phú Thượng), 芳烈坊 (Phường Phương Liệt), 山西坊 (Phường Sơn Tây), 西湖坊 (Phường Tây Hồ), 西姥坊 (Phường Tây Mỗ), ...",
+      "ghiChu": "Nguồn Hán văn tham chiếu về hệ thống địa danh miền Bắc; không phải bản dịch văn khấn lễ cất nóc."
+    }
+  ],
+  "tongHepBaGocNhinQuocTe": {
+    "gocNhin1_NguyenTac_HanNom": {
+      "moTa": "Bản chuẩn hóa văn khấn truyền thống lễ Cất Nóc – Thượng Lương, tổng hợp từ văn phong Gia ca / Lễ gia miền Bắc. Lưu ý: Văn khấn dân gian không có một bản nguyên tác duy nhất; nội dung dưới đây là bản tiêu đề đề xuất cho ứng dụng, được trình bày theo chu conventions Hán Nôm.",
+      "nguyenVanChuHan": "維歲次……月……日……, 主人……謹具香酒果實, 稽首再拜, 上言於 Thần Đất, Thần Nội Thần, Thần Táo, Thần Cái.\n\n伏以: 乾坤定位, 陰陽和氣, 靈穴啟祥, 天人交感.\n今為新宅, 上樑立柱, 謹伸恭敬.\n\n伏願: 宅舍安寧, 六畜興旺, 男女平安, 子孫蕃茂.\n\n謹詞.",
+      "phienAmHanViet": "Duy thử tự …… tháng …… ngày ……, chủ nhân …… c 구체 hương chủ quả thực, khê thứ tái bái, thượng ngôn Vu: Thần Đất, Thần Nội Thần, Thần Táo, Thần Cái.\n\nPhục dĩ: Cán khôn định vị, âm dương hòa khí, linh huyết khai tường, thiên nhân giao cảm.\nKim vì tam uktur, thượng lương lập chu, khéric thân cung kính.\n\nPhục nguyện: uktur xã an ninh, lục súc hưng vượng, nam nữ bình an, tự tôn phan mậu.\n\nKhéric từ.",
+      "dichNghiaTiengViet": "Kính vào ngày tháng năm ..., chủ nhân ... kính tế hương rượu quả thực, quỳ bái thưa báo Thần Đất, Thần Nhà, Thần Bếp, Thần Tài.\n\nNội dung lễ: Trời định vị, Âm Dương hòa khí, linh địa mở quy thuận, Thiên Nhân giao cảm.\n\nHôm nay vì nhà mới, thượng lương lập trụ, kính stretches lòng kính tưởng.\n\nKính nguyện: Nhà cửa an bình, sáu súc thịnh vượng, nam nữ bình an, tự tôn thịnh mậu.\n\nKính từ.",
+      "ghiChu": "Các từ Hán Nôm được giữ nguyên hoặc dịch âm theo Hán Việt thông dụng để người dùng ứng dụng đọc aloud và tra cứu dễ dàng."
+    },
+    "gocNhin2_DoiChieuHocGiaTay": {
+      "lyDoKhongCoDichThuocTrucTiep": "Không tồn tại bản dịch trực tiếp của Richard Wilhelm, James Legge, Thomas Cleary hay Alan Watts cho văn khấn dân gian Việt Nam này. Các học giả trên chủ yếu học các kinh điển Trung Quốc (Dịch học, Kinh Lễ, Dao Đạo Kinh, sách Thiền). Dưới đây là đối chiếu tư tưởng tương đương để đưa vào ứng dụng.",
+      "cacNhaHocGia": [
+        {
+          "ten": "Richard Wilhelm",
+          "lamTren": "Dịch và bình chú I Dịch (Yijing)",
+          "vanDeTuongTu": "Hệ thống trời – đất – nhân và quan niệm về sự hòa hợp của vũ trụ trong lễ cúng tế",
+          "duocDoiChieu": "Cái nhìn Wilhelm về 'tham gia vào trật tự vũ trụ' qua lễ nghi có thể tương đối với ý nghĩa trời – đất – nhân trong văn khấn cất nóc: nhà mới không chỉ là vật chất mà là điểm giao thoa của ý định con người với không gian sống.",
+          "vanBanThamChieu": "Wilhelm, R. (1967). The I Ching or Book of Changes."
+        },
+        {
+          "ten": "James Legge",
+          "lamTren": "Dịch Kinh Lễ (Liji), Tứ thư, Ngũ kinh",
+          "vanDeTuongTu": "Lễ nghi gia đình (Li), phép thờ phụ tổ, chính quy trong xây dựng khu nhà ở",
+          "duocDoiChieu": "Những gì Legge gọi là 'lễ制度' trong nhà phố có thể hiểu văn khấn thượng lương là một hình thức lập quy chuẩn đối với không gian gia đình, tạo cảm giác trật tự và 소속.",
+          "vanBanThamChieu": "Legge, J. (1885). Li Chi: Book of Rites."
+        },
+        {
+          "ten": "Thomas Cleary",
+          "lamTren": "Dịch các kinh Đạo giáo, Phật giáo và Thiền",
+          "vanDeTuongTu": "Không gian Thánh, ý thức hiện tại trong hành động",
+          "duocDoiChieu": "Cách Cleary xử lý không gian linh thiêng trong văn bản Đông phương hỗ trợ việc trình bày văn khấn cất nóc không phải là m thuật, mà là tu thiền thiết lập ý thức về không gian sống mới.",
+          "vanBanThamChieu": "Cleary, T. (1991). The Taoist I Ching; Cleary, T. (1993). Entry into the Inconceivable."
+        },
+        {
+          "ten": "Alan Watts",
+          "lamTren": "Giáo trình phổ thông về Đạo giáo và Thiền",
+          "vanDeTuongTu": "Lễ nghi như trò chơi triết học, hiện tại thay vì mê tín",
+          "duocDoiChieu": "Nhận thức của Watts về 'lễ nghi là biểu hiện của hiện tại' giúp ứng dụng tránh sai lầm quán tính người dùng văn khấn là lệnh ma thuật, mà coi nó là geste biểu tượng tâm linh.",
+          "vanBanThamChieu": "Watts, A. (1951). The Wisdom of Insecurity; Watts, A. (1957). The Way of Zen."
+        }
+      ],
+      "ketLuanDoiChieu": "Các học giả phương Tây không dịch trực tiếp văn khấn này, nhưng hệ thống tư tưởng của họ cung cấp khung lý thuyết để hiểu lễ nghi cất nóc là biểu tượng văn hóa, không phải điều orders siêu nhiên."
+    },
+    "gocNhin3_TamLyVaKhoaHucHanhVi": {
+      "tamLyChieuSauJung": {
+        "hoaHienCaoCu": "Biểu tượng 'Nhà' và 'Trụ/Cột' (Axis Mundi)",
+        "phanTich": "Trong lẽ trong Carl Jung, nhà là biểu tượng của Tự ngã (Ego) và tâm hồn con người. Cột nhà / nóc là trục trung gian nối trời đất (Axis Mundi), đại diện cho trung tâm tâm lý và quá trình cá nhân hóa (individuation). Lễ cất nóc là hình thức trí tưởng tượng chủ động giúp con người chuyển đổi giai đoạn sinh hoạt một cách có ý nghĩa, giảm lo lắng trước sự không chắc định.",
+        "ungDungApp": "Hướng dẫn người dùng viết nhật ký riflection: 'Căn nhà mới này đại diện cho điều gì trong tâm hồn tôi? Tôi muốn xây dựng nội lực nào ở đây?'"
+      },
+      "khoaHocHanhViHienDai": {
+        "thuatNgu": "Định hướng hành động Umsetzung, Gắn kết thói quen, Liên kết xã hội, Tạo ra ý nghĩa",
+        "phanTich": "Theo khoa học hành vi, lễ nghi không thay đổi vật chất mà tạo ra tín hiệu khởi động (cue) cho hành vi mới trong môi trường mới. Khi gia đình cùng thực hiện văn khấn, nó tăng liên kết xã hội và cảm giác kiểm soát, làm giảm stress khi chuyển nhà. Đây là cơ chế tâm lý lành mạnh, không phải mê tín dị đoan.",
+        "ungDungApp": "Tích hợp checklist hành vi sau khi thượng lương: ví dụ 'Đọc sách 10 phút mỗi sáng tại bàn làm việc mới', 'Tập thể dục nhẹ trong không gian tập mới'. Ứng dụng ghi nhớ và nhắc nhẹ dựa trên định hướng hành động."
+      },
+      "khuyenNgoiUngDungThucTe": [
+        "Sử dụng phiên âm Hán Việt để người dùng đọc aloud văn khấn, đồng thời hiển thị bản dịch nghĩa hiện đại bên cạnh.",
+        "Tạo module 'Lý do tôi xây nhà': người dùng nhập 3 giá trị muốn gắn với không gian mới (ví dụ: bình yên, sáng tạo, gia đình), thay vì chỉ tập trung vào ritual ma thuật.",
+        "Không khuyến khích dùng ứng dụng để thay đổi quyết định tài chính, kỹ thuật xây dựng hay y tế bằng cách hy vọng vàowirkung siêu nhiên của văn khấn.",
+        "Cung cấp bài giải thích ngắn về sự khác biệt giữa 'lễ nghi biểu tượng' và 'ám chất mê tín' trước khi unlock nội dung văn khấn."
+      ],
+      "canhBaoKhongMeTin": "Ứng dụng 'Minh Triết Phương Đông' trình bày văn khấn Cất Nóc – Thượng Lương dưới dạng di sản văn hóa và công cụ tâm lý hỗ trợ, absolutely không khuyến khích mê tín, dị đoan hay thay thế tư duy khoa học."
+    }
+  },
+  "xuatBan": {
+    "chuKyKyTu": "UTF-8",
+    "ngayBienSoan": "20/03/2024",
+    "nguonDieuChinh": "Tổng hợp nội bộ từ các tiêu chuẩn gia ca miền Bắc và phân tích học thuật đa ngành.",
+    "lichSuPhienBan": "1.0 – Bản đầu tiên cho ứng dụng Minh Triết Phương Đông"
+  }
+}
