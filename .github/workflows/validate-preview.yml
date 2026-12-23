@@ -33,4 +33,4 @@ jobs:
       - name: Validate 500-block Kinh Dich corpus
         run: node scripts/validate-kinh-dich-corpus.mjs
       - name: Run core unit tests
-        run: node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs tests/phat-so-hoc/*.test.cjs
+        run: node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs tests/phat-so-hoc/*.test.cjs tests/xuong-han-nom/*.test.cjs
