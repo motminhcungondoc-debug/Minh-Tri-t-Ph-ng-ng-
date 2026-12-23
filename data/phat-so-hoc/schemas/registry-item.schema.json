@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhtriet.example/schemas/phat-so-hoc-108-registry-item.schema.json",
+  "title": "PhatSoHoc108RegistryItem",
+  "description": "Schema for one of the 108 project registry entries. Validation does not establish doctrinal or scientific truth.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "index",
+    "title",
+    "operational_definition",
+    "knowledge_type",
+    "provenance",
+    "review_status",
+    "reflection_prompt",
+    "counter_reading",
+    "interpretation_limits"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PSH-(00[1-9]|0[1-9][0-9]|10[0-8])$"
+    },
+    "index": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 108
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2
+    },
+    "operational_definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "knowledge_type": {
+      "type": "string",
+      "enum": [
+        "canonical_buddhist_term",
+        "project_authored_reflection",
+        "east_west_dialogue_note"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "citation_key",
+        "rights_status"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "primary_canon",
+            "academic_reference",
+            "original_project_synthesis"
+          ]
+        },
+        "citation_key": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+        },
+        "rights_status": {
+          "type": "string",
+          "enum": [
+            "public_domain",
+            "cc_by",
+            "project_owned",
+            "needs_audit"
+          ]
+        }
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "unverified",
+        "draft_reviewed",
+        "scholar_audited"
+      ]
+    },
+    "reflection_prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "counter_reading": {
+      "type": "string",
+      "minLength": 1
+    },
+    "interpretation_limits": {
+      "type": "string",
+      "minLength": 1,
+      "default": "Chỉ mang tính gợi mở tự chiêm nghiệm; không dùng để chẩn đoán tâm lý, y khoa, trí tuệ hay dự báo vận mệnh."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "knowledge_type": { "const": "canonical_buddhist_term" }
+        },
+        "required": ["knowledge_type"]
+      },
+      "then": {
+        "properties": {
+          "provenance": {
+            "properties": {
+              "source_type": {
+                "enum": ["primary_canon", "academic_reference"]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "knowledge_type": { "const": "project_authored_reflection" }
+        },
+        "required": ["knowledge_type"]
+      },
+      "then": {
+        "properties": {
+          "provenance": {
+            "properties": {
+              "source_type": { "const": "original_project_synthesis" }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "x-project-invariants": [
+    "The numeric suffix of id must equal index; enforce this in application-level validation because portable JSON Schema cannot express the string-to-integer equality.",
+    "A citation_key must resolve to a maintained source record with edition/page or stable locator, author/editor, publication details and access/rights evidence.",
+    "The default keyword is annotation only; validators do not insert interpretation_limits automatically. The authoring pipeline must materialize the field.",
+    "review_status=scholar_audited requires a named, qualified reviewer and an audit record outside this schema; do not set it automatically.",
+    "This registry is not an empirical personality, medical, intelligence or fate assessment."
+  ]
+}
