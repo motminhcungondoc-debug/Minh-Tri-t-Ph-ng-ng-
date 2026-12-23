@@ -1,0 +1,79 @@
+{
+  "registry_version": "1.0.0",
+  "status": "research_taxonomy_only",
+  "verification_status": "unverified",
+  "editorial_note": "Bảy nhóm dưới đây là taxonomy điều phối nội dung do dự án đề xuất. Tên nhóm và mô tả chưa chứng minh tính cổ truyền, tính phổ quát hoặc sự đồng nhất giữa các vùng/phái. Mọi văn bản cụ thể cần bản chứng, truyền thống, nguồn và quyền riêng.",
+  "khoa_nghi_list": [
+    {
+      "id": "KN-01",
+      "code": "PHAT_SU_TRAI_DAN",
+      "domain_id": "phat_su",
+      "name_vi": "Khoa Nghi Phật Sự & Trai Đàn Chẩn Tế",
+      "han_viet": "Phật Sự Khoa Nghi",
+      "description": "Nhóm hồ sơ có thể khảo cứu: cầu an, cầu siêu, Vu Lan, tuần thất, điệp văn và nghi thức thí thực. Không mặc định mọi mẫu thuộc cùng một truyền thống Phật giáo.",
+      "verification_status": "unverified",
+      "source_ids": []
+    },
+    {
+      "id": "KN-02",
+      "code": "TU_PHU_THANH_MAU",
+      "domain_id": "tu_phu",
+      "name_vi": "Khoa Nghi Tứ Phủ & Thánh Mẫu Công Đồng",
+      "han_viet": "Tứ Phủ Công Đồng Khoa",
+      "description": "Nhóm hồ sơ tín ngưỡng thờ Mẫu/Tứ Phủ; cần ghi rõ địa phương, bản hội, nghi lễ và dị bản, không suy ra một mẫu chung cho mọi cộng đồng.",
+      "verification_status": "unverified",
+      "source_ids": []
+    },
+    {
+      "id": "KN-03",
+      "code": "KY_YEN_TINH_DAU",
+      "domain_id": "ky_yen_sao_han",
+      "name_vi": "Khoa Nghi Kỳ Yên – Sao Hạn – Bản Mệnh",
+      "han_viet": "Kỳ Yên Tinh Đẩu Khoa",
+      "description": "Nhóm hồ sơ về kỳ yên, nghi thức sao hạn và bản mệnh; phân biệt tín ngưỡng, lịch pháp và tuyên bố hiệu nghiệm chưa được kiểm chứng.",
+      "verification_status": "unverified",
+      "source_ids": []
+    },
+    {
+      "id": "KN-04",
+      "code": "THO_CONG_DIEN_TRACH",
+      "domain_id": "tho_cong_dien_trach",
+      "name_vi": "Khoa Nghi Thổ Công – Điền Trạch",
+      "han_viet": "An Trạch Long Mạch Khoa",
+      "description": "Nhóm hồ sơ về động thổ, nhập trạch, thượng lương, an vị và tạ thổ; ghi rõ nguồn và phong tục vùng miền.",
+      "verification_status": "unverified",
+      "source_ids": []
+    },
+    {
+      "id": "KN-05",
+      "code": "GIA_TIEN_HIEU_SU",
+      "domain_id": "gia_tien_tang_le",
+      "name_vi": "Khoa Nghi Gia Tiên & Hiếu Sự Tang Lễ",
+      "han_viet": "Gia Tiên Hiếu Sự Khoa",
+      "description": "Nhóm hồ sơ về tiết lễ gia tiên, giỗ chạp, tang lễ và cải táng; phải phân biệt tập quán, quy định pháp luật hiện hành và khuyến nghị an toàn.",
+      "verification_status": "unverified",
+      "source_ids": []
+    },
+    {
+      "id": "KN-06",
+      "code": "THANH_HOANG_BAN_THO",
+      "domain_id": "thanh_hoang",
+      "name_vi": "Khoa Nghi Thành Hoàng & Đền Phủ Địa Phương",
+      "han_viet": "Thành Hoàng Kỳ Phúc Khoa",
+      "description": "Nhóm hồ sơ về Thành Hoàng, thần linh bản thổ và lễ hội địa phương; chỉ gắn với di tích/cộng đồng khi có nguồn chứng minh.",
+      "verification_status": "unverified",
+      "source_ids": []
+    },
+    {
+      "id": "KN-07",
+      "code": "PHU_TRO_LIEM_DIEP",
+      "domain_id": "van_khan_phu_tro",
+      "legacy_domain_ids": ["van_khan_phu_tro"],
+      "name_vi": "Hệ Thống Văn Khấn Phụ Trợ, Liêm Sớ, Hòm Điệp & Ấn Triện",
+      "han_viet": "Liêm Sớ Điệp Trạng Thức",
+      "description": "Nhóm phụ trợ về văn khấn, vỏ/liêm sớ, hòm điệp, ấn triện và quy chuẩn đài chữ dọc. Từng dấu triện, văn thức và hình thức phải có bản chứng và căn cứ quyền.",
+      "verification_status": "unverified",
+      "source_ids": []
+    }
+  ]
+}
