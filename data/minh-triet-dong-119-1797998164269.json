@@ -1,0 +1,89 @@
+{
+  "ung_dung": "Minh Triết Phương Đông",
+  "de_tai": {
+    "ma": "46",
+    "tieu_de": "Văn khấn lễ Di Quan – Động Quan đưa linh cữu ra nơi an táng",
+    "chu_de_chinh": "Lễ an táng / Văn khấn tế thức",
+    "loai_nguon": "Nguyên văn cổ (chữ Hán – Nôm)"
+  },
+  "nguyen_tac_han_nom": {
+    "chu_han": "[CHƯA CÓ – Cần nhập nguyên văn chữ Hán từ bản thảo chính thống]",
+    "chu_nom": "[CHƯA CÓ – Nếu có bản chữ Nôm tương ứng]",
+    "phien_am_han_viet": "[CHƯA CÓ – Phiên âm theo chuẩn Hán Việt]",
+    "nguon_goc_tham_khao": "[CHƯA CÓ – Tên sách, tác giả, năm xuất bản, số trang]"
+  },
+  "van_ban_va_dich": {
+    "dich_nghia_tieng_viet": "[CHƯA CÓ – Dịch nghĩa trực tiếp, chú giải từ điển]",
+    "tu_khoa_chinh": [
+      {
+        "tu": "Di Quan",
+        "nghia_viet": "Quan phụ trách di táng / đưa linh cữu",
+        "giai_thich": "Chức quan truyền thống chịu trách nhiệm tổ chức lễ đưa thể xác ra khỏi nhà đến nơi an táng."
+      },
+      {
+        "tu": "Động Quan",
+        "nghia_viet": "Quan phụ trách động linh cữu",
+        "giai_thich": "Thực hiện việc di chuyển, đưa táng theo nghi lễ."
+      },
+      {
+        "tu": "linh cữu",
+        "nghia_viet": "Thể xác người đã qua đời",
+        "giai_thich": "Từ trang trọng chỉ xác nhân trong bối cảnh lễ táng."
+      }
+    ]
+  },
+  "trien_vant_quoc_te": {
+    "ly_do_trong": "Tư liệu tham chiếu được cung cấp (điện mặt trời Đắk Lắk; hoạt động từ thiện của nghệ sĩ) không liên quan đến đề tài, nên không thể trích dẫn nội dung thực tế.",
+    "cau_truc_doi_chieu": [
+      {
+        "hoc_gia": "James Legge",
+        "tac_pham_lien_quan": "The Chinese Classics; Lí Ký (Lý Ký)",
+        "chuyen_mon": "Dịch giả Qin-Hán, chuyên gia nghi lễ Trung Hoa",
+        "ung_dung_doi_chieu": "Đối chiếu thuật ngữ lễ táng, quan niệm về hài cốt và thái độ đối với cái chết trong truyền thống u gia."
+      },
+      {
+        "hoc_gia": "Richard Wilhelm",
+        "tac_pham_lien_quan": "Dịch Kinh (I Ching); các tác phẩm triết học Trung Hoa",
+        "chuyen_mon": "Nhà nghiên cứu triết học Phương Đông",
+        "ung_dung_doi_chieu": "Góc nhìn về chu kỳ sinh tử, sự thay đổi và ý nghĩa biểu tượng của việc an táng."
+      },
+      {
+        "hoc_gia": "Thomas Cleary",
+        "tac_pham_lien_quan": "Các bản dịch Phật giáo và Thiên đạo",
+        "chuyen_mon": "Dịch giả kinh điển Phương Đông",
+        "ung_dung_doi_chieu": "So sánh văn khấn với triết tử tế, không ái, ngộ đắc."
+      },
+      {
+        "hoc_gia": "Alan Watts",
+        "tac_pham_lien_quan": "The Way of Zen; Tao: The Watercourse Way",
+        "chuyen_mon": "Giảng giả triết học Phương Đông",
+        "ung_dung_doi_chieu": "Thuyết minh cái死 như một phần của tự nhiên, giúp giảm nỗi đau mất mát qua hiểu triết học."
+      }
+    ],
+    "chu_y_nghien_cuu": "Các mục trên là khung đường mô. Nội dung trích dẫn thực tế phải được lấy từ bản dịch chính thức của từng học giả, không được tạo lbsng."
+  },
+  "phan_tich_khoa_hoc": {
+    "tam_ly_hieu_sau_jung": {
+      "nha_tu_van": "Carl Gustav Jung",
+      "tinh_tuong_lien_quan": "Tổ ancestors, tử tế, chu kỳ đời – cái chết, tích hợp tự ngọ (Self integration)",
+      "ung_dung_app": "Người dùng đọc văn khấn như một biểu tượng tâm lý: việc ‘an táng’ tượng trưng cho đóng một chương trình cảm xúc, chuyển hóa nỗi đau mất mát, không phải liên kết với cô hồn hay nhưng lực siêu nhiên.",
+      "canh_bao": "Nội dung chỉ hỗ trợ triết học và tư tưởng, không thay thế liệu pháp tâm lý lâm sàng."
+    },
+    "khoa_hoc_hanh_vi_hien_dai": {
+      "co_so_ly_thuyet": "Thói quen hành vi, nghi thức xã hội, xử lý nỗi buồn (grief processing), ràng buộc kết nối gia đình",
+      "ung_dung_thuc_te": "Lễ an táng có chức năng cấu trúc lại cuộc sống sau mất mát, giúp người thân duy trì mối liên kết, giảm stress thông qua các bước có quy tắc rõ ràng.",
+      "tam_diem_khong_me_tin": "Ứng dụng nhấn mạnh giá trị văn hóa, lịch sử và tâm lý; không khuyến khích mê tín dị đoan, không主張 các bí pháp sai biệt."
+    }
+  },
+  "tieu_chuan_ung_dung": {
+    "khong_me_tin": true,
+    "hoc_thuat": true,
+    "ngon_ngu": "Tiếng Việt (phụ trợ Hán Việt)",
+    "dinh_dang_xuat_ban": "JSON UTF-8"
+  },
+  "yeu_cau_bo_sung_tu_ban_hieu_truong": [
+    "Nguyên tác văn khấn chữ Hán/Nôm từ nguồn có thẩm quyền (sổ gia phả, triều sử, đài tế cổ, lưu manuscripts).",
+    "Bản dịch chính thức của James Legge, Richard Wilhelm, Thomas Cleary hoặc Alan Watts nếu họ đã dịch văn bản tương tự.",
+    "Trích dẫn học thuật cho phần tâm lý học Jung và khoa học hành vi."
+  ]
+}
