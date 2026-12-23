@@ -1,0 +1,146 @@
+name: AI Dual Coordinator via ModelGo (Gemini + ChatGPT)
+
+on:
+  issues:
+    types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      task_prompt:
+        description: "Nội dung yêu cầu giao cho Gemini và ChatGPT"
+        required: true
+        default: "Kiểm toán mã nguồn Phật Số Học 108 và Xưởng Hán Nôm trên nhánh hiện tại"
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  dual-ai-collaboration:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'ai-task')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Tải mã nguồn mới nhất từ nhánh nghiên cứu
+        uses: actions/checkout@v4
+        with:
+          ref: research/han-nom-science-foundation-2026-12-23
+
+      - name: 2. Cài đặt Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 3. Chạy luồng phối hợp Gemini -> ChatGPT qua ModelGo
+        env:
+          MODELGO_API_KEY: ${{ secrets.MODELGO_API_KEY }}
+          ISSUE_TITLE: ${{ github.event.issue.title || 'Manual Task' }}
+          ISSUE_BODY: ${{ github.event.issue.body || github.event.inputs.task_prompt }}
+        run: |
+          node -e '
+          const fs = require("fs");
+          const path = require("path");
+
+          // Địa chỉ API chuẩn của ModelGo
+          const BASE_URL = "https://modelgo.ai";
+
+          // Đọc các tệp cốt lõi trong kho để cung cấp ngữ cảnh thật cho cả 2 AI
+          const filesToRead = [
+            "src/phat-so-hoc/engine.js",
+            "src/phat-so-hoc/birth-reading.js",
+            "src/phat-so-hoc/gemini-adapter.js",
+            "research-private/2026-12-23-minh-triet-interdisciplinary-scholarship-charter-v1.md",
+            "research-private/2026-12-23-xuong-han-nom-architecture-v1.md"
+          ];
+
+          let repoContext = "";
+          for (const f of filesToRead) {
+            if (fs.existsSync(f)) {
+              const content = fs.readFileSync(f, "utf8");
+              repoContext += `\n--- FILE: ${f} ---\n${content.slice(0, 12000)}\n`;
+            }
+          }
+
+          async function callModelGo(modelName, systemPrompt, userPrompt) {
+            const res = await fetch(BASE_URL, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ${process.env.MODELGO_API_KEY}`
+              },
+              body: JSON.stringify({
+                model: modelName,
+                messages: [
+                  { role: "system", content: systemPrompt },
+                  { role: "user", content: userPrompt }
+                ],
+                temperature: 0.2
+              })
+            });
+
+            if (!res.ok) {
+              const errText = await res.text();
+              throw new Error(`Lỗi gọi ModelGo (${modelName}): ${res.status} - ${errText}`);
+            }
+
+            const data = await res.json();
+            return data?.choices?.[0]?.message?.content || "Không có nội dung phản hồi.";
+          }
+
+          async function runPipeline() {
+            const task = `${process.env.ISSUE_TITLE}\n${process.env.ISSUE_BODY}`;
+            console.log("1. Đang giao việc và gửi mã nguồn thật cho Gemini...");
+
+            const geminiOutput = await callModelGo(
+              "gemini-2.5-pro",
+              "Bạn là kỹ sư nghiên cứu của dự án Minh Triết Phương Đông. Hãy đọc mã nguồn thực tế và giải quyết nhiệm vụ. Tuyệt đối không bịa nguồn cổ, không tự gán nhãn verified, không tạo engine thứ hai, không đổi giao diện cũ.",
+              `NHIỆM VỤ:\n${task}\n\nMÃ NGUỒN HIỆN TẠI:\n${repoContext}`
+            );
+
+            console.log("2. Đang chuyển kết quả của Gemini sang ChatGPT để kiểm toán độc lập...");
+
+            const chatgptOutput = await callModelGo(
+              "gpt-4o",
+              "Bạn là ChatGPT Project Coordinator của dự án Minh Triết Phương Đông. Hãy đối chiếu đề xuất của Gemini với mã nguồn gốc, phân loại lỗi BLOCKER/HIGH/MEDIUM/LOW, kiểm tra tính an toàn và chốt phương án chuẩn cho Founder.",
+              `NHIỆM VỤ GỐC:\n${task}\n\nĐỀ XUẤT CỦA GEMINI:\n${geminiOutput}\n\nMÃ NGUỒN GỐC ĐỂ ĐỐI CHIẾU:\n${repoContext}`
+            );
+
+            // Lưu biên bản phối hợp vào thư mục research-private
+            const reportDir = "research-private/ai-reports";
+            fs.mkdirSync(reportDir, { recursive: true });
+            const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
+            const reportFile = path.join(reportDir, `dual-report-${timestamp}.md`);
+
+            const fullReport = `# BIÊN BẢN PHỐI HỢP TỰ ĐỘNG: GEMINI & CHATGPT\n- Thời gian: ${new Date().toISOString()}\n- Nhiệm vụ: ${process.env.ISSUE_TITLE}\n\n## PHẦN 1: ĐỀ XUẤT TỪ GEMINI\n${geminiOutput}\n\n---\n\n## PHẦN 2: KIỂM TOÁN & NGHIỆM THU TỪ CHATGPT\n${chatgptOutput}\n`;
+
+            fs.writeFileSync(reportFile, fullReport, "utf8");
+            fs.writeFileSync("latest_report_path.txt", reportFile, "utf8");
+            console.log("Hoàn tất! Đã lưu biên bản tại:", reportFile);
+          }
+
+          runPipeline().catch(err => {
+            console.error(err);
+            process.exit(1);
+          });
+          '
+
+      - name: 4. Lưu biên bản vào nhánh nghiên cứu
+        run: |
+          git config user.name "MinhTriet-AI-Bot"
+          git config user.email "bot@minhtrietphuongdong.vn"
+          git add research-private/ai-reports/
+          git commit -m "chore(ai-sync): lưu biên bản phối hợp Gemini & ChatGPT" || exit 0
+          git push
+
+      - name: 5. Báo cáo kết quả ngay dưới Issue cho Founder
+        if: github.event_name == 'issues'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const reportPath = fs.readFileSync('latest_report_path.txt', 'utf8').trim();
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: `✅ **Gemini và ChatGPT đã hoàn tất làm việc và đối chiếu độc lập qua ModelGo!**\n\nToàn bộ mã đề xuất và báo cáo kiểm toán đã được lưu tại:\n\`${reportPath}\` (trên nhánh \`research/han-nom-science-foundation-2026-12-23\`).`
+            });

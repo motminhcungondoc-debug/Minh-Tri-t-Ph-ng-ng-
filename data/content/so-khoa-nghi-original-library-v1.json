@@ -3,9 +3,115 @@
   "library_id": "MT-SO-KN-CONTENT-2026-12-21-V1",
   "language": "vi",
   "authorship": "Biên soạn mới cho Minh Triết Phương Đông; không phải bản cổ, không phải bản dịch Hán Nôm.",
-  "release_status": "internal_editorial_review",
-  "content_policy": "Không được gắn các văn bản này là cổ bản hoặc khoa nghi truyền thống. Không đưa ra public trước khi có reviewer chuyên ngành và Founder approval.",
-  "so_templates": [
+  "release_status": "han_nom_only_editorial_gate",
+  "content_policy": "Founder directive: no Quốc ngữ Sớ may be generated, selected, previewed, printed, or published. The eight legacy Quốc ngữ drafts are retained only as quarantined internal historical data and are not active templates. Active Sớ workflow accepts only user-supplied Hán/Nôm text with an explicit source/witness reference; source authenticity and rights remain unverified until independently reviewed.",
+  "so_templates": [],
+  "khoa_nghi_modules": [
+    {
+      "id": "KN-MOD-AT-GIA-001",
+      "title": "Nghi thức sinh hoạt hướng thiện tại gia",
+      "classification": "Khung sinh hoạt đạo đức soạn mới; không phải khoa nghi Phật giáo cổ",
+      "duration_minutes": 15,
+      "sequence": [
+        "Chuẩn bị nơi sinh hoạt sạch, thông thoáng; không bắt buộc hương, nến hay lễ vật.",
+        "Người hướng dẫn nêu mục đích: tĩnh tâm, nhìn lại hành vi, chọn một việc thiện.",
+        "Người tham dự ngồi hoặc đứng tùy sức khỏe; giữ yên lặng trong 2–3 phút.",
+        "Đọc lời phát nguyện: nguyện nói lời chân thật, làm việc có ích, tránh gây tổn hại và biết sửa lỗi.",
+        "Mỗi người ghi một hành động cụ thể có thể thực hiện trong bảy ngày.",
+        "Ai không muốn chia sẻ có quyền giữ riêng; không ép cung cấp chuyện cá nhân hoặc đóng góp tiền.",
+        "Kết thúc bằng lời cảm ơn và nhắc lại hành động đã chọn."
+      ],
+      "safety": [
+        "Không thay thế trị liệu tâm lý/y tế.",
+        "Không ép người tham dự nhịn ăn, thức khuya hoặc thực hiện hành vi nguy hiểm."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-TUONG-NIEM-001",
+      "title": "Sinh hoạt tưởng niệm gia đình",
+      "classification": "Khung tưởng niệm soạn mới; không thay thế nghi thức tang lễ truyền thống",
+      "duration_minutes": 20,
+      "sequence": [
+        "Gia đình thống nhất người được tưởng niệm và thông tin được phép công khai.",
+        "Chuẩn bị không gian yên tĩnh, lối đi thông thoáng; tránh lửa nếu có trẻ nhỏ/người cao tuổi.",
+        "Người đại diện giới thiệu ngắn gọn người được tưởng niệm bằng dữ kiện gia đình xác nhận.",
+        "Dành thời gian tưởng nhớ; có thể đọc thư hoặc chia sẻ kỷ niệm tự nguyện.",
+        "Nếu có tụng niệm tôn giáo, dùng đúng bản nghi đã được vị chủ lễ xác nhận, không chắp ghép.",
+        "Gia đình chọn một việc thiện hoặc việc chăm sóc người còn sống để thực hiện.",
+        "Kết thúc, thu dọn và xử lý vật phẩm an toàn."
+      ],
+      "safety": [
+        "Không khẳng định trạng thái siêu hình của người mất.",
+        "Không đe dọa, gây tội lỗi hoặc ép mua lễ vật."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-TRI-AN-001",
+      "title": "Nghi thức tri ân và phát nguyện",
+      "classification": "Nghi thức giáo dục/đạo đức soạn mới",
+      "duration_minutes": 12,
+      "sequence": [
+        "Nêu rõ đối tượng tri ân và mục đích buổi lễ.",
+        "Người tham dự viết một điều biết ơn có thật, không phóng đại.",
+        "Đọc lời tri ân ngắn gọn; không gán công trạng sai cho người khác.",
+        "Mỗi người chọn một hành động báo đáp có thể kiểm chứng.",
+        "Thống nhất thời hạn thực hiện và cách tự đánh giá.",
+        "Kết thúc bằng lời cảm ơn."
+      ],
+      "safety": [
+        "Không ép người tham dự tiết lộ quan hệ riêng tư hoặc trải nghiệm đau buồn.",
+        "Không biến buổi lễ thành hoạt động thu tiền bắt buộc."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-CONG-DONG-001",
+      "title": "Sinh hoạt cộng đồng tưởng niệm và thiện nguyện",
+      "classification": "Khung hoạt động cộng đồng soạn mới; không phải khoa nghi truyền thống",
+      "duration_minutes": 30,
+      "sequence": [
+        "Ban tổ chức xác định mục tiêu, phạm vi, người chịu trách nhiệm và phương án an toàn.",
+        "Thông báo rõ hoạt động tự nguyện, không phân biệt tín ngưỡng.",
+        "Giới thiệu mục đích tưởng niệm bằng thông tin đã được xác minh.",
+        "Dành thời gian mặc niệm hoặc tri ân phù hợp bối cảnh.",
+        "Công bố hoạt động thiện nguyện cụ thể, đối tượng thụ hưởng và cách công khai thu chi.",
+        "Tổ chức hoạt động theo nguyên tắc tự nguyện, minh bạch và không gây hại.",
+        "Tổng kết, ghi nhận đóng góp và báo cáo kết quả."
+      ],
+      "safety": [
+        "Có phương án y tế, thời tiết, giao thông và bảo vệ trẻ em.",
+        "Không sử dụng hình ảnh người nhận hỗ trợ khi chưa có đồng ý."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-AN-TOAN-001",
+      "title": "Quy trình kiểm tra an toàn trước buổi lễ",
+      "classification": "Quy trình vận hành an toàn, áp dụng bổ trợ cho các nghi thức",
+      "duration_minutes": 10,
+      "sequence": [
+        "Xác định người phụ trách và số người tham dự.",
+        "Kiểm tra lối thoát hiểm, điện, dây dẫn, nền trơn và khu vực đông người.",
+        "Nếu dùng hương/nến/lửa, bố trí giá đỡ vững chắc, xa vật dễ cháy và có người giám sát.",
+        "Không đặt vật nóng, nước sôi, dao kéo hoặc hóa chất trong tầm với trẻ nhỏ.",
+        "Bảo đảm nước uống, chỗ ngồi, thông khí và lối tiếp cận cho người hạn chế vận động.",
+        "Không yêu cầu người tham dự bỏ thuốc, bỏ điều trị, nhịn ăn hoặc thực hiện hành vi gây hại.",
+        "Kết thúc, tắt nguồn nhiệt/điện, kiểm tra hiện trường và xử lý rác đúng cách."
+      ],
+      "safety": [
+        "Nếu có cháy, tai nạn hoặc tình trạng y tế khẩn cấp, ưu tiên gọi lực lượng cứu hộ/y tế; nghi thức dừng ngay."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    }
+  ],
+  "quarantined_legacy_quoc_ngu_templates": [
     {
       "id": "SO-MOD-CAU-AN-001",
       "title": "Sớ cầu an gia đình",
@@ -221,111 +327,6 @@
         "khẳng định cảnh giới người mất",
         "bảo đảm đổi vận"
       ]
-    }
-  ],
-  "khoa_nghi_modules": [
-    {
-      "id": "KN-MOD-AT-GIA-001",
-      "title": "Nghi thức sinh hoạt hướng thiện tại gia",
-      "classification": "Khung sinh hoạt đạo đức soạn mới; không phải khoa nghi Phật giáo cổ",
-      "duration_minutes": 15,
-      "sequence": [
-        "Chuẩn bị nơi sinh hoạt sạch, thông thoáng; không bắt buộc hương, nến hay lễ vật.",
-        "Người hướng dẫn nêu mục đích: tĩnh tâm, nhìn lại hành vi, chọn một việc thiện.",
-        "Người tham dự ngồi hoặc đứng tùy sức khỏe; giữ yên lặng trong 2–3 phút.",
-        "Đọc lời phát nguyện: nguyện nói lời chân thật, làm việc có ích, tránh gây tổn hại và biết sửa lỗi.",
-        "Mỗi người ghi một hành động cụ thể có thể thực hiện trong bảy ngày.",
-        "Ai không muốn chia sẻ có quyền giữ riêng; không ép cung cấp chuyện cá nhân hoặc đóng góp tiền.",
-        "Kết thúc bằng lời cảm ơn và nhắc lại hành động đã chọn."
-      ],
-      "safety": [
-        "Không thay thế trị liệu tâm lý/y tế.",
-        "Không ép người tham dự nhịn ăn, thức khuya hoặc thực hiện hành vi nguy hiểm."
-      ],
-      "review_status": "ritual_specialist_review_required",
-      "rights_status": "project_original_pending_contributor_agreement"
-    },
-    {
-      "id": "KN-MOD-TUONG-NIEM-001",
-      "title": "Sinh hoạt tưởng niệm gia đình",
-      "classification": "Khung tưởng niệm soạn mới; không thay thế nghi thức tang lễ truyền thống",
-      "duration_minutes": 20,
-      "sequence": [
-        "Gia đình thống nhất người được tưởng niệm và thông tin được phép công khai.",
-        "Chuẩn bị không gian yên tĩnh, lối đi thông thoáng; tránh lửa nếu có trẻ nhỏ/người cao tuổi.",
-        "Người đại diện giới thiệu ngắn gọn người được tưởng niệm bằng dữ kiện gia đình xác nhận.",
-        "Dành thời gian tưởng nhớ; có thể đọc thư hoặc chia sẻ kỷ niệm tự nguyện.",
-        "Nếu có tụng niệm tôn giáo, dùng đúng bản nghi đã được vị chủ lễ xác nhận, không chắp ghép.",
-        "Gia đình chọn một việc thiện hoặc việc chăm sóc người còn sống để thực hiện.",
-        "Kết thúc, thu dọn và xử lý vật phẩm an toàn."
-      ],
-      "safety": [
-        "Không khẳng định trạng thái siêu hình của người mất.",
-        "Không đe dọa, gây tội lỗi hoặc ép mua lễ vật."
-      ],
-      "review_status": "ritual_specialist_review_required",
-      "rights_status": "project_original_pending_contributor_agreement"
-    },
-    {
-      "id": "KN-MOD-TRI-AN-001",
-      "title": "Nghi thức tri ân và phát nguyện",
-      "classification": "Nghi thức giáo dục/đạo đức soạn mới",
-      "duration_minutes": 12,
-      "sequence": [
-        "Nêu rõ đối tượng tri ân và mục đích buổi lễ.",
-        "Người tham dự viết một điều biết ơn có thật, không phóng đại.",
-        "Đọc lời tri ân ngắn gọn; không gán công trạng sai cho người khác.",
-        "Mỗi người chọn một hành động báo đáp có thể kiểm chứng.",
-        "Thống nhất thời hạn thực hiện và cách tự đánh giá.",
-        "Kết thúc bằng lời cảm ơn."
-      ],
-      "safety": [
-        "Không ép người tham dự tiết lộ quan hệ riêng tư hoặc trải nghiệm đau buồn.",
-        "Không biến buổi lễ thành hoạt động thu tiền bắt buộc."
-      ],
-      "review_status": "ritual_specialist_review_required",
-      "rights_status": "project_original_pending_contributor_agreement"
-    },
-    {
-      "id": "KN-MOD-CONG-DONG-001",
-      "title": "Sinh hoạt cộng đồng tưởng niệm và thiện nguyện",
-      "classification": "Khung hoạt động cộng đồng soạn mới; không phải khoa nghi truyền thống",
-      "duration_minutes": 30,
-      "sequence": [
-        "Ban tổ chức xác định mục tiêu, phạm vi, người chịu trách nhiệm và phương án an toàn.",
-        "Thông báo rõ hoạt động tự nguyện, không phân biệt tín ngưỡng.",
-        "Giới thiệu mục đích tưởng niệm bằng thông tin đã được xác minh.",
-        "Dành thời gian mặc niệm hoặc tri ân phù hợp bối cảnh.",
-        "Công bố hoạt động thiện nguyện cụ thể, đối tượng thụ hưởng và cách công khai thu chi.",
-        "Tổ chức hoạt động theo nguyên tắc tự nguyện, minh bạch và không gây hại.",
-        "Tổng kết, ghi nhận đóng góp và báo cáo kết quả."
-      ],
-      "safety": [
-        "Có phương án y tế, thời tiết, giao thông và bảo vệ trẻ em.",
-        "Không sử dụng hình ảnh người nhận hỗ trợ khi chưa có đồng ý."
-      ],
-      "review_status": "ritual_specialist_review_required",
-      "rights_status": "project_original_pending_contributor_agreement"
-    },
-    {
-      "id": "KN-MOD-AN-TOAN-001",
-      "title": "Quy trình kiểm tra an toàn trước buổi lễ",
-      "classification": "Quy trình vận hành an toàn, áp dụng bổ trợ cho các nghi thức",
-      "duration_minutes": 10,
-      "sequence": [
-        "Xác định người phụ trách và số người tham dự.",
-        "Kiểm tra lối thoát hiểm, điện, dây dẫn, nền trơn và khu vực đông người.",
-        "Nếu dùng hương/nến/lửa, bố trí giá đỡ vững chắc, xa vật dễ cháy và có người giám sát.",
-        "Không đặt vật nóng, nước sôi, dao kéo hoặc hóa chất trong tầm với trẻ nhỏ.",
-        "Bảo đảm nước uống, chỗ ngồi, thông khí và lối tiếp cận cho người hạn chế vận động.",
-        "Không yêu cầu người tham dự bỏ thuốc, bỏ điều trị, nhịn ăn hoặc thực hiện hành vi gây hại.",
-        "Kết thúc, tắt nguồn nhiệt/điện, kiểm tra hiện trường và xử lý rác đúng cách."
-      ],
-      "safety": [
-        "Nếu có cháy, tai nạn hoặc tình trạng y tế khẩn cấp, ưu tiên gọi lực lượng cứu hộ/y tế; nghi thức dừng ngay."
-      ],
-      "review_status": "ritual_specialist_review_required",
-      "rights_status": "project_original_pending_contributor_agreement"
     }
   ]
 }

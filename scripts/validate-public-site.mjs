@@ -46,7 +46,7 @@ const requireFiles = [
   'ban-doc-mau/phat-so-hoc-001.html',
   'ban-doc-mau/phat-so-hoc-002.html',
   'ban-doc-mau/phat-so-hoc-003.html',
-  'xuong-so/index.html', 'bang-gia.html',
+  'xuong-so/index.html', 'phong-thuy/index.html', 'bang-gia.html',
   'bien-khao/index.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
   'bien-khao/kinh-dich-ung-dung-dan-nhap.html',
@@ -117,7 +117,7 @@ for (const path of [
   '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
   '/tools/minh-triet-all-in-one-offline.html',
-  '/xuong-so/', '/bang-gia.html'
+  '/xuong-so/', '/phong-thuy/', '/bang-gia.html'
 ]) assert.ok(home.includes(path), 'Homepage navigation missing ' + path);
 
 for (const id of ['001', '002', '003']) {
@@ -143,7 +143,7 @@ const pricing = await readFile(resolve(root, 'bang-gia.html'), 'utf8');
 
 assert.match(pricing, /199\.000đ/u);
 const workshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
-assert.match(workshop, /Xưởng Soạn Sớ/u);
+assert.match(workshop, /Xưởng Sớ Hán Nôm/u);
 
 for (const path of [
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
@@ -158,7 +158,7 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
-  '/xuong-so/', '/bang-gia.html', '/bien-khao/',
+  '/xuong-so/', '/phong-thuy/', '/bang-gia.html', '/bien-khao/',
   '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
   '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
   '/bien-khao/tu-vi-dau-so-dan-nhap.html',
@@ -178,6 +178,7 @@ const publicHtml = files.filter(path =>
   path === 'bang-gia.html' ||
   path.startsWith('dat-dich-vu/') ||
   path.startsWith('xuong-so/') ||
+  path.startsWith('phong-thuy/') ||
   path.startsWith('hieu-dao-tang-le/') ||
   path.startsWith('bien-khao/') ||
   path.startsWith('tools/')
@@ -245,6 +246,8 @@ const ritualCollections = JSON.parse(await readFile(resolve(root, 'data/catalog/
 assert.ok(ritualCollections.collections.length >= 1);
 assert.ok(ritualCollections.collections.every(entry => !Object.hasOwn(entry, 'evidence') && !Object.hasOwn(entry, 'source_status')));
 const publicKhoaPage = await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8');
+assert.match(publicKhoaPage, /location\.replace\("\/xuong-so\/"\)/u, 'Legacy Sớ route must redirect to the Hán/Nôm-only workshop.');
+assert.doesNotMatch(publicKhoaPage, /VĂN SỚ LỄ PHỔ THÔNG|Kính mong được soi xét|YÊU CẦU SOẠN SỚ PDF/u, 'Legacy Quốc ngữ Sớ generator must not be included in public output.');
 assert.doesNotMatch(publicKhoaPage, /rightsLabels|Mở nguồn gốc|Quyền văn bản:|Nguồn đối chiếu:/u);
 assert.ok(['../data/catalog/so-register-extended.json', '../data/catalog/ritual-evidence-register.json', '../data/catalog/ritual-collections.json'].every(path => publicAppSw.includes(path)));
 const publicRitual = JSON.parse(await readFile(resolve(root, 'preview-site/data/ritual-monograph-thuy-luc.json'), 'utf8'));
@@ -273,6 +276,12 @@ const publicNotice = await readFile(resolve(root, 'data/zhouyi/NOTICE.md'), 'utf
 assert.match(publicNotice, /MIT License/u);
 assert.match(publicNotice, /Copyright \(c\) 2026 guan/u);
 assert.doesNotMatch(publicNotice, /github\.com\/qingshano|85479622197efde01d98199ded59a91871e12660/u);
+
+const hanNomWorkshop = await readFile(resolve(root, 'xuong-so/index.html'), 'utf8');
+assert.match(hanNomWorkshop, /id="hanNomText"/u, 'Sớ workshop must accept only user-supplied Hán/Nôm text.');
+assert.match(hanNomWorkshop, /const latin=\/\[A-Za-zÀ-ỹ\]\/u/u, 'Sớ workshop must reject Latin/Quốc ngữ characters.');
+assert.doesNotMatch(hanNomWorkshop, /VĂN SỚ LỄ PHỔ THÔNG|Bản mẫu phổ thông|Kính mong được soi xét/u,
+  'Public Sớ workshop must not generate Quốc ngữ Sớ text.');
 
 const jsonFiles = files.filter(path => extname(path).toLowerCase() === '.json' || path.endsWith('.webmanifest'));
 for (const file of jsonFiles) JSON.parse(await readFile(resolve(root, file), 'utf8'));

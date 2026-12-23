@@ -37,7 +37,7 @@ for (const path of [
   '/bien-khao/phong-thuy-dan-nhap.html',
   '/bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   '/bien-khao/sinh-trac-van-tay-dan-nhap.html',
-  '/tools/minh-triet-all-in-one-offline.html',
+  '/tools/minh-triet-all-in-one-offline.html', '/phong-thuy/',
 ]) assert.ok(home.includes(path), 'Public homepage must link to ' + path);
 assert.ok(home.includes('href="/dat-dich-vu/"') && home.includes('href="/xuong-so/"'));
 assert.equal((pricing.match(/class="offer(?: special)?"/g) || []).length, 8, 'six paid tiers plus two separate entry offers');
@@ -50,8 +50,10 @@ assert.ok(pricing.includes('href="/dat-dich-vu/"'));
 assert.match(intake, /BƯỚC /u);
 assert.match(intake, /Sao chép nội dung đơn/u);
 assert.doesNotMatch(intake, /zalo\.me|Mở Zalo/iu);
-assert.match(so, /function ganzhi/u);
+assert.match(so, /id="hanNomText"/u);
+assert.match(so, /const latin=\/\[A-Za-zÀ-ỹ\]\/u/u);
 assert.match(so, /window\.print\(\)/u);
+assert.doesNotMatch(so, /function ganzhi|VĂN SỚ LỄ PHỔ THÔNG|Kính mong được soi xét/u);
 assert.match(essay, /Kinh Dịch và Triết học ra quyết định/u);
 assert.equal(manifest.name, 'Minh Triết Phương Đông');
 console.log('PASS: classic public layout, author metadata, seven essays, original app, Hán-Nôm library, samples, pricing and Sớ PDF.');
