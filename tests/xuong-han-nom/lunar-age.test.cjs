@@ -21,7 +21,7 @@ test("local twelfth-month custom requires an explicit source and adjustment", ()
   assert.throws(() => age.calculateLunarTuoiMu({
     lunarBirthYear: 1990, currentLunarYear: 2026,
     isBornInLunarDecember: true, variant: "born_in_twelfth_lunar_month_variant"
-  }), /mã nguồn tập quán/);
+  }), /ghi chú chứng cứ tập quán/);
   assert.equal(age.calculateLunarTuoiMu({
     lunarBirthYear: 1990, currentLunarYear: 2026,
     isBornInLunarDecember: true, variant: "born_in_twelfth_lunar_month_variant",
@@ -32,7 +32,7 @@ test("local twelfth-month custom requires an explicit source and adjustment", ()
 test("strict solar date validation and calendar engine dependency", () => {
   assert.throws(() => age.getLunarYearFromSolarDate("2026-02-30", 7, lunarCalendar), /không tồn tại/);
   assert.throws(() => age.getLunarYearFromSolarDate("2026-2-03", 7, lunarCalendar), /YYYY-MM-DD/);
-  assert.throws(() => age.getLunarYearFromSolarDate("2026-02-03", 7, null), /Thiếu engine/);
+  assert.throws(() => age.getLunarYearFromSolarDate("2026-02-03", 7, {}), /Thiếu engine/);
 });
 
 test("five text layers remain separate and vertical cells are independent", () => {
