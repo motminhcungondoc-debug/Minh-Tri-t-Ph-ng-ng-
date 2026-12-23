@@ -1,0 +1,13 @@
+"use strict";
+const assert = require("node:assert/strict");
+const engine = require("../src/phat-so-hoc/engine.js");
+const adapter = require("../src/phat-so-hoc/adapter-108.js");
+const unknownRes = adapter.buildPhatSoHoc108Proposal({ birthDate: "1990-05-15", birthHour: "" });
+assert.equal(unknownRes.birth_hour, null);
+assert.equal(unknownRes.birth_hour_status, "unknown");
+assert.equal(unknownRes.core_report.method_version, engine.version);
+assert.throws(function () { adapter.normalizeBirthHour(25); }, RangeError);
+assert.throws(function () { adapter.buildPhatSoHoc108Proposal({ birthDate: "1990-02-30" }); }, RangeError);
+const draftRes = adapter.buildPhatSoHoc108Proposal({ birthDate: "1990-05-15", entryId: "PSH-001" }, { registry: [{ id: "PSH-001", title: "Test", review_status: "draft" }] });
+assert.equal(draftRes.reflection_108.status, "unverified_or_incomplete");
+console.log("ALL PHAT-SO-HOC-108 ADAPTER TESTS PASSED");
