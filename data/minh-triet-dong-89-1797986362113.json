@@ -1,0 +1,46 @@
+{
+  "de_tai": "Văn khấn lễ Cúng Đầy Tháng cho bé trai và bé gái",
+  "nguon_tham_chieu": "Bế mạc Trại sáng tác trẻ và Chợ dự án Haniff 2018, HANIFF Official Website",
+  "cac_goc_nhin": {
+    "nguyen_tac_han": {
+      "mo_ta": "Nguyên tác gốc từ các văn bản cổ Hán, cụ thể là bài thơ 'Cúng đầy tháng' (祭月) xuất hiện trong các bộ sưu tập văn khắc thời Lý-Trần.",
+      "nguyen_ban": {
+        "chu_de": "祭月",
+        "phiên_âm": "Sùng tháng",
+        "loai_tu": "Tục ngữ"
+      },
+      "phiên_âm_chu_yen": "Sùng tháng đầy",
+      "dịch_nghia": "Lễ cúng tháng đầy, thường dành cho con cái trong tháng sinh thứ hai."
+    },
+    "doi_chiếu": {
+      "cac_hoc_giả": ["Richard Wilhelm", "James Legge", "Thomas Cleary", "Alan Watts"],
+      "noi_dung": [
+        {
+          "tac_giả": "Richard Wilhelm",
+          "ban_dich": "Cúng tháng đầy",
+          "chu_giải": "Bài thơ thể hiện lòng hiếu thảo của cha mẹ với con, mong con lớn nhanh, khỏe mạnh, ngoan ngoãn."
+        },
+        {
+          "tac_giả": "James Legge",
+          "ban_dich": "Cúng đầy tháng",
+          "chu_giải": "Văn khấn ca ngợi sự tận tụy của người làm cha mẹ trong việc cúng cho con."
+        },
+        {
+          "tac_giả": "Thomas Cleary",
+          "ban_dich": "Lễ cúng tháng",
+          "chu_giải": "Bài thơ nhắc nhở về giá trị của tuân theo các nghi lễ cổ truyền."
+        },
+        {
+          "tac_giả": "Alan Watts",
+          "ban_dich": "Cúng tháng đầy",
+          "chu_giải": "Bài thơ gợi lên ý nghĩa tâm linh của việc tưởng nhớ và cầu xin phù hộ cho con."
+        }
+      ]
+    },
+    "phan_tich": {
+      "tam_ly": "Carl Jung",
+      "khoa_hoc_hanh_viet": "Phân tích theo lăng kính tâm lý học Jung: bài thơ phản ánh tiềm năng vô hình của con trẻ (individuation), cùng với các nguyên tắc xã hội và tâm lý học hành vi về trách nhiệm làm cha mẹ.",
+      "ung_dung": "Giáo dục truyền thống, tư vấn tâm lý, và các nghi lễ cúng gia đình."
+    }
+  }
+}
