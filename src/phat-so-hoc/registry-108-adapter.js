@@ -187,7 +187,12 @@
     return { ok: true, error: null, warnings: validation.warnings, entry: deepFreezeJson(copy) };
   }
 
-  const api = Object.freeze({ validateRegistryEntry, validateRegistryList, getReflectionEntryById });
+  const contract = Object.freeze({
+    requiredFields: Object.freeze(REQUIRED_FIELDS.slice()),
+    enums: Object.freeze(Object.fromEntries(Object.entries(ENUMS).map(([key, values]) => [key, Object.freeze(values.slice())]))),
+    provenanceFields: Object.freeze(Array.from(PROVENANCE_FIELDS))
+  });
+  const api = Object.freeze({ contract, validateRegistryEntry, validateRegistryList, getReflectionEntryById });
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root) root.MinhTrietPhatSoHoc108Registry = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
