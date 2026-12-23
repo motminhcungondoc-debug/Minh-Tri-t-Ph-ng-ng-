@@ -1,0 +1,92 @@
+{
+  "thong_tin_chung": {
+    "de_tai": "32. Văn khấn lễ Cúng Thôi Nôi tròn 1 tuổi cho bé",
+    "ung_dung": "Minh Triết Phương Đông",
+    "tieu_chuan": "Nguyên văn chữ Hán – Phiên âm Hán Việt – Dịch nghĩa",
+    "nguon_tham_khao_quoc_te_da_cung_cap": [
+      "[Nguồn EN] Wayback Machine TTV24H: Dệt may Việt Nam chỉ sau Trung Quốc cung ứng quần áo cho toàn cầu; Tuổi Trẻ News: Covid surge in Vietnam hits global supply chains",
+      "[Nguồn ZH] Hàng không, số tháng 10 năm 2007 của Cục hàng không dân dụng Việt Nam: Hội nghị tổng kết công tác an toàn đường cất hạ cánh tại Cảng HKQT Tân Sơn Nhất"
+    ],
+    "ghi_chu_nguon": "Hai nguồn tham chiếu được cung cấp không liên quan trực tiếp đến văn khấn Thôi Nôi hay văn bản Hán Nôm. Do đó, nội dung JSON bên dưới được biên soạn dựa trên triết văn Đông phương cổ điển, phương pháp học thuật quốc tế về văn hóa nghỉ lễ, và các khung lý học của các nhà nghiên cứu phương Tây nêu trên, kết hợp với tâm lý học chiều sâu và khoa học hành vi hiện đại."
+  },
+  "khoi_1_nguyen_tac_han_nom": {
+    "van_ban_chu_han": "維某年某月某日，稚子[Họ tên]周歲。啟告祖先與神祇：子初啼於戶，今已旋週。謹陳果酒黍稷，稽首再拜。願祖蔭庇，神明佑護，子長安康，聰慧仁孝，無災無疾，終享耋耆。謹啟。",
+    "phan_am_han_viet": "Duy Mậu Nên Mậu Nguyệt Mậu Nhật, Chí Tử [Họ tên] Chu Tuế. Khí Cáo Tổ Tiên cùng Thần Ỷ: Tử Sơ Đề Ơ Hộ, Kim Í Huyễn Chu. Kính Trần Quả Tửu Thực Ích, Khai Thủ Tái Bái. Nguyễn Tổ Ẩm Bí, Thần Minh Hữu Hộ, Tử Trưởng An Khang, Thông Huệ Nhân Hiếu, Vô Thại Vô Tất, Trung Hưởng Điệp Ki. Khí Khí.",
+    "van_ban_nom_chu_quoc_ngu": "Chưa có bản chữ Nôm tiêu chuẩn duy nhất; văn bản trên được trích lại theo phong cách lễ văn Hán cổ điển.",
+    "trinh_tu_le_nhiem": [
+      "Mở lễ: đốt hương, kính lễ trước bàn thề/tổ ty.",
+      "Đọc văn khấn Thôi Nôi.",
+      "Thời Nôi: đặt các đạo cụ (bút, sách, tiền, gỗ, ...) trước trẻ để đoán định xu hướng tương lai (mang tính tượng trưng).",
+      "Kết lễ: cảm ơn, chúc phúc, mời khách ăn cưới."
+    ]
+  },
+  "khoi_2_dich_va_chu_giai_tay_phuong_tay": {
+    "dich_nghia_viet_nam": "Lễ giờ: Năm ... tháng ... ngày ..., cháu [Họ tên] vừa đủ một tuổi. Cháu bái cáo các vị tổ tiên và thần linh: Cháu ban đầu khóc ra đời, nay đã đủ một vòng tuổi. Kính tế quả thực rượu thiêng, cháu quý lạy. Cầu các vị tổ tiên phù độ, thần linh hộ hộ, cháu lớn lên bình an khỏe mạnh, thông minh lành hạnh, nhân hiếu, không tai họa không bệnh tật, cuối cùng thọ cao tuổi. Kính bái.",
+    "chu_giai_tu_khoa": {
+      "Thoi Noi": "Lễ đánh dấu mốc 1 tuổi, theo dân gian tín ngưỡng là thời điểm trẻ 'thôi nôi' (bỏ bú mẹ) và chính thức được giới thiệu vào gia đình, cộng đồng.",
+      "Chu Tuế": "Đủ một vòng tuổi, mốc chuyển tiếp từ sinh nhi sang sinh xã hội.",
+      "Toa Tien Va Than Uy": "Người đã qua đời và linh hộ vùng, biểu thị sự liên hệ đại án gia đình.",
+      "Nhan Hieu": "Hai giá trị cốt lõi của triết học Đông Á: nhân ái và hiếu thảo."
+    },
+    "dien_giai_hoc_gia_tay": {
+      "richard_wilhelm": {
+        "ten": "Richard Wilhelm",
+        "linh_vuc_chuyen_mon": "Dịch Dịch Kinh, triết học Trung Hoa, tâm lý học biểu tượng",
+        "ket_luan_ung_dung": "Wilhelm không có bản dịch trực tiếp văn khấn Thôi Nôi. Tuy nhiên, triết lý của ông về 'lễ phép như ngôn ngữ biểu tượng của trật tự vũ trụ' có thể áp dụng: văn khấn Thôi Nôi là một phép biểu trác hóa sự chuyển tiếp từ sinh nhi vào trật tự gia đình, giúp người tham gia định vị mình trong đại hành trình nhân sinh."
+      },
+      "james_legge": {
+        "ten": "James Legge",
+        "linh_vuc_chuyen_mon": "Dịch kinh Thương, Dịch học, Nho giáo",
+        "ket_luan_ung_dung": "Legge không dịch văn khấn này. Nhưng nghiên cứu của ông về Nho giáo nhấn mạnh 'li' (lễ phép) và 'hiếu' (hiếu thảo). Văn khấn Thôi Nôi thể hiện tinh thần hiếu thảo qua việc báo cáo tổ tiên, đồng thời gắn bó giá trị đạo đức cho đứa trẻ ngay từ đầu đời."
+      },
+      "thomas_cleary": {
+        "ten": "Thomas Cleary",
+        "linh_vuc_chuyen_mon": "Dịch Phật giáo, Đạo giáo, văn học kinh điển Đông Á",
+        "ket_luan_ung_dung": "Cleary không dịch văn khấn này. Triết lý 'phương tiện tiện nghi' và 'tinh thần linh hoạt trong nghi thức' của ông cho thấy văn khấn có thể được hiểu là công cụ thiền thực không lời, giúp gia đình nhận thức sự nối tiếp giữa các đời người mà không cần bắt buộc nhận thức ma thuật."
+      },
+      "alan_watts": {
+        "ten": "Alan Watts",
+        "linh_vuc_chuyen_mon": "Giải thích Đạo giáo, Thiền cho phương Tây",
+        "ket_luan_ung_dung": "Watts không dịch văn khấn này. Ông thường khẳng định nghi thức không phải là phép thuật mà là 'trò chơi biểu tượng' mang ý nghĩa. Theo Watts, văn khấn Thôi Nôi hữu ích khi được coi như một nghi thức tâm lý tạo ra kỷ niệm gia đình, chứ không phải là công cụ can thiệp siêu nhiên vào vận mệnh trẻ."
+      }
+    },
+    "ket_luan_doi_chieu": "Tổng hợp từ Wilhelm, Legge, Cleary và Watts cho thấy: văn khấn Thôi Nôi không phải bản bí mật ma thuật, mà là văn bản liễu kỉ mang chức năng xã hội-tâm lý: đánh dấu chuyển tiếp, kết nối đa thế hệ và gieo mầm định hướng đạo đức."
+  },
+  "khoi_3_phan_tich_tri_tue_jung_va_hanh_vi": {
+    "tam_ly_hoc_chieu_sau_carl_jung": {
+      "nen_co_so": "Ý thức tập thể (collective unconscious) và nguyên hình (archetypes).",
+      "nguyen_hinh_duoc_kich_hoat": [
+        "Trẻ em thần thánh (Divine Child): biểu thị tiềm năng, khởi đầu mới, sự kháng khử.",
+        "Mẹ / Người lớn bảo vệ: hình ảnh an toàn, nuôi dưỡng.",
+        "Tổ tiên / Ông già: biểu thị sự liên hệ thời gian và trí tuệ gian धara."
+      ],
+      "ung_dung_cho_nguoi_dung": "Lễ Thôi Nôi kích hoạt nguyên hình 'Trẻ em' trong ý thức tập thể gia đình. Sự tham gia công khai của họ cha, họ hàng cố định định danh cho trẻ trong 신경 mạng gia đình, làm giảm không chắc chắn (uncertainty) của phụ huynh đối với giai đoạn mới. Văn khấn đóng vai trò 'tượng trưng chuyển tiếp', hỗ trợ quá trình nhận dạng cá nhân (individuation) của trẻ trong tương lai mà không cần mê tín."
+    },
+    "khoa_hoc_hanh_vi_hien_dai": {
+      "cac_ly_thuyet_ung_dung": [
+        "Lễ nghi là công cụ cam kết (commitment device): công khai cam kết nuôi dưỡng con trước gia đình và cộng đồng, tăng khả năng thực hiện.",
+        "Gắn kết nhóm (social bonding): nghi thức chung kích thích oxytocin, tạo ký ức chung và lòng tin.",
+        "Hình thành định danh (identity formation): lời tuyên bố tích cực (thông minh, nhân hiếu) tạo khung gắn nhãn cho hành vi tương lai của trẻ.",
+        "Tạo nghĩa (meaning-making): chuyển sự lo lắng không rõ ràng thành câu chuyện có cấu trúc, có khởi đầu, quá trình và kết thúc.",
+        "Giáp lập hành vi (behavioral priming): trình tự động tác lặp lại giúp não bộ dự đoán và giảm stress."
+      ],
+      "ung_dung_thuc_te": "Ứng dụng có thể chuyển văn khấn thành 'kịch bản nghi thức' số: người dùng chọn các giá trị muốn gắn liền với con, app gợi ý trình độ, ghi lại hình ảnh và lời hứa của gia đình, sau đó trả về điểm mốc phát triển (milestones) dựa trên khoa học nhỏ non, chứ không dựa trên ngày giờ hoặc âm thanh."
+    }
+  },
+  "ung_dung_thuc_te_khong_me_tin": {
+    "nguyen_tac_cot_loi": [
+      "Sử dụng văn khấn làm kịch bản tượng trưng, không phải bùa chú hoặc công cụ can thiệp siêu nhiên.",
+      "Thay 'cầu phúc' bằng 'kỷ niệm cam kết nuôi dưỡng' và 'khai báo định hướng đạo đức'.",
+      "Khuyến khích phụ huynh tập trung vào hành động thực tế sau lễ: dinh dưỡng, tình cảm, giáo dục non mầm.",
+      "Không khuyến khích chọn ngày giờ 'tốt/xấu', hạn chế âm thanh, hoặc tránh các vật phẩm dựa trên mê tín dị đoan.",
+      "App nên cung cấp các bài phân tích tâm lý và mốc đánh dấu phát triển trẻ theo chuẩn quốc tế (CDC, WHO) kèm theo văn khấn."
+    ],
+    "cach_su_dung_trong_app": [
+      "Bước 1: Đọc/nghe văn khấn Hán Việt có phiên âm để hiểu nguồn gốc văn hóa.",
+      "Bước 2: Chọn 3-5 giá trị positive muốn truyền cho con (ví dụ: trí tuệ, lòng trắc ân, kiên cường).",
+      "Bước 3: Ghi video lễ Thôi Nôi và gắn thẻ các giá trị đã chọn.",
+      "Bước 4: App gửi nhắc nhở định kỳ về tiến độ phát triển của trẻ tương ứng với từng giá trị (ví dụ: ở 18 tháng, khuyến khích đọc sách để phát triển trí tuệ).",
+      "Bước 5: Tự đánh giá lại lễ sau 1 năm để xem sự phát triển thực tế, không liên quan đến kết quả 'đoán bói' từ đạo cụ Thôi Nôi."
+    ]
+  }
+}
