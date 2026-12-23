@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://minhtriet.example/schemas/phat-so-hoc-108-registry-item.schema.json",
+  "$id": "urn:minhtriet:schema:phat-so-hoc-108-registry-item:1.0.0",
   "title": "PhatSoHoc108RegistryItem",
   "description": "Schema for one of the 108 project registry entries. Validation does not establish doctrinal or scientific truth.",
   "type": "object",
