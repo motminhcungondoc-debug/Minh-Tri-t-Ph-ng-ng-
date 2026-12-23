@@ -1,4 +1,5 @@
 name: Validate preview PWA
+# Core tests include the Han-Nom lunar-age and schema-registry regression suites.
 on:
   push:
     branches:
