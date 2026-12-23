@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:minhtriet:xuong-han-nom:schemas:1.0.0",
+  "title": "Xuong Han Nom data contracts",
+  "description": "Validation contracts for text units, ritual templates and consent-based family profiles. A valid record is not proof of textual, linguistic or ritual correctness.",
+  "$defs": {
+    "text-unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit_id", "han_traditional", "han_simplified", "han_viet", "pinyin", "vietnamese_meaning", "vertical_cells", "verification_status", "provenance"],
+      "properties": {
+        "unit_id": { "type": "string", "minLength": 1 },
+        "han_traditional": { "type": ["string", "null"] },
+        "han_simplified": { "type": ["string", "null"] },
+        "han_viet": { "type": ["string", "null"] },
+        "pinyin": { "type": ["string", "null"], "description": "Hanyu Pinyin only when the source text and reading make it applicable; never infer for Nôm-only text." },
+        "vietnamese_meaning": { "type": ["string", "null"] },
+        "layer_status": {
+          "type": "object",
+          "required": ["traditional", "simplified", "han_viet", "pinyin", "meaning"],
+          "properties": {
+            "traditional": { "$ref": "#/$defs/layer-status" },
+            "simplified": { "$ref": "#/$defs/layer-status" },
+            "han_viet": { "$ref": "#/$defs/layer-status" },
+            "pinyin": { "$ref": "#/$defs/layer-status" },
+            "meaning": { "$ref": "#/$defs/layer-status" }
+          },
+          "additionalProperties": false
+        },
+        "is_elevated_title": { "type": "boolean", "default": false, "description": "Đài chữ/đẩy cao danh hiệu chỉ áp dụng theo quy tắc bản chứng hoặc truyền thống đã ghi nguồn." },
+        "vertical_cells": {
+          "type": "array",
+          "description": "Từng ô chữ theo thứ tự đọc; mỗi phần tử là một đơn vị glyph, không cắt chuỗi bằng UTF-16 code unit.",
+          "items": {
+            "type": "object",
+            "required": ["char_trad", "char_simp", "hv", "py"],
+            "properties": {
+              "char_trad": { "type": ["string", "null"] },
+              "char_simp": { "type": ["string", "null"] },
+              "hv": { "type": ["string", "null"] },
+              "py": { "type": ["string", "null"] },
+              "source_locus": { "type": ["string", "null"] }
+            },
+            "additionalProperties": false
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "required": ["source_title", "edition_note", "source_id"],
+          "properties": {
+            "source_title": { "type": "string", "minLength": 1 },
+            "edition_note": { "type": "string" },
+            "source_id": { "type": "string", "minLength": 1 },
+            "page_or_folio": { "type": ["string", "null"] },
+            "rights_status": { "type": "string", "enum": ["public_domain", "open_license", "permission_granted", "restricted", "unknown_do_not_republish"] }
+          },
+          "additionalProperties": false
+        },
+        "verification_status": { "type": "string", "enum": ["unverified", "pending_philology_review"], "default": "unverified" },
+        "editorial_notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "layer-status": {
+      "type": "string",
+      "enum": ["unverified", "pending_review", "verified", "not_applicable", "missing"]
+    },
+    "ritual-template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["template_id", "khoa_nghi_id", "tier", "title_vi", "writing_direction", "calligraphy_styles", "sections", "verification_status"],
+      "properties": {
+        "template_id": { "type": "string", "minLength": 1 },
+        "khoa_nghi_id": { "type": "string", "pattern": "^KN-0[1-7]$" },
+        "tier": { "type": "string", "enum": ["FREE_QUOC_NGU", "PREMIUM_HAN_NOM_5_LAYERS"] },
+        "title_vi": { "type": "string", "minLength": 1 },
+        "writing_direction": { "const": "vertical-rl" },
+        "calligraphy_styles": { "type": "array", "uniqueItems": true, "items": { "type": "string", "enum": ["chan_thu", "thao_thu", "le_thu", "trien_thu"] } },
+        "sections": { "type": "array", "items": { "$ref": "#/$defs/text-unit" } },
+        "region_or_community": { "type": ["string", "null"] },
+        "tradition_variant": { "type": ["string", "null"] },
+        "source_ids": { "type": "array", "items": { "type": "string" } },
+        "rights_status": { "type": "string", "enum": ["unknown_do_not_republish", "public_domain", "open_license", "permission_granted", "restricted"], "default": "unknown_do_not_republish" },
+        "verification_status": { "type": "string", "enum": ["unverified", "pending_philology_review"], "default": "unverified" }
+      }
+    },
+    "family-profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profile_id", "consent", "age_calculation_mode", "members"],
+      "properties": {
+        "profile_id": { "type": "string", "minLength": 1 },
+        "consent": { "const": true, "description": "Explicit consent is required before storing family personal data." },
+        "address": {
+          "type": ["object", "null"],
+          "properties": {
+            "quoc_gia": { "type": "string", "default": "Việt Nam" },
+            "tinh_thanh": { "type": ["string", "null"] },
+            "phuong_xa": { "type": ["string", "null"] },
+            "thon_xom_so_nha": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        },
+        "age_calculation_mode": { "type": "string", "enum": ["standard_lunar_new_year", "documented_local_variant"], "default": "standard_lunar_new_year" },
+        "timezone": { "type": "number", "minimum": -12, "maximum": 14, "default": 7 },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["member_id", "full_name", "role"],
+            "properties": {
+              "member_id": { "type": "string", "minLength": 1 },
+              "full_name": { "type": "string", "minLength": 1 },
+              "birth_date_solar": { "type": ["string", "null"], "format": "date", "description": "Collect only with consent and when needed to compute the lunar birth year." },
+              "lunar_birth_year": { "type": ["integer", "null"], "minimum": 1800, "maximum": 2199 },
+              "lunar_birth_year_engine_version": { "type": ["string", "null"] },
+              "is_born_in_lunar_december": { "type": "boolean", "default": false },
+              "variant_adjustment": { "type": "integer", "minimum": -1, "maximum": 1 },
+              "variant_source_id": { "type": ["string", "null"] },
+              "role": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "retention_policy": { "type": "string", "enum": ["user_controlled", "delete_on_request"], "default": "user_controlled" }
+      }
+    }
+  }
+}
