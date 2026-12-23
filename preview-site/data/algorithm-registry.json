@@ -56,28 +56,32 @@
         "leap_month",
         "solar_term"
       ],
-      "status": "specified",
+      "status": "partial_engine_v0_2_0",
       "tests_required": [
         "leap month",
         "Tet boundary",
         "timezone offset"
       ],
-      "method_version": "0.1.0-spec",
+      "method_version": "0.2.0",
       "scope": [
-        "Vietnamese modern lunisolar calendar UTC+7",
-        "new moon local civil day",
-        "principal solar terms",
-        "month 11 winter solstice anchor",
-        "leap month detection"
+        "Vietnamese modern lunisolar calendar with explicit timezone",
+        "Astronomy Engine new-moon event search seeded by published approximation",
+        "local civil day of new moon",
+        "month 11 winter-solstice anchor",
+        "principal-term sector and leap-month detection",
+        "solar-to-lunar and lunar-to-solar conversion within supported date range"
       ],
       "excluded": [
         "historical official calendar before timezone policy review",
-        "Chinese UTC+8 calendar",
+        "Chinese UTC+8 calendar as a separate profile",
         "true solar time",
-        "astrological interpretation"
+        "astrological interpretation",
+        "unverified historical time-zone transitions"
       ],
       "specification_ref": "docs/algorithms/VIETNAMESE_LUNAR_CALENDAR_V0.1_SPEC.md",
-      "validation_status": "specification_written_engine_not_implemented"
+      "validation_status": "core_ci_42_tests_passed_2026-12-23; limited_golden_vectors; independent_calendar_expert_review_pending",
+      "implementation_ref": "src/calendar/vietnamese-lunar.js",
+      "tests_file": "tests/calendar/vietnamese-lunar.test.cjs"
     },
     {
       "id": "ALG-BAT-TRACH-001",
@@ -168,11 +172,31 @@
         "ten_gods",
         "luck_pillars"
       ],
-      "status": "planned",
+      "status": "partial_engine_core_pillars_v0_2_0",
       "tests_required": [
         "solar-term boundary",
         "day rollover",
         "timezone"
+      ],
+      "method_version": "0.2.0",
+      "implementation_ref": "src/calendar/solar-terms.js",
+      "tests_file": "tests/calendar/solar-terms.test.cjs",
+      "validation_status": "core_ci_42_tests_passed_2026-12-23; 2025_and_2026_li_chun_vectors_passed; independent_calendar_expert_review_pending",
+      "scope": [
+        "24 solar-term event calculation using Astronomy Engine VSOP87",
+        "year pillar boundary at Li Chun 315 degrees",
+        "month pillar from 12 Jie terms",
+        "day/hour pillar integration using explicit timezone and day-boundary policy",
+        "two-minute uncertainty guard around solar-term boundaries"
+      ],
+      "excluded": [
+        "true-solar-time correction by birthplace longitude",
+        "hidden stems",
+        "ten gods",
+        "luck pillars",
+        "useful-god/strength school-specific analysis",
+        "full BaZi interpretive report",
+        "definitive results within the two-minute uncertainty window"
       ]
     },
     {

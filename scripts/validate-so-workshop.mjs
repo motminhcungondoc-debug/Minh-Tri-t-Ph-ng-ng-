@@ -2,8 +2,17 @@ import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
 const html = await readFile('minh-triet-phuong-dong/khoa-nghi-so-sach.html', 'utf8');
+const hanNomWorkshop = await readFile('public-site/xuong-so/index.html', 'utf8');
 const ritualCatalogue = JSON.parse(await readFile('data/catalog/ritual-collections.json', 'utf8'));
 
+assert.match(hanNomWorkshop, /<meta charset="utf-8">/i, 'Hán-Nôm workshop must declare UTF-8');
+assert.match(hanNomWorkshop, /writing-mode:vertical-rl/, 'Hán-Nôm print preview must use vertical right-to-left writing');
+assert.match(hanNomWorkshop, /text-orientation:upright/, 'Hán-Nôm glyphs must remain upright');
+assert.ok(hanNomWorkshop.includes("const han=/\\p{Script=Han}/u;"), 'Hán-Nôm validation must include supplementary-plane Han/Nôm characters');
+assert.ok(/\p{Script=Han}/u.test('𡗶'), 'Unicode Script=Han must recognize a supplementary-plane Nôm sample');
+assert.ok(hanNomWorkshop.includes("new Intl.Segmenter(\"zh\",{granularity:\"grapheme\"})"), 'Glyphs must be segmented by grapheme, not UTF-16 code unit');
+assert.ok(hanNomWorkshop.includes("cell.textContent"), 'Every vertical cell must render through textContent');
+assert.doesNotMatch(hanNomWorkshop, /innerHTML/, 'Hán-Nôm text must never be inserted through innerHTML');
 assert.match(html, /id="soCsvTemplate"/, 'CSV template button must exist');
 assert.match(html, /id="soCsvImport"/, 'CSV import input must exist');
 assert.match(html, /tối đa 500 hộ/, 'CSV import must have a safe batch limit');

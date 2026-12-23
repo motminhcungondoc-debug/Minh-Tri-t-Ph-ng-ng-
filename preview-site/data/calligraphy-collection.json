@@ -1,6 +1,6 @@
 {
   "schema_version": "0.4.0",
-  "status": "curation_workspace_no_verified_artwork_images_yet",
+  "status": "curation_workspace_with_two_met_open_access_objects",
   "sample_text": {
     "text": "天地玄黃",
     "han_viet": "Thiên Địa Huyền Hoàng",
@@ -453,13 +453,78 @@
   ],
   "collection_rule": "Không hiển thị ảnh giả lập như tác phẩm thư pháp. Mỗi tác phẩm chỉ được thêm khi có nghệ nhân, tên tác phẩm, niên đại, bộ sưu tập, URL catalogue, nguồn ảnh, giấy phép và ghi công.",
   "collection_title": "Thư pháp và văn bản kinh điển Hán văn – Hán Nôm",
-  "editorial_policy": "Mỗi tác phẩm có nguồn, truyền bản, quyền, trạng thái chép văn bản và trạng thái hiệu đính. Mẫu thư pháp là minh họa kiểu chữ, không được coi là bút tích cổ nhân nếu không có ảnh gốc và xuất xứ.",
+  "editorial_policy": "Mỗi tác phẩm có nguồn, truyền bản, quyền, trạng thái chép văn bản và trạng thái hiệu đính. Mẫu thư pháp là minh họa kiểu chữ, không được coi là bút tích cổ nhân nếu không có ảnh gốc và xuất xứ. Hồ sơ tác phẩm bảo tàng được lưu trong artworks, tách khỏi works là danh mục văn bản cổ; ảnh và metadata không đồng nghĩa đã có thẩm định phong cách bởi chuyên gia.",
   "source_register": [
     {
       "id": "sishu-wujing-wikisource",
       "title": "Wikisource – Portal 四書五經",
       "url": "https://zh.wikisource.org/zh-hant/Portal%3A%E5%9B%9B%E6%9B%B8%E4%BA%94%E7%B6%93",
       "scope": "Danh mục phân loại Tứ Thư và Ngũ Kinh; dùng để xác định phạm vi tuyển tập, không thay cho kiểm chứng từng bản văn và giấy phép từng bản số hóa."
+    },
+    {
+      "id": "met-object-51869",
+      "title": "The Metropolitan Museum of Art — Calligraphy (Caoshu), object 1989.363.1",
+      "url": "https://www.metmuseum.org/art/collection/search/51869",
+      "scope": "Official object catalogue; unidentified artist, after Huaisu; Ming or Qing dynasty; handscroll, ink on paper; object dimensions and Public Domain status."
+    },
+    {
+      "id": "met-object-64065",
+      "title": "The Metropolitan Museum of Art — Cursive Calligraphy, object 1977.375.50a,b",
+      "url": "https://www.metmuseum.org/art/collection/search/64065",
+      "scope": "Official object catalogue; 20th century; ink on paper; classified as rubbing; object dimensions and Public Domain status."
     }
-  ]
+  ],
+  "artworks": [
+    {
+      "id": "met-1989-363-1",
+      "title": "Calligraphy (Caoshu) 草書卷",
+      "object_type": "museum_collection_artwork",
+      "script_style": "caoshu",
+      "artist": "Unidentified artist",
+      "attribution": "After Huaisu (Chinese, ca. 735–800); not attributed as an autograph by Huaisu",
+      "period": "Ming (1368–1644) or Qing (1644–1911) dynasty",
+      "culture": "China",
+      "medium": "Handscroll; ink on paper",
+      "dimensions": "Image (1): 27 × 15.6 cm; image (2): 26.4 × 18.4 cm; image (3): 27 × 34 cm; overall with mounting: 30.3 × 582 cm",
+      "classification": "Calligraphy",
+      "credit_line": "Bequest of John M. Crawford Jr., 1988",
+      "accession_number": "1989.363.1",
+      "institution": "The Metropolitan Museum of Art, Department of Asian Art",
+      "catalogue_url": "https://www.metmuseum.org/art/collection/search/51869",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/51869/200741/main-image",
+      "rights_status": "PUBLIC_DOMAIN_LABELLED_BY_MET",
+      "rights_basis": "The Met object page labels the object Public Domain and states that Open Access data and public-domain images are available for unrestricted commercial and noncommercial use without permission or fee.",
+      "display_note": "Hiển thị đúng ghi chú quy thuộc: nghệ sĩ vô danh, theo phong cách Hoài Tố. Không gọi tác phẩm là bút tích Hoài Tố.",
+      "evidence_checked_at": "2026-12-23",
+      "source_ids": [
+        "met-object-51869"
+      ]
+    },
+    {
+      "id": "met-1977-375-50ab",
+      "title": "Cursive Calligraphy",
+      "object_type": "museum_collection_artwork",
+      "script_style": "caoshu",
+      "artist": "Unidentified maker",
+      "attribution": "The Met catalogue does not name an individual maker in the object summary.",
+      "period": "20th century",
+      "culture": "China",
+      "medium": "Ink on paper",
+      "dimensions": "Image (a): 51.4 × 72.4 cm; image (b): 52.1 × 73.7 cm",
+      "classification": "Rubbing",
+      "credit_line": "Seymour and Rogers Funds, 1977",
+      "accession_number": "1977.375.50a, b",
+      "institution": "The Metropolitan Museum of Art, Department of Asian Art",
+      "catalogue_url": "https://www.metmuseum.org/art/collection/search/64065",
+      "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/64065/1407554/main-image",
+      "rights_status": "PUBLIC_DOMAIN_LABELLED_BY_MET",
+      "rights_basis": "The Met object page labels the object Public Domain and states that Open Access data and public-domain images are available for unrestricted commercial and noncommercial use without permission or fee.",
+      "display_note": "Đây là bản thác/ rubbing, không mô tả như thư pháp bút lông nguyên tác. Giữ nguyên phân loại hiện vật của bảo tàng.",
+      "evidence_checked_at": "2026-12-23",
+      "source_ids": [
+        "met-object-64065"
+      ]
+    }
+  ],
+  "artwork_status": "two_met_open_access_objects_catalogued; no_vietnamese_calligraphy_objects_yet"
 }

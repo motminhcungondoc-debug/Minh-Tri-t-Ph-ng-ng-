@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "draft-private",
+  "textUnit": {
+    "id": "string",
+    "domainId": "phat_su|tu_phu|ky_yen_sao_han|tho_cong_dien_trach|gia_tien_tang_le|thanh_hoang|van_khan_phu_tro",
+    "title": "string",
+    "traditional": {"value": "string|null", "status": "verified|review_required|not_applicable|missing"},
+    "simplified": {"value": "string|null", "status": "verified|review_required|not_applicable|missing"},
+    "han_viet": {"value": "string|null", "readingConvention": "string|null", "status": "verified|review_required|not_applicable|missing"},
+    "pinyin": {"value": "string|null", "standard": "Hanyu Pinyin", "status": "verified|review_required|not_applicable|missing"},
+    "meaning_vi": {"value": "string|null", "notes": "string|null", "status": "verified|review_required|not_applicable|missing"},
+    "sourceIds": ["string"],
+    "variant": "string|null",
+    "review": {"hanNom": "pending|approved|rejected", "ritualTradition": "pending|approved|rejected"},
+    "rights": {"license": "string|null", "permissionEvidence": "string|null"},
+    "revision": {"createdAt": "ISO-8601", "updatedAt": "ISO-8601", "editor": "string"}
+  },
+  "familyProfile": {
+    "id": "random-opaque-id",
+    "consent": true,
+    "members": [{
+      "id": "random-opaque-id",
+      "displayName": "string",
+      "birthYear": "integer|null",
+      "relationship": "string|null",
+      "address": "optional; collect only if required",
+      "privacyClass": "personal-data",
+      "retentionPolicy": "explicit-user-controlled"
+    }],
+    "calendar": {
+      "system": "Vietnamese-lunisolar",
+      "engine": "existing-verified-calendar-engine",
+      "engineVersion": "string",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "muuAgeRule": "increment-at-lunar-new-year",
+      "ruleVariant": "must-be-disclosed"
+    }
+  },
+  "scriptStyles": ["kai_regular", "cao_cursive", "li_clerical", "zhuan_seal"],
+  "notes": [
+    "Example data contract only; not a validated JSON Schema.",
+    "Machine-generated readings require human review before verified status.",
+    "Never infer a missing birth hour or increment mụ age at Gregorian New Year.",
+    "Never store secrets or publish family profiles."
+  ]
+}

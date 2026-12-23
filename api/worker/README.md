@@ -22,3 +22,10 @@
 - No member registration/login UI or API is included yet. Order creation intentionally rejects requests without an active server-side session.
 - Product prices are read from D1; do not accept price from the browser.
 - Full paid content delivery must use the same server-side entitlement check before returning any private document bytes.
+
+## Single gateway entrypoint
+- `gateway.js` is the configured Worker entrypoint. It serves approved static assets through the `ASSETS` binding and dispatches every `/api/*` request to the API application in `index.js`.
+- CORS is exact-origin only; no wildcard origin is emitted. Same-origin requests are allowed when `ALLOWED_ORIGIN` is unset. Credentials are allowed only for the exact accepted origin.
+- `wrangler.toml.example` configures `gateway.js`, static assets from the approved `dist-public/` directory, and Worker-first handling for `/api/*`.
+- The root `worker.js` still present on `main` is a legacy stub and has not been changed by this research branch. It must not be treated as the active entrypoint for this configuration. A future integration into the main deployment requires explicit review of its current Cloudflare service/bindings before replacing or retiring it.
+- This configuration is a code-level proposal only; it has not been deployed or verified against an owner-configured Cloudflare account, D1 database, or secrets.

@@ -121,6 +121,19 @@ try {
         assert.deepEqual(await page.locator('#calligraphyStyles button').evaluateAll(nodes => nodes.map(node => node.dataset.style)), ['kaishu','caoshu','lishu','zhuanshu']);
         await page.locator('#calligraphyStyles button[data-style="lishu"]').click();
         assert.ok((await page.locator('#calligraphyStyleName').innerText()).includes('Lệ thư'));
+        assert.equal(await page.locator('#calligraphyArtworks .card').count(), 2, 'Two museum artwork cards must render.');
+        const artworkCards = await page.locator('#calligraphyArtworks .card').evaluateAll(cards => cards.map(card => ({
+          image: card.querySelector('img')?.getAttribute('src') || '',
+          alt: card.querySelector('img')?.getAttribute('alt') || '',
+          title: card.querySelector('h3')?.textContent || '',
+          link: card.querySelector('a')?.getAttribute('href') || '',
+          text: card.innerText
+        })));
+        assert.ok(artworkCards.every(card => card.image.startsWith('https://collectionapi.metmuseum.org/') && card.link.startsWith('https://www.metmuseum.org/') && card.alt && card.title), 'Artwork cards must use official Met images, catalogue links and accessible alt text.');
+        assert.ok(artworkCards.some(card => card.text.includes('1989.363.1') && card.text.includes('After Huaisu')));
+        assert.ok(artworkCards.some(card => card.text.includes('1977.375.50a, b') && card.text.includes('Rubbing')));
+        await page.waitForFunction(() => [...document.querySelectorAll('#calligraphyArtworks img')].every(img => img.complete && img.naturalWidth > 0), { timeout: 20000 });
+        await page.screenshot({ path: 'test-artifacts/mobile-390-calligraphy-artworks.png', fullPage: true });
         await page.locator('.bottom button[data-screen="research"]').click();
         assert.ok(await page.locator('#ritualStages li').count() >= 8);
         assert.ok(await page.locator('#buddhismTimeline .timeline-item').count() >= 5);
