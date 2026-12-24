@@ -639,5 +639,72 @@
 <a href="thu-vien-tu-dong.html" style="position:fixed;right:20px;bottom:85px;z-index:9999;background:linear-gradient(135deg,#d4af37,#aa8218);color:#111;font-weight:700;padding:12px 18px;border-radius:50px;text-decoration:none;box-shadow:0 4px 15px rgba(0,0,0,0.4);font-family:sans-serif;font-size:14px;">
   📚 Kho Tri Thức Tự Động
 </a>
-</body>
+<!-- NÚT CÀI ĐẶT ỨNG DỤNG VỀ ĐIỆN THOẠI (ANDROID & IPHONE) -->
+<div id="pwa-install-wrapper" style="position: fixed; bottom: 20px; right: 20px; z-index: 9999; display: flex; align-items: center; gap: 6px; font-family: system-ui, -apple-system, sans-serif;">
+  <button id="btn-pwa-install" style="display: flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #d4af37, #a67c1e); color: #140e0a; border: none; padding: 11px 18px; border-radius: 50px; font-weight: 700; font-size: 13.5px; box-shadow: 0 4px 16px rgba(212, 175, 55, 0.35); cursor: pointer;">
+    <span>📲</span>
+    <span>Cài đặt ứng dụng về điện thoại</span>
+  </button>
+  <button id="btn-pwa-close" aria-label="Đóng" style="background: rgba(20, 14, 10, 0.9); color: #cbd5e1; border: 1px solid rgba(212, 175, 55, 0.45); width: 32px; height: 32px; border-radius: 50%; font-size: 16px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center;">×</button>
+</div>
+
+<div id="ios-pwa-guide" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.82); z-index: 10000; align-items: center; justify-content: center; padding: 20px;">
+  <div style="background: #140e0a; color: #f8fafc; border: 1px solid #d4af37; border-radius: 16px; max-width: 350px; width: 100%; padding: 22px; text-align: center; font-family: system-ui, sans-serif;">
+    <h3 style="color: #d4af37; margin: 0 0 12px 0; font-size: 17px;">Cài đặt Minh Triết lên iPhone</h3>
+    <p style="font-size: 14px; line-height: 1.6; color: #cbd5e1; margin: 0 0 16px 0; text-align: left;">
+      1. Bấm biểu tượng <strong>Chia sẻ (Share)</strong> ở thanh dưới cùng của Safari.<br>
+      2. Chọn <strong>"Thêm vào MH chính" (Add to Home Screen)</strong>.<br>
+      3. Bấm <strong>Thêm (Add)</strong> ở góc trên bên phải.
+    </p>
+    <button onclick="document.getElementById('ios-pwa-guide').style.display='none'" style="background: #d4af37; color: #140e0a; border: none; padding: 9px 22px; border-radius: 8px; font-weight: 700; cursor: pointer;">Đã hiểu</button>
+  </div>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    });
+  }
+
+  (function() {
+    let deferredPrompt = null;
+    const wrapper = document.getElementById('pwa-install-wrapper');
+    const installBtn = document.getElementById('btn-pwa-install');
+    const closeBtn = document.getElementById('btn-pwa-close');
+    const iosGuide = document.getElementById('ios-pwa-guide');
+
+    if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true || sessionStorage.getItem('pwa_dismissed')) {
+      wrapper.style.display = 'none';
+    }
+
+    closeBtn.addEventListener('click', () => {
+      wrapper.style.display = 'none';
+      sessionStorage.setItem('pwa_dismissed', '1');
+    });
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      if (!sessionStorage.getItem('pwa_dismissed')) {
+        wrapper.style.display = 'flex';
+      }
+    });
+
+    installBtn.addEventListener('click', async () => {
+      const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        if (outcome === 'accepted') wrapper.style.display = 'none';
+        deferredPrompt = null;
+      } else if (isIOS) {
+        iosGuide.style.display = 'flex';
+      } else {
+        alert('Bấm vào biểu tượng Menu (⋮) của trình duyệt và chọn "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính".');
+      }
+    });
+  })();
+</script>
+ </body>
 </html>
