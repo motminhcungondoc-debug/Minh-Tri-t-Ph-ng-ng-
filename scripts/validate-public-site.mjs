@@ -253,6 +253,17 @@ assert.ok(rootServiceWorker.includes('/preview-site/icons/icon-192.png'));
 assert.ok(rootServiceWorker.includes('/preview-site/icons/icon-512.png'));
 assert.match(rootServiceWorker, /minh-triet-approved-public-v4/u);
 
+const appHomePwa = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
+assert.match(appHomePwa, /rel="apple-touch-icon"[^>]+icon-192\\.png/u);
+const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
+assert.equal(appManifest.start_url, './');
+assert.equal(appManifest.scope, './');
+assert.ok(appManifest.icons.some(icon => icon.sizes === '192x192' && icon.type === 'image/png'));
+assert.ok(appManifest.icons.some(icon => icon.sizes === '512x512' && icon.type === 'image/png'));
+const appServiceWorker = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
+assert.ok(appServiceWorker.includes('../preview-site/icons/icon-192.png'));
+assert.ok(appServiceWorker.includes('../preview-site/icons/icon-512.png'));
+
 const publicSourcePages = [
   await readFile(resolve(root, 'preview-site/index.html'), 'utf8'),
   await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8')
