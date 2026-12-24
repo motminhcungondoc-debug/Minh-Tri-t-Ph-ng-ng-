@@ -1,10 +1,10 @@
 {
-  "id": "./",
+  "id": "/minh-triet-phuong-dong/",
   "name": "Minh Triết Phương Đông",
   "short_name": "Minh Triết",
   "description": "Tri thức phương Đông, khoa nghi, Hán Nôm và dịch vụ tư vấn.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/minh-triet-phuong-dong/",
+  "scope": "/",
   "display": "standalone",
   "display_override": [
     "standalone",
