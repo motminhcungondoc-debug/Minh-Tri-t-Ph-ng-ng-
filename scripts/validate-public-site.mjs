@@ -271,7 +271,7 @@ const publicSourcePages = [
 assert.doesNotMatch(publicSourcePages, /phatgiao\.org\.vn|hannom\.vass\.gov\.vn|upload\.wikimedia\.org|Đối chiếu thư mục Viện Nghiên cứu Hán Nôm|Nguồn đối chiếu:|zalo\.me|09885599920|0988559920/iu,
   'Public UI must not expose external source citations or unverified contact destinations.');
 const publicAppScript = await readFile(resolve(root, 'minh-triet-phuong-dong/app.js'), 'utf8');
-assert.doesNotMatch(publicAppScript, /zalo\.me|09885599920|0988559920|Gửi qua Zalo|Đã mở Zalo/iu,
+assert.doesNotMatch(publicAppScript, /zalo\.me|09885599920|0988559920|Gửi qua Zalo|Đã mở Zalo|cuộc trò chuyện Zalo/iu,
   'Public app code must not generate an unverified Zalo destination.');
 
 const publicTranslation = JSON.parse(await readFile(resolve(root, 'preview-site/data/translation-pipeline-sample.json'), 'utf8'));
