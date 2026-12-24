@@ -1,4 +1,4 @@
-import { cp, mkdir, rm, writeFile, readFile, access } from 'node:fs/promises';
+import { cp, mkdir, rm, writeFile, readFile, access, readdir } from 'node:fs/promises';
 import { dirname, resolve, relative, sep } from 'node:path';
 
 const root = process.cwd();
@@ -10,7 +10,7 @@ const copyFile = async (source, target) => {
   const targetPath = resolve(out, target);
   await mkdir(dirname(targetPath), { recursive: true });
   if (source.startsWith('public-site/') && source.endsWith('.html')) {
-    const html = (await readFile(sourcePath, 'utf8')).replaceAll('09885599920', '0988559920');
+    const html = await readFile(sourcePath, 'utf8');
     await writeFile(targetPath, html, 'utf8');
     return;
   }
@@ -350,5 +350,33 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
+
+// Remove unverified Zalo destinations from every public HTML artifact. Use the first-party intake route until the Founder confirms an official contact URL.
+const sanitizePublicHtml = async directory => {
+  const entries = await readdir(directory, { withFileTypes: true });
+  for (const entry of entries) {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) {
+      await sanitizePublicHtml(path);
+      continue;
+    }
+    if (!entry.isFile() || !entry.name.toLowerCase().endsWith('.html')) continue;
+    let html = await readFile(path, 'utf8');
+    html = html
+      .replace(/<a\\b(?=[^>]*href=["']https?:\\/\\/zalo\\.me\\/[^"']+["'])[^>]*>[\\s\\S]*?<\\/a>/giu,
+        '<a href="/dat-dich-vu/">Phiếu tiếp nhận</a>')
+      .replace(/window\\.open\\(\\s*["']https?:\\/\\/zalo\\.me\\/[^"']+["']\\s*,[^)]*\\)/giu,
+        "window.location.assign('/dat-dich-vu/')")
+      .replace(/https?:\\/\\/zalo\\.me\\/[^"'\\s<>)]*/giu, '/dat-dich-vu/')
+      .replace(/09885599920|0988559920/gu, '')
+      .replace(/Sao chép gửi Zalo/giu, 'Sao chép nội dung')
+      .replace(/Gửi qua Zalo/giu, 'Mở Phiếu tiếp nhận')
+      .replace(/Nhắn Zalo tư vấn|Zalo tư vấn|Liên hệ Zalo|Mở Zalo|Zalo 0988\\s*559\\s*920/giu, 'Phiếu tiếp nhận')
+      .replace(/Đã mở Zalo/giu, 'Đã mở Phiếu tiếp nhận')
+      .replace(/<a\\b(?=[^>]*data-community-contact)[^>]*>[\\s\\S]*?<\\/a>/giu, '');
+    await writeFile(path, html, 'utf8');
+  }
+};
+await sanitizePublicHtml(out);
 
 console.log('PASS: original app, Hán-Nôm preview, approved samples, Xưởng Sớ, Kinh Dịch, pricing and research pages packaged; research-private and internal source registers excluded.');
