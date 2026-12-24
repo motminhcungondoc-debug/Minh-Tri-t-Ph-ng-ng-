@@ -64,7 +64,7 @@ body{padding-bottom:92px}
 #pwa-ios-help .pwa-dialog{width:min(390px,100%);padding:22px;border:1px solid #b58a4d;border-radius:18px;background:#fffefa;color:#1c2b23;box-shadow:0 20px 60px #0006}
 #pwa-ios-help h2{margin:0 0 12px;color:#234b39;font:600 23px Georgia,serif}
 #pwa-ios-help p{font-size:14px;line-height:1.6}
-#pwa-ios-help button{border:0;border-radius:9px;padding:10px 18px;background:#234b39;color:white;font-weight:700;cursor:pointer}
+#pwa-ios-help button,.pwa-open-app{display:inline-block;border:0;border-radius:9px;padding:10px 18px;background:#234b39;color:white;font-weight:700;cursor:pointer;text-decoration:none;border-radius:9px}
 @media(max-width:420px){#pwa-install-wrapper{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}#pwa-install-button{font-size:12px;padding:10px 13px}}
 @media(prefers-reduced-motion:reduce){#pwa-install-button{transition:none}}
 </style>
@@ -75,8 +75,9 @@ body{padding-bottom:92px}
 <div id="pwa-ios-help" role="dialog" aria-modal="true" aria-labelledby="pwa-ios-title">
 <div class="pwa-dialog">
 <h2 id="pwa-ios-title">Cài Minh Triết lên iPhone</h2>
-<p>1. Mở trang này bằng Safari.</p>
-<p>2. Chạm nút Chia sẻ ở thanh công cụ.</p>
+<p>1. Chạm nút bên dưới để mở ứng dụng chính.</p>
+<p><a href="/minh-triet-phuong-dong/" class="pwa-open-app">Mở ứng dụng Minh Triết</a></p>
+<p>2. Trong Safari, chạm nút Chia sẻ ở thanh công cụ.</p>
 <p>3. Chọn “Thêm vào Màn hình chính”, sau đó chạm “Thêm”.</p>
 <button type="button" id="pwa-ios-close">Đã hiểu</button>
 </div>
