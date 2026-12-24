@@ -67,7 +67,7 @@ const allowedPublicUrl = raw => {
   const host = url.hostname.toLowerCase();
   if (host === 'zalo.me') return url.protocol === 'https:' && url.pathname.startsWith('/0988559920');
   if (host === 'minh-triet-phuong-dong-public.onrender.com') return url.protocol === 'https:';
-  if (host === 'www.sitemaps.org') return url.protocol === 'https:' && url.pathname === '/schemas/sitemap/0.9';
+  if (host === 'www.sitemaps.org') return ['http:', 'https:'].includes(url.protocol) && url.pathname === '/schemas/sitemap/0.9';
   if (host === 'schema.org') return url.protocol === 'https:';
   if (host === 'www.w3.org') return url.protocol === 'http:' && ['/2000/svg', '/1999/xhtml'].includes(url.pathname);
   return false;
