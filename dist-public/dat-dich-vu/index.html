@@ -8,7 +8,7 @@
 <div class="eyebrow">PHIẾU TIẾP NHẬN TINH GỌN · MỖI MÀN HÌNH MỘT CÂU HỎI</div><div class="progress"><span id="bar"></span></div>
 <div id="screen" aria-live="polite"></div>
 <div class="actions"><button class="btn alt" id="back" type="button">Quay lại</button><button class="btn" id="next" type="button" disabled>Tiếp tục</button></div>
-<div class="note">Thông tin được xử lý ngay trong trình duyệt ở bước tạo đơn. Website không tự gửi ngày sinh, nội dung riêng tư hay dữ liệu quẻ lên máy chủ. Khi bấm nút Zalo, cậu sẽ tự kiểm tra nội dung đã sao chép và chủ động gửi.</div>
+<div class="note">Thông tin được xử lý ngay trong trình duyệt ở bước tạo đơn. Website không tự gửi ngày sinh, nội dung riêng tư hay dữ liệu quẻ lên máy chủ. Sau khi tạo đơn, bạn có thể sao chép nội dung để tự lưu và gửi qua kênh liên hệ chính thức khi được công bố.</div>
 </section>
 <section class="panel"><div class="eyebrow">SÁU CỘNG ĐỒNG ĐỒNG HÀNH</div><h2>Quyền tham gia theo cấp dịch vụ</h2>
 <div class="choices">
@@ -25,7 +25,7 @@
 <script>
 const tiers=[
 {id:"free",label:"Sơ Tâm",price:0,pages:"Trao đổi khởi điểm",detail:"Trải nghiệm gieo duyên ban đầu; không bắt buộc chọn gói trả phí.",community:0},
-{id:"intro",label:"Ưu đãi Phật Số Học",price:199000,pages:"Theo phạm vi xác nhận",detail:"Chỉ 03 đơn đầu tiên; phải xác nhận còn suất qua Zalo.",community:0},
+{id:"intro",label:"Ưu đãi Phật Số Học",price:199000,pages:"Theo phạm vi xác nhận",detail:"Chỉ 03 đơn đầu tiên; chỉ nhận sau khi xác nhận còn suất, phạm vi và điều kiện bàn giao.",community:0},
 {id:"t1",label:"Khai Tâm",price:500000,pages:"Tối thiểu 06 trang",detail:"Một vấn đề, một hệ thống; kết hợp tâm lý và triết học.",community:1},
 {id:"t2",label:"Định Hướng",price:1000000,pages:"Tối thiểu 11 trang",detail:"Đối chiếu hai hệ; triết học Đông–Tây, lịch sử và văn học.",community:2},
 {id:"t3",label:"Thấu Suốt",price:1500000,pages:"Tối thiểu 16 trang",detail:"Tổng hợp ba hệ; bản thân, tâm lý, gia đình và chu kỳ.",community:3},
@@ -34,7 +34,7 @@ const tiers=[
 {id:"t6",label:"Minh Triết Độc Bản",price:3000000,pages:"Tối thiểu 32 trang",detail:"Hồ sơ nghiên cứu cá nhân và một phiên cố vấn chiến lược 1:1 chuyên sâu.",community:6}
 ];
 const questions=[
-{key:"division",title:"Bạn muốn bắt đầu ở không gian nào?",type:"choice",opts:[["menh","Mệnh Lý & Phật Số Học"],["dich","Kinh Dịch & Biến Dịch Học"],["quanam","Quẻ Quan Âm"],["so","Yêu cầu Sớ lễ · xác nhận thủ công (V1)"]] },
+{key:"division",title:"Bạn muốn bắt đầu ở không gian nào?",type:"choice",opts:[["menh","Mệnh Lý & Phật Số Học"],["dich","Kinh Dịch & Biến Dịch Học"],["quanam","Quẻ Quan Âm"],["so","Soạn & xuất PDF Sớ lễ"]] },
 {key:"question",title:"Bạn đang muốn soi chiếu vấn đề nào?",type:"text",hint:"Viết một câu hỏi cụ thể; không cần kể thông tin quá riêng tư."},
 {key:"occupation",title:"Hiện bạn làm nghề hoặc hoạt động trong lĩnh vực nào?",type:"text",hint:"Ví dụ: kinh doanh, giáo dục, công nhân, nội trợ, sinh viên…"},
 {key:"state",title:"Trạng thái tâm lý gần đây của bạn là gì?",type:"choice",opts:[["calm","Tương đối bình ổn"],["worry","Lo lắng, áp lực"],["stuck","Bế tắc, chưa tìm ra hướng"],["uncertain","Phân vân trước lựa chọn"],["change","Đang muốn thay đổi"],["other","Khác / muốn trao đổi riêng"]]},
@@ -42,7 +42,7 @@ const questions=[
 {key:"birth",title:"Có cần cung cấp ngày giờ sinh không?",type:"birth",hint:"Chỉ nhập nếu bạn chọn hệ Mệnh Lý và muốn đối chiếu dữ liệu sinh. Có thể bỏ qua."},
 {key:"tier",title:"Bạn muốn chọn mức dịch vụ nào?",type:"tier"}
 ];
-let step=0,answers={},requestCode="";const screen=document.getElementById("screen"),next=document.getElementById("next"),back=document.getElementById("back"),bar=document.getElementById("bar");
+let step=0,answers={};const screen=document.getElementById("screen"),next=document.getElementById("next"),back=document.getElementById("back"),bar=document.getElementById("bar");
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function draw(){
  const q=questions[step];bar.style.width=((step+1)/questions.length*100)+"%";back.disabled=step===0;next.textContent=step===questions.length-1?"Xem lại đơn":"Tiếp tục";
@@ -57,29 +57,18 @@ function draw(){
  ["birthdate","birthtime"].forEach(id=>{const el=screen.querySelector("#"+id);if(el)el.addEventListener("input",()=>{answers[id]=el.value;next.disabled=false;});});
 }
 function valid(q){if(q.type==="choice"||q.type==="tier")return !!answers[q.key];if(q.type==="text")return q.key==="name"||!!String(answers[q.key]||"").trim();return true;}
-function move(n){const q=questions[step];if(q.type==="birth"&&answers.division!=="menh"){step++;if(step>=questions.length)review();else draw();return;}step=Math.max(0,Math.min(questions.length-1,step+n));draw();}
+function move(n){const q=questions[step];if(n>0&&q.type==="birth"&&answers.division!=="menh"){step=Math.min(questions.length-1,step+1);draw();return;}step=Math.max(0,Math.min(questions.length-1,step+n));draw();}
 function review(){
- if(!requestCode){
-  const now=new Date(),date=[now.getFullYear(),String(now.getMonth()+1).padStart(2,"0"),String(now.getDate()).padStart(2,"0")].join("");
-  const bytes=new Uint8Array(4);crypto.getRandomValues(bytes);
-  const suffix=Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("").toUpperCase();
-  requestCode="MTPD-"+date+"-"+suffix;
- }
  const tier=tiers.find(t=>t.id===answers.tier)||tiers[0];
- const division={menh:"Mệnh Lý & Phật Số Học",dich:"Kinh Dịch & Biến Dịch Học",quanam:"Quẻ Quan Âm",so:"Sớ lễ — tiếp nhận thủ công trong V1; Xưởng PDF thuộc V2"}[answers.division]||"";
+ const division={menh:"Mệnh Lý & Phật Số Học",dich:"Kinh Dịch & Biến Dịch Học",quanam:"Quẻ Quan Âm"}[answers.division]||"";
  const state={calm:"Tương đối bình ổn",worry:"Lo lắng, áp lực",stuck:"Bế tắc",uncertain:"Phân vân",change:"Muốn thay đổi",other:"Khác"}[answers.state]||"";
- const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","MÃ YÊU CẦU: "+requestCode,"Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
- screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự gửi yêu cầu này qua Zalo. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép đơn & mở Zalo</button></div>';
- document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}window.location.href="https://zalo.me/0988559920";};
+ const details=["MINH TRIẾT PHƯƠNG ĐÔNG — YÊU CẦU DỊCH VỤ","Không gian: "+division,"Câu hỏi: "+(answers.question||""),"Nghề nghiệp: "+(answers.occupation||""),"Trạng thái tự mô tả: "+state,"Tên xưng hô: "+(answers.name||"Chưa cung cấp"),"Ngày sinh: "+(answers.birthdate||"Không cung cấp"),"Giờ sinh: "+(answers.birthtime||"Không cung cấp"),"Gói: "+tier.label,"Giá niêm yết: "+tier.price.toLocaleString("vi-VN")+"đ","Phạm vi: "+tier.pages,"Ghi chú: "+tier.detail,"Cộng đồng: "+(tier.community?("Cấp "+tier.community+" — quyền truy cập trọn đời sau khi đơn hoàn tất"):"Theo chương trình được xác nhận"),"Đề nghị xác nhận phạm vi, thời hạn, người thực hiện và phương thức chuyển khoản trước khi thanh toán."].join("\n");
+ screen.innerHTML='<div class="eyebrow">KIỂM TRA TRƯỚC KHI GỬI</div><h1>Đơn của bạn đã sẵn sàng</h1><pre class="summary">'+esc(details)+'</pre><label class="consent"><input id="consent" type="checkbox"> Tôi đã kiểm tra nội dung và đồng ý tự lưu, chủ động gửi yêu cầu qua kênh liên hệ chính thức khi được công bố. Tôi hiểu đây là dịch vụ chiêm nghiệm/biên khảo, không phải kết luận khoa học hay bảo đảm tương lai.</label><div class="actions"><button class="btn" id="send" disabled>Sao chép nội dung đơn</button><a class="btn alt" href="/xuong-so/">Đặt dịch vụ soạn Sớ PDF</a></div>';
+ document.getElementById("send").onclick=async()=>{if(!document.getElementById("consent").checked)return;try{await navigator.clipboard.writeText(details);}catch(e){const t=document.createElement("textarea");t.value=details;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}document.getElementById("send").textContent="Đã sao chép nội dung đơn";};
  document.getElementById("consent").onchange=e=>document.getElementById("send").disabled=!e.target.checked;
  bar.style.width="100%";next.disabled=true;back.disabled=false;back.onclick=()=>{step=questions.length-1;draw();};
 }
-next.onclick=()=>{if(step===questions.length-1){review();return;}move(1);};
+next.onclick=()=>{if(step===questions.length-1){review();return;}if(questions[step].key==="division"&&answers.division==="so"){location.href="/xuong-so/";return;}move(1);};
 back.onclick=()=>{if(screen.querySelector("#send")){step=questions.length-1;draw();return;}move(-1);};
-document.addEventListener("keydown",event=>{
- if(event.key!=="Escape"||window.parent===window)return;
- event.preventDefault();
- window.parent.postMessage({type:"MTPD_CLOSE_INTAKE"},window.location.origin);
-});
 draw();
 </script></body></html>

@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Cách 革",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-GE-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革",
+      "classical_text": "革：已日乃孚。元亨，利貞，悔亡。",
+      "content": "Quẻ Cách nói về thay đổi thể chế hoặc phương thức đã lỗi thời. Quái từ nhấn mạnh lòng tin chỉ hình thành sau khi thay đổi được chứng minh là thích đáng; không cổ vũ đảo lộn hoặc hành động bạo lực. Bản diễn giải dự án nhấn mạnh tính chính đáng, chuẩn bị, đồng thuận và trách nhiệm sau cải cách.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GE-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革 — Sơ Cửu 初九",
+      "classical_text": "初九：鞏用黃牛之革。",
+      "content": "Hào đầu dùng hình ảnh dây da bò vàng buộc chặt để nói đến sự kiềm giữ trước khi thay đổi. Cách đọc hiện đại nhấn mạnh không vội cải cách khi điều kiện và sự đồng thuận chưa đủ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GE-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革 — Lục Nhị 六二",
+      "classical_text": "六二：己日乃革之，征吉，无咎。",
+      "content": "Hào hai nói đến thời điểm thích hợp để thay đổi và tiến bước. Các bản có thể khác nhau về chữ “己/已”; cần khóa văn bản theo ấn bản. Cách đọc dự án nhấn mạnh cải cách đúng thời điểm, có lý do và có kế hoạch.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GE-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革 — Cửu Tam 九三",
+      "classical_text": "九三：征凶，貞厲。革言三就，有孚。",
+      "content": "Hào ba cảnh báo hành động quá sớm, đồng thời yêu cầu lời bàn về thay đổi phải được xem xét nhiều lần và tạo được tín nhiệm. Cách đọc hiện đại nhấn mạnh tham vấn, kiểm chứng và truyền thông minh bạch.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GE-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革 — Cửu Tứ 九四",
+      "classical_text": "九四：悔亡，有孚改命，吉。",
+      "content": "Hào bốn nói đến thay đổi mệnh lệnh/thiết chế khi đã có lòng tin. Cách đọc dự án nhấn mạnh thay đổi chỉ bền khi người chịu tác động hiểu và tin vào mục tiêu; không phải lời kêu gọi chống đối.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GE-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革 — Cửu Ngũ 九五",
+      "classical_text": "九五：大人虎變，未占有孚。",
+      "content": "Hào năm dùng hình ảnh da hổ đổi vằn để mô tả thay đổi rõ rệt của người có trách nhiệm. Cách đọc hiện đại nhấn mạnh kết quả thực chất có thể tự tạo lòng tin, không cần tô vẽ; không biến thành lời phán về quyền lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GE-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cách 革 — Thượng Lục 上六",
+      "classical_text": "上六：君子豹變，小人革面，征凶，居貞吉。",
+      "content": "Hào cuối phân biệt sự thay đổi sâu bên trong và thay đổi bề mặt theo ngôn ngữ thứ bậc cổ. Không dùng quân tử/tiểu nhân để phân loại người hiện đại; cách đọc dự án nhấn mạnh cải cách bền vững cần thay đổi thực chất, không chỉ đổi hình thức.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-56"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

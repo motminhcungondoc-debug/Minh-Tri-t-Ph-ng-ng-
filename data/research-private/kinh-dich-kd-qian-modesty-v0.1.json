@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Khiêm 謙",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-QIAN-MODESTY-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙",
+      "classical_text": "謙：亨，君子有終。",
+      "content": "Quẻ Khiêm nói về đức khiêm nhường và khả năng đi đến kết quả bền vững. Khiêm nhường trong văn bản không đồng nghĩa tự hạ thấp, phủ nhận năng lực hoặc để người khác xâm phạm quyền lợi. Các hào có hình ảnh quân sự và chinh phạt theo xã hội cổ; phải chú giải lịch sử, không chuyển thành lời kêu gọi bạo lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-MODESTY-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙 — Sơ Lục 初六",
+      "classical_text": "初六：謙謙君子，用涉大川，吉。",
+      "content": "Hào đầu mô tả sự khiêm nhường sâu sắc và khả năng vượt qua việc lớn. Cách đọc hiện đại nhấn mạnh không phô trương nhưng vẫn hành động có trách nhiệm; không phải tự xem mình thấp kém.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-MODESTY-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙 — Lục Nhị 六二",
+      "classical_text": "六二：鳴謙，貞吉。",
+      "content": "Hào hai nói đến sự khiêm nhường được biểu lộ ra bên ngoài. Cách đọc dự án nhấn mạnh lời nói và hành động nhất quán; không biến khiêm nhường thành im lặng trước bất công.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-MODESTY-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙 — Cửu Tam 九三",
+      "classical_text": "九三：勞謙君子，有終吉。",
+      "content": "Hào ba mô tả người có công lao nhưng vẫn giữ khiêm nhường và hoàn thành việc. Cách đọc hiện đại nhấn mạnh năng lực đi cùng tinh thần phục vụ; không khuyên người làm việc phải từ bỏ quyền được ghi nhận.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-MODESTY-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙 — Lục Tứ 六四",
+      "classical_text": "六四：无不利，撝謙。",
+      "content": "Hào bốn nói đến việc thể hiện sự khiêm nhường đúng cách. Cách đọc dự án nhấn mạnh điều chỉnh cách ứng xử theo hoàn cảnh; không giả vờ khiêm nhường để thao túng người khác.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-MODESTY-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙 — Lục Ngũ 六五",
+      "classical_text": "六五：不富，以其鄰，利用侵伐，无不利。",
+      "content": "Hào năm có ngôn ngữ quân sự và trật tự xã hội cổ; cần ghi chú rằng “侵伐” thuộc văn cảnh chính trị-quân sự của văn bản, không phải khuyến nghị dùng vũ lực hiện đại. Cách đọc an toàn chỉ tập trung vào việc xử lý trở ngại bằng thẩm quyền chính đáng và tương xứng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-QIAN-MODESTY-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khiêm 謙 — Thượng Lục 上六",
+      "classical_text": "上六：鳴謙，利用行師，征邑國。",
+      "content": "Hào cuối tiếp tục hình ảnh quân sự trong văn bản cổ. Không dùng để khuyên tấn công, tranh chấp hoặc cưỡng chế; cần phân biệt nguyên văn lịch sử với diễn giải hiện đại về việc bảo vệ trật tự và giới hạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-20"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

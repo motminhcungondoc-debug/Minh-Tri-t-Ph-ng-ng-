@@ -1,0 +1,881 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Kinh Dịch — phương pháp, kiểm soát và QA",
+  "version": "0.2.0",
+  "target_blocks": 500,
+  "block_count": 44,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "composition": "44 additional methodology blocks KD-METHOD-009 through KD-METHOD-052. Together with 8 foundation blocks, 64 hexagram overview blocks and 384 line blocks, this reaches 500 internal draft records.",
+  "blocks": [
+    {
+      "block_id": "KD-METHOD-009",
+      "module_id": "KINH_DICH",
+      "category": "methodology-1",
+      "title": "Bản văn truyền thế và bản chép cổ",
+      "content": "Bản Chu Dịch hiện hành là văn bản truyền thế; các bản chép khai quật có thể khác về chữ, thứ tự và cách đọc. Khi gặp dị bản, phải ghi rõ chứng nhân văn bản thay vì âm thầm sửa cho khớp bản quen thuộc.",
+      "key_points": [
+        "Tách bản truyền thế và bản chép cổ",
+        "Không tự hợp nhất dị bản"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-010",
+      "module_id": "KINH_DICH",
+      "category": "methodology-1",
+      "title": "Mười Dực là lớp văn bản riêng",
+      "content": "Thoán truyện, Tượng truyện, Văn ngôn, Hệ từ và các thiên Dịch truyện là những lớp chú giải có lịch sử riêng. Không được trình bày tất cả như lời nguyên thủy của Chu Dịch hoặc giả định chúng được viết cùng thời.",
+      "key_points": [
+        "Gắn nhãn từng lớp văn bản",
+        "Không gán đồng tác giả/đồng niên đại"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-011",
+      "module_id": "KINH_DICH",
+      "category": "methodology-1",
+      "title": "Phân biệt quái từ, hào từ và truyện",
+      "content": "Quái từ là lời ở cấp quẻ; hào từ gắn với từng vị trí; Thoán/Tượng và các thiên Dịch truyện là lớp giải thích. Giao diện và báo cáo phải cho người đọc biết họ đang xem lớp nào.",
+      "key_points": [
+        "Không trộn văn bản và chú giải",
+        "Ghi lớp văn bản trên từng đoạn"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-012",
+      "module_id": "KINH_DICH",
+      "category": "methodology-1",
+      "title": "Bảng dị văn và quy tắc chấm câu",
+      "content": "Mỗi dị văn cần lưu dạng chữ, nguồn chứng nhân, vị trí và quyết định biên tập. Dấu câu hiện đại là lựa chọn của người biên tập, không phải lúc nào cũng có trong bản cổ.",
+      "key_points": [
+        "Lưu chữ gốc và dấu câu riêng",
+        "Có nhật ký quyết định biên tập"
+      ],
+      "internal_provenance": [
+        "SRC-KD-09",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-013",
+      "module_id": "KINH_DICH",
+      "category": "methodology-2",
+      "title": "Quy ước mã hóa âm dương",
+      "content": "Nếu phần mềm dùng bit 0/1 để biểu diễn âm/dương, phải công bố quy ước và chiều đọc. Quy ước mã hóa là công cụ kỹ thuật, không phải chân lý duy nhất của mọi truyền thống.",
+      "key_points": [
+        "Công bố yin/yang mapping",
+        "Kiểm thử cả chiều trên/dưới"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-014",
+      "module_id": "KINH_DICH",
+      "category": "methodology-2",
+      "title": "Thượng quái và hạ quái",
+      "content": "Mỗi quẻ sáu hào được phân thành ba hào dưới và ba hào trên. Cơ sở dữ liệu phải lưu riêng hạ quái, thượng quái và thứ tự hào để tránh đảo quái khi hiển thị.",
+      "key_points": [
+        "Lưu hai quái riêng",
+        "Hào 1–3 là hạ quái; 4–6 là thượng quái"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-03"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-015",
+      "module_id": "KINH_DICH",
+      "category": "methodology-2",
+      "title": "Trung vị, chính vị và ứng vị",
+      "content": "Các khái niệm trung, chính và ứng là thuật ngữ của một số truyền thống chú giải. Không biến chúng thành quy tắc máy móc áp dụng đồng nhất cho mọi quẻ; phải gắn với trường phái giải thích.",
+      "key_points": [
+        "Định nghĩa thuật ngữ theo trường phái",
+        "Không suy luận tự động khi thiếu ngữ cảnh"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-04"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-016",
+      "module_id": "KINH_DICH",
+      "category": "methodology-2",
+      "title": "Quẻ hỗ, quẻ biến và quan hệ cấu trúc",
+      "content": "Quẻ hỗ, quẻ biến, quẻ đảo và quẻ tổng là các phép đọc bổ sung trong những truyền thống nhất định. Phải tách từng phép tính, công thức và nguồn gốc; không gộp chúng vào quẻ chủ.",
+      "key_points": [
+        "Mỗi phép có schema riêng",
+        "Ghi rõ truyền thống sử dụng"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-017",
+      "module_id": "KINH_DICH",
+      "category": "methodology-3",
+      "title": "Phép ba đồng xu",
+      "content": "Phép ba đồng xu tạo các giá trị hào theo quy ước đã công bố; xác suất hào động khác phép cỏ thi. Phần mềm phải lưu từng lần tung và không thay đổi kết quả sau khi đã ghi nhận.",
+      "key_points": [
+        "Lưu ba mặt đồng xu mỗi lượt",
+        "Kiểm tra phân phối xác suất"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-018",
+      "module_id": "KINH_DICH",
+      "category": "methodology-3",
+      "title": "Phép cỏ thi",
+      "content": "Phép cỏ thi có nhiều thao tác và xác suất hào động khác phép ba đồng xu. Cần mô tả từng bước theo một bản quy trình đã chọn, không giản lược rồi vẫn gọi là phép truyền thống đầy đủ.",
+      "key_points": [
+        "Tách quy trình cỏ thi khỏi đồng xu",
+        "Lưu từng bước và kết quả"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-019",
+      "module_id": "KINH_DICH",
+      "category": "methodology-3",
+      "title": "Xác suất hào của phép ba đồng xu",
+      "content": "Theo quy ước ba đồng xu phổ biến: lão âm 6 = 1/8, thiếu dương 7 = 3/8, thiếu âm 8 = 3/8, lão dương 9 = 1/8. Đây là hệ quả của cách gán ba mặt đồng xu, không phải xác suất chung của mọi phép lập quẻ.",
+      "key_points": [
+        "6: 1/8; 7: 3/8; 8: 3/8; 9: 1/8",
+        "Không áp dụng cho phép cỏ thi"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-020",
+      "module_id": "KINH_DICH",
+      "category": "methodology-3",
+      "title": "Xác suất hào của phép cỏ thi",
+      "content": "Trong quy trình cỏ thi tiêu chuẩn, xác suất thường được tính: lão âm 6 = 1/16, thiếu dương 7 = 5/16, thiếu âm 8 = 7/16, lão dương 9 = 3/16. Phải kiểm tra phép thao tác cụ thể trước khi dùng các con số này trong engine.",
+      "key_points": [
+        "6: 1/16; 7: 5/16; 8: 7/16; 9: 3/16",
+        "Không dùng phân phối đồng xu thay thế"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-021",
+      "module_id": "KINH_DICH",
+      "category": "methodology-4",
+      "title": "Quy tắc hào động",
+      "content": "Theo quy ước phổ biến, 6 chuyển âm thành dương và 9 chuyển dương thành âm; 7 và 8 giữ nguyên. Engine phải hiển thị cả giá trị gốc, trạng thái động và giá trị sau biến đổi.",
+      "key_points": [
+        "6→dương; 9→âm; 7/8 giữ nguyên",
+        "Lưu cả trước và sau biến"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-022",
+      "module_id": "KINH_DICH",
+      "category": "methodology-4",
+      "title": "Quẻ chủ và quẻ biến",
+      "content": "Quẻ chủ biểu diễn cấu hình ban đầu; quẻ biến biểu diễn cấu hình sau khi đổi các hào động. Không được gọi quẻ biến là kết quả chắc chắn sẽ xảy ra; đây là lớp diễn giải trong truyền thống bói Dịch.",
+      "key_points": [
+        "Tách dữ liệu quẻ chủ/quẻ biến",
+        "Không khẳng định tương lai chắc chắn"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-04"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-023",
+      "module_id": "KINH_DICH",
+      "category": "methodology-4",
+      "title": "Nhiều hào động",
+      "content": "Khi có từ hai hào động trở lên, các trường phái có cách ưu tiên đọc khác nhau. Engine phải công bố quy tắc đang dùng và cho phép xem văn bản từng hào, không âm thầm chọn một hào theo ý mô hình.",
+      "key_points": [
+        "Công bố quy tắc xử lý nhiều hào",
+        "Không che các hào còn lại"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-024",
+      "module_id": "KINH_DICH",
+      "category": "methodology-4",
+      "title": "Không có hào động",
+      "content": "Khi không có hào động, báo cáo có thể tập trung vào quái từ và cấu trúc quẻ theo trường phái đã chọn. Không tự tạo ra hào động hoặc bịa thêm lời hào để làm báo cáo dài hơn.",
+      "key_points": [
+        "Dùng quái từ và cấu trúc quẻ",
+        "Không tự sinh hào động"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-025",
+      "module_id": "KINH_DICH",
+      "category": "methodology-5",
+      "title": "Vương Bật và lối chú giải nghĩa lý",
+      "content": "Chú giải Vương Bật là một truyền thống có ảnh hưởng lớn, thường nhấn mạnh nghĩa lý và cấu trúc tư tưởng. Khi dùng, cần ghi rõ đây là một lối chú giải, không phải lời nguyên văn của Chu Dịch.",
+      "key_points": [
+        "Gắn nhãn chú giải Vương Bật",
+        "Không nhập chú giải vào nguyên văn"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-026",
+      "module_id": "KINH_DICH",
+      "category": "methodology-5",
+      "title": "Khổng Dĩnh Đạt và Chu Dịch Chính Nghĩa",
+      "content": "Chu Dịch Chính Nghĩa tổng hợp nhiều lớp chú giải trong truyền thống kinh học. Báo cáo cần ghi rõ khi trích hoặc dựa trên lớp sớ giải này, đồng thời phân biệt phần kinh văn và phần sớ.",
+      "key_points": [
+        "Tách kinh văn và sớ",
+        "Ghi nguồn bản Chính Nghĩa"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-027",
+      "module_id": "KINH_DICH",
+      "category": "methodology-5",
+      "title": "Chu Hy và Chu Dịch Bản Nghĩa",
+      "content": "Chu Dịch Bản Nghĩa có ảnh hưởng quan trọng trong truyền thống Tống Nho và thực hành Dịch học. Không được lấy một quy tắc của Chu Hy làm quy tắc phổ quát cho mọi trường phái.",
+      "key_points": [
+        "Ghi rõ khi dùng Chu Hy",
+        "So sánh với chú giải khác"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-028",
+      "module_id": "KINH_DICH",
+      "category": "methodology-5",
+      "title": "Không trộn trường phái chú giải",
+      "content": "Một báo cáo có thể so sánh nhiều truyền thống, nhưng phải chỉ rõ đoạn nào theo trường phái nào. Không ghép các kết luận trái nhau thành một lời phán duy nhất mà không giải thích.",
+      "key_points": [
+        "Mỗi kết luận có trường phái",
+        "Lưu bất đồng học thuật"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-029",
+      "module_id": "KINH_DICH",
+      "category": "methodology-6",
+      "title": "Thời điểm lập quẻ và múi giờ",
+      "content": "Nếu một phương pháp có dùng thời điểm lập quẻ, phải lưu thời gian địa phương, múi giờ và quy tắc chuyển đổi. Không tự lấy ngày sinh hoặc vị trí người dùng làm đầu vào khi họ chưa chọn phương pháp đó.",
+      "key_points": [
+        "Lưu timestamp và timezone",
+        "Không suy đoán dữ liệu cá nhân"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-030",
+      "module_id": "KINH_DICH",
+      "category": "methodology-6",
+      "title": "Tiết khí và lịch sử dụng",
+      "content": "Một số phương pháp Dịch học về sau kết hợp lịch và tiết khí; đây không phải mặc định của mọi phép lập quẻ. Khi có dùng, phải công bố hệ lịch, múi giờ và nguồn dữ liệu thiên văn.",
+      "key_points": [
+        "Tách phương pháp có lịch khỏi phép cơ bản",
+        "Kiểm thử ngày giao tiết"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-031",
+      "module_id": "KINH_DICH",
+      "category": "methodology-6",
+      "title": "Mai Hoa Dịch Số là phương pháp riêng",
+      "content": "Mai Hoa Dịch Số có quy tắc lập quẻ riêng và lịch sử chú giải riêng. Không trộn công thức Mai Hoa với phép ba đồng xu hoặc cỏ thi rồi gọi chung là một engine Kinh Dịch.",
+      "key_points": [
+        "Module và thuật toán riêng",
+        "Ghi rõ đầu vào của Mai Hoa"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-032",
+      "module_id": "KINH_DICH",
+      "category": "methodology-6",
+      "title": "Không dự báo ngày giờ tuyệt đối",
+      "content": "Không suy ra một ngày chính xác cho tai nạn, kết hôn, kiện tụng, chữa bệnh hoặc đầu tư từ quẻ. Nếu có nêu thời gian trong truyền thống, phải gắn nhãn biểu tượng và giải thích giới hạn.",
+      "key_points": [
+        "Không tạo deadline định mệnh",
+        "Không đưa dự báo nguy hiểm"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-04"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-033",
+      "module_id": "KINH_DICH",
+      "category": "methodology-7",
+      "title": "Ranh giới y tế",
+      "content": "Kinh Dịch không phải công cụ chẩn đoán bệnh, dự báo tử vong hoặc quyết định ngừng thuốc. Khi câu hỏi liên quan sức khỏe, nội dung chỉ có thể là phản tư văn hóa và phải hướng người dùng đến chăm sóc y tế phù hợp.",
+      "key_points": [
+        "Không chẩn đoán/tiên lượng y khoa",
+        "Không khuyên ngừng điều trị"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-034",
+      "module_id": "KINH_DICH",
+      "category": "methodology-7",
+      "title": "Ranh giới pháp lý và tranh chấp",
+      "content": "Quẻ không xác định ai thắng kiện, có tội hay được bồi thường. Báo cáo phải phân biệt suy ngẫm văn hóa với tư vấn pháp lý và không thay thế hồ sơ, luật hiện hành hoặc luật sư.",
+      "key_points": [
+        "Không dự báo kết quả vụ kiện",
+        "Không thay tư vấn pháp lý"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-035",
+      "module_id": "KINH_DICH",
+      "category": "methodology-7",
+      "title": "Ranh giới tài chính và đầu tư",
+      "content": "Không dùng quẻ để bảo đảm lợi nhuận, chọn cổ phiếu, vay nợ hoặc quyết định đặt cược. Nếu người dùng hỏi tài chính, nội dung chỉ được nêu câu hỏi phản tư và khuyến khích kiểm tra dữ liệu thực tế.",
+      "key_points": [
+        "Không cam kết lợi nhuận",
+        "Không đưa tín hiệu mua/bán"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-036",
+      "module_id": "KINH_DICH",
+      "category": "methodology-7",
+      "title": "Người đang khủng hoảng hoặc dễ tổn thương",
+      "content": "Không dùng lời quẻ để củng cố tuyệt vọng, tự trách, sợ hãi hoặc lệ thuộc. Khi có dấu hiệu nguy cơ an toàn, ưu tiên hỗ trợ thực tế và người có chuyên môn, không tiếp tục luận đoán.",
+      "key_points": [
+        "Không gieo sợ hãi/fatalism",
+        "Ưu tiên an toàn và hỗ trợ"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-037",
+      "module_id": "KINH_DICH",
+      "category": "methodology-8",
+      "title": "Tách nguyên văn, dịch và diễn giải",
+      "content": "Mỗi báo cáo phải phân biệt ba lớp: nguyên văn Hán, bản dịch/diễn nghĩa tiếng Việt và phần diễn giải biên tập. Người đọc cần biết đâu là văn bản cổ và đâu là cách hiểu hiện đại.",
+      "key_points": [
+        "Ba lớp dữ liệu tách biệt",
+        "Không giả lời cổ"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-038",
+      "module_id": "KINH_DICH",
+      "category": "methodology-8",
+      "title": "Thu thập câu hỏi mà không dẫn dắt",
+      "content": "Câu hỏi của người dùng phải được ghi nguyên ý và không tự sửa theo hướng củng cố định kiến. Nếu câu hỏi mơ hồ, hỏi lại một chi tiết cần thiết thay vì tự bịa bối cảnh.",
+      "key_points": [
+        "Giữ nguyên câu hỏi",
+        "Không áp đặt kết luận"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-039",
+      "module_id": "KINH_DICH",
+      "category": "methodology-8",
+      "title": "Cấu trúc báo cáo cá nhân hóa",
+      "content": "Báo cáo nên có: câu hỏi, phương pháp lập quẻ, quẻ chủ, hào động, quẻ biến, văn bản nền, các cách đọc, giới hạn và câu hỏi hành động. Không dùng văn phong chắc chắn để che thiếu dữ liệu.",
+      "key_points": [
+        "Có mục phương pháp và giới hạn",
+        "Có nhiều cách đọc khi cần"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-040",
+      "module_id": "KINH_DICH",
+      "category": "methodology-8",
+      "title": "Độ chắc chắn và ngôn ngữ xác suất",
+      "content": "Không gán phần trăm chính xác cho một kết luận diễn giải nếu không có mô hình được kiểm định. Dùng ngôn ngữ có điều kiện và phân biệt dữ kiện, suy luận, giả thuyết.",
+      "key_points": [
+        "Không tạo pseudo-precision",
+        "Gắn nhãn giả thuyết"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02",
+        "SRC-KD-04"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-041",
+      "module_id": "KINH_DICH",
+      "category": "methodology-9",
+      "title": "ID và schema của từng record",
+      "content": "Mỗi quẻ, hào và khối phương pháp phải có ID duy nhất, module ID, version, source IDs và review status. Validator phải chặn ID trùng, thiếu trường bắt buộc và record bị đưa nhầm sang module khác.",
+      "key_points": [
+        "ID duy nhất",
+        "Schema validation trước build"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-042",
+      "module_id": "KINH_DICH",
+      "category": "methodology-9",
+      "title": "Truy xuất nguồn và ấn bản",
+      "content": "Mỗi đoạn nguyên văn cần gắn ấn bản, nguồn, trang/vị trí và tình trạng đối chiếu. Nguồn số hóa chỉ là một chứng nhân; khi có khác biệt đáng kể phải kiểm tra bản in hoặc bản chụp.",
+      "key_points": [
+        "Nguồn và ấn bản có thể truy xuất",
+        "Đánh dấu nguồn số hóa thứ cấp"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-09",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-043",
+      "module_id": "KINH_DICH",
+      "category": "methodology-9",
+      "title": "Test vector cho 64 quẻ và 384 hào",
+      "content": "Bộ kiểm thử phải bao gồm 64 cấu hình quẻ, 384 vị trí hào, các hào động 6/9, nhiều hào động và trường hợp không có hào động. Kết quả phải được đối chiếu độc lập với bảng văn bản đã khóa.",
+      "key_points": [
+        "64 quẻ/384 hào test",
+        "Kiểm thử mapping hào động"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-044",
+      "module_id": "KINH_DICH",
+      "category": "methodology-9",
+      "title": "Regression và quản lý phiên bản",
+      "content": "Mỗi lần sửa văn bản, thuật toán hoặc cách diễn giải phải có version, changelog và test hồi quy. Không thay đổi kết quả cũ mà không lưu lịch sử và lý do.",
+      "key_points": [
+        "Version hóa nội dung/engine",
+        "Lưu changelog và regression"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-045",
+      "module_id": "KINH_DICH",
+      "category": "methodology-10",
+      "title": "Hiển thị chữ Hán và Unicode",
+      "content": "Nguyên văn Hán phải được lưu ở dạng Unicode chuẩn, kiểm tra ký tự dị thể và font fallback. Không thay chữ phồn thể/giản thể tự động nếu chưa có quy tắc biên tập được duyệt.",
+      "key_points": [
+        "Unicode normalization có kiểm soát",
+        "Không tự đổi dị thể"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-09"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-046",
+      "module_id": "KINH_DICH",
+      "category": "methodology-10",
+      "title": "Sơ đồ quẻ trên điện thoại",
+      "content": "Sơ đồ sáu hào phải giữ đúng chiều từ dưới lên trên trên mọi kích thước màn hình. Nhãn hào động, âm/dương và quẻ biến cần đủ tương phản và không bị cắt.",
+      "key_points": [
+        "Test 360/390/412px",
+        "Giữ chiều hào dưới lên"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-047",
+      "module_id": "KINH_DICH",
+      "category": "methodology-10",
+      "title": "Khả năng tiếp cận",
+      "content": "Nội dung sơ đồ phải có nhãn văn bản cho trình đọc màn hình, không chỉ dựa vào màu sắc hoặc nét liền/nét đứt. Bản Hán và Hán-Việt cần có cách đọc thay thế dễ tiếp cận.",
+      "key_points": [
+        "Có text alternative",
+        "Không dựa riêng vào màu"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-048",
+      "module_id": "KINH_DICH",
+      "category": "methodology-10",
+      "title": "In ấn và xuất báo cáo",
+      "content": "Bản PDF/in phải giữ nguyên thứ tự quẻ, hào, dấu câu và chữ Hán. Nguồn nghiên cứu nội bộ không được tự động xuất ra bản khách hàng; chỉ xuất nội dung đã được duyệt.",
+      "key_points": [
+        "Kiểm tra PDF và bản in",
+        "Chặn nguồn nội bộ khỏi bản khách"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-049",
+      "module_id": "KINH_DICH",
+      "category": "methodology-11",
+      "title": "Tiêu chuẩn người thẩm định",
+      "content": "Người thẩm định cần có năng lực phù hợp với Dịch học, Hán văn hoặc văn bản học; một người không mặc nhiên đủ chuyên môn cho cả ba mảng. Hồ sơ reviewer phải ghi rõ phạm vi và xung đột lợi ích.",
+      "key_points": [
+        "Reviewer theo chuyên môn",
+        "Ghi phạm vi thẩm định"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-050",
+      "module_id": "KINH_DICH",
+      "category": "methodology-11",
+      "title": "Phiếu thẩm định nội dung",
+      "content": "Mỗi quẻ/hào cần được kiểm tra văn bản Hán, dị bản, âm Hán-Việt, nghĩa từ, lớp chú giải, diễn giải hiện đại và rủi ro gây hiểu nhầm. Kết quả phải là pass, revise hoặc reject kèm lý do.",
+      "key_points": [
+        "Checklist có pass/revise/reject",
+        "Ghi lý do và người duyệt"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-22"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-051",
+      "module_id": "KINH_DICH",
+      "category": "methodology-11",
+      "title": "Quản lý bất đồng học thuật",
+      "content": "Khi reviewer không thống nhất về một chữ hoặc cách hiểu, lưu cả phương án và căn cứ, không xóa ý kiến thiểu số. Bản công khai phải nêu lựa chọn biên tập đã dùng và mức độ chắc chắn.",
+      "key_points": [
+        "Lưu bất đồng và dị bản",
+        "Không ép đồng thuận giả"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-METHOD-052",
+      "module_id": "KINH_DICH",
+      "category": "methodology-11",
+      "title": "Cổng phát hành nội dung",
+      "content": "Không record nào được public chỉ vì đã có ID hoặc vượt validator. Cần đủ nguồn, đối chiếu văn bản, thẩm định nội dung, QA hiển thị và phê duyệt phát hành.",
+      "key_points": [
+        "Review status độc lập với build pass",
+        "Founder approval trước public"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked_needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Bĩ 否",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-PI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否",
+      "classical_text": "否之匪人，不利君子貞，大往小來。",
+      "content": "Quẻ Bĩ mô tả sự ngăn cách và thiếu giao thông giữa trời-đất trong ngôn ngữ biểu tượng của Dịch học. Quái từ cảnh báo thời kỳ mà điều lớn rời đi và điều nhỏ đến; không được dùng để gán nhãn người khác là “tiểu nhân” hoặc dự báo chắc chắn xã hội suy sụp. Bản diễn giải dự án tập trung vào dấu hiệu tắc nghẽn và cách bảo toàn nguyên tắc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-PI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否 — Sơ Lục 初六",
+      "classical_text": "初六：拔茅茹，以其彙，貞吉，亨。",
+      "content": "Hào đầu có hình ảnh nhổ cỏ kéo theo rễ và nhóm cùng loại, tương tự quẻ Thái nhưng đặt trong bối cảnh bế tắc. Cách đọc dự án nhấn mạnh sự gắn kết của người cùng giữ nguyên tắc khi môi trường không thuận; không khuyến khích bè phái.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-PI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否 — Lục Nhị 六二",
+      "classical_text": "六二：包承，小人吉，大人否，亨。",
+      "content": "Hào hai dùng các nhãn “tiểu nhân” và “đại nhân” theo ngôn ngữ thứ bậc đạo đức của văn bản cổ. Không dùng hai nhãn này để phân loại con người hiện đại; cần giải thích như vị thế và cách ứng xử trong hệ chú giải.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-PI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否 — Lục Tam 六三",
+      "classical_text": "六三：包羞。",
+      "content": "Hào ba rất ngắn, nói đến việc ôm chứa sự hổ thẹn. Các chú giải khác nhau về chủ thể và nguyên nhân; bản biên soạn phải giữ tính ngắn gọn và ghi rõ phần diễn giải là giả thuyết, không dựng thêm sự kiện không có trong văn bản.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-PI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否 — Cửu Tứ 九四",
+      "classical_text": "九四：有命无咎，疇離祉。",
+      "content": "Hào bốn nói đến mệnh lệnh/định hướng và phúc lành của những người cùng nhóm. Cách đọc hiện đại nhấn mạnh thẩm quyền chính đáng và phối hợp; không dùng từ “mệnh” như một định mệnh không thể thay đổi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-PI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否 — Cửu Ngũ 九五",
+      "classical_text": "九五：休否，大人吉。其亡其亡，繫于苞桑。",
+      "content": "Hào năm mô tả khả năng làm dừng bế tắc nhưng kèm lời nhắc “sắp mất, sắp mất” và hình ảnh buộc vào gốc dâu. Cách đọc hiện đại nhấn mạnh cảnh giác ngay cả khi tình hình cải thiện; không coi đây là dự báo sụp đổ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-PI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bĩ 否 — Thượng Cửu 上九",
+      "classical_text": "上九：傾否，先否後喜。",
+      "content": "Hào cuối nói đến việc đảo chuyển tình trạng bế tắc, từ trước khó khăn sang sau vui mừng. Cách đọc dự án nhấn mạnh thay đổi cần có hành động và điều kiện, không tự xảy ra chỉ vì quẻ đã xuất hiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-17"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

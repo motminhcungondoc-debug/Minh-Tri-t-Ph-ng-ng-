@@ -1,0 +1,155 @@
+{
+  "module_id": "KHOA_NGHI",
+  "module_name": "Khoa nghi",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "KN-001",
+      "module_id": "KHOA_NGHI",
+      "title": "Khoa nghi là văn bản nghi lễ",
+      "content": "Khoa nghi là một cấu trúc văn bản và trình tự nghi lễ, thường gắn với một truyền thống, cơ sở thờ tự hoặc dòng truyền thừa cụ thể. Không coi mọi bản khoa nghi có tên tương tự là một nghi thức đồng nhất.",
+      "key_points": [
+        "Mỗi nghi thức có profile riêng",
+        "Ghi bối cảnh sử dụng"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-002",
+      "module_id": "KHOA_NGHI",
+      "title": "Bản chứng và người truyền",
+      "content": "Mỗi bản cần ghi nơi lưu trữ, ký hiệu, người sao/in, niên đại, tình trạng khuyết lạc và nguồn tiếp nhận. Không lấy bản đánh máy hiện đại làm bằng chứng cho một văn bản cổ nếu chưa đối chiếu bản chứng.",
+      "key_points": [
+        "Witness ID bắt buộc",
+        "Không giả lập niên đại"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-003",
+      "module_id": "KHOA_NGHI",
+      "title": "Trình tự nghi lễ",
+      "content": "Một khoa nghi có thể gồm các phần mở đàn, thỉnh, sám, tán, tuyên sớ, hồi hướng hoặc các thành phần khác tùy bản. Chỉ mô tả trình tự sau khi kiểm tra văn bản cụ thể; không lấy danh sách chung rồi gán cho mọi nghi thức.",
+      "key_points": [
+        "Không áp dụng một khuôn cho mọi khoa",
+        "Trình tự có nguồn"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-004",
+      "module_id": "KHOA_NGHI",
+      "title": "Thuật ngữ và vai trò",
+      "content": "Tên chức vị, pháp khí, động tác và lời xướng cần được giải thích theo đúng truyền thống. Nếu thuật ngữ chưa rõ, giữ nguyên chữ gốc và ghi chú “chưa xác định”, không tự diễn nghĩa.",
+      "key_points": [
+        "Giữ nguyên thuật ngữ chưa rõ",
+        "Không dịch suy đoán"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-005",
+      "module_id": "KHOA_NGHI",
+      "title": "Nguyên tác và bản biên soạn mới",
+      "content": "Năm khung Khoa nghi hiện có của dự án là cấu trúc biên soạn mới, không được gọi là bản khoa nghi cổ hoặc văn bản được truyền từ một chùa cụ thể. Cần gắn nhãn “bản dự thảo hiện đại” cho đến khi chuyên gia duyệt.",
+      "key_points": [
+        "Tách original draft khỏi bản cổ",
+        "Không mượn danh truyền thừa"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-006",
+      "module_id": "KHOA_NGHI",
+      "title": "Dị bản và hiệu đính",
+      "content": "Khi hai bản khác nhau, phải lưu cả hai và ghi rõ lý do chọn cách đọc trong bản dùng. Không xóa dị bản hoặc sửa chữ khó chỉ để văn bản trôi chảy.",
+      "key_points": [
+        "Lưu variant readings",
+        "Có log hiệu đính"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-007",
+      "module_id": "KHOA_NGHI",
+      "title": "Quyền sử dụng",
+      "content": "Bản chép tay, bản phiên âm, bản dịch, ảnh scan và chú giải có thể có quyền khác nhau. Cần xác định quyền từng thành phần trước khi phát hành PDF hoặc mẫu in.",
+      "key_points": [
+        "Không mặc định văn bản trên mạng là tự do",
+        "Ghi rights_status"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KN-008",
+      "module_id": "KHOA_NGHI",
+      "title": "Reviewer nghi lễ",
+      "content": "Khoa nghi cần reviewer am hiểu nghi lễ và văn bản tương ứng. Người kiểm tra phần ngôn ngữ không thay thế người kiểm tra nghi thức; AI không được tự nhận là người truyền pháp hoặc chuyên gia thực hành.",
+      "key_points": [
+        "Reviewer theo đúng chuyên môn",
+        "Ghi tên và phản hồi thật"
+      ],
+      "internal_provenance": [
+        "SRC-KN-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

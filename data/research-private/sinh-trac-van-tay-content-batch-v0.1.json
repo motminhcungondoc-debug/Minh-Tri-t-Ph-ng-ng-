@@ -1,0 +1,155 @@
+{
+  "module_id": "SINH_TRAC_VAN_TAY",
+  "module_name": "Sinh trắc học dấu vân tay",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "SVT-001",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Dermatoglyphics là gì",
+      "content": "Dermatoglyphics nghiên cứu các đường vân ở đầu ngón tay, lòng bàn tay và lòng bàn chân. Đây là đặc điểm sinh học có thể dùng trong mô tả hình thái và một số ngữ cảnh nhận dạng; tên ngành không đồng nghĩa với một phép đọc tính cách.",
+      "key_points": [
+        "Định nghĩa theo sinh học",
+        "Tách nhận dạng khỏi suy đoán năng lực"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-002",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Ba mẫu hình phổ biến",
+      "content": "Trong phân loại mô tả cơ bản, vân tay thường được xếp vào các dạng cung, móc và xoáy, cùng các phân nhóm chi tiết hơn. Phân loại này mô tả hình dạng đường vân, không tự cho biết trí thông minh, tính cách hoặc nghề phù hợp.",
+      "key_points": [
+        "Arches, loops, whorls là mô tả",
+        "Không gán phẩm chất"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-003",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Phát triển trước sinh",
+      "content": "Đường vân hình thành trong giai đoạn phát triển bào thai và chịu ảnh hưởng của yếu tố di truyền cùng môi trường phát triển. Tính ổn định sinh học không chứng minh rằng dấu vân tay chứa thông tin đầy đủ về năng lực hay số phận.",
+      "key_points": [
+        "Heritability không đồng nghĩa prediction",
+        "Tránh suy luận vượt dữ liệu"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-004",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Ứng dụng nhận dạng",
+      "content": "Vân tay được dùng trong nhận dạng pháp y và hệ thống xác thực khi có quy trình thu nhận, đối sánh và đánh giá sai số phù hợp. Kết quả đối sánh cần được hiểu trong bối cảnh chất lượng ảnh, thuật toán, ngưỡng quyết định và kiểm soát sai dương/sai âm.",
+      "key_points": [
+        "Nhận dạng là bài toán đối sánh",
+        "Cần lưu sai số và quy trình"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-005",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Bằng chứng về năng lực thể chất",
+      "content": "Một tổng quan hệ thống và phân tích gộp năm 2026 tổng hợp chín nghiên cứu với 337 người; tương quan gộp với năng lực thể chất gần bằng không và khoảng tin cậy bao gồm 0. Tất cả nghiên cứu đều có nguy cơ sai lệch cao, nên không có cơ sở dùng vân tay để chọn hoặc định hướng vận động viên.",
+      "key_points": [
+        "Hiệu ứng gộp nhỏ và không chắc chắn",
+        "Không dùng để tư vấn nghề/ngành"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-006",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Không đo IQ hoặc tính cách",
+      "content": "Không có cơ sở từ tổng quan nêu trên để kết luận vân tay đo IQ, trí nhớ, tính cách, năng khiếu hoặc khả năng lãnh đạo. Bất kỳ bảng quy đổi vân tay sang hồ sơ cá nhân nào phải được xem là giả thuyết chưa được xác nhận, không phải kết quả khoa học.",
+      "key_points": [
+        "Cấm gán IQ và tính cách",
+        "Không dùng bảng quy đổi không kiểm chứng"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-007",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Đồng thuận và quyền riêng tư",
+      "content": "Dấu vân tay là dữ liệu sinh trắc có tính nhận dạng cao. Thu thập phải có mục đích rõ, sự đồng thuận, giới hạn lưu trữ, bảo mật, cơ chế xóa và không tái sử dụng cho mục đích khác khi chưa có căn cứ pháp lý.",
+      "key_points": [
+        "Không lưu ảnh vân tay nếu không cần",
+        "Không chia sẻ dữ liệu nhận dạng"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "SVT-008",
+      "module_id": "SINH_TRAC_VAN_TAY",
+      "title": "Cách trình bày an toàn",
+      "content": "Ứng dụng chỉ nên cung cấp kiến thức về cấu trúc vân, quy trình nhận dạng và giới hạn nghiên cứu. Không được bán báo cáo nói rằng một người có tố chất nghề nghiệp, IQ, bệnh lý hoặc vận mệnh dựa trên dấu vân tay.",
+      "key_points": [
+        "Giáo dục sinh học và nhận dạng",
+        "Không luận giải cá nhân"
+      ],
+      "internal_provenance": [
+        "SRC-SVT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

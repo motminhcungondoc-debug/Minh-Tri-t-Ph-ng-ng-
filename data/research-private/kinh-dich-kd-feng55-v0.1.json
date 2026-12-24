@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Phong 豐",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-FENG55-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐",
+      "classical_text": "豐：亨。王假之。勿憂，宜日中。",
+      "content": "Quẻ Phong nói về sự sung mãn và thời điểm đạt đỉnh. Quái từ khuyên không lo âu và dùng hình ảnh mặt trời giữa trưa, nhưng sự sung mãn không kéo dài mãi. Bản diễn giải dự án nhấn mạnh quản trị thời kỳ thuận lợi, minh bạch và chuẩn bị cho chu kỳ tiếp theo; không dự báo giàu sang.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FENG55-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐 — Sơ Cửu 初九",
+      "classical_text": "初九：遇其配主。雖旬无咎，往有尚。",
+      "content": "Hào đầu nói đến gặp người ngang hàng hoặc đối tác phù hợp. Mốc mười ngày là cách diễn đạt cổ, không phải lịch dự báo; cách đọc hiện đại nhấn mạnh hợp tác đúng người và đúng thời điểm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FENG55-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐 — Lục Nhị 六二",
+      "classical_text": "六二：豐其蔀。日中見斗。往得疑疾。有孚發若，吉。",
+      "content": "Hào hai mô tả màn che dày đến mức giữa trưa vẫn thấy sao, nhưng lòng thành có thể giúp tháo gỡ nghi ngờ. Cách đọc dự án nhấn mạnh thông tin bị che khuất và sự cần thiết của minh bạch; không dự báo bệnh tật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FENG55-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐 — Cửu Tam 九三",
+      "classical_text": "九三：豐其沛。日中見沬。折其右肱，无咎。",
+      "content": "Hào ba mô tả sự che khuất mạnh và cánh tay phải bị gãy trong hình tượng cổ. Không dự báo chấn thương; cách đọc hiện đại nhấn mạnh khi tầm nhìn bị hạn chế, khả năng hành động có thể giảm, cần điều chỉnh vai trò và phương tiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FENG55-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐 — Cửu Tứ 九四",
+      "classical_text": "九四：豐其蔀。日中見斗。遇其夷主，吉。",
+      "content": "Hào bốn tiếp tục hình ảnh màn che nhưng gặp được người đồng loại/đồng minh. Cách đọc dự án nhấn mạnh tìm người hiểu hoàn cảnh và cùng làm sáng tỏ thông tin; không gán nhãn xã hội cho người khác.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FENG55-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐 — Lục Ngũ 六五",
+      "classical_text": "六五：來章。有慶譽，吉。",
+      "content": "Hào năm nói đến sự xuất hiện của trật tự/vẻ sáng và được ghi nhận. Cách đọc hiện đại nhấn mạnh công việc có chất lượng có thể được công nhận; không coi danh tiếng là mục tiêu duy nhất.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-FENG55-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Phong 豐 — Thượng Lục 上六",
+      "classical_text": "上六：豐其屋，蔀其家。闚其戶，闃其无人。三歲不覿，凶。",
+      "content": "Hào cuối mô tả nhà cửa lớn nhưng bị che kín, bên trong vắng người. Mốc ba năm không phải thời hạn dự báo; cách đọc hiện đại cảnh báo sự phô trương bên ngoài có thể đi cùng cô lập nếu bỏ quên quan hệ thật.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-62"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

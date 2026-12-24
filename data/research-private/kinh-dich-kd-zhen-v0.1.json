@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Chấn 震",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-ZHEN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震",
+      "classical_text": "震：亨。震來虩虩，笑言啞啞。震驚百里，不喪匕鬯。",
+      "content": "Quẻ Chấn nói về tiếng sấm và sự chấn động làm con người giật mình. Quái từ nhấn mạnh khả năng giữ được điều cốt yếu giữa biến động; không phải dự báo động đất, sấm sét hoặc tai nạn. Bản diễn giải dự án nhấn mạnh bình tĩnh, chuẩn bị và giữ trách nhiệm trong khủng hoảng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHEN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震 — Sơ Cửu 初九",
+      "classical_text": "初九：震來虩虩，後笑言啞啞，吉。",
+      "content": "Hào đầu mô tả sự hoảng sợ ban đầu rồi dần bình tĩnh trở lại. Cách đọc hiện đại nhấn mạnh chuẩn bị trước và phục hồi sau cú sốc; không xem nỗi sợ là yếu đuối.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHEN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震 — Lục Nhị 六二",
+      "classical_text": "六二：震來厲，億喪貝，躋于九陵，勿逐，七日得。",
+      "content": "Hào hai nói đến nguy cơ mất của và việc leo lên gò cao, không cần đuổi theo ngay vì có thể tìm lại sau. Mốc bảy ngày là hình tượng văn bản, không phải thời hạn dự báo; cách đọc dự án nhấn mạnh ưu tiên an toàn trước tài sản.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHEN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震 — Lục Tam 六三",
+      "classical_text": "六三：震蘇蘇，震行无眚。",
+      "content": "Hào ba mô tả sự run sợ và việc tiếp tục hành động mà không gặp lỗi lớn. Cách đọc hiện đại nhấn mạnh có thể hành động thận trọng dù còn lo lắng; không cần chờ hết sợ mới làm việc cần thiết.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHEN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震 — Cửu Tứ 九四",
+      "classical_text": "九四：震遂泥。",
+      "content": "Hào bốn nói đến sự chấn động bị chìm trong bùn hoặc không thể phát huy. Các chú giải có cách hiểu khác nhau; không tự thêm kết luận chắc chắn. Cách đọc dự án nhấn mạnh khi phản ứng bị tắc nghẽn, cần tìm lại nền tảng và hỗ trợ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHEN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震 — Lục Ngũ 六五",
+      "classical_text": "六五：震往來厲，億无喪，有事。",
+      "content": "Hào năm mô tả nguy hiểm đến rồi đi, nhưng không mất mát lớn và vẫn còn việc phải làm. Cách đọc hiện đại nhấn mạnh duy trì hoạt động cốt yếu sau biến cố, không chủ quan trước nguy cơ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-ZHEN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Chấn 震 — Thượng Lục 上六",
+      "classical_text": "上六：震索索，視矍矍，征凶。震不于其躬，于其鄰，无咎。婚媾有言。",
+      "content": "Hào cuối mô tả nỗi sợ và sự dao động, đồng thời phân biệt nguy cơ đến với mình hay người bên cạnh. Cách đọc hiện đại nhấn mạnh không phóng đại tin đồn và cần xác minh trước khi hành động; phần hôn phối thuộc văn cảnh cổ, không dự báo tình cảm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-58"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

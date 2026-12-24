@@ -1,0 +1,1007 @@
+{
+  "version": "0.1.0",
+  "created_at": "2026-12-21",
+  "visibility": "internal_only",
+  "sources": [
+    {
+      "source_id": "SRC-TV-01",
+      "module": "Tử Vi",
+      "title": "Historical study of Vietnamese astrology and extant written sources",
+      "creator": "Alexei Volkov",
+      "year": 2023,
+      "url": "https://journals.openedition.org/extremeorient/pdf/270",
+      "use": "Historical context, catalogues and limits of surviving Tử Vi manuscripts",
+      "status": "research_source"
+    },
+    {
+      "source_id": "SRC-TV-02",
+      "module": "Tử Vi",
+      "title": "TửVi: Taoist astrological beliefs in Vietnam",
+      "creator": "Ciscato, Do, Nguyen",
+      "year": 2024,
+      "url": "https://www.econstor.eu/bitstream/10419/305514/1/cesifo1_wp11272.pdf",
+      "use": "Historical and sociological context; working paper, not a validation of predictions",
+      "status": "working_paper"
+    },
+    {
+      "source_id": "SRC-BT-01",
+      "module": "Bát Tự/Tứ Trụ",
+      "title": "Astronomy Engine",
+      "creator": "Cosine Kitty",
+      "year": 2026,
+      "url": "https://github.com/cosinekitty/astronomy",
+      "use": "Pinned VSOP87 ephemeris for apparent solar longitude; MIT license",
+      "status": "software_dependency"
+    },
+    {
+      "source_id": "SRC-FS-01",
+      "module": "Phong thủy",
+      "title": "Empirical and quantitative studies of Feng Shui: A systematic review",
+      "creator": "Han and Lin",
+      "year": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10558748/",
+      "use": "Evidence review; environmental associations and limits of human outcome claims",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-FS-02",
+      "module": "Phong thủy",
+      "title": "Consistency of judgments of Feng Shui scholars and practitioners",
+      "creator": "Ke-Tsung Han",
+      "year": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10119760/",
+      "use": "Reliability and consistency of practitioner judgments",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-SVT-01",
+      "module": "Sinh trắc vân tay",
+      "title": "Fingerprint Dermatoglyphics and Objectively Measured Physical Ability: Systematic Review and Meta-Analysis",
+      "creator": "Research team",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808359/",
+      "use": "Limits of fingerprint-based performance inference; high risk of bias and near-zero pooled association",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-CT-01",
+      "module": "Chỉ tay",
+      "title": "Predicting longevity using palmistry: an anthropological study",
+      "creator": "Lucas",
+      "year": 2019,
+      "url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/16380302/Lucas_Predicting_P2019.pdf",
+      "use": "Study found no significant correlation between life-line length and longevity in sample",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-NS-01",
+      "module": "Thần số học",
+      "title": "A Test of Numerology: Birth Numbers Do Not Predict Nobel Prize Winners",
+      "creator": "Jeremy E. C. Genovese",
+      "year": 2017,
+      "url": "https://facultyprofile.csuohio.edu/en/publications/a-test-of-numerology-birth-numbers-do-not-predict-nobel-prize-win/",
+      "use": "Test of birth-number prediction; does not validate numerology",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-KD-01",
+      "module": "Kinh Dịch",
+      "title": "Early Chinese Texts: A Bibliographical Guide — Chou I",
+      "creator": "Michael Loewe (ed.)",
+      "year": 1993,
+      "url": "https://ylsy.hnu.edu.cn/__local/2/75/47/AA6D6A59465430C701643ED77C5_161012EA_33F7AE.pdf",
+      "use": "Textual history, hexagram and line statements, early manuscript context",
+      "status": "academic_reference"
+    },
+    {
+      "source_id": "SRC-KD-02",
+      "module": "Kinh Dịch",
+      "title": "The Book of Changes (Zhouyi): history of a composite text",
+      "creator": "Richard Rutt",
+      "year": 1996,
+      "url": "https://api.pageplace.de/preview/DT0400.9781136857478_A23881750/preview-9781136857478_A23881750.pdf",
+      "use": "Textual layers and structure of Zhouyi",
+      "status": "academic_reference"
+    },
+    {
+      "source_id": "SRC-QA-01",
+      "module": "Quẻ Quan Âm",
+      "title": "Research on the Literature and Value of the One Hundred Verses of Avalokitesvara's Spiritual Lots",
+      "creator": "Hsu Chen-wei",
+      "year": 2024,
+      "url": "https://buddhism.lib.ntu.edu.tw/search/search_detail.jsp?comefrom=homeNewFulltext&seq=701899",
+      "use": "Literature and edition history of Guanyin 100-lot texts",
+      "status": "thesis"
+    },
+    {
+      "source_id": "SRC-QA-02",
+      "module": "Quẻ Quan Âm",
+      "title": "Kwanŭm (Avalokiteśvara) Divination: Buddhist Reconciliation with Confucianism in the Late Chosŏn",
+      "creator": "Academic article",
+      "year": 2020,
+      "url": "https://www.mdpi.com/2077-1444/11/4/209",
+      "use": "Historical development and variants of Avalokitesvara divination in East Asia",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-HN-01",
+      "module": "Hán Nôm",
+      "title": "Vietnamese Hán-Nôm Normalization Guidelines",
+      "creator": "Unicode IRG proposal",
+      "year": 2024,
+      "url": "https://www.unicode.org/irg/docs/n2673-VNNormalizationGuidelines.pdf",
+      "use": "Variant forms and encoding normalization; not authority to silently emend manuscripts",
+      "status": "technical_standard"
+    },
+    {
+      "source_id": "SRC-HN-02",
+      "module": "Hán Nôm",
+      "title": "Tạp chí Hán Nôm publication standards and manuscript process",
+      "creator": "Tạp chí Hán Nôm",
+      "year": 2026,
+      "url": "https://vjol.info.vn/hannom/publishing-standards/",
+      "use": "Academic integrity, citation, rights and editorial review",
+      "status": "editorial_standard"
+    },
+    {
+      "source_id": "SRC-KN-01",
+      "module": "Khoa nghi",
+      "title": "Internal Khoa nghi catalogue and witness inventory",
+      "creator": "Minh Triết project inventory",
+      "year": 2026,
+      "url": "https://app.notion.com/p/43796a33a95681cb91f4dbf2027e1c7f",
+      "use": "Internal catalogue counts only; not a full transcription",
+      "status": "internal_inventory"
+    },
+    {
+      "source_id": "SRC-SO-01",
+      "module": "Sớ sách",
+      "title": "Internal Sớ title and witness inventory",
+      "creator": "Minh Triết project inventory",
+      "year": 2026,
+      "url": "https://app.notion.com/p/43796a33a95681cb91f4dbf2027e1c7f",
+      "use": "Internal catalogue counts only; not proof of full-text transcription or rights",
+      "status": "internal_inventory"
+    },
+    {
+      "source_id": "SRC-TA-01",
+      "module": "Địa lý Tả Ao",
+      "title": "Primary-text and manuscript corpus not yet verified",
+      "creator": "Research pending",
+      "year": 2026,
+      "url": "",
+      "use": "No rule claims may be published until primary editions and witnesses are verified",
+      "status": "needs_source_research"
+    },
+    {
+      "source_id": "SRC-NT-01",
+      "module": "Nhân tướng",
+      "title": "Evidence and historical-source review pending",
+      "creator": "Research pending",
+      "year": 2026,
+      "url": "",
+      "use": "No diagnostic or predictive claims permitted",
+      "status": "needs_source_research"
+    },
+    {
+      "source_id": "SRC-CH-01",
+      "module": "Thần số học Chaldean",
+      "title": "Independent historical and validity review pending",
+      "creator": "Research pending",
+      "year": 2026,
+      "url": "",
+      "use": "Do not borrow Pythagorean mappings or assert predictive validity",
+      "status": "needs_source_research"
+    },
+    {
+      "source_id": "SRC-DY-01",
+      "module": "Duyên Khởi",
+      "title": "SN 12.1 Paṭiccasamuppāda Sutta",
+      "creator": "Saṃyutta Nikāya; translation by Bhikkhu Bodhi",
+      "year": "ancient text / modern translation",
+      "url": "https://suttacentral.net/sn12.1/en/bodhi",
+      "use": "Primary text for standard 12-link formula and cessation sequence; translation license must be checked before reuse",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-DY-02",
+      "module": "Duyên Khởi",
+      "title": "SN 22.59 Anattalakkhaṇa Sutta",
+      "creator": "Saṃyutta Nikāya; translation by Bhikkhu Bodhi",
+      "year": "ancient text / modern translation",
+      "url": "https://suttacentral.net/sn22.59/en/bodhi",
+      "use": "Primary text for five aggregates and non-self; translation rights to be checked",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-DY-03",
+      "module": "Duyên Khởi",
+      "title": "Dependent Arising and Interdependence",
+      "creator": "Bhikkhu Anālayo",
+      "year": 2021,
+      "url": "https://link.springer.com/article/10.1007/s12671-020-01544-x",
+      "use": "Academic discussion of dependent arising and interdependence",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-DY-04",
+      "module": "Duyên Khởi",
+      "title": "Conditionality (idappaccayatā) in the Pāli Discourses of the Buddha",
+      "creator": "Andrea Sangiacomo",
+      "year": 2025,
+      "url": "https://www.mdpi.com/2409-9287/10/3/61",
+      "use": "A modern scholarly interpretation of conditionality; not a universal consensus",
+      "status": "peer_reviewed"
+    },
+    {
+      "source_id": "SRC-PH-01",
+      "module": "Phật học",
+      "title": "DN 22 Mahāsatipaṭṭhāna Sutta",
+      "creator": "Dīgha Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/dn22/en/bodhi",
+      "use": "Four establishments of mindfulness; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-02",
+      "module": "Phật học",
+      "title": "SN 45.8 Magga-vibhaṅga Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn45.8/en/bodhi",
+      "use": "Eight factors of the noble path; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-03",
+      "module": "Phật học",
+      "title": "SN 46.1 Himavanta Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn46.1/en/bodhi",
+      "use": "Seven awakening factors; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-04",
+      "module": "Phật học",
+      "title": "SN 51.1 Pubba Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn51.1/en/bodhi",
+      "use": "Four bases of spiritual power; original paraphrase only",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PH-05",
+      "module": "Phật học",
+      "title": "SN 48.9 Vibhaṅga Sutta",
+      "creator": "Saṃyutta Nikāya; Pāli Canon",
+      "year": "primary text",
+      "url": "https://suttacentral.net/sn48.9/en/bodhi",
+      "use": "Five faculties; compare with five powers",
+      "status": "primary_text_translation_rights_restricted"
+    },
+    {
+      "source_id": "SRC-PSH-01",
+      "module": "Phật Số Học",
+      "title": "Project-defined S/R/D/M/Y arithmetic engine v0.2 and unit tests",
+      "creator": "Minh Triết project",
+      "year": 2026,
+      "url": "",
+      "use": "Reproducible arithmetic definitions and test vectors; not evidence of predictive validity",
+      "status": "project_method"
+    },
+    {
+      "source_id": "SRC-PSH-02",
+      "module": "Phật Số Học",
+      "title": "Project-defined Lo Shu display convention",
+      "creator": "Minh Triết project",
+      "year": 2026,
+      "url": "",
+      "use": "Fixed 3x3 arrangement used only as a symbolic display; not a Buddhist canonical source",
+      "status": "project_convention"
+    },
+    {
+      "source_id": "SRC-PSH-03",
+      "module": "Phật Số Học",
+      "title": "Project-defined 12 reflection axes",
+      "creator": "Minh Triết project",
+      "year": 2026,
+      "url": "",
+      "use": "Self-report reflection taxonomy; not canonical 12 căn cơ and not a psychological diagnostic",
+      "status": "project_model"
+    },
+    {
+      "source_id": "SRC-KD-03",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Qian hexagram received text",
+      "creator": "Chinese Text Project",
+      "year": "classical text / digital transcription",
+      "url": "https://ctext.org/book-of-changes/qian",
+      "use": "Cross-check classical Chinese hexagram and line statements; verify against print edition before publication",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-04",
+      "module": "Kinh Dịch",
+      "title": "The Hexagram Statement of Qian",
+      "creator": "Edward L. Shaughnessy",
+      "year": 2022,
+      "url": "https://brill.com/display/book/9789004513945/BP000009.pdf",
+      "use": "Scholarly textual analysis; do not reproduce copyrighted translation",
+      "status": "open_access_academic_chapter"
+    },
+    {
+      "source_id": "SRC-KD-05",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kun hexagram received text",
+      "creator": "Chinese Text Project",
+      "year": "classical text / digital transcription",
+      "url": "https://ctext.org/book-of-changes/kun",
+      "use": "Cross-check Kun hexagram and line statements; verify against print edition before publication",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-06",
+      "module": "Kinh Dịch",
+      "title": "Xiang Zhuan — Kun",
+      "creator": "Chinese Text Project; Zhouyi Zhengyi base text",
+      "year": "classical commentary / digital transcription",
+      "url": "https://ctext.org/book-of-changes/kun4/ens",
+      "use": "Cross-check image commentary; do not copy modern translation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-07",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Zhun hexagram",
+      "creator": "Book of Changes Academy; Zhouyi Zhengyi text base",
+      "year": "classical text / digital edition",
+      "url": "https://bookofchanges.ai/texts/zhouyi-zhushu/03-zhun",
+      "use": "Cross-check Zhun hexagram and six line statements; compare print witnesses",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-08",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Meng hexagram",
+      "creator": "Book of Changes Academy; Zhouyi Zhengyi text base",
+      "year": "classical text / digital edition",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/04-meng",
+      "use": "Cross-check Meng hexagram and six line statements; compare print witnesses",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-09",
+      "module": "Kinh Dịch",
+      "title": "Chinese Text Project — Zhouyi index and variants",
+      "creator": "Chinese Text Project",
+      "year": "digital text database",
+      "url": "https://ctext.org/book-of-changes",
+      "use": "Cross-check received text and parallel editions; not a substitute for print collation",
+      "status": "digital_text_database"
+    },
+    {
+      "source_id": "SRC-KD-10",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xu hexagram and line statements",
+      "creator": "Zhouyi Reference / Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bagua.info/en/hexagrams/5-xu/",
+      "use": "Cross-check Xu hexagram and six line statements; collate with print witness",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-11",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Song hexagram and line statements",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-6",
+      "use": "Cross-check Song original Chinese line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-12",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Shi hexagram and line statements",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-7",
+      "use": "Cross-check Shi original Chinese line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-13",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Bi hexagram and line statements",
+      "creator": "Book of Changes Academy / Chinese Text Project",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/08-bi",
+      "use": "Cross-check Bi hexagram and six line statements; compare print witness",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-14",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xiao Xu hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://mouseia.org/texts/i-ching/section-9",
+      "use": "Cross-check original Chinese text for hexagram 9; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-15",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Lü hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-10",
+      "use": "Cross-check original Chinese text for hexagram 10; note textual variant at top line",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-16",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Tai hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/11-tai",
+      "use": "Cross-check Tai hexagram and line statements; compare print witness",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-17",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Pi hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/12",
+      "use": "Cross-check Pi hexagram and line statements; compare print witness",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-18",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Tong Ren hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-13",
+      "use": "Cross-check original Chinese; collate variants in lines 4 and 5",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-19",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da You hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-14",
+      "use": "Cross-check original Chinese; variant 亨/享 and 彭/尫 require print collation",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-20",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Qian (Modesty) hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-15",
+      "use": "Cross-check original Chinese; distinguish from Qian 乾 by ID and trigram",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-21",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Yu hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-16",
+      "use": "Cross-check original Chinese; line 4 variant needs print collation",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-22",
+      "module": "Kinh Dịch",
+      "title": "The Zhou Changes: Received Text and Early Manuscripts",
+      "creator": "Edward L. Shaughnessy",
+      "year": 2022,
+      "url": "https://brill.com/downloadpdf/book/9789004513945/BP000002.pdf",
+      "use": "Textual history and variants of the received text and early manuscripts",
+      "status": "open_access_academic_chapter"
+    },
+    {
+      "source_id": "SRC-KD-23",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Sui hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-17",
+      "use": "Cross-check received Chinese text for Sui; compare with Wikisource and Yijing print witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-24",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gu hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-18",
+      "use": "Cross-check received Chinese text for Gu; compare family terms and line variants",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-25",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Lin hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-19",
+      "use": "Cross-check received Chinese text for Lin; compare with independent Chinese text transcription",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-26",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Guan hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-20",
+      "use": "Cross-check received Chinese text for Guan; compare with Wikisource and National Diet Library witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-27",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi Guan hexagram — National Diet Library print witness",
+      "creator": "National Diet Library / Theosis Library",
+      "year": "1596 print witness",
+      "url": "https://theosislibrary.com/library/verified-yijing-20-guan",
+      "use": "Image-backed witness check for Guan lines; the site's received text is not a transcription of the print, inspect scan directly",
+      "status": "manuscript_print_witness"
+    },
+    {
+      "source_id": "SRC-KD-28",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Shi He hexagram and lines",
+      "creator": "Book of Changes Academy / received text",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/21-shihe",
+      "use": "Cross-check Shi He judgment, legal metaphor and line statements; do not reuse modern translation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-29",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Bi (Grace) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/22",
+      "use": "Cross-check received Chinese text and line statements; compare print edition",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-30",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Bo (Splitting Apart) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/23",
+      "use": "Cross-check received Chinese text and line statements; compare print edition",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-31",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Fu (Return) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/24",
+      "use": "Cross-check received Chinese text and line statements; compare print edition",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-32",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Wu Wang hexagram and lines",
+      "creator": "Mouseia / Cercle-Yijing Chinese text",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-25",
+      "use": "Cross-check Wu Wang original text and line statements; compare print witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-33",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da Xu hexagram and lines",
+      "creator": "Cercle-Yijing Chinese text / Zhu Xi Zhouyi Benyi",
+      "year": "digital transcription",
+      "url": "https://cercle-yijing.net/wp/wp-content/uploads/2021/10/Texte-chinois-YiJing.pdf",
+      "use": "Cross-check Da Xu judgment and six line statements; inspect page 26-27",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-34",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Yi hexagram and lines",
+      "creator": "Bagua.info / received Zhouyi text",
+      "year": "digital transcription",
+      "url": "https://bagua.info/en/hexagrams/27-yi-nourishment/",
+      "use": "Cross-check Yi judgment and six line statements; compare alternate line 4/5 readings",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-35",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da Guo hexagram and lines",
+      "creator": "Mouseia / Cercle-Yijing Chinese text",
+      "year": "digital transcription",
+      "url": "https://mouseia.org/texts/i-ching/section-28",
+      "use": "Cross-check Da Guo original text and six line statements; compare print witness",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-36",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kan hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/29-kan",
+      "use": "Cross-check Kan judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-37",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Li hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/30-li",
+      "use": "Cross-check Li judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-38",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xian hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/31-xian",
+      "use": "Cross-check Xian judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-39",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Heng hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/32-heng",
+      "use": "Cross-check Heng judgment and line statements; inspect classical Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-40",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Dun hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/33-dun",
+      "use": "Cross-check Dun judgment and line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-41",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Da Zhuang hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/34",
+      "use": "Cross-check Da Zhuang six lines; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-42",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jin hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/35-jin",
+      "use": "Cross-check Jin judgment and six lines; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-43",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ming Yi hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/36",
+      "use": "Cross-check Ming Yi judgment and six lines; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-44",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jia Ren hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/37-jiaren",
+      "use": "Cross-check Jia Ren judgment and line statements; annotate historical gender hierarchy",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-45",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kui hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/38-kui",
+      "use": "Cross-check Kui judgment and line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-46",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jian hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/39",
+      "use": "Cross-check Jian judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-47",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jie hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/40",
+      "use": "Cross-check Jie judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-48",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Sun hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/41",
+      "use": "Cross-check Sun judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-49",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Yi (Increase) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/42",
+      "use": "Cross-check Yi judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-50",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Guai hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/43",
+      "use": "Cross-check Guai judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-51",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gou hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/44",
+      "use": "Cross-check Gou judgment and six line statements; annotate historical gender hierarchy",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-52",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Cui hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/45-cui",
+      "use": "Cross-check Cui judgment and six line statements; ritual references require historical annotation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-53",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Sheng hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/46-sheng",
+      "use": "Cross-check Sheng judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-54",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Kun (Oppression) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/47",
+      "use": "Cross-check Kun judgment and six line statements; distinguish from Kun 坤 by hexagram number",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-55",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jing (The Well) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/48",
+      "use": "Cross-check Jing judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-56",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ge (Revolution) hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/49-ge",
+      "use": "Cross-check Ge judgment and six line statements; distinguish historical political revolution from modern activism",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-57",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ding (The Cauldron) hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/50-ding",
+      "use": "Cross-check Ding judgment and six line statements; ritual and gendered references require annotation",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-58",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Zhen (The Arousing) hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://mouseia.org/texts/i-ching/section-51",
+      "use": "Cross-check original Chinese judgment and six line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-59",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gen (Keeping Still) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/52-gen",
+      "use": "Cross-check Gen judgment and six line statements; distinguish stopping from avoidance",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-60",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jian (Gradual Progress) hexagram and lines",
+      "creator": "Chinese Text Project / Mouseia",
+      "year": "classical text / digital transcription",
+      "url": "https://ctext.org/book-of-changes/jian1",
+      "use": "Cross-check Jian judgment and six line statements; note marriage language as historical context",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-61",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Gui Mei hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/54",
+      "use": "Cross-check Gui Mei judgment and six line statements; annotate historical marriage hierarchy",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-62",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Feng (Abundance) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/55",
+      "use": "Cross-check Feng judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-63",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Lü (The Wanderer) hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/56",
+      "use": "Cross-check Lü judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-64",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xun hexagram and lines",
+      "creator": "Mouseia / Chinese classical text transcription",
+      "year": "digital transcription",
+      "url": "https://en.mouseia.org/texts/i-ching/section-57",
+      "use": "Cross-check Xun judgment and six line statements; translation not reused",
+      "status": "digital_text_secondary"
+    },
+    {
+      "source_id": "SRC-KD-65",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Dui hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/58",
+      "use": "Cross-check Dui judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-66",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Huan hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/59",
+      "use": "Cross-check Huan judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-67",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Jie (Limitation) hexagram and lines",
+      "creator": "Wikisource / Chinese classic transcription",
+      "year": "classical text / digital transcription",
+      "url": "https://zh.wikisource.org/wiki/周易/節",
+      "use": "Cross-check Jie received text and six lines; compare print witness",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-68",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Zhong Fu hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/61-zhongfu",
+      "use": "Cross-check Zhong Fu judgment and six line statements; inspect classical text only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-69",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Xiao Guo hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/62",
+      "use": "Cross-check Xiao Guo judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-70",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Ji Ji hexagram and lines",
+      "creator": "Book of Changes Academy / Zhouyi Zhengyi text base",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/texts/zhouyi-zhushu/63-jiji",
+      "use": "Cross-check Ji Ji judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    },
+    {
+      "source_id": "SRC-KD-71",
+      "module": "Kinh Dịch",
+      "title": "Zhouyi — Wei Ji hexagram and lines",
+      "creator": "Book of Changes Academy",
+      "year": "classical text / digital transcription",
+      "url": "https://bookofchanges.academy/hexagrams/64",
+      "use": "Cross-check Wei Ji judgment and six line statements; inspect original Chinese only",
+      "status": "primary_text_digital_transcription"
+    }
+  ]
+}

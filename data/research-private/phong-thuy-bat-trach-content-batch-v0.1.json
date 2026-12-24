@@ -1,0 +1,156 @@
+{
+  "module_id": "PHONG_THUY_BAT_TRACH",
+  "module_name": "Phong thủy Bát Trạch",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "PTBT-001",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Bát Trạch là một trường phái riêng",
+      "content": "Bát Trạch là một hệ thống phân loại phương vị nhà và người theo quy tắc riêng. Không nhập kết quả Bát Trạch vào Huyền Không Phi Tinh hoặc Tam Hợp rồi gọi chung là một phép tính phong thủy thống nhất.",
+      "key_points": [
+        "Mỗi trường phái có engine riêng",
+        "Ghi rõ biến thể đang dùng"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-002",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Đầu vào người và nhà",
+      "content": "Một phép tính Bát Trạch thường cần năm sinh và quy ước phân nhóm người, cùng dữ liệu hướng nhà. Các quy tắc quy đổi năm âm/dương, giới tính theo quy ước truyền thống và ranh giới năm phải được mô tả minh bạch; không suy đoán dữ liệu còn thiếu.",
+      "key_points": [
+        "Không tự điền năm hoặc hướng",
+        "Ghi rõ biến thể công thức"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-003",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Hướng nhà phải đo được",
+      "content": "Không lấy hướng cửa chính, hướng ban công và hướng mặt tiền thay thế cho nhau nếu chưa định nghĩa tiêu chí. Hồ sơ đo phải ghi vị trí đứng, hướng nhìn, thiết bị, độ chính xác và số lần đo; ảnh chụp la bàn đơn lẻ không đủ làm dữ liệu chuẩn.",
+      "key_points": [
+        "Định nghĩa mặt đo",
+        "Lưu sai số và nguồn đo"
+      ],
+      "internal_provenance": [
+        "SRC-FS-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-004",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "La bàn từ và Bắc thật",
+      "content": "La bàn điện thoại thường đo Bắc từ và chịu ảnh hưởng kim loại, nam châm, thiết bị điện. Bắc từ khác Bắc thật; nếu quy tắc trường phái yêu cầu hiệu chỉnh, phải có tọa độ, ngày đo và mô hình từ trường phù hợp.",
+      "key_points": [
+        "Không coi số đo điện thoại là tuyệt đối",
+        "Hiệu chỉnh phải được ghi lại"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-005",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Tám hướng và nhãn cát-hung",
+      "content": "Các nhãn Sinh Khí, Thiên Y, Diên Niên, Phục Vị và các hướng còn lại thuộc hệ thống diễn giải Bát Trạch. Chúng không phải kết quả đo lường khoa học về sức khỏe, tài chính hay tuổi thọ; cần trình bày như thuật ngữ truyền thống.",
+      "key_points": [
+        "Giải nghĩa nhãn trong đúng hệ",
+        "Không hứa hẹn kết quả đời sống"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-006",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Không thay thế khảo sát công trình",
+      "content": "Một căn nhà cần đánh giá ánh sáng, thông gió, độ ẩm, tiếng ồn, thoát nước, kết cấu và an toàn thực tế. Những yếu tố này có thể đo và cải thiện độc lập với hệ biểu tượng phương vị.",
+      "key_points": [
+        "Đặt an toàn xây dựng lên trước",
+        "Tách đo đạc môi trường khỏi luận giải"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-007",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Bằng chứng thực nghiệm",
+      "content": "Tổng quan hệ thống năm 2023 ghi nhận một số liên hệ với quyết định mua nhà và đặc điểm môi trường, nhưng chất lượng nghiên cứu và cỡ mẫu còn hạn chế; ảnh hưởng lên kết quả con người chưa được xác lập. Không được trích các liên hệ này thành bằng chứng rằng Bát Trạch dự báo vận mệnh.",
+      "key_points": [
+        "Phân biệt liên hệ và nhân quả",
+        "Không khái quát quá phạm vi nghiên cứu"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTBT-008",
+      "module_id": "PHONG_THUY_BAT_TRACH",
+      "title": "Giới hạn tư vấn",
+      "content": "Báo cáo Bát Trạch nên ghi rõ trường phái, dữ liệu đo và giới hạn. Không khuyên khách bỏ nhà, vay tiền, ly hôn, chữa bệnh hoặc đưa quyết định pháp lý dựa trên nhãn cát-hung.",
+      "key_points": [
+        "Không tạo áp lực mua vật phẩm",
+        "Không thay chuyên gia kỹ thuật"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01",
+        "SRC-FS-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

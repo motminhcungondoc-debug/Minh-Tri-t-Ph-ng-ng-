@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Khuê 睽",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-KUI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽",
+      "classical_text": "睽：小事吉。",
+      "content": "Quẻ Khuê nói về sự khác biệt và đối lập giữa các bên. Quái từ cho rằng việc nhỏ có thể thuận trong hoàn cảnh chưa đủ đồng thuận cho việc lớn. Bản diễn giải dự án nhấn mạnh chấp nhận khác biệt, tìm điểm hợp tác nhỏ và không ép mọi người phải giống nhau.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽 — Sơ Cửu 初九",
+      "classical_text": "初九：悔亡。喪馬勿逐，自復。見惡人，无咎。",
+      "content": "Hào đầu nói đến việc ngựa mất nhưng không cần đuổi theo, rồi có thể tự quay lại; đồng thời phải gặp người mình không ưa mà không mắc lỗi. Cách đọc hiện đại nhấn mạnh không cưỡng ép quan hệ và không leo thang hiểu lầm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽 — Cửu Nhị 九二",
+      "classical_text": "九二：遇主于巷，无咎。",
+      "content": "Hào hai mô tả cuộc gặp người chủ trong ngõ nhỏ, không theo nghi thức chính thức. Cách đọc dự án nhấn mạnh đối thoại trực tiếp, giản dị có thể tháo gỡ hiểu lầm; không phải lời dự báo gặp người có quyền.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽 — Lục Tam 六三",
+      "classical_text": "六三：見輿曳，其牛掣，其人天且劓，无初有終。",
+      "content": "Hào ba có hình ảnh xe bị kéo, bò bị giữ và hình phạt thân thể trong xã hội cổ. Cần chú giải lịch sử, không cổ vũ bạo lực hoặc làm nhục; cách đọc hiện đại nhấn mạnh tiến trình có thể khởi đầu khó khăn nhưng cần đánh giá lại khi có dữ kiện mới.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽 — Cửu Tứ 九四",
+      "classical_text": "九四：睽孤，遇元夫，交孚。厲，无咎。",
+      "content": "Hào bốn mô tả người cô lập gặp được người đáng tin và hình thành tín nhiệm. Cách đọc dự án nhấn mạnh tìm một đối tác có nguyên tắc chung thay vì cố thuyết phục cả đám đông.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽 — Lục Ngũ 六五",
+      "classical_text": "六五：悔亡。厥宗噬膚，往何咎。",
+      "content": "Hào năm dùng hình ảnh người thân cận cắn xuyên lớp bọc để lộ sự thật. Cách đọc hiện đại nhấn mạnh khi hiểu lầm được tháo gỡ, cần chủ động gặp gỡ và hợp tác; không khuyến khích gây tổn thương.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khuê 睽 — Thượng Cửu 上九",
+      "classical_text": "上九：睽孤，見豕負塗，載鬼一車；先張之弧，後說之弧；匪寇婚媾，往遇雨則吉。",
+      "content": "Hào cuối mô tả người cô lập nhìn nhầm đối tượng thành nguy hiểm, rồi nhận ra đó không phải kẻ cướp. Cách đọc dự án nhấn mạnh kiểm tra nhận định trước khi phản ứng; không dùng hình ảnh để dự báo hôn nhân hoặc khuyến khích vũ khí.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-45"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

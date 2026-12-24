@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Nhu 需",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-XU-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需",
+      "classical_text": "需：有孚，光亨，貞吉，利涉大川。",
+      "content": "Quẻ Nhu đặt hình tượng chờ đợi trước hiểm trở, nhưng không khuyên ngồi yên vô thời hạn. Sự chờ đợi cần có tín nhiệm, chuẩn bị và nhận biết khi nào điều kiện đã đủ để tiến. Bản diễn giải dự án nhấn mạnh chờ có chủ đích, không phải trì hoãn vì sợ hãi.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XU-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需 — Sơ Cửu 初九",
+      "classical_text": "初九：需于郊，利用恆，无咎。",
+      "content": "Chờ ở ngoại ô là hình ảnh giữ khoảng cách với hiểm trở khi chưa cần tiếp cận. Cách đọc hiện đại là duy trì nề nếp và kiên nhẫn trong vùng an toàn; không biến “chờ” thành bỏ mặc trách nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XU-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需 — Cửu Nhị 九二",
+      "classical_text": "九二：需于沙，小有言，終吉。",
+      "content": "Chờ trên bãi cát cho thấy đã gần vùng khó khăn và có thể gặp lời bàn tán nhỏ. Hào nhấn mạnh giữ vững và không phản ứng quá mức; không phải lời bảo đảm rằng mọi tranh cãi sẽ tự kết thúc tốt.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XU-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需 — Cửu Tam 九三",
+      "classical_text": "九三：需于泥，致寇至。",
+      "content": "Chờ trong bùn làm tăng nguy cơ bị cuốn vào rắc rối. Cách đọc dự án nhắc kiểm tra vị trí và điều kiện mình đang đứng; không tiến sâu khi chưa có lối thoát hoặc thông tin đủ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XU-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需 — Lục Tứ 六四",
+      "classical_text": "六四：需于血，出自穴。",
+      "content": "Hào bốn dùng hình ảnh nguy hiểm và thoát khỏi hang. Cần đọc như một cảnh huống biểu tượng trong văn bản, không dự đoán chấn thương hoặc bệnh tật. Cách đọc thực hành là ưu tiên thoát khỏi tình huống nguy hiểm bằng hỗ trợ thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XU-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需 — Cửu Ngũ 九五",
+      "classical_text": "九五：需于酒食，貞吉。",
+      "content": "Hào năm mô tả chờ trong trạng thái có thức ăn và tiệc đãi. Cách đọc hiện đại nhấn mạnh chuẩn bị nguồn lực và giữ chính đáng trong lúc chờ; không đồng nhất với lời hứa giàu sang.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-XU-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Nhu 需 — Thượng Lục 上六",
+      "classical_text": "上六：入于穴，有不速之客三人來，敬之終吉。",
+      "content": "Hào cuối mô tả người ở trong hang và ba vị khách đến không hẹn; tiếp đãi kính trọng thì kết thúc thuận. Cách đọc dự án nhấn vào sự cởi mở có cân nhắc trước sự trợ giúp bất ngờ; không khuyên tin người lạ vô điều kiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-10"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

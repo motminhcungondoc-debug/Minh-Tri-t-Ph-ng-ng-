@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Khảm 坎",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-KAN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎",
+      "classical_text": "習坎：有孚，維心亨，行有尚。",
+      "content": "Quẻ Khảm gồm hai quái Khảm chồng lên nhau, biểu tượng cho hiểm trở lặp lại. Quái từ nhấn mạnh lòng tin và sự thông suốt bên trong khi đi qua nguy hiểm; không khuyến khích lao vào rủi ro. Bản diễn giải dự án ưu tiên đánh giá nguy cơ, tìm bước nhỏ và giữ đường thoát.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KAN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎 — Sơ Lục 初六",
+      "classical_text": "初六：習坎，入于坎窞，凶。",
+      "content": "Hào đầu mô tả rơi sâu vào hố trong hố. Cách đọc hiện đại nhấn mạnh nguy cơ lặp lại sai lầm vì đã quen với tình trạng nguy hiểm; không dự báo tai nạn hoặc hố sâu theo nghĩa đen.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KAN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎 — Cửu Nhị 九二",
+      "classical_text": "九二：坎有險，求小得。",
+      "content": "Hào hai thừa nhận hiểm nguy vẫn còn và khuyên chỉ tìm điều nhỏ có thể đạt. Cách đọc dự án nhấn mạnh ưu tiên an toàn, chia nhỏ mục tiêu và không đặt kỳ vọng lớn khi nguồn lực hạn chế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KAN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎 — Lục Tam 六三",
+      "classical_text": "六三：來之坎坎，險且枕，入于坎窞，勿用。",
+      "content": "Hào ba mô tả cả tiến lẫn lui đều gặp hiểm trở. Cách đọc hiện đại khuyên không hành động hấp tấp khi mọi hướng đều chưa an toàn; cần chờ thông tin hoặc trợ giúp, không xem đây là mệnh lệnh bất động tuyệt đối.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KAN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎 — Lục Tứ 六四",
+      "classical_text": "六四：樽酒簋貳，用缶，納約自牖，終无咎。",
+      "content": "Hào bốn dùng hình ảnh lễ vật giản dị và đưa lời ước qua cửa sổ. Đây là bối cảnh nghi lễ cổ, không phải hướng dẫn cúng tế; cách đọc hiện đại nhấn mạnh sự chân thành và linh hoạt khi nguồn lực ít.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KAN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎 — Cửu Ngũ 九五",
+      "classical_text": "九五：坎不盈，祗既平，无咎。",
+      "content": "Hào năm nói đến hố nước chưa đầy nhưng dần được san bằng. Cách đọc dự án nhấn mạnh giải quyết nguy cơ từng bước, không cần phô trương hoặc cố làm quá sức.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KAN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khảm 坎 — Thượng Lục 上六",
+      "classical_text": "上六：係用徽纆，寘于叢棘，三歲不得，凶。",
+      "content": "Hào cuối mô tả bị trói và giam trong bụi gai trong thời gian dài. Đây là hình tượng cảnh báo hậu quả của sự mắc kẹt kéo dài, không phải dự báo tù tội hoặc một thời hạn ba năm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-36"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

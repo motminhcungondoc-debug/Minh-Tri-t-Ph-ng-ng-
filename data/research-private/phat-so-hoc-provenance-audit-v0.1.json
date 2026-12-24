@@ -1,0 +1,362 @@
+{
+  "module_id": "PHAT_SO_HOC",
+  "audit_version": "0.1.0",
+  "created_at": "2026-12-21",
+  "scope": "69 original records across four legacy content-block files",
+  "distinct_provenance_notes": 47,
+  "normalized_source_ids": 0,
+  "warning": "These legacy provenance strings are free-text notes, not normalized source IDs. Do not treat them as verified citations. Each group requires source identification, edition/page, rights and independent review.",
+  "groups": [
+    {
+      "provenance_note": "Đặc tả Phật Số Học Minh Triết v1.0",
+      "block_ids": [
+        "PSH-FND-001",
+        "PSH-FND-002"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Phật học căn bản; cần bổ sung nguồn sơ cấp và ấn bản cụ thể trước public",
+      "block_ids": [
+        "PSH-BUD-001"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Khái niệm duyên khởi; cần reviewer Phật học đối chiếu cách diễn đạt",
+      "block_ids": [
+        "PSH-BUD-002"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Khung Ngũ uẩn trong Phật học; cần nguồn và truyền thống cụ thể",
+      "block_ids": [
+        "PSH-BUD-003"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Nguyên tắc tối thiểu hóa dữ liệu và consent trong đặc tả sản phẩm",
+      "block_ids": [
+        "PSH-DATA-001"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Khung thực hành ra quyết định của dự án",
+      "block_ids": [
+        "PSH-ACT-001"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Đặc tả phương pháp Phật Số Học Minh Triết",
+      "block_ids": [
+        "PSH-LIMIT-001"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Nguyên tắc đạo đức sản phẩm Minh Triết",
+      "block_ids": [
+        "PSH-ETH-001"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Definition of Done trong kế hoạch điều hành Phật Số Học",
+      "block_ids": [
+        "PSH-QA-001"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 56.11 — Tứ Diệu Đế và Bát Chánh Đạo; MN 10 — Tứ Niệm Xứ; SN 12.1 — Duyên khởi. Bản đối chiếu nội bộ; cần reviewer Phật học kiểm tra truyền thống, thuật ngữ và bản dịch.",
+      "block_ids": [
+        "PSH-BUD-004",
+        "PSH-BUD-005",
+        "PSH-BUD-006",
+        "PSH-BUD-007",
+        "PSH-BUD-008",
+        "PSH-BUD-009",
+        "PSH-BUD-010",
+        "PSH-BUD-011",
+        "PSH-BUD-012",
+        "PSH-BUD-013",
+        "PSH-BUD-014",
+        "PSH-BUD-015",
+        "PSH-BUD-016",
+        "PSH-BUD-017",
+        "PSH-BUD-018",
+        "PSH-BUD-019",
+        "PSH-BUD-020",
+        "PSH-BUD-021",
+        "PSH-BUD-022",
+        "PSH-BUD-023",
+        "PSH-METHOD-002",
+        "PSH-METHOD-003"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Thuật ngữ Tam Bảo trong các truyền thống Phật giáo; cần reviewer xác định truyền thống, thuật ngữ và nghi thức trước khi phát hành.",
+      "block_ids": [
+        "PSH-BUD-024"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các bản trình bày Ngũ giới trong kinh điển và truyền thống Phật giáo tại gia; cần reviewer đối chiếu dị bản và ngữ cảnh.",
+      "block_ids": [
+        "PSH-BUD-025"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các bài kinh và luận giải về brahmavihāra; cần reviewer ghi rõ hệ văn bản và truyền thống.",
+      "block_ids": [
+        "PSH-BUD-026"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các văn bản Phật giáo về anicca/vô thường; cần reviewer xác định văn bản và phạm vi diễn giải.",
+      "block_ids": [
+        "PSH-BUD-027"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các văn bản về anattā và tranh luận triết học Phật giáo; cần reviewer phân biệt truyền thống Nam truyền, Bắc truyền và các hệ luận giải.",
+      "block_ids": [
+        "PSH-BUD-028"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các văn bản về kamma/karma và ý chí tác ý; cần reviewer so sánh cách hiểu giữa các truyền thống.",
+      "block_ids": [
+        "PSH-BUD-029"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các văn bản và truyền thống giảng dạy về dāna; cần reviewer xác định ngữ cảnh và khác biệt truyền thống.",
+      "block_ids": [
+        "PSH-BUD-030"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 56.11 và các giải thích về hai cực đoan/trung đạo; cần reviewer kiểm tra cách dịch và phạm vi áp dụng.",
+      "block_ids": [
+        "PSH-BUD-031"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Phương pháp biên tập và kiểm soát nhận định do dự án xây dựng; cần reviewer phương pháp nghiên cứu.",
+      "block_ids": [
+        "PSH-METHOD-004"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Đặc tả đầu vào và nguyên tắc tối thiểu hóa dữ liệu của dự án; cần review kỹ thuật và quyền riêng tư.",
+      "block_ids": [
+        "PSH-METHOD-005"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Quy trình đối chiếu văn bản và biên tập đa truyền thống của dự án; cần reviewer Phật học.",
+      "block_ids": [
+        "PSH-METHOD-006"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Nguyên tắc consent, tối thiểu hóa dữ liệu và thiết kế câu hỏi của dự án; cần privacy review.",
+      "block_ids": [
+        "PSH-METHOD-007"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Đạo đức sản phẩm và tiêu chuẩn fulfillment do dự án xây dựng; cần Founder và QA review.",
+      "block_ids": [
+        "PSH-METHOD-008"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Phương pháp QA nội dung và kiểm tra trùng lặp ngữ nghĩa của dự án; cần reviewer phương pháp.",
+      "block_ids": [
+        "PSH-METHOD-009"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Quy trình QA AI và kiểm soát phát hành của dự án; cần reviewer độc lập.",
+      "block_ids": [
+        "PSH-METHOD-010"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Chuẩn báo cáo minh bạch và quản trị bất định do dự án xây dựng; cần QA review.",
+      "block_ids": [
+        "PSH-METHOD-011"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Quyết định kiến trúc phương pháp Phật Số Học của Founder; cần reviewer Phật học và phương pháp nghiên cứu.",
+      "block_ids": [
+        "PSH-METHOD-012"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 49 — Sammappadhāna-saṃyutta; đối chiếu DN 22/MN 10 và bản dịch Pāli trước khi nghiệm thu.",
+      "block_ids": [
+        "PSH-BUD-032"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 51.1 Apārasutta; SN 51 — Iddhipāda-saṃyutta; cần reviewer xác định thuật ngữ Hán-Việt và cách dịch.",
+      "block_ids": [
+        "PSH-BUD-033"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 48.10 Indriyavibhaṅga Sutta; đối chiếu SN 48 và các bản dịch khác.",
+      "block_ids": [
+        "PSH-BUD-034"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 50 — Balasaṃyutta; đối chiếu SN 48.10 về năm căn; cần reviewer xác minh các bản song hành.",
+      "block_ids": [
+        "PSH-BUD-035"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 46 — Bojjhaṅga-saṃyutta; SN 46.51 Āhāra Sutta; cần đối chiếu thuật ngữ Pāli.",
+      "block_ids": [
+        "PSH-BUD-036"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các bộ SN 45–51 và hệ thống bodhipakkhiyā-dhammā; cần chuyên gia Phật học xác nhận lịch sử hệ thống hóa và dị bản.",
+      "block_ids": [
+        "PSH-BUD-037"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 46.40 Nīvaraṇa Sutta; MN 10 và các đoạn về triền cái trong Nikāya.",
+      "block_ids": [
+        "PSH-BUD-038"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Các đoạn về akusala-mūla trong Aṅguttara Nikāya; reviewer xác nhận số kinh và dị bản trước khi công bố.",
+      "block_ids": [
+        "PSH-BUD-039"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 12.11 Āhāra Sutta; đối chiếu SN 12.12 và các bản dịch khác.",
+      "block_ids": [
+        "PSH-BUD-040"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 35 — Saḷāyatana-saṃyutta; đối chiếu MN 148 và SN 12.1.",
+      "block_ids": [
+        "PSH-BUD-041"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "MN 140 Dhātuvibhaṅga Sutta; cần đối chiếu bản dịch thuật ngữ sáu giới.",
+      "block_ids": [
+        "PSH-BUD-042"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "MN 115 Bahudhātuka Sutta và các phân tích về dhātu trong Nikāya/A-tỳ-đàm; reviewer xác nhận bảng thuật ngữ.",
+      "block_ids": [
+        "PSH-BUD-043"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "DN 13 Tevijja Sutta; MN 7 và các bài kinh về mettā, karuṇā, muditā, upekkhā; reviewer xác nhận phạm vi truyền thống.",
+      "block_ids": [
+        "PSH-BUD-044"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Văn học Bát-nhã và các luận giải Đại thừa về ṣaṭ-pāramitā; cần chuyên gia Đại thừa thẩm định.",
+      "block_ids": [
+        "PSH-BUD-045"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "Buddhavaṃsa và truyền thống chú giải Theravāda về dasa-pāramī; cần học giả Theravāda xác nhận lịch sử văn bản.",
+      "block_ids": [
+        "PSH-BUD-046"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "AN 8.6 Dutiyalokadhammasutta; đối chiếu các bản dịch gain/loss, fame/disrepute, praise/blame, pleasure/pain.",
+      "block_ids": [
+        "PSH-BUD-047"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 22.59 Anattalakkhaṇa Sutta; đối chiếu SN 22 và các văn bản về anicca, dukkha, anattā.",
+      "block_ids": [
+        "PSH-BUD-048"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "SN 36.6 Sallasutta; đối chiếu bản dịch Thanissaro, Nyanaponika và Bhikkhu Bodhi.",
+      "block_ids": [
+        "PSH-BUD-049"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "MN 9 Sammādiṭṭhi Sutta; đối chiếu các cách dịch upādāna và bốn loại thủ.",
+      "block_ids": [
+        "PSH-BUD-050"
+      ],
+      "status": "needs_source_resolution"
+    },
+    {
+      "provenance_note": "MN 9 Sammādiṭṭhi Sutta; MN 2 Sabbāsava Sutta; cần reviewer thống nhất thuật ngữ Pāli–Hán Việt.",
+      "block_ids": [
+        "PSH-BUD-051"
+      ],
+      "status": "needs_source_resolution"
+    }
+  ]
+}

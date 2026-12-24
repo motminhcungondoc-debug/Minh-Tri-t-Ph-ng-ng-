@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Sư 師",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-SHI-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師",
+      "classical_text": "師：貞，丈人吉，无咎。",
+      "content": "Quẻ Sư sử dụng hình tượng quân đội và tổ chức lực lượng trong xã hội cổ. Trọng tâm văn bản là kỷ luật, trách nhiệm chỉ huy và khả năng duy trì trật tự tập thể; không được dùng làm lời cổ vũ chiến tranh hoặc bạo lực. Bản diễn giải dự án ưu tiên chuyển thành bài học về tổ chức, trách nhiệm và bảo vệ người tham gia.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SHI-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師 — Sơ Lục 初六",
+      "classical_text": "初六：師出以律，否臧凶。",
+      "content": "Lực lượng xuất phát phải có kỷ luật; nếu trật tự ban đầu không tốt thì nguy cơ thất bại tăng. Cách đọc hiện đại nhấn mạnh quy trình, phân quyền và trách nhiệm trước khi triển khai công việc tập thể.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SHI-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師 — Cửu Nhị 九二",
+      "classical_text": "九二：在師中吉，无咎；王三錫命。",
+      "content": "Người chỉ huy ở giữa tập thể và được giao trọng trách. Cách đọc dự án nhấn mạnh lãnh đạo phải chia sẻ hoàn cảnh, chịu trách nhiệm và được trao quyền đúng quy trình; không phải lời ca ngợi quyền lực tuyệt đối.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SHI-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師 — Lục Tam 六三",
+      "classical_text": "六三：師或輿尸，凶。",
+      "content": "Hào ba dùng hình ảnh xe chở thi thể để cảnh báo hậu quả khi chỉ huy hoặc tổ chức sai. Không dùng để dự báo thương vong; trong ứng dụng hiện đại, đây là lời nhắc phải đánh giá rủi ro và bảo vệ con người trước mục tiêu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SHI-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師 — Lục Tứ 六四",
+      "classical_text": "六四：師左次，无咎。",
+      "content": "Hào bốn mô tả việc lui về đóng quân đúng lúc và không bị quy lỗi. Cách đọc hiện đại nhấn mạnh rút lui có tổ chức có thể là lựa chọn có trách nhiệm, không phải thất bại đáng xấu hổ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SHI-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師 — Lục Ngũ 六五",
+      "classical_text": "六五：田有禽，利執言，无咎。長子帥師，弟子輿尸，貞凶。",
+      "content": "Hào năm nói đến việc xác định mục tiêu và chọn người có năng lực phù hợp để chỉ huy; phần sau dùng trật tự tuổi tác trong xã hội cổ. Không áp đặt thứ bậc giới/tuổi hiện đại; cần đọc như cảnh báo về phân công sai người và trách nhiệm chỉ huy.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-SHI-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Sư 師 — Thượng Lục 上六",
+      "classical_text": "上六：大君有命，開國承家，小人勿用。",
+      "content": "Hào cuối nói đến việc phân bổ chức trách sau khi hoàn thành công việc chung. Cách đọc hiện đại nhấn mạnh tiêu chuẩn năng lực và liêm chính khi giao nhiệm vụ; không dùng nhãn “tiểu nhân” để xúc phạm người dùng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-12"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

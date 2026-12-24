@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Ký Tế 既濟",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JIJI63-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟",
+      "classical_text": "既濟：亨，小利貞。初吉終亂。",
+      "content": "Quẻ Ký Tế nói về việc đã qua sông hoặc hoàn thành một công việc. Quái từ cảnh báo thuận lợi ban đầu có thể dẫn đến rối loạn về sau nếu chủ quan. Bản diễn giải dự án nhấn mạnh kiểm tra sau hoàn thành, duy trì bảo trì và không ngừng cải thiện; không coi quẻ là lời xác nhận mọi việc đã xong.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIJI63-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟 — Sơ Cửu 初九",
+      "classical_text": "初九：曳其輪，濡其尾，无咎。",
+      "content": "Hào đầu mô tả kéo bánh xe lại và làm ướt đuôi khi qua nước, nhưng không có lỗi. Cách đọc hiện đại nhấn mạnh kiểm soát tốc độ và giữ an toàn ngay cả khi gần hoàn thành.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIJI63-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟 — Lục Nhị 六二",
+      "classical_text": "六二：婦喪其茀，勿逐，七日得。",
+      "content": "Hào hai dùng hình ảnh người vợ mất tấm che xe và không cần đuổi theo ngay vì có thể tìm lại. Mốc bảy ngày là thời gian biểu tượng, không phải dự báo; nội dung hôn nhân thuộc bối cảnh cổ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIJI63-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟 — Cửu Tam 九三",
+      "classical_text": "九三：高宗伐鬼方，三年克之，小人勿用。",
+      "content": "Hào ba nhắc đến cuộc chinh phạt Quỷ Phương dưới thời Cao Tông trong văn cảnh lịch sử/truyền thuyết. Không dùng để cổ vũ chiến tranh; mốc ba năm không phải thời hạn dự báo. Cách đọc hiện đại nhấn mạnh việc lớn cần thời gian và người có năng lực.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIJI63-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟 — Lục Tứ 六四",
+      "classical_text": "六四：繻有衣袽，終日戒。",
+      "content": "Hào bốn nói đến chuẩn bị vật liệu vá thuyền và cảnh giác suốt ngày. Cách đọc dự án nhấn mạnh bảo trì và phòng ngừa sau khi đã đạt kết quả; không chủ quan vì giai đoạn khó đã qua.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIJI63-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟 — Cửu Ngũ 九五",
+      "classical_text": "九五：東鄰殺牛，不如西鄰之禴祭，實受其福。",
+      "content": "Hào năm so sánh lễ vật lớn của láng giềng phía Đông với lễ vật đơn sơ nhưng thành tâm của phía Tây. Đây là văn cảnh tế lễ cổ, không phải hướng dẫn cúng; cách đọc hiện đại nhấn mạnh thành ý hơn phô trương.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIJI63-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Ký Tế 既濟 — Thượng Lục 上六",
+      "classical_text": "上六：濡其首，厲。",
+      "content": "Hào cuối mô tả người qua nước bị ướt cả đầu, cảnh báo khi hoàn thành rồi vẫn tiếp tục liều lĩnh. Không dự báo đuối nước; cách đọc hiện đại nhấn mạnh biết dừng sau khi hoàn tất và tránh tự mãn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-70"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

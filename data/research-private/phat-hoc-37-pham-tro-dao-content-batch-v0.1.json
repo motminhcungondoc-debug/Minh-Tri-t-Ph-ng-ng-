@@ -1,0 +1,956 @@
+{
+  "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+  "module_name": "37 Phẩm Trợ Đạo — profile Pāli/Theravāda",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 44,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "tradition_profile": "Pāli/Theravāda",
+  "blocks": [
+    {
+      "block_id": "37PTD-001",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "37 phẩm trợ đạo — cấu trúc",
+      "content": "Trong danh mục Pāli/Theravāda, 37 phẩm trợ đạo được trình bày thành bảy nhóm: bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi và tám chi Thánh đạo. Đây là một cấu trúc thực hành trong Phật học, không phải 37 loại người hay 37 con số dự báo.",
+      "key_points": [
+        "7 nhóm, 37 pháp",
+        "Profile này ghi rõ truyền thống Pāli/Theravāda"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-002",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Bốn niệm xứ — tổng quan",
+      "content": "Bốn niệm xứ là khung thực hành đặt niệm trên thân, thọ, tâm và pháp. Mỗi lĩnh vực được quan sát với sự tỉnh giác và hiểu biết phù hợp; không biến thành bảng điểm tính cách hoặc một bài kiểm tra năng lực.",
+      "key_points": [
+        "Thân, thọ, tâm, pháp",
+        "Không chấm điểm con người"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-003",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Bốn chánh cần — tổng quan",
+      "content": "Bốn chánh cần mô tả bốn nỗ lực đúng hướng: ngăn điều bất thiện chưa sinh, đoạn trừ điều bất thiện đã sinh, làm sinh điều thiện chưa sinh và duy trì điều thiện đã sinh. Cần giải thích như phương pháp tu tập, không phải lời khuyên tự trách.",
+      "key_points": [
+        "Ngăn, đoạn, phát sinh, duy trì",
+        "Không quy mọi khó khăn thành lỗi cá nhân"
+      ],
+      "internal_provenance": [
+        "SRC-PH-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-004",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Bốn như ý túc — tổng quan",
+      "content": "Bốn như ý túc thường được trình bày qua dục, tinh tấn, tâm và thẩm sát. Đây là các yếu tố hỗ trợ sự thành tựu trong tiến trình tu tập theo văn bản, không phải bốn loại năng lực bẩm sinh hoặc bốn kiểu tính cách.",
+      "key_points": [
+        "Dục, tinh tấn, tâm, thẩm sát",
+        "Không dùng làm trắc nghiệm năng khiếu"
+      ],
+      "internal_provenance": [
+        "SRC-PH-04"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-005",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Năm căn và năm lực — tổng quan",
+      "content": "Năm căn và năm lực có cùng năm yếu tố: tín, tấn, niệm, định và tuệ. Hai nhóm không nên bị coi là hai danh sách không liên quan; cách gọi nhấn mạnh vai trò và mức độ vững mạnh của các phẩm chất trong thực hành.",
+      "key_points": [
+        "Cùng năm yếu tố",
+        "Phân biệt chức năng theo văn bản"
+      ],
+      "internal_provenance": [
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-006",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Bảy giác chi — tổng quan",
+      "content": "Bảy giác chi gồm niệm, trạch pháp, tinh tấn, hỷ, khinh an, định và xả. Trong cách trình bày thực hành, các yếu tố cần được nuôi dưỡng cân bằng theo tình trạng; không phải danh sách để tự xếp hạng đạo đức.",
+      "key_points": [
+        "Niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả",
+        "Không biến thành điểm số"
+      ],
+      "internal_provenance": [
+        "SRC-PH-03"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-007",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Tám chi Thánh đạo — tổng quan",
+      "content": "Tám chi Thánh đạo gồm chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm và chánh định. Đây là con đường tu tập có các thành phần liên hệ, không phải tám mẹo thành công thế tục.",
+      "key_points": [
+        "Tám chi là một hệ thống thực hành",
+        "Giữ ngữ cảnh Tứ Thánh Đế"
+      ],
+      "internal_provenance": [
+        "SRC-PH-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-008",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Niệm thân",
+      "content": "Quan sát thân và các hoạt động thân thể như một đối tượng thực hành có tỉnh giác. Không đồng nhất niệm thân với việc soi xét ngoại hình hoặc theo dõi cơ thể để tự chẩn đoán bệnh.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-009",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Niệm thọ",
+      "content": "Nhận biết cảm thọ dễ chịu, khó chịu hoặc trung tính khi chúng hiện diện. Mục tiêu là thấy rõ cảm thọ, không đàn áp cảm xúc hoặc kết luận rằng cảm xúc khó chịu là sai trái.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-010",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Niệm tâm",
+      "content": "Nhận biết trạng thái tâm đang có, chẳng hạn tâm có tham hay không, tán loạn hay định tĩnh theo khung văn bản. Đây không phải công cụ chẩn đoán tâm thần hoặc đánh giá tính cách.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-011",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Niệm pháp",
+      "content": "Quán sát các nhóm pháp theo khung được văn bản hướng dẫn, như các chướng ngại và yếu tố giác ngộ. Không dùng từ “pháp” như một nhãn mơ hồ cho mọi sự kiện.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-012",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Ngăn bất thiện chưa sinh",
+      "content": "Nỗ lực phòng hộ để các trạng thái bất thiện chưa phát sinh không có điều kiện phát sinh. Trong ứng dụng hiện đại, câu hỏi phản tư có thể là: môi trường hoặc thói quen nào đang làm tăng nguy cơ phản ứng thiếu khéo léo?",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-013",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Đoạn bất thiện đã sinh",
+      "content": "Khi trạng thái bất thiện đã sinh, thực hành hướng đến nhận diện và làm nó lắng xuống bằng phương pháp phù hợp. Không diễn giải thành yêu cầu phải phủ nhận cảm xúc hoặc che giấu vấn đề.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-014",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Làm sinh thiện chưa sinh",
+      "content": "Chủ động tạo điều kiện để phẩm chất thiện chưa hiện diện có cơ hội phát triển. Ví dụ hiện đại chỉ là minh họa, không thay thế nội dung tu tập trong văn bản.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-015",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Duy trì thiện đã sinh",
+      "content": "Bảo vệ và nuôi dưỡng trạng thái thiện đã phát sinh để nó không suy giảm. Không biến việc này thành áp lực phải luôn tích cực hoặc luôn bình an.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-016",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Dục — chanda",
+      "content": "Dục trong như ý túc là sự hướng tâm/mong muốn đúng đắn trong tiến trình thực hành theo ngữ cảnh. Không đồng nhất với tham muốn chiếm hữu hoặc mọi mục tiêu đời sống.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-017",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Tinh tấn — viriya",
+      "content": "Tinh tấn là nỗ lực bền bỉ, có hướng và phù hợp với mục tiêu tu tập. Không nên diễn giải thành làm việc quá sức, bỏ qua sức khỏe hoặc tự ép buộc.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-018",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Tâm — citta",
+      "content": "Tâm trong nhóm như ý túc nhấn mạnh sự chuyên chú và hướng tâm vào việc thực hành. Không gán nó với một “loại tâm” cố định hoặc một chỉ số tính cách.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-019",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thẩm sát — vīmaṃsā",
+      "content": "Thẩm sát là sự xem xét, khảo sát và phân biệt trong tiến trình thực hành. Không đồng nhất với hoài nghi phá hoại; cũng không biến thành lời mời tin mọi khẳng định huyền bí.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-020",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Tín — saddhā",
+      "content": "Tín là niềm tin/tín tâm có vai trò trong con đường tu tập. Cần trình bày trong ngữ cảnh Phật học, không dùng để yêu cầu người dùng tin một dự báo, người xem bói hoặc dịch vụ.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-021",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Tấn — viriya",
+      "content": "Tấn là năng lực nỗ lực trong thực hành, có mặt trong cả năm căn và năm lực. Việc lặp lại cùng một thuật ngữ ở hai nhóm không có nghĩa hai mục nội dung được sao chép y nguyên; cần giải thích vai trò theo cấu trúc.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-022",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Niệm — sati",
+      "content": "Niệm là khả năng ghi nhận và duy trì sự tỉnh giác trong tiến trình tu tập. Không giản lược thành kỹ thuật thư giãn hoặc một mẹo tăng năng suất.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-023",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Định — samādhi",
+      "content": "Định là sự ổn định và tập trung của tâm theo ngữ cảnh thực hành. Không đồng nhất mọi trạng thái tập trung thông thường với định trong nghĩa giáo lý.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-024",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Tuệ — paññā",
+      "content": "Tuệ là sự hiểu biết/phân biệt đúng đắn trong tiến trình tu tập. Không đồng nhất với IQ, học vấn, trí nhớ hoặc khả năng giải quyết bài toán.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-025",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Năm lực: tín",
+      "content": "Khi trình bày tín như một lực, cần nhấn mạnh tính vững vàng của yếu tố này trong thực hành, khác với việc chỉ có một niềm tin nhất thời. Không dùng “tín lực” để biện minh cho tin mù quáng.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-026",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Năm lực: tấn",
+      "content": "Tấn lực là sự nỗ lực có sức bền và khả năng nâng đỡ tiến trình tu tập. Không cổ vũ tự làm hại sức khỏe hoặc coi nghỉ ngơi hợp lý là thiếu tinh tấn.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-027",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Năm lực: niệm",
+      "content": "Niệm lực là sự vững vàng của niệm trong thực hành. Khi biên soạn cần giữ liên hệ với năm căn, không tự thêm một định nghĩa thần kinh học chưa được kiểm chứng.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-028",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Năm lực: định",
+      "content": "Định lực là sự ổn định của tâm trong thực hành. Không tuyên bố một bài tập ngắn trong ứng dụng tương đương với thành tựu thiền định theo kinh điển.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-029",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Năm lực: tuệ",
+      "content": "Tuệ lực là sự vững mạnh của tuệ trong con đường tu tập. Không dùng nó để phân cấp người dùng hoặc gán ai đó có/không có trí tuệ chỉ từ câu trả lời trắc nghiệm.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-030",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: niệm",
+      "content": "Niệm giác chi là một yếu tố trong bảy giác chi, cần được xem trong quan hệ với các yếu tố còn lại. Không tách riêng rồi biến thành lời hứa rằng chỉ cần “sống trong hiện tại” là giải quyết mọi vấn đề.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-031",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: trạch pháp",
+      "content": "Trạch pháp giác chi là sự khảo sát và phân biệt các pháp phù hợp với tiến trình tu tập. Không biến thành khả năng phán xét người khác hoặc tin rằng mọi nhận định cá nhân đều đúng.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-032",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: tinh tấn",
+      "content": "Tinh tấn giác chi là nỗ lực hỗ trợ sự tỉnh giác và giác ngộ. Cần trình bày cùng các yếu tố cân bằng, không khuyến khích căng thẳng liên tục.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-033",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: hỷ",
+      "content": "Hỷ giác chi là yếu tố hân hoan trong tiến trình tu tập. Không đồng nhất với vui vẻ bề mặt hoặc ép người đang đau buồn phải tỏ ra tích cực.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-034",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: khinh an",
+      "content": "Khinh an giác chi là sự lắng dịu/thư thái của thân tâm theo ngữ cảnh tu tập. Không đưa ra tuyên bố y khoa về điều trị lo âu hoặc bệnh lý.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-035",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: định",
+      "content": "Định giác chi là yếu tố ổn định tâm trong nhóm bảy giác chi. Cần phân biệt với định trong các nhóm khác bằng cách giữ nguyên cấu trúc văn bản và mục tiêu giải thích.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-036",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Giác chi: xả",
+      "content": "Xả giác chi là sự quân bình và không bị cuốn theo các cực đoan trong ngữ cảnh thực hành. Không nhầm với thờ ơ, né tránh trách nhiệm hoặc không quan tâm đến người khác.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-037",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh kiến",
+      "content": "Chánh kiến là sự thấy hiểu đúng đắn theo khung giáo lý, bao gồm hiểu biết về Tứ Thánh Đế trong cách trình bày của SN 45.8. Không đồng nhất với việc có quan điểm cá nhân mạnh hoặc luôn thắng tranh luận.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-038",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh tư duy",
+      "content": "Chánh tư duy liên quan đến định hướng suy nghĩ phù hợp với con đường, thường được giải thích qua ly dục, vô sân và bất hại. Không dùng để phán xét người có suy nghĩ tiêu cực khi họ đang cần hỗ trợ.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-039",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh ngữ",
+      "content": "Chánh ngữ hướng đến lời nói chân thật, hòa hợp, có ích và đúng thời. Trong sản phẩm, có thể dùng như câu hỏi tự xem xét lời nói, không phải tiêu chuẩn để công kích người khác.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-040",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh nghiệp",
+      "content": "Chánh nghiệp liên quan đến hành động thân phù hợp với giới hạnh. Cần giải thích theo văn bản và truyền thống, không biến thành bảng đánh giá pháp lý hoặc đạo đức tuyệt đối.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-041",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh mạng",
+      "content": "Chánh mạng liên quan đến phương thức sinh kế phù hợp với con đường tu tập. Khi áp dụng hiện đại phải thận trọng với bối cảnh kinh tế, xã hội và điều kiện sinh tồn; không đổ lỗi cho người nghèo hoặc người làm nghề khó khăn.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-042",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh tinh tấn",
+      "content": "Chánh tinh tấn là nỗ lực đúng hướng trong việc ngăn và đoạn bất thiện, phát triển và duy trì thiện. Nó có quan hệ với bốn chánh cần, nhưng trong tám chi cần được giải thích theo cấu trúc Thánh đạo.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-043",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh niệm",
+      "content": "Chánh niệm là yếu tố của con đường, không chỉ là kỹ thuật tập trung chú ý. Cần liên hệ với khung niệm xứ trong văn bản và không quảng cáo như phương pháp điều trị mọi vấn đề.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "37PTD-044",
+      "module_id": "PHAT_HOC_37_PHAM_TRO_DAO",
+      "title": "Thánh đạo: chánh định",
+      "content": "Chánh định là yếu tố định tâm theo con đường và văn bản cụ thể. Không đồng nhất mọi trạng thái tập trung hoặc mọi bài tập thở ngắn với chánh định.",
+      "key_points": [
+        "Thuộc danh mục 37 phẩm trợ đạo theo profile Pāli/Theravāda",
+        "Không phải nhãn phân loại khách hàng"
+      ],
+      "internal_provenance": [
+        "SRC-PH-01",
+        "SRC-PH-02",
+        "SRC-PH-03",
+        "SRC-PH-04",
+        "SRC-PH-05"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

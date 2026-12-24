@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Cấn 艮",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-GEN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮",
+      "classical_text": "艮：艮其背，不獲其身。行其庭，不見其人，无咎。",
+      "content": "Quẻ Cấn nói về dừng lại đúng lúc và giữ tâm không bị cuốn theo chuyển động không cần thiết. Dừng đúng thời không phải trốn tránh trách nhiệm hoặc đàn áp cảm xúc; văn bản còn nhấn mạnh khi đến lúc hành động thì phải hành động. Bản diễn giải dự án tập trung vào ranh giới, sự tĩnh lặng và đúng thời.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GEN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮 — Sơ Lục 初六",
+      "classical_text": "初六：艮其趾，无咎。利永貞。",
+      "content": "Hào đầu nói đến dừng bước ngay từ bàn chân, trước khi đi xa. Cách đọc hiện đại nhấn mạnh nhận ra giới hạn sớm và giữ nguyên tắc bền vững; không phải lời khuyên ngừng mọi hoạt động.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GEN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮 — Lục Nhị 六二",
+      "classical_text": "六二：艮其腓，不拯其隨，其心不快。",
+      "content": "Hào hai mô tả chân muốn dừng nhưng vẫn bị kéo theo, khiến lòng không yên. Cách đọc dự án nhấn mạnh nhận ra áp lực khiến mình tiếp tục dù không phù hợp; cần tìm cách điều chỉnh mà không tự trách.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GEN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮 — Cửu Tam 九三",
+      "classical_text": "九三：艮其限，列其夤，厲薰心。",
+      "content": "Hào ba nói đến sự dừng cứng nhắc ở vùng thắt lưng/lưng và nỗi nguy hiểm làm nóng tâm. Cách đọc hiện đại nhấn mạnh dừng quá mức hoặc cố chặn mọi chuyển động có thể gây căng thẳng; cần linh hoạt theo thời điểm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GEN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮 — Lục Tứ 六四",
+      "classical_text": "六四：艮其身，无咎。",
+      "content": "Hào bốn nói đến giữ thân mình yên và không lỗi. Cách đọc dự án nhấn mạnh tự điều chỉnh và không can thiệp quá mức vào người khác; không đồng nhất với né tránh trách nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GEN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮 — Lục Ngũ 六五",
+      "classical_text": "六五：艮其輔，言有序，悔亡。",
+      "content": "Hào năm nói đến giữ hàm và lời nói có trật tự. Cách đọc hiện đại nhấn mạnh lời nói đúng lúc, rõ ràng và có trách nhiệm; không khuyên im lặng trước nguy cơ hoặc bất công.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-GEN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Cấn 艮 — Thượng Cửu 上九",
+      "classical_text": "上九：敦艮，吉。",
+      "content": "Hào cuối mô tả sự dừng lại chân thành và vững chắc. Cách đọc dự án nhấn mạnh bình tĩnh từ bên trong, không chỉ kìm nén biểu hiện bên ngoài; không coi sự bất động là mục tiêu tuyệt đối.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-59"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

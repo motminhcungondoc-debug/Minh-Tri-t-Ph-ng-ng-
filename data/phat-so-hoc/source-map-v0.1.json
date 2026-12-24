@@ -1,0 +1,159 @@
+{
+  "schema_version": "0.1.0",
+  "status": "internal_research_reference_map",
+  "visibility": "internal_only",
+  "policy": "Chỉ dùng cho biên tập và reviewer; không xuất các URL, citation hoặc source IDs ra giao diện công khai. Chỉ dẫn văn bản không đồng nghĩa đã xác minh bản dịch, dị bản hoặc quyền tái sử dụng.",
+  "sources": [
+    {
+      "id": "PSH-SRC-SC-SN56.11-BODHI",
+      "title": "SN 56.11 Dhammacakkappavattana Sutta",
+      "translator": "Bhikkhu Bodhi",
+      "url": "https://suttacentral.net/sn56.11/en/bodhi",
+      "use_for": [
+        "Tứ Diệu Đế",
+        "Bát Chánh Đạo"
+      ],
+      "rights_note": "Dùng để đối chiếu nội dung; không sao chép dài bản dịch."
+    },
+    {
+      "id": "PSH-SRC-SC-SN12.1-BODHI",
+      "title": "SN 12.1 Paṭiccasamuppāda Sutta",
+      "translator": "Bhikkhu Bodhi",
+      "url": "https://suttacentral.net/SN12.1/en/bodhi",
+      "use_for": [
+        "Duyên khởi"
+      ],
+      "rights_note": "Dùng để đối chiếu cấu trúc và thuật ngữ."
+    },
+    {
+      "id": "PSH-SRC-SC-MN10-SUJATO",
+      "title": "MN 10 Satipaṭṭhāna Sutta",
+      "translator": "Bhikkhu Sujato",
+      "url": "https://suttacentral.net/mn10/en/sujato",
+      "use_for": [
+        "Tứ Niệm Xứ"
+      ],
+      "rights_note": "Đối chiếu với DN 22 và các bản song hành."
+    },
+    {
+      "id": "PSH-SRC-SN51.1-SUJATO",
+      "title": "SN 51.1 Apārasutta",
+      "translator": "Bhikkhu Sujato",
+      "url": "https://suttacentral.net/sn51.1/en/sujato",
+      "use_for": [
+        "Tứ Như Ý Túc"
+      ],
+      "rights_note": "Dùng để xác minh bốn nền tảng và ngữ cảnh."
+    },
+    {
+      "id": "PSH-SRC-SN48.10-DHAMMATALKS",
+      "title": "SN 48.10 Indriya-vibhaṅga Sutta",
+      "translator": "Thanissaro Bhikkhu",
+      "url": "https://www.dhammatalks.org/suttas/SN/SN48_10.html",
+      "use_for": [
+        "Ngũ Căn"
+      ],
+      "rights_note": "Đối chiếu năm căn; không sao chép bản dịch."
+    },
+    {
+      "id": "PSH-SRC-SN46.51-SUJATO",
+      "title": "SN 46.51 Āhārasutta",
+      "translator": "Bhikkhu Sujato",
+      "url": "https://suttacentral.net/sn46.51/en/sujato",
+      "use_for": [
+        "Ngũ Triền Cái",
+        "Thất Giác Chi"
+      ],
+      "rights_note": "Đối chiếu quan hệ nuôi dưỡng và suy yếu."
+    },
+    {
+      "id": "PSH-SRC-SN46.40-DHAMMATALKS",
+      "title": "SN 46.40 Nīvaraṇa Sutta",
+      "translator": "Thanissaro Bhikkhu",
+      "url": "https://www.dhammatalks.org/suttas/SN/SN46_40.html",
+      "use_for": [
+        "Ngũ Triền Cái",
+        "Thất Giác Chi"
+      ],
+      "rights_note": "Dùng đối chiếu danh mục và ý nghĩa."
+    },
+    {
+      "id": "PSH-SRC-AN8.6-BODHI",
+      "title": "AN 8.6 Dutiyalokadhammasutta",
+      "translator": "Bhikkhu Bodhi",
+      "url": "https://suttacentral.net/an8.6/en/bodhi",
+      "use_for": [
+        "Bát Phong"
+      ],
+      "rights_note": "Đối chiếu tám điều kiện thế gian."
+    },
+    {
+      "id": "PSH-SRC-MN9-SUJATO",
+      "title": "MN 9 Sammādiṭṭhi Sutta",
+      "translator": "Bhikkhu Sujato",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/mn9.html",
+      "use_for": [
+        "Tứ Thủ",
+        "Tam Lậu"
+      ],
+      "rights_note": "Đối chiếu bốn thủ và ba lậu."
+    },
+    {
+      "id": "PSH-SRC-MN140",
+      "title": "MN 140 Dhātuvibhaṅga Sutta",
+      "translator": "Bản dịch trên SuttaCentral mirror",
+      "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/mn140.html",
+      "use_for": [
+        "Lục Đại"
+      ],
+      "rights_note": "Cần reviewer xác minh bản dịch và thuật ngữ sáu giới."
+    },
+    {
+      "id": "PSH-SRC-SN36.6-BODHI",
+      "title": "SN 36.6 Sallasutta",
+      "translator": "Bhikkhu Bodhi",
+      "url": "https://suttacentral.net/sn36.6/en/bodhi",
+      "use_for": [
+        "Tam Thọ"
+      ],
+      "rights_note": "Đối chiếu ba loại cảm thọ và hình ảnh mũi tên."
+    },
+    {
+      "id": "PSH-SRC-SN22.59-BODHI",
+      "title": "SN 22.59 Anattalakkhaṇa Sutta",
+      "translator": "Bhikkhu Bodhi",
+      "url": "https://suttacentral.net/SN22.59/en/bodhi",
+      "use_for": [
+        "Vô ngã",
+        "Năm uẩn"
+      ],
+      "rights_note": "Không giản lược vô ngã thành hư vô hoặc phủ nhận trách nhiệm."
+    },
+    {
+      "id": "PSH-SRC-SN12.11-ACCESS",
+      "title": "SN 12.11 Āhāra Sutta",
+      "translator": "Nyanaponika Thera",
+      "url": "https://accesstoinsight.org/tipitaka/sn/sn12/sn12.011.nypo",
+      "use_for": [
+        "Tứ Thực"
+      ],
+      "rights_note": "Bản dịch có quyền riêng; chỉ dùng đối chiếu, không tái xuất toàn văn."
+    },
+    {
+      "id": "PSH-SRC-MN2-BODHI",
+      "title": "MN 2 Sabbāsava Sutta",
+      "translator": "Bhikkhu Bodhi",
+      "url": "https://suttacentral.net/mn2/en/bodhi",
+      "use_for": [
+        "Lậu hoặc"
+      ],
+      "rights_note": "Đối chiếu các phương pháp đoạn trừ lậu hoặc."
+    }
+  ],
+  "reviewer_requirements": [
+    "Xác nhận Pāli và thuật ngữ Hán-Việt",
+    "Đối chiếu bản song hành và truyền thống Theravāda/Đại thừa",
+    "Kiểm tra quyền sử dụng từng bản dịch",
+    "Không cho phép suy đoán tính cách, sức khỏe, trí tuệ, nghiệp hoặc vận mệnh từ ngày sinh"
+  ]
+}

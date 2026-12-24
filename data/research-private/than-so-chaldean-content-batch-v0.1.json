@@ -1,0 +1,156 @@
+{
+  "module_id": "THAN_SO_CHALDEAN",
+  "module_name": "Thần số học Chaldean",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "CH-001",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Chaldean là module độc lập",
+      "content": "Chaldean thường được trình bày với bảng quy đổi chữ cái và cách diễn giải riêng, khác bảng Pythagoras. Dự án phải giữ hai module độc lập; không dùng một bảng mapping cho cả hai rồi đổi tên báo cáo.",
+      "key_points": [
+        "Bảng chữ cái riêng",
+        "Không chia sẻ kết quả Pythagoras"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-002",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Nguồn gốc cần kiểm chứng",
+      "content": "Các câu chuyện gán hệ Chaldean cho một nền văn minh cổ cần được đối chiếu với văn bản lịch sử, niên đại và thực hành được chứng thực. Không coi tên gọi “Chaldean” tự thân là bằng chứng về nguồn gốc Babylon cổ.",
+      "key_points": [
+        "Tách tên gọi và chứng cứ",
+        "Ghi mức độ xác thực"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-003",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Bảng chữ cái và tên tiếng Việt",
+      "content": "Trước khi hỗ trợ tên tiếng Việt, phải xác định quy tắc xử lý dấu, chữ Đ, tổ hợp chữ, tên nước ngoài và bí danh. Nếu bảng gốc không giải quyết các trường hợp này, không tự thêm quy tắc mà không ghi là mở rộng của dự án.",
+      "key_points": [
+        "Không tự suy mapping",
+        "Tạo profile mở rộng riêng"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-004",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Không trộn số Pythagoras",
+      "content": "Một kết quả Chaldean phải được tính từ đúng bảng Chaldean đã chọn. Nếu cần so sánh Pythagoras, tạo hai kết quả song song, không hợp nhất hoặc lấy trung bình.",
+      "key_points": [
+        "Hai engine, hai version",
+        "Không dùng công thức lai"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-005",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Giới hạn bằng chứng",
+      "content": "Chưa có bằng chứng khoa học đáng tin cậy trong hồ sơ hiện tại cho thấy bảng Chaldean dự báo tính cách hoặc sự kiện đời sống. Nghiên cứu về birth-number nói chung không xác nhận hệ Chaldean; mọi claim cụ thể phải được kiểm định riêng.",
+      "key_points": [
+        "Không tuyên bố dự báo đã được chứng minh",
+        "Cần nghiên cứu riêng"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01",
+        "SRC-NS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-006",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Tính toán minh bạch",
+      "content": "Mỗi báo cáo phải hiển thị ký tự đầu vào, số gán cho từng ký tự, phép cộng và bước rút gọn theo profile. Không được che công thức sau một kết luận huyền bí hoặc dùng kết quả để gây áp lực mua gói cao hơn.",
+      "key_points": [
+        "Trace toàn bộ phép tính",
+        "Không dark pattern"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-007",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Không định danh con người",
+      "content": "Không dùng kết quả Chaldean để gán người dùng vào nhóm đạo đức, bệnh lý, năng lực hoặc độ tương hợp bắt buộc. Nếu có câu hỏi tự phản tư, phải tách khỏi phép tính và ghi là nội dung dự án.",
+      "key_points": [
+        "Không gán phẩm chất cố định",
+        "Tách câu hỏi phản tư"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CH-008",
+      "module_id": "THAN_SO_CHALDEAN",
+      "title": "Cổng mở khóa",
+      "content": "Chưa phát hành engine Chaldean cho khách trước khi có bảng mapping được truy nguyên, test vectors độc lập, review lịch sử và reviewer chuyên môn. Module hiện ở trạng thái research hold.",
+      "key_points": [
+        "Hold production",
+        "Không tự lấp bằng mapping Pythagoras"
+      ],
+      "internal_provenance": [
+        "SRC-CH-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

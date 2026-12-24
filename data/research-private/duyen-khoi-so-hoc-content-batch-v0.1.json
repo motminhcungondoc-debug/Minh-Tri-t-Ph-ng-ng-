@@ -1,0 +1,310 @@
+{
+  "module_id": "DUYEN_KHOI_SO_HOC",
+  "module_name": "Duyên Khởi Số Học",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 16,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "DY-001",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Vô minh — avijjā",
+      "content": "Trong công thức SN 12.1, vô minh là điều kiện đứng đầu chuỗi duyên khởi. Không nên giản lược thành thiếu kiến thức phổ thông hoặc thiếu học vấn; trong ngữ cảnh Phật học, thuật ngữ liên hệ đến việc không thấy rõ thực tại và con đường chấm dứt khổ. Cách giải thích chi tiết cần bám vào văn bản và truyền thống được nêu.",
+      "key_points": [
+        "Thuật ngữ Pāli: avijjā",
+        "Không đánh giá trí thông minh hoặc học vấn của người dùng"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-002",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Hành — saṅkhārā",
+      "content": "Hành trong công thức duyên khởi chỉ các hành vi tạo tác/ý chí theo ngữ cảnh giáo lý. Không đồng nhất từ này với mọi thói quen, mọi hoạt động hoặc một khái niệm “nghiệp” chung chung. Khi diễn giải cần phân biệt nghĩa trong SN 12.1, SN 12.2 và các truyền thống chú giải.",
+      "key_points": [
+        "Giữ thuật ngữ theo văn bản",
+        "Không dịch một nghĩa duy nhất cho mọi ngữ cảnh"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-003",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Thức — viññāṇa",
+      "content": "Thức là một mắt xích trong công thức duyên khởi và cần được đọc trong quan hệ với các điều kiện trước/sau. Không diễn giải thành một linh hồn bất biến hoặc một bản ngã thường hằng; đồng thời không đồng nhất thức trong mọi văn bản với một mô hình tâm lý hiện đại.",
+      "key_points": [
+        "Không gán nghĩa linh hồn",
+        "Ghi rõ văn bản và phạm vi"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-004",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Danh-sắc — nāmarūpa",
+      "content": "Danh-sắc là một cấu trúc thuật ngữ trong công thức duyên khởi, liên hệ đến các mặt danh và sắc của kinh nghiệm sống. Cần giữ cách giải thích theo văn bản và truyền thống; không rút gọn thành “tâm và cơ thể” nếu cách nói đó làm mất các thành phần chuyên biệt.",
+      "key_points": [
+        "Không dịch giản lược quá mức",
+        "Có chú giải thuật ngữ"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-005",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Sáu xứ — saḷāyatana",
+      "content": "Sáu xứ trong công thức này là sáu nền tảng giác quan: mắt, tai, mũi, lưỡi, thân và ý. Không đồng nhất với toàn bộ khái niệm 12 xứ; 12 xứ thường nói đến sáu căn bên trong cùng sáu đối tượng tương ứng.",
+      "key_points": [
+        "Phân biệt sáu xứ và mười hai xứ",
+        "Không biến thành 6 kiểu người"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-006",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Xúc — phassa",
+      "content": "Xúc trong phân tích Phật học liên quan đến sự gặp nhau của căn, cảnh và thức trong một kinh nghiệm giác quan. Không chỉ hiểu xúc là chạm tay hoặc tiếp xúc cơ học; cũng không được tự động quy mọi xung đột xã hội về một “xúc” duy nhất.",
+      "key_points": [
+        "Giải thích theo quan hệ căn-cảnh-thức",
+        "Không áp dụng máy móc vào mọi sự kiện"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-007",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Thọ — vedanā",
+      "content": "Thọ thường được phân tích theo cảm thọ dễ chịu, khó chịu hoặc trung tính. Thọ không đồng nghĩa toàn bộ cảm xúc phức hợp; cần phân biệt cảm thọ tức thời với suy nghĩ, ký ức và phản ứng về sau.",
+      "key_points": [
+        "Phân biệt cảm thọ và cảm xúc phức hợp",
+        "Không chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-008",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Ái — taṇhā",
+      "content": "Ái trong công thức duyên khởi thường được giải thích qua tham ái đối với dục lạc, sự hiện hữu và sự không hiện hữu. Không được mở rộng thành kết luận rằng mọi mong muốn, mục tiêu hoặc khát vọng là xấu; phải giữ đúng phạm vi thuật ngữ và bối cảnh giáo lý.",
+      "key_points": [
+        "Phân biệt ái và mọi ý muốn",
+        "Không lên án người dùng"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-009",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Thủ — upādāna",
+      "content": "Thủ là sự nắm giữ/bám chấp trong công thức duyên khởi; các văn bản giải thích có những phân loại cụ thể về dục thủ, kiến thủ, giới cấm thủ và ngã luận thủ. Không giản lược thành việc sở hữu vật chất hoặc tình cảm với một người.",
+      "key_points": [
+        "Có các nhóm thủ trong văn bản",
+        "Không dùng để phán xét quan hệ cá nhân"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-010",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Hữu — bhava",
+      "content": "Hữu là một mắt xích có nhiều cách giải thích trong lịch sử Phật học. Khi biên soạn cần ghi rõ cách đọc của bản kinh, luận giải hoặc truyền thống được sử dụng; không tự đồng nhất hữu với một khái niệm hiện đại như “năng lượng” hoặc “tần số”.",
+      "key_points": [
+        "Không dùng từ ngữ giả khoa học",
+        "Ghi rõ truyền thống diễn giải"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03",
+        "SRC-DY-04"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-011",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Sinh — jāti",
+      "content": "Sinh trong công thức là một mắt xích liên hệ đến sự sinh khởi trong phạm vi giáo lý được trình bày. Không tự chuyển nghĩa thành mọi lần một ý tưởng mới xuất hiện hoặc mọi khởi đầu đời sống nếu chưa giải thích đó là phép ẩn dụ của người biên soạn.",
+      "key_points": [
+        "Phân biệt nghĩa văn bản và ẩn dụ hiện đại",
+        "Không đánh tráo khái niệm"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-012",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Già-chết — jarāmaraṇa",
+      "content": "Già-chết trong công thức bao gồm già và chết cùng các trạng thái khổ não được nêu trong văn bản. Không dùng mắt xích này để dự đoán tuổi thọ, thời điểm chết hoặc bệnh tật của một người; đây là nội dung giáo lý, không phải công cụ tiên đoán cá nhân.",
+      "key_points": [
+        "Không dự báo tuổi thọ hoặc cái chết",
+        "Giữ nguyên phạm vi giáo lý"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-013",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Chiều đoạn diệt",
+      "content": "SN 12.1 không chỉ trình bày chiều sinh khởi mà còn trình bày chiều đoạn diệt tương ứng: khi điều kiện gốc chấm dứt thì chuỗi điều kiện liên hệ cũng chấm dứt theo công thức. Không được chỉ trích nửa đầu rồi biến duyên khởi thành một định mệnh không thể thay đổi.",
+      "key_points": [
+        "Có cả chiều sinh khởi và đoạn diệt",
+        "Không trình bày như định mệnh"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-014",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Mười hai chi không phải mười hai loại người",
+      "content": "Mười hai chi là một cấu trúc giáo lý về điều kiện và sự sinh khởi/đoạn diệt của khổ. Chúng không phải mười hai kiểu tính cách, mười hai nhóm khách hàng hoặc mười hai căn cơ được xác định bằng ngày sinh.",
+      "key_points": [
+        "Không phân nhóm khách hàng theo 12 chi",
+        "Không gắn S/R/D/M/Y vào từng chi"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-015",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Năm uẩn không đồng nhất với 12 chi",
+      "content": "Năm uẩn gồm sắc, thọ, tưởng, hành và thức trong một khung phân tích khác của Phật học. Hai chủ đề có thể được nghiên cứu trong quan hệ tư tưởng, nhưng không phải cùng một sơ đồ; không biến năm uẩn thành năm chỉ số thần số học.",
+      "key_points": [
+        "Tách năm uẩn khỏi 12 chi",
+        "Không biến thành thang điểm"
+      ],
+      "internal_provenance": [
+        "SRC-DY-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "DY-016",
+      "module_id": "DUYEN_KHOI_SO_HOC",
+      "title": "Phản tư không phải công thức kinh điển",
+      "content": "Khung năm bước của Minh Triết — sự kiện, điều kiện, phản ứng, hành động/hệ quả, điều kiện có thể thay đổi — là phương pháp phản tư do dự án thiết kế. Không gán mỗi bước vào một chi kinh điển và không tuyên bố đây là bản dịch SN 12.1.",
+      "key_points": [
+        "Ghi nhãn project_model",
+        "Tách bản kinh khỏi nội dung ứng dụng"
+      ],
+      "internal_provenance": [
+        "SRC-DY-01",
+        "SRC-DY-03"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

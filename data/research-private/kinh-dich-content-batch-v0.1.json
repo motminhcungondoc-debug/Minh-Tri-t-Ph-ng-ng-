@@ -1,0 +1,159 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Kinh Dịch",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "KD-001",
+      "module_id": "KINH_DICH",
+      "title": "Chu Dịch và Dịch truyện",
+      "content": "Chu Dịch (Zhouyi) là phần văn bản cổ với quái từ và hào từ; Dịch truyện là các lớp chú giải được tích hợp vào bộ Yijing về sau. Khi biên soạn, cần phân biệt văn bản nền, chú giải và diễn giải hiện đại, không gộp tất cả thành một tác phẩm đồng thời.",
+      "key_points": [
+        "Phân lớp văn bản",
+        "Ghi rõ bản dịch và chú giải"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-002",
+      "module_id": "KINH_DICH",
+      "title": "Sáu mươi bốn quẻ",
+      "content": "Hệ Chu Dịch hiện hành gồm 64 quẻ, mỗi quẻ có cấu trúc sáu hào âm hoặc dương. Mỗi quẻ phải có ID, tên Hán, âm Hán-Việt, quái tượng, quái từ, sáu hào từ và nguồn bản văn riêng.",
+      "key_points": [
+        "64 quẻ là corpus nền",
+        "Không bỏ sót quẻ hoặc trùng ID"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-003",
+      "module_id": "KINH_DICH",
+      "title": "Ba trăm tám mươi bốn hào",
+      "content": "64 quẻ nhân sáu hào tạo thành 384 vị trí hào. Nội dung hào từ phải được quản lý như từng record riêng, gắn đúng quẻ và thứ tự hào; không chỉ có một đoạn luận chung cho cả quẻ.",
+      "key_points": [
+        "384 hào có ID độc lập",
+        "Lưu thứ tự từ dưới lên"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-004",
+      "module_id": "KINH_DICH",
+      "title": "Thứ tự hào",
+      "content": "Trong sơ đồ quẻ, hào được đếm từ dưới lên trên: sơ, nhị, tam, tứ, ngũ và thượng. Giao diện phải làm rõ chiều đếm để tránh đảo vị trí hào khi lập quẻ hoặc hiển thị hào động.",
+      "key_points": [
+        "Đếm từ dưới lên",
+        "Test vị trí hào động"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-005",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ và hai quái",
+      "content": "Một quẻ sáu hào thường được mô tả qua thượng quái và hạ quái, mỗi quái gồm ba hào. Cách cấu trúc này là một lớp giải thích quan trọng, nhưng nghiên cứu văn bản học cho thấy lịch sử ký hiệu quẻ phức tạp hơn truyền thuyết giản lược về việc chồng hai bát quái.",
+      "key_points": [
+        "Phân biệt cấu trúc hiện hành và lịch sử ký hiệu",
+        "Không đơn giản hóa nguồn gốc"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-006",
+      "module_id": "KINH_DICH",
+      "title": "Phép lập quẻ",
+      "content": "Phép cỏ thi và phép ba đồng xu có quy trình và xác suất tạo hào khác nhau. Phần mềm phải ghi rõ phương pháp lập quẻ, số lần thao tác và cách quy đổi hào động; không trộn kết quả của hai phương pháp.",
+      "key_points": [
+        "Chọn một phép lập quẻ rõ ràng",
+        "Có test xác suất/đầu ra"
+      ],
+      "internal_provenance": [
+        "SRC-KD-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-007",
+      "module_id": "KINH_DICH",
+      "title": "Ấn bản và dịch thuật",
+      "content": "Quái từ và hào từ có thể khác cách chấm câu, dị văn và chú giải giữa các ấn bản. Bản dịch tiếng Việt phải ghi người dịch, bản nền, chính sách dịch thuật và chú thích phần không chắc chắn; không sao chép bản dịch có bản quyền.",
+      "key_points": [
+        "Lưu văn bản Hán và bản dịch riêng",
+        "Quản lý quyền dịch"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-008",
+      "module_id": "KINH_DICH",
+      "title": "Đạo đức luận quẻ",
+      "content": "Kinh Dịch có thể được nghiên cứu như văn bản triết học, lịch sử và thực hành bói dịch. Báo cáo không được tuyên bố chắc chắn tai họa, bệnh tật, pháp lý hoặc lợi nhuận; cần trình bày nhiều cách đọc và khuyến khích quyết định có trách nhiệm.",
+      "key_points": [
+        "Không phán tuyệt đối",
+        "Không thay tư vấn chuyên môn"
+      ],
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

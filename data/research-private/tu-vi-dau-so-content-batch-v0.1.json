@@ -1,0 +1,157 @@
+{
+  "module_id": "TU_VI_DAU_SO",
+  "module_name": "Tử Vi Đẩu Số",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "TV-001",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Nguồn gốc và niên đại",
+      "content": "Tử Vi Đẩu Số là một hệ thống thuật số có lịch sử văn bản phức tạp, gắn với truyền thống chiêm tinh và lịch pháp Trung Hoa rồi được tiếp nhận, thực hành tại Việt Nam. Nghiên cứu lịch sử hiện có phân biệt niên đại văn bản còn lưu với truyền thuyết gán nguồn gốc cho nhân vật cổ. Vì vậy, không được ghi một niên đại sáng lập duy nhất như sự thật đã xác nhận.",
+      "key_points": [
+        "Phân biệt truyền thuyết và chứng cứ văn bản",
+        "Ghi rõ bản in/bản chép được khảo sát"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01",
+        "SRC-TV-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-002",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Văn bản và dị bản",
+      "content": "Một tên sách phổ biến không bảo đảm mọi bản mang cùng tên có nội dung đồng nhất. Khi biên soạn, phải ghi thư viện lưu trữ, ký hiệu bản, niên đại ước đoán, người sao/in, số tờ và tình trạng khuyết lạc. Không lấy một bản hiện đại rồi tuyên bố đó là nguyên bản cổ.",
+      "key_points": [
+        "Mỗi bản chứng có ID riêng",
+        "Không gộp dị bản thành một văn bản giả định"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-003",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Đầu vào lập lá số",
+      "content": "Một lá số cần ngày sinh, giờ sinh, múi giờ và quy ước lịch được dùng. Với ngày âm phải xác định tháng nhuận; với ngày dương phải chuyển đổi theo lịch âm đúng múi giờ. Nếu giờ sinh chỉ là ước lượng hoặc không rõ nguồn, hệ thống phải giữ cờ bất định thay vì tự chọn một giờ.",
+      "key_points": [
+        "Lưu ngày gốc và ngày quy đổi",
+        "Lưu cờ tháng nhuận và múi giờ"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-004",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Mười hai cung",
+      "content": "Mười hai cung là cấu trúc tổ chức nội bộ của lá số theo truyền thống Tử Vi. Tên cung và vị trí cần được tạo từ quy tắc an cung của trường phái đã chọn; không được trình bày ý nghĩa cung như kết luận tâm lý hoặc sự kiện chắc chắn về một người.",
+      "key_points": [
+        "Cung là cấu trúc diễn giải truyền thống",
+        "Không dùng để chẩn đoán hoặc xếp hạng con người"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-005",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Mười bốn chính tinh",
+      "content": "Danh mục chính tinh thường gặp gồm Tử Vi, Thiên Cơ, Thái Dương, Vũ Khúc, Thiên Đồng, Liêm Trinh, Thiên Phủ, Thái Âm, Tham Lang, Cự Môn, Thiên Tướng, Thiên Lương, Thất Sát và Phá Quân. Việc an sao, miếu-vượng-hãm và phối hợp phụ tinh phải theo bảng quy tắc cụ thể, không được suy ra chỉ từ danh sách tên.",
+      "key_points": [
+        "Danh sách sao không phải thuật toán an sao",
+        "Mỗi quy tắc cần nguồn và test riêng"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-006",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Trường phái an sao",
+      "content": "Các bản chú giải và thực hành có thể khác nhau về quy tắc an sao, tứ hóa, vòng trường sinh và cách xử lý một số trường hợp biên. Engine phải có biến thể/version rõ ràng; không âm thầm trộn các bảng từ nhiều trường phái để tạo một lá số lai.",
+      "key_points": [
+        "Mỗi trường phái là một profile riêng",
+        "Không sửa ngược kết quả đã lưu"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-007",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Đại hạn và lưu niên",
+      "content": "Đại hạn, tiểu hạn và lưu niên là các lớp thời vận trong diễn giải truyền thống. Cần công khai quy tắc khởi hạn, chiều thuận/nghịch và cách tính tuổi được chọn. Không biến các chu kỳ này thành cam kết chắc chắn về cưới hỏi, bệnh tật, tử vong hoặc tài chính.",
+      "key_points": [
+        "Ghi rõ cách tính tuổi và chiều hạn",
+        "Không đưa dự báo rủi ro sức khỏe"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "TV-008",
+      "module_id": "TU_VI_DAU_SO",
+      "title": "Giới hạn và đạo đức",
+      "content": "Tử Vi có giá trị nghiên cứu lịch sử, văn hóa và thực hành tín ngưỡng; các dự đoán về số phận chưa được xác nhận như công cụ khoa học. Báo cáo chỉ nên trình bày cách một trường phái truyền thống diễn giải biểu tượng, nêu lựa chọn và giới hạn, không tạo nỗi sợ để bán dịch vụ.",
+      "key_points": [
+        "Không tuyên bố khoa học đã chứng minh",
+        "Không dùng lời phán tuyệt đối"
+      ],
+      "internal_provenance": [
+        "SRC-TV-01",
+        "SRC-TV-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

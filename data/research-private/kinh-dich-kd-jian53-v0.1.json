@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tiệm 漸",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JIAN53-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸",
+      "classical_text": "漸：女歸吉，利貞。",
+      "content": "Quẻ Tiệm nói về sự tiến triển từ từ, từng bước và có nền tảng. Quái từ dùng hình ảnh hôn nhân trong xã hội cổ; không biến thành lời dự báo cưới hỏi hoặc chuẩn mực giới hiện đại. Bản diễn giải dự án nhấn mạnh tiến bộ bền vững, không nhảy cóc và tôn trọng thời gian trưởng thành.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN53-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸 — Sơ Lục 初六",
+      "classical_text": "初六：鴻漸于干，小子厲，有言，无咎。",
+      "content": "Hình ảnh chim hồng tiến dần đến bờ nước, còn người mới có thể gặp lời bàn tán. Cách đọc hiện đại nhấn mạnh khởi đầu còn mong manh nhưng tiến từng bước đúng mực thì không đáng trách; không để lời đồn thay thế đánh giá.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN53-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸 — Lục Nhị 六二",
+      "classical_text": "六二：鴻漸于磐，飲食衎衎，吉。",
+      "content": "Chim hồng tiến đến tảng đá vững và có thể ăn uống yên ổn. Cách đọc dự án nhấn mạnh khi nền tảng đã chắc, người học có thể phát triển trong môi trường an toàn và có hỗ trợ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN53-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸 — Cửu Tam 九三",
+      "classical_text": "九三：鴻漸于陸，夫征不復，婦孕不育，凶；利禦寇。",
+      "content": "Hào ba dùng hình ảnh hôn nhân và sự chia lìa trong xã hội cổ, đồng thời nhắc đến phòng vệ. Không dự báo mất chồng, sinh nở hoặc tai họa; cách đọc hiện đại nhấn mạnh rủi ro khi tiến trình mất liên kết và nhu cầu bảo vệ điều thiết yếu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN53-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸 — Lục Tứ 六四",
+      "classical_text": "六四：鴻漸于木，或得其桷，无咎。",
+      "content": "Chim hồng đậu trên cây và có thể tìm được cành ngang vững. Cách đọc hiện đại nhấn mạnh tìm điểm tựa phù hợp trong môi trường chưa quen; không đòi hỏi phải có vị trí hoàn hảo ngay từ đầu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN53-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸 — Cửu Ngũ 九五",
+      "classical_text": "九五：鴻漸于陵，婦三歲不孕，終莫之勝，吉。",
+      "content": "Hào năm dùng hình ảnh hôn nhân và sự chờ đợi lâu trong văn cảnh cổ. Mốc ba năm không phải thời hạn dự báo; không dùng để phán khả năng sinh sản. Cách đọc dự án nhấn mạnh kết quả bền vững đôi khi cần thời gian và không nên ép tiến độ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN53-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tiệm 漸 — Thượng Cửu 上九",
+      "classical_text": "上九：鴻漸于陸，其羽可用為儀，吉。",
+      "content": "Hào cuối mô tả chim hồng ở vị trí cao, lông có thể dùng làm vật nghi lễ. Cách đọc hiện đại nhấn mạnh thành quả trưởng thành có thể trở thành hình mẫu cho người khác; không biến thành lời hứa danh tiếng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-60"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

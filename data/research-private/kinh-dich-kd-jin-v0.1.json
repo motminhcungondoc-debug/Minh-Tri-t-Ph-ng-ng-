@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Tấn 晉",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JIN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉",
+      "classical_text": "晉：康侯用錫馬蕃庶，晝日三接。",
+      "content": "Quẻ Tấn nói về sự tiến triển và được ghi nhận trong trật tự chính trị cổ. Quái từ dùng hình ảnh ban ngựa và nhiều lần tiếp kiến trong một ngày; đây là biểu tượng của sự thăng tiến được công nhận, không phải lời hứa thăng chức hoặc giàu sang. Bản diễn giải dự án nhấn mạnh tiến bộ cần minh bạch và đi cùng trách nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉 — Sơ Lục 初六",
+      "classical_text": "初六：晉如摧如，貞吉。罔孚，裕无咎。",
+      "content": "Hào đầu mô tả tiến lên rồi bị cản trở, nhưng giữ chính đáng và khoan dung thì không lỗi. Cách đọc hiện đại nhấn mạnh không cưỡng ép người khác tin mình; hãy để hành động nhất quán xây dựng tín nhiệm.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉 — Lục Nhị 六二",
+      "classical_text": "六二：晉如愁如，貞吉。受茲介福，于其王母。",
+      "content": "Hào hai nói đến tiến triển đi cùng lo lắng và sự trợ giúp lớn từ hình tượng người mẹ/hoàng mẫu. Cần chú giải bối cảnh gia đình hoàng gia cổ; cách đọc hiện đại nhấn mạnh sự hỗ trợ đáng tin và không tự nhận mọi thành quả là của mình.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉 — Lục Tam 六三",
+      "classical_text": "六三：眾允，悔亡。",
+      "content": "Hào ba nói đến sự đồng thuận của nhiều người và việc hối tiếc được tiêu trừ. Cách đọc dự án nhấn mạnh tiến bộ bền vững cần sự tin cậy và đồng thuận thực chất, không chỉ sự phục tùng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉 — Cửu Tứ 九四",
+      "classical_text": "九四：晉如鼫鼠，貞厲。",
+      "content": "Hào bốn so sánh sự tiến lên với loài gặm nhấm, cảnh báo hành vi vụ lợi hoặc tích lũy sai cách. Cách đọc hiện đại nhấn mạnh tránh lợi dụng thời kỳ thuận lợi để trục lợi; không gán phẩm chất xấu cho một người chỉ từ quẻ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉 — Lục Ngũ 六五",
+      "classical_text": "六五：悔亡，失得勿恤，往吉，无不利。",
+      "content": "Hào năm khuyên không quá lo về được-mất khi tiến bước đúng hướng. Cách đọc dự án nhấn mạnh tập trung vào mục tiêu có ích và trách nhiệm; không khuyên bỏ qua tổn thất thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Tấn 晉 — Thượng Cửu 上九",
+      "classical_text": "上九：晉其角，維用伐邑。厲吉无咎，貞吝。",
+      "content": "Hào cuối dùng hình ảnh tiến lên bằng sừng và xử lý sai phạm trong phạm vi thành ấp. Đây là ngôn ngữ chính trị-quân sự cổ; không chuyển thành khuyến nghị cưỡng chế hoặc bạo lực. Cách đọc an toàn nhấn mạnh sửa sai trong phạm vi trách nhiệm và tránh lạm quyền.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-42"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

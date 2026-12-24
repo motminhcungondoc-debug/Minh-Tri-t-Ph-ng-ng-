@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0.0",
+  "library_id": "MT-SO-KN-CONTENT-2026-12-21-V1",
+  "language": "vi",
+  "authorship": "Biên soạn mới cho Minh Triết Phương Đông; không phải bản cổ, không phải bản dịch Hán Nôm.",
+  "release_status": "internal_editorial_review",
+  "content_policy": "Không được gắn các văn bản này là cổ bản hoặc khoa nghi truyền thống. Không đưa ra public trước khi có reviewer chuyên ngành và Founder approval.",
+  "so_templates": [
+    {
+      "id": "SO-MOD-CAU-AN-001",
+      "title": "Sớ cầu an gia đình",
+      "group": "Phật giáo · bản Quốc ngữ soạn mới",
+      "purpose": "Trình bạch nguyện cầu an ổn và phát nguyện sống thiện.",
+      "request": "Gia đình nguyện chăm sóc sức khỏe, hòa thuận và tìm trợ giúp chuyên môn khi cần.",
+      "content": "Kính lễ Tam Bảo.\n\nHôm nay, ngày [ngày tháng năm], tại [địa điểm], chúng con là [họ tên người đại diện], cùng gia đình thành kính dâng lời trình bạch.\n\nGia đình hiện có duyên sự [nêu ngắn gọn, không đưa bí mật riêng tư]. Trước những thuận nghịch của đời sống, chúng con nguyện giữ tâm chân thành, lời nói hòa nhã, hành động ngay thẳng; biết tôn trọng pháp luật, chăm lo sức khỏe và giúp đỡ nhau trong khả năng.\n\nNguyện cho người cao tuổi được chăm nom, trẻ nhỏ được dưỡng dục, người đang đau ốm được tiếp cận sự chăm sóc y tế phù hợp, người gặp khó khăn có thêm sự nâng đỡ thiết thực. Chúng con không lấy lời cầu nguyện thay cho điều trị, lao động hay trách nhiệm của mỗi người.\n\nNếu có điều sai trái do thân, lời nói hoặc ý nghĩ, chúng con xin nhận biết và sửa đổi. Nguyện lấy việc thiện cụ thể làm sự tiếp nối của lòng thành.\n\nKính trình. Đây là văn bản Quốc ngữ soạn mới, không phải cổ bản.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-TUONG-NIEM-001",
+      "title": "Sớ tưởng niệm người quá cố",
+      "group": "Hiếu sự · bản Quốc ngữ soạn mới",
+      "purpose": "Tưởng niệm người thân đã mất, tri ân và phát nguyện.",
+      "request": "Gia đình thực hành tưởng nhớ bằng việc thiện và chăm sóc người còn sống.",
+      "content": "Kính lễ Tam Bảo.\n\nHôm nay, ngày [ngày tháng năm], tại [địa điểm], gia đình chúng con là [người đại diện], thành kính tưởng niệm [họ tên người quá cố], pháp danh [nếu có và đã xác nhận].\n\nChúng con ghi nhớ tình thân, công ơn và những điều tốt đẹp người đã để lại. Trước lẽ vô thường, gia đình nguyện sống hòa thuận, giữ gìn nếp nhà, chăm sóc người còn hiện tiền và giải quyết bất đồng bằng sự tôn trọng.\n\nNếu theo truyền thống và vị chủ lễ có phần tụng niệm hoặc hồi hướng, xin thực hiện theo đúng bản nghi được xác nhận. Chúng con không tự khẳng định cảnh giới hay kết quả siêu hình của người đã mất.\n\nNguyện lấy việc thiện, sự đoàn kết và lòng biết ơn làm cách tiếp nối những giá trị tốt đẹp.\n\nKính trình. Đây là văn bản tưởng niệm soạn mới, không thay thế khoa nghi cầu siêu truyền thống.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-TA-LE-001",
+      "title": "Sớ tạ lễ và tri ân",
+      "group": "Lễ tạ · bản Quốc ngữ soạn mới",
+      "purpose": "Bày tỏ lòng biết ơn sau một công việc hoặc dịp lễ.",
+      "request": "Phát nguyện báo đáp bằng hành động chân chính, thiết thực.",
+      "content": "Hôm nay, ngày [ngày tháng năm], tại [địa điểm], chúng con là [họ tên], thành kính dâng lời tri ân và trình bạch.\n\nTrong thời gian qua, chúng con nhận được sự trợ giúp, chỉ dẫn và những điều kiện thuận lợi từ gia đình, thầy bạn và cộng đồng. Chúng con xin ghi nhận những ân tình ấy, không xem đó là điều hiển nhiên.\n\nNay nhân việc [mô tả sự việc đã hoàn tất], chúng con thực hiện lễ tạ theo hướng dẫn của [người chủ lễ/truyền thống nếu có]. Chúng con nguyện tiếp tục làm việc chân chính, giữ lời hứa, sửa điều chưa đúng và báo đáp bằng việc làm có ích.\n\nKính mong buổi lễ được tiến hành trang nghiêm, tiết kiệm, không phô trương và không gây áp lực tài chính cho gia đình.\n\nKính trình. Bản Quốc ngữ soạn mới; danh xưng và phần kính lễ phải được người phụ trách nghi thức xác nhận.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-GIAO-THUA-001",
+      "title": "Sớ trình bạch Giao thừa",
+      "group": "Lễ tiết · bản Quốc ngữ soạn mới",
+      "purpose": "Nhìn lại năm cũ và phát nguyện năm mới.",
+      "request": "Không tự ghi tên thần vị hoặc can chi nếu chưa được đối chiếu theo lịch pháp và địa phương.",
+      "content": "Hôm nay, thời khắc chuyển năm [năm cũ] sang [năm mới], tại [địa điểm], gia đình [người đại diện] thành kính dâng lời trình bạch.\n\nChúng con nhìn lại năm qua với những điều đã làm được, những thiếu sót cần sửa và những người đã nâng đỡ mình. Xin ghi nhớ bài học từ thuận cảnh cũng như nghịch cảnh.\n\nBước sang năm mới, chúng con nguyện sống có trách nhiệm, làm ăn chân chính, giữ gìn sức khỏe, quan tâm người thân, tôn trọng xóm giềng và không vì lợi ích riêng mà gây tổn hại cho người khác.\n\nPhần xưng danh thần vị, văn khấn và nghi thức chuyển giao năm (nếu có) phải theo bản nghi địa phương đã xác minh; văn bản này không tự xác lập thần danh hay ngày giờ.\n\nKính trình. Văn bản Quốc ngữ soạn mới, không phải bản sớ cổ.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-KHAI-TRUONG-001",
+      "title": "Sớ trình bạch khai trương",
+      "group": "Công việc · bản Quốc ngữ soạn mới",
+      "purpose": "Trình bạch việc bắt đầu hoạt động kinh doanh và phát nguyện làm ăn ngay thẳng.",
+      "request": "Không cam kết tài lộc; kết quả kinh doanh phụ thuộc năng lực và điều kiện thực tế.",
+      "content": "Hôm nay, ngày [ngày tháng năm], tại [địa điểm kinh doanh], chúng con là [người đại diện], thành kính trình bạch việc bắt đầu hoạt động [tên cơ sở/ngành nghề].\n\nChúng con nguyện kinh doanh đúng pháp luật, minh bạch giá cả, tôn trọng khách hàng, bảo đảm an toàn lao động, thực hiện nghĩa vụ với người lao động và cộng đồng; không buôn bán hàng giả, hàng cấm hoặc dùng thủ đoạn gây thiệt hại.\n\nChúng con hiểu rằng sự ổn định của cơ sở phụ thuộc chất lượng sản phẩm, năng lực quản trị, điều kiện thị trường và sự tin cậy của khách hàng. Lời nguyện hôm nay nhắc chúng con kiên trì và chịu trách nhiệm, không phải lời bảo đảm chắc chắn về lợi nhuận.\n\nKính trình. Bản Quốc ngữ soạn mới; phần kính lễ và nghi thức địa phương cần được xác nhận.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-NHAP-TRACH-001",
+      "title": "Sớ trình bạch nhập trạch",
+      "group": "Nhà cửa · bản Quốc ngữ soạn mới",
+      "purpose": "Trình bạch việc chuyển đến nơi ở mới và phát nguyện giữ gìn nếp sống an toàn.",
+      "request": "Không tự suy diễn hướng nhà, giờ tốt, thần vị hay nghi thức nếu chưa có hệ quy tắc được chọn.",
+      "content": "Hôm nay, ngày [ngày tháng năm], tại [địa chỉ nơi ở mới], chúng con là [người đại diện hộ], thành kính trình bạch việc gia đình chuyển đến cư trú.\n\nChúng con nguyện giữ gìn nơi ở sạch sẽ, an toàn, tôn trọng hàng xóm, sử dụng điện nước và lửa cẩn trọng, tuân thủ quy định về cư trú và phòng cháy chữa cháy; xây dựng gia đình hòa thuận, không làm điều tổn hại cộng đồng.\n\nViệc chọn ngày giờ, phương vị và danh xưng kính lễ nếu có phải ghi rõ hệ lịch, trường phái, dữ liệu và người xác nhận. Không lấy bản văn này làm căn cứ kết luận nhà đất an toàn về kết cấu hoặc pháp lý.\n\nKính trình. Bản Quốc ngữ soạn mới, không phải nghi thức nhập trạch cổ.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-TA-MO-001",
+      "title": "Sớ trình bạch tạ mộ",
+      "group": "Hiếu sự · bản Quốc ngữ soạn mới",
+      "purpose": "Trình bạch việc thăm viếng, chăm sóc phần mộ và tưởng nhớ tổ tiên.",
+      "request": "Không tự khẳng định vong linh hoặc cảnh giới; tuân thủ quy định nghĩa trang và an toàn.",
+      "content": "Hôm nay, ngày [ngày tháng năm], tại [nghĩa trang/địa điểm], con cháu gia đình [họ/tên người đại diện] thành kính tưởng nhớ [người được tưởng niệm].\n\nChúng con ghi nhớ nguồn cội và công ơn tiền nhân; nguyện giữ gìn phần mộ sạch sẽ, tôn trọng các phần mộ lân cận, không lấn chiếm, không xả rác và tuân thủ quy định của nghĩa trang.\n\nNếu có việc sửa chữa, di chuyển hoặc cải táng, gia đình sẽ tìm hiểu quy định pháp luật, yêu cầu vệ sinh môi trường và hướng dẫn chuyên môn cần thiết; không tự ý thực hiện khi chưa đủ điều kiện.\n\nChúng con nguyện sống hiếu nghĩa, hòa thuận và làm việc thiện để tiếp nối điều tốt đẹp.\n\nKính trình. Văn bản Quốc ngữ soạn mới; nghi thức cụ thể cần người chủ lễ xác nhận.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    },
+    {
+      "id": "SO-MOD-HOC-NGHIEP-001",
+      "title": "Sớ phát nguyện học tập và nghề nghiệp",
+      "group": "Phát nguyện · bản Quốc ngữ soạn mới",
+      "purpose": "Phát nguyện học tập nghiêm túc và hành nghề có trách nhiệm.",
+      "request": "Không thay thế kế hoạch học tập, tư vấn nghề nghiệp hay nghĩa vụ pháp lý.",
+      "content": "Hôm nay, ngày [ngày tháng năm], con là [họ tên], thành kính trình bạch về việc học tập và công việc của mình.\n\nCon nguyện học hỏi có phương pháp, tôn trọng sự thật, kiểm tra thông tin, biết nhận sai và sửa sai; khi hành nghề sẽ tuân thủ pháp luật, giữ bí mật của người được phục vụ, không lợi dụng sự thiếu hiểu biết hoặc hoàn cảnh khó khăn của người khác.\n\nCon hiểu thành quả không đến chỉ nhờ lời cầu nguyện mà còn cần thời gian, kỷ luật, điều kiện và sự giúp đỡ. Con xin chọn một việc cụ thể để thực hiện từ hôm nay: [hành động đo được].\n\nKính trình. Đây là văn bản phát nguyện soạn mới, không phải cổ bản.",
+      "text_type": "original_modern_quoc_ngu",
+      "review_status": "editorial_review_required",
+      "rights_status": "project_original_pending_contributor_agreement",
+      "required_fields": [
+        "ngày tháng năm",
+        "địa điểm",
+        "người đại diện",
+        "duyên sự"
+      ],
+      "optional_fields": [
+        "pháp danh đã xác nhận",
+        "tên hộ"
+      ],
+      "prohibited_claims": [
+        "bảo đảm tài lộc",
+        "chữa khỏi bệnh",
+        "khẳng định cảnh giới người mất",
+        "bảo đảm đổi vận"
+      ]
+    }
+  ],
+  "khoa_nghi_modules": [
+    {
+      "id": "KN-MOD-AT-GIA-001",
+      "title": "Nghi thức sinh hoạt hướng thiện tại gia",
+      "classification": "Khung sinh hoạt đạo đức soạn mới; không phải khoa nghi Phật giáo cổ",
+      "duration_minutes": 15,
+      "sequence": [
+        "Chuẩn bị nơi sinh hoạt sạch, thông thoáng; không bắt buộc hương, nến hay lễ vật.",
+        "Người hướng dẫn nêu mục đích: tĩnh tâm, nhìn lại hành vi, chọn một việc thiện.",
+        "Người tham dự ngồi hoặc đứng tùy sức khỏe; giữ yên lặng trong 2–3 phút.",
+        "Đọc lời phát nguyện: nguyện nói lời chân thật, làm việc có ích, tránh gây tổn hại và biết sửa lỗi.",
+        "Mỗi người ghi một hành động cụ thể có thể thực hiện trong bảy ngày.",
+        "Ai không muốn chia sẻ có quyền giữ riêng; không ép cung cấp chuyện cá nhân hoặc đóng góp tiền.",
+        "Kết thúc bằng lời cảm ơn và nhắc lại hành động đã chọn."
+      ],
+      "safety": [
+        "Không thay thế trị liệu tâm lý/y tế.",
+        "Không ép người tham dự nhịn ăn, thức khuya hoặc thực hiện hành vi nguy hiểm."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-TUONG-NIEM-001",
+      "title": "Sinh hoạt tưởng niệm gia đình",
+      "classification": "Khung tưởng niệm soạn mới; không thay thế nghi thức tang lễ truyền thống",
+      "duration_minutes": 20,
+      "sequence": [
+        "Gia đình thống nhất người được tưởng niệm và thông tin được phép công khai.",
+        "Chuẩn bị không gian yên tĩnh, lối đi thông thoáng; tránh lửa nếu có trẻ nhỏ/người cao tuổi.",
+        "Người đại diện giới thiệu ngắn gọn người được tưởng niệm bằng dữ kiện gia đình xác nhận.",
+        "Dành thời gian tưởng nhớ; có thể đọc thư hoặc chia sẻ kỷ niệm tự nguyện.",
+        "Nếu có tụng niệm tôn giáo, dùng đúng bản nghi đã được vị chủ lễ xác nhận, không chắp ghép.",
+        "Gia đình chọn một việc thiện hoặc việc chăm sóc người còn sống để thực hiện.",
+        "Kết thúc, thu dọn và xử lý vật phẩm an toàn."
+      ],
+      "safety": [
+        "Không khẳng định trạng thái siêu hình của người mất.",
+        "Không đe dọa, gây tội lỗi hoặc ép mua lễ vật."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-TRI-AN-001",
+      "title": "Nghi thức tri ân và phát nguyện",
+      "classification": "Nghi thức giáo dục/đạo đức soạn mới",
+      "duration_minutes": 12,
+      "sequence": [
+        "Nêu rõ đối tượng tri ân và mục đích buổi lễ.",
+        "Người tham dự viết một điều biết ơn có thật, không phóng đại.",
+        "Đọc lời tri ân ngắn gọn; không gán công trạng sai cho người khác.",
+        "Mỗi người chọn một hành động báo đáp có thể kiểm chứng.",
+        "Thống nhất thời hạn thực hiện và cách tự đánh giá.",
+        "Kết thúc bằng lời cảm ơn."
+      ],
+      "safety": [
+        "Không ép người tham dự tiết lộ quan hệ riêng tư hoặc trải nghiệm đau buồn.",
+        "Không biến buổi lễ thành hoạt động thu tiền bắt buộc."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-CONG-DONG-001",
+      "title": "Sinh hoạt cộng đồng tưởng niệm và thiện nguyện",
+      "classification": "Khung hoạt động cộng đồng soạn mới; không phải khoa nghi truyền thống",
+      "duration_minutes": 30,
+      "sequence": [
+        "Ban tổ chức xác định mục tiêu, phạm vi, người chịu trách nhiệm và phương án an toàn.",
+        "Thông báo rõ hoạt động tự nguyện, không phân biệt tín ngưỡng.",
+        "Giới thiệu mục đích tưởng niệm bằng thông tin đã được xác minh.",
+        "Dành thời gian mặc niệm hoặc tri ân phù hợp bối cảnh.",
+        "Công bố hoạt động thiện nguyện cụ thể, đối tượng thụ hưởng và cách công khai thu chi.",
+        "Tổ chức hoạt động theo nguyên tắc tự nguyện, minh bạch và không gây hại.",
+        "Tổng kết, ghi nhận đóng góp và báo cáo kết quả."
+      ],
+      "safety": [
+        "Có phương án y tế, thời tiết, giao thông và bảo vệ trẻ em.",
+        "Không sử dụng hình ảnh người nhận hỗ trợ khi chưa có đồng ý."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    },
+    {
+      "id": "KN-MOD-AN-TOAN-001",
+      "title": "Quy trình kiểm tra an toàn trước buổi lễ",
+      "classification": "Quy trình vận hành an toàn, áp dụng bổ trợ cho các nghi thức",
+      "duration_minutes": 10,
+      "sequence": [
+        "Xác định người phụ trách và số người tham dự.",
+        "Kiểm tra lối thoát hiểm, điện, dây dẫn, nền trơn và khu vực đông người.",
+        "Nếu dùng hương/nến/lửa, bố trí giá đỡ vững chắc, xa vật dễ cháy và có người giám sát.",
+        "Không đặt vật nóng, nước sôi, dao kéo hoặc hóa chất trong tầm với trẻ nhỏ.",
+        "Bảo đảm nước uống, chỗ ngồi, thông khí và lối tiếp cận cho người hạn chế vận động.",
+        "Không yêu cầu người tham dự bỏ thuốc, bỏ điều trị, nhịn ăn hoặc thực hiện hành vi gây hại.",
+        "Kết thúc, tắt nguồn nhiệt/điện, kiểm tra hiện trường và xử lý rác đúng cách."
+      ],
+      "safety": [
+        "Nếu có cháy, tai nạn hoặc tình trạng y tế khẩn cấp, ưu tiên gọi lực lượng cứu hộ/y tế; nghi thức dừng ngay."
+      ],
+      "review_status": "ritual_specialist_review_required",
+      "rights_status": "project_original_pending_contributor_agreement"
+    }
+  ]
+}

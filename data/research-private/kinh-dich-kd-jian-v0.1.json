@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Kiển 蹇",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-JIAN-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇",
+      "classical_text": "蹇：利西南，不利東北。利見大人，貞吉。",
+      "content": "Quẻ Kiển nói về trở ngại khiến việc tiến lên không thuận. Quái từ khuyên tìm hướng đi phù hợp và người có năng lực hỗ trợ; không phải định mệnh bế tắc. Bản diễn giải dự án nhấn mạnh phân tích nguyên nhân, thay đổi lộ trình và hợp tác thay vì cố tiến thẳng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇 — Sơ Lục 初六",
+      "classical_text": "初六：往蹇，來譽。",
+      "content": "Hào đầu nói rằng tiến lên gặp trở ngại, quay về có thể được khen. Cách đọc hiện đại nhấn mạnh lùi lại để đánh giá và bảo toàn nguồn lực có thể là quyết định khôn ngoan.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇 — Lục Nhị 六二",
+      "classical_text": "六二：王臣蹇蹇，匪躬之故。",
+      "content": "Hào hai mô tả người làm việc cho nhà vua gặp trở ngại liên tiếp vì trách nhiệm không phải vì lợi ích riêng. Cách đọc hiện đại nhấn mạnh trách nhiệm công vụ và giới hạn hy sinh; không yêu cầu người dùng chịu nguy hiểm vô hạn.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇 — Cửu Tam 九三",
+      "classical_text": "九三：往蹇，來反。",
+      "content": "Hào ba nói tiến lên gặp cản trở, quay lại với người thân/cộng đồng. Cách đọc dự án nhấn mạnh khi đường phía trước bị chặn, hãy trở về nguồn lực hỗ trợ và xem xét phương án khác.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇 — Lục Tứ 六四",
+      "classical_text": "六四：往蹇，來連。",
+      "content": "Hào bốn nói đến việc tiến lên gặp khó nhưng quay lại có thể liên kết với người khác. Cách đọc hiện đại nhấn mạnh tập hợp đồng minh đáng tin và chia sẻ thông tin trước khi hành động.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇 — Cửu Ngũ 九五",
+      "classical_text": "九五：大蹇，朋來。",
+      "content": "Hào năm mô tả trở ngại lớn và bạn bè/đồng minh đến hỗ trợ. Cách đọc dự án nhấn mạnh yêu cầu giúp đỡ đúng lúc và tổ chức hợp tác có mục tiêu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-JIAN-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Kiển 蹇 — Thượng Lục 上六",
+      "classical_text": "上六：往蹇，來碩，吉。利見大人。",
+      "content": "Hào cuối nói tiến lên vẫn vướng trở ngại, nhưng quay về có thể đạt kết quả lớn và gặp người có năng lực. Cách đọc hiện đại nhấn mạnh tìm người có chuyên môn và đổi cách tiếp cận.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-46"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

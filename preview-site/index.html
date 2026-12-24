@@ -200,7 +200,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div id="lookupResults" class="lookup-results" aria-live="polite"></div>
 </div>
 <div class="install-hint">Mẹo: trên Chrome Android, mở menu ⋮ rồi chọn “Cài đặt ứng dụng” hoặc “Thêm vào màn hình chính” khi trình duyệt hỗ trợ. Sau khi tải dữ liệu lần đầu, bản PWA có thể mở lại khi mất mạng.</div>
-<div class="notice">Dữ liệu chữ Hán Nôm trong bản thử nghiệm được ghi nguồn tham khảo. Quyền phân phối lại toàn bộ từ điển bên thứ ba chưa được cấp; vì vậy đây chỉ là một tập mẫu nhỏ do dự án biên tập, không sao chép nguyên kho dữ liệu.</div>
+<div class="notice">Bản thử nghiệm chỉ chứa một tập mẫu nhỏ do dự án biên tập; chưa đại diện kho dữ liệu đầy đủ và chưa xác nhận quyền phân phối lại toàn bộ từ điển bên thứ ba.</div>
 </section>
 <section id="tools" class="screen">
 <p id="status-tools" class="screen-status" data-status-for="tools" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
@@ -216,7 +216,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <p id="status-modules" class="screen-status" data-status-for="modules" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">HỆ TRI THỨC · 27 PHÂN HỆ</div>
 <h1>Bản đồ tri thức & hành trình đời người</h1>
-<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi, nguồn tham khảo và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
+<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
 <div class="module-intro">
  <div><span class="module-intro-kicker">NGUYÊN TẮC TIẾP CẬN</span><strong>Đọc nền tảng trước.<br>Chọn chiều sâu sau.</strong><p>Chọn lĩnh vực để đọc nội dung, xem nguồn và xác định phạm vi nghiên cứu.</p></div>
  
@@ -314,7 +314,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <section id="profile" class="screen">
 <p id="status-profile" class="screen-status" data-status-for="profile" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">QUYỀN RIÊNG TƯ</div><h1>Hồ sơ & cài đặt</h1><p class="lead">Bạn kiểm soát dữ liệu của mình. Không bắt buộc đăng nhập để dùng các công cụ cơ bản.</p>
-<div class="card"><div class="listrow"><div><b>Hồ sơ cá nhân</b><br><span>Lưu cục bộ khi bạn chủ động đồng ý</span></div><span class="tag dev">CHƯA HOÀN THIỆN</span></div><div class="listrow"><div><b>Xuất / nhập dữ liệu</b><br><span>Sao lưu dữ liệu dạng JSON</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Xóa dữ liệu</b><br><span>Quyền xem, sửa và xóa hồ sơ</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Chế độ ngoại tuyến</b><br><span>Cache PWA có sẵn; đang kiểm thử trên trình duyệt và thiết bị</span></div><span class="tag dev">ĐANG KIỂM THỬ</span></div></div>
+<div class="card"><div class="listrow"><div><b>Hồ sơ cá nhân</b><br><span>Lưu cục bộ khi bạn chủ động đồng ý</span></div><span class="tag ready">ĐÃ CÓ LƯU CỤC BỘ</span></div><div class="listrow"><div><b>Xuất / nhập dữ liệu</b><br><span>Sao lưu dữ liệu dạng JSON</span></div><span class="tag ready">ĐÃ CÓ SAO LƯU / KHÔI PHỤC</span></div><div class="listrow"><div><b>Xóa dữ liệu</b><br><span>Quyền xem, sửa và xóa hồ sơ</span></div><span class="tag">KẾ HOẠCH</span></div><div class="listrow"><div><b>Chế độ ngoại tuyến</b><br><span>Cache PWA có sẵn; đang kiểm thử trên trình duyệt và thiết bị</span></div><span class="tag dev">ĐANG KIỂM THỬ</span></div></div>
 <div class="card"><div class="listrow"><div><b>Kết nối hiện tại</b><br><span id="connectionStatus" role="status" aria-live="polite">Đang kiểm tra…</span></div><span class="tag ready" id="connectionBadge">KIỂM TRA</span></div><div class="listrow"><div><b>Cài ứng dụng lên màn hình chính</b><br><span id="installStatus">Dùng menu trình duyệt nếu nút cài đặt chưa xuất hiện.</span></div><button class="btn" id="installApp" type="button" hidden>Cài ứng dụng</button></div></div>
 <div class="sectionhead"><div><div class="eyebrow">ÂM THANH THIỀN</div><h2>Âm thanh khi mở ứng dụng</h2></div></div><div class="sound-panel"><div><b>Chuông thiền nhẹ</b><div class="tiny muted">Mặc định tắt · chỉ phát khi cậu chủ động bật</div></div><button class="btn" id="soundToggle" aria-pressed="false">Bật thử một tiếng chuông</button></div><div class="notice">Đây là bản xem trước giao diện. Không nhập thông tin cá nhân thật vào bản này.</div>
 </section>
@@ -323,6 +323,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <nav class="bottom" aria-label="Điều hướng chính trên điện thoại" role="navigation"><button class="active" data-screen="home" aria-current="page" title="Tổng quan"><b>⌂</b>Tổng quan</button><button data-screen="understand" title="Thấu hiểu bản thân"><b>◉</b>Thấu hiểu</button><button data-screen="library" title="Thư viện tri thức"><b>▤</b>Tri thức</button><button data-screen="lookup" title="Tra chữ Hán và Hán Nôm"><b>文</b>Tra chữ</button><button data-screen="digitize" title="Xưởng số hóa văn bản"><b>▧</b>Số hóa</button><button data-screen="calligraphy" title="Thư pháp"><b>筆</b>Thư pháp</button><button data-screen="research" title="Khoa nghi và biên khảo"><b>卷</b>Biên khảo</button><button data-screen="reading" title="Sách đọc nhẹ"><b>📖</b>Sách</button><button data-screen="tools" title="Công cụ tính"><b>⌘</b>Công cụ</button><button data-screen="modules" title="Các mô-đun"><b>✧</b>Mô-đun</button><button data-screen="profile" title="Hồ sơ và cài đặt"><b>⚙</b>Hồ sơ</button></nav>
 </div>
 <script>
+function safeText(v){
+ return String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function safeHref(v){
+ try{
+  const url=new URL(String(v),window.location.href);
+  if((url.protocol==='https:'||url.protocol==='http:')&&url.origin===window.location.origin)return url.href;
+ }catch{}
+ return '#';
+}
 const screens=[...document.querySelectorAll('.screen')],nav=[...document.querySelectorAll('[data-screen]')];
 function go(id){const target=document.getElementById(id);if(!target)return;screens.forEach(s=>s.classList.toggle('active',s.id===id));nav.forEach(b=>{const active=b.dataset.screen===id;b.classList.toggle('active',active);b.setAttribute('aria-controls',b.dataset.screen);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});document.querySelector('.bottom .active')?.scrollIntoView({block:'nearest',inline:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 nav.forEach(b=>b.addEventListener('click',()=>go(b.dataset.screen)));
@@ -435,21 +445,99 @@ function renderLookup(){
  document.querySelector('#lookupHelp').textContent=dictMode==='han'?'Ví dụ: 天 · thiên · tiān · trời':'Ví dụ: U+215F6 · trời; U+2029B · người';
  queryEl.placeholder=dictMode==='han'?'Nhập chữ, âm Hán-Việt, Pinyin hoặc nghĩa...':'Nhập chữ Nôm hoặc mã Unicode, ví dụ U+215F6...';
  if(!data){statusEl.textContent='Không tải được dữ liệu. Hãy kết nối mạng một lần rồi tải lại.';resultsEl.innerHTML='<div class="empty">Dữ liệu chưa sẵn sàng. Nếu đang offline, hãy mở lại khi có mạng để lưu bộ dữ liệu vào thiết bị.</div>';return}
- statusEl.textContent=dictMode==='han'?data.entries.length+' mục chữ Hán mẫu':' '+data.entries.length+' mục chữ Nôm mẫu';
+ statusEl.textContent=dictMode==='han'?data.entries.length+' mục chữ Hán mẫu':data.entries.length+' mục chữ Nôm mẫu';
  const q=normalizeText(queryEl.value);
  const rows=q?data.entries.filter(e=>normalizeText([e.char,e.unicode,...(e.pinyin||[]),...(e.han_viet||[]),...(e.meanings||[]),...(e.readings||[]),e.note,e.attestation].join(' ')).includes(q)):data.entries.slice(0,8);
- if(!rows.length){resultsEl.innerHTML='<div class="empty">Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc. Cậu có thể tra cứu nguồn tham khảo bên dưới.</div>';return}
+ if(!rows.length){resultsEl.innerHTML='<div class="empty">Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc.</div>';return}
  resultsEl.innerHTML=rows.map(e=>{
   const reading=dictMode==='han'?(e.han_viet||[]).join(' · ')+' / '+(e.pinyin||[]).join(' · '):(e.readings||[]).join(' · ');
   const meanings=(e.meanings||[]).join('; ');
   const note=e.note||'';
   const glyphAvailable=hasGlyph(e.char);
   const displayedChar=glyphAvailable?safeText(e.char):safeText(e.unicode||'Mã Unicode chưa xác định');
-  const fallbackNote=glyphAvailable?'':'<p class="tiny muted">'+safeText(p.public_note||'Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ.')+'</p>'</article>').join('');
+  const fallbackNote=glyphAvailable?'':'<p class="font-fallback-note">Thiết bị chưa có font hiển thị ký tự này. Mã Unicode, âm đọc và dữ liệu gốc vẫn được giữ nguyên.</p>';
+  return '<article class="entry"><div class="glyph '+(glyphAvailable?'':'missing-glyph')+'" data-glyph-available="'+String(glyphAvailable)+'" aria-label="Ký tự '+safeText(e.char)+' · '+safeText(e.unicode)+'" lang="'+(dictMode==='han'?'zh-Hant':'vi')+'">'+displayedChar+'</div><div><h3 class="'+(glyphAvailable?'':'missing-glyph-title')+'" lang="'+(dictMode==='han'?'zh-Hant':'vi')+'">'+displayedChar+'</h3><div class="meta">'+safeText(e.unicode)+' · '+safeText(reading)+'</div>'+fallbackNote+'<p><b>Nghĩa:</b> '+safeText(meanings)+'</p><p>'+safeText(note)+'</p><button class="btn outline" type="button" data-calligraphy-char="'+safeText(e.char)+'">Mở chữ này trong Thư pháp</button></div></article>';
+ }).join('');
+}
+document.querySelectorAll('[data-dict]').forEach(b=>b.addEventListener('click',()=>{dictMode=b.dataset.dict;renderLookup()}));
+queryEl.addEventListener('input',()=>{updateLookupQueryCodepoints();renderLookup()});
+function openCalligraphyText(text,note){
+ const input=document.querySelector('#calligraphyTextInput');if(!input)return;
+ input.value=text;document.querySelector('#calligraphyTextNote').textContent=(note||'Văn bản từ thư viện')+' · Mẫu hiển thị bằng font hệ thống; chưa phải ảnh tác phẩm thư pháp nguyên tác.';
+ document.querySelector('#calligraphyCharacters').textContent=text;document.querySelector('[data-screen="calligraphy"]')?.click();input.focus();
+}
+resultsEl.addEventListener('click',e=>{const b=e.target.closest('[data-calligraphy-char]');if(!b)return;openCalligraphyText(b.dataset.calligraphyChar,'Chữ từ từ điển · '+(dictMode==='nom'?'Hán Nôm':'Hán'));});
+document.querySelector('#calligraphyTextInput')?.addEventListener('input',e=>{const sample=document.querySelector('#calligraphyCharacters');if(sample)sample.textContent=e.target.value||'　';});
+document.querySelector('#calligraphyTextPresets')?.addEventListener('change',e=>{
+ const item=calligraphyData?.works?.find(x=>x.id===e.target.value),input=document.querySelector('#calligraphyTextInput');
+ if(!item||!input)return;
+ input.value=item.sample_text||'';
+ document.querySelector('#calligraphyTextNote').textContent=item.note||'Văn bản mẫu; cần đối chiếu bản chứng trước khi nghiên cứu sâu.';
+ document.querySelector('#calligraphyCharacters').textContent=input.value||'　';
+});
+document.querySelector('#clearCalligraphyText')?.addEventListener('click',()=>{
+ const input=document.querySelector('#calligraphyTextInput');if(input)input.value='';
+ document.querySelector('#calligraphyCharacters').textContent='　';
+ document.querySelector('#calligraphyTextNote').textContent='Đã xóa vùng nhập.';
+});
+document.querySelector('#sendDictionaryText')?.addEventListener('click',()=>{
+ const text=document.querySelector('#calligraphyTextInput')?.value.trim();if(!text)return;
+ queryEl.value=text;document.querySelector('[data-screen="lookup"]')?.click();updateLookupQueryCodepoints();renderLookup();
+});
+Promise.all([loadData('./data/han-dictionary.json'),loadData('./data/nom-dictionary.json')]).then(async ([h,n])=>{
+ hanData=h;nomData=n;
+ try{await Promise.all([document.fonts.load('48px "HanaMin B Subset"',n.entries.map(e=>e.char).join('')),document.fonts.load('48px "HanaMin A Subset"',h.entries.map(e=>e.char).join(''))])}catch{}
+ updateLookupQueryCodepoints();renderLookup();
+}).catch(()=>{statusEl.textContent='Chưa tải được dữ liệu tra cứu.';resultsEl.innerHTML='<div class="empty">Kiểm tra kết nối mạng rồi tải lại trang.</div>'});
+let calligraphyData=null,traditionData=null,readingData=null;
+Promise.all([
+ loadData('./data/calligraphy-collection.json'),
+ loadData('./data/traditions-timeline.json'),
+ loadData('./data/reading-library.json'),
+ loadData('./data/ritual-research.json'),
+ loadData('./data/ritual-monograph-thuy-luc.json'),
+ loadData('./data/translation-pipeline-sample.json'),
+ loadData('./data/prayer-library.json')
+]).then(([c,t,r,ritual,monograph,translation,prayerLibrary])=>{
+ calligraphyData=c;traditionData=t;readingData=r;
+ const styles=document.querySelector('#calligraphyStyles'),advancedStyles=document.querySelector('#calligraphyAdvancedStyles');
+ const coreStyleIds=['kaishu','caoshu','lishu','zhuanshu'];
+ const coreStyles=coreStyleIds.map(id=>c.styles.find(item=>item.id===id)).filter(Boolean);
+ const extraStyles=c.styles.filter(item=>!coreStyleIds.includes(item.id));
+ const styleButton=(item,index)=>'<button type="button" data-style="'+safeText(item.id)+'" class="'+(index===0?'active':'')+'"><b>'+safeText(item.vi)+'</b><br><span>'+safeText(item.zh)+' · '+safeText(item.pinyin)+'</span></button>';
+ if(styles)styles.innerHTML=coreStyles.map(styleButton).join('');
+ if(advancedStyles)advancedStyles.innerHTML=extraStyles.map((item,index)=>styleButton(item,index)).join('');
+ function chooseStyle(id){
+  const item=c.styles.find(x=>x.id===id)||coreStyles[0]||c.styles[0];
+  document.querySelectorAll('[data-style]').forEach(button=>button.classList.toggle('active',button.dataset.style===item.id));
+  const sample=document.querySelector('#calligraphyCharacters');
+  if(sample){sample.className='characters style-'+item.id;sample.textContent=document.querySelector('#calligraphyTextInput')?.value||c.sample_text.text;}
+  const name=document.querySelector('#calligraphyStyleName'),traits=document.querySelector('#calligraphyStyleTraits');
+  if(name)name.textContent=item.vi+' · '+item.zh;
+  if(traits)traits.textContent=item.traits+' Bản xem trước dùng font/fallback của thiết bị để minh họa, chưa phải ảnh bút tích nguyên tác.';
+ }
+ [styles,advancedStyles].filter(Boolean).forEach(container=>container.addEventListener('click',event=>{const button=event.target.closest('[data-style]');if(button)chooseStyle(button.dataset.style)}));
+ chooseStyle(coreStyles[0]?.id||c.styles[0]?.id);
+ const renderTimeline=(id,items)=>{
+  const target=document.querySelector('#'+id);if(!target)return;
+  target.innerHTML=items.map(item=>'<article class="timeline-item"><b>'+safeText(item.period)+' · '+safeText(item.region)+'</b><p>'+safeText(item.event)+'</p><span class="tiny muted">Mức ghi chú: '+safeText(item.certainty)+'</span></article>').join('');
+ };
+ renderTimeline('buddhismTimeline',t.buddhism);renderTimeline('christianityTimeline',t.christianity);
+ const ritualStages=document.querySelector('#ritualStages');
+ if(ritualStages)ritualStages.innerHTML=ritual.editorial_stages.map(stage=>'<li>'+safeText(stage)+'</li>').join('');
+ const monographNode=document.querySelector('#ritualMonograph');
+ if(monographNode)monographNode.innerHTML='<article class="timeline-item"><b>'+safeText(String(monograph.status).replaceAll('_',' '))+'</b><p>'+safeText(monograph.scope)+'</p><p><b>Truyền thống theo thư mục:</b> '+safeText(monograph.tradition)+'</p><p><b>Mốc bản in sớm nhất được ghi nhận:</b> '+safeText(monograph.earliest_catalogued_witness)+'</p><p><b>Ghi nhận nghiên cứu:</b> '+safeText((monograph.provisional_findings||[]).join(' '))+'</p><p><b>Danh mục bản chứng:</b></p>'+(monograph.manuscript_register||[]).map(w=>'<article class="timeline-item"><b>'+safeText(w.shelfmark)+' · '+safeText(w.form)+'</b><p>'+safeText(w.date)+' · '+safeText(w.extent)+'</p><p>'+safeText(w.catalogue_note)+'</p><small>'+safeText(String(w.image_status||'').replaceAll('_',' '))+' · '+safeText(String(w.rights_status||'').replaceAll('_',' '))+'</small></article>').join('')+'<p><b>Điểm cần xác minh:</b> '+safeText((monograph.blocked_items||[]).join(' · '))+'</p></article>';
+ const translationNode=document.querySelector('#translationPipeline');
+ if(translationNode)translationNode.innerHTML='<article class="timeline-item"><b>'+safeText(translation.source_text.text)+' · '+safeText(translation.readings.han_viet.map(x=>x.reading).join(' '))+'</b><p><b>Nguyên văn:</b> '+safeText(translation.transcription.diplomatic)+'</p><p><b>Pinyin:</b> '+safeText(translation.readings.mandarin_pinyin.map(x=>x.reading).join(' '))+'</p><p><b>Dịch sát:</b> '+safeText(translation.translation.literal)+'</p><p><b>Dịch nghĩa thử:</b> '+safeText(translation.translation.smooth)+'</p><p><b>Chú giải:</b> '+safeText(translation.glossary.map(x=>x.term+' — '+x.definition).join(' · '))+'</p><p class="tiny muted">Bản mẫu minh họa; cần tiếp tục đối chiếu thuật ngữ và nghiệm thu chuyên môn.</p></article>';
+ const prayerProduct=document.querySelector('#prayerProduct');
+ if(prayerProduct)prayerProduct.innerHTML='<div class="eyebrow">THƯ VIỆN VĂN KHẤN VIỆT HÓA</div><h3>'+safeText(prayerLibrary.product.name)+'</h3>';
+ const prayerCards=document.querySelector('#prayerCards');
+ if(prayerCards)prayerCards.innerHTML=prayerLibrary.prayers.map(item=>'<article class="card"><div class="eyebrow">'+safeText(item.category.replaceAll('_',' '))+'</div><h3>'+safeText(item.title)+'</h3><p class="muted">'+safeText(item.occasion)+'</p><p class="prayer-text">'+safeText(item.text)+'</p><p class="tiny muted"><b>Biên tập:</b> '+safeText(item.source_status)+' · '+safeText(item.review_status.replaceAll('_',' '))+'</p></article>').join('');
  const cat=document.querySelector('#readingCategories');
- const renderReading=(q='')=>{cat.innerHTML=r.categories.filter(x=>(x.title+' '+x.description).toLocaleLowerCase('vi').includes(q)).map(x=>'<article class="card"><div class="eyebrow">THƯ VIỆN · '+safeText(x.id)+'</div><h3>'+safeText(x.title)+'</h3><p>'+safeText(x.description)+'</p><span class="tag dev">ĐANG TUYỂN CHỌN</span></article>').join('')||'<div class="empty">Chưa có thể loại phù hợp.</div>'};renderReading();
- document.querySelector('#readingSearch').addEventListener('input',e=>renderReading(e.target.value.toLocaleLowerCase('vi')));
-}).catch(()=>{document.querySelector('#calligraphyStyles').innerHTML='<div class="empty">Chưa tải được danh mục.</div>'});
+ const renderReading=(q='')=>{if(!cat)return;cat.innerHTML=r.categories.filter(item=>(item.title+' '+item.description).toLocaleLowerCase('vi').includes(q)).map(item=>'<article class="card"><div class="eyebrow">THƯ VIỆN · '+safeText(item.id)+'</div><h3>'+safeText(item.title)+'</h3><p>'+safeText(item.description)+'</p><span class="tag dev">ĐANG TUYỂN CHỌN</span></article>').join('')||'<div class="empty">Chưa có thể loại phù hợp.</div>'};
+ renderReading();
+ document.querySelector('#readingSearch')?.addEventListener('input',event=>renderReading(event.target.value.toLocaleLowerCase('vi')));
+}).catch(()=>{const target=document.querySelector('#calligraphyStyles');if(target)target.innerHTML='<div class="empty">Chưa tải được danh mục.</div>'});
 
 const connectionStatus=document.querySelector('#connectionStatus'),connectionBadge=document.querySelector('#connectionBadge');
 function updateConnection(){const online=navigator.onLine;connectionStatus.textContent=online?'Đang có kết nối mạng.':'Đang ngoại tuyến; các tài nguyên đã cache vẫn có thể mở.';connectionBadge.textContent=online?'TRỰC TUYẾN':'OFFLINE';connectionBadge.className='tag '+(online?'ready':'dev')}
@@ -470,6 +558,89 @@ document.querySelector('#soundToggle').addEventListener('click',()=>{
  }catch(e){btn.textContent='Thiết bị chưa hỗ trợ âm thanh';}
 });
 
+
+const digitizeStorageKey='minh-triet-han-nom-records-v1';
+const digitizeFields=['digitizeTitle','digitizeScript','digitizeTradition','digitizeRights','digitizeOriginal','digitizeDiplomatic','digitizeNormalized','digitizeHanViet','digitizePinyin','digitizeLiteral','digitizeSmooth','digitizeSource','digitizeFolio','digitizeSourceUrl','digitizePeriod'];
+function readDigitizedRecords(){
+ try{
+  const raw=localStorage.getItem(digitizeStorageKey);
+  if(!raw)return [];
+  const parsed=JSON.parse(raw);
+  return Array.isArray(parsed)?parsed:[];
+ }catch{return []}
+}
+function writeDigitizedRecords(records){
+ localStorage.setItem(digitizeStorageKey,JSON.stringify(records));
+}
+function renderDigitizedRecords(){
+ const mount=document.getElementById('digitizeRecords');
+ if(!mount)return;
+ mount.replaceChildren();
+ const records=readDigitizedRecords();
+ if(!records.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='Chưa có hồ sơ. Hồ sơ chỉ lưu trong trình duyệt của thiết bị này.';mount.append(empty);return;}
+ records.slice().reverse().forEach(record=>{
+  const card=document.createElement('article');card.className='card';
+  const title=document.createElement('h3');title.textContent=record.title||'Hồ sơ chưa đặt tên';
+  const meta=document.createElement('p');meta.className='tiny muted';meta.textContent=[record.script,record.tradition,record.rights,record.created_at].filter(Boolean).join(' · ');
+  const source=document.createElement('p');source.className='tiny';source.textContent='Bản chứng: '+(record.source||'Chưa ghi');
+  const status=document.createElement('p');status.className='tiny muted';status.textContent='Lưu cục bộ trên thiết bị; chưa gửi lên máy chủ.';
+  const remove=document.createElement('button');remove.type='button';remove.className='btn';remove.textContent='Xóa hồ sơ này';
+  remove.addEventListener('click',()=>{
+   if(!confirm('Xóa hồ sơ này khỏi thiết bị?'))return;
+   writeDigitizedRecords(readDigitizedRecords().filter(item=>item.id!==record.id));
+   renderDigitizedRecords();
+  });
+  card.append(title,meta,source,status,remove);mount.append(card);
+ });
+}
+const digitizeForm=document.getElementById('classicalRecordForm');
+const digitizeStatus=document.getElementById('digitizeStatus');
+if(digitizeForm){
+ digitizeForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(digitizeStatus)digitizeStatus.textContent='';
+  if(!digitizeForm.reportValidity())return;
+  const values=Object.fromEntries(digitizeFields.map(id=>[id.replace(/^digitize/, '').replace(/^./,c=>c.toLowerCase()),document.getElementById(id)?.value?.trim()||'']));
+  const script=values.script;const pinyin=values.pinyin||'';
+  if(script==='nom'&&pinyin){
+   digitizeStatus.textContent='Lưu ý: Pinyin Quan thoại không phải âm đọc Hán-Nôm; hãy giữ riêng trường âm Hán-Việt và không dùng Pinyin thay thế.';
+  }
+  const record={id:'MT-HN-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),created_at:new Date().toISOString(),...values};
+  try{
+   const records=readDigitizedRecords();records.push(record);writeDigitizedRecords(records);
+   renderDigitizedRecords();
+   digitizeForm.reset();
+   if(!digitizeStatus.textContent.startsWith('Lưu ý:'))digitizeStatus.textContent='Đã lưu hồ sơ trên thiết bị này. Chưa gửi dữ liệu lên máy chủ.';
+  }catch{
+   digitizeStatus.textContent='Không thể lưu trong bộ nhớ trình duyệt. Hãy sao lưu dữ liệu hiện có và kiểm tra dung lượng/quyền riêng tư của trình duyệt.';
+  }
+ });
+}
+const digitizeExport=document.getElementById('digitizeExport');
+if(digitizeExport)digitizeExport.addEventListener('click',()=>{
+ const records=readDigitizedRecords();
+ const blob=new Blob([JSON.stringify({schema_version:1,exported_at:new Date().toISOString(),records},null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);const link=document.createElement('a');
+ link.href=url;link.download='minh-triet-ho-so-han-nom-backup.json';document.body.append(link);link.click();link.remove();URL.revokeObjectURL(url);
+ if(digitizeStatus)digitizeStatus.textContent='Đã tạo tệp sao lưu JSON trên thiết bị. Hãy cất tệp ở nơi riêng tư.';
+});
+const digitizeImportFile=document.getElementById('digitizeImportFile');
+if(digitizeImportFile)digitizeImportFile.addEventListener('change',async event=>{
+ const file=event.target.files?.[0];if(!file)return;
+ try{
+  if(file.size>5*1024*1024)throw new Error('Tệp lớn hơn giới hạn 5 MB.');
+  const payload=JSON.parse(await file.text());
+  if(!payload||!Array.isArray(payload.records))throw new Error('Tệp không đúng cấu trúc sao lưu Minh Triết.');
+  const incoming=payload.records.filter(item=>item&&typeof item.id==='string'&&typeof item.title==='string');
+  const existing=readDigitizedRecords();const byId=new Map(existing.map(item=>[item.id,item]));
+  incoming.forEach(item=>byId.set(item.id,item));
+  writeDigitizedRecords([...byId.values()]);renderDigitizedRecords();
+  if(digitizeStatus)digitizeStatus.textContent='Đã khôi phục '+incoming.length+' hồ sơ hợp lệ; hồ sơ trùng ID được cập nhật từ tệp sao lưu.';
+ }catch(error){if(digitizeStatus)digitizeStatus.textContent='Không khôi phục được: '+error.message;}
+ finally{event.target.value='';}
+});
+renderDigitizedRecords();
+
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
-</script><a hidden aria-hidden="true" href="https://zalo.me/0988559920" data-community-contact></a>
+</script>
 </body></html>

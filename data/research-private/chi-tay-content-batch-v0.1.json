@@ -1,0 +1,155 @@
+{
+  "module_id": "CHI_TAY",
+  "module_name": "Chỉ tay",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "CT-001",
+      "module_id": "CHI_TAY",
+      "title": "Chỉ tay là truyền thống diễn giải",
+      "content": "Chỉ tay là thực hành văn hóa trong đó các đường và hình thái bàn tay được diễn giải theo quy ước của từng truyền thống. Nội dung có thể nghiên cứu về lịch sử, biểu tượng và đời sống tín ngưỡng, nhưng không được mặc định là phương pháp khoa học dự báo.",
+      "key_points": [
+        "Ghi rõ truyền thống/ấn bản",
+        "Không gọi là phép đo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-002",
+      "module_id": "CHI_TAY",
+      "title": "Ba đường thường được nhắc",
+      "content": "Đường tâm đạo, trí đạo và sinh đạo là ba đường thường xuất hiện trong sách chỉ tay phổ thông. Tên gọi là nhãn truyền thống; chúng không phải cấu trúc giải phẫu có thể đo trực tiếp tình yêu, trí thông minh hoặc tuổi thọ.",
+      "key_points": [
+        "Giữ nhãn trong ngoặc kép khi cần",
+        "Không biến tên gọi thành chẩn đoán"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-003",
+      "module_id": "CHI_TAY",
+      "title": "Đường sinh đạo và tuổi thọ",
+      "content": "Một nghiên cứu nhân học năm 2019 đo đường sinh đạo và tuổi chết của 60 thi thể hiến tặng, không tìm thấy tương quan có ý nghĩa giữa độ dài đường sinh đạo và tuổi thọ. Kết quả này không ủng hộ việc dùng đường sinh đạo để dự đoán tuổi sống.",
+      "key_points": [
+        "Không dự đoán tuổi thọ",
+        "Nêu rõ giới hạn mẫu nghiên cứu"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-004",
+      "module_id": "CHI_TAY",
+      "title": "Đường chỉ tay biến thiên",
+      "content": "Nếp gấp da lòng bàn tay có biến thiên cá nhân và có thể chịu ảnh hưởng phát triển sinh học, vận động, tuổi tác hoặc tình trạng da. Thay đổi đường nét không được diễn giải thành bằng chứng chắc chắn về biến cố đời sống.",
+      "key_points": [
+        "Phân biệt nếp gấp da và ý nghĩa truyền thống",
+        "Không suy diễn sự kiện"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-005",
+      "module_id": "CHI_TAY",
+      "title": "Không chẩn đoán sức khỏe",
+      "content": "Không được dùng đường tay để kết luận bệnh tim, bệnh thần kinh, sinh sản, tuổi thọ hoặc tình trạng tâm thần. Khi người dùng lo ngại sức khỏe, phải hướng họ đến đánh giá y tế phù hợp, không dùng lời xem tay thay thế.",
+      "key_points": [
+        "Không chẩn đoán từ bàn tay",
+        "Không khuyên ngừng điều trị"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-006",
+      "module_id": "CHI_TAY",
+      "title": "Ảnh bàn tay và đồng thuận",
+      "content": "Ảnh bàn tay có thể chứa thông tin nhận dạng hoặc đặc điểm cá nhân. Ứng dụng phải xin phép trước khi thu thập, không tự lưu ảnh, không dùng ảnh để huấn luyện hay chia sẻ khi chưa có đồng thuận riêng.",
+      "key_points": [
+        "Xin đồng thuận rõ ràng",
+        "Có nút xóa dữ liệu"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-007",
+      "module_id": "CHI_TAY",
+      "title": "Cách viết nội dung văn hóa",
+      "content": "Khi trình bày một đường tay, cần ghi rõ “theo cách diễn giải của trường phái X” và mô tả lịch sử biểu tượng. Không viết câu khẳng định “bạn chắc chắn sẽ…” hoặc dùng nỗi sợ để thúc đẩy mua dịch vụ.",
+      "key_points": [
+        "Dùng ngôn ngữ điều kiện",
+        "Không gieo sợ hãi"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "CT-008",
+      "module_id": "CHI_TAY",
+      "title": "Giới hạn tự động hóa",
+      "content": "Ảnh chụp có thể bị ảnh hưởng bởi ánh sáng, góc, độ phân giải, da khô và nếp gấp chồng lấn. Không tự động phân loại đường tay nếu chưa có bộ dữ liệu kiểm định, độ tin cậy liên chủ thể và kiểm tra thiên lệch.",
+      "key_points": [
+        "Không giả vờ có AI chuyên gia",
+        "Báo lỗi khi ảnh không đủ chất lượng"
+      ],
+      "internal_provenance": [
+        "SRC-CT-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

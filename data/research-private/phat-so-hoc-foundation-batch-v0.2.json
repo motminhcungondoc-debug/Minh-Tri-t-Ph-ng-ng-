@@ -1,0 +1,607 @@
+{
+  "module_id": "PHAT_SO_HOC",
+  "module_name": "Phật Số Học",
+  "version": "0.2.0",
+  "target_blocks": 500,
+  "block_count": 32,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "PSH-M-001",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Ngày đầu vào và lịch",
+      "content": "Engine v0.2 nhận ngày Gregorian theo định dạng ISO YYYY-MM-DD. Ngày âm lịch không được tự nhập vào cùng trường vì cần một phép chuyển đổi riêng, có múi giờ và cờ tháng nhuận.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-002",
+      "module_id": "PHAT_SO_HOC",
+      "title": "S — tổng chữ số",
+      "content": "S là tổng các chữ số trong chuỗi ngày YYYYMMDD. Đây là phép cộng xác định; hai người dùng cùng đầu vào và cùng phiên bản sẽ nhận cùng kết quả.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-003",
+      "module_id": "PHAT_SO_HOC",
+      "title": "R — căn S",
+      "content": "R là kết quả rút gọn S bằng cách cộng các chữ số lặp lại đến khi còn một chữ số từ 1 đến 9. Quy tắc rút gọn là quy ước dự án và phải được lưu version.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-004",
+      "module_id": "PHAT_SO_HOC",
+      "title": "D — căn ngày",
+      "content": "D là tổng rút gọn của phần ngày sinh. Không lấy D làm đánh giá về ý chí, sức khỏe hoặc phẩm chất của người dùng.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-005",
+      "module_id": "PHAT_SO_HOC",
+      "title": "M — căn tháng",
+      "content": "M là tổng rút gọn của phần tháng sinh. Không diễn giải tháng như một yếu tố khoa học dự báo tính cách.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-006",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Y — căn năm",
+      "content": "Y là tổng rút gọn của phần năm sinh. Cần giữ năm đầy đủ trong hồ sơ đầu vào để có thể tái lập phép tính.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-007",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Số 0",
+      "content": "Số 0 được đếm riêng trong bảng tần suất, không tự động gán ý nghĩa tốt/xấu. Nếu một trường phái muốn gán biểu tượng cho số 0, phải là module riêng và có nguồn riêng.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-008",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Số 0 ở đầu",
+      "content": "Ngày tháng được chuẩn hóa theo hai chữ số trước khi ghép YYYYMMDD. Ví dụ ngày 5 phải thành 05; không được bỏ số 0 vì sẽ làm thay đổi chuỗi đầu vào.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-009",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Ngày nhuận",
+      "content": "Ngày 29/02 chỉ hợp lệ trong năm nhuận Gregorian. Engine kiểm tra ngày thực tế trước khi tính; không tự sửa ngày sai thành ngày gần nhất.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-010",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Tần suất chữ số",
+      "content": "Bảng tần suất đếm số lần xuất hiện của từng chữ số 0–9 trong chuỗi ngày. Tần suất là mô tả đầu vào, không phải bằng chứng một phẩm chất hoặc năng lực đang mạnh/yếu.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-011",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Lạc Thư — bố cục",
+      "content": "Engine dùng bố cục 4-9-2 / 3-5-7 / 8-1-6 như một quy ước hiển thị của dự án. Đây là lớp biểu tượng riêng, không phải phép tính Phật giáo hoặc dữ liệu khoa học.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-012",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Lạc Thư — kiểm tra",
+      "content": "Bố cục 3x3 được kiểm tra bằng tổng hàng, cột và đường chéo bằng 15. Test này xác nhận tính nhất quán của ma phương, không xác nhận bất kỳ khả năng dự báo nào.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-013",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Không trộn Pythagoras",
+      "content": "Pythagoras dùng bảng quy đổi chữ cái và các quy tắc riêng; không lấy kết quả S/R/D/M/Y làm kết quả Pythagoras. Nếu so sánh, hiển thị hai module độc lập.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-014",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Không trộn Chaldean",
+      "content": "Chaldean có bảng quy đổi và biến thể riêng; không mượn bảng Pythagoras hoặc ghép trung bình hai hệ. Chưa có mapping Chaldean được xác minh thì không tính.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-015",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Không đồng nhất với Phật học",
+      "content": "Các nhóm pháp có số lượng trong kinh điển Phật giáo có ngữ cảnh giáo lý riêng. Không dùng S/R/D/M/Y để “giải mã” Tứ Diệu Đế, Ngũ Uẩn hoặc 12 nhân duyên.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-016",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Không dự báo",
+      "content": "Các phép tính số học trong engine không chứng minh khả năng dự báo số phận, bệnh tật, tuổi thọ, hôn nhân hoặc thành công. Nghiên cứu về birth-number không hỗ trợ tuyên bố dự báo thành tựu.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-017",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Tự đánh giá là tự báo cáo",
+      "content": "12 trục phản tư nhận dữ liệu do chính người dùng chấm; điểm phản ánh câu trả lời ở thời điểm đó, không phải bản chất cố định hoặc kết quả suy ra từ ngày sinh.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-018",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Ngưỡng trả lời",
+      "content": "Engine yêu cầu tối thiểu 8/12 câu trả lời trước khi hiển thị ba chủ đề tự phản tư nổi bật. Nếu thiếu dữ liệu, phải báo thiếu dữ liệu thay vì tự điền điểm.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-019",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Đồng hạng",
+      "content": "Nếu nhiều trục có điểm cao nhất bằng nhau, kết quả cần giữ trạng thái đồng hạng hoặc cân bằng. Không tự chọn một trục “chính” để tạo vẻ chính xác giả.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-M-020",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Phiên bản báo cáo",
+      "content": "Mỗi báo cáo phải lưu phiên bản engine, quy tắc đầu vào và thời điểm tạo. Khi quy tắc thay đổi, không âm thầm tính lại báo cáo cũ.",
+      "key_points": [
+        "Phép tính hoặc giới hạn phương pháp v0.2",
+        "Không phải dự báo khoa học"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-01",
+        "SRC-PSH-02"
+      ],
+      "source_status": "project_method",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-001",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Chánh niệm",
+      "content": "Quan sát điều đang diễn ra trước khi vội kết luận. Câu hỏi tự quán: “Điều gì là dữ kiện mình đang thấy, điều gì là suy đoán?” Hành động gợi ý: ghi lại một sự kiện bằng ngôn ngữ trung tính.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-002",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Từ bi",
+      "content": "Nhận biết nỗi khó khăn của mình và người khác mà không xóa bỏ trách nhiệm. Câu hỏi tự quán: “Có cách phản hồi nào vừa giữ ranh giới, vừa không làm tổn thương thêm?” Hành động gợi ý: chọn một câu nói rõ ràng, không xúc phạm.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-003",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Trí tuệ",
+      "content": "Tạm dừng để xem xét bằng chứng, giới hạn hiểu biết và hậu quả có thể có. Câu hỏi tự quán: “Mình đang dựa vào dữ liệu nào, còn thiếu dữ liệu gì?” Hành động gợi ý: xác minh một thông tin trước khi quyết định.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-004",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Tinh tấn",
+      "content": "Duy trì nỗ lực phù hợp với nguồn lực và sức khỏe. Câu hỏi tự quán: “Bước nhỏ nào có thể làm đều đặn mà không tự làm kiệt sức?” Hành động gợi ý: chia một việc lớn thành bước thực hiện được.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-005",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Nhẫn nại",
+      "content": "Cho phép quá trình cần thời gian, nhưng không đồng nghĩa chịu đựng bạo lực hoặc xâm phạm. Câu hỏi tự quán: “Điều gì cần thời gian, và điều gì cần được dừng lại ngay?” Hành động gợi ý: xác định một ranh giới an toàn.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-006",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Tự điều chỉnh",
+      "content": "Nhận biết cảm xúc và thôi thúc trước khi hành động. Câu hỏi tự quán: “Nếu chờ thêm vài phút, mình có thể chọn cách phản hồi khác không?” Hành động gợi ý: tạm dừng, thở chậm hoặc rời khỏi tình huống không an toàn.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-007",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Học hỏi",
+      "content": "Sẵn sàng sửa hiểu biết khi có dữ liệu mới. Câu hỏi tự quán: “Điều gì có thể khiến mình thay đổi nhận định?” Hành động gợi ý: hỏi một người có chuyên môn hoặc đọc một nguồn đáng tin.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-008",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Phụng sự",
+      "content": "Cân nhắc lợi ích chung và tác động của hành động đến người khác, đồng thời không bỏ quên nhu cầu chính đáng của bản thân. Câu hỏi tự quán: “Việc mình làm giúp ai và có gây hại không?” Hành động gợi ý: chọn một việc hữu ích trong khả năng.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-009",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Kết nối",
+      "content": "Nhận biết nguồn hỗ trợ và cách giao tiếp rõ ràng. Câu hỏi tự quán: “Ai có thể giúp mình bằng thông tin hoặc sự hỗ trợ cụ thể?” Hành động gợi ý: gửi một yêu cầu giúp đỡ rõ ràng, không ép buộc.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-010",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Cân bằng",
+      "content": "Xem xét các nhu cầu, nguồn lực và giới hạn khác nhau. Câu hỏi tự quán: “Mình đang dành quá nhiều hoặc quá ít nguồn lực cho điều gì?” Hành động gợi ý: điều chỉnh một lịch trình hoặc kỳ vọng.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-011",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Trách nhiệm",
+      "content": "Nhận phần trách nhiệm thực sự thuộc về mình mà không nhận thay lỗi của người khác. Câu hỏi tự quán: “Phần nào mình có thể sửa, phần nào không thuộc quyền kiểm soát?” Hành động gợi ý: thực hiện một bước khắc phục cụ thể.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PSH-R-012",
+      "module_id": "PHAT_SO_HOC",
+      "title": "Trục phản tư: Chuyển hóa",
+      "content": "Tìm cách thay đổi điều kiện và thói quen gây khổ thay vì chỉ lặp lại phản ứng cũ. Câu hỏi tự quán: “Một điều kiện nhỏ nào mình có thể thay đổi hôm nay?” Hành động gợi ý: thử một hành động mới và quan sát hệ quả.",
+      "key_points": [
+        "Khung phản tư do dự án thiết kế",
+        "Không phải 12 căn cơ kinh điển hoặc chẩn đoán tâm lý"
+      ],
+      "internal_provenance": [
+        "SRC-PSH-03"
+      ],
+      "source_status": "project_model",
+      "review_status": "needs_independent_review",
+      "version": "0.2.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

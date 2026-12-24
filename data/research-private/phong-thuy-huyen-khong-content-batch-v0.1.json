@@ -1,0 +1,155 @@
+{
+  "module_id": "PHONG_THUY_HUYEN_KHONG",
+  "module_name": "Phong thủy Huyền Không Phi Tinh",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "PTHK-001",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Huyền Không không phải Bát Trạch",
+      "content": "Huyền Không Phi Tinh sử dụng thời vận và tinh bàn theo hệ quy tắc riêng. Không lấy cung phi Bát Trạch rồi gắn thêm sao bay để tạo kết quả lai mà không có quy tắc được công bố.",
+      "key_points": [
+        "Giữ bảng quy tắc riêng",
+        "Không trộn trường phái"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-002",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Vận và thời điểm",
+      "content": "Phép lập tinh bàn cần xác định trường phái chia vận, mốc chuyển vận và ngày/giờ áp dụng. Các mốc lịch sử và biến thể phải được ghi trong profile; không tự động coi mọi công trình đổi vận theo một sự kiện duy nhất.",
+      "key_points": [
+        "Ghi rõ định nghĩa vận",
+        "Version hóa các mốc"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-003",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Tọa và hướng",
+      "content": "Tọa-hướng phải được xác định theo phương pháp đo nhất quán, không đồng nhất hướng cửa với hướng nhà trong mọi trường hợp. Hồ sơ cần lưu số đo gốc, sai số, thiết bị và vị trí đo.",
+      "key_points": [
+        "Tách tọa và hướng",
+        "Không sửa số đo để khớp kết quả"
+      ],
+      "internal_provenance": [
+        "SRC-FS-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-004",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Hai mươi bốn sơn",
+      "content": "Vòng 24 sơn chia phương vị thành các phân đoạn nhỏ hơn tám hướng chính. Cách gán sơn phải dùng góc đo đã chuẩn hóa, quy ước biên và sai số; một góc sát ranh cần được đánh dấu không chắc chắn.",
+      "key_points": [
+        "Có quy tắc biên góc",
+        "Không làm tròn tùy tiện"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-005",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Tinh bàn và dữ liệu thời gian",
+      "content": "Tinh bàn cần dữ liệu vận, tọa-hướng và quy tắc an tinh của trường phái. Mỗi sao bay phải có phép tính tái lập được; bảng kết quả không được nhập thủ công mà không lưu phiên bản nguồn.",
+      "key_points": [
+        "Mỗi sao có trace tính toán",
+        "Có golden test cho các vận"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "needs_source_verification",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-006",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Sao năm và sao tháng",
+      "content": "Sao lưu niên và lưu nguyệt là các lớp thời gian bổ sung; không được dùng để tạo dự báo chắc chắn về tai nạn hoặc bệnh tật. Báo cáo cần nêu rõ phạm vi thời gian và biến thể.",
+      "key_points": [
+        "Tách tinh bàn gốc và lưu tinh",
+        "Không phán tai họa"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-007",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Kiểm chứng nhất quán",
+      "content": "Nghiên cứu thực nghiệm về mức độ nhất quán giữa chuyên gia và người thực hành cho thấy cần đánh giá reliability thay vì mặc định các nhà thực hành luôn đồng thuận. Dự án cần bộ case ẩn danh để đo mức đồng thuận giữa reviewer.",
+      "key_points": [
+        "Đo độ đồng thuận",
+        "Ghi bất đồng trường phái"
+      ],
+      "internal_provenance": [
+        "SRC-FS-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "PTHK-008",
+      "module_id": "PHONG_THUY_HUYEN_KHONG",
+      "title": "Giới hạn khoa học",
+      "content": "Tổng quan năm 2023 không kết luận Phong thủy là khoa học đã được chứng minh; các phát hiện môi trường cần nghiên cứu chất lượng cao hơn. Giao diện phải tách mô tả truyền thống khỏi các chỉ số môi trường có thể đo.",
+      "key_points": [
+        "Không gắn nhãn khoa học đã chứng minh",
+        "Không dùng để quyết định y tế/tài chính"
+      ],
+      "internal_provenance": [
+        "SRC-FS-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

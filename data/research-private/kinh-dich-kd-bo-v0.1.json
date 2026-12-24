@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Bác 剝",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-BO-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝",
+      "classical_text": "剝：不利有攸往。",
+      "content": "Quẻ Bác mô tả sự bóc tách và suy yếu của nền tảng qua từng lớp. Quái từ khuyên không tiến hành động lớn trong thời điểm bất lợi; các hào cho thấy sự hư hỏng bắt đầu từ chân đế. Không dùng quẻ để dự báo sụp đổ, mất nhà hoặc tai họa; cách đọc dự án tập trung vào bảo vệ nền tảng và hỗ trợ người ở vị trí yếu.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BO-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝 — Sơ Lục 初六",
+      "classical_text": "初六：剝牀以足，蔑貞凶。",
+      "content": "Hào đầu mô tả chân giường bị bóc trước tiên. Cách đọc hiện đại nhấn mạnh dấu hiệu suy yếu ở nền tảng nhỏ nhất; cần kiểm tra cấu trúc trước khi sự cố lan rộng.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BO-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝 — Lục Nhị 六二",
+      "classical_text": "六二：剝牀以辨，蔑貞凶。",
+      "content": "Hào hai cho thấy sự hư hỏng đã lan lên phần khung/đỡ của giường. Cách đọc dự án nhấn mạnh vấn đề không còn nằm ở bề mặt; phải xử lý nguyên nhân cấu trúc, không chỉ che đậy.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BO-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝 — Lục Tam 六三",
+      "classical_text": "六三：剝之，无咎。",
+      "content": "Hào ba nói đến việc tách khỏi tình trạng đang bị bóc mòn mà không có lỗi theo cách đọc truyền thống. Cách đọc hiện đại nhấn mạnh rời khỏi một cấu trúc gây hại có thể là hành động đúng; không khuyên cắt đứt quan hệ thiếu căn cứ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BO-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝 — Lục Tứ 六四",
+      "classical_text": "六四：剝牀以膚，凶。",
+      "content": "Hào bốn mô tả sự hư hỏng đã chạm đến người nằm trên giường. Đây là hình ảnh cảnh báo mức độ nghiêm trọng, không phải dự báo thương tích; cần ưu tiên bảo vệ con người và xử lý nguy cơ thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BO-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝 — Lục Ngũ 六五",
+      "classical_text": "六五：貫魚，以宮人寵，无不利。",
+      "content": "Hào năm dùng hình ảnh cá xâu thành chuỗi và trật tự cung nhân trong xã hội cổ. Cần chú giải phê bình các quan hệ thứ bậc và giới; cách đọc hiện đại nhấn mạnh tổ chức có trật tự và chăm lo cho nhóm yếu thế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-BO-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Bác 剝 — Thượng Cửu 上九",
+      "classical_text": "上九：碩果不食。君子得輿，小人剝廬。",
+      "content": "Hào cuối dùng hình ảnh quả lớn còn lại không bị ăn, người quân tử có xe, kẻ tiểu nhân phá nhà mình. Không dùng “quân tử/tiểu nhân” để phân loại khách hàng; cách đọc dự án nhấn mạnh giữ lại hạt giống và nền tảng có thể tái sinh.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-30"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

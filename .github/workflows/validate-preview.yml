@@ -6,12 +6,18 @@ on:
     paths:
       - 'preview-site/**'
       - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-kinh-dich-corpus.mjs'
+      - 'data/research-private/kinh-dich-*.json'
+      - 'data/research-private/source-register-domain-batch-v0.1.json'
       - 'tests/**'
       - '.github/workflows/validate-preview.yml'
   pull_request:
     paths:
       - 'preview-site/**'
       - 'scripts/validate-preview.mjs'
+      - 'scripts/validate-kinh-dich-corpus.mjs'
+      - 'data/research-private/kinh-dich-*.json'
+      - 'data/research-private/source-register-domain-batch-v0.1.json'
       - 'tests/**'
       - '.github/workflows/validate-preview.yml'
 jobs:
@@ -24,5 +30,7 @@ jobs:
           node-version: 22
       - run: node scripts/validate-preview.mjs
       - run: node scripts/validate-content.mjs
+      - name: Validate 500-block Kinh Dich corpus
+        run: node scripts/validate-kinh-dich-corpus.mjs
       - name: Run core unit tests
-        run: node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs
+        run: node --test tests/api/*.test.mjs tests/calendar/*.test.cjs tests/human-understanding/*.test.cjs tests/phat-so-hoc/*.test.cjs

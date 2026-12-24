@@ -1,0 +1,131 @@
+{
+  "module_id": "KINH_DICH",
+  "module_name": "Quẻ Khốn 困",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 7,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "edition_profile": "Received Zhouyi text; final print witness not yet selected",
+  "blocks": [
+    {
+      "block_id": "KD-KUN-OPPRESSION-01",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困",
+      "classical_text": "困：亨。貞，大人吉，无咎。有言不信。",
+      "content": "Quẻ Khốn nói về hoàn cảnh bị vây hãm, thiếu nguồn lực và lời nói khó được tin. Quái từ không phủ nhận khả năng thông suốt nhưng nhấn mạnh phẩm chất và sự vững vàng. Không dùng quẻ để chẩn đoán trầm cảm hoặc khuyên người gặp bạo lực chịu đựng; cần ưu tiên hỗ trợ thực tế.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-OPPRESSION-02",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困 — Sơ Lục 初六",
+      "classical_text": "初六：臀困于株木，入于幽谷，三歲不覿。",
+      "content": "Hào đầu dùng hình ảnh bị mắc dưới gốc cây và đi vào thung lũng tối. Mốc ba năm là ngôn ngữ biểu tượng, không phải thời hạn dự báo; cách đọc hiện đại nhấn mạnh tránh tự cô lập và tìm người hỗ trợ.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-OPPRESSION-03",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困 — Cửu Nhị 九二",
+      "classical_text": "九二：困于酒食，朱紱方來。利用亨祀，征凶，无咎。",
+      "content": "Hào hai mô tả bị vướng trong tiệc rượu/đồ ăn và người mặc đai đỏ đến, cùng nghi lễ cổ. Cần chú giải trang phục và tế lễ lịch sử; cách đọc hiện đại nhấn mạnh nguồn lực hoặc hỗ trợ có thể đến chậm, không nên tiến hành việc lớn khi thiếu điều kiện.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-OPPRESSION-04",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困 — Lục Tam 六三",
+      "classical_text": "六三：困于石，據于蒺藜，入于其宮，不見其妻，凶。",
+      "content": "Hào ba dùng hình ảnh mắc vào đá và gai, về nhà không gặp vợ. Đây là ngôn ngữ biểu tượng, không phải dự báo gia đình tan vỡ; cách đọc hiện đại nhấn mạnh khi mọi lựa chọn đều gây tổn thương, cần tìm lối thoát và trợ giúp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-OPPRESSION-05",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困 — Cửu Tứ 九四",
+      "classical_text": "九四：來徐徐，困于金車，吝，有終。",
+      "content": "Hào bốn mô tả sự đến chậm do bị vướng vào cỗ xe quý. Cách đọc dự án nhấn mạnh nguồn lực hoặc địa vị có thể trở thành gánh nặng; cần tháo gỡ ràng buộc để hoàn thành việc.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-OPPRESSION-06",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困 — Cửu Ngũ 九五",
+      "classical_text": "九五：劓刖，困于赤紱，乃徐有說。利用祭祀。",
+      "content": "Hào năm dùng hình ảnh hình phạt thân thể và đai đỏ trong xã hội cổ. Không cổ vũ bạo lực; cách đọc hiện đại nhấn mạnh khó khăn do thiết chế và quyền lực, cần kiên nhẫn tìm lối tháo gỡ hợp pháp.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "KD-KUN-OPPRESSION-07",
+      "module_id": "KINH_DICH",
+      "title": "Quẻ Khốn 困 — Thượng Lục 上六",
+      "classical_text": "上六：困于葛藟，于臲卼。曰動悔有悔，征吉。",
+      "content": "Hào cuối mô tả bị dây leo quấn và đứng không vững, nhưng khi nhận ra hối tiếc và quyết định hành động thì có thể thuận. Cách đọc hiện đại nhấn mạnh thoát khỏi ràng buộc và khôi phục quyền chủ động.",
+      "internal_provenance": [
+        "SRC-KD-01",
+        "SRC-KD-02",
+        "SRC-KD-54"
+      ],
+      "source_status": "source_checked_needs_edition_collation",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}

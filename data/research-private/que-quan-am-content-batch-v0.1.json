@@ -1,0 +1,156 @@
+{
+  "module_id": "QUE_QUAN_AM",
+  "module_name": "Quẻ Quan Âm",
+  "version": "0.1.0",
+  "target_blocks": 500,
+  "block_count": 8,
+  "publication_status": "internal_only",
+  "review_status": "needs_independent_review",
+  "blocks": [
+    {
+      "block_id": "QA-001",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Lịch sử Quán Âm linh thiêm",
+      "content": "Tư liệu nghiên cứu cho thấy thực hành xin quẻ Quan Âm phát triển qua nhiều thời kỳ và môi trường chùa/đền ở Đông Á. Không nên gán toàn bộ thực hành hiện nay cho một nguồn duy nhất hoặc một thời điểm sáng lập duy nhất.",
+      "key_points": [
+        "Ghi bối cảnh vùng và thời kỳ",
+        "Không khẳng định một nguồn gốc duy nhất"
+      ],
+      "internal_provenance": [
+        "SRC-QA-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-002",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Một trăm quẻ không phải bản duy nhất",
+      "content": "Có các truyền bản 100 bài kệ/quẻ Quan Âm, nhưng tên gọi và văn bản có thể khác giữa các bộ. Nghiên cứu luận văn năm 2024 tập trung vào một corpus cụ thể; điều đó không chứng minh mọi chùa đều dùng cùng một bộ.",
+      "key_points": [
+        "Mỗi ấn bản có ID",
+        "Không trộn nhiều bộ thành một"
+      ],
+      "internal_provenance": [
+        "SRC-QA-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-003",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Không tự mở rộng thành một nghìn quẻ",
+      "content": "Nếu dự án muốn có 1.000 nội dung, phải phân biệt 100 quẻ văn bản gốc với phần chú giải, câu hỏi phản tư và tư liệu văn hóa do dự án sáng tác. Không được tạo thêm 900 quẻ rồi gắn nhãn cổ truyền.",
+      "key_points": [
+        "100 văn bản và 1.000 nội dung là hai việc khác nhau",
+        "Ghi rõ nội dung biên soạn mới"
+      ],
+      "internal_provenance": [
+        "SRC-QA-01"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-004",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Cấu trúc một quẻ",
+      "content": "Một record quẻ cần giữ nguyên văn bản Hán, phiên âm, bản dịch, chú giải truyền thống, dị bản, bối cảnh sử dụng và quyền. Phần diễn giải hiện đại phải đặt riêng, không trộn vào nguyên văn bài kệ.",
+      "key_points": [
+        "Tách nguyên văn và bình giải",
+        "Có nguồn cho từng dị bản"
+      ],
+      "internal_provenance": [
+        "SRC-QA-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-005",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Bài kệ và lời giải",
+      "content": "Lời giải có thể thay đổi theo người chú giải và ngữ cảnh tín ngưỡng. Giao diện cần ghi rõ đâu là lời văn bản, đâu là lời chú giải của ấn bản, đâu là lời biên soạn Minh Triết; không trình bày lời AI như lời Phật hoặc Quan Âm.",
+      "key_points": [
+        "Ghi tác giả/chủ thể diễn giải",
+        "Không giả danh thánh ngôn"
+      ],
+      "internal_provenance": [
+        "SRC-QA-01",
+        "SRC-QA-02"
+      ],
+      "source_status": "source_checked",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-006",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Thực hành tín ngưỡng và quyết định",
+      "content": "Xin quẻ là một thực hành tín ngưỡng/văn hóa; kết quả không thay thế việc tìm hiểu thông tin, cân nhắc rủi ro và tham vấn chuyên gia. Không dùng quẻ để quyết định điều trị, kiện tụng, đầu tư hoặc an toàn tính mạng.",
+      "key_points": [
+        "Không thay tư vấn y tế/pháp lý/tài chính",
+        "Không khuyến khích lệ thuộc quẻ"
+      ],
+      "internal_provenance": [
+        "SRC-QA-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-007",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Tôn trọng bối cảnh chùa",
+      "content": "Mỗi cơ sở thờ tự có thể có quy trình xin quẻ, cách đọc và cách phát hành quẻ riêng. Nếu ứng dụng mô phỏng, phải nói rõ đây là mô phỏng kỹ thuật, không tự nhận thay thế nghi thức tại chùa.",
+      "key_points": [
+        "Không giả lập sự chứng giám",
+        "Nêu rõ tính mô phỏng"
+      ],
+      "internal_provenance": [
+        "SRC-QA-02"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    },
+    {
+      "block_id": "QA-008",
+      "module_id": "QUE_QUAN_AM",
+      "title": "Quyền văn bản và kiểm duyệt",
+      "content": "Trước khi đưa một bộ quẻ lên ứng dụng, cần xác định ấn bản, quyền sử dụng, người dịch và quyền đối với lời chú giải. Bản dịch hiện đại có thể có bản quyền dù văn bản Hán cổ đã thuộc phạm vi công cộng.",
+      "key_points": [
+        "Kiểm tra quyền bản dịch",
+        "Reviewer Phật học/văn bản học"
+      ],
+      "internal_provenance": [
+        "SRC-QA-01"
+      ],
+      "source_status": "needs_independent_review",
+      "review_status": "needs_independent_review",
+      "version": "0.1.0",
+      "created_at": "2026-12-21",
+      "public_ready": false
+    }
+  ]
+}
