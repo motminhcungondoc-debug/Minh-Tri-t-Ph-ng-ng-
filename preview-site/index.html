@@ -472,4 +472,90 @@ document.querySelector('#soundToggle').addEventListener('click',()=>{
 
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
 </script><a hidden aria-hidden="true" href="https://zalo.me/0988559920" data-community-contact></a>
+
+<script>
+(()=>{
+ const digitizeStorageKey='minh-triet-hannom-digitize-records-v1';
+ const form=document.getElementById('classicalRecordForm');
+ const list=document.getElementById('digitizeRecords');
+ const status=document.getElementById('digitizeStatus');
+ const exportButton=document.getElementById('digitizeExport');
+ const importInput=document.getElementById('digitizeImportFile');
+ if(!form||!list||!status||!exportButton||!importInput)return;
+ const readRecords=()=>{
+  try{
+   const rows=JSON.parse(localStorage.getItem(digitizeStorageKey)||'[]');
+   return Array.isArray(rows)?rows:[];
+  }catch{return [];}
+ };
+ const writeRecords=rows=>{
+  try{localStorage.setItem(digitizeStorageKey,JSON.stringify(rows));return true;}
+  catch{return false;}
+ };
+ const fields=[...form.querySelectorAll('input[id],select[id],textarea[id]')];
+ const render=()=>{
+  const rows=readRecords();
+  list.replaceChildren();
+  if(!rows.length){
+   const empty=document.createElement('div');empty.className='empty';
+   empty.textContent='Chưa có hồ sơ. Dữ liệu chỉ lưu trong trình duyệt của thiết bị này.';
+   list.append(empty);return;
+  }
+  rows.forEach(record=>{
+   const card=document.createElement('article');card.className='record-card card';
+   const title=document.createElement('h3');title.textContent=record.digitizeTitle||'Hồ sơ chưa đặt tên';
+   const meta=document.createElement('p');meta.className='tiny muted';
+   meta.textContent=[record.digitizeScript,record.digitizeTradition,record.digitizePeriod].filter(Boolean).join(' · ');
+   const excerpt=document.createElement('p');excerpt.textContent=(record.digitizeOriginal||'').slice(0,280);
+   const actions=document.createElement('div');actions.className='record-actions';
+   const remove=document.createElement('button');remove.type='button';remove.className='btn';remove.textContent='Xóa hồ sơ';
+   remove.addEventListener('click',()=>{
+    if(!window.confirm('Xóa hồ sơ này khỏi thiết bị?'))return;
+    const next=readRecords().filter(item=>item.id!==record.id);
+    if(writeRecords(next)){status.textContent='Đã xóa hồ sơ khỏi thiết bị.';render();}
+    else status.textContent='Không thể cập nhật bộ nhớ trên thiết bị này.';
+   });
+   actions.append(remove);card.append(title,meta,excerpt,actions);list.append(card);
+  });
+ };
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(!form.reportValidity())return;
+  const record={id:'HN-'+Date.now().toString(36),createdAt:new Date().toISOString()};
+  fields.forEach(field=>{record[field.id]=field.value.trim();});
+  const rows=readRecords();
+  rows.unshift(record);
+  if(!writeRecords(rows)){status.textContent='Trình duyệt không cho phép lưu cục bộ. Hãy xuất dữ liệu hoặc kiểm tra cài đặt quyền riêng tư.';return;}
+  form.reset();status.textContent='Đã lưu hồ sơ trên thiết bị này. Dữ liệu không được gửi lên máy chủ.';
+  render();
+ });
+ exportButton.addEventListener('click',()=>{
+  const rows=readRecords();
+  const blob=new Blob([JSON.stringify({schema_version:'1.0.0',records:rows},null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob),link=document.createElement('a');
+  link.href=url;link.download='minh-triet-han-nom-ho-so.json';document.body.append(link);link.click();link.remove();URL.revokeObjectURL(url);
+  status.textContent=rows.length?'Đã tạo tệp sao lưu JSON.':'Chưa có hồ sơ để sao lưu.';
+ });
+ importInput.addEventListener('change',()=>{
+  const file=importInput.files&&importInput.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=()=>{
+   try{
+    const parsed=JSON.parse(String(reader.result||''));
+    const incoming=Array.isArray(parsed)?parsed:parsed.records;
+    if(!Array.isArray(incoming)||incoming.some(row=>!row||typeof row!=='object'||typeof row.digitizeTitle!=='string'))throw new Error('invalid');
+    const existing=readRecords(),seen=new Set(existing.map(row=>row.id));
+    const merged=[...existing,...incoming.filter(row=>!seen.has(row.id))];
+    if(!writeRecords(merged))throw new Error('storage');
+    status.textContent='Đã khôi phục '+incoming.length+' mục từ tệp JSON.';render();
+   }catch{status.textContent='Tệp không đúng định dạng hoặc không thể khôi phục.';}
+   importInput.value='';
+  };
+  reader.onerror=()=>{status.textContent='Không đọc được tệp sao lưu.';importInput.value='';};
+  reader.readAsText(file);
+ });
+ render();
+})();
+</script>
+
 </body></html>
