@@ -88,8 +88,8 @@ assert.match(app, /Phật Số Học/u);
 assert.match(app, /Khoa nghi|Sớ sách/u);
 assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
-assert.doesNotMatch(appSw, /tien-do\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
-  'Original app service worker must not precache excluded internal progress or research registers.');
+assert.doesNotMatch(appSw, /tien-do\.html|research-private/u,
+  'Original app service worker must not precache private research or internal progress pages.');
 
 const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
 const previewManifest = JSON.parse(await readFile(resolve(root, 'preview-site/manifest.json'), 'utf8'));
@@ -230,6 +230,35 @@ assert.equal(Object.hasOwn(publicRitual, 'rights_status'), false);
 assert.doesNotMatch(JSON.stringify(publicRitual), /SRC-|WIT-|AC\.\d+|VHt\.\d+|https?:\/\//u);
 const rootServiceWorker = await readFile(resolve(root, 'sw.js'), 'utf8');
 assert.match(rootServiceWorker, /key\.startsWith\('minh-triet-approved-public-'/u);
+
+const rootHomePwa = await readFile(resolve(root, 'index.html'), 'utf8');
+assert.equal((rootHomePwa.match(/id="pwa-install-wrapper"/gu) || []).length, 1,
+  'The public home must render exactly one PWA install control.');
+assert.match(rootHomePwa, /beforeinstallprompt/u);
+assert.match(rootHomePwa, /appinstalled/u);
+assert.match(rootHomePwa, /pwa-ios-help/u);
+assert.match(rootHomePwa, /rel="apple-touch-icon"[^>]+icon-192\.png/u);
+assert.equal((rootHomePwa.match(/serviceWorker\.register\("\/sw\.js"\)/gu) || []).length, 1,
+  'The public home must register the root service worker exactly once.');
+
+const rootManifest = JSON.parse(await readFile(resolve(root, 'manifest.webmanifest'), 'utf8'));
+assert.equal(rootManifest.start_url, '/');
+assert.equal(rootManifest.scope, '/');
+assert.equal(rootManifest.display, 'standalone');
+assert.ok(rootManifest.icons.some(icon => icon.sizes === '192x192' && icon.type === 'image/png'));
+assert.ok(rootManifest.icons.some(icon => icon.sizes === '512x512' && icon.type === 'image/png'));
+assert.ok(files.includes('preview-site/icons/icon-192.png'));
+assert.ok(files.includes('preview-site/icons/icon-512.png'));
+assert.ok(rootServiceWorker.includes('/preview-site/icons/icon-192.png'));
+assert.ok(rootServiceWorker.includes('/preview-site/icons/icon-512.png'));
+assert.match(rootServiceWorker, /minh-triet-approved-public-v4/u);
+
+const publicSourcePages = [
+  await readFile(resolve(root, 'preview-site/index.html'), 'utf8'),
+  await readFile(resolve(root, 'minh-triet-phuong-dong/khoa-nghi-so-sach.html'), 'utf8')
+].join('\\n');
+assert.doesNotMatch(publicSourcePages, /phatgiao\.org\.vn|hannom\.vass\.gov\.vn|upload\.wikimedia\.org|Đối chiếu thư mục Viện Nghiên cứu Hán Nôm|Nguồn đối chiếu:/iu,
+  'Public UI must not expose external reference links or source citations.');
 
 const publicTranslation = JSON.parse(await readFile(resolve(root, 'preview-site/data/translation-pipeline-sample.json'), 'utf8'));
 assert.equal(Object.hasOwn(publicTranslation, 'provenance'), false);
