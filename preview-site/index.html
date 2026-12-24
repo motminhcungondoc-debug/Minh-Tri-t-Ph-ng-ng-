@@ -120,7 +120,7 @@ h1,h2,h3,h4,.brand,.sectionhead h2{font-family:var(--font-title)!important;lette
 .card{background:linear-gradient(145deg,#fbf8f0,#f0f2e9)!important}
 .card:nth-child(3n+2){background:linear-gradient(145deg,#eaf0e7,#fbfaf4)!important}
 .card:nth-child(3n){background:linear-gradient(145deg,#f1e9dc,#fcfaf5)!important}
-.hero{border-radius:0 0 20px 20px;background-image:linear-gradient(110deg,rgba(20,38,32,.94),rgba(38,73,59,.78)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buddha_statue.jpg/960px-Buddha_statue.jpg")!important;background-position:center,right center;background-size:cover,340px auto;background-repeat:no-repeat}
+.hero{border-radius:0 0 20px 20px;background-image:linear-gradient(110deg,rgba(20,38,32,.94),rgba(38,73,59,.78)),none!important;background-position:center,right center;background-size:cover,340px auto;background-repeat:no-repeat}
 .sectionhead{margin-bottom:18px}
 button,a{transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:2px}
@@ -200,7 +200,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div id="lookupResults" class="lookup-results" aria-live="polite"></div>
 </div>
 <div class="install-hint">Mẹo: trên Chrome Android, mở menu ⋮ rồi chọn “Cài đặt ứng dụng” hoặc “Thêm vào màn hình chính” khi trình duyệt hỗ trợ. Sau khi tải dữ liệu lần đầu, bản PWA có thể mở lại khi mất mạng.</div>
-<div class="notice">Dữ liệu chữ Hán Nôm trong bản thử nghiệm được ghi nguồn tham khảo. Quyền phân phối lại toàn bộ từ điển bên thứ ba chưa được cấp; vì vậy đây chỉ là một tập mẫu nhỏ do dự án biên tập, không sao chép nguyên kho dữ liệu.</div>
+<div class="notice">Bộ dữ liệu trong bản thử nghiệm chỉ gồm các mục mẫu do dự án biên tập; phạm vi tra cứu có giới hạn và không đại diện cho toàn bộ văn bản Hán Nôm.</div>
 </section>
 <section id="tools" class="screen">
 <p id="status-tools" class="screen-status" data-status-for="tools" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
@@ -216,7 +216,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <p id="status-modules" class="screen-status" data-status-for="modules" data-state="loading" role="status" aria-live="polite">Đang nạp dữ liệu phân hệ…</p>
 <div class="eyebrow">HỆ TRI THỨC · 27 PHÂN HỆ</div>
 <h1>Bản đồ tri thức & hành trình đời người</h1>
-<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi, nguồn tham khảo và trạng thái riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
+<p class="lead">Khám phá theo lĩnh vực hoặc theo những chặng đời. Mỗi phân hệ có phạm vi, phương pháp và giới hạn riêng; danh mục khởi tạo không đồng nghĩa nội dung đã biên soạn hoàn chỉnh.</p>
 <div class="module-intro">
  <div><span class="module-intro-kicker">NGUYÊN TẮC TIẾP CẬN</span><strong>Đọc nền tảng trước.<br>Chọn chiều sâu sau.</strong><p>Chọn lĩnh vực để đọc nội dung, xem nguồn và xác định phạm vi nghiên cứu.</p></div>
  
@@ -258,13 +258,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   <article class="script-style li"><span>LỆ THƯ · 隸書</span><div class="script-glyphs">觀自在菩薩</div><small>Minh họa bố cục; cần font thư pháp chuyên dụng để tái hiện đúng thể chữ</small></article>
   <article class="script-style zhuan"><span>TRIỆN THƯ · 篆書</span><div class="script-glyphs">觀自在菩薩</div><small>Chưa chuyển tự sang triện thể; không dùng mẫu này làm bản khắc</small></article>
  </div>
- <div class="reading-layers"><div><b>Nguyên văn</b><p class="han-text">觀自在菩薩，行深般若波羅蜜多時。</p></div><div><b>Âm Hán–Việt</b><p>Quán Tự Tại Bồ-tát, hành thâm Bát-nhã ba-la-mật-đa thời.</p></div><div><b>Pinyin Quan thoại</b><p>Guānzìzài Púsà, xíng shēn bōrě bōluómìduō shí.</p></div><div><b>Dịch nghĩa tham khảo</b><p>Bồ-tát Quán Tự Tại, khi thực hành sâu xa trí tuệ Bát-nhã ba-la-mật-đa.</p></div></div>
+ <div class="reading-layers"><div><b>Nguyên văn</b><p class="han-text">觀自在菩薩，行深般若波羅蜜多時。</p></div><div><b>Âm Hán–Việt</b><p>Quán Tự Tại Bồ-tát, hành thâm Bát-nhã ba-la-mật-đa thời.</p></div><div><b>Pinyin Quan thoại</b><p>Guānzìzài Púsà, xíng shēn bōrě bōluómìduō shí.</p></div><div><b>Dịch nghĩa tiếng Việt</b><p>Bồ-tát Quán Tự Tại, khi thực hành sâu xa trí tuệ Bát-nhã ba-la-mật-đa.</p></div></div>
  <div class="ritual-page-note">Quy tắc: chữ Hán có âm Quan thoại xác định mới ghi Pinyin; âm Hán–Việt là lớp đọc riêng. Chữ Nôm hoặc chữ dị thể không có âm Quan thoại chắc chắn phải ghi “không áp dụng/chưa xác định”. Mỗi trang khoa nghi thực tế cần thêm ảnh bản chứng, số tờ/trang, ký hiệu lưu trữ, dị bản và quyền sử dụng.</div>
 </div>
 <div class="sectionhead"><div><div class="eyebrow">DANH MỤC MỞ · KHÔNG ĐÓNG KÍN</div><h2>Các nhóm khoa nghi đang được mở rộng</h2><p class="muted">Mỗi nhóm dưới đây được mở sẵn để đọc; đây là danh mục nghiên cứu, không phải trình tự hành lễ thống nhất.</p></div></div>
 <div class="ritual-open-index">
- <details class="ritual-group" open><summary>Thủy Lục chư khoa 水陸諸科 · 20 đầu mục</summary><p>Nghinh sư duyệt định khoa · Phát tấu nghi · Thỉnh Phật khoa · Thỉnh Thánh khoa · Thụ phướn khoa · Tiếp linh khoa · Triệu linh khoa · Phá ngục khoa · Giải uế khoa · Giải kết khoa · Mộc dục khoa · Thập cúng khoa · Chúc thực khoa · Mông Sơn thí thực khoa · Du già thí thực khoa · Thăng bảo đài khoa · Tịnh trù khoa · Tạ quá khoa · Mãn tán tạ khóa nghi · Tiễn linh khoa.</p>Đối chiếu thư mục Viện Nghiên cứu Hán Nôm</details>
- <details class="ritual-group" open><summary>Tạp Tiếu chư khoa 雜醮諸科 · 28 đầu mục nghiên cứu</summary><p>Gồm các nhóm thiên đình–tinh tú; bản cảnh–gia tiên; cầu an–giải hạn–bản mệnh; Tứ phủ–Trần triều. Tên từng mục được lưu theo danh mục dự án và phải đối chiếu từng bản Xuân Lôi, Liễu Chàng, Yên Viên trước khi xác nhận.</p>Tra cứu thư mục Hán Nôm</details>
+ <details class="ritual-group" open><summary>Thủy Lục chư khoa 水陸諸科 · 20 đầu mục</summary><p>Nghinh sư duyệt định khoa · Phát tấu nghi · Thỉnh Phật khoa · Thỉnh Thánh khoa · Thụ phướn khoa · Tiếp linh khoa · Triệu linh khoa · Phá ngục khoa · Giải uế khoa · Giải kết khoa · Mộc dục khoa · Thập cúng khoa · Chúc thực khoa · Mông Sơn thí thực khoa · Du già thí thực khoa · Thăng bảo đài khoa · Tịnh trù khoa · Tạ quá khoa · Mãn tán tạ khóa nghi · Tiễn linh khoa.</p>Danh mục được biên soạn theo nhóm truyền thống</details>
+ <details class="ritual-group" open><summary>Tạp Tiếu chư khoa 雜醮諸科 · 28 đầu mục nghiên cứu</summary><p>Gồm các nhóm thiên đình–tinh tú; bản cảnh–gia tiên; cầu an–giải hạn–bản mệnh; Tứ phủ–Trần triều. Tên từng mục được lưu theo danh mục dự án và phải đối chiếu từng bản Xuân Lôi, Liễu Chàng, Yên Viên trước khi xác nhận.</p>Danh mục theo nhóm truyền thống</details>
  <details class="ritual-group" open><summary>Thiền môn nhật khóa và tang chế · 18 đầu mục khung</summary><p>Công phu khuya · Lăng Nghiêm · Thập Chú · Công phu chiều · Di Đà · Mông Sơn · Cúng Ngọ · Quá đường · Sám hối Hồng Danh · Nhập quan · Thành phục · Triệu linh · Chúc thực · Cúng thất thất · Bách nhật · Tiểu tường · Đại tường · Nghi thức liên quan trùng tang.</p>Đối chiếu Chư Kinh Nhật Tụng Tập Yếu</details>
  <details class="ritual-group" open><summary>Pháp Sự Khoa Nghi · ba tập</summary><p>Tập I: lễ Giao Thừa, Niết Bàn, vía Quan Âm, Phật Đản, vía A Di Đà, Thành Đạo và phụ lục tụng lễ. Tập II: nghi giáo phẩm cao cấp và trung cấp. Tập III: nghi dành cho Phật tử tại gia, sớ–thiếp–điệp lễ cầu siêu.</p>Đối chiếu mục lục Pháp Sự Khoa Nghi</details>
 </div>
@@ -302,7 +302,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="field"><label for="digitizeSmooth">Dịch thoát nghĩa</label><textarea id="digitizeSmooth" placeholder="Bản dịch tiếng Việt mạch lạc..."></textarea></div>
 <div class="field"><label for="digitizeSource">Nguồn thư mục / bản chứng *</label><input id="digitizeSource" required placeholder="Tác giả, nhan đề, ấn bản, thư viện..."></div>
 <div class="field"><label for="digitizeFolio">Số trang / tờ / ký hiệu</label><input id="digitizeFolio" placeholder="Ví dụ: tờ 5a–5b"></div>
-<div class="field"><label for="digitizeSourceUrl">URL nguồn (nếu có)</label><input id="digitizeSourceUrl" type="url" placeholder="https://..."></div>
+<input id="digitizeSourceUrl" type="hidden" value="">
 <div class="field"><label for="digitizePeriod">Niên đại / thời kỳ (nếu có)</label><input id="digitizePeriod" placeholder="Chỉ ghi khi có căn cứ"></div>
 </div>
 <div class="record-actions"><button class="btn primary" type="submit">Lưu hồ sơ trên thiết bị</button><button class="btn" type="button" id="digitizeExport">Sao lưu dữ liệu</button><label class="btn" for="digitizeImportFile">Khôi phục từ tệp</label><input id="digitizeImportFile" type="file" accept="application/json,.json" hidden></div>
@@ -438,7 +438,7 @@ function renderLookup(){
  statusEl.textContent=dictMode==='han'?data.entries.length+' mục chữ Hán mẫu':' '+data.entries.length+' mục chữ Nôm mẫu';
  const q=normalizeText(queryEl.value);
  const rows=q?data.entries.filter(e=>normalizeText([e.char,e.unicode,...(e.pinyin||[]),...(e.han_viet||[]),...(e.meanings||[]),...(e.readings||[]),e.note,e.attestation].join(' ')).includes(q)):data.entries.slice(0,8);
- if(!rows.length){resultsEl.innerHTML='<div class="empty">Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc. Cậu có thể tra cứu nguồn tham khảo bên dưới.</div>';return}
+ if(!rows.length){resultsEl.innerHTML='<div class="empty">Chưa có mục phù hợp trong bộ dữ liệu mẫu. Không tự suy đoán âm đọc. Hãy thử từ khóa khác; hệ thống không tự suy đoán âm đọc khi chưa có dữ liệu.</div>';return}
  resultsEl.innerHTML=rows.map(e=>{
   const reading=dictMode==='han'?(e.han_viet||[]).join(' · ')+' / '+(e.pinyin||[]).join(' · '):(e.readings||[]).join(' · ');
   const meanings=(e.meanings||[]).join('; ');
