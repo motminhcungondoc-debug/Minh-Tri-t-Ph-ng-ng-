@@ -45,7 +45,7 @@ assert.ok(pricing.includes('href="/dat-dich-vu/"'));
 assert.match(intake, /BƯỚC /u);
 assert.match(intake, /Sao chép đơn/u);
 assert.match(intake, /Website chưa gửi dữ liệu lên máy chủ/u);
-assert.doesNotMatch(intake, /zalo\\.me|09885599920|0988559920/iu);
+assert.doesNotMatch(intake, /zalo\.me|09885599920|0988559920/iu);
 assert.match(so, /function ganzhi/u);
 assert.match(so, /window\.print\(\)/u);
 assert.match(essay, /Kinh Dịch và Triết học ra quyết định/u);
