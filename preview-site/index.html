@@ -474,6 +474,18 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 </script><a hidden aria-hidden="true" href="https://zalo.me/0988559920" data-community-contact></a>
 
 <script>
+function safeText(v){
+ return String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function safeHref(v){
+ try{
+  const url=new URL(String(v??''),location.href);
+  if(!['http:','https:'].includes(url.protocol)||url.origin!==location.origin)return '#';
+  return url.pathname+url.search+url.hash;
+ }catch{return '#';}
+}
+</script>
+<script>
 (()=>{
  const digitizeStorageKey='minh-triet-hannom-digitize-records-v1';
  const form=document.getElementById('classicalRecordForm');
