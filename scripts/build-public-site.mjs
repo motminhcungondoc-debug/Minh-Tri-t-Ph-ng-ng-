@@ -274,7 +274,8 @@ const researchLinks = [
   ['Kinh Dịch ứng dụng', 'kinh-dich-ung-dung-dan-nhap.html'],
   ['Phong thủy', 'phong-thuy-dan-nhap.html'],
   ['Thần số học Pythagoras', 'than-so-hoc-pythagoras-dan-nhap.html'],
-  ['Sinh trắc vân tay', 'sinh-trac-van-tay-dan-nhap.html']
+  ['Sinh trắc vân tay', 'sinh-trac-van-tay-dan-nhap.html'],
+  ['Phật Số Học — phương pháp và mô hình cá nhân hóa', 'phat-so-hoc-phuong-phap-nghien-cuu.html']
 ];
 const researchIndex = '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biên khảo · Minh Triết Phương Đông</title><body><main><h1>Thư viện biên khảo</h1><ul>' +
   researchLinks.map(([label, path]) => '<li><a href="/bien-khao/' + path + '">' + label + '</a></li>').join('') +
