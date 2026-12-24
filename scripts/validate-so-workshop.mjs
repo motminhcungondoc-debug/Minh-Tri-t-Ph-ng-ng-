@@ -105,5 +105,5 @@ assert.ok(caoLinhSource?.evidence?.some(item => item.includes('https://apps.appl
 const mongSonSource = ritualCatalogue.collections.find(item => item.id === 'RIT-SO-MONG-SON-001');
 assert.ok(mongSonSource?.evidence?.some(item => item.includes('https://lib.nomfoundation.org/collection/2/volume/1328/')),
   'Nom Foundation provenance must remain in the internal research catalogue.');
-assert.doesNotMatch(html, /https?:\\/\\/(?:apps\\.apple\\.com|lib\\.nomfoundation\\.org|youtube\\.com|facebook\\.com|blog\\.phapthihoi\\.org|ph\\.tinhtong\\.vn)/iu,
+assert.doesNotMatch(html, /https?:\/\/(?:apps\.apple\.com|lib\.nomfoundation\.org|youtube\.com|facebook\.com|blog\.phapthihoi\.org|ph\.tinhtong\.vn)/iu,
   'Public Sớ reader must not expose external reference links or citations.');
