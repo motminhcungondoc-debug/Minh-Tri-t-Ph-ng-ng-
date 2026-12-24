@@ -6,114 +6,100 @@
 <meta name="theme-color" content="#203b30">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/preview-site/icons/icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Minh Triết">
-<meta name="description" content="Minh Triết Phương Đông — không gian chiêm nghiệm, nghiên cứu văn hóa và tư vấn ứng dụng tri thức Đông phương.">
-<title>Minh Triết Phương Đông</title>
+<meta name="description" content="Minh Triết Phương Đông — không gian nghiên cứu, chiêm nghiệm và ứng dụng tri thức Á Đông.">
+<title>Thiên Tâm · Minh Triết Phương Đông</title>
 <style>
-:root{--ink:#27362e;--muted:#6b7068;--paper:#f5f1e8;--panel:#fffdf8;--green:#203b30;--gold:#aa8955;--line:#ded7c9}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:980px;margin:auto;padding:24px 18px 60px}.brand{font:700 13px Georgia,serif;letter-spacing:.18em;color:var(--green);padding:8px 0 18px;border-bottom:1px solid var(--line)}.hero{padding:clamp(44px,9vw,90px) 0 38px}.eyebrow{font-size:11px;letter-spacing:.18em;font-weight:700;color:var(--gold)}h1,h2{font-family:Georgia,"Noto Serif",serif;font-weight:500;color:var(--green);line-height:1.18}h1{font-size:clamp(40px,8vw,72px);margin:14px 0 20px}h2{font-size:clamp(26px,4vw,38px);margin:8px 0 12px}.lead{font-size:18px;max-width:760px;color:#535e55}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:12px 20px;border-radius:8px;background:var(--green);color:white;text-decoration:none;font-weight:700}.btn.alt{background:transparent;color:var(--green);border:1px solid var(--green)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.card h3{font:22px Georgia,serif;color:var(--green);margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}.card a{color:var(--green);font-weight:700;text-decoration:none}.card a:hover{text-decoration:underline}.band{background:#eae6da;border-radius:14px;padding:24px;margin-top:28px}.band p{margin:8px 0;color:#586057}.foot{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font-size:13px}@media(max-width:680px){.grid{grid-template-columns:1fr}.wrap{padding:16px 14px 40px}}
+:root{--moss:#203b30;--deep:#10261f;--paper:#f1ead8;--gold:#c69b5b;--jade:#5e806d;--ink:#17271f;--line:#bda979}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 20%,#315344 0,#18372d 38%,#0b1c17 100%);color:#f4edda;font-family:"Noto Serif",Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:14px 18px 44px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #c69b5b55;padding:12px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;color:#f4dba5}.toplink{border:1px solid #c69b5b88;border-radius:999px;padding:8px 13px;font-family:system-ui,sans-serif;font-size:13px}
+.module-nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}.module-nav::-webkit-scrollbar{display:none}.module-nav a{flex:none;border:1px solid #c69b5b55;border-radius:999px;padding:9px 12px;background:#10261f99;color:#eadcba;font-family:system-ui,sans-serif;font-size:12px}.module-nav a:hover,.module-nav a:focus-visible{border-color:#e5c887;background:#315344;outline:none}
+.sanctum{display:grid;grid-template-columns:minmax(300px,.92fr) minmax(380px,1.08fr);gap:18px;min-height:520px}.compass-card,.reflection-card{border:1px solid #c69b5b55;border-radius:18px;background:#10261fa8;box-shadow:0 20px 60px #07130f55;backdrop-filter:blur(12px)}.compass-card{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:24px}.compass-card:before{content:"";position:absolute;inset:18px;border:1px solid #c69b5b22;border-radius:50%}
+.compass{width:min(390px,72vw);aspect-ratio:1;position:relative;display:grid;place-items:center;border-radius:50%;border:1px solid #c69b5b66;box-shadow:inset 0 0 60px #c69b5b18,0 0 50px #c69b5b12}.ring-a,.ring-b,.ring-c{position:absolute;border-radius:50%;pointer-events:none}.ring-a{inset:4%;border:2px dashed #d6b979;animation:spin 44s linear infinite}.ring-b{inset:14%;border:1px solid #edf0df88;animation:spinBack 31s linear infinite}.ring-c{inset:24%;border:1px dotted #c69b5b;animation:spin 22s linear infinite}
+.axes{position:absolute;inset:8%;border-radius:50%;background:linear-gradient(90deg,transparent 49.7%,#c69b5b55 49.7%,#c69b5b55 50.3%,transparent 50.3%),linear-gradient(transparent 49.7%,#c69b5b55 49.7%,#c69b5b55 50.3%,transparent 50.3%)}.axis-label{position:absolute;color:#e7d69f;font-family:system-ui,sans-serif;font-size:10px;letter-spacing:.14em}.north{top:8px}.south{bottom:8px}.east{right:8px}.west{left:8px}
+.heart{width:46%;height:46%;border-radius:50%;border:2px solid #d7b979;background:radial-gradient(circle,#425f50 0,#1b3a2e 58%,#10241d 100%);display:grid;place-content:center;text-align:center;padding:12px;z-index:2;box-shadow:0 0 38px #d7b97933}.heart small{font-family:system-ui,sans-serif;color:#dfc887;font-size:10px;letter-spacing:.16em}.heart strong{display:block;margin-top:7px;font-size:clamp(16px,3vw,24px);line-height:1.25;color:#fff5d9}
+.card-title{width:100%;margin-top:14px;text-align:center}.card-title b{display:block;color:#dcca99;letter-spacing:.14em;font-size:12px}.card-title span{display:block;margin-top:5px;color:#bdcbbf;font-family:system-ui,sans-serif;font-size:12px}
+.reflection-card{padding:22px;display:flex;flex-direction:column}.reflection-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c69b5b44;padding-bottom:12px}.reflection-head h1{margin:0;font-size:clamp(24px,4vw,38px);line-height:1.12}.reflection-head small{color:#d5bd82}.reflection{flex:1;margin:16px 0;padding:18px;border-left:3px solid #c69b5b;background:#f1ead812;color:#f3ebd4;line-height:1.75}.reflection strong{color:#dcca99}.reflection-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.reflection-actions a{display:block;border:1px solid #c69b5b55;border-radius:10px;padding:10px;text-align:center;font-family:system-ui,sans-serif;font-size:12px}.reflection-actions a:hover{background:#315344}
+.research{margin-top:18px;border:1px solid #c69b5b55;border-radius:18px;background:#f2eddf;color:var(--ink);padding:18px}.research h2{margin:0 0 12px;font-size:24px}.research-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.research-grid article{border:1px solid #d2c6a7;border-radius:12px;padding:12px;background:#fffaf0}.research-grid h3{margin:0 0 6px;font-size:15px}.research-grid p{margin:0 0 8px;color:#657067;font-family:system-ui,sans-serif;font-size:12px}.research-grid a{color:#28513d;font-family:system-ui,sans-serif;font-size:12px;font-weight:700}
+.foot{margin-top:18px;text-align:center;color:#bfcbbf;font-family:system-ui,sans-serif;font-size:12px}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinBack{to{transform:rotate(-360deg)}}@media(max-width:820px){.sanctum{grid-template-columns:1fr}.reflection-actions{grid-template-columns:1fr}.research-grid{grid-template-columns:1fr 1fr}.wrap{padding-inline:12px}.compass{width:min(330px,82vw)}}@media(max-width:480px){.research-grid{grid-template-columns:1fr}.compass-card{min-height:390px}.sanctum{min-height:0}.topline{align-items:flex-start}.toplink{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.ring-a,.ring-b,.ring-c{animation:none}}
 </style>
 </head>
-<body><main class="wrap">
-<div class="brand">明哲 · MINH TRIẾT PHƯƠNG ĐÔNG</div>
-<section class="hero">
-<div class="eyebrow">TRI THỨC · CHIÊM NGHIỆM · ỨNG DỤNG</div>
-<h1>Hiểu mình.<br>Hiểu thời thế.<br>Sống sáng suốt.</h1>
-<p class="lead">Minh Triết Phương Đông là không gian tìm hiểu các truyền thống tư tưởng Á Đông và những phương pháp chiêm nghiệm về con người, thời thế, đời sống. Chúng tôi biên soạn bằng tiếng Việt rõ ràng, tôn trọng bối cảnh văn hóa và đối thoại với tri thức hiện đại.</p>
-<div class="actions"><a class="btn" href="/minh-triet-phuong-dong/">Mở không gian Minh Triết</a><a class="btn alt" href="/bang-gia.html">Khám phá các gói luận giải</a><a class="btn alt" href="/dat-dich-vu/">Bắt đầu phiếu tiếp nhận</a></div>
+<body>
+<main class="wrap">
+<div class="topline"><a class="brand" href="/" aria-label="Trang chủ Minh Triết Phương Đông"><span class="brand-mark">明</span><span>MINH TRIẾT<br>PHƯƠNG ĐÔNG</span></a><a class="toplink" href="/minh-triet-phuong-dong/">Mở ứng dụng</a></div>
+<nav class="module-nav" aria-label="Các mục Minh Triết">
+<a href="/minh-triet-phuong-dong/">Mục 01 · Minh Triết</a>
+<a href="/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html">Mục 02 · Kinh Dịch 64</a>
+<a href="/minh-triet-phuong-dong/?space=cong-cu-can-chi">Mục 03 · Lịch Can Chi</a>
+<a href="/bien-khao/phat-so-hoc-dan-nhap.html">Mục 04 · Tử Vi Bát Tự</a>
+<a href="/bien-khao/cac-truong-phai-phong-thuy.html">Mục 05 · Phong Thủy</a>
+<a href="/minh-triet-phuong-dong/?space=thau-hieu">Mục 06 · Nhân Tướng</a>
+<a href="/xuong-so/">Mục 07 · Xưởng Sớ</a>
+</nav>
+<section class="sanctum" aria-label="La bàn Thiên Tâm Ngũ Hành Vũ Trụ">
+<article class="compass-card">
+<div class="compass" aria-label="La bàn Thiên Tâm">
+<div class="ring-a"></div><div class="ring-b"></div><div class="ring-c"></div><div class="axes"></div>
+<span class="axis-label north">BẮC</span><span class="axis-label south">NAM</span><span class="axis-label east">ĐÔNG</span><span class="axis-label west">TÂY</span>
+<div class="heart"><small>TÂM THỐNG NHẤT</small><strong>TÂM TĨNH TẠI · ĐỘC LAI ĐỘC VÃNG</strong></div>
+</div>
+<div class="card-title"><b>THIÊN TÂM · NGŨ HÀNH VŨ TRỤ</b><span>Giữ tâm định · quan sát biến dịch · tự chủ hành động</span></div>
+</article>
+<article class="reflection-card">
+<div class="reflection-head"><h1>Khung Chiêm Nghiệm</h1><small>ĐỘC HÀNH · TỰ TẠI</small></div>
+<div class="reflection"><strong>Khởi tâm.</strong><br>Tĩnh quan khí vận, phân biệt truyền thống, phương pháp và tự quyết của con người. Mọi lá số, quẻ, hướng và con số chỉ là ngôn ngữ phản tư — không thay thế trải nghiệm hay quyết định của người đọc.</div>
+<div class="reflection-actions">
+<a href="/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html">Gieo quẻ · Kinh Dịch</a>
+<a href="/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html">Phật Số Học · phương pháp</a>
+<a href="/xuong-so/">Xưởng Soạn Sớ</a>
+<a href="/dat-dich-vu/">Phiếu tiếp nhận</a>
+</div>
+</article>
 </section>
-<section><div class="eyebrow">BA KHÔNG GIAN TÌM HIỂU</div><div class="grid">
-<article class="card"><h3>Mệnh Lý &amp; Thấu Hiểu Bản Thân</h3><p>Phật Số Học, Tử Vi, Bát Tự và Phong Thủy — những hệ thống truyền thống được trình bày riêng biệt, có giới hạn và quy ước rõ ràng.</p><a href="/bien-khao/">Đọc các bài khảo cứu →</a></article>
-<article class="card"><h3>Kinh Dịch &amp; Biến Dịch Học</h3><p>Chiêm nghiệm sự biến đổi, hoàn cảnh và lựa chọn qua tư tưởng Kinh Dịch; hướng đến tư duy sáng suốt, không thay thế quyết định của mỗi người.</p><a href="/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html">Đọc chuyên khảo Kinh Dịch →</a></article>
-<article class="card"><h3>Quẻ Quan Âm &amp; Thư viện Hán Nôm</h3><p>Không gian tĩnh tâm, tra cứu văn bản, chữ Hán Nôm và các nội dung văn hóa theo bản chứng.</p><a href="/preview-site/">Mở thư viện Hán Nôm →</a></article>
-</div></section>
-<section class="band"><div class="eyebrow">PHẬT SỐ HỌC · BA BẢN ĐỌC MẪU</div><h2>Khám phá bản đọc khởi điểm</h2><div class="grid">
-<article class="card"><h3>Mẫu Phật Số Học 001</h3><p>Bản đọc mẫu thứ nhất; dữ liệu minh họa, không phải hồ sơ của khách hàng thật.</p><a href="/ban-doc-mau/phat-so-hoc-001.html">Mở bản mẫu 001 →</a></article>
-<article class="card"><h3>Mẫu Phật Số Học 002</h3><p>Bản đọc mẫu thứ hai; trình bày cách tính và giới hạn diễn giải.</p><a href="/ban-doc-mau/phat-so-hoc-002.html">Mở bản mẫu 002 →</a></article>
-<article class="card"><h3>Mẫu Phật Số Học 003</h3><p>Bản đọc mẫu thứ ba; tham khảo cấu trúc báo cáo.</p><a href="/ban-doc-mau/phat-so-hoc-003.html">Mở bản mẫu 003 →</a></article>
-</div></section>
-<section><div class="eyebrow">TÁM BÀI BIÊN KHẢO ĐÃ DUYỆT</div><h2>Thư viện khảo cứu &amp; học thuật</h2><div class="grid">
-<article class="card"><h3>Tử Vi Đẩu Số</h3><p>Tổng quan lịch sử, văn bản, quy tắc và giới hạn diễn giải.</p><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html">Đọc bài →</a></article>
-<article class="card"><h3>Bát Tự Tứ Trụ</h3><p>Dẫn nhập hệ Can Chi, lịch pháp và các trường phái.</p><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html">Đọc bài →</a></article>
-<article class="card"><h3>Phật Số Học</h3><p>Khung tự quán do dự án biên soạn, phân biệt với kinh điển.</p><a href="/bien-khao/phat-so-hoc-dan-nhap.html">Đọc bài →</a></article>
-<article class="card"><h3>Kinh Dịch ứng dụng</h3><p>Biến dịch, tư duy lựa chọn và phản tư hiện đại.</p><a href="/bien-khao/kinh-dich-ung-dung-dan-nhap.html">Đọc bài →</a></article>
-<article class="card"><h3>Phong Thủy</h3><p>Đối chiếu truyền thống với các yếu tố môi trường có thể quan sát.</p><a href="/bien-khao/phong-thuy-dan-nhap.html">Đọc bài →</a></article>
-<article class="card"><h3>Thần Số Học Pythagoras</h3><p>Phân biệt triết học số cổ đại và numerology hiện đại.</p><a href="/bien-khao/than-so-hoc-pythagoras-dan-nhap.html">Đọc bài →</a></article>
-<article class="card"><h3>Sinh Trắc Vân Tay</h3><p>Phân biệt nhận dạng pháp y với các tuyên bố suy luận tính cách.</p><a href="/bien-khao/sinh-trac-van-tay-dan-nhap.html">Đọc bài →</a></article>
-</div><article class="card"><h3>Phật Số Học — phương pháp</h3><p>Kiến trúc phương pháp, cách phân tầng tri thức và giới hạn diễn giải.</p><a href="/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html">Đọc bài →</a></article></section>
-<section class="band"><div class="eyebrow">CÔNG CỤ · NGHI LỄ · DỊCH VỤ</div><h2>Các phân hệ đang công khai</h2><div class="grid">
-<article class="card"><h3>Xưởng Soạn Sớ</h3><p>Soạn bản mẫu, xem trước và in/lưu PDF theo thông tin người dùng cung cấp.</p><a href="/xuong-so/">Mở Xưởng Soạn Sớ →</a></article>
-<article class="card"><h3>Không gian ứng dụng</h3><p>Ứng dụng Minh Triết gốc với các phân hệ, công cụ và thư viện tri thức.</p><a href="/minh-triet-phuong-dong/">Mở ứng dụng →</a></article>
-<article class="card"><h3>Thư viện Hán Nôm</h3><p>Tra cứu chữ Hán Nôm, từ điển và tư liệu trong giao diện thư viện riêng.</p><a href="/preview-site/">Mở thư viện →</a></article>
-<article class="card"><h3>Công cụ offline tổng hợp</h3><p>Phiếu Thấu Hiểu, Phật Số Học, Kinh Dịch, Hiếu Đạo và Phòng Live 50-50.</p><a href="/tools/minh-triet-all-in-one-offline.html">Mở công cụ offline →</a></article>
-<article class="card"><h3>Khoa nghi &amp; hiếu đạo</h3><p>Nội dung tham khảo về nghi lễ tang chế và hiếu đạo.</p><a href="/hieu-dao-tang-le/">Mở chuyên mục →</a></article>
-<article class="card"><h3>Bảng giá</h3><p>Các mức dịch vụ và phạm vi được xác nhận trước khi thực hiện.</p><a href="/bang-gia.html">Xem bảng giá →</a></article>
-<article class="card"><h3>Phiếu tiếp nhận</h3><p>Gửi yêu cầu ban đầu theo từng bước.</p><a href="/dat-dich-vu/">Mở phiếu tiếp nhận →</a></article>
-</div></section>
-<section class="band"><div class="eyebrow">THÔNG TIN TÁC GIẢ &amp; BIÊN TẬP</div><h2>Minh Triết Phương Đông</h2><p><strong>Tác giả / Chủ biên Khảo cứu &amp; Học thuật:</strong> Viễn Phương · <strong>Hiệu:</strong> Hàn Viễn.</p><p><strong>Bút danh Văn học &amp; Triết luận Tâm thức:</strong> Lâm Mộc Lan.</p><p>Thông tin tác giả được áp dụng cho nội dung nguyên gốc của dự án; nguồn bên thứ ba và thông tin bản quyền của họ được giữ riêng.</p></section>
-<section class="band"><div class="eyebrow">PHƯƠNG PHÁP BIÊN SOẠN</div><h2>Cổ kim đối chiếu, lấy con người làm trọng tâm</h2><p>Nội dung được xây dựng từ việc đọc hiểu truyền thống Á Đông, đối chiếu với triết học và nghiên cứu hiện đại, rồi diễn giải bằng ngôn ngữ gần gũi. Những nhận định thuộc huyền học được phân biệt với bằng chứng khoa học; điều chưa đủ căn cứ không được trình bày như sự thật chắc chắn.</p></section>
-<footer class="foot">Minh Triết Phương Đông · Nội dung mang tính văn hóa, giáo dục và chiêm nghiệm; không phải chẩn đoán y khoa, tư vấn pháp lý, khuyến nghị tài chính hay lời bảo đảm về tương lai.</footer>
-
-<style>
-body{padding-bottom:92px}
-#pwa-install-wrapper[hidden],#pwa-ios-help[hidden]{display:none!important}
-#pwa-install-wrapper{position:fixed;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:1000;display:flex;align-items:center;gap:7px;max-width:calc(100vw - 24px);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-#pwa-install-button{display:flex;align-items:center;gap:8px;max-width:calc(100vw - 76px);border:1px solid #d9c49a;border-radius:999px;padding:11px 16px;background:linear-gradient(135deg,#203b30,#14251f);color:#f7e8c6;font-weight:700;font-size:13px;line-height:1.25;box-shadow:0 5px 18px #14251f35;cursor:pointer}
-#pwa-install-dismiss{width:34px;height:34px;flex:none;border:1px solid #d9c49a;border-radius:50%;background:#203b30;color:#f7e8c6;font-size:18px;cursor:pointer}
-#pwa-ios-help{display:none;position:fixed;inset:0;z-index:1001;align-items:center;justify-content:center;padding:20px;background:#101712d9}
-#pwa-ios-help .pwa-dialog{width:min(390px,100%);padding:22px;border:1px solid #b58a4d;border-radius:18px;background:#fffefa;color:#1c2b23;box-shadow:0 20px 60px #0006}
-#pwa-ios-help h2{margin:0 0 12px;color:#234b39;font:600 23px Georgia,serif}
-#pwa-ios-help p{font-size:14px;line-height:1.6}
-#pwa-ios-help button,.pwa-open-app{display:inline-block;border:0;border-radius:9px;padding:10px 18px;background:#234b39;color:white;font-weight:700;cursor:pointer;text-decoration:none;border-radius:9px}
-@media(max-width:420px){#pwa-install-wrapper{right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}#pwa-install-button{font-size:12px;padding:10px 13px}}
-@media(prefers-reduced-motion:reduce){#pwa-install-button{transition:none}}
-</style>
-<div id="pwa-install-wrapper" role="region" aria-label="Cài đặt ứng dụng Minh Triết">
-<button type="button" id="pwa-install-button" aria-controls="pwa-ios-help"><span aria-hidden="true">📲</span><span>Cài đặt Minh Triết</span></button>
-<button type="button" id="pwa-install-dismiss" aria-label="Ẩn nút cài đặt">×</button>
+<section class="research" aria-label="BA KHÔNG GIAN TÌM HIỂU">
+<h2>BA KHÔNG GIAN TÌM HIỂU</h2>
+<div class="research-grid">
+<article><h3>Tử Vi · Bát Tự</h3><p>Lịch pháp, Can Chi và trường phái mệnh học.</p><a href="/bien-khao/tu-vi-dau-so-dan-nhap.html">Đọc Tử Vi →</a></article>
+<article><h3>Phong Thủy</h3><p>Hướng, không gian và quy tắc từng truyền thống.</p><a href="/bien-khao/cac-truong-phai-phong-thuy.html">Đọc Phong Thủy →</a></article>
+<article><h3>Phong Thủy dẫn nhập</h3><p>Bản giới thiệu các quy tắc và trường phái phong thủy.</p><a href="/bien-khao/phong-thuy-dan-nhap.html">Đọc dẫn nhập →</a></article>
+<article><h3>Phật Số Học</h3><p>Mô hình tự quán do dự án biên soạn.</p><a href="/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html">Đọc phương pháp →</a></article>
+<article><h3>Hán Nôm · Nghi lễ</h3><p>Thư viện văn bản và công cụ soạn sớ.</p><a href="/preview-site/">Mở thư viện Hán Nôm →</a></article>
+<article><h3>Bát Tự Tứ Trụ</h3><p>Dẫn nhập hệ Can Chi, lịch pháp và các quy ước.</p><a href="/bien-khao/bat-tu-tu-tru-dan-nhap.html">Đọc Bát Tự →</a></article>
+<article><h3>Kinh Dịch ứng dụng</h3><p>Chiêm nghiệm biến dịch và tư duy lựa chọn.</p><a href="/bien-khao/kinh-dich-ung-dung-dan-nhap.html">Đọc Kinh Dịch →</a></article>
+<article><h3>Thần Số Học Pythagoras</h3><p>Phân biệt triết học số cổ đại và numerology hiện đại.</p><a href="/bien-khao/than-so-hoc-pythagoras-dan-nhap.html">Đọc Thần Số Học →</a></article>
+<article><h3>Sinh Trắc Vân Tay</h3><p>Nhận dạng kỹ thuật và giới hạn suy luận tính cách.</p><a href="/bien-khao/sinh-trac-van-tay-dan-nhap.html">Đọc Sinh Trắc →</a></article>
+<article><h3>Mẫu đọc Phật Số Học</h3><p>Bộ ba bản đọc minh họa bằng dữ liệu giả lập.</p><a href="/ban-doc-mau/phat-so-hoc-001.html">Mẫu 001</a> · <a href="/ban-doc-mau/phat-so-hoc-002.html">Mẫu 002</a> · <a href="/ban-doc-mau/phat-so-hoc-003.html">Mẫu 003</a></article>
+<article><h3>Xưởng Sớ · Bảng giá · Phiếu tiếp nhận</h3><p>Công cụ soạn sớ, phạm vi dịch vụ và yêu cầu tư vấn.</p><a href="/xuong-so/">Xưởng Sớ</a> · <a href="/bang-gia.html">Bảng giá</a> · <a href="/dat-dich-vu/">Phiếu tiếp nhận</a></article>
+<article><h3>Công cụ offline tổng hợp</h3><p>Phiếu Thấu Hiểu, Kinh Dịch, Phật Số Học và Hiếu Đạo.</p><a href="/tools/minh-triet-all-in-one-offline.html">Mở công cụ offline →</a></article>
+<article><h3>Chuyên mục Hiếu Đạo</h3><p>Thông tin pháp lý và nghi lễ tang chế tham khảo.</p><a href="/hieu-dao-tang-le/">Mở Hiếu Đạo Hải Phòng →</a></article>
 </div>
-<div id="pwa-ios-help" role="dialog" aria-modal="true" aria-labelledby="pwa-ios-title">
-<div class="pwa-dialog">
-<h2 id="pwa-ios-title">Cài Minh Triết lên iPhone</h2>
-<p>1. Chạm nút bên dưới để mở ứng dụng chính.</p>
-<p><a href="/minh-triet-phuong-dong/" class="pwa-open-app">Mở ứng dụng Minh Triết</a></p>
-<p>2. Trong Safari, chạm nút Chia sẻ ở thanh công cụ.</p>
-<p>3. Chọn “Thêm vào Màn hình chính”, sau đó chạm “Thêm”.</p>
-<button type="button" id="pwa-ios-close">Đã hiểu</button>
+</section>
+<div class="foot"><strong>Viễn Phương · Hàn Viễn · Lâm Mộc Lan</strong><br>Minh Triết Phương Đông · Nội dung văn hóa, giáo dục và chiêm nghiệm; không thay thế chẩn đoán y khoa, tư vấn pháp lý hoặc quyết định tài chính.</div>
+</main>
+<div id="pwa-install-wrapper" style="position:fixed;right:14px;bottom:14px;z-index:50">
+<button type="button" id="pwa-install-button" style="border:1px solid #d7b979;border-radius:999px;padding:11px 16px;background:#203b30;color:#fff5d9;font-weight:700">Cài đặt Minh Triết</button>
 </div>
-</div>
+<div id="pwa-ios-help" hidden></div>
 <script>
-(()=> {
- const wrap=document.getElementById('pwa-install-wrapper');
- const button=document.getElementById('pwa-install-button');
- const dismiss=document.getElementById('pwa-install-dismiss');
- const guide=document.getElementById('pwa-ios-help');
- const closeGuide=document.getElementById('pwa-ios-close');
- if(!wrap||!button||!dismiss||!guide||!closeGuide)return;
- const standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
- if(standalone)wrap.hidden=true;
- let installPrompt=null;
- const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
- window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;});
- button.addEventListener('click',async()=>{
-   if(installPrompt){
-     installPrompt.prompt();
-     const choice=await installPrompt.userChoice;
-     if(choice&&choice.outcome==='accepted')wrap.hidden=true;
-     installPrompt=null;
-   }else if(isIOS){
-     guide.style.display='flex';
-     closeGuide.focus();
-   }else{
-     alert('Mở menu trình duyệt và chọn “Cài đặt ứng dụng” hoặc “Thêm vào Màn hình chính” nếu tùy chọn này được hỗ trợ.');
-   }
- });
- const hideGuide=()=>{guide.style.display='none';button.focus();};
- closeGuide.addEventListener('click',hideGuide);
- guide.addEventListener('click',event=>{if(event.target===guide)hideGuide();});
- document.addEventListener('keydown',event=>{if(event.key==='Escape'&&guide.style.display==='flex')hideGuide();});
- dismiss.addEventListener('click',()=>{wrap.hidden=true;});
- window.addEventListener('appinstalled',()=>{wrap.hidden=true;installPrompt=null;});
-})();
+let deferredPrompt;
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  deferredPrompt = event;
+});
+window.addEventListener("appinstalled", () => {
+  document.getElementById("pwa-install-wrapper").hidden = true;
+});
+document.getElementById("pwa-install-button").addEventListener("click", async () => {
+  if (!deferredPrompt) {
+    document.getElementById("pwa-ios-help").hidden = false;
+    return;
+  }
+  deferredPrompt.prompt();
+  await deferredPrompt.userChoice;
+  deferredPrompt = null;
+});
+if ("serviceWorker" in navigator) serviceWorker.register("/sw.js");
 </script>
-</main><script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}</script></body></html>
+</body>
+</html>
