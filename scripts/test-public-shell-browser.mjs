@@ -86,7 +86,10 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),true);
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+    const appResponse=await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
+    assert.equal(appResponse.status(),200,'The classic app route must remain public at '+width);
+    assert.match(await page.title(),/Minh Triết/u);
+    for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
       const response = await page.goto(base + path, {waitUntil:'networkidle'});
       assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
     }
