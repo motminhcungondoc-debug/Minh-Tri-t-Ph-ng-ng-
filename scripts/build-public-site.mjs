@@ -297,11 +297,11 @@ await writeFile(resolve(out, 'sitemap.xml'),
   urls.map(path => '<url><loc>' + origin + path + '</loc></url>').join('') +
   '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
-  id: '/',
+  id: '/minh-triet-phuong-dong/',
   name: 'Minh Triết Phương Đông',
   short_name: 'Minh Triết',
   description: 'Không gian tri thức và ứng dụng Minh Triết Phương Đông.',
-  start_url: '/',
+  start_url: '/minh-triet-phuong-dong/',
   scope: '/',
   display: 'standalone',
   display_override: ['standalone', 'minimal-ui'],
