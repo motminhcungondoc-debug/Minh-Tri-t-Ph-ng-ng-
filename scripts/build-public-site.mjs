@@ -21,7 +21,8 @@ const pages = [
   ['public-site/approved-pricing.html', 'bang-gia.html'],
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
   ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
-  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html']
+  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],
+  ['public-site/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html', 'bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html']
 ];
 for (const [source, target] of pages) await copy(source, target);
 
@@ -31,7 +32,8 @@ const urls = [
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/',
-  '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'
+  '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
+  '/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html'
 ];
 const origin = 'https://minh-triet-phuong-dong-public.onrender.com';
 await writeFile(resolve(out, 'robots.txt'),
@@ -48,7 +50,7 @@ await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
 }, null, 2) + '\n', 'utf8');
 const cache = urls.concat(['/robots.txt', '/sitemap.xml', '/manifest.webmanifest']);
 const sw = [
-  "const CACHE = 'minh-triet-approved-public-v2';",
+  "const CACHE = 'minh-triet-approved-public-v3';",
   'const CORE = ' + JSON.stringify(cache) + ';',
   "self.addEventListener('install', event => event.waitUntil((async () => {",
   '  const cache = await caches.open(CACHE);',
@@ -74,4 +76,4 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
-console.log('PASS: 9 approved HTML routes copied; internal seed, templates and research drafts excluded.');
+console.log('PASS: 10 approved HTML routes copied; internal seed, templates and research drafts excluded.');

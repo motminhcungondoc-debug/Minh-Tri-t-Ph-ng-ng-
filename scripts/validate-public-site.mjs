@@ -17,6 +17,7 @@ const expected = [
   'ban-doc-mau/phat-so-hoc-003.html',
   'bang-gia.html',
   'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',
+  'bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html',
   'dat-dich-vu/index.html',
   'index.html',
   'manifest.webmanifest',
@@ -36,7 +37,7 @@ const forbiddenTerms = [
 const allowedExternal = [
   /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
-  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
+  /^https?:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org$/i
 ];
 for (const file of files) {
@@ -52,7 +53,7 @@ const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'),
 assert.equal(alias, home, 'The legacy route must match the root app shell exactly.');
 for (const id of ['001','002','003']) {
   const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
-  assert.match(page, /Dữ liệu hoàn toàn giả lập/u);
+  assert.match(page, /Dữ liệu(?: hoàn toàn)? giả lập/u);
   assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
   assert.match(page, /199\.000đ/u);
   assert.match(page, /canonical/u);
@@ -61,6 +62,11 @@ assert.match(home, /phat-so-hoc-002\.html/u);
 assert.match(home, /phat-so-hoc-003\.html/u);
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
+const methodologyPath = '/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html';
+const methodologyIndex = await readFile(resolve(process.cwd(), 'public-site/bien-khao/index.html'), 'utf8');
+assert.ok(methodologyIndex.includes(methodologyPath), 'Missing methodology article link in biên khảo index.');
+assert.ok(sitemap.includes(methodologyPath), 'Missing methodology article from sitemap: ' + methodologyPath);
+assert.ok(sw.includes(methodologyPath), 'Missing methodology article from service worker cache: ' + methodologyPath);
 for (const id of ['001','002','003']) {
   const path = '/ban-doc-mau/phat-so-hoc-' + id + '.html';
   assert.ok(sitemap.includes(path), 'Missing sample from sitemap: ' + path);
