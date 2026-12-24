@@ -180,7 +180,6 @@ const forbiddenTerms = [
   /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
 ];
 const allowedExternal = [
-  /^https:\/\/zalo\.me\/0988559920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org(?:\/|$)/i
@@ -190,7 +189,7 @@ for (const file of publicHtml) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
   }
-  assert.doesNotMatch(content, /09885599920|0988559920|zalo\\.me/iu, 'Unverified Zalo destination or phone number found in ' + file);
+  assert.doesNotMatch(content, /09885599920|0988559920|zalo\.me/iu, 'Unverified Zalo destination or phone number found in ' + file);
   const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
   for (const url of urls) {
     assert.ok(allowedExternal.some(rule => rule.test(url)),
