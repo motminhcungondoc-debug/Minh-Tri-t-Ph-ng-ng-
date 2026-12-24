@@ -282,7 +282,7 @@ document.addEventListener('click',async e=>{
  const refreshReports=e.target.closest('[data-refresh-report-sessions]');if(refreshReports)renderReportSessions();
  const provider=e.target.closest('[data-ai-provider]');if(provider)connectFreeAI(provider.dataset.aiProvider);
  const copyAI=e.target.closest('[data-copy-ai-packet]');if(copyAI){const packet=buildAIPacket();try{await navigator.clipboard.writeText(packet);toast('Đã sao chép bộ chỉ dẫn, quy tắc nguồn và lĩnh vực đang chọn.');}catch{toast('Trình duyệt chưa cấp quyền sao chép.');}}
- const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}const contactUrl=$('.top-zalo')?.href;if(contactUrl)window.open(contactUrl,'_blank','noopener');try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu. Dán nội dung vào cuộc trò chuyện Zalo.');}catch{toast('Chưa sao chép được. Hãy mở Phiếu tiếp nhận và ghi lại lĩnh vực đã chọn.');}}
+ const send=e.target.closest('[data-send-module-selection]');if(send){if(!moduleState.selected.size){toast('Hãy chọn ít nhất một phân hệ.');return;}const contactUrl=$('.top-zalo')?.href;if(contactUrl)window.open(contactUrl,'_blank','noopener');try{await navigator.clipboard.writeText(buildInquiryText());toast('Đã sao chép yêu cầu. Mở Phiếu tiếp nhận để gửi nội dung.');}catch{toast('Chưa sao chép được. Hãy mở Phiếu tiếp nhận và ghi lại lĩnh vực đã chọn.');}}
  const clear=e.target.closest('[data-clear-module-selection]');if(clear){moduleState.selected.clear();renderKnowledgeModules();}
 });
 loadKnowledgeLibrary();
