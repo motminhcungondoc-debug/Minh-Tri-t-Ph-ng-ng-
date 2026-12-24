@@ -51,7 +51,7 @@ try {
     }
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
-    await page.locator('a[href="/bang-gia.html"]').click();
+    await page.getByRole('link',{name:'Xem bảng giá →'}).click();
     await page.waitForURL('**/bang-gia.html');
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
