@@ -363,8 +363,8 @@ const sanitizePublicHtml = async directory => {
     if (!entry.isFile() || !entry.name.toLowerCase().endsWith('.html')) continue;
     let html = await readFile(path, 'utf8');
     html = html
-      .replace(/<a\b(?=[^>]*href=["']https?:\/\/zalo\.me\/[^"']+["'])[^>]*>[\s\S]*?<\/a>/giu,
-        '<a href="/dat-dich-vu/">Phiếu tiếp nhận</a>')
+      .replace(/<a\b([^>]*?)href=["']https?:\/\/zalo\.me\/[^"']+["']([^>]*)>[\s\S]*?<\/a>/giu,
+        '<a$1href="/dat-dich-vu/"$2>Phiếu tiếp nhận</a>')
       .replace(/window\.open\(\s*["']https?:\/\/zalo\.me\/[^"']+["']\s*,[^)]*\)/giu,
         "window.location.assign('/dat-dich-vu/')")
       .replace(/https?:\/\/zalo\.me\/[^"'\s<>)]*/giu, '/dat-dich-vu/')
