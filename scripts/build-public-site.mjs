@@ -368,10 +368,11 @@ const sanitizePublicHtml = async directory => {
       .replace(/window\.open\(\s*["']https?:\/\/zalo\.me\/[^"']+["']\s*,[^)]*\)/giu,
         "window.location.assign('/dat-dich-vu/')")
       .replace(/https?:\/\/zalo\.me\/[^"'\s<>)]*/giu, '/dat-dich-vu/')
+      .replace(/Zalo 0988\s*559\s*920/giu, 'Phiếu tiếp nhận')
       .replace(/09885599920|0988559920/gu, '')
       .replace(/Sao chép gửi Zalo/giu, 'Sao chép nội dung')
       .replace(/Gửi qua Zalo/giu, 'Mở Phiếu tiếp nhận')
-      .replace(/Nhắn Zalo tư vấn|Zalo tư vấn|Liên hệ Zalo|Mở Zalo|Zalo 0988\s*559\s*920/giu, 'Phiếu tiếp nhận')
+      .replace(/Nhắn Zalo tư vấn|Zalo tư vấn|Liên hệ Zalo|Mở Zalo/giu, 'Phiếu tiếp nhận')
       .replace(/Đã mở Zalo/giu, 'Đã mở Phiếu tiếp nhận')
       .replace(/<a\b(?=[^>]*data-community-contact)[^>]*>[\s\S]*?<\/a>/giu, '');
     await writeFile(path, html, 'utf8');
