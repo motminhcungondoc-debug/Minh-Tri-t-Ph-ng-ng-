@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phật Số Học: kiến trúc phương pháp và mô hình cá nhân hóa | Minh Triết Phương Đông</title>
+<meta name="description" content="Đặc tả nghiên cứu Phật Số Học: phân tầng nguồn, quy tắc tính, dữ liệu tự khai báo, công thức phản tư, cá nhân hóa có thể tái lập và giới hạn kiểm chứng.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://minh-triet-phuong-dong-public.onrender.com/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Phật Số Học: kiến trúc phương pháp và mô hình cá nhân hóa"><meta property="og:description" content="Một đặc tả nghiên cứu mở, phân biệt dữ liệu, truyền thống, phản tư và điều chưa được kiểm chứng.">
+<link rel="stylesheet" href="/heritage.css"><link rel="stylesheet" href="/bien-khao/editorial.css">
+<style>
+body{margin:0;background:#f5f0e5;color:#332a24;font:17px/1.9 "Be Vietnam Pro",Arial,sans-serif}
+.wrap{max-width:900px;margin:auto;padding:0 22px}.top{padding:22px 0;border-bottom:1px solid #d8cfbd}.top a{color:#3b5945;text-decoration:none}
+.article{padding:48px 0 76px}h1{font:clamp(36px,6vw,58px)/1.16 Georgia,serif;color:#27382f;letter-spacing:-.02em}
+.dek{font-size:20px;color:#746b5d;max-width:820px}.meta,.tag{font-size:11px;color:#92784e;letter-spacing:.12em}
+.article h2{font:29px/1.35 Georgia,serif;color:#27382f;margin:42px 0 12px}.article h3{font:21px/1.4 Georgia,serif;color:#27382f;margin:26px 0 8px}
+.article a{color:#49624e}.formula{overflow-x:auto;padding:16px 20px;background:#ece6d9;border-left:3px solid #b4935c;font:15px/1.8 Georgia,serif}
+.note{padding:16px 18px;background:#e9eee6;border:1px solid #d6dfd1;color:#435447;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}th,td{padding:10px 12px;border:1px solid #d8cfbd;text-align:left;vertical-align:top}th{background:#e9e2d2;color:#304535}
+.sources{font-size:14px;background:#eee7d8;padding:20px;margin-top:32px}.sources li{margin:8px 0}
+.authorline{margin-top:42px;padding:22px 0;border-top:1px solid #cfc2a8;border-bottom:1px solid #cfc2a8;font-size:14px}
+@media(max-width:600px){.article{padding-top:30px}.article h2{font-size:25px}table{font-size:12px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Phật Số Học: kiến trúc phương pháp và mô hình cá nhân hóa","author":{"@type":"Person","name":"Viễn Phương"},"publisher":{"@type":"Organization","name":"Minh Triết Phương Đông"},"inLanguage":"vi","mainEntityOfPage":"https://minh-triet-phuong-dong-public.onrender.com/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html"}</script>
+</head>
+<body>
+<header class="wrap top"><a href="/bien-khao/">← Biên khảo · Văn hóa Á Đông</a> · <a href="/minh-triet-phuong-dong/">Mở ứng dụng</a></header>
+<main class="wrap article">
+<div class="tag">PHƯƠNG PHÁP NGHIÊN CỨU · ĐẶC TẢ MỞ V1.0 · 12/12/2026</div>
+<h1>Phật Số Học: kiến trúc phương pháp và mô hình cá nhân hóa</h1>
+<p class="dek">Từ biểu tượng số trong văn bản Phật học đến một hệ thống tự tìm hiểu con người: mỗi lớp dữ liệu phải có nguồn gốc, mỗi phép tính phải tái lập được, mỗi diễn giải phải nói rõ giới hạn. Đây là đặc tả nghiên cứu do Minh Triết Phương Đông đề xuất, không phải một hệ thống giáo lý được kinh điển xác lập.</p>
+<p class="meta">BIÊN KHẢO · MINH TRIẾT PHƯƠNG ĐÔNG</p>
+
+<div class="note"><strong>Trạng thái học thuật:</strong> Bản đặc tả phương pháp đang mở để phản biện và kiểm thử. Các công thức dưới đây là mô hình kỹ thuật đề xuất cho việc tổ chức dữ liệu và phản tư; chưa được xác nhận là thang đo tâm lý, công cụ chẩn đoán, dự báo tài chính hay phép đo trạng thái giác ngộ.</div>
+
+<h2>1. Định vị: bốn lớp không được đánh đồng</h2>
+<p>Phật Số Học 佛數學 là tên gọi hướng nghiên cứu do dự án Minh Triết Phương Đông xây dựng. Tên gọi này không có nghĩa Phật giáo truyền thống đã thiết lập một ngành số học dự báo vận mệnh dựa trên ngày sinh. Cần phân biệt ít nhất bốn lớp:</p>
+<table><thead><tr><th>Lớp</th><th>Nội dung</th><th>Chuẩn công bố</th></tr></thead><tbody>
+<tr><td>Văn bản và biểu tượng</td><td>Các cấu trúc số trong kinh, luận, lịch sử Phật giáo và thực hành truyền thống.</td><td>Ghi rõ văn bản, bản dịch, chương/phẩm, truyền thống và trang/đoạn.</td></tr>
+<tr><td>Hệ thống truyền thống hoặc hiện đại</td><td>Can Chi, Bát Tự, Tử Vi, số học tên gọi, phong thủy hoặc các hệ quy chiếu khác.</td><td>Mỗi hệ có trường phái, quy tắc, phiên bản và bộ ca kiểm thử riêng.</td></tr>
+<tr><td>Mô hình do dự án xây dựng</td><td>Phân nhóm câu hỏi, tổ chức hồ sơ, chỉ báo phản tư và cách trình bày kết quả.</td><td>Ghi rõ là sáng tạo của dự án; công khai công thức, giả định và giới hạn.</td></tr>
+<tr><td>Dữ liệu đời sống do người dùng tự khai</td><td>Khó khăn, niềm vui, mục tiêu, nguồn lực, công việc và bối cảnh hiện tại.</td><td>Chỉ suy luận trong phạm vi thông tin người dùng cung cấp; cho phép bỏ qua.</td></tr>
+</tbody></table>
+<p>Con số trong các hệ thống Phật học như Tứ diệu đế, Bát chánh đạo, Ngũ uẩn, Thập nhị nhân duyên hay Lục độ trước hết có chức năng cấu trúc hóa, ghi nhớ và trình bày giáo pháp. Không thể từ sự hiện diện của các cấu trúc số ấy suy ra một phép lập số mệnh theo ngày sinh.</p>
+
+<h2>2. Nguyên tắc nền tảng</h2>
+<ul>
+<li><strong>Không định mệnh hóa:</strong> con số không tự thân quyết định một người tốt/xấu, giàu/nghèo, hạnh phúc/khổ đau.</li>
+<li><strong>Nhân duyên nhiều điều kiện:</strong> đời sống chịu ảnh hưởng của thân thể, môi trường, quan hệ, giáo dục, hành động, cơ hội và hoàn cảnh kinh tế; không quy tất cả về một chỉ dấu.</li>
+<li><strong>Tách phép tính khỏi lời luận:</strong> kết quả tính toán có thể kiểm tra độc lập với diễn giải văn hóa hoặc phản tư.</li>
+<li><strong>Giữ khác biệt truyền thống:</strong> khi Bát Tự, Tử Vi, Cửu Diệu hay các trường phái phong thủy đưa ra cách đọc khác nhau, hệ thống ghi nhận khác biệt thay vì ép thành một kết luận chung.</li>
+<li><strong>Minh bạch mức chứng cứ:</strong> phân biệt dữ kiện văn bản, quy ước truyền thống, giả thuyết của dự án, tự khai báo và suy luận của hệ thống.</li>
+<li><strong>Quyền tự chủ:</strong> người dùng được xem cách tính, sửa dữ liệu, tải báo cáo, không trả lời câu hỏi riêng tư và yêu cầu xóa dữ liệu theo chính sách của sản phẩm.</li>
+</ul>
+
+<h2>3. Kiến trúc xử lý đề xuất</h2>
+<p>Hệ thống được chia thành các tầng độc lập. Tầng sau không được tự ý sửa dữ liệu gốc của tầng trước.</p>
+<table><thead><tr><th>Tầng</th><th>Chức năng</th><th>Đầu ra bắt buộc</th></tr></thead><tbody>
+<tr><td>1. Tiếp nhận và đồng thuận</td><td>Ngày, giờ, nơi sinh nếu cần; tên và Hán tự nếu người dùng cung cấp; mục tiêu và câu hỏi tự nguyện.</td><td>Phiếu dữ liệu, phạm vi đồng ý, trường còn thiếu.</td></tr>
+<tr><td>2. Chuẩn hóa</td><td>Múi giờ, lịch dương/âm, tiết khí, tháng nhuận, quy tắc đổi ngày, cách ghi tên.</td><td>Dữ liệu chuẩn hóa kèm quy ước và cảnh báo sai số.</td></tr>
+<tr><td>3. Các bộ máy riêng</td><td>Bát Tự, Tử Vi, Cửu Diệu, Bát Trạch, Huyền Không, phân tích tên gọi.</td><td>Kết quả riêng từng trường phái, phiên bản và nguồn quy tắc.</td></tr>
+<tr><td>4. Lớp đời sống</td><td>Khó khăn, niềm vui, ý nghĩa sống, công việc và nguồn lực do người dùng tự khai.</td><td>Các chỉ báo phản tư độc lập, không suy từ ngày sinh.</td></tr>
+<tr><td>5. Lớp đối chiếu</td><td>So sánh kết quả, phát hiện mâu thuẫn, ghi nhận điều không đủ dữ liệu.</td><td>Bảng đồng thuận/khác biệt; không tự hòa giải bằng cách bịa quy tắc.</td></tr>
+<tr><td>6. Lớp trình bày</td><td>Giải thích, câu hỏi tự quán, gợi ý hành động an toàn và báo cáo có nguồn.</td><td>Báo cáo có thể tái lập, phiên bản, ngày lập và giới hạn.</td></tr>
+</tbody></table>
+
+<h2>4. Mô hình dữ liệu và cá nhân hóa không trùng lặp</h2>
+<p>Một hồ sơ được biểu diễn khái quát bằng:</p>
+<div class="formula">D = (B, N, T, C, P, V)</div>
+<ul>
+<li><strong>B:</strong> dữ liệu sinh và bối cảnh lịch pháp, chỉ thu thập trường cần thiết cho phương pháp được chọn.</li>
+<li><strong>N:</strong> tên gọi; Hán tự chỉ được phân tích khi người dùng cung cấp hoặc có căn cứ chuyển tự rõ ràng.</li>
+<li><strong>T:</strong> lựa chọn trường phái và quy ước tính.</li>
+<li><strong>C:</strong> bối cảnh hiện tại do người dùng tự khai, có thể để trống.</li>
+<li><strong>P:</strong> lựa chọn riêng tư, phạm vi lưu trữ và đồng thuận.</li>
+<li><strong>V:</strong> phiên bản thuật toán, dữ liệu tham chiếu và mẫu báo cáo.</li>
+</ul>
+<p>Để tránh báo cáo trùng lặp nhưng vẫn giữ tính nhất quán, hệ thống dùng dấu vân tay hồ sơ khái niệm:</p>
+<div class="formula">K = SHA-256( phiên_bản_phương_pháp || dữ_liệu_đã_chuẩn_hóa || bối_cảnh_tự_nguyện )</div>
+<p>K chỉ là khóa kỹ thuật để nhận biết cùng một bộ đầu vào và cùng phiên bản phương pháp; không phải chỉ số vận mệnh. Nếu đầu vào và phiên bản giống nhau, phần tính toán cốt lõi phải cho kết quả giống nhau. Nếu bối cảnh hoặc mục tiêu người dùng thay đổi, phần phản tư có thể khác. Không dùng số ngẫu nhiên hoặc thay đổi câu chữ tùy tiện để giả tạo cảm giác mỗi báo cáo là duy nhất.</p>
+<div class="note">Ưu tiên xử lý tại thiết bị. Không tải ngày sinh, tên thật hoặc thông tin đời sống lên máy chủ chỉ để tạo mã hồ sơ. Nếu có lưu cục bộ, phải thông báo rõ cách xóa, xuất và khôi phục; mã băm của dữ liệu cá nhân cũng không mặc nhiên là dữ liệu vô danh.</div>
+
+<h2>5. Các công thức phù hợp ở giai đoạn đầu</h2>
+<h3>5.1. Chỉ báo tự khai về áp lực trong một lĩnh vực</h3>
+<p>Người dùng có thể tự đánh giá từng câu hỏi theo thang 0–4, từ “không có/không đáng kể” đến “rất thường xuyên/rất lớn”. Với lĩnh vực d và n câu đã trả lời:</p>
+<div class="formula">B<sub>d</sub> = 100 × ( Σ x<sub>i</sub> / (4n) ), với x<sub>i</sub> ∈ {0,1,2,3,4}</div>
+<p>B<sub>d</sub> là mức áp lực tự báo cáo trong lĩnh vực đó tại thời điểm trả lời; không phải điểm nghiệp, không phải chẩn đoán và không dự báo tương lai. Nếu thiếu dữ liệu, hiển thị “chưa đủ câu trả lời”, không tự điền điểm.</p>
+
+<h3>5.2. Chỉ báo niềm vui và hài lòng</h3>
+<div class="formula">J<sub>d</sub> = 100 × ( Σ y<sub>i</sub> / (4m) ), với y<sub>i</sub> ∈ {0,1,2,3,4}</div>
+<p>J<sub>d</sub> phản ánh mức vui vẻ/hài lòng mà người dùng tự đánh giá trong cùng một lĩnh vực. Không lấy 100 − B<sub>d</sub> làm điểm hạnh phúc: ít áp lực không đồng nghĩa đang có niềm vui, và một người có thể vừa gặp khó khăn vừa có nhiều điều đáng trân trọng.</p>
+
+<h3>5.3. Nguồn lực và khả năng chủ động</h3>
+<div class="formula">R<sub>d</sub> = 100 × ( Σ z<sub>i</sub> / (4k) ), với z<sub>i</sub> ∈ {0,1,2,3,4}</div>
+<p>R<sub>d</sub> là tự đánh giá về nguồn lực hoặc khả năng hành động: người hỗ trợ, kỹ năng, thời gian, thông tin, cơ hội và phương án ứng phó. Đây không phải thước đo phẩm chất hay năng lực cố định.</p>
+
+<h3>5.4. Độ đầy đủ dữ liệu và độ tái lập phép tính</h3>
+<div class="formula">Coverage = số trường hợp lệ / số trường bắt buộc của phương pháp</div>
+<p>Hiển thị danh sách trường thiếu thay vì biến Coverage thành “độ chính xác”. Với bộ kiểm thử, công bố số ca đạt/tổng số ca, phiên bản bộ chuẩn và các ca biên. Tỷ lệ test pass chứng minh phần mềm khớp bộ ca đã chọn, không chứng minh diễn giải truyền thống đúng với mọi người.</p>
+
+<h3>5.5. Hồ sơ đa chiều, không cộng thành một “điểm số phận”</h3>
+<p>Ở giai đoạn đầu, không dùng tổng có trọng số để gộp áp lực, niềm vui, nguồn lực và tài chính thành một chỉ số chung. Hãy giữ vector:</p>
+<div class="formula">L = (B<sub>khó_khăn</sub>, J<sub>niềm_vui</sub>, R<sub>nguồn_lực</sub>, F<sub>tài_chính</sub>)</div>
+<p>Người dùng có thể có khó khăn cao nhưng niềm vui và nguồn lực cũng cao; hoặc thu nhập tốt nhưng thiếu bình an và hài lòng. Một con số tổng duy nhất sẽ che mất khác biệt quan trọng đó.</p>
+
+<h2>6. Những công thức cần loại bỏ hoặc sửa trước khi triển khai</h2>
+<table><thead><tr><th>Công thức/ý tưởng cũ</th><th>Vấn đề</th><th>Quyết định</th></tr></thead><tbody>
+<tr><td>100 − Σ|W<sub>k</sub> − 20| × 1,25</td><td>Giả định mọi người đều cần ngũ hành cân bằng 20% là không có cơ sở phổ quát trong các trường phái Bát Tự; kết quả có thể âm và thang điểm không được hiệu chuẩn.</td><td>Loại bỏ. Không dùng tỷ lệ 20% làm chuẩn chung.</td></tr>
+<tr><td>Điểm mệnh = 50 + tổng trọng số tương hợp</td><td>Chưa định nghĩa bảng điểm, trọng số, chuẩn hóa và bộ dữ liệu kiểm định.</td><td>Chỉ giữ khi từng trường phái công bố quy tắc và ca chuẩn riêng; không gọi là điểm mệnh khách quan.</td></tr>
+<tr><td>Điểm bản hòa = α mẫu số + β thói quen</td><td>Chưa có định nghĩa biến, cách đo và hiệu chuẩn α/β; số học không thể thay thế quan sát hành vi.</td><td>Thói quen lấy từ tự khai hoặc nhật ký tự nguyện; trình bày riêng khỏi phép tính số.</td></tr>
+<tr><td>Điểm thức tỉnh = nhận diện − độ trễ phản ứng</td><td>Không thể đo giác ngộ bằng một hiệu số đơn giản; độ trễ phản ứng không phải đại diện đầy đủ cho tuệ giác.</td><td>Đổi thành câu hỏi tự phản tư về nhận biết cảm xúc và lựa chọn phản ứng; không chấm “giác ngộ”.</td></tr>
+<tr><td>Điểm nghiệp = sát tinh + xung khắc lưu niên</td><td>Gán nhãn nghiệp lực cho cấu trúc sao dễ gây định mệnh hóa và không có phép đo kiểm chứng.</td><td>Không dùng. Nếu cần, mô tả “chủ đề diễn giải trong hệ Tử Vi X” và ghi trường phái.</td></tr>
+<tr><td>Điểm giác ngộ = cát tinh × chánh niệm</td><td>Sao tốt không đo được giác ngộ; thực hành chánh niệm tự khai cũng không chứng minh trạng thái tâm linh.</td><td>Tách mô tả truyền thống khỏi tự đánh giá thực hành; không nhân hai thành điểm tâm linh.</td></tr>
+<tr><td>Ngũ hành tên gọi từ chữ Latin tiếng Việt</td><td>Không thể tự suy ra Hán tự, bộ thủ hoặc hành của tên nếu không có quy tắc chuyển tự được công bố.</td><td>Chỉ phân tích Hán tự do người dùng cung cấp hoặc quy ước đã xác minh; trường hợp khác ghi “chưa đủ căn cứ”.</td></tr>
+</tbody></table>
+
+<h2>7. Ba nhóm trải nghiệm: khó khăn, niềm vui và tiền bạc</h2>
+<p>Đây là các lĩnh vực để người dùng tự nhìn lại đời sống, không phải ba loại số mệnh. Hệ thống nên hỏi những câu cụ thể, ngắn, có quyền bỏ qua và không suy diễn từ ngày sinh.</p>
+<table><thead><tr><th>Lĩnh vực</th><th>Điều cần tìm hiểu</th><th>Không được kết luận</th></tr></thead><tbody>
+<tr><td>Khó khăn và khổ đau</td><td>Áp lực đang đến từ công việc, quan hệ, trách nhiệm, thiếu thời gian, bất định hay hoàn cảnh khác? Điều gì đang giúp người dùng đứng vững?</td><td>Không gán khổ đau là “nghiệp xấu”, không dự báo tai họa, không chẩn đoán tâm lý.</td></tr>
+<tr><td>Niềm vui và hạnh phúc</td><td>Điều gì đem lại sự vui sống, kết nối, biết ơn, ý nghĩa và cảm giác được sống đúng giá trị?</td><td>Không mặc định giàu có, kết hôn hay có địa vị là hạnh phúc; không ép mọi người theo một định nghĩa.</td></tr>
+<tr><td>Tiền bạc và sinh kế</td><td>Thu nhập, chi phí thiết yếu, nợ, khoản dự phòng, người phụ thuộc, kỹ năng, cơ hội và mục tiêu tài chính do người dùng tự cung cấp.</td><td>Không dự đoán giàu/nghèo bằng ngày sinh, tên, cung sao hoặc số điện thoại; không thay tư vấn tài chính chuyên môn.</td></tr>
+</tbody></table>
+<p>Với tài chính, công cụ hữu ích là bảng dòng tiền do người dùng tự nhập: thu nhập ròng, chi phí thiết yếu, khoản nợ đến hạn, tiết kiệm và mục tiêu. Có thể tính chênh lệch thu–chi và tỷ lệ chi phí trên thu nhập nếu đủ dữ liệu; đó là phép tính ngân sách, không phải bói tài lộc.</p>
+
+<h2>8. Quy tắc riêng cho từng hệ thống</h2>
+<ul>
+<li><strong>Bát Tự:</strong> ghi rõ múi giờ, địa điểm, tiết khí, quy ước tháng/năm, cách xác định Nhật chủ và cách xử lý thời điểm sát ranh giới tiết khí. Không giả định ngũ hành phải chia đều.</li>
+<li><strong>Tử Vi:</strong> ghi rõ phép an cung, an sao, Tứ Hóa, cách tính giờ và trường phái; bộ 14 chính tinh và phụ tinh phải được kiểm thử theo ca chuẩn độc lập.</li>
+<li><strong>Cửu Diệu:</strong> nêu hệ quy chiếu, chu kỳ và nguồn truyền thống; không nhập làm một với Tử Vi hoặc Bát Tự.</li>
+<li><strong>Phong thủy:</strong> đánh giá nhà/đất cần dữ liệu không gian, hướng, mặt bằng và môi trường thực tế; ngày sinh một mình không đủ để kết luận phong thủy của căn nhà.</li>
+<li><strong>Phân tích tên:</strong> tách cách viết Quốc ngữ, Hán tự, âm đọc và quy tắc quy đổi; không tự tạo chữ Hán cho tên người.</li>
+<li><strong>Tâm lý học:</strong> chỉ dùng câu hỏi tự khai phục vụ phản tư; không suy ra bệnh lý, tính cách cố định hoặc chẩn đoán từ lá số.</li>
+</ul>
+
+<h2>9. Kiểm định trước khi gọi là phương pháp ổn định</h2>
+<ol>
+<li>Viết đặc tả từng phép tính, trường phái, phiên bản và quy ước ngày giờ.</li>
+<li>Lập bộ dữ liệu ca chuẩn được đối chiếu độc lập với tài liệu đáng tin cậy; ghi rõ nguồn và bất đồng.</li>
+<li>Viết unit test cho ngày giao tiết, giờ địa phương, tháng nhuận, ranh giới ngày và các quy tắc trường phái.</li>
+<li>Chạy kiểm thử hồi quy mỗi khi sửa công thức; lưu kết quả và phiên bản.</li>
+<li>Đối với diễn giải, đánh giá tính nhất quán, khả năng hiểu, nguy cơ gây lo sợ và mức hữu ích tự báo cáo; không tuyên bố độ chính xác dự báo nếu không có nghiên cứu phù hợp.</li>
+<li>Thử nghiệm quy mô tăng dần về tốc độ, đồng thời, khả năng truy cập, bảo mật và quyền xóa dữ liệu trước khi nói có thể phục vụ hàng triệu người.</li>
+</ol>
+<p>“Hàng triệu người” là mục tiêu kiến trúc, không phải năng lực đã được chứng minh. Muốn đạt quy mô đó phải có kiểm thử tải, giám sát lỗi, phương án sao lưu, xử lý dữ liệu an toàn và quy trình hỗ trợ. Một website tĩnh hoặc một công thức chạy được trên máy cá nhân chưa chứng minh khả năng phục vụ hàng triệu tài khoản.</p>
+
+<h2>10. Lộ trình công bố</h2>
+<ul>
+<li><strong>Giai đoạn 1 — Công bố đặc tả:</strong> công khai nguyên tắc, kiến trúc, công thức phản tư và các công thức bị loại bỏ; chưa gọi là hệ thống dự báo.</li>
+<li><strong>Giai đoạn 2 — Bản thử tại thiết bị:</strong> nhập liệu tối thiểu, xử lý cục bộ, giải thích cách tính và xuất báo cáo; không yêu cầu tài khoản.</li>
+<li><strong>Giai đoạn 3 — Bộ kiểm thử truyền thống:</strong> mỗi engine có ca chuẩn, người phản biện và quy tắc trường phái.</li>
+<li><strong>Giai đoạn 4 — Nghiên cứu người dùng:</strong> thử tính dễ hiểu, tính hữu ích, tác động cảm xúc và rủi ro diễn giải; chỉ thu thập dữ liệu khi có đồng thuận rõ.</li>
+<li><strong>Giai đoạn 5 — Mở rộng:</strong> kiểm thử tải, quyền riêng tư và vận hành trước khi mở rộng lượng người dùng.</li>
+</ul>
+
+<h2>Kết luận</h2>
+<p>Phật Số Học chỉ có thể phát triển bền vững khi không tự nhận mình là chân lý đã hoàn tất. Giá trị của hệ thống nằm ở sự phân tầng, khả năng kiểm tra, tính tái lập, tôn trọng các truyền thống và giúp người dùng nhìn rõ những điều kiện đang tác động đến đời sống. Con số có thể là một ngôn ngữ mô tả hoặc gợi mở; nó không thay thế con người, hoàn cảnh và quyền tự quyết của con người.</p>
+
+<div class="authorline"><strong>Tác giả: Viễn Phương</strong> · Hiệu: Hàn Viễn<br>Minh Triết Phương Đông
+<p>Tôi có quá trình tu tập và đã trực tiếp trải nghiệm những hiện tượng thuộc đời sống tâm lý, tâm linh cùng những điều được cảm nhận là huyền diệu. Vì vậy, khi viết về các chủ đề này, tôi không chỉ tiếp cận từ sách vở mà còn từ sự chiêm nghiệm và trải nghiệm thực tế. Tôi luôn phân biệt trải nghiệm cá nhân với chứng cứ lịch sử, văn bản và kết quả khoa học; không lấy trải nghiệm riêng làm bằng chứng thay thế cho kiểm chứng.</p></div>
+</main>
+<script src="/bien-khao/editorial.js" defer></script>
+</body></html>

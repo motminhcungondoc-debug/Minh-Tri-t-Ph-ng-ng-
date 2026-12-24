@@ -1,0 +1,27 @@
+{
+  "schema_version": "0.1.0",
+  "title": "Thủy Lục chư khoa 水陸諸科 — hồ sơ biên khảo đối chiếu thư mục và bản chứng",
+  "status": "Bản tóm lược nghiên cứu đang tiếp tục đối chiếu",
+  "scope": "Đã định danh một nhóm bản in/bản viết trong thư mục Viện Nghiên cứu Hán Nôm và hai hồ sơ số hóa NLV năm 1894. Chưa có phiên chép đối chiếu từng trang, vì vậy chưa phải ấn bản phê bình hoặc chuyên khảo hoàn chỉnh.",
+  "tradition": "Thư mục Viện Nghiên cứu Hán Nôm mô tả là các khoa cúng trong chùa và quy thuộc nguyên phái Trúc Lâm (Yên Tử) soạn. Đây là quy thuộc thư mục cần kiểm tra bằng lời tựa, bạt, lạc khoản và nội dung từng bản; không mặc nhiên khẳng định mọi thực hành địa phương đều cùng một dòng.",
+  "region": "Có dấu vết thư mục liên quan chùa Vĩnh Phúc, chùa Hồng Phúc và địa danh Bắc Ninh/Từ Sơn/Vũ Giang/Phù Lang; cần kiểm tra từng bản và không gộp địa danh vào một xuất xứ chung.",
+  "period": "Thư mục ghi bản một bản tư liệu in năm Cảnh Thịnh 5 (1797); nhóm bản Thành Thái 6 (1894); một bản chùa Hồng Phúc chưa rõ niên đại trong mục lục; bản viết một bản tư liệu chưa định niên đại.",
+  "primary_questions": [
+    "Tên gọi 水陸諸科 xuất hiện trong những bản thư mục nào và có dị danh gì?",
+    "Các bản được ghi nhận có bao nhiêu quyển/khoa; cấu trúc giữa các bản có đồng nhất không?",
+    "Bản nào là bản chứng sớm nhất có thể tiếp cận; ký hiệu lưu trữ, niên đại và người sao/khắc là gì?",
+    "Nội dung nào là văn bản nghi lễ, nội dung nào là lời dẫn/ghi chú của người biên tập hoặc thực hành địa phương?",
+    "một bản tư liệu (1797) và các bản Thành Thái (1894) có quan hệ văn bản ra sao? Có sửa đổi, bổ sung khoa, đổi thứ tự hay chỉ khác quy cách in?",
+    "một bản tư liệu (quyển 1) và một bản tư liệu (quyển 3) có đối ứng chính xác với một bản tư liệu hay một nhánh in khác?",
+    "Quy thuộc Nguyên phái Trúc Lâm (Yên Tử) được chứng minh bằng lời tựa, bạt, lạc khoản hay chỉ là thông tin thư mục?",
+    "Những khoa cúng nào được trích/chuyển thể trong Ứng phó dư biên tổng tập; phần nào là nguyên văn Hán, phần nào là chuyển thể Nôm?"
+  ],
+  "provisional_findings": [
+    "Thư mục Viện Nghiên cứu Hán Nôm ghi nhận 4 bản in và 1 bản viết, gồm một bản tư liệu (1797), một bản tư liệu (1894), một bản tư liệu, một bản tư liệu và một bản tư liệu.",
+    "Đã tìm được hồ sơ số hóa NLV: một bản tư liệu quyển 1 (78 trang, hồ sơ ghi năm 1894) và một bản tư liệu quyển 3 (72 trang; niên đại chưa chốt từ hồ sơ đang truy cập). Chưa xác nhận hai hồ sơ này đồng nhất hoàn toàn với một bản tư liệu.",
+    "Thư mục quy thuộc việc soạn cho Nguyên phái Trúc Lâm (Yên Tử); cần kiểm tra lời tựa, bạt, lạc khoản và đối chiếu văn bản trước khi kết luận tác giả/tập thể biên soạn.",
+    "Thư mục mô tả nội dung gồm các khoa thỉnh Phật, nghinh sư, chiêu hồn, tiếp vong linh, tẩy uế, tạo lỗi, sám hối; đây là mô tả tóm lược, không phải danh sách đầy đủ mọi bản.",
+    "Nghiên cứu về Ứng phó dư biên tổng tập mở ra hướng khảo sát trích dẫn và chuyển thể các khoa cúng từ Hán văn sang Nôm lục bát; cần truy vết từng đoạn về bản chứng.",
+    "Đã có đủ đầu mối để bắt đầu so sánh thư mục và xây bảng dị bản; chưa có phiên chép ngoại giao từng trang nên chưa được gọi là ấn bản phê bình."
+  ]
+}
