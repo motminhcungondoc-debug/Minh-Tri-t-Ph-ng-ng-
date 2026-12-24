@@ -166,7 +166,7 @@ const allowedPublicHosts = new Set([
   'beacons.ai', 'www.beacons.ai', 'youtube.com', 'www.youtube.com',
   'm.youtube.com', 'youtu.be', 'tiktok.com', 'www.tiktok.com',
   'facebook.com', 'www.facebook.com', 'm.facebook.com',
-  'zalo.me', 'www.zalo.me'
+  'zalo.me', 'www.zalo.me', 'minh-triet-phuong-dong-public.onrender.com'
 ]);
 for (const path of linkCheckPaths) {
   const html = await readFile(resolve(root, path), 'utf8');
