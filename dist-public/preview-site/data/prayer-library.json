@@ -1,0 +1,65 @@
+{
+  "schema_version": "0.1.0",
+  "title": "Gói Văn khấn Việt hóa — bản biên soạn mở đầu",
+  "product": {
+    "name": "Thư viện văn khấn Việt hóa"
+  },
+  "prayers": [
+    {
+      "title": "Lời kính cáo gia tiên trong ngày thường",
+      "category": "gia_tien",
+      "occasion": "Dùng khi gia đình thắp hương tưởng niệm tổ tiên vào ngày thường; có thể điều chỉnh theo nếp nhà.",
+      "fields": [
+        "Ngày, tháng, năm",
+        "Tên người đại diện gia đình",
+        "Địa chỉ hoặc nơi thờ tự",
+        "Tên người được tưởng niệm nếu có"
+      ],
+      "text": "Kính lạy chư vị tiên tổ, tiên linh nội ngoại, cùng các bậc tiền nhân đã gây dựng và gìn giữ gia phong.\n\nHôm nay, ngày … tháng … năm …, tại …, chúng con là …, cùng toàn thể con cháu trong gia đình, thành kính sửa soạn hương hoa, nước sạch và lễ mọn, dâng trước án thờ để tưởng nhớ tổ tiên.\n\nChúng con ghi lòng công đức sinh thành, dưỡng dục, vun bồi nếp nhà và truyền lại cho con cháu những điều tốt đẹp. Dẫu thời gian đổi thay, con cháu vẫn nguyện gìn giữ tình thân, kính trên nhường dưới, sống ngay thẳng, làm việc thiện lành, chăm lo gia đình và không quên cội nguồn.\n\nNếu trong đời sống thường ngày còn điều gì sơ suất, lời nói hay việc làm chưa trọn, chúng con xin tự nhắc mình sửa đổi, biết nhận lỗi, biết yêu thương và sống có trách nhiệm hơn.\n\nNay kính dâng nén hương lòng, cúi xin chư vị tiên tổ chứng giám tấm lòng tưởng niệm. Nguyện cho gia đình được thuận hòa, người già an vui, trẻ nhỏ chăm ngoan, mọi người giữ được sức khỏe, sự sáng suốt và lòng nhân hậu; gặp việc khó biết bình tĩnh cùng nhau vượt qua, gặp điều lành biết trân trọng và sẻ chia.\n\nLễ bạc lòng thành, trước án kính cáo. Cúi xin chứng giám.",
+      "optional_opening": "Gia đình có nếp niệm Phật có thể thêm câu niệm Phật theo phong tục riêng; không bắt buộc áp dụng cho mọi gia đình.",
+      "editorial_notes": [
+        "Dùng từ 'kính lạy' và 'kính cáo' theo lối văn trang trọng phổ thông; người dùng có thể đổi cách xưng hô theo tập quán gia đình.",
+        "Không nêu một danh sách thần linh hoặc nghi thức cụ thể khi chưa xác định truyền thống.",
+        "Câu kết không hứa hẹn kết quả siêu nhiên; nhấn vào sự hòa thuận, trách nhiệm và tưởng niệm."
+      ],
+      "version": "0.1.0",
+      "public_note": "Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ."
+    },
+    {
+      "title": "Lời tưởng niệm trong ngày giỗ",
+      "category": "gio_ky",
+      "occasion": "Bản nháp Việt ngữ để gia đình tham khảo trong ngày giỗ; cần điều chỉnh theo gia lễ và phong tục từng vùng.",
+      "fields": [
+        "Tên người được tưởng niệm",
+        "Ngày giỗ theo gia đình",
+        "Tên người đại diện",
+        "Địa chỉ nơi hành lễ"
+      ],
+      "text": "Kính lạy hương linh …\n\nHôm nay, ngày … tháng … năm …, nhân ngày tưởng niệm của …, con cháu trong gia đình tề tựu tại …, thành kính dâng nén hương, chén nước và lễ mọn, kính nhớ người đã khuất.\n\nMột đời người có lúc vui buồn, có điều trọn vẹn, cũng có điều còn dang dở. Hôm nay, chúng con xin gác lại những hơn thua thường nhật, cùng nhắc nhớ tình thân, công lao và những kỷ niệm tốt đẹp mà người đã để lại.\n\nCon cháu nguyện sống hòa thuận, biết gìn giữ gia phong, chăm sóc người còn sống, dạy bảo thế hệ sau, giữ gìn những điều tử tế và sửa mình trước khi trách người.\n\nKính mong hương linh an yên nơi cõi của người đã khuất. Chúng con xin thành tâm tưởng niệm, không quên cội nguồn và tình nghĩa gia đình.\n\nNén hương dâng trước, lòng thành kính sau. Cúi xin chứng giám.",
+      "editorial_notes": [
+        "Tên gọi và cách xưng hô cần thay theo vai vế thực tế.",
+        "Không gán một quan niệm về thế giới sau khi chết cho mọi truyền thống.",
+        "Cần người biên tập văn hóa kiểm tra thêm sắc thái vùng miền."
+      ],
+      "version": "0.1.0",
+      "public_note": "Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ."
+    },
+    {
+      "title": "Lời nguyện cầu bình an cho gia đình",
+      "category": "binh_an",
+      "occasion": "Bản lời nguyện Việt ngữ dùng trong sinh hoạt gia đình; không thay thế khoa nghi chuyên biệt.",
+      "fields": [
+        "Ngày tháng",
+        "Tên gia đình hoặc người đại diện",
+        "Nơi thực hiện"
+      ],
+      "text": "Hôm nay, tại …, chúng con cùng hướng lòng về điều thiện lành, thành tâm cầu nguyện cho gia đình được bình an.\n\nNguyện cho mỗi người biết giữ gìn thân thể, chăm sóc tinh thần, sống có chừng mực, biết lắng nghe và tôn trọng nhau. Khi gặp khó khăn, xin cho chúng con đủ bình tĩnh để tìm cách giải quyết; khi có bất đồng, biết nói lời chân thành và biết nhường nhịn đúng lúc.\n\nNguyện cho người đang đau yếu có thêm nghị lực, được chăm sóc và tiếp cận sự chữa trị phù hợp; người đang lo lắng tìm được sự nâng đỡ; người đi xa được bình an trên đường; người ở nhà biết thương yêu và đùm bọc nhau.\n\nChúng con hiểu rằng bình an không chỉ đến từ lời cầu nguyện mà còn từ cách sống mỗi ngày. Xin tự nguyện làm điều lành, tránh điều gây hại, giữ lời hứa và góp phần đem lại sự yên ổn cho những người quanh mình.\n\nLòng thành kính nguyện, cúi xin chứng giám.",
+      "editorial_notes": [
+        "Không khẳng định lời nguyện có thể chữa bệnh hoặc thay thế chăm sóc y tế.",
+        "Có thể dùng như lời nguyện phổ thông; nếu chuyển thành nghi thức của một tôn giáo cụ thể phải được người am hiểu truyền thống thẩm định."
+      ],
+      "version": "0.1.0",
+      "public_note": "Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ."
+    }
+  ]
+}

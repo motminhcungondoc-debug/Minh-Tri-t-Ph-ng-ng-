@@ -1,80 +1,281 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#203b30">
-<meta name="description" content="Minh Triết Phương Đông — Phật Số Học, Mệnh Lý, Dịch Lý và văn hóa phương Đông.">
-<link rel="manifest" href="/manifest.webmanifest">
-<title>Minh Triết Phương Đông</title>
-<style>
-:root{--ink:#27362e;--muted:#68736a;--paper:#f5f1e8;--panel:#fffdf8;--green:#203b30;--gold:#aa8955;--line:#ded7c9;--shadow:0 12px 34px #203b3010}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:30px}
-a{color:var(--green)}button,input{font:inherit}.app-header{max-width:1100px;margin:auto;padding:20px 20px 10px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:700 13px Georgia,serif;letter-spacing:.16em;color:var(--green)}.brand small{display:block;color:var(--gold);font:600 10px system-ui;letter-spacing:.2em;margin-top:3px}.header-zalo{font-size:13px;font-weight:750;text-decoration:none;border:1px solid var(--line);padding:8px 12px;border-radius:999px;background:var(--panel)}
-.app-nav{position:sticky;top:0;z-index:30;background:#f5f1e8ed;backdrop-filter:blur(12px);border-block:1px solid var(--line);display:flex;justify-content:center;gap:8px;padding:10px 14px}.tab{border:1px solid transparent;background:transparent;color:#526057;border-radius:999px;padding:10px 16px;font-weight:750;cursor:pointer;white-space:nowrap}.tab[aria-selected=true]{background:var(--green);color:white;box-shadow:var(--shadow)}.tab:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #aa8955;outline-offset:3px}
-main{max-width:1100px;margin:0 auto;padding:26px 20px 90px}.screen{animation:appear .22s ease both}.screen[hidden]{display:none}@keyframes appear{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
-.hero{padding:clamp(24px,5vw,54px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#fffdf8,#eee8d9);box-shadow:var(--shadow)}.eyebrow{font-size:11px;letter-spacing:.17em;font-weight:800;color:var(--gold)}h1,h2,h3{font-family:Georgia,"Noto Serif",serif;color:var(--green);font-weight:500;line-height:1.2}h1{font-size:clamp(34px,6vw,56px);margin:10px 0 14px}h2{font-size:clamp(27px,4vw,38px);margin:8px 0 12px}h3{font-size:23px;margin:8px 0}.lead{font-size:17px;color:#566158;max-width:800px}.muted{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px);margin-top:18px;box-shadow:var(--shadow)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.feature{padding:18px;border:1px solid var(--line);border-radius:14px;background:#fff}.feature p{margin:8px 0;color:var(--muted);font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:10px;background:var(--green);color:white;text-decoration:none;font-weight:750;border:1px solid var(--green);cursor:pointer}.btn.alt{background:transparent;color:var(--green)}.btn.gold{background:#8b7048;border-color:#8b7048}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.birth-form{display:grid;gap:10px;max-width:580px}.birth-form label{font-weight:750}.birth-controls{display:flex;gap:10px;flex-wrap:wrap}.birth-controls input{min-width:190px;flex:1;border:1px solid var(--line);border-radius:10px;padding:12px;background:white}.result{margin-top:16px;padding:16px;border-radius:12px;background:#f1eee5;border:1px solid var(--line)}.result:empty{display:none}.number-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.number-chip{min-width:42px;text-align:center;border:1px solid var(--line);border-radius:9px;background:#fff;padding:7px;font-weight:750}.number-chip small{display:block;color:var(--muted);font-weight:500}
-.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price-item{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px}.price-item strong{display:block;color:var(--green)}.price-item b{font:24px Georgia,serif;color:#8b7048}.note{font-size:13px;color:var(--muted);margin-top:14px}.zalo-float{position:fixed;right:18px;bottom:18px;z-index:40;background:#087c58;color:#fff;text-decoration:none;border-radius:999px;padding:12px 18px;font-weight:800;box-shadow:0 8px 24px #0002}
-footer{max-width:1100px;margin:auto;padding:0 20px 24px;color:var(--muted);font-size:12px}
-@media(max-width:720px){body{padding-bottom:84px}.app-header{padding:14px 14px 8px}.app-nav{position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:flex-start;overflow-x:auto;gap:4px;padding:8px max(8px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);border-bottom:0;box-shadow:0 -8px 26px #203b3012}.tab{padding:10px 13px;font-size:13px}.app-nav::-webkit-scrollbar{display:none}main{padding:16px 12px 30px}.grid,.price-grid{grid-template-columns:1fr}.zalo-float{right:12px;bottom:78px;padding:10px 14px;font-size:13px}.birth-controls{display:grid}.birth-controls input{width:100%}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-</style>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#18251f">
+<meta name="description" content="Minh Triết Phương Đông – tri thức, khoa nghi, Hán Nôm và dịch vụ tư vấn.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="../preview-site/icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Minh Triết"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="heritage-app.css">
+
+  <title>Minh Triết Phương Đông | Tri thức và văn hóa Á Đông</title>
+
 </head>
 <body>
-<header class="app-header"><div class="brand">明哲 · MINH TRIẾT<small>PHƯƠNG ĐÔNG</small></div><a class="header-zalo" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer">Zalo 0988 559 9920</a></header>
-<nav class="app-nav" role="tablist" aria-label="Điều hướng ứng dụng">
-<button class="tab" id="tab-psh" role="tab" aria-controls="screen-psh" aria-selected="true" tabindex="0" data-tab="psh">Phật Số Học</button>
-<button class="tab" id="tab-menh" role="tab" aria-controls="screen-menh" aria-selected="false" tabindex="-1" data-tab="menh">Mệnh Lý &amp; Dịch Lý</button>
-<button class="tab" id="tab-so" role="tab" aria-controls="screen-so" aria-selected="false" tabindex="-1" data-tab="so">Xưởng Soạn Sớ</button>
-<button class="tab" id="tab-intake" role="tab" aria-controls="screen-intake" aria-selected="false" tabindex="-1" data-tab="intake">Phiếu Tiếp Nhận</button>
-<button class="tab" id="tab-price" role="tab" aria-controls="screen-price" aria-selected="false" tabindex="-1" data-tab="price">Bảng Giá</button>
-</nav>
-<main id="app-main">
-<section class="screen" id="screen-psh" role="tabpanel" aria-labelledby="tab-psh">
-<div class="hero"><div class="eyebrow">BẮT ĐẦU TỪ VIỆC HIỂU MÌNH</div><h1>Phật Số Học<br><em>và Duyên Khởi Số Học</em></h1><p class="lead">Minh Triết Phương Đông kết nối việc tìm hiểu truyền thống Á Đông với câu hỏi của đời sống hôm nay. Các con số được dùng như chất liệu chiêm nghiệm và tự quan sát, không định đoạt con người, không thay thế bằng chứng khoa học hay quyết định của chính bạn.</p>
-<div class="actions"><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-001.html">Mẫu 01</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-002.html">Mẫu 02</a><a class="btn alt" href="/ban-doc-mau/phat-so-hoc-003.html">Mẫu 03</a><a class="btn" href="/dat-dich-vu/">Trao đổi về bản luận giải</a></div></div>
-<div class="panel"><div class="eyebrow">BẢN ĐỌC KHỞI ĐIỂM · MIỄN PHÍ</div><h2>Khám phá cấu trúc ngày sinh</h2><p class="muted">Nhập ngày sinh để xem phép cộng chữ số cơ bản và tần suất các chữ số xuất hiện. Kết quả chỉ là phép tính minh họa, không suy ra tính cách hoặc dự báo tương lai.</p>
-<form id="birth-form" class="birth-form"><label for="birth-date">Ngày sinh dương lịch</label><div class="birth-controls"><input id="birth-date" type="date" required max="2026-12-17"><button class="btn" type="submit">Lập bản đọc khởi điểm</button></div></form>
-<div id="birth-result" class="result" aria-live="polite"></div><p class="note">Ngày sinh được xử lý ngay trên thiết bị trong phiên này; trang không gửi hoặc lưu ngày sinh lên máy chủ.</p></div>
-<div class="grid"><article class="feature"><h3>Phép tính minh bạch</h3><p>Hiển thị các chữ số đầu vào, tổng trung gian và cách rút gọn để người đọc tự kiểm tra.</p></article><article class="feature"><h3>Tự quán và hành động</h3><p>Từ biểu tượng chuyển thành câu hỏi phản tư và việc nhỏ có thể kiểm chứng trong đời sống.</p></article></div>
+<aside class="mt-sidebar" id="mtSidebar" aria-label="Điều hướng Minh Triết"><a class="mt-sidebar-brand" href="./"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></a><div class="mt-sidebar-kicker">KHÔNG GIAN TRI THỨC</div><nav id="nav" class="mt-sidebar-nav" aria-label="Các phân hệ">
+<a href="./"><span>01</span>Trang chủ</a>
+<a href="./?space=modules-space"><span>02</span>27 lĩnh vực tri thức</a>
+<a href="./?space=thu-vien-tri-thuc"><span>03</span>Thư viện tri thức</a>
+<a href="./?space=cong-cu-can-chi"><span>04</span>Công cụ Can Chi</a>
+<a href="./?space=thau-hieu"><span>05</span>Thấu hiểu bản thân</a>
+<a href="./?space=phat-so-hoc"><span>06</span>Phật Số Học</a>
+<a href="./?space=thuat-so"><span>07</span>Phong thủy · Tử Vi · Bát Tự</a>
+<a href="./?space=khoa-cung"><span>08</span>Khoa nghi &amp; gia lễ</a>
+<a href="./?space=so-sach"><span>09</span>Sớ sách Hán Nôm</a>
+<a href="./bang-gia.html"><span>10</span>Bảng giá &amp; quyền sử dụng</a>
+<a href="./?space=dich-vu"><span>11</span>Dịch vụ tư vấn</a>
+<a href="../research/lo-trinh-hoc-tap.html"><span>12</span>Lộ trình học từ sơ đến chuyên</a>
+<a href="../bien-khao/"><span>13</span>Biên khảo</a>
+<a href="../preview-site/"><span>14</span>Thư viện Hán Nôm</a>
+</nav><details class="mt-directory"><summary><span>Danh mục tri thức</span><b id="mtDirectoryCount">27 lĩnh vực</b></summary><div id="mtDirectoryTree"><p class="mt-directory-loading">Đang nạp 27 lĩnh vực…</p></div></details><div class="mt-sidebar-bottom"><button type="button" id="installAppBtn" class="mt-install-app">＋ Cài ứng dụng Minh Triết</button><a href="/livestream/" class="mt-sidebar-live">Studio Livestream</a><a href="#san-pham">Xem sản phẩm &amp; gói lễ</a><a href="./tro-ly.html">Trợ lý tiếp đón ↗</a><a href="/dat-dich-vu/" target="_blank" rel="noopener noreferrer">Phiếu tiếp nhận</a></div></aside><header class="topbar"><button id="menuBtn" class="icon-btn" aria-label="Mở danh mục" aria-expanded="false">☰</button><div class="topbar-context"><span class="eyebrow">MINH TRIẾT PHƯƠNG ĐÔNG</span><strong>Thư viện · Biên khảo · Ứng dụng</strong></div><form class="mt-translate-bar" id="quickTranslate" role="search"><input id="translateText" type="search" maxlength="300" placeholder="Tra từ hoặc nhập câu cần dịch…" aria-label="Nhập từ hoặc câu cần dịch"><select id="translateTarget" aria-label="Ngôn ngữ đích"><option value="en">English</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="vi">Tiếng Việt</option></select><button type="submit">Dịch nhanh</button></form><a class="top-zalo" href="/dat-dich-vu/" target="_blank" rel="noopener noreferrer">Phiếu tiếp nhận</a></header>
+<main id="app">
+<section id="home" class="hero"><div class="eyebrow">TRI THỨC · NGHI LỄ · VĂN HÓA</div><div class="han-calligraphy" lang="zh-Hant">東方明哲</div><h1>Minh Triết<br><em>Phương Đông</em></h1><p>Không gian nghiên cứu văn hóa Á Đông, triết học, Phật học, Đạo học, Nho học, tâm lý, mệnh học, Hán Nôm, văn chương và nghi lễ.</p><div class="hero-actions"><a class="btn primary" href="#thu-vien-tri-thuc">Khám phá thư viện</a><a class="btn ghost" href="#dich-vu">Xem dịch vụ</a></div><div class="social-links" aria-label="Kênh mạng xã hội"><a href="https://beacons.ai/minhtrietphuongdong" target="_blank" rel="noopener noreferrer">◉ Trang liên kết thương hiệu</a><a href="https://www.youtube.com/@minhtrietphuongdongytb" target="_blank" rel="noopener noreferrer">▶ YouTube</a></div></section>
+<section class="section knowledge-space" id="modules-space">
+<div class="section-head"><div><div class="eyebrow">KHÔNG GIAN TRI THỨC · 27 LĨNH VỰC</div><h2>Khám phá các lĩnh vực</h2><p class="muted">Một bản đồ tri thức liên kết nhiều truyền thống và ngành nghiên cứu. Mỗi lĩnh vực có giới thiệu, chủ đề con, phương pháp tiếp cận và giới hạn riêng; trạng thái hiển thị trung thực theo tiến độ hiện tại.</p></div></div>
+<div class="module-controls"><input id="moduleSearch" type="search" placeholder="Tìm lĩnh vực, chủ đề hoặc mã lĩnh vực..." aria-label="Tìm lĩnh vực tri thức"><select id="moduleGroupFilter" aria-label="Lọc nhóm tri thức"><option value="all">Tất cả nhóm tri thức</option><option value="wisdom">Phật – Đạo – Nho & minh triết</option><option value="human">Con người, tâm lý & xã hội</option><option value="calendar">Lịch pháp, mệnh học & phong thủy</option><option value="number">Các hệ thống số học</option><option value="texts">Hán văn, Hán Nôm & thư tịch</option><option value="rituals">Nghi lễ & văn bản thực hành</option><option value="culture">Văn hóa, lịch sử & văn chương</option><option value="methods">Khoa học, phương pháp & đạo đức</option></select></div>
+<p id="moduleCount" class="muted" aria-live="polite">Đang nạp bản đồ tri thức...</p>
+<div id="modules" class="module-groups"></div>
+<div id="moduleSelection" class="module-selection" hidden><div><span id="moduleSelectedCount" class="eyebrow"></span><h3>Lĩnh vực cậu đã chọn</h3><p id="moduleSelectedNames" class="muted"></p><p class="tiny muted">Lựa chọn chỉ nằm trong phiên trình duyệt này. Chưa gửi thông tin đi đâu cho đến khi cậu bấm gửi yêu cầu.</p></div><div class="module-selection-actions"><button class="btn primary" type="button" data-send-module-selection>Gửi lựa chọn qua Zalo</button><button class="btn outline" type="button" data-clear-module-selection>Bỏ chọn tất cả</button></div></div>
 </section>
-<section class="screen" id="screen-menh" role="tabpanel" aria-labelledby="tab-menh" hidden>
-<div class="hero"><div class="eyebrow">KHÔNG GIAN TÌM HIỂU</div><h1>Mệnh Lý &amp; Dịch Lý</h1><p class="lead">Các hệ thống được trình bày tách biệt theo quy tắc và trường phái. Mệnh Lý gồm những hướng khảo cứu Tử Vi, Bát Tự, Can Chi và Phong thủy; Dịch Lý tập trung vào tư tưởng biến dịch, hoàn cảnh và lựa chọn.</p></div>
-<div class="grid"><article class="feature"><h3>Tra Can Chi</h3><p>Tìm hiểu lịch pháp, ngày giờ và quy ước tính. Kết quả phải nêu rõ múi giờ, ranh giới ngày và giới hạn phương pháp.</p></article><article class="feature"><h3>Tử Vi &amp; Bát Tự</h3><p>Khảo cứu từng hệ theo trường phái riêng; không trộn công thức và không khẳng định kết quả khi dữ liệu chưa đủ.</p></article><article class="feature"><h3>Kinh Dịch</h3><p>Chiêm nghiệm sự biến đổi và cách đặt câu hỏi trước lựa chọn; không thay người dùng quyết định.</p></article><article class="feature"><h3>Thấu hiểu bản thân</h3><p>Đối thoại theo từng bước, tôn trọng quyền bỏ qua và không chẩn đoán tâm lý.</p></article></div>
-<div class="actions"><a class="btn" href="/dat-dich-vu/">Gửi câu hỏi tìm hiểu</a><a class="btn alt" href="/bang-gia.html">Xem phạm vi dịch vụ</a></div>
+<section id="thu-vien-tri-thuc" class="section source-space">
+<div class="section-head"><div><div class="eyebrow">THƯ VIỆN NGUỒN · XUẤT XỨ</div><h2>Nguồn tư liệu và quyền sử dụng</h2><p class="muted">Mỗi lĩnh vực ở phía trên được liên kết với nguồn, ấn bản, trường phái và trạng thái quyền riêng. Nguồn công khai không mặc nhiên cho phép sao chép ảnh scan hoặc toàn văn.</p></div></div>
+<div class="source-panel"><div class="section-head compact"><div><div class="eyebrow">XUẤT XỨ VÀ QUYỀN SỬ DỤNG</div><h3>Nguồn công khai đã rà soát</h3></div></div><p class="muted">Ưu tiên metadata và liên kết tới đơn vị lưu trữ. Chỉ nhập hoặc phân phối tư liệu khi quyền sử dụng đã được kiểm tra ở cấp từng tài liệu.</p><div id="sourceList" class="source-list"><p class="muted">Đang nạp danh mục nguồn...</p></div></div>
 </section>
-<section class="screen" id="screen-so" role="tabpanel" aria-labelledby="tab-so" hidden>
-<div class="hero"><div class="eyebrow">VĂN BẢN NGHI LỄ · HÁN NÔM</div><h1>Xưởng Soạn Sớ</h1><p class="lead">Không gian hỗ trợ soạn thảo và trình bày văn bản nghi lễ theo thông tin do người dùng cung cấp. Bản thảo cần được người soạn rà soát trước khi in hoặc sử dụng.</p><div class="actions"><a class="btn" href="/xuong-so/">Mở Xưởng Soạn Sớ PDF</a><a class="btn alt" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer">Trao đổi qua Zalo</a></div></div>
-<div class="panel"><h3>Nguyên tắc sử dụng</h3><p class="muted">Tách riêng bản chữ Hán/Nôm, âm Hán-Việt, phiên âm và bản dịch; không tự nhận OCR là bản hiệu đính chuyên gia. Người dùng kiểm tra tên riêng, ngày tháng, địa danh và nội dung trước khi in.</p></div>
+<section id="cong-cu-can-chi" class="section">
+<div class="section-head"><div><div class="eyebrow">LỊCH PHÁP</div><h2>Tra Can Chi ngày và giờ</h2><p class="muted">Phép tính lịch có quy tắc và mốc đối chiếu. Đây chưa phải công cụ lập đủ lá số Bát Tự.</p></div></div>
+<form id="canChiForm" class="calendar-tool">
+<label>Ngày dương lịch<input id="canChiDate" type="date" min="1582-10-15" required></label>
+<label>Giờ địa phương<input id="canChiTime" type="time" required></label>
+<label>Quy ước đổi ngày<select id="canChiBoundary"><option value="civil_midnight">Đổi ngày lúc 00:00</option><option value="zi_hour_start">Giờ Tý 23:00 tính sang ngày kế tiếp</option></select></label>
+<button class="btn primary" type="submit">Tính Can Chi</button>
+</form>
+<div id="canChiResult" class="calendar-result" aria-live="polite"><p class="muted">Nhập ngày và giờ để xem kết quả. Dữ liệu được tính ngay trên thiết bị, không gửi lên máy chủ.</p></div>
+<p class="tiny muted">Giới hạn bản 0.1.0: chưa tự chuyển múi giờ, chưa đổi âm lịch, chưa tính năm theo Lập Xuân/Tết âm lịch, chưa tính tháng theo tiết khí. Quy ước giờ Tý có thể khác giữa các trường phái.</p>
 </section>
-<section class="screen" id="screen-intake" role="tabpanel" aria-labelledby="tab-intake" hidden>
-<div class="hero"><div class="eyebrow">MỖI MÀN HÌNH MỘT BƯỚC</div><h1>Phiếu Tiếp Nhận</h1><p class="lead">Trả lời từng câu hỏi để xác định lĩnh vực, nhu cầu và phạm vi phù hợp. Trường không bắt buộc có thể bỏ qua; thông tin chỉ được gửi khi bạn chủ động kiểm tra và mở Zalo.</p><div class="actions"><a class="btn" href="/dat-dich-vu/">Bắt đầu phiếu tiếp nhận</a></div></div>
-<div class="panel"><p class="muted">Không nhập thông tin nhạy cảm không cần thiết. Website không tự gửi ngày sinh, câu hỏi riêng tư hay dữ liệu quẻ lên máy chủ.</p></div>
+<section id="thau-hieu" class="section tinted">
+<div class="section-head"><div><div class="eyebrow">TÌM HIỂU BẢN THÂN</div><h2>Bắt đầu từ việc hiểu mình</h2><p class="muted">Một cuộc đối thoại từng câu hỏi để tìm hiểu tính cách, công việc, sự ổn định và gia đình. Bạn có thể bỏ qua câu hỏi; chưa có kết luận cuối cùng ở bước này. Đây không phải công cụ chẩn đoán tâm lý; các phương pháp huyền học được trình bày như hệ thống truyền thống/chiêm nghiệm, không phải kết luận khoa học.</p></div></div>
+<div class="interview-method-note" aria-label="Nguyên tắc tham chiếu cho cuộc đối thoại"><div class="interview-method-card"><b>Lắng nghe lấy con người làm trung tâm · Carl Rogers</b><p>Tôn trọng trải nghiệm, lắng nghe thấu cảm và phản hồi điều người đối thoại thực sự muốn nói; không vội phán xét hay áp đặt kết luận.</p></div><div class="interview-method-card"><b>Đối thoại tạo động lực · William R. Miller &amp; Stephen Rollnick</b><p>Dùng câu hỏi mở, ghi nhận nỗ lực, lắng nghe phản chiếu và tóm lược; người trả lời giữ quyền lựa chọn hướng đi của mình.</p></div><p class="interview-method-source">Đây là nguyên tắc giao tiếp tham khảo từ các công trình công bố, không phải mô phỏng hay đại diện cho các chuyên gia. Carl Rogers · NCBI · Miller &amp; Rollnick · NCBI · MINT</p></div>
+<div class="interview-start"><label class="consent-line"><input id="interviewConsent" type="checkbox"> Tôi đồng ý để ứng dụng xử lý câu trả lời trong phiên này nhằm tạo bản tóm tắt tìm hiểu ban đầu.</label><label class="consent-line"><input id="sensitiveOptIn" type="checkbox"> Tôi chủ động đồng ý trả lời câu hỏi nhạy cảm về hoàn cảnh gia đình hoặc điều đang khiến tôi bất an (không bắt buộc).</label><button id="startInterview" class="btn primary" type="button">Bắt đầu cuộc đối thoại</button><p class="tiny muted">Phiên này chỉ giữ câu trả lời tạm thời trên trang; chưa gửi dữ liệu lên máy chủ, chưa lưu tài khoản và chưa tự động luận giải.</p></div>
+<div id="interviewPanel" class="interview-panel" hidden><div id="interviewProgress" class="interview-progress" aria-live="polite"></div><div id="questionMount"></div><div class="interview-actions"><button id="skipQuestion" class="btn outline" type="button">Bỏ qua câu hỏi</button><button id="submitAnswer" class="btn primary" type="button">Tiếp tục</button></div><div id="interviewSummary" aria-live="polite"></div></div>
 </section>
-<section class="screen" id="screen-price" role="tabpanel" aria-labelledby="tab-price" hidden>
-<div class="hero"><div class="eyebrow">BẢNG GIÁ DỊCH VỤ</div><h1>Chọn mức độ phù hợp</h1><p class="lead">Gói Sơ Tâm 0đ luôn là điểm bắt đầu. Ưu đãi Phật Số Học 199.000đ chỉ dành cho ba đơn đầu tiên và cần xác nhận còn suất.</p></div>
-<div class="panel"><div class="price-grid">
-<div class="price-item"><strong>Sơ Tâm</strong><b>0đ</b><small>Trao đổi khởi điểm</small></div>
-<div class="price-item"><strong>Ưu đãi Phật Số Học</strong><b>199.000đ</b><small>03 đơn đầu tiên</small></div>
-<div class="price-item"><strong>Khai Tâm</strong><b>500.000đ</b><small>Tối thiểu 06 trang</small></div>
-<div class="price-item"><strong>Định Hướng</strong><b>1.000.000đ</b><small>Tối thiểu 11 trang</small></div>
-<div class="price-item"><strong>Thấu Suốt</strong><b>1.500.000đ</b><small>Tối thiểu 16 trang</small></div>
-<div class="price-item"><strong>Chuyển Hóa Toàn Diện</strong><b>2.000.000đ</b><small>Tối thiểu 22 trang</small></div>
-<div class="price-item"><strong>Minh Triết Hợp Nhất</strong><b>2.500.000đ</b><small>Tối thiểu 27 trang</small></div>
-<div class="price-item"><strong>Minh Triết Độc Bản</strong><b>3.000.000đ</b><small>Tối thiểu 32 trang</small></div>
-</div><p class="note">Phạm vi cụ thể, thời hạn và người thực hiện được xác nhận trước khi nhận đơn. Không thanh toán trước khi đã xác nhận điều kiện và nội dung.</p><div class="actions"><a class="btn" href="/bang-gia.html">Xem chi tiết 8 gói</a><a class="btn alt" href="/dat-dich-vu/">Tạo phiếu tiếp nhận</a></div></div>
+<section id="phat-so-hoc" class="section phat-so-hoc-section">
+<div class="section-head psh-intro">
+  <div>
+    <div class="eyebrow">BIÊN KHẢO ĐỘC LẬP · PHƯƠNG PHÁP DO DỰ ÁN XÂY DỰNG</div>
+    <h2>Phật Số Học &amp; Duyên Khởi Số Học</h2>
+    <p class="muted">Một hướng nghiên cứu liên ngành do Minh Triết Phương Đông khởi xướng và hệ thống hóa. Phật học là nền tảng tư tưởng để quán chiếu duyên khởi, nhân quả, vô thường, vô ngã và chuyển hóa; các hệ thống số là đối tượng khảo cứu, không phải công cụ định mệnh hóa con người.</p>
+  </div>
+</div>
+<section class="psh-birth-tool" id="psh-birth-tool" aria-labelledby="pshBirthTitle">
+  <div class="psh-birth-heading"><div class="eyebrow">BẢN ĐỌC KHỞI ĐIỂM</div><h3 id="pshBirthTitle">Khám phá cấu trúc ngày sinh</h3><p>Nhập ngày sinh để nhận bản đọc sơ khởi gồm phép tính minh bạch, bản đồ tần suất chữ số và câu hỏi tự quán. Bản này không khẳng định tính cách hay dự báo số phận.</p></div>
+  <form id="pshBirthForm" class="psh-birth-form"><label for="pshBirthDate">Ngày tháng năm sinh</label><div class="psh-birth-controls"><input id="pshBirthDate" name="birthDate" type="date" required max="2026-12-15"><button class="btn primary" type="submit">Lập bản đọc miễn phí</button></div><p class="tiny muted">Ngày sinh chỉ được xử lý ngay trên thiết bị trong phiên này; ứng dụng không gửi hoặc lưu ngày sinh lên máy chủ.</p></form>
+  <div id="pshBirthResult" class="psh-birth-result" aria-live="polite"></div>
+  <div class="psh-deep-offer"><div><span class="eyebrow">HỒ SƠ LUẬN GIẢI CHUYÊN SÂU</span><h4>Đối chiếu nhiều hệ thống, không luận một chiều</h4><p>Phạm vi nghiên cứu có thể kết hợp Phật Số Học, Duyên Khởi Số Học, Tử Vi, Bát Tự, lịch pháp và các trường phái Phong thủy phù hợp với câu hỏi thực tế.</p></div><a class="btn primary" href="/dat-dich-vu/" target="_blank" rel="noopener noreferrer">Phiếu tiếp nhận</a></div>
+ </section>
+<section id="psh-profile-atlas" class="section psh-profile-atlas" aria-labelledby="pshAtlasTitle">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">THƯ VIỆN HỒ SƠ MỞ · KHÔNG GIỚI HẠN SỐ LỚP</div>
+      <h2 id="pshAtlasTitle">Bản đồ hồ sơ Phật Số Học</h2>
+      <p class="muted">Hồ sơ được lắp ghép từ các mô-đun độc lập. Không có một số lớp cố định cho tất cả mọi người: mỗi người có thể chọn, bỏ qua và tiếp tục các nhánh phù hợp với câu hỏi, dữ liệu tự nguyện và hành trình của mình.</p>
+    </div>
+  </div>
+  <figure class="psh-atlas-cover">
+    <img src="./images/psh-profile-map.svg" alt="Sơ đồ hồ sơ con người gồm nền dữ liệu, mô-đun tri thức, bản đồ con người và diễn tiến theo phiên" width="960" height="520" loading="eager" decoding="async">
+    <figcaption>Hồ sơ mô-đun mở: dữ liệu nền · tri thức · con người · diễn tiến.</figcaption>
+  </figure>
+  <div class="psh-atlas-toolbar">
+    <div><strong id="pshModuleCount">Đang nạp thư viện mô-đun…</strong><p class="tiny muted">Mỗi mô-đun có phạm vi, dữ liệu cần có và đầu ra riêng.</p></div>
+    <label class="psh-atlas-search-label" for="pshModuleSearch">Tìm mô-đun</label>
+    <input id="pshModuleSearch" type="search" placeholder="Tìm Tử Vi, Bát Tự, gia đình, mục tiêu…" autocomplete="off">
+  </div>
+  <div id="pshModuleLibrary" class="psh-module-library" aria-live="polite">
+    <p class="muted">Đang tải các nhóm hồ sơ…</p>
+  </div>
+  <div class="psh-selection-bar" id="pshSelectionBar" hidden>
+    <div><strong id="pshSelectionCount">0 mô-đun đã chọn</strong><p id="pshSelectionNames" class="tiny muted">Chưa chọn mô-đun nào.</p></div>
+    <button type="button" class="btn outline" id="pshClearSelection">Bỏ chọn</button>
+  </div>
+  <p class="tiny muted psh-atlas-note">Các mô-đun là thư viện nội dung và quy trình. Kết quả tính chỉ được bật khi có quy tắc và bộ kiểm thử tương ứng; phần chưa đủ dữ liệu sẽ được ghi rõ, không tự bịa.</p>
 </section>
+<div class="psh-layout">
+  <aside class="psh-toolbar" aria-label="Mục lục Phật Số Học">
+    <div class="psh-toolbar-title"><span class="eyebrow">MỤC LỤC</span><b>PHẬT SỐ HỌC</b><small>佛數學 · 緣起數學</small></div>
+    <details class="psh-toc-details">
+      <summary>Mở mục lục 9 chương</summary>
+          <nav class="psh-toolbar-links">
+            <a href="#psh-01"><span>01</span>Tuyên ngôn và định vị</a>
+            <a href="#psh-02"><span>02</span>Nguồn gốc phương pháp</a>
+            <a href="#psh-03"><span>03</span>Cấu trúc số trong Phật học</a>
+            <a href="#psh-04"><span>04</span>Các lĩnh vực tri thức nền tảng</a>
+            <a href="#psh-05"><span>05</span>Quy trình nghiên cứu và luận giải</a>
+            <a href="#psh-06"><span>06</span>Ví dụ tự quán và chiêm nghiệm</a>
+            <a href="#psh-07"><span>07</span>Công thức và kiểm chứng</a>
+            <a href="#psh-08"><span>08</span>Khoa học, tâm linh và đạo đức</a>
+            <a href="#psh-09"><span>09</span>Lộ trình nghiên cứu</a>
+          </nav>
+    </details>
+  </aside>
+  <div class="psh-content">
+    <article class="psh-chapter" id="psh-01">
+      <div class="psh-chapter-kicker">CHƯƠNG 01 · NỀN TẢNG</div>
+      <h3>Tuyên ngôn và định vị Phật Số Học</h3>
+      <p>Phật Số Học là khung nghiên cứu và chiêm nghiệm liên ngành, tổng hợp và đối chiếu các hệ thống tri thức truyền thống với triết học, tâm lý học, nhân học và khoa học hành vi. Mục đích là hỗ trợ con người tự hiểu mình, nhận diện điều kiện sống, mối quan hệ, môi trường và lựa chọn hành động.</p>
+      <div class="psh-principle"><b>Nguyên lý nền tảng</b><p>Không một con số, ngày sinh, lá số hay dấu vân tay nào có thể đại diện toàn bộ một con người. Con người hình thành trong tương tác giữa thân thể, tâm thức, gia đình, văn hóa, môi trường, điều kiện sống và hành động.</p></div>
+    </article>
+    <article class="psh-chapter" id="psh-02">
+      <div class="psh-chapter-kicker">CHƯƠNG 02 · NGUỒN GỐC VÀ PHẠM VI</div>
+      <h3>Nguồn gốc và quyền tác giả của phương pháp</h3>
+      <p>Phật Số Học và Duyên Khởi Số Học là các hướng nghiên cứu do Minh Triết Phương Đông xây dựng. Bài viết phải phân biệt rõ tư liệu Phật học được dẫn từ kinh luận, các phương pháp số học kế thừa từ những truyền thống khác và phần quy tắc mới do dự án đề xuất.</p>
+      <p>Quyền tác giả đối với phần biên soạn, công thức, bản dịch và chú giải được ghi nhận riêng; không đồng nhất với quyền đối với kinh điển, tư liệu cổ hoặc tác phẩm của bên thứ ba. Mọi công thức mới phải có định nghĩa, phiên bản, ví dụ tính lại được và bộ kiểm thử.</p>
+    </article>
+    <article class="psh-chapter" id="psh-03">
+      <div class="psh-chapter-kicker">CHƯƠNG 03 · PHẬT HỌC VÀ CẤU TRÚC SỐ</div>
+      <h3>Những cấu trúc số trong Phật học</h3>
+      <p>Khảo cứu cách các cấu trúc số xuất hiện trong văn bản và truyền thống Phật học; đặt chúng trong chức năng giáo lý, phương pháp tu tập và bối cảnh văn bản. Không suy diễn rằng sự hiện diện của con số tự nó chứng minh một hệ thống bói đoán.</p>
+      <div class="psh-mini-grid">
+        <div><b>Tứ diệu đế</b><span>Khảo cứu cấu trúc trình bày và ý nghĩa giáo lý.</span></div>
+        <div><b>Bát chánh đạo</b><span>Đối chiếu các chi phần và mối liên hệ thực hành.</span></div>
+        <div><b>Ngũ uẩn</b><span>Phân tích mô hình nhận diện kinh nghiệm và con người.</span></div>
+        <div><b>Thập nhị nhân duyên</b><span>Khảo sát chuỗi điều kiện và cách diễn giải trong các truyền thống.</span></div>
+      </div>
+    </article>
+    <article class="psh-chapter" id="psh-04">
+      <div class="psh-chapter-kicker">CHƯƠNG 04 · BẢN ĐỒ LIÊN NGÀNH</div>
+      <h3>Các lĩnh vực tri thức nền tảng</h3>
+      <p>Mười hai lĩnh vực dưới đây là nền tảng khởi điểm, không phải giới hạn của Phật Số Học. Thư viện mô-đun phía trên mở rộng thành nhiều nhánh chuyên khảo độc lập và sẽ tiếp tục được bổ sung theo nhu cầu thực tế của từng hồ sơ.</p>
+      <div class="psh-domain-grid">
+        <div><b>01 · Thần số học</b><span>Các hệ quy đổi, trường phái, lịch sử và giới hạn diễn giải.</span></div>
+        <div><b>02 · Sinh trắc vân tay</b><span>Khảo cứu dữ liệu sinh trắc; không suy đoán trí tuệ hay nghề nghiệp.</span></div>
+        <div><b>03 · Tử Vi</b><span>Hệ thống lá số, quy tắc an sao và dị biệt trường phái.</span></div>
+        <div><b>04 · Phong thủy</b><span>Không gian, môi trường, lịch sử và các hệ phái.</span></div>
+        <div><b>05 · Bát Tự – Tứ Trụ</b><span>Lịch pháp, tiết khí, quy tắc lập trụ và đối chiếu.</span></div>
+        <div><b>06 · Phật học</b><span>Duyên khởi, nhân quả, vô thường, vô ngã và tỉnh thức.</span></div>
+        <div><b>07 · Nho học</b><span>Tu thân, luân lý, quan hệ và trật tự xã hội.</span></div>
+        <div><b>08 · Lão học và Đạo gia</b><span>Đạo, tự nhiên, âm dương và tư tưởng dưỡng sinh.</span></div>
+        <div><b>09 · Triết học Đông – Tây</b><span>Đối chiếu khái niệm, lập luận và phương pháp nhận thức.</span></div>
+        <div><b>10 · Huyền học và biểu tượng học</b><span>Biểu tượng, nghi thức, diễn giải và lịch sử truyền thống.</span></div>
+        <div><b>11 · Tâm lý học</b><span>Khái niệm, lý thuyết và công cụ có căn cứ; không tự chẩn đoán.</span></div>
+        <div><b>12 · Nhân học và văn hóa học</b><span>Con người trong gia đình, cộng đồng, lịch sử và văn hóa.</span></div>
+      </div>
+    </article>
+    <article class="psh-chapter" id="psh-05">
+      <div class="psh-chapter-kicker">CHƯƠNG 05 · PHƯƠNG PHÁP</div>
+      <h3>Quy trình nghiên cứu và luận giải</h3>
+      <div class="psh-steps">
+        <div><b>01</b><strong>Xác định câu hỏi</strong><p>Làm rõ mục tiêu, phạm vi và điều người tìm hiểu muốn khám phá.</p></div>
+        <div><b>02</b><strong>Thu thập dữ liệu tối thiểu</strong><p>Chỉ thu thập thông tin cần thiết, nói rõ mục đích và quyền riêng tư.</p></div>
+        <div><b>03</b><strong>Tính toán minh bạch</strong><p>Công khai quy tắc, biến số, nguồn lịch pháp và phiên bản.</p></div>
+        <div><b>04</b><strong>Đối chiếu đa hệ</strong><p>Phân biệt kết quả tính toán với diễn giải của từng trường phái.</p></div>
+        <div><b>05</b><strong>Phản biện và kiểm chứng</strong><p>Ghi nhận điểm chưa thống nhất, phản ví dụ và giới hạn chứng cứ.</p></div>
+        <div><b>06</b><strong>Đề xuất tự phản tỉnh</strong><p>Đưa ra câu hỏi và hướng suy ngẫm, không áp đặt quyết định.</p></div>
+      </div>
+    </article>
+    <article class="psh-chapter" id="psh-06">
+      <div class="psh-chapter-kicker">CHƯƠNG 06 · MINH HỌA PHƯƠNG PHÁP</div>
+      <h3>Ví dụ tự quán từ Tứ diệu đế, Bát chánh đạo và Ngũ uẩn</h3>
+      <p>Ví dụ minh họa cần trình bày cách đặt câu hỏi, cách nhận diện dữ kiện và cách tự quan sát; không được biến một khái niệm Phật học thành kết luận về tính cách hoặc số phận của người đọc.</p>
+      <div class="psh-principle"><b>Nguyên tắc trình bày ví dụ</b><p>Tách rõ dữ kiện giả định, câu hỏi chiêm nghiệm, cách diễn giải và phần người đọc tự đánh giá. Mọi ví dụ mô phỏng phải ghi rõ là tình huống giả định.</p></div>
+    </article>
+    <article class="psh-chapter" id="psh-07">
+      <div class="psh-chapter-kicker">CHƯƠNG 07 · ĐẶC TẢ KỸ THUẬT</div>
+      <h3>Đặc tả công thức, phép tính và kiểm chứng</h3>
+      <p>Mỗi phép tính chỉ được đưa vào công cụ khi có đặc tả độc lập: định nghĩa biến số, quy tắc quy đổi, công thức, ví dụ có thể tính lại, nguồn tham chiếu, phiên bản và bộ ca kiểm thử.</p>
+      <div class="psh-checklist"><span>Đầu vào và quy tắc chuẩn hóa</span><span>Công thức và thứ tự tính</span><span>Ví dụ tính tay có thể tái lập</span><span>Ca kiểm thử biên và ca đối chiếu</span><span>Phiên bản, nguồn và lịch sử thay đổi</span><span>Trạng thái: đề xuất / thử nghiệm / đã kiểm chứng</span></div>
+    </article>
+    <article class="psh-chapter" id="psh-08">
+      <div class="psh-chapter-kicker">CHƯƠNG 08 · GIỚI HẠN VÀ ĐẠO ĐỨC</div>
+      <h3>Ranh giới khoa học, tâm linh và đạo đức</h3>
+      <p>Phân biệt dữ kiện có thể đo lường, giả thuyết nghiên cứu, tri thức truyền thống, niềm tin tâm linh và trải nghiệm cá nhân. Không tuyên bố phương pháp đã được khoa học chứng minh khi chưa có nghiên cứu phù hợp; không dùng kết quả để chẩn đoán, gây sợ hãi, ép buộc hoặc thay thế chuyên gia.</p>
+      <p>Người sử dụng có quyền biết dữ liệu nào được thu thập, được dùng vào mục đích gì, được lưu ở đâu và cách yêu cầu xóa dữ liệu cá nhân.</p>
+    </article>
+    <article class="psh-chapter" id="psh-09">
+      <div class="psh-chapter-kicker">CHƯƠNG 09 · PHÁT TRIỂN</div>
+      <h3>Lộ trình nghiên cứu, phản biện và phát triển</h3>
+      <p>Phát triển theo từng chuyên khảo và từng bộ công cụ có thể nghiệm thu. Ưu tiên hoàn thiện nền tảng văn bản, thuật ngữ, phương pháp, công thức và bộ kiểm thử trước khi mở rộng luận giải tự động hoặc dịch vụ cá nhân hóa.</p>
+      <div class="psh-status-row"><span><b>Đã có:</b> định vị phương pháp, bản đồ 12 lĩnh vực khởi điểm, thư viện mô-đun mở rộng và quy trình nghiên cứu khung.</span><span><b>Còn phải làm:</b> chuyên khảo từng lĩnh vực, đặc tả công thức, kiểm thử độc lập và thẩm định chuyên môn.</span></div>
+    </article>
+  </div>
+</div>
+<div class="notice psh-final-note">Nguyên tắc biên soạn: ghi rõ người khởi xướng và người biên soạn khi hồ sơ tác giả được xác nhận; không gán phát kiến cho kinh điển, không gọi phương pháp này là học thuyết Phật giáo chính thống, không tuyên bố đã được khoa học chứng minh.</div>
+<div class="psh-author-note"><strong>Tác giả: Viễn Phương</strong> · Hiệu: Hàn Viễn
+<p>Tôi có quá trình tu tập và đã trực tiếp trải nghiệm những hiện tượng thuộc đời sống tâm lý, tâm linh cùng những điều được cảm nhận là huyền diệu. Vì vậy, khi viết về các chủ đề này, tôi không chỉ tiếp cận từ sách vở mà còn từ sự chiêm nghiệm và trải nghiệm thực tế. Tôi luôn phân biệt trải nghiệm cá nhân với chứng cứ lịch sử, văn bản và kết quả khoa học; không lấy trải nghiệm riêng làm bằng chứng thay thế cho kiểm chứng.</p></div>
+</section>
+<section id="thuat-so" class="section tinted"><div class="section-head"><div><div class="eyebrow">MỆNH LÝ · LỊCH PHÁP · KHÔNG GIAN SỐNG</div><h2>Phong thủy · Tử Vi · Bát Tự và các phép khảo cứu</h2><p class="muted">Mỗi hệ thống được tách riêng trường phái, quy tắc tính, nguồn đối chiếu và lớp diễn giải. Danh mục không đồng nghĩa engine đã hoàn tất.</p></div></div><div class="content-grid"><article class="content-card"><span class="pill amber">ĐANG HOÀN THIỆN ĐẶC TẢ</span><h4>Phong thủy Bát Trạch</h4><p>Chốt quy ước hướng, cung mệnh, trường phái và nguồn trước khi tính; chưa dùng kết quả để quyết định thay người sử dụng.</p></article><article class="content-card"><span class="pill amber">CÔNG CỤ TÍNH ĐANG HOÀN THIỆN</span><h4>Huyền Không Phi Tinh</h4><p>Cần xác minh vận, hướng, thời điểm xây dựng, bảng phi tinh và các trường phái; chưa công bố kết quả tính như dữ kiện đã kiểm chứng.</p></article><article class="content-card"><span class="pill amber">CÔNG CỤ TÍNH ĐANG HOÀN THIỆN</span><h4>Tử Vi</h4><p>Phải xác định lịch pháp, múi giờ, giờ sinh, an cung, an sao và bộ lá số đối chiếu độc lập.</p></article><article class="content-card"><span class="pill amber">CÔNG CỤ TÍNH ĐANG HOÀN THIỆN</span><h4>Bát Tự</h4><p>Cần tính tiết khí, Can Chi, tàng can, thập thần và đại vận theo bộ quy tắc có phiên bản.</p></article><article class="content-card"><span class="pill amber">CẦN KIỂM KÊ DỊ BẢN</span><h4>Bói Kiều</h4><p>Giữ riêng từng ấn bản Truyện Kiều, kiểm quyền và số câu trước khi xây quy tắc chọn câu.</p></article><article class="content-card"><span class="pill amber">CẦN CHỐT TRƯỜNG PHÁI</span><h4>Bói bài Tây</h4><p>Cần chốt bộ 52 lá, quy tắc xào/rút, kiểu trải và trường phái luận giải; không tạo kết quả ngẫu nhiên giả làm engine đã nghiệm thu.</p></article></div></section><section id="khoa-cung" class="section tinted"><div class="section-head"><div><div class="eyebrow">THƯ VIỆN NGHI LỄ</div><h2>Khoa cúng</h2><p class="muted">Phân tầng phổ thông, chuyên sâu và đại đàn. Mỗi khoa nghi cần nguồn và truyền thống rõ ràng.</p></div></div><div class="tier-grid"><article class="tier"><span class="pill green">VĂN KHẤN</span><h3>Thư viện văn khấn Việt hóa</h3><p>Tra cứu theo dịp, mục đích, cách xưng hô và trường thông tin cần điền. Mỗi bài có nguồn, phiên bản và ghi chú hiệu đính.</p><a class="btn primary" href="../preview-site/">Đọc bản mẫu</a></article><article class="tier"><span class="pill green">PHỔ THÔNG</span><h3>Thư viện khoa nghi phổ thông</h3><p>Khám phá các nghi thức gia tiên, lễ tiết và khoa nghi đã được phân loại theo nguồn, vùng miền và tình trạng biên soạn.</p><button class="btn outline" type="button" data-select-module="HM-MT-001">Chọn lĩnh vực này</button></article><article class="tier"><span class="pill amber">CHUYÊN SÂU</span><h3>Khoa nghi chuyên sâu</h3><p>Trao đổi về truyền bản, trình tự, điều kiện thực hành, người hiệu đính và phạm vi tư liệu cần nghiên cứu.</p><button class="btn outline" type="button" data-select-module="HM-MT-001">Chọn lĩnh vực này</button></article><article class="tier"><span class="pill amber">ĐẠI ĐÀN</span><h3>Đàn và khoa nghi chuyên biệt</h3><p>Ví dụ: Dẫn đàn giải oan kết, Mông Sơn, Du già và các đàn khác sau khi xác minh nguồn và truyền thống.</p><button class="btn outline" type="button" data-select-module="HM-MT-001">Chọn lĩnh vực này</button></article></div>
+<div class="section-head compact"><h3>Danh mục khoa nghi mẫu</h3><span class="muted">Nội dung minh họa</span></div><div id="rituals" class="ritual-atlas" aria-live="polite"></div><div class="ritual-resource-links"><a class="btn primary" href="khoa-nghi-so-sach.html">Mở thư viện Khoa nghi &amp; Sớ sách · Xưởng soạn sớ ↗</a><a class="btn outline" href="cam-nang-gia-dinh.html">Đọc 3 cẩm nang gia đình tự chuẩn bị lễ ↗</a><a class="btn outline" href="../research/thien-mon.html#tini-nhat-dung">Khảo cứu Tì Ni Nhật Dụng ↗</a></div>
+<div class="ritual-research-entry">
+ <div class="section-head compact"><div><div class="eyebrow">HỒ SƠ NGHIÊN CỨU GIA LỄ VIỆT NAM</div><h3>Thọ Mai gia lễ 壽梅家禮</h3><p class="muted">Hồ sơ riêng cho từng bản in, từng truyền bản và từng trang; đối chiếu tang lễ, tang phục, quan hệ thân thuộc và nghi tiết theo đúng nguồn lưu trữ.</p></div></div>
+ <div class="ritual-research-grid"><div><b>R.1816 · Quan Văn Đường · 1897</b><p>Thư viện Quốc gia Việt Nam ghi nhận bản số hóa nlvnpf-1390 gồm 66 trang, kích thước 19 × 13 cm. Các bản in khác có ký hiệu, niên đại và số trang khác; không gộp thành một bản chung.</p></div><a class="btn primary" href="../preview-site/tho-mai-gia-le.html">Mở hồ sơ Thọ Mai Gia Lễ</a></div>
+ <div class="ritual-course-outline"><b>Khung giáo trình thực hành</b><span>Nền tảng gia lễ → đọc bản chứng và dị bản → chuẩn bị đàn tràng, lễ phẩm, phân vai → khai đàn và hành khoa theo bản được chọn → thực hành có giám sát → nghiệm thu chuyên môn.</span></div>
+</div>
+<div class="ritual-editorial-standard">
+ <div class="section-head compact"><div><div class="eyebrow">QUY ƯỚC BIÊN SOẠN VÀ THUẬT NGỮ</div><h3>Chuẩn hóa cách gọi từ ngôn ngữ phổ thông sang thuật ngữ nghi lễ</h3><p class="muted">Tên gọi chuẩn được chọn theo từng truyền thống và bản chứng; bảng dưới đây là quy ước biên tập, không phải phép thay thế thuật ngữ của mọi hệ phái.</p></div></div>
+ <div class="ritual-terms">
+  <div><b>Cách nói phổ thông</b><b>Thuật ngữ biên tập tham chiếu</b><b>Ghi chú sử dụng</b></div>
+  <div><span>Bày đàn / dựng bàn cúng</span><span>Thiết đàn / bố trí đàn tràng</span><span>Ghi rõ loại đàn, sơ đồ, phương vị và truyền thống.</span></div>
+  <div><span>Sắp đồ cúng</span><span>Trần thiết lễ phẩm / phẩm vật cúng dường</span><span>Không áp một danh mục lễ phẩm cho mọi khoa.</span></div>
+  <div><span>Mở lễ / bắt đầu buổi lễ</span><span>Khai đàn / khai khoa</span><span>Phân biệt nghi thức mở đàn với phần mở đầu một khoa.</span></div>
+  <div><span>Vào khoa / làm bài lễ</span><span>Hành khoa / hành trì khoa nghi</span><span>Dùng tên khoa cụ thể khi đã xác định bản nghi.</span></div>
+  <div><span>Mời các vị</span><span>Thỉnh Phật / thỉnh Thánh / thỉnh linh</span><span>Không dùng thay thế lẫn nhau; tùy đối tượng được thỉnh.</span></div>
+  <div><span>Đọc sớ / đọc văn</span><span>Tuyên sớ / tuyên văn / xướng tụng</span><span>Chọn đúng động tác và loại văn bản.</span></div>
+  <div><span>Cúng cơm / dâng thức ăn</span><span>Tiến thực / chúc thực / tiến cúng</span><span>Thuật ngữ phụ thuộc nghi thức và truyền bản.</span></div>
+  <div><span>Kết thúc lễ / dọn đàn</span><span>Viên mãn / tạ đàn / hoàn đàn / thu đàn</span><span>Không đồng nhất các bước kết lễ và tháo dỡ đàn tràng.</span></div>
+ </div>
+ <p class="tiny muted">Mỗi mục từ trong thư viện phải có: thuật ngữ gốc, cách gọi phổ thông, định nghĩa, trường phái/vùng miền, nguồn trích, dị bản, người hiệu đính và trạng thái xác minh.</p>
+</div><div class="family-guide">
+<div class="section-head compact"><div><div class="eyebrow">HƯỚNG DẪN DÀNH CHO GIA ĐÌNH</div><h3>Khi gia đình không có điều kiện mời người hành lễ</h3><p class="muted">Với những dịp lễ đơn giản, quen thuộc, gia đình có thể tự chuẩn bị trong khả năng. Không có một mâm lễ bắt buộc dùng chung cho mọi vùng miền, tôn giáo và truyền thống.</p></div></div>
+<div class="family-guide-grid">
+<article><b>1. Xác định đúng dịp lễ</b><p>Ghi rõ lễ gia tiên, ngày giỗ, rằm, nhập trạch hay dịp khác; làm theo phong tục gia đình và hướng dẫn của cơ sở tôn giáo mà gia đình tin cậy. Không ghép nghi thức của nhiều truyền thống khi chưa hiểu rõ.</p></article>
+<article><b>2. Chuẩn bị vừa sức</b><p>Giữ nơi thờ tự sạch sẽ, gọn gàng. Tùy phong tục, có thể dùng nước sạch, hoa tươi, trái cây theo mùa, hương/đèn và món chay đơn giản. Không cần mua mâm lớn, lễ phẩm đắt tiền hoặc vàng mã chỉ vì sợ thiếu lễ.</p></article>
+<article><b>3. Sắp lễ trang nghiêm</b><p>Dùng bàn/kệ sạch và vững; đặt lễ phẩm cân đối, chừa lối đi và khoảng cách an toàn với lửa. Sắp xếp theo bàn thờ và tập quán của gia đình; không áp sơ đồ của đàn lễ chuyên biệt vào bàn thờ gia tiên.</p></article>
+<article><b>4. Thực hiện giản dị</b><p>Gia đình có thể chỉnh trang, thắp hương nếu phong tục cho phép, chắp tay tưởng niệm/khấn nguyện bằng lời chân thành hoặc đọc văn bản đã kiểm chứng, dành phút tĩnh tâm rồi kết lễ theo nếp nhà.</p></article>
+<article><b>5. Giữ an toàn và sự tự nguyện</b><p>Không để hương nến cháy khi không có người trông; tránh vật liệu dễ bén lửa, giữ thông thoáng và để trẻ nhỏ tránh xa. Không vay mượn hoặc chi tiêu quá khả năng cho lễ nghi.</p></article>
+<article><b>Khi nào nên hỏi người có chuyên môn?</b><p>Nghi thức tang ma, cải táng, đàn tràng, khoa nghi Phật giáo/Đạo giáo chuyên biệt hoặc nghi lễ có quy tắc truyền thừa riêng nên hỏi chùa, cơ sở tôn giáo hay người hành lễ có chuyên môn; không tự làm theo một danh sách trên mạng.</p></article>
+</div><p class="tiny muted">Đây là khung hướng dẫn phổ thông để gia đình tham khảo, không thay thế bản nghi của từng truyền thống. Tên gọi, lễ phẩm và trình tự cụ thể phải được biên tập riêng theo nguồn xác thực.</p>
+</div></section>
+<section id="han-van-han-nom" class="section tinted">
+<div class="section-head"><div><div class="eyebrow">THƯ VIỆN HÁN VĂN · HÁN NÔM · KHẢO CỨU</div><h2>Đọc nguyên văn – hiểu âm – dịch nghĩa – khảo cứu từng quyển</h2><p class="muted">Mỗi văn bản được trình bày theo từng bản chứng và từng trang. Nguyên văn luôn được giữ riêng; các lớp phiên âm, dịch thuật và chú giải không ghi đè bản gốc.</p></div></div>
+<div class="han-reading-grid">
+<article class="feature-card"><span class="feature-icon">漢</span><h3>01 · Nguyên văn chữ Hán</h3><p>Ảnh/scan theo trang, ký hiệu thư viện, ấn bản, niên đại, số tờ và dòng. Ghi rõ chữ dị thể, chỗ khuyết và mức độ đọc được.</p></article>
+<article class="feature-card"><span class="feature-icon">音</span><h3>02 · Âm Hán–Việt</h3><p>Đặt âm đọc cạnh chữ hoặc cụm từ; ghi dị đọc và nguồn từ điển khi có. Không dùng một cách đọc duy nhất để xóa khác biệt giữa các truyền thống.</p></article>
+<article class="feature-card"><span class="feature-icon">拼</span><h3>03 · Pinyin Quan thoại</h3><p>Ghi Pinyin có dấu thanh cho chữ Hán có âm đọc xác định. Chữ Nôm hoặc chữ chưa xác định âm được ghi “không áp dụng/chưa xác định”, không tự suy đoán.</p></article>
+<article class="feature-card"><span class="feature-icon">譯</span><h3>04 · Dịch nghĩa nhiều lớp</h3><p>Dịch sát cấu trúc, dịch nghĩa tiếng Việt tự nhiên, giải thích thuật ngữ và điển tích. Mỗi lớp có trạng thái biên tập riêng.</p></article>
+<article class="feature-card"><span class="feature-icon">EN</span><h3>05 · English · 日本語 · 简体中文 · 繁體中文</h3><p>Bản dịch tiếng Anh, tiếng Nhật, tiếng Trung giản thể và phồn thể được biên soạn theo thuật ngữ nhất quán, có người hiệu đính; không coi bản dịch máy là bản hoàn chỉnh.</p></article>
+<article class="feature-card"><span class="feature-icon">冊</span><h3>06 · Khảo cứu chuyên sâu từng quyển</h3><p>Xuất xứ, niên đại, tác giả/biên soạn, truyền bản, dị bản, cấu trúc khoa nghi, thuật ngữ, thư mục tham khảo và lịch sử hiệu đính.</p></article>
+</div>
+<div class="ritual-research-entry"><div class="section-head compact"><div><div class="eyebrow">QUY TRÌNH BIÊN TẬP</div><h3>Một quyển chỉ được mở bán sau khi qua kiểm chứng</h3></div></div>
+<div class="ritual-course-outline"><b>Ảnh/scan có quyền → chép nguyên văn → âm Hán–Việt → Pinyin (nếu phù hợp) → dịch sát → dịch nghĩa → chú giải → đối chiếu dị bản → hiệu đính độc lập → phát hành theo quyền.</b><span>Hiển thị tiến độ theo từng trang và từng mục; không đánh dấu hoàn thành khi mới có thư mục hoặc bản mẫu.</span></div>
+<div class="notice"><b>Quyền truy cập:</b> Public chỉ hiển thị giới thiệu, thư mục và trích đoạn được phép công bố. Toàn văn, bản dịch hoàn chỉnh, khảo cứu chuyên sâu và tài liệu học tập thuộc khu vực thành viên trả phí. Bản xem thử hiện chưa có xác thực thành viên hoặc khóa nội dung thực sự; chưa mở bán và chưa nhận thanh toán.</div>
+</div>
+<div class="section-head compact"><h3>Thư pháp và học cách viết chữ</h3><p class="muted">Tách nội dung đọc văn bản khỏi khóa học thư pháp; mỗi thể có bài mẫu, thứ tự nét, kết cấu chữ, bài tập và bản mẫu được cấp quyền.</p></div>
+<div class="han-reading-grid">
+<article class="feature-card"><h3>Chân / Khải 楷書</h3><p>Thứ tự nét, khung chữ, trọng tâm, tỷ lệ và bài tập từ cơ bản đến nâng cao.</p></article>
+<article class="feature-card"><h3>Lệ thư 隸書</h3><p>Nét ngang, độ nở, thế bút và kết cấu theo mẫu thư pháp đã xác định nguồn.</p></article>
+<article class="feature-card"><h3>Triện thư 篆書</h3><p>Kết cấu cổ thể, đường nét và đối chiếu dạng chữ; ghi rõ hệ chữ và thời kỳ.</p></article>
+<article class="feature-card"><h3>Thảo thư 草書</h3><p>Liên bút, giản hóa, biến thể và khả năng nhận dạng; học từ mẫu được cấp quyền.</p></article>
+</div>
+<p class="tiny muted">Định hướng nghiên cứu nét bút: khảo sát mẫu chữ Điền Anh Chương theo đúng tên chữ Hán/tác phẩm và nguồn ảnh do chủ dự án xác nhận; không gán tác phẩm hoặc mô phỏng bản quyền khi chưa xác định tác giả, mẫu tham chiếu và quyền sử dụng. Có thể xây dựng bài tập nguyên tắc theo Chân, Lệ, Triện, Thảo từ tư liệu được cấp phép.</p>
+</section><section id="so-sach" class="section"><div class="section-head"><div><div class="eyebrow">VĂN BẢN VÀ HÁN NÔM</div><h2>Sớ sách & phần mềm viết sớ</h2></div></div><div class="split"><article class="feature-card"><div class="feature-icon">文</div><h3>Thư viện sớ sách Hán Nôm</h3><p>Nguyên bản, phiên âm Hán Việt, dịch nghĩa, chú giải và nguồn tài liệu. Bản gốc được giữ riêng, không ghi đè.</p><a href="#thu-vien-tri-thuc" class="text-link">Khám phá thư viện →</a><p><a class="text-link" href="../research/vi-sao-co-so-sach.html">Biên khảo: Vì sao có sớ sách? →</a></p></article><article class="feature-card"><div class="feature-icon">✍</div><h3>Phần mềm viết sớ</h3><p>Chọn mẫu, nhập thông tin, xem trước, lưu mẫu và xuất bản in/PDF. Chỉ sử dụng văn bản Hán đã được kiểm chứng.</p><a class="btn outline" href="khoa-nghi-so-sach.html#so-workshop">Mở xưởng soạn sớ ↗</a></article></div></section>
+
+<section id="san-pham" class="section product-space">
+<div class="section-head"><div><div class="eyebrow">SẢN PHẨM CÓ THỂ PHÁT TRIỂN VÀ KINH DOANH</div><h2>Sản phẩm số và biên soạn</h2><p class="muted">Các sản phẩm số được giới thiệu theo phạm vi nội dung. Nghi lễ không niêm yết giá chung; gia đình chuẩn bị vừa sức, không cần sắm lễ lớn.</p></div></div>
+<div class="product-grid">
+<article class="product-card"><span class="pill green">SẢN PHẨM SỐ · ƯU TIÊN LÀM TRƯỚC</span><h3>Cẩm nang gia đình tự chuẩn bị lễ</h3><p>Hướng dẫn theo từng dịp: chọn nghi thức phù hợp, danh mục lễ phẩm vừa sức, sơ đồ bày lễ, trình tự cơ bản, bài đọc tham khảo và lưu ý an toàn.</p><strong>Chưa niêm yết</strong><small>Chỉ công bố giá sau khi nội dung, nguồn và quyền sử dụng được duyệt.</small></article>
+<article class="product-card"><span class="pill green">THƯ VIỆN SỐ</span><h3>Bộ văn khấn &amp; mẫu sớ theo dịp</h3><p>Bản đọc dễ dùng, mẫu điền thông tin, âm Hán–Việt khi có căn cứ, giải nghĩa thuật ngữ, nguồn và phiên bản văn bản.</p><strong>Chưa niêm yết</strong><small>Không bán bản chép chưa kiểm chứng hoặc văn bản không rõ quyền sử dụng; hiện chưa nhận thanh toán.</small></article>
+<article class="product-card"><span class="pill amber">DỊCH VỤ BIÊN SOẠN</span><h3>Soạn sớ theo thông tin gia đình</h3><p>Tiếp nhận thông tin tối thiểu cần thiết, chọn đúng mẫu theo dịp và truyền thống, gửi bản xem trước để gia đình kiểm tra tên/ngày/thông tin.</p><strong>Chưa niêm yết</strong><small>Giá được xác định sau khi xem truyền bản, quyền sử dụng, độ khó và khối lượng hiệu đính.</small></article>
+<article class="product-card"><span class="pill amber">NGHIÊN CỨU CHUYÊN SÂU</span><h3>Phiên âm, dịch nghĩa &amp; hồ sơ Hán Nôm</h3><p>Đối chiếu bản chứng, chép nguyên văn, âm Hán–Việt, dịch sát, dịch nghĩa, chú giải và ghi rõ chỗ chưa xác định.</p><strong>Báo giá theo trang và độ khó</strong><small>Không cam kết thời hạn hoặc độ chính xác tuyệt đối khi chưa xem bản scan.</small></article>
+</div>
+<div class="notice product-notice"><b>Về nghi lễ:</b> Minh Triết không công bố bảng giá đi lễ, không tự nhận đặt đàn tràng và chưa xác nhận đội ngũ hành lễ. Gia đình có thể tự chuẩn bị lễ phẩm đơn giản theo phong tục và điều kiện của mình. Nếu cần nghi thức chuyên biệt, hãy trao đổi trực tiếp với cơ sở tôn giáo/người hành lễ phù hợp; mọi khoản chi do gia đình thống nhất trước, không vay mượn hoặc sắm lễ vượt khả năng.</div>
+</section>
+<section id="dich-vu" class="section tinted"><div class="section-head"><div><div class="eyebrow">TƯ VẤN VÀ THỰC HÀNH</div><h2>Dịch vụ</h2><p class="muted">Chọn lĩnh vực cần trao đổi. Với dịch vụ nghi lễ, chỉ xác nhận lịch sau khi đã kiểm tra truyền thống, người hành lễ, địa điểm, lễ phẩm và dự toán được gia đình đồng ý.</p></div></div><div id="services" class="service-grid"></div><div class="contact-card"><div><div class="eyebrow">Phiếu tiếp nhận</div><h3>Trao đổi nhu cầu và dự toán</h3><p class="phone"></p><small>Vui lòng nhắn Zalo để trao đổi nhu cầu; chưa xác nhận đặt lịch hoặc nhận thanh toán tự động.</small></div><a class="btn primary" href="/dat-dich-vu/" target="_blank" rel="noopener">Phiếu tiếp nhận</a></div></section>
+<section id="bao-cao-cua-toi" class="section report-sessions">
+<div class="section-head"><div><div class="eyebrow">HỒ SƠ VÀ TIẾN ĐỘ</div><h2>Báo cáo của tôi</h2><p class="muted">Tạo hồ sơ yêu cầu, lưu mốc tiến độ và tiếp tục trên cùng thiết bị. Dữ liệu chỉ lưu trong trình duyệt này; chưa gửi lên máy chủ và chưa phải bản luận giải đã hoàn tất.</p></div></div>
+<div class="report-session-toolbar"><button class="btn outline" type="button" data-refresh-report-sessions>Làm mới danh sách</button><span class="tiny muted">Thanh toán: chưa cấu hình · không có giao dịch trực tuyến</span></div>
+<div id="reportSessions" class="report-session-list"><p class="muted">Chưa có hồ sơ được lưu trên thiết bị này.</p></div>
+</section>
+
+<section class="section faq"><h2>Minh bạch nội dung và quyền lợi</h2><details open><summary>Danh mục có đồng nghĩa toàn văn đã hoàn thành?</summary><p>Không. Mỗi lĩnh vực hiển thị trạng thái riêng. Có mục mới là khung nghiên cứu, có mục đang biên soạn, cần kiểm chứng hoặc chưa có công cụ hoạt động.</p></details><details><summary>Vì sao cần ghi nguồn và truyền bản?</summary><p>Văn bản cổ và nghi lễ có thể khác nhau theo ấn bản, vùng miền và truyền thống. Dự án giữ riêng bản gốc, bản chép, phiên âm, bản dịch và chú giải; không âm thầm xóa dị bản.</p></details><details><summary>Ứng dụng có tự gửi câu hỏi cho AI không?</summary><p>Không. Nút AI liên kết chỉ sao chép bộ chỉ dẫn và mở trang AI do người dùng chọn. Người dùng tự dán nội dung; không đưa hồ sơ cá nhân, thông tin bí mật hoặc tài liệu cần bảo mật lên dịch vụ bên ngoài.</p></details></section>
 </main>
-<a class="zalo-float" href="https://zalo.me/09885599920" target="_blank" rel="noopener noreferrer" aria-label="Liên hệ Zalo 0988 559 9920">Liên hệ Zalo</a>
-<footer>Minh Triết Phương Đông · Nội dung huyền học là truyền thống/chiêm nghiệm, không phải khoa học dự báo; không thay thế tư vấn y khoa, pháp lý hoặc tài chính.</footer>
-<script>
-const tabs=[...document.querySelectorAll('[role="tab"][data-tab]')];
-const panels=[...document.querySelectorAll('[role="tabpanel"]')];
-function activateTab(name,focus=false){const selected=tabs.find(tab=>tab.dataset.tab===name)||tabs[0];tabs.forEach(tab=>{const active=tab===selected;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1});panels.forEach(panel=>{panel.hidden=panel.id!==selected.getAttribute('aria-controls')});if(focus)selected.focus();if(history.replaceState)history.replaceState(null,'',name==='psh'?location.pathname:'#'+name)}
-tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>activateTab(tab.dataset.tab));tab.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();let next=index;if(event.key==='ArrowRight')next=(index+1)%tabs.length;if(event.key==='ArrowLeft')next=(index-1+tabs.length)%tabs.length;if(event.key==='Home')next=0;if(event.key==='End')next=tabs.length-1;activateTab(tabs[next].dataset.tab,true)})});
-const hash=location.hash.slice(1);if(tabs.some(tab=>tab.dataset.tab===hash))activateTab(hash);
-document.getElementById('birth-form').addEventListener('submit',event=>{event.preventDefault();const value=document.getElementById('birth-date').value;const result=document.getElementById('birth-result');if(!value)return;const digits=value.replace(/\D/g,'').split('').map(Number);const sum=digits.reduce((a,b)=>a+b,0);let reduced=sum;while(reduced>9)reduced=String(reduced).split('').reduce((a,b)=>a+Number(b),0);const counts=Array.from({length:9},(_,i)=>digits.filter(n=>n===i+1).length);result.innerHTML='<strong>Phép tính ngày sinh cơ bản</strong><p>Chuỗi chữ số: '+digits.join(' + ')+' = '+sum+' → '+reduced+'.</p><p>Bản đồ tần suất chữ số (không tính số 0):</p><div class="number-row">'+counts.map((count,i)=>'<span class="number-chip">'+(i+1)+'<small>'+count+' lần</small></span>').join('')+'</div><p class="note">Đây chỉ là phép tính số học theo chữ số ngày sinh, chưa phải bản luận giải cá nhân hoàn chỉnh. Hãy đọc phần phương pháp và giới hạn trong bản mẫu.</p>'});
-if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-</script>
+<footer><div class="brand"><span class="brand-mark">明</span><span><b>MINH TRIẾT</b><small>PHƯƠNG ĐÔNG</small></span></div><p>Tri thức có nguồn · Nghi lễ có truyền thống · Dịch vụ minh bạch</p><div class="social-links" aria-label="Kênh truyền thông"><a href="https://beacons.ai/minhtrietphuongdong" target="_blank" rel="noopener noreferrer">◉ Trang liên kết thương hiệu</a><a href="https://www.youtube.com/@minhtrietphuongdongytb" target="_blank" rel="noopener noreferrer">▶ YouTube</a></div><small>© <span id="year"></span> Minh Triết Phương Đông</small><small class="image-credit">Ảnh nền CC0 · Wikimedia Commons · Phông Hán–Nôm Hanazono: <a href="../preview-site/fonts/LICENSE-Hanazono.txt" target="_blank" rel="noopener noreferrer">giấy phép sử dụng</a></small></footer>
+<div id="modal" class="modal" hidden><div class="modal-panel"><button id="closeModal" class="close" aria-label="Đóng">×</button><span class="pill amber">TRẠNG THÁI TƯ LIỆU</span><h2 id="modalTitle">Thông tin lĩnh vực</h2><p id="modalText">Tư liệu đang được biên soạn hoặc cần xác minh nguồn. Hãy xem ghi chú phạm vi trước khi sử dụng.</p><div id="reportBuilder" hidden></div><div class="modal-actions"><a href="#thu-vien-tri-thuc" class="btn primary" id="modalPay">Xem nguồn tư liệu</a><button id="modalClose2" class="btn outline">Đóng</button></div></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../src/calendar/sexagenary-day-hour.js" defer></script><script src="../src/human-understanding/adaptive-interview.js" defer></script><script src="../src/human-understanding/preliminary-report.js" defer></script><script src="app.js" defer></script><script src="../src/phat-so-hoc/birth-reading.js" defer></script>
 </body></html>

@@ -1,0 +1,107 @@
+{
+  "schema_version": "0.1.0",
+  "record_id": "MT-TEXT-THIEN-TU-VAN-001",
+  "title": "千字文 — bốn chữ mở đầu 天地玄黃",
+  "record_status": "editorial_sample_for_pipeline_not_scholarly_edition",
+  "script": "han",
+  "language": "lzh",
+  "tradition": "Văn học giáo huấn Hán văn; không gán tông phái tôn giáo",
+  "source_text": {
+    "text": "天地玄黃",
+    "punctuation": "天地玄黃。",
+    "locator": "Mở đầu văn bản; bốn chữ đầu"
+  },
+  "transcription": {
+    "diplomatic": "天地玄黃",
+    "normalized": "天地玄黃",
+    "normalization_notes": [
+      "Bản mẫu giữ nguyên bốn chữ; dấu câu ở trường hiển thị là biên tập, không phải khẳng định dấu câu của mọi truyền bản."
+    ]
+  },
+  "readings": {
+    "han_viet": [
+      {
+        "unit": "天",
+        "reading": "thiên"
+      },
+      {
+        "unit": "地",
+        "reading": "địa"
+      },
+      {
+        "unit": "玄",
+        "reading": "huyền"
+      },
+      {
+        "unit": "黃",
+        "reading": "hoàng"
+      }
+    ],
+    "mandarin_pinyin": [
+      {
+        "unit": "天",
+        "reading": "tiān"
+      },
+      {
+        "unit": "地",
+        "reading": "dì"
+      },
+      {
+        "unit": "玄",
+        "reading": "xuán"
+      },
+      {
+        "unit": "黃",
+        "reading": "huáng"
+      }
+    ],
+    "nom_readings": "not_applicable"
+  },
+  "segmentation": [
+    {
+      "span": "天地",
+      "literal_gloss": "trời và đất",
+      "context_note": "Cặp từ chỉ trời đất/vũ trụ."
+    },
+    {
+      "span": "玄黃",
+      "literal_gloss": "huyền và vàng",
+      "context_note": "Hai sắc/thuộc tính được nêu trong câu mở đầu; không giản lược thành một nghĩa triết học duy nhất."
+    }
+  ],
+  "translation": {
+    "literal": "Trời – đất – huyền – vàng.",
+    "smooth": "Trời đất mang sắc huyền và vàng.",
+    "alternative": "Trời đất: huyền tối và sắc vàng.",
+    "translator_notes": [
+      "Bản dịch tự nhiên là phương án biên tập thử nghiệm, không phải bản dịch phê bình đã được chuyên gia duyệt.",
+      "Cần đọc tiếp các câu kế tiếp và đối chiếu chú giải/ấn bản trước khi chốt nghĩa văn cảnh."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "天地",
+      "han_viet": "thiên địa",
+      "definition": "Trời và đất; có thể chỉ toàn thể thế giới/vũ trụ theo ngữ cảnh.",
+      "confidence": "high_for_basic_gloss_contextual_interpretation_pending"
+    },
+    {
+      "term": "玄",
+      "han_viet": "huyền",
+      "definition": "Đen sẫm; cũng có thể mang nghĩa sâu xa/huyền vi trong ngữ cảnh khác.",
+      "confidence": "high_for_lexical_range_contextual_interpretation_pending"
+    },
+    {
+      "term": "黃",
+      "han_viet": "hoàng",
+      "definition": "Màu vàng.",
+      "confidence": "high_for_basic_gloss"
+    }
+  ],
+  "variants": [],
+  "confidence_notes": [
+    "Đây là mẫu kiểm tra đường đi dữ liệu, không chứng minh đã hoàn thành một ấn bản học thuật.",
+    "Không có ảnh scan bản chứng đính kèm; chưa kiểm tra dị bản vật lý.",
+    "Pinyin là âm Quan thoại; Hán-Việt là lớp đọc riêng."
+  ]
+}

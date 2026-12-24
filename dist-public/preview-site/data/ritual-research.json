@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1.0",
+  "status": "Public editorial framework",
+  "editorial_stages": [
+    "Xác định tên khoa nghi và dị danh",
+    "Xác định truyền thống Phật/Đạo/dân gian và vùng miền",
+    "Tìm bản chứng, ấn bản, ký hiệu lưu trữ và niên đại",
+    "Đối chiếu văn bản nguyên bản, không tự sửa chữ",
+    "Phiên âm Hán-Việt; Pinyin chỉ khi thực sự là Hán văn phù hợp",
+    "Dịch sát, dịch nghĩa và chú giải thuật ngữ",
+    "Phân tích trình tự nghi lễ, chức năng, người hành lễ và bối cảnh",
+    "Đối chiếu dị bản và mức độ chắc chắn",
+    "Thẩm định bởi người am hiểu truyền thống và Hán Nôm"
+  ],
+  "sample_case": {
+    "title": "Hồ sơ biên khảo khoa nghi — mẫu quy trình",
+    "tradition": "Chưa xác định; không gán tông phái khi chưa có bản chứng",
+    "region": null,
+    "period": null,
+    "ritual_function": "Chưa kết luận"
+  },
+  "quality_rules": [
+    "Không suy đoán nguồn gốc từ tên gọi hiện đại.",
+    "Không gán nghi thức vào Phật giáo hoặc Đạo giáo chỉ dựa trên một vài thuật ngữ.",
+    "Phân biệt văn bản nghi lễ, thực hành tại địa phương và diễn giải của người biên tập.",
+    "Không đăng toàn văn hoặc ảnh scan nếu chưa xác định quyền."
+  ]
+}

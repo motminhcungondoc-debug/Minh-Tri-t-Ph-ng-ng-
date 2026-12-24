@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0.0",
+  "status": "public_title_index_not_source_register",
+  "ritual_entries": [
+    {
+      "title": "Cúng Phật khoa",
+      "han_title": "供佛科",
+      "kind": "khoa",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Phát tấu khoa",
+      "han_title": "發奏科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ trong thủ bản Cúng Phật khoa"
+    },
+    {
+      "title": "Phát đại quan đan khoa",
+      "han_title": "發大關單科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ trong thủ bản Cúng Phật khoa"
+    },
+    {
+      "title": "Tiếp linh khoa",
+      "han_title": "接靈科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ"
+    },
+    {
+      "title": "Triệu linh khoa",
+      "han_title": "召靈科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ"
+    },
+    {
+      "title": "Tam phủ đối khám khoa",
+      "han_title": "三府對勘科",
+      "kind": "khoa",
+      "tradition": "Khoa lễ đàn Thượng trong khảo cứu Hán Nôm"
+    },
+    {
+      "title": "Khoa cúng Tổ",
+      "han_title": "",
+      "kind": "khoa",
+      "tradition": "Phật giáo tại một số chùa miền Bắc"
+    },
+    {
+      "title": "Mông Sơn, Du Già, Phát tấu, Phá ngục, Giải oan, Cắt kết, Thập cúng",
+      "han_title": "",
+      "kind": "nhóm khoa",
+      "tradition": "Thủy Lục chư khoa trong nghiên cứu Hán Nôm"
+    },
+    {
+      "title": "Tạp Tiếu chư khoa — Liễu Chàng",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Liễu Chàng"
+    },
+    {
+      "title": "Tạp Tiếu chư khoa — Yên Viên",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Yên Viên"
+    },
+    {
+      "title": "Tạp Tiếu chư khoa — Xuân Lôi",
+      "han_title": "雜醮諸科",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng miền Bắc; truyền bản Xuân Lôi"
+    },
+    {
+      "title": "Pháp Sự Khoa Nghi",
+      "han_title": "",
+      "kind": "bộ sách",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Nghi Di Kim quan",
+      "han_title": "",
+      "kind": "nghi lễ tang chế",
+      "tradition": "Phật giáo; Pháp Sự Khoa Nghi, Tập II"
+    },
+    {
+      "title": "Văn sớ cúng Phật lễ cải táng",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Phật giáo; Pháp Sự Khoa Nghi, Tập III"
+    },
+    {
+      "title": "Sớ Tiếp linh, Sớ Phật âm, Sớ Trạng mã, Sớ Biểu âm, Sớ Cấp vong",
+      "han_title": "",
+      "kind": "sớ/trạng",
+      "tradition": "Một khảo sát khóa lễ cầu siêu tại chùa Phúc Khánh, Hà Nội"
+    },
+    {
+      "title": "Thủy Lục chư khoa — mô tả 6 quyển/36 khoa",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo nghi lễ"
+    },
+    {
+      "title": "Khoa Cúng Phương Tiện — nhóm 52 cuốn",
+      "han_title": "",
+      "kind": "bộ sưu tập ứng dụng",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Uy nghi Thiền môn — đầu mối thầy Tiến ở Hà Đông",
+      "han_title": "",
+      "kind": "sách",
+      "tradition": "Phật giáo; chưa định danh ấn bản"
+    },
+    {
+      "title": "Sớ Di quan",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Tang lễ; chưa xác định truyền thống và bản chứng"
+    },
+    {
+      "title": "Tạp Tiếu công văn yếu tập",
+      "han_title": "雜醮攻文要集",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ hỗn hợp; cần phân loại theo từng văn bản"
+    },
+    {
+      "title": "Nghênh sư sớ 迎師疏; Thánh tăng sớ 聖僧疏",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Văn thư nghi lễ trong Tạp Tiếu công văn yếu tập"
+    },
+    {
+      "title": "Khải phù sứ tổng trạng 啟符使總狀; Sám tạ Thành Hoàng điệp 懺謝城隍牒; Hoàng tuyền cáo 黄泉告",
+      "han_title": "",
+      "kind": "trạng/điệp/cáo",
+      "tradition": "Văn thư nghi lễ trong Tạp Tiếu công văn yếu tập"
+    },
+    {
+      "title": "Cúng Phật khoa — bản số hóa tnvnpf-134",
+      "han_title": "供佛科",
+      "kind": "thủ bản khoa nghi",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Tạp Tiếu công văn yếu tập 雜醮公文要集",
+      "han_title": "雜醮公文要集",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ; văn thư nhiều thể loại"
+    },
+    {
+      "title": "Tấu Sớ Cúng Văn 奏疏供文",
+      "han_title": "奏疏供文",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nghi lễ hỗn hợp; có chữ Nôm"
+    },
+    {
+      "title": "Tam giáo sớ văn hợp lục 三教疏文合錄",
+      "han_title": "三教疏文合錄",
+      "kind": "bộ văn thư nghi lễ",
+      "tradition": "Nho giáo · Phật giáo · Đạo giáo"
+    },
+    {
+      "title": "Đặng Hoàng Trung văn sao 鄧黃中文抄",
+      "han_title": "鄧黃中文抄",
+      "kind": "tập văn thư nhiều thể",
+      "tradition": "Hán Nôm; văn thư và văn học nghi lễ"
+    },
+    {
+      "title": "Công văn tâm nang diệu ngữ 攻文心囊妙語",
+      "han_title": "攻文心囊妙語",
+      "kind": "tập sớ",
+      "tradition": "Nghi lễ Phật giáo và gia tiên"
+    },
+    {
+      "title": "Công văn tâm nang diệu ngữ q2 攻文心囊妙語",
+      "han_title": "攻文心囊妙語",
+      "kind": "tập sớ",
+      "tradition": "Văn thư nghi lễ"
+    },
+    {
+      "title": "Công văn sớ 攻文疏",
+      "han_title": "攻文疏",
+      "kind": "tập sớ và tấu",
+      "tradition": "Bạ tịch / nghi lễ dân gian theo metadata"
+    },
+    {
+      "title": "Công văn độ âm 攻文度音",
+      "han_title": "攻文度音",
+      "kind": "tập văn chầu và sớ",
+      "tradition": "Nghi lễ cầu siêu và gia tiên"
+    },
+    {
+      "title": "Các khoa cúng thông dụng 各科供通用",
+      "han_title": "各科供通用",
+      "kind": "bộ khoa",
+      "tradition": "Khoa cúng dân gian/Phật giáo theo bản chứng"
+    },
+    {
+      "title": "Cúng Thánh khoa 供聖科",
+      "han_title": "供聖科",
+      "kind": "khoa",
+      "tradition": "Tín ngưỡng Đức Thánh Trần"
+    },
+    {
+      "title": "Cúng Tôn sư khoa 供尊師科",
+      "han_title": "供尊師科",
+      "kind": "khoa",
+      "tradition": "Cúng tôn sư/gia tiên tại chùa"
+    },
+    {
+      "title": "Chúc thực khoa 祝食科",
+      "han_title": "祝食科",
+      "kind": "khoa",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Tống thần khoa 送神科",
+      "han_title": "送神科",
+      "kind": "khoa",
+      "tradition": "Phật giáo nghi lễ theo bản chứng"
+    },
+    {
+      "title": "Tào Động chính tông lịch đại Tổ sư khoa 漕洞正宗歷代祖師科",
+      "han_title": "漕洞正宗歷代祖師科",
+      "kind": "khoa cúng Tổ",
+      "tradition": "Thiền phái Tào Động"
+    },
+    {
+      "title": "Thủy Lục chư khoa — bản Thắng Nghiêm ba quyển",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Thủy Lục chư khoa — bản Hồng Phúc Tự R.584",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Thủy Lục chư khoa — bản Phổ Nhân ba quyển",
+      "han_title": "水陸諸科",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Thủy Lục chư khoa tập tứ 水陸諸科集四",
+      "han_title": "水陸諸科集四",
+      "kind": "bộ khoa",
+      "tradition": "Phật giáo"
+    },
+    {
+      "title": "Các loại sớ cần phải thu thập",
+      "han_title": "",
+      "kind": "danh sách đầu mối thứ cấp",
+      "tradition": "Chưa xác định"
+    },
+    {
+      "title": "Chẩn tế cô hồn sớ (sớ chúng sinh)",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Nghi lễ chẩn tế; chưa xác định truyền bản"
+    },
+    {
+      "title": "Sám hối trung thiên sớ",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Chưa xác định"
+    },
+    {
+      "title": "Di cung hoán số sớ",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Chưa xác định"
+    },
+    {
+      "title": "Sớ Sơn Trang",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Sơn Trang; cần xác định hệ thống thực hành"
+    },
+    {
+      "title": "Thổ công sớ",
+      "han_title": "",
+      "kind": "sớ",
+      "tradition": "Gia lễ/tín ngưỡng dân gian; chưa định danh"
+    },
+    {
+      "title": "Tam phủ trạng",
+      "han_title": "",
+      "kind": "trạng",
+      "tradition": "Văn thư nghi lễ; chưa xác định hệ phái"
+    },
+    {
+      "title": "Lễ kỳ thiên Đế Thích biểu",
+      "han_title": "",
+      "kind": "biểu",
+      "tradition": "Văn thư nghi lễ; chưa xác định"
+    },
+    {
+      "title": "Nhóm văn thư phát tấu",
+      "han_title": "",
+      "kind": "nhóm văn thư gồm sứ/quan/điệp/tráp/hịch",
+      "tradition": "Nghi lễ phát tấu; cần đối chiếu từng bản"
+    }
+  ],
+  "work_witnesses": []
+}
