@@ -363,17 +363,17 @@ const sanitizePublicHtml = async directory => {
     if (!entry.isFile() || !entry.name.toLowerCase().endsWith('.html')) continue;
     let html = await readFile(path, 'utf8');
     html = html
-      .replace(/<a\\b(?=[^>]*href=["']https?:\\/\\/zalo\\.me\\/[^"']+["'])[^>]*>[\\s\\S]*?<\\/a>/giu,
+      .replace(/<a\b(?=[^>]*href=["']https?:\/\/zalo\.me\/[^"']+["'])[^>]*>[\s\S]*?<\/a>/giu,
         '<a href="/dat-dich-vu/">Phiếu tiếp nhận</a>')
-      .replace(/window\\.open\\(\\s*["']https?:\\/\\/zalo\\.me\\/[^"']+["']\\s*,[^)]*\\)/giu,
+      .replace(/window\.open\(\s*["']https?:\/\/zalo\.me\/[^"']+["']\s*,[^)]*\)/giu,
         "window.location.assign('/dat-dich-vu/')")
-      .replace(/https?:\\/\\/zalo\\.me\\/[^"'\\s<>)]*/giu, '/dat-dich-vu/')
+      .replace(/https?:\/\/zalo\.me\/[^"'\s<>)]*/giu, '/dat-dich-vu/')
       .replace(/09885599920|0988559920/gu, '')
       .replace(/Sao chép gửi Zalo/giu, 'Sao chép nội dung')
       .replace(/Gửi qua Zalo/giu, 'Mở Phiếu tiếp nhận')
-      .replace(/Nhắn Zalo tư vấn|Zalo tư vấn|Liên hệ Zalo|Mở Zalo|Zalo 0988\\s*559\\s*920/giu, 'Phiếu tiếp nhận')
+      .replace(/Nhắn Zalo tư vấn|Zalo tư vấn|Liên hệ Zalo|Mở Zalo|Zalo 0988\s*559\s*920/giu, 'Phiếu tiếp nhận')
       .replace(/Đã mở Zalo/giu, 'Đã mở Phiếu tiếp nhận')
-      .replace(/<a\\b(?=[^>]*data-community-contact)[^>]*>[\\s\\S]*?<\\/a>/giu, '');
+      .replace(/<a\b(?=[^>]*data-community-contact)[^>]*>[\s\S]*?<\/a>/giu, '');
     await writeFile(path, html, 'utf8');
   }
 };
