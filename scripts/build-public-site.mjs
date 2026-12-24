@@ -297,20 +297,34 @@ await writeFile(resolve(out, 'sitemap.xml'),
   urls.map(path => '<url><loc>' + origin + path + '</loc></url>').join('') +
   '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
-  name: 'Minh Triết Phương Đông', short_name: 'Minh Triết',
-  start_url: '/', display: 'standalone',
-  background_color: '#f5f1e8', theme_color: '#203b30', lang: 'vi'
+  id: '/',
+  name: 'Minh Triết Phương Đông',
+  short_name: 'Minh Triết',
+  description: 'Không gian tri thức và ứng dụng Minh Triết Phương Đông.',
+  start_url: '/',
+  scope: '/',
+  display: 'standalone',
+  display_override: ['standalone', 'minimal-ui'],
+  orientation: 'any',
+  background_color: '#f6f5ef',
+  theme_color: '#18251f',
+  lang: 'vi',
+  icons: [
+    { src: '/preview-site/icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+    { src: '/preview-site/icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+  ]
 }, null, 2) + '\n', 'utf8');
 
 const cache = urls.concat([
   '/robots.txt', '/sitemap.xml', '/manifest.webmanifest',
+  '/preview-site/icons/icon-192.png', '/preview-site/icons/icon-512.png',
   '/data/catalog/knowledge-domains.json',
   '/data/catalog/phat-so-hoc-profile-modules-v2.json',
   '/data/questionnaires/intake-v1.json',
   '/data/catalog/source-register.json'
 ]);
 const sw = [
-  "const CACHE = 'minh-triet-approved-public-v3';",
+  "const CACHE = 'minh-triet-approved-public-v4';",
   'const CORE = ' + JSON.stringify(cache) + ';',
   "self.addEventListener('install', event => event.waitUntil((async () => {",
   '  const cache = await caches.open(CACHE);',
