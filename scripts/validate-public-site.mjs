@@ -166,7 +166,7 @@ const allowedPublicHosts = new Set([
   'beacons.ai', 'www.beacons.ai', 'youtube.com', 'www.youtube.com',
   'm.youtube.com', 'youtu.be', 'tiktok.com', 'www.tiktok.com',
   'facebook.com', 'www.facebook.com', 'm.facebook.com',
-  'zalo.me', 'www.zalo.me', 'minh-triet-phuong-dong-public.onrender.com'
+  'minh-triet-phuong-dong-public.onrender.com'
 ]);
 for (const path of linkCheckPaths) {
   const html = await readFile(resolve(root, path), 'utf8');
@@ -190,7 +190,7 @@ for (const file of publicHtml) {
   for (const term of forbiddenTerms) {
     assert.doesNotMatch(content, term, 'Internal draft metadata found in ' + file);
   }
-  assert.doesNotMatch(content, /09885599920/u, 'Incorrect legacy Zalo phone number found in ' + file);
+  assert.doesNotMatch(content, /09885599920|0988559920|zalo\\.me/iu, 'Unverified Zalo destination or phone number found in ' + file);
   const urls = content.match(/https?:\/\/[^\s"'<>]+/giu) || [];
   for (const url of urls) {
     assert.ok(allowedExternal.some(rule => rule.test(url)),
