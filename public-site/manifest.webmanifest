@@ -1,9 +1,9 @@
 {
-  "id": "/",
+  "id": "/minh-triet-phuong-dong/",
   "name": "Minh Triết Phương Đông",
   "short_name": "Minh Triết",
   "description": "Không gian tri thức và ứng dụng Minh Triết Phương Đông.",
-  "start_url": "/",
+  "start_url": "/minh-triet-phuong-dong/",
   "scope": "/",
   "display": "standalone",
   "display_override": [
