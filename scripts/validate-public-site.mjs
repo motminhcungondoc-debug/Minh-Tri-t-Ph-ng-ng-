@@ -254,7 +254,7 @@ assert.ok(rootServiceWorker.includes('/preview-site/icons/icon-512.png'));
 assert.match(rootServiceWorker, /minh-triet-approved-public-v4/u);
 
 const appHomePwa = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
-assert.match(appHomePwa, /rel="apple-touch-icon"[^>]+icon-192\\.png/u);
+assert.match(appHomePwa, /rel="apple-touch-icon"[^>]+icon-192\.png/u);
 const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
 assert.equal(appManifest.start_url, './');
 assert.equal(appManifest.scope, './');
