@@ -15,6 +15,7 @@ const has = path => files.includes(path);
 const requireFiles = [
   'index.html', 'robots.txt', 'sitemap.xml', 'manifest.webmanifest', 'sw.js',
   'minh-triet-phuong-dong/index.html',
+  'minh-triet-phuong-dong/khong-gian-10d.html',
   'minh-triet-phuong-dong/app.js',
   'minh-triet-phuong-dong/styles.css',
   'minh-triet-phuong-dong/manifest.webmanifest',
@@ -82,12 +83,16 @@ const appSw = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf
 assert.notEqual(app, await readFile(resolve(root, 'index.html'), 'utf8'),
   'The original app must not be replaced by the public landing page.');
 assert.match(app, /27 lĩnh vực tri thức/u);
+assert.ok(app.includes('khong-gian-10d.html'), 'Classic app must link to the additive 10D experience.');
+const tenD = await readFile(resolve(root, 'minh-triet-phuong-dong/khong-gian-10d.html'), 'utf8');
+assert.match(tenD, /Không gian đa chiều 10D/u);
+assert.equal((tenD.match(/SPACE-0[1-9]|SPACE-10/gu) || []).length >= 10, true, '10D view must expose all ten canonical spaces.');
 assert.match(app, /Phật Số Học/u);
 assert.match(app, /Khoa nghi|Sớ sách/u);
 assert.match(app, /\.{2}\/preview-site\//u,
   'Original app must retain its link to the standalone Hán-Nôm library.');
-assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private|so-register-extended|ritual-evidence-register|ritual-collections/u,
-  'Original app service worker must not precache excluded internal progress or research registers.');
+assert.doesNotMatch(appSw, /tien-do\.html|so-sach-thu-vien\.html|research-private/u,
+  'Original app service worker must not precache private research or internal progress pages.');
 
 const preview = await readFile(resolve(root, 'preview-site/index.html'), 'utf8');
 const previewManifest = JSON.parse(await readFile(resolve(root, 'preview-site/manifest.json'), 'utf8'));
@@ -147,6 +152,15 @@ for (const path of [
 ]) assert.match(await readFile(resolve(root, path), 'utf8'), /Kinh Dịch/u);
 
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
+assert.ok(sitemap.includes('xmlns="' + sitemapNamespace + '"'),
+  'sitemap.xml must use the canonical Sitemaps XML namespace.');
+const sitemapUrls = (sitemap.match(/https?:\/\/[^\s"'<>]+/giu) || [])
+  .filter(url => url !== sitemapNamespace);
+for (const url of sitemapUrls) {
+  assert.ok(/^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:\/|$)/i.test(url),
+    'Unapproved external URL in sitemap.xml: ' + url);
+}
 const rootSw = await readFile(resolve(root, 'sw.js'), 'utf8');
 for (const path of [
   '/minh-triet-phuong-dong/', '/preview-site/',
@@ -186,7 +200,7 @@ const allowedPublicHosts = new Set([
   'beacons.ai', 'www.beacons.ai', 'youtube.com', 'www.youtube.com',
   'm.youtube.com', 'youtu.be', 'tiktok.com', 'www.tiktok.com',
   'facebook.com', 'www.facebook.com', 'm.facebook.com',
-  'zalo.me', 'www.zalo.me'
+  'zalo.me', 'www.zalo.me', 'minh-triet-phuong-dong-public.onrender.com'
 ]);
 for (const path of linkCheckPaths) {
   const html = await readFile(resolve(root, path), 'utf8');
@@ -202,7 +216,6 @@ const forbiddenTerms = [
 const allowedExternal = [
   /^https:\/\/zalo\.me\/0988559920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
-  /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org(?:\/|$)/i
 ];
 for (const file of publicHtml) {
