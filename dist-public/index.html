@@ -706,5 +706,130 @@
     });
   })();
 </script>
- </body>
+<!-- NÚT TẢI ỨNG DỤNG VỀ ĐIỆN THOẠI (PWA INSTALL) -->
+<style>
+  #mt-install-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #2a1d13 0%, #140e0a 100%);
+    color: #d4af37;
+    border: 1.5px solid #d4af37;
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7), 0 0 10px rgba(212, 175, 55, 0.25);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  #mt-install-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+  }
+  #mt-ios-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(10, 7, 5, 0.85);
+    backdrop-filter: blur(4px);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .mt-modal-box {
+    background: #140e0a;
+    border: 1px solid #d4af37;
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 360px;
+    width: 100%;
+    color: #f3e5ab;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.9);
+  }
+  .mt-modal-box h3 {
+    color: #d4af37;
+    margin-top: 0;
+    font-size: 18px;
+  }
+  .mt-modal-box p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 12px 0;
+  }
+  .mt-close-btn {
+    margin-top: 16px;
+    background: #d4af37;
+    color: #140e0a;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+</style>
+
+<button id="mt-install-btn" aria-label="Cài đặt ứng dụng Minh Triết Phương Đông">
+  <span>📲</span>
+  <span>Cài App Về Máy</span>
+</button>
+
+<div id="mt-ios-modal">
+  <div class="mt-modal-box">
+    <h3>Cài đặt trên iPhone / iPad</h3>
+    <p>1. Chạm vào biểu tượng <strong>Chia sẻ</strong> (ô vuông có mũi tên hướng lên) ở thanh dưới cùng trình duyệt Safari.</p>
+    <p>2. Cuộn xuống và chọn <strong>"Thêm vào MH chính" (Add to Home Screen)</strong>.</p>
+    <button class="mt-close-btn" onclick="document.getElementById('mt-ios-modal').style.display='none'">Đã hiểu</button>
+  </div>
+</div>
+
+<script>
+  let deferredPrompt;
+  const installBtn = document.getElementById('mt-install-btn');
+  const iosModal = document.getElementById('mt-ios-modal');
+
+  // Ẩn nút nếu người dùng đã mở từ App đã cài đặt
+  if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true) {
+    installBtn.style.display = 'none';
+  }
+
+  // Bắt sự kiện cài đặt trên Android / Chrome / Edge
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+  });
+
+  installBtn.addEventListener('click', async () => {
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+    
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      if (outcome === 'accepted') {
+        installBtn.style.display = 'none';
+      }
+      deferredPrompt = null;
+    } else if (isIOS) {
+      iosModal.style.display = 'flex';
+    } else {
+      alert('Để cài đặt: Mở menu trình duyệt (dấu 3 chấm góc trên) và chọn "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính".');
+    }
+  });
+
+  // Đăng ký Service Worker nếu chưa đăng ký
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+</script>
+  </body>
 </html>
