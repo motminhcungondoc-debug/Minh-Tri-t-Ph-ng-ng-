@@ -50,6 +50,7 @@ const requireFiles = [
   'bien-khao/phong-thuy-dan-nhap.html',
   'bien-khao/than-so-hoc-pythagoras-dan-nhap.html',
   'bien-khao/sinh-trac-van-tay-dan-nhap.html',
+  'bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html',
   'hieu-dao-tang-le/index.html',
   'tools/minh-triet-all-in-one-offline.html',
   'data/zhouyi/NOTICE.md'
@@ -103,6 +104,7 @@ for (const path of [
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bien-khao/kinh-dich-ung-dung-dan-nhap.html',
+  '/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html',
   '/bien-khao/tu-vi-dau-so-dan-nhap.html',
   '/bien-khao/bat-tu-tu-tru-dan-nhap.html',
   '/bien-khao/phat-so-hoc-dan-nhap.html',
