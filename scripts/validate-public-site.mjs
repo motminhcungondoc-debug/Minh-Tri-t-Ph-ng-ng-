@@ -1,6 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, relative, extname } from 'node:path';
 import assert from 'node:assert/strict';
+import './validate-space-ownership.mjs';
 
 const root = resolve('dist-public');
 const walk = async dir => {
@@ -11,9 +12,17 @@ const walk = async dir => {
   return nested.flat();
 };
 const files = (await walk(root)).sort();
+
+const academyHtml = await readFile(resolve(root, 'hoc-vien/index.html'), 'utf8');
+assert.match(academyHtml, /Học viện Minh Triết/u, 'Tenth-space Academy route must be present.');
+assert.match(academyHtml, /Chưa công bố học phí/u, 'Unapproved course prices must not be public.');
+assert.ok(!academyHtml.includes('3.500.000') && !academyHtml.includes('https://') && !academyHtml.includes('http://'), 'Unapproved price or external source URL found in Academy public output.');
+assert.match(academyHtml, /Chưa mở đăng ký/u, 'Academy enrollment must remain closed until Founder approval.');
+
 const has = path => files.includes(path);
 const requireFiles = [
   'index.html', 'robots.txt', 'sitemap.xml', 'manifest.webmanifest', 'sw.js',
+  'hoc-vien/index.html',
   'minh-triet-phuong-dong/index.html',
   'minh-triet-phuong-dong/app.js',
   'minh-triet-phuong-dong/styles.css',
