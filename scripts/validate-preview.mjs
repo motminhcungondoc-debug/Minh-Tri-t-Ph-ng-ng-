@@ -64,7 +64,7 @@ for(const fontFile of ['HanaMinA-ProjectSubset.woff2','HanaMinB-ProjectSubset.wo
 assert.ok(sw.includes('./fonts/HanaMinA-ProjectSubset.woff2')&&sw.includes('./fonts/HanaMinB-ProjectSubset.woff2'),'Hán-Nôm fonts must be cached for offline use');
 assert.match(html,/id="classicalRecordForm"/);
 assert.match(html,/localStorage\.getItem\(digitizeStorageKey/);
-assert.match(html,/script==='nom'&&pinyin/);
+assert.match(html,/const reading=dictMode==='han'\\?/);\nassert.match(html,/\\(e\\.pinyin\\|\\|\\[\\]\\)/);\nassert.match(html,/\\(e\\.readings\\|\\|\\[\\]\\)/);
 assert.match(html,/digitizeExport/);
 assert.match(html,/digitizeImportFile/);
 assert.match(html,/data-dict="han"/);
