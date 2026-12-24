@@ -61,7 +61,8 @@ const pages = [
   ['public-site/bien-khao/kinh-dich-ung-dung-dan-nhap.html', 'bien-khao/kinh-dich-ung-dung-dan-nhap.html'],
   ['public-site/bien-khao/phong-thuy-dan-nhap.html', 'bien-khao/phong-thuy-dan-nhap.html'],
   ['public-site/bien-khao/than-so-hoc-pythagoras-dan-nhap.html', 'bien-khao/than-so-hoc-pythagoras-dan-nhap.html'],
-  ['public-site/bien-khao/sinh-trac-van-tay-dan-nhap.html', 'bien-khao/sinh-trac-van-tay-dan-nhap.html']
+  ['public-site/bien-khao/sinh-trac-van-tay-dan-nhap.html', 'bien-khao/sinh-trac-van-tay-dan-nhap.html'],
+  ['public-site/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html', 'bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html']
 ];
 
 for (const [source, target] of pages) await copyFile(source, target);
