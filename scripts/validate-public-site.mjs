@@ -241,7 +241,7 @@ assert.equal((rootHomePwa.match(/serviceWorker\.register\("\/sw\.js"\)/gu) || []
   'The public home must register the root service worker exactly once.');
 
 const rootManifest = JSON.parse(await readFile(resolve(root, 'manifest.webmanifest'), 'utf8'));
-assert.equal(rootManifest.start_url, '/');
+assert.equal(rootManifest.start_url, '/minh-triet-phuong-dong/');
 assert.equal(rootManifest.scope, '/');
 assert.equal(rootManifest.display, 'standalone');
 assert.ok(rootManifest.icons.some(icon => icon.sizes === '192x192' && icon.type === 'image/png'));
@@ -255,8 +255,8 @@ assert.match(rootServiceWorker, /minh-triet-approved-public-v4/u);
 const appHomePwa = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'), 'utf8');
 assert.match(appHomePwa, /rel="apple-touch-icon"[^>]+icon-192\.png/u);
 const appManifest = JSON.parse(await readFile(resolve(root, 'minh-triet-phuong-dong/manifest.webmanifest'), 'utf8'));
-assert.equal(appManifest.start_url, './');
-assert.equal(appManifest.scope, './');
+assert.equal(appManifest.start_url, '/minh-triet-phuong-dong/');
+assert.equal(appManifest.scope, '/');
 assert.ok(appManifest.icons.some(icon => icon.sizes === '192x192' && icon.type === 'image/png'));
 assert.ok(appManifest.icons.some(icon => icon.sizes === '512x512' && icon.type === 'image/png'));
 const appServiceWorker = await readFile(resolve(root, 'minh-triet-phuong-dong/sw.js'), 'utf8');
