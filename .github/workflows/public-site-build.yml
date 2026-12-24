@@ -9,6 +9,7 @@ on:
   pull_request:
     paths:
       - 'public-site/**'
+      - 'tools/**'
       - 'public-site/release.json'
       - 'preview-site/**'
       - 'minh-triet-phuong-dong/**'
@@ -22,6 +23,7 @@ on:
       - 'scripts/validate-public-site.mjs'
       - 'scripts/validate-so-workshop.mjs'
       - 'scripts/test-main-app-navigation.mjs'
+      - 'scripts/test-public-shell-static.mjs'
       - 'scripts/windows/**'
       - 'GEMINI.md'
       - '.gemini/**'

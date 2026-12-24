@@ -8,6 +8,8 @@ const FILES=[
   './app.js',
   './manifest.webmanifest',
   './icon.svg',
+  '../preview-site/icons/icon-192.png',
+  '../preview-site/icons/icon-512.png',
   './khong-gian-chua.html',
   './tro-ly.html',
   './an-sinh-tang-ni.html',

@@ -1,39 +1,294 @@
-import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { cp, mkdir, rm, writeFile, readFile, access, readdir } from 'node:fs/promises';
+import { dirname, resolve, relative, sep } from 'node:path';
 
 const root = process.cwd();
 const out = resolve(root, 'dist-public');
-const copy = async (source, target) => {
-  await mkdir(resolve(out, target, '..'), { recursive: true });
-  await cp(resolve(root, source), resolve(out, target), { force: true });
+const origin = 'https://minh-triet-phuong-dong-public.onrender.com';
+
+const copyFile = async (source, target) => {
+  const sourcePath = resolve(root, source);
+  const targetPath = resolve(out, target);
+  await mkdir(dirname(targetPath), { recursive: true });
+  if (source.startsWith('public-site/') && source.endsWith('.html')) {
+    const html = await readFile(sourcePath, 'utf8');
+    await writeFile(targetPath, html, 'utf8');
+    return;
+  }
+  await cp(sourcePath, targetPath, { force: true });
+};
+
+const isPrivateOrInternal = path => {
+  const rel = relative(root, path).split(sep).join('/');
+  const parts = rel.split('/');
+  return parts.includes('research-private') ||
+    parts.includes('node_modules') ||
+    parts.includes('.git') ||
+    parts.includes('dist-public') ||
+    parts.includes('seed') ||
+    parts.includes('source-register.json') ||
+    parts.at(-1) === 'tien-do.html';
+};
+
+const copyTree = async (source, target) => {
+  const sourcePath = resolve(root, source);
+  const targetPath = resolve(out, target);
+  await mkdir(dirname(targetPath), { recursive: true });
+  await cp(sourcePath, targetPath, {
+    recursive: true,
+    force: true,
+    filter: path => !isPrivateOrInternal(path)
+  });
 };
 
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 
-// Strict public allowlist. Internal seed files and templates are never copied.
+// Public entry page and approved product pages.
 const pages = [
   ['public-site/approved-home.html', 'index.html'],
-  ['public-site/approved-home.html', 'minh-triet-phuong-dong/index.html'],
   ['public-site/approved-samples/phat-so-hoc-001.html', 'ban-doc-mau/phat-so-hoc-001.html'],
   ['public-site/approved-samples/phat-so-hoc-002.html', 'ban-doc-mau/phat-so-hoc-002.html'],
   ['public-site/approved-samples/phat-so-hoc-003.html', 'ban-doc-mau/phat-so-hoc-003.html'],
   ['public-site/approved-pricing.html', 'bang-gia.html'],
   ['public-site/concierge/index.html', 'dat-dich-vu/index.html'],
   ['public-site/xuong-so/index.html', 'xuong-so/index.html'],
-  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html']
+  ['public-site/hieu-dao-tang-le/index.html', 'hieu-dao-tang-le/index.html'],
+  ['tools/minh-triet-all-in-one-offline.html', 'tools/minh-triet-all-in-one-offline.html'],
+  ['public-site/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html', 'bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'],
+  ['public-site/bien-khao/bat-tu-tu-tru-dan-nhap.html', 'bien-khao/bat-tu-tu-tru-dan-nhap.html'],
+  ['public-site/bien-khao/tu-vi-dau-so-dan-nhap.html', 'bien-khao/tu-vi-dau-so-dan-nhap.html'],
+  ['public-site/bien-khao/phat-so-hoc-dan-nhap.html', 'bien-khao/phat-so-hoc-dan-nhap.html'],
+  ['public-site/bien-khao/kinh-dich-ung-dung-dan-nhap.html', 'bien-khao/kinh-dich-ung-dung-dan-nhap.html'],
+  ['public-site/bien-khao/phong-thuy-dan-nhap.html', 'bien-khao/phong-thuy-dan-nhap.html'],
+  ['public-site/bien-khao/than-so-hoc-pythagoras-dan-nhap.html', 'bien-khao/than-so-hoc-pythagoras-dan-nhap.html'],
+  ['public-site/bien-khao/sinh-trac-van-tay-dan-nhap.html', 'bien-khao/sinh-trac-van-tay-dan-nhap.html'],
+  ['public-site/bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html', 'bien-khao/phat-so-hoc-phuong-phap-nghien-cuu.html']
 ];
-for (const [source, target] of pages) await copy(source, target);
+
+for (const [source, target] of pages) await copyFile(source, target);
+
+// Export a clean customer-facing All-in-One page; retain the complete MIT notice without publishing repository internals.
+const publicToolPath = resolve(out, 'tools/minh-triet-all-in-one-offline.html');
+let publicTool = await readFile(publicToolPath, 'utf8');
+publicTool = publicTool.replace(
+  /Dữ liệu chữ Hán: qingshano\/yijing-data, commit [^,]+, giấy phép MIT\./u,
+  'Dữ liệu chữ Hán theo nhận bản Chu Dịch; giấy phép MIT.'
+);
+await writeFile(publicToolPath, publicTool, 'utf8');
+
+
+// Preserve both original applications and the shared public runtime.
+await copyTree('minh-triet-phuong-dong', 'minh-triet-phuong-dong');
+await copyTree('preview-site', 'preview-site');
+
+await copyTree('src', 'src');
+
+ // Export public title-only indexes. Original source registers and rights ledgers remain untouched.
+ const publicCatalogDir = resolve(out, 'data/catalog');
+ await mkdir(publicCatalogDir, { recursive: true });
+ const soRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/so-register-extended.json'), 'utf8'));
+ const soPublic = {
+   schema_version: soRaw.schema_version,
+   status: 'public_title_index_not_full_text',
+   record_count: (soRaw.records || []).length,
+   records: (soRaw.records || []).map(record => ({
+     title: record.title || '',
+     tradition_label: record.tradition_label || record.tradition || '',
+     status_label: 'Tên mục tra cứu; chưa phải toàn văn đã thẩm định',
+     public_note: 'Tên mục được giữ để tra cứu; cần đối chiếu bản văn và truyền thống trước khi sử dụng.'
+   }))
+ };
+ await writeFile(resolve(publicCatalogDir, 'so-register-extended.json'), JSON.stringify(soPublic, null, 2) + '\n', 'utf8');
+
+ const ritualEvidenceRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-evidence-register.json'), 'utf8'));
+ const ritualEvidencePublic = {
+   schema_version: ritualEvidenceRaw.schema_version,
+   status: 'public_title_index_not_source_register',
+   ritual_entries: (ritualEvidenceRaw.ritual_entries || []).map(entry => ({
+     title: entry.title || '',
+     han_title: entry.han_title || '',
+     kind: entry.kind || '',
+     tradition: entry.tradition || ''
+   })),
+   work_witnesses: []
+ };
+ await writeFile(resolve(publicCatalogDir, 'ritual-evidence-register.json'), JSON.stringify(ritualEvidencePublic, null, 2) + '\n', 'utf8');
+
+ const ritualCollectionsRaw = JSON.parse(await readFile(resolve(root, 'data/catalog/ritual-collections.json'), 'utf8'));
+ const ritualCollectionsPublic = {
+   schema_version: ritualCollectionsRaw.schema_version,
+   status: 'public_title_index_not_source_register',
+   collections: (ritualCollectionsRaw.collections || []).map(entry => ({
+     title: entry.title || '',
+     han_title: entry.han_title || '',
+     aliases: Array.isArray(entry.aliases) ? entry.aliases : [],
+     tradition: entry.tradition || ''
+   }))
+ };
+ await writeFile(resolve(publicCatalogDir, 'ritual-collections.json'), JSON.stringify(ritualCollectionsPublic, null, 2) + '\n', 'utf8');
+
+
+// Publish a clean app shell without the internal progress report.
+const publicAppIndexPath = resolve(out, 'minh-triet-phuong-dong/index.html');
+let publicAppIndex = await readFile(publicAppIndexPath, 'utf8');
+const progressStart = publicAppIndex.indexOf('<section id="tien-do"');
+if (progressStart >= 0) {
+  const sectionTokens = /<\/?section\b[^>]*>/gu;
+  sectionTokens.lastIndex = progressStart;
+  let depth = 0;
+  let match;
+  let progressEnd = -1;
+  while ((match = sectionTokens.exec(publicAppIndex))) {
+    if (match[0].startsWith('</')) depth -= 1;
+    else depth += 1;
+    if (depth === 0) { progressEnd = sectionTokens.lastIndex; break; }
+  }
+  if (progressEnd > progressStart) publicAppIndex = publicAppIndex.slice(0, progressStart) + publicAppIndex.slice(progressEnd);
+}
+await writeFile(publicAppIndexPath, publicAppIndex, 'utf8');
+
+// Remove third-party provenance from the public dictionary payload while preserving lookup data.
+for (const dictionaryName of ['han-dictionary.json', 'nom-dictionary.json']) {
+  const dictionaryPath = resolve(out, 'preview-site/data', dictionaryName);
+  const dictionary = JSON.parse(await readFile(dictionaryPath, 'utf8'));
+  delete dictionary.sources;
+  delete dictionary.source_policy;
+  if (dictionary.collection_id === 'HAN-NOM-LOOKUP') dictionary.notice = 'Bộ dữ liệu mẫu có giới hạn; không tự gán Pinyin Quan thoại cho chữ Nôm.';
+  for (const entry of dictionary.entries || []) {
+    delete entry.source_ids;
+    delete entry.source_url;
+    delete entry.attestation;
+  }
+  await writeFile(dictionaryPath, JSON.stringify(dictionary, null, 2) + '\n', 'utf8');
+}
+
+// Remove editorial/source ledgers from the public translation and prayer samples.
+const translationPublicPath = resolve(out, 'preview-site/data/translation-pipeline-sample.json');
+const translationPublic = JSON.parse(await readFile(translationPublicPath, 'utf8'));
+for (const key of ['provenance', 'witnesses', 'rights_status', 'editorial_status', 'pipeline_checklist']) delete translationPublic[key];
+if (translationPublic.source_text) delete translationPublic.source_text.source_ids;
+await writeFile(translationPublicPath, JSON.stringify(translationPublic, null, 2) + '\n', 'utf8');
+
+const prayerPublicPath = resolve(out, 'preview-site/data/prayer-library.json');
+const prayerPublic = JSON.parse(await readFile(prayerPublicPath, 'utf8'));
+for (const key of ['record_id', 'editorial_status', 'editorial_principles', 'next_editorial_tasks', 'research_status', 'research_references', 'editorial_method_updates']) delete prayerPublic[key];
+for (const prayer of prayerPublic.prayers || []) {
+  delete prayer.id;
+  delete prayer.composition_status;
+  delete prayer.source_status;
+  delete prayer.review_status;
+  prayer.public_note = 'Bản văn Việt ngữ biên soạn mới; điều chỉnh theo nếp nhà và nghi thức nơi hành lễ.';
+}
+await writeFile(prayerPublicPath, JSON.stringify(prayerPublic, null, 2) + '\n', 'utf8');
+
+const ritualResearchPath = resolve(out, 'preview-site/data/ritual-research.json');
+const ritualResearchPublic = JSON.parse(await readFile(ritualResearchPath, 'utf8'));
+ritualResearchPublic.status = 'Public editorial framework';
+if (ritualResearchPublic.sample_case) {
+  for (const key of ['id', 'source_text', 'earliest_attestation', 'manuscripts', 'variants', 'evidence_level', 'rights_status', 'next_action']) delete ritualResearchPublic.sample_case[key];
+}
+await writeFile(ritualResearchPath, JSON.stringify(ritualResearchPublic, null, 2) + '\n', 'utf8');
+
+// Publish only a reader-facing Thủy Lục summary, never the internal dossier, shelfmarks or rights ledger.
+const ritualPublicPath = resolve(out, 'preview-site/data/ritual-monograph-thuy-luc.json');
+const ritualRaw = JSON.parse(await readFile(ritualPublicPath, 'utf8'));
+const redactPublicText = value => String(value ?? '')
+  .replace(/\b(?:AC\.\d+|VHt\.\d+|Paris\.SA\.PD\.\d+|R\.\d+|SRC-[A-Z0-9-]+|WIT-[A-Z0-9-]+)\b/gu, 'một bản tư liệu')
+  .replace(/https?:\/\/\S+/gu, '')
+  .replace(/\s{2,}/gu, ' ')
+  .trim();
+const ritualPublic = {
+  schema_version: ritualRaw.schema_version,
+  title: ritualRaw.title,
+  status: 'Bản tóm lược nghiên cứu đang tiếp tục đối chiếu',
+  scope: redactPublicText(ritualRaw.scope),
+  tradition: redactPublicText(ritualRaw.tradition),
+  region: redactPublicText(ritualRaw.region),
+  period: redactPublicText(ritualRaw.period),
+  primary_questions: (ritualRaw.primary_questions || []).map(redactPublicText),
+  provisional_findings: (ritualRaw.provisional_findings || []).map(redactPublicText)
+};
+await writeFile(ritualPublicPath, JSON.stringify(ritualPublic, null, 2) + '\n', 'utf8');
+
+
+// Only the data files actually consumed by the original app are copied.
+// Internal source registers and raw seed datasets remain outside the release.
+for (const path of [
+  'data/catalog/knowledge-domains.json',
+  'data/catalog/phat-so-hoc-profile-modules-v2.json',
+  'data/questionnaires/intake-v1.json',
+  'data/zhouyi/NOTICE.md'
+]) await copyFile(path, path);
+
+// Keep the required MIT copyright and permission notice while omitting upstream repository/commit links from the public site.
+const publicNoticePath = resolve(out, 'data/zhouyi/NOTICE.md');
+let publicNotice = await readFile(publicNoticePath, 'utf8');
+publicNotice = publicNotice
+  .replace(/Imported 64 hexagrams and 384 line records from \*\*qingshano\/yijing-data\*\*, source commit [^.]+\./u,
+    'Imported 64 hexagrams and 384 line records for the received Zhouyi text.')
+  .replace(/Upstream repository: https:\/\/github\.com\/qingshano\/yijing-data\s*/u, '')
+  .replace(/Upstream licence: MIT\./u, 'Licence: MIT.');
+await writeFile(publicNoticePath, publicNotice, 'utf8');
+
+
+// The apps expect a source-register endpoint. Publish an explicit empty stub,
+// not the internal source register or its rights/provenance ledger.
+const publicSourceStub = JSON.stringify({
+  schema_version: '1.0.0',
+  sources: [],
+  metadata_policy: 'Internal source registers and rights ledgers are not included in the public package.'
+}, null, 2) + '\n';
+for (const path of [
+  'data/catalog/source-register.json',
+  'preview-site/data/source-register.json'
+]) {
+  const target = resolve(out, path);
+  await mkdir(dirname(target), { recursive: true });
+  await writeFile(target, publicSourceStub, 'utf8');
+}
+
+// Filter the app precache only after every approved public data file and compatibility stub exists.
+const appSwPath = resolve(out, 'minh-triet-phuong-dong/sw.js');
+let appSw = await readFile(appSwPath, 'utf8');
+const appFilesMatch = appSw.match(/const FILES=\[([\s\S]*?)\];/u);
+if (appFilesMatch) {
+  const declaredFiles = [...appFilesMatch[1].matchAll(/['"]([^'"]+)['"]/gu)].map(match => match[1]);
+  const availableFiles = [];
+  for (const file of declaredFiles) {
+    try { await access(resolve(out, 'minh-triet-phuong-dong', file)); availableFiles.push(file); }
+    catch { /* Missing or intentionally excluded assets must not break PWA installation. */ }
+  }
+  appSw = appSw.replace(appFilesMatch[0], 'const FILES=' + JSON.stringify(availableFiles) + ';');
+}
+await writeFile(appSwPath, appSw, 'utf8');
+
+// Add a compact index for the seven approved public research pages.
+const researchLinks = [
+  ['Tử Vi Đẩu Số', 'tu-vi-dau-so-dan-nhap.html'],
+  ['Bát Tự Tứ Trụ', 'bat-tu-tu-tru-dan-nhap.html'],
+  ['Phật Số Học', 'phat-so-hoc-dan-nhap.html'],
+  ['Kinh Dịch ứng dụng', 'kinh-dich-ung-dung-dan-nhap.html'],
+  ['Phong thủy', 'phong-thuy-dan-nhap.html'],
+  ['Thần số học Pythagoras', 'than-so-hoc-pythagoras-dan-nhap.html'],
+  ['Sinh trắc vân tay', 'sinh-trac-van-tay-dan-nhap.html'],
+  ['Phật Số Học — phương pháp và mô hình cá nhân hóa', 'phat-so-hoc-phuong-phap-nghien-cuu.html']
+];
+const researchIndex = '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biên khảo · Minh Triết Phương Đông</title><body><main><h1>Thư viện biên khảo</h1><ul>' +
+  researchLinks.map(([label, path]) => '<li><a href="/bien-khao/' + path + '">' + label + '</a></li>').join('') +
+  '</ul><p><a href="/">Về trang chủ</a></p></main></body></html>';
+await writeFile(resolve(out, 'bien-khao/index.html'), researchIndex, 'utf8');
 
 const urls = [
-  '/', '/minh-triet-phuong-dong/',
+  '/', '/minh-triet-phuong-dong/', '/preview-site/',
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
   '/bang-gia.html', '/dat-dich-vu/', '/xuong-so/',
+  '/hieu-dao-tang-le/index.html', '/tools/minh-triet-all-in-one-offline.html',
+  '/bien-khao/',
+  ...researchLinks.map(([, path]) => '/bien-khao/' + path),
   '/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html'
 ];
-const origin = 'https://minh-triet-phuong-dong-public.onrender.com';
 await writeFile(resolve(out, 'robots.txt'),
   'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n', 'utf8');
 await writeFile(resolve(out, 'sitemap.xml'),
@@ -42,13 +297,34 @@ await writeFile(resolve(out, 'sitemap.xml'),
   urls.map(path => '<url><loc>' + origin + path + '</loc></url>').join('') +
   '</urlset>\n', 'utf8');
 await writeFile(resolve(out, 'manifest.webmanifest'), JSON.stringify({
-  name: 'Minh Triết Phương Đông', short_name: 'Minh Triết',
-  start_url: '/', display: 'standalone',
-  background_color: '#f5f1e8', theme_color: '#203b30', lang: 'vi'
+  id: '/minh-triet-phuong-dong/',
+  name: 'Minh Triết Phương Đông',
+  short_name: 'Minh Triết',
+  description: 'Không gian tri thức và ứng dụng Minh Triết Phương Đông.',
+  start_url: '/minh-triet-phuong-dong/',
+  scope: '/',
+  display: 'standalone',
+  display_override: ['standalone', 'minimal-ui'],
+  orientation: 'any',
+  background_color: '#f6f5ef',
+  theme_color: '#18251f',
+  lang: 'vi',
+  icons: [
+    { src: '/preview-site/icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+    { src: '/preview-site/icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+  ]
 }, null, 2) + '\n', 'utf8');
-const cache = urls.concat(['/robots.txt', '/sitemap.xml', '/manifest.webmanifest']);
+
+const cache = urls.concat([
+  '/robots.txt', '/sitemap.xml', '/manifest.webmanifest',
+  '/preview-site/icons/icon-192.png', '/preview-site/icons/icon-512.png',
+  '/data/catalog/knowledge-domains.json',
+  '/data/catalog/phat-so-hoc-profile-modules-v2.json',
+  '/data/questionnaires/intake-v1.json',
+  '/data/catalog/source-register.json'
+]);
 const sw = [
-  "const CACHE = 'minh-triet-approved-public-v2';",
+  "const CACHE = 'minh-triet-approved-public-v4';",
   'const CORE = ' + JSON.stringify(cache) + ';',
   "self.addEventListener('install', event => event.waitUntil((async () => {",
   '  const cache = await caches.open(CACHE);',
@@ -57,7 +333,7 @@ const sw = [
   '})()));',
   "self.addEventListener('activate', event => event.waitUntil((async () => {",
   '  const keys = await caches.keys();',
-  "  await Promise.all(keys.filter(key => key.startsWith('minh-triet-') && key !== CACHE).map(key => caches.delete(key)));",
+  "  await Promise.all(keys.filter(key => key.startsWith('minh-triet-approved-public-') && key !== CACHE).map(key => caches.delete(key)));",
   '  await self.clients.claim();',
   '})()));',
   "self.addEventListener('fetch', event => {",
@@ -74,4 +350,34 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
-console.log('PASS: 9 approved HTML routes copied; internal seed, templates and research drafts excluded.');
+
+// Remove unverified Zalo destinations from every public HTML artifact. Use the first-party intake route until the Founder confirms an official contact URL.
+const sanitizePublicHtml = async directory => {
+  const entries = await readdir(directory, { withFileTypes: true });
+  for (const entry of entries) {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) {
+      await sanitizePublicHtml(path);
+      continue;
+    }
+    if (!entry.isFile() || !entry.name.toLowerCase().endsWith('.html')) continue;
+    let html = await readFile(path, 'utf8');
+    html = html
+      .replace(/<a\b([^>]*?)href=["']https?:\/\/zalo\.me\/[^"']+["']([^>]*)>[\s\S]*?<\/a>/giu,
+        '<a$1href="/dat-dich-vu/"$2>Phiếu tiếp nhận</a>')
+      .replace(/window\.open\(\s*["']https?:\/\/zalo\.me\/[^"']+["']\s*,[^)]*\)/giu,
+        "window.location.assign('/dat-dich-vu/')")
+      .replace(/https?:\/\/zalo\.me\/[^"'\s<>)]*/giu, '/dat-dich-vu/')
+      .replace(/Zalo 0988\s*559\s*920/giu, 'Phiếu tiếp nhận')
+      .replace(/09885599920|0988559920/gu, '')
+      .replace(/Sao chép gửi Zalo/giu, 'Sao chép nội dung')
+      .replace(/Gửi qua Zalo/giu, 'Mở Phiếu tiếp nhận')
+      .replace(/Nhắn Zalo tư vấn|Zalo tư vấn|Liên hệ Zalo|Mở Zalo/giu, 'Phiếu tiếp nhận')
+      .replace(/Đã mở Zalo/giu, 'Đã mở Phiếu tiếp nhận')
+      .replace(/<a\b(?=[^>]*data-community-contact)[^>]*>[\s\S]*?<\/a>/giu, '');
+    await writeFile(path, html, 'utf8');
+  }
+};
+await sanitizePublicHtml(out);
+
+console.log('PASS: original app, Hán-Nôm preview, approved samples, Xưởng Sớ, Kinh Dịch, pricing and research pages packaged; research-private and internal source registers excluded.');
