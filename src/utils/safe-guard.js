@@ -1,7 +1,6 @@
-export function safeNumber(
-  value: unknown,
-  fallback: number | null = null
-): number | null {
+// BỘ LỌC AN TOÀN CHỐNG LỖI NaN / UNDEFINED - MINH TRIẾT PHƯƠNG ĐÔNG
+
+export function safeNumber(value, fallback = null) {
   if (value === null || value === undefined) return fallback;
   const raw = String(value).trim().replace(/,/g, '.');
   if (!raw) return fallback;
@@ -9,7 +8,7 @@ export function safeNumber(
   return Number.isFinite(n) ? n : fallback;
 }
 
-export function parseVnDate(input: unknown): Date | null {
+export function parseVnDate(input) {
   const s = String(input ?? '').trim();
   const m = s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
   if (!m) return null;
@@ -32,7 +31,8 @@ export function parseVnDate(input: unknown): Date | null {
   }
   return d;
 }
-export function normalizeVietnameseName(input: unknown): string {
+
+export function normalizeVietnameseName(input) {
   return String(input ?? '')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
@@ -42,20 +42,9 @@ export function normalizeVietnameseName(input: unknown): string {
     .replace(/\s+/g, ' ')
     .trim()
     .toUpperCase();
-}export function normalizeVietnameseName(input: unknown): string {
-  return String(input ?? '')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'D')
-    .replace(/[^a-zA-Z0-9 ]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .toUpperCase();
-}export function reduceNumber(
-  input: number,
-  keepMaster = true
-): number {
+}
+
+export function reduceNumber(input, keepMaster = true) {
   if (!Number.isFinite(input)) return 0;
 
   let n = Math.abs(Math.trunc(input));
@@ -68,10 +57,12 @@ export function normalizeVietnameseName(input: unknown): string {
       .reduce((sum, ch) => sum + Number(ch), 0);
   }
   return n;
-}const CAN = ['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','Quý'];
-const CHI = ['Tý','Sửu','Dần','Mão','Thìn','Tỵ','Ngọ','Mùi','Thân','Dậu','Tuất','Hợi'];
+}
 
-export function canChiYear(lunarYear: number) {
+const CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý'];
+const CHI = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi'];
+
+export function canChiYear(lunarYear) {
   if (!Number.isInteger(lunarYear)) {
     return { can: '', chi: '', label: 'Không xác định' };
   }
@@ -81,25 +72,24 @@ export function canChiYear(lunarYear: number) {
   const chi = CHI[index % 12];
 
   return { can, chi, label: `${can} ${chi}` };
-}export function getHexagram(bits: unknown, table: Record<string, any>) {
+}
+
+export function getHexagram(bits, table) {
   const key = String(bits ?? '')
     .replace(/[^01]/g, '')
     .padStart(6, '0')
     .slice(-6);
 
-  return table[key] ?? {
+  return (table && table[key]) ?? {
     key,
     name: 'Không xác định',
     upper: '',
     lower: '',
     lines: [],
   };
-}export function safeMod(a: number, b: number): number {
+}
+
+export function safeMod(a, b) {
   if (!Number.isFinite(a) || !Number.isFinite(b) || b === 0) return 0;
   return ((a % b) + b) % b;
-}const cases = [
-  '', null, undefined, 'abc', '31/02/2024', '29/02/2023',
-  '29/02/2024', '01/01/1900', '31/12/2100',
-  '23:59', '00:00', 'Nguyễn Đức Anh', 'Đặng Thị Ánh',
-  '   ', '😀', '0', '-1', '108', '109'
-];
+}
