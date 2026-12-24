@@ -29,10 +29,29 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    const spacesSection=page.locator('section').filter({hasText:'BA KHÔNG GIAN TÌM HIỂU'}).first();
+    assert.equal(await spacesSection.locator('.card').count(),3);
+    const installWrap=page.locator('#pwa-install-wrapper');
+    const installButton=page.locator('#pwa-install-button');
+    assert.equal(await installWrap.count(),1);
+    assert.equal(await installButton.isVisible(),true);
+    const installBounds=await installButton.boundingBox();
+    assert.ok(installBounds&&installBounds.x>=0&&installBounds.x+installBounds.width<=width,
+      'PWA install button must fit the viewport at '+width+'px.');
+    if(width===360){
+      await page.evaluate(()=>{
+        const event=new Event('beforeinstallprompt',{cancelable:true});
+        event.prompt=async()=>{window.__pwaPromptCalled=true;};
+        event.userChoice=Promise.resolve({outcome:'accepted'});
+        window.dispatchEvent(event);
+      });
+      await installButton.click();
+      assert.equal(await page.evaluate(()=>window.__pwaPromptCalled),true);
+      assert.equal(await installWrap.isVisible(),false);
+    }
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
-    await page.locator('a[href="/bang-gia.html"]').click();
+    await page.getByRole('link',{name:'Xem bảng giá →'}).click();
     await page.waitForURL('**/bang-gia.html');
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
@@ -67,7 +86,10 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),true);
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+    const appResponse=await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
+    assert.equal(appResponse.status(),200,'The classic app route must remain public at '+width);
+    assert.match(await page.title(),/Minh Triết/u);
+    for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
       const response = await page.goto(base + path, {waitUntil:'networkidle'});
       assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
     }
@@ -79,5 +101,16 @@ try {
     }
     await page.close();
   }
-  console.log('PASS: desktop and 360/390/412px customer homepage, pricing, one-question intake, Sớ PDF preview and biographical essay; no overflow or JS errors.');
+  const iosPage=await browser.newPage({
+    viewport:{width:390,height:844},isMobile:true,hasTouch:true,
+    userAgent:'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1'
+  });
+  await iosPage.goto(base+'/',{waitUntil:'networkidle'});
+  await iosPage.locator('#pwa-install-button').click();
+  assert.equal(await iosPage.locator('#pwa-ios-help').evaluate(el=>getComputedStyle(el).display),'flex',
+    'iPhone Safari guidance must open when the native install prompt is unavailable.');
+  await iosPage.locator('#pwa-ios-close').click();
+  assert.equal(await iosPage.locator('#pwa-ios-help').evaluate(el=>getComputedStyle(el).display),'none');
+  await iosPage.close();
+  console.log('PASS: desktop, Android install prompt, iPhone Add-to-Home-Screen guidance, responsive homepage, pricing, intake, Sớ preview and essay.');
 } finally { await browser.close(); await new Promise(resolveClose=>server.close(resolveClose)); }
