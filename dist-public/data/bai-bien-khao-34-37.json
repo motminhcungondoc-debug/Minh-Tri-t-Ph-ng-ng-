@@ -1,0 +1,55 @@
+{
+  "project": "Minh Triết Phương Đông",
+  "philosophy": "Độc lai độc vãng — Cô tịch bất cô độc",
+  "completed": "37/37",
+  "articles": [
+    {
+      "id": "MTPD-034",
+      "domain": "Kinh Dịch",
+      "title": "Tâm Pháp Kinh Dịch — Từ Lý Thuyết Hệ Thống Đến Bản Lĩnh Độc Hành Của Người Việt",
+      "tang_1_ban_the": "Kinh Dịch nhìn nhận vạn vật là một trường biến dịch không ngừng giữa hai thái cực Âm và Dương, với trục bất biến là Thái Cực. Dưới góc nhìn khoa học Phương Tây, hệ thống 64 quẻ nhị phân tương đồng hoàn toàn với toán học nhị phân hiện đại, lý thuyết hỗn loạn và cơ học lượng tử về tính bất định: một biến động nhỏ ở hào Sơ có thể dẫn tới sự chuyển pha toàn diện của cả hệ thống ở hào Thượng.",
+      "tang_2_cau_truc": "Sáu hào phân định rõ Nội quái (hào 1, 2, 3: hệ quy chiếu nội tâm, năng lực lõi) và Ngoại quái (hào 4, 5, 6: môi trường xã hội, ngoại cảnh). Khi hệ thần kinh trung ương giữ được cân bằng nội môi, con người có khả năng phân tích xác suất và ra quyết định sáng suốt ngay giữa khủng hoảng bên ngoài.",
+      "tang_3_doc_hanh": "Quẻ Thiên Sơn Độn và Trạch Phong Đại Quá đề cao khí phách của bậc trí giả dám đứng riêng một cõi khi đám đông cuồng loạn. Tâm lý học gọi đây là tự chủ nhận thức — khả năng tách khỏi hiệu ứng bầy đàn để quan sát thực tại khách quan, giúp người Việt giữ được sự độc lập tư duy mà vẫn ôn hòa, không bi lụy hay cô độc.",
+      "tang_4_sai_lech": "Tránh lối tư duy mê tín biến Kinh Dịch thành công cụ xin xăm đoán mò hoặc phó mặc trách nhiệm cuộc đời cho quẻ cát hung, rơi vào thiên kiến xác nhận chỉ bám vào lời giải hợp ý mà bỏ qua quy luật nhân quả.",
+      "tang_5_ung_dung": "Áp dụng quy trình 3 bước trước mỗi biến cố: (1) Dừng lại ổn định Nội quái qua hơi thở sâu; (2) Đánh giá đúng Thời và Vị hiện tại; (3) Ra quyết định dứt khoát và chịu trách nhiệm 100% với lựa chọn của mình.",
+      "tang_6_khau_quyet": "Dịch vận theo thời, tâm định tại trục; nội quái vững vàng, vạn biến bất kinh.",
+      "status": "HOAN_THANH_6_TANG"
+    },
+    {
+      "id": "MTPD-035",
+      "domain": "Phong Thủy Bát Trạch",
+      "title": "Phong Thủy Bát Trạch & Khoa Học Không Gian — An Trú Trong Ngôi Nhà Của Chính Mình",
+      "tang_1_ban_the": "Phong thủy Bát trạch nghiên cứu sự tương tác giữa từ trường Trái Đất, hướng gió, ánh sáng với trường sinh học con người qua Cửu cung và Ngũ hành. Khoa học Phương Tây gọi đây là Kiến trúc sinh thái và Tâm lý học môi trường: ánh sáng tự nhiên và lưu thông không khí tác động trực tiếp đến nhịp sinh học, hormone thư giãn và giấc ngủ sâu.",
+      "tang_2_cau_truc": "Bốn cung Cát (Sinh Khí, Thiên Y, Diên Niên, Phục Vị) và bốn cung Hung (Tuyệt Mệnh, Ngũ Quỷ, Lục Sát, Họa Hại) phản ánh mức độ tương thích bức xạ địa từ. Tại khí hậu nhiệt đới gió mùa Việt Nam, Tàng phong tụ khí nghĩa là đón gió mát Đông Nam, chắn gió bấc lạnh và nắng gắt hướng Tây để giữ nhiệt độ, độ ẩm tối ưu.",
+      "tang_3_doc_hanh": "Một ngôi nhà đúng nghĩa là trạm sạc năng lượng tĩnh lặng cho chủ nhân chứ không phải dinh thự phô trương. Dù chỉ là một căn nhà cấp 4 giản dị, khi không gian sạch sẽ, ngăn nắp và có góc tĩnh tâm riêng, người sống một mình trong đó luôn cảm thấy đủ đầy và làm chủ hoàn toàn thế giới của mình.",
+      "tang_4_sai_lech": "Cảnh giác trước chiêu trò hù dọa phong thủy để bán vật phẩm đắt tiền; nhồi nhét quá nhiều đồ đạc vào không gian nhỏ làm cản trở lưu thông không khí, tích tụ bụi mịn và gây áp lực thị giác lên não bộ.",
+      "tang_5_ung_dung": "Giữ lối vào cửa chính thông thoáng đủ ánh sáng; loại bỏ định kỳ đồ vật hư hỏng cũ kỹ; bố trí giường ngủ ở vùng yên tĩnh nhất, lưng tựa tường vững chắc và tránh luồng gió thổi thẳng vào đầu.",
+      "tang_6_khau_quyet": "Nhà sạch khí thanh, gió thông nắng ấm; không cầu hoa mỹ, chỉ giữ bình yên.",
+      "status": "HOAN_THANH_6_TANG"
+    },
+    {
+      "id": "MTPD-036",
+      "domain": "Tử Vi & Bát Tự",
+      "title": "Tử Vi Đẩu Số & Bát Tự Mệnh Lý — Khoa Học Chu Kỳ Và Bản Đồ Tự Chủ Vận Mệnh",
+      "tang_1_ban_the": "Tử Vi và Bát Tự thiết lập hệ tọa độ thời gian (Năm – Tháng – Ngày – Giờ sinh) dựa trên chu kỳ Mặt Trời, Mặt Trăng để giải mã khí chất bẩm sinh. Khoa học Phương Tây đối chiếu điều này qua Sinh học nhịp điệu và thống kê chu kỳ: bức xạ địa từ và môi trường tại thời điểm chào đời tạo dấu ấn sinh học ban đầu lên hệ thần kinh và tính khí.",
+      "tang_2_cau_truc": "Mười hai cung chức năng vận hành như hệ thống quản trị cuộc đời toàn diện. Các chu kỳ Đại vận 10 năm và Tiểu vận từng năm đóng vai trò biểu đồ dự báo thời tiết: chỉ rõ giai đoạn thuận lợi để mở rộng và giai đoạn gió ngược để thu quân củng cố nội lực.",
+      "tang_3_doc_hanh": "Các sao mang tính cô độc như Cô Thần, Quả Tú, Vũ Khúc hay Thất Sát trên lá số thực chất là dấu ấn của những cá nhân có nội lực độc lập cao, tư duy sắc bén và không hòa tan vào đám đông. Khi trân trọng khoảng lặng riêng, sự cô độc chuyển hóa thành trí tuệ sâu sắc và bản lĩnh tự đứng vững trên đôi chân mình.",
+      "tang_4_sai_lech": "Bác bỏ tư duy định mệnh luận tiêu cực hoặc tâm lý sợ hãi đi giải hạn tốn kém. Lá số chỉ là bản đồ địa hình; người cầm lái vượt qua đèo dốc hay sa lầy phụ thuộc vào ý chí, đạo đức và tri thức của chính người đó.",
+      "tang_5_ung_dung": "Dùng lá số để nhận diện năng lực lõi nhằm chọn nghề phù hợp với khí chất; vào những chu kỳ vận trầm lắng, ưu tiên tích lũy tài chính dự phòng, giữ gìn sức khỏe và học sâu một kỹ năng thay vì đầu tư theo phong trào.",
+      "tang_6_khau_quyet": "Thấu mệnh để biết sở trường, hiểu vận để biết tiến lui; tâm sáng thì hạn tự chuyển.",
+      "status": "HOAN_THANH_6_TANG"
+    },
+    {
+      "id": "MTPD-037",
+      "domain": "Phật Số Học 108 & Sinh Trắc Vân Tay",
+      "title": "Phật Số Học 108 & Sinh Trắc Vân Tay — Khoa Học Thần Kinh Và Hành Trình Quay Về Tự Tánh",
+      "tang_1_ban_the": "Chuỗi 108 hạt trong Phật giáo biểu trưng cho 108 trạng thái phiền não và 108 cửa ngõ tỉnh thức. Khoa học dấu vân tay và Khoa học thần kinh nhận thức chứng minh đường vân trên 10 đầu ngón tay hình thành đồng thời với vỏ đại não ở tuần thai thứ 13–19 và bất biến suốt đời, phản ánh chính xác mật độ nơ-ron và xu hướng xử lý thông tin bẩm sinh.",
+      "tang_2_cau_truc": "Ba nhóm chủng vân tay cơ bản (Đại Bàng: tập trung tự chủ; Nước: linh hoạt đồng cảm; Núi: chắc chắn bền bỉ) kết hợp hệ thống số học giúp nhận diện cấu trúc não bộ. Thực hành đếm nhịp 108 kích hoạt hệ thần kinh phó giao cảm, giảm sóng não Beta căng thẳng và đưa trí não về trạng thái sóng Alpha sáng suốt.",
+      "tang_3_doc_hanh": "Xác suất hai người có cùng bộ vân tay gần như bằng không, khẳng định mỗi người sinh ra là một phiên bản độc bản, không cần sống thay cuộc đời của ai khác. Chấp nhận trọn vẹn bản chất riêng giúp chấm dứt nỗi sợ bị cô lập và tự tin bước trên con đường độc hành.",
+      "tang_4_sai_lech": "Không biến Sinh trắc vân tay hay Số học thành chiếc hộp giới hạn tiềm năng con người. Tính khả biến thần kinh cho phép não bộ tạo ra các kết nối mới ở mọi lứa tuổi thông qua sự rèn luyện kỷ luật.",
+      "tang_5_ung_dung": "Dùng bản đồ vân tay và con số để chọn phương pháp làm việc tối ưu cho bản thân. Khi tâm trí bị cuốn vào lo âu hay thị phi, thực hành đếm chậm 108 nhịp thở sâu để đưa ý thức trở về trạng thái làm chủ hiện tại.",
+      "tang_6_khau_quyet": "Vân tay độc bản, tự tánh tròn đầy; một niệm quay về, trăm tám phiền não hóa thanh lương.",
+      "status": "HOAN_THANH_6_TANG"
+    }
+  ]
+}
