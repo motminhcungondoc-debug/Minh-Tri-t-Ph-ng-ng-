@@ -99,5 +99,11 @@ assert.match(html, /Khoa cúng Phật · Cúng Ngọ miền Bắc/, 'Northern Cu
 assert.match(html, /Uy nghi Thiền môn · bản dịch của thầy Tiến ở Hà Đông/, 'Unverified Uy nghi lead must be visible without inventing identity');
 
 assert.match(html, /Khoa Cúng Phương Tiện có 52 cuốn/, 'Cao Linh 52-book Khoa Cung collection must be discoverable');
-assert.ok(html.includes('https://apps.apple.com/us/app/nh'), 'Cao Linh collection must link to its App Store source');
-assert.ok(html.includes('https://lib.nomfoundation.org/collection/2/volume/1328/page/1'), 'Primary digitized book page viewer must be linked');
+const caoLinhSource = ritualCatalogue.collections.find(item => item.id === 'RIT-CAO-LINH-KHOA-CUNG-052');
+assert.ok(caoLinhSource?.evidence?.some(item => item.includes('https://apps.apple.com/us/app/nh')),
+  'Cao Linh App Store provenance must remain in the internal research catalogue.');
+const mongSonSource = ritualCatalogue.collections.find(item => item.id === 'RIT-SO-MONG-SON-001');
+assert.ok(mongSonSource?.evidence?.some(item => item.includes('https://lib.nomfoundation.org/collection/2/volume/1328/')),
+  'Nom Foundation provenance must remain in the internal research catalogue.');
+assert.doesNotMatch(html, /https?:\\/\\/(?:apps\\.apple\\.com|lib\\.nomfoundation\\.org|youtube\\.com|facebook\\.com|blog\\.phapthihoi\\.org|ph\\.tinhtong\\.vn)/iu,
+  'Public Sớ reader must not expose external reference links or citations.');
