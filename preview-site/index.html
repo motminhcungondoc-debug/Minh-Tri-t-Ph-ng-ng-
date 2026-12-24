@@ -461,9 +461,12 @@ function renderLookup(){
   const fallbackNote=glyphAvailable?'':'<p class="font-fallback-note">Chưa có glyph trong bộ phông mẫu; hiển thị mã Unicode thay thế.</p>';
   return '<article class="entry"><div class="glyph'+(glyphAvailable?'':' missing-glyph')+'">'+displayedChar+'</div><div><h3'+(glyphAvailable?'':' class="missing-glyph-title"')+'>'+safeText(e.unicode||'Mã Unicode chưa xác định')+'</h3>'+(reading?'<p>'+safeText(reading)+'</p>':'')+(meanings?'<p>'+safeText(meanings)+'</p>':'')+(note?'<p>'+safeText(note)+'</p>':'')+fallbackNote+'</div></article>';
  }).join('');
+}
+loadData('./data/reading-library.json').then(r=>{
  const cat=document.querySelector('#readingCategories');
  const renderReading=(q='')=>{cat.innerHTML=r.categories.filter(x=>(x.title+' '+x.description).toLocaleLowerCase('vi').includes(q)).map(x=>'<article class="card"><div class="eyebrow">THƯ VIỆN · '+safeText(x.id)+'</div><h3>'+safeText(x.title)+'</h3><p>'+safeText(x.description)+'</p><span class="tag dev">ĐANG TUYỂN CHỌN</span></article>').join('')||'<div class="empty">Chưa có thể loại phù hợp.</div>'};renderReading();
  document.querySelector('#readingSearch').addEventListener('input',e=>renderReading(e.target.value.toLocaleLowerCase('vi')));
+
 }).catch(()=>{document.querySelector('#calligraphyStyles').innerHTML='<div class="empty">Chưa tải được danh mục.</div>'});
 
 const connectionStatus=document.querySelector('#connectionStatus'),connectionBadge=document.querySelector('#connectionBadge');
