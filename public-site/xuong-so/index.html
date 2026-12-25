@@ -17,7 +17,7 @@
 </div>
 <label>Nội dung / lời nguyện của gia chủ<textarea class="field" id="purpose" rows="4" maxlength="1200" placeholder="Nêu mục đích lễ và điều gia chủ muốn trình bày; tránh cung cấp dữ liệu không cần thiết."></textarea></label>
 <label>Ghi chú thêm<textarea class="field" id="notes" rows="3" maxlength="600"></textarea></label>
-<div class="actions"><button class="btn" id="generate">Tạo bản xem trước</button><button class="btn alt" id="copy" disabled>Sao chép đơn & mở Zalo</button><button class="btn alt" id="print" disabled>In / Lưu PDF</button></div>
+<div class="actions"><button class="btn" id="generate">Tạo bản xem trước</button><button class="btn alt" id="copy" disabled>Sao chép đơn</button><button class="btn alt" id="print" disabled>In / Lưu PDF</button></div>
 <p class="note">Bản tạo tự động là mẫu phổ thông do dự án biên soạn, không phải bản sao của khoa nghi/sớ cổ và không thay thế mẫu riêng của chùa hoặc nghi lễ địa phương. Bản PDF cần người soạn rà soát trước khi giao. Tự động quy đổi Can Chi ngày/giờ không đồng nghĩa đã lập đủ lá số Bát Tự.</p>
 </section>
 <section id="paper" class="paper"><h2>恭 疏</h2><h3>VĂN SỚ LỄ PHỔ THÔNG</h3><p class="center">Minh Triết Phương Đông · Bản biên soạn theo thông tin gia chủ</p><hr><p id="doc"></p><p class="sign">Tín chủ kính trình<br><b id="signer"></b><br><span class="small">Biên soạn: Viễn Phương · Hiệu: Hàn Viễn</span></p></section>
@@ -34,6 +34,6 @@ $("generate").onclick=()=>{
  $("doc").textContent="Hôm nay, ngày "+(date||"……")+", giờ "+(time||"……")+", Can Chi ngày "+ganzhi(date)+", Can Chi giờ "+hourGanzhi(date,time)+".\n\nGia chủ: "+owner+"\nDanh xưng: "+($("title").value||"Tín chủ")+"\nĐịa chỉ: "+($("address").value||"……………………")+"\n\nNay nhân lễ "+kind+", gia chủ thành tâm sửa soạn hương hoa lễ vật, kính dâng trước án, cúi xin chứng giám lòng thành.\n\nLời trình bày và nguyện cầu:\n"+($("purpose").value||"………………………………………………………………")+"\n\nGia chủ nguyện giữ lòng ngay thẳng, làm điều thiện lành, biết sửa mình và chăm lo bổn phận trong gia đình, cộng đồng. Kính mong được soi xét, chứng minh theo nghi lễ và tín ngưỡng của gia đình.\n\nGhi chú: "+($("notes").value||"Không có.")+"\n\nBản mẫu phổ thông; cần người soạn kiểm tra tên lễ, cách xưng danh, văn phong và tập tục địa phương trước khi sử dụng.";
  $("signer").textContent=owner;$("paper").style.display="block";$("copy").disabled=false;$("print").disabled=false;$("paper").scrollIntoView({behavior:"smooth"});
 };
-$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(order);}catch(e){const t=document.createElement("textarea");t.value=order;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}location.href="https://zalo.me/09885599920";};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText(order);}catch(e){const t=document.createElement("textarea");t.value=order;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();}$("copy").textContent="Đã sao chép — chưa gửi";};
 $("print").onclick=()=>window.print();
 </script></body></html>

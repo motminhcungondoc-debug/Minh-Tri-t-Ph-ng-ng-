@@ -29,11 +29,39 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    assert.equal(await page.locator('#screen-menh .feature').count(),6);
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
-    await page.locator('a[href="/bang-gia.html"]').click();
-    await page.waitForURL('**/bang-gia.html');
+    await page.goto(base+'/phong-thuy/',{waitUntil:'networkidle'});
+    assert.match(await page.title(),/Phong Thủy/u);
+    await page.locator('#p-name').fill('Hồ sơ thử nghiệm');
+    await page.locator('#profile-form button[type="submit"]').click();
+    assert.ok(await page.locator('#m-floors').innerText().then(t=>t==='2'));
+    await page.locator('#rotate-house').click();
+    assert.ok(await page.locator('.house').getAttribute('style').then(s=>s.includes('rotateY')));
+    await page.locator('[data-tab="survey"]').click();
+    await page.locator('#bearing').fill('90');
+    await page.locator('#apply-bearing').click();
+    assert.equal(await page.locator('#dir-name').innerText(),'ĐÔNG');
+    await page.locator('#floor-select').selectOption('2');
+    await page.locator('#room-length').fill('4');
+    await page.locator('#room-width').fill('3');
+    await page.locator('#save-room').click();
+    assert.match(await page.locator('#room-area').innerText(),/12\.00 m²/u);
+    await page.locator('[data-tab="report"]').click();
+    assert.ok(await page.locator('#report').innerText().then(t=>t.includes('12 m²')));
+    await page.locator('[data-tab="owner"]').click();
+    await page.locator('#consent-save').check();
+    await page.locator('#profile-form button[type="submit"]').click();
+    assert.ok(await page.evaluate(()=>localStorage.getItem('mt-phong-thuy-v1')!==null));
+    await page.locator('#clear').click();
+    assert.ok(await page.evaluate(()=>localStorage.getItem('mt-phong-thuy-v1')===null));
+    metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+    assert.ok(metrics.scroll<=metrics.client+1,'Phong Thuy horizontal overflow at '+width+': '+JSON.stringify(metrics));
+    if(width===390)await page.screenshot({path:'test-artifacts/phong-thuy-390.png',fullPage:true});
+    assert.equal(errors.length,0,'Phong Thuy JS errors at width '+width+': '+errors.join('; '));
+    await page.goto(base+'/',{waitUntil:'networkidle'});
+    await page.goto(base+'/bang-gia.html',{waitUntil:'networkidle'});
     assert.equal(await page.locator('.offer').count(),8);
     assert.equal(await page.locator('.offer a[href="/dat-dich-vu/"]').count(),8);
     metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
@@ -67,7 +95,7 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),true);
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+    for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
       const response = await page.goto(base + path, {waitUntil:'networkidle'});
       assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
     }

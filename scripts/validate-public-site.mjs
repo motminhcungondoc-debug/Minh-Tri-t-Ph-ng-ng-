@@ -21,6 +21,7 @@ const expected = [
   'index.html',
   'manifest.webmanifest',
   'minh-triet-phuong-dong/index.html',
+  'phong-thuy/index.html',
   'robots.txt',
   'sitemap.xml',
   'sw.js',
@@ -34,9 +35,9 @@ const forbiddenTerms = [
   /danh mục nguồn/iu, /nguồn tư liệu và quyền sử dụng/iu
 ];
 const allowedExternal = [
-  /^https:\/\/zalo\.me\/09885599920(?:[/?#]|$)/i,
   /^https:\/\/minh-triet-phuong-dong-public\.onrender\.com(?:[/?#]|$)/i,
   /^https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
+  /^http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9$/i,
   /^https:\/\/schema\.org$/i
 ];
 for (const file of files) {
@@ -52,20 +53,39 @@ const alias = await readFile(resolve(root, 'minh-triet-phuong-dong/index.html'),
 assert.equal(alias, home, 'The legacy route must match the root app shell exactly.');
 for (const id of ['001','002','003']) {
   const page = await readFile(resolve(root, 'ban-doc-mau/phat-so-hoc-' + id + '.html'), 'utf8');
-  assert.match(page, /Dữ liệu hoàn toàn giả lập/u);
-  assert.match(page, /https:\/\/zalo\.me\/09885599920/u);
-  assert.match(page, /199\.000đ/u);
+  assert.match(page, /Dữ liệu(?: hoàn toàn)? giả lập/u);
   assert.match(page, /canonical/u);
 }
 assert.match(home, /phat-so-hoc-002\.html/u);
 assert.match(home, /phat-so-hoc-003\.html/u);
+const phongThuy = await readFile(resolve(root, 'phong-thuy/index.html'), 'utf8');
+assert.match(phongThuy, /Hồ sơ gia chủ/u);
+assert.match(phongThuy, /Không gian Thầy/u);
+assert.match(phongThuy, /Học viện/u);
+assert.ok(phongThuy.includes('manifest.webmanifest'));
+assert.ok(phongThuy.includes('navigator.serviceWorker.register'))
+assert.match(phongThuy, /localStorage/u);
+assert.match(phongThuy, /Bát Trạch/u);
+assert.match(phongThuy, /Huyền Không/u);
+assert.match(phongThuy, /In \/ Lưu PDF/u);
+assert.doesNotMatch(phongThuy, /zalo\.me|checkout|payment intent/iu);
+assert.ok(phongThuy.includes('DeviceOrientationEvent'));
+assert.ok(phongThuy.includes('rotate-house'));
+assert.ok(phongThuy.includes('roomDimensions'));
+assert.ok(phongThuy.includes('room-length'));
+assert.ok(phongThuy.includes('floor-select'));
+assert.ok(phongThuy.includes('Kích thước các khu vực'));
+assert.ok(home.includes('href="/phong-thuy/"'));
 const sitemap = await readFile(resolve(root, 'sitemap.xml'), 'utf8');
+assert.ok(sitemap.includes('/phong-thuy/'), 'Missing Phong Thuy app from sitemap.');
 const sw = await readFile(resolve(root, 'sw.js'), 'utf8');
+assert.ok(sw.includes('/phong-thuy/'), 'Missing Phong Thuy app from service worker cache.');
 for (const id of ['001','002','003']) {
   const path = '/ban-doc-mau/phat-so-hoc-' + id + '.html';
   assert.ok(sitemap.includes(path), 'Missing sample from sitemap: ' + path);
   assert.ok(sw.includes(path), 'Missing sample from service worker cache: ' + path);
 }
 const intake = await readFile(resolve(root, 'dat-dich-vu/index.html'), 'utf8');
-assert.ok(intake.includes('https://zalo.me/09885599920'));
-console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and Zalo CTA.');
+assert.ok(!intake.includes('zalo.me'));
+assert.ok(!home.includes('zalo.me'));
+console.log('PASS: exact allowlist, privacy scan, SEO metadata, sample links, sitemap, PWA cache and no-unverified-contact boundary.');

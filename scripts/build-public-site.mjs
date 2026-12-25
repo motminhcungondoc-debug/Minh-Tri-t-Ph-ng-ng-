@@ -15,6 +15,7 @@ await mkdir(out, { recursive: true });
 const pages = [
   ['public-site/approved-home.html', 'index.html'],
   ['public-site/approved-home.html', 'minh-triet-phuong-dong/index.html'],
+  ['public-site/phong-thuy/index.html', 'phong-thuy/index.html'],
   ['public-site/approved-samples/phat-so-hoc-001.html', 'ban-doc-mau/phat-so-hoc-001.html'],
   ['public-site/approved-samples/phat-so-hoc-002.html', 'ban-doc-mau/phat-so-hoc-002.html'],
   ['public-site/approved-samples/phat-so-hoc-003.html', 'ban-doc-mau/phat-so-hoc-003.html'],
@@ -27,6 +28,7 @@ for (const [source, target] of pages) await copy(source, target);
 
 const urls = [
   '/', '/minh-triet-phuong-dong/',
+  '/phong-thuy/',
   '/ban-doc-mau/phat-so-hoc-001.html',
   '/ban-doc-mau/phat-so-hoc-002.html',
   '/ban-doc-mau/phat-so-hoc-003.html',
@@ -74,4 +76,4 @@ const sw = [
   ''
 ].join('\n');
 await writeFile(resolve(out, 'sw.js'), sw, 'utf8');
-console.log('PASS: 9 approved HTML routes copied; internal seed, templates and research drafts excluded.');
+console.log('PASS: 10 approved HTML routes copied; internal seed, templates and research drafts excluded.');
