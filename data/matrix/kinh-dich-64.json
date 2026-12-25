@@ -1,9 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
   "title": "Ma trận tri thức nguyên tử — 64 Quẻ Kinh Dịch",
-  "editor": "Viễn Phương",
-  "courtesyName": "Hàn Viễn",
-  "status": "EDITORIAL_MATRIX",
   "scope": "64 quẻ × 6 hào = 384 nguyên tử diễn giải; lớp cổ văn được giữ tách biệt khỏi lớp phản tư hiện đại.",
   "method": {
     "lineOrder": "bottom-to-top",
@@ -19,7 +15,7 @@
       "name": "乾",
       "hanViet": "Càn",
       "fullName": "乾为天",
-      "fullNameHanViet": "Càn Càn Càn",
+      "fullNameHanViet": "Càn vi Thiên",
       "pattern": "111111",
       "upperTrigram": {
         "name": "乾",
@@ -263,7 +259,7 @@
       "name": "坤",
       "hanViet": "Khôn",
       "fullName": "坤为地",
-      "fullNameHanViet": "Khôn Khôn Khôn",
+      "fullNameHanViet": "Khôn vi Địa",
       "pattern": "000000",
       "upperTrigram": {
         "name": "坤",
@@ -6851,7 +6847,7 @@
       "name": "坎",
       "hanViet": "Khảm",
       "fullName": "坎为水",
-      "fullNameHanViet": "Khảm Khảm Khảm",
+      "fullNameHanViet": "Khảm vi Thủy",
       "pattern": "010010",
       "upperTrigram": {
         "name": "坎",
@@ -7095,7 +7091,7 @@
       "name": "离",
       "hanViet": "Ly",
       "fullName": "离为火",
-      "fullNameHanViet": "Ly Ly Ly",
+      "fullNameHanViet": "Ly vi Hỏa",
       "pattern": "101101",
       "upperTrigram": {
         "name": "离",
@@ -12219,7 +12215,7 @@
       "name": "震",
       "hanViet": "Chấn",
       "fullName": "震为雷",
-      "fullNameHanViet": "Chấn Chấn Chấn",
+      "fullNameHanViet": "Chấn vi Lôi",
       "pattern": "100100",
       "upperTrigram": {
         "name": "震",
@@ -12463,7 +12459,7 @@
       "name": "艮",
       "hanViet": "Cấn",
       "fullName": "艮为山",
-      "fullNameHanViet": "Cấn Cấn Cấn",
+      "fullNameHanViet": "Cấn vi Sơn",
       "pattern": "001001",
       "upperTrigram": {
         "name": "艮",
@@ -13683,7 +13679,7 @@
       "name": "巽",
       "hanViet": "Tốn",
       "fullName": "巽为风",
-      "fullNameHanViet": "Tốn Tốn Tốn",
+      "fullNameHanViet": "Tốn vi Phong",
       "pattern": "011011",
       "upperTrigram": {
         "name": "巽",
@@ -13927,7 +13923,7 @@
       "name": "兑",
       "hanViet": "Đoài",
       "fullName": "兑为泽",
-      "fullNameHanViet": "Đoài Đoài Đoài",
+      "fullNameHanViet": "Đoài vi Trạch",
       "pattern": "110110",
       "upperTrigram": {
         "name": "兑",
