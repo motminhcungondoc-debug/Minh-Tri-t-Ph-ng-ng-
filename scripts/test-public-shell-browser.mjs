@@ -29,7 +29,7 @@ try {
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(base+'/',{waitUntil:'networkidle'});
     assert.equal(await page.title(),'Minh Triết Phương Đông');
-    assert.equal(await page.locator('.card').count(),3);
+    assert.equal(await page.locator('section').filter({hasText:'BA KHÔNG GIAN TÌM HIỂU'}).locator('.card').count(),3);
     let metrics=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert.ok(metrics.scroll<=metrics.client+1,'Homepage horizontal overflow at '+width+': '+JSON.stringify(metrics));
     await page.locator('a[href="/bang-gia.html"]').click();
@@ -67,7 +67,15 @@ try {
     assert.equal(await page.locator('#print').isEnabled(),true);
     await page.goto(base+'/bien-khao/kinh-dich-va-triet-hoc-ra-quyet-dinh.html',{waitUntil:'networkidle'});
     assert.match(await page.locator('h1').innerText(),/Kinh Dịch và Triết học ra quyết định/u);
-    for (const path of ['/minh-triet-phuong-dong/','/data/catalog/','/minh-triet-phuong-dong/tien-do.html']) {
+    const appResponse = await page.goto(base+'/minh-triet-phuong-dong/',{waitUntil:'networkidle'});
+    assert.equal(appResponse.status(),200,'Original Minh Triết app must be published.');
+    assert.match(await page.locator('#nav').innerText(),/27 lĩnh vực tri thức|Thư viện tri thức/u);
+    const previewResponse = await page.goto(base+'/preview-site/',{waitUntil:'networkidle'});
+    assert.equal(previewResponse.status(),200,'Hán-Nôm preview app must be published.');
+    const allInOneResponse = await page.goto(base+'/tools/minh-triet-all-in-one-offline.html',{waitUntil:'networkidle'});
+    assert.equal(allInOneResponse.status(),200,'Approved offline All-in-One tool must be published.');
+    assert.match(await page.title(),/Phiếu Thấu Hiểu All-in-One/u);
+    for (const path of ['/data/catalog/','/minh-triet-phuong-dong/tien-do.html','/minh-triet-phuong-dong/so-sach-thu-vien.html']) {
       const response = await page.goto(base + path, {waitUntil:'networkidle'});
       assert.equal(response.status(),404,'Quarantined public path must return 404: '+path+' at '+width);
     }
