@@ -1,13 +1,37 @@
 {
-  "updated_at": "2027-01-01T03:32:23.541617+00:00",
+  "updated_at": "2027-01-02T03:06:00.906221+00:00",
   "source": "Google Trends Việt Nam",
   "items": [
     {
-      "title": "code",
+      "title": "giá dầu thế giới",
       "url": "https://trends.google.com/trending/rss?geo=VN"
     },
     {
-      "title": "cổ tức",
+      "title": "máy bay trực thăng",
+      "url": "https://trends.google.com/trending/rss?geo=VN"
+    },
+    {
+      "title": "hòa minzy",
+      "url": "https://trends.google.com/trending/rss?geo=VN"
+    },
+    {
+      "title": "miền bắc (việt nam)",
+      "url": "https://trends.google.com/trending/rss?geo=VN"
+    },
+    {
+      "title": "park bo young",
+      "url": "https://trends.google.com/trending/rss?geo=VN"
+    },
+    {
+      "title": "sukhoi su-57",
+      "url": "https://trends.google.com/trending/rss?geo=VN"
+    },
+    {
+      "title": "thiếu tướng quân đội nhân dân việt nam",
+      "url": "https://trends.google.com/trending/rss?geo=VN"
+    },
+    {
+      "title": "bida carom 3 băng",
       "url": "https://trends.google.com/trending/rss?geo=VN"
     },
     {
@@ -15,31 +39,7 @@
       "url": "https://trends.google.com/trending/rss?geo=VN"
     },
     {
-      "title": "uefa",
-      "url": "https://trends.google.com/trending/rss?geo=VN"
-    },
-    {
-      "title": "google play",
-      "url": "https://trends.google.com/trending/rss?geo=VN"
-    },
-    {
-      "title": "passion",
-      "url": "https://trends.google.com/trending/rss?geo=VN"
-    },
-    {
-      "title": "giá heo hơi hôm nay",
-      "url": "https://trends.google.com/trending/rss?geo=VN"
-    },
-    {
-      "title": "1 tháng 1",
-      "url": "https://trends.google.com/trending/rss?geo=VN"
-    },
-    {
-      "title": "giấy phép lái xe",
-      "url": "https://trends.google.com/trending/rss?geo=VN"
-    },
-    {
-      "title": "thành ủy thành phố hồ chí minh",
+      "title": "câu lạc bộ bóng đá hồng lĩnh hà tĩnh",
       "url": "https://trends.google.com/trending/rss?geo=VN"
     }
   ]
